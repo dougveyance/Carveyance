@@ -150,6 +150,7 @@ events.js by a script, so after ANY change to events.js run, from the repo root:
     python3 owners_build.py     (rebuilds the Owner's Manual owner pages)
     python3 fix_links.py
     python3 seo_inject.py       (adds the event and owner pages to sitemap.xml)
+    python3 pwa_inject.py       (home-screen tags for the owner pages; Events has its own)
 
 Everything inside the `events/` folder is either built by that script or part
 of the Events app (index.html, events-common.js, sw.js, manifest.webmanifest,
@@ -233,6 +234,7 @@ After any change to paddock.js, from the top level of the repo run:
 
     python3 paddock_build.py    (rebuilds paddock/<id>/ pages and the category pages)
     python3 seo_inject.py       (adds them to sitemap.xml)
+    python3 pwa_inject.py       (puts the home-screen tags on the rebuilt pages)
 
 Everything in `paddock/` except `index.html` and `paddock-common.js` is built
 by that script, so a zip from Claude with the whole `paddock` folder is safe to

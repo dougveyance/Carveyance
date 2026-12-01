@@ -417,7 +417,7 @@ def main():
             continue
         if new != page: open(path, "w", encoding="utf-8").write(new)
     print(f"owner pages: {len(listed)} current, {removed} removed; stories with an owner box: {boxed}")
-    print("Next: python3 fix_links.py, then python3 seo_inject.py")
+    print("Next: python3 fix_links.py, python3 seo_inject.py, then python3 pwa_inject.py")
 
 
 if __name__ == "__main__":

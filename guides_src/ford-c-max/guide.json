@@ -1,0 +1,209 @@
+{
+ "id": "ford-c-max",
+ "make": "Ford",
+ "model": "C-Max",
+ "years": "2013–2018",
+ "byline": "Douglas James",
+ "published": "2026-12-01",
+ "updated": "2026-12-01",
+ "cars": [
+  "ford-c-max"
+ ],
+ "shop": {
+  "cargurus": "d2920"
+ },
+ "chapters": [
+  "the-47-affair",
+  "used-checklist"
+ ],
+ "series": {
+  "r12": {
+   "name": "Launch sticker, 2012",
+   "color": "#2E6E96"
+  },
+  "r13": {
+   "name": "First cut, Aug 2013",
+   "color": "#e05c2a"
+  },
+  "r14": {
+   "name": "Second cut, Jun 2014",
+   "color": "#8a4fbf"
+  },
+  "s12": {
+   "name": "2012 (from Sept)",
+   "color": "#9aa5b1"
+  },
+  "s13": {
+   "name": "2013, the peak",
+   "color": "#2E6E96"
+  },
+  "s14": {
+   "name": "2014",
+   "color": "#9aa5b1"
+  },
+  "s15": {
+   "name": "2015",
+   "color": "#9aa5b1"
+  },
+  "s16": {
+   "name": "2016",
+   "color": "#9aa5b1"
+  },
+  "s17": {
+   "name": "2017",
+   "color": "#9aa5b1"
+  },
+  "s18": {
+   "name": "2018, the end",
+   "color": "#e05c2a"
+  },
+  "mh": {
+   "name": "Hybrid",
+   "color": "#2E6E96"
+  },
+  "me": {
+   "name": "Energi, gas-only",
+   "color": "#1d7f6e"
+  }
+ },
+ "charts": {
+  "saga": {
+   "n": 1,
+   "title": "The incredible shrinking sticker",
+   "sub": "The C-Max Hybrid's EPA combined rating, as revised — each cut came with checks in the mail.",
+   "source": "EPA / Ford announcements",
+   "bars": [
+    [
+     "r12",
+     47,
+     "47 mpg"
+    ],
+    [
+     "r13",
+     43,
+     "43 mpg"
+    ],
+    [
+     "r14",
+     40,
+     "40 mpg"
+    ]
+   ]
+  },
+  "sales": {
+   "n": 2,
+   "title": "2013 was the whole show",
+   "sub": "US sales by calendar year — 142,838 in all.",
+   "source": "Ford US sales figures",
+   "bars": [
+    [
+     "s12",
+     13309,
+     "13,309"
+    ],
+    [
+     "s13",
+     35210,
+     "35,210"
+    ],
+    [
+     "s14",
+     27595,
+     "27,595"
+    ],
+    [
+     "s15",
+     21768,
+     "21,768"
+    ],
+    [
+     "s16",
+     19834,
+     "19,834"
+    ],
+    [
+     "s17",
+     18390,
+     "18,390"
+    ],
+    [
+     "s18",
+     6683,
+     "6,683"
+    ]
+   ]
+  },
+  "mpg": {
+   "n": 3,
+   "title": "Where the ratings landed",
+   "sub": "Final EPA combined figures — the Energi also carried an 88 MPGe rating and 19 miles of EV range.",
+   "source": "US EPA figures, after the June 2014 re-rating",
+   "bars": [
+    [
+     "me",
+     38,
+     "38 mpg"
+    ],
+    [
+     "mh",
+     40,
+     "40 mpg"
+    ]
+   ]
+  }
+ },
+ "photos": {
+  "hub-hero": {
+   "credit": "TBD",
+   "page": "",
+   "license": "",
+   "licenseUrl": "",
+   "alt": ""
+  },
+  "ch1-hero": {
+   "credit": "TBD",
+   "page": "",
+   "license": "",
+   "licenseUrl": "",
+   "alt": ""
+  },
+  "ch2-hero": {
+   "credit": "TBD",
+   "page": "",
+   "license": "",
+   "licenseUrl": "",
+   "alt": ""
+  }
+ },
+ "find": {
+  "picker": [
+   {
+    "model": "C-Max",
+    "years": "2013–2018",
+    "ch": "the-47-affair"
+   }
+  ],
+  "terms": {
+   "": [
+    "C-Max",
+    "Ford C-Max",
+    "C-MAX Hybrid",
+    "C-Max Energi",
+    "hybrid hatchback"
+   ],
+   "the-47-affair": [
+    "47 mpg",
+    "mpg lawsuit",
+    "goodwill payment",
+    "Prius fighter",
+    "Energi plug-in"
+   ],
+   "used-checklist": [
+    "used C-Max",
+    "C-Max problems",
+    "hybrid battery",
+    "door latch recall"
+   ]
+  }
+ }
+}

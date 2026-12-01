@@ -35993,5 +35993,81 @@ const CARS_INDEX = [
    "pos": "",
    "fit": ""
   }
+ },
+ {
+  "id": "ford-flex",
+  "name": "Ford Flex",
+  "aka": [
+   "Fairlane concept",
+   "Flex SEL",
+   "Flex Limited",
+   "Flex Titanium"
+  ],
+  "make": "Ford",
+  "maker": "Ford (Oakville Assembly, Ontario, Canada)",
+  "years": "2009–2019",
+  "start": 2009,
+  "body": "3-row box-on-purpose full-size crossover — 7 seats, Vista Roof, available refrigerator between the second-row seats",
+  "engine": "3.5 Duratec V6; 3.5 twin-turbo EcoBoost from 2010",
+  "country": "Canada",
+  "quick": "The 2005 Fairlane concept made production almost unchanged: a 7-seat box with a fridge between the seats and an optional 365-hp twin-turbo — too cool to sell, too loved to forget.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive; all-wheel drive optional, standard with EcoBoost",
+  "gearbox": "6-speed automatic",
+  "specsFor": "2013 Flex SEL 3.5",
+  "guide": null,
+  "shop": {
+   "cargurus": "d1049"
+  },
+  "hp": 287,
+  "kg": 2027,
+  "kgNote": "Curb weight, front-drive",
+  "lbs": 4468,
+  "z60": {
+   "sec": 7.8,
+   "kind": "estimated",
+   "note": "Period tests of the Duratec"
+  },
+  "top": {
+   "mph": 115,
+   "kind": "estimated",
+   "note": "Speed-limited, approximate"
+  },
+  "mpg": {
+   "combined": 20,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, front-drive; 19 with all-wheel drive"
+  },
+  "built": {
+   "count": 307145,
+   "approx": true,
+   "note": "Sold in the US, 2009–2019 calendar years; production passed 300,000 in all"
+  },
+  "alongside": [
+   {
+    "id": null,
+    "name": "Ford Explorer"
+   },
+   {
+    "id": "ford-edge-1st-gen",
+    "name": "Ford Edge (first generation)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Ford Taurus X / Freestyle"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/ford-flex.jpg?v=04c62165",
+   "pos": "",
+   "fit": ""
+  }
  }
 ];

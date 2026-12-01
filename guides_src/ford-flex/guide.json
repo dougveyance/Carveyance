@@ -1,0 +1,209 @@
+{
+ "id": "ford-flex",
+ "make": "Ford",
+ "model": "Flex",
+ "years": "2009–2019",
+ "byline": "Douglas James",
+ "published": "2026-12-01",
+ "updated": "2026-12-01",
+ "cars": [
+  "ford-flex"
+ ],
+ "shop": {
+  "cargurus": "d1049"
+ },
+ "chapters": [
+  "the-box",
+  "used-checklist"
+ ],
+ "series": {
+  "h09": {
+   "name": "3.5 Duratec, 2009",
+   "color": "#9aa5b1"
+  },
+  "h13": {
+   "name": "3.5 Ti-VCT, 2013",
+   "color": "#2E6E96"
+  },
+  "h10": {
+   "name": "EcoBoost, 2010",
+   "color": "#e05c2a"
+  },
+  "h13e": {
+   "name": "EcoBoost, 2013",
+   "color": "#e05c2a"
+  },
+  "s09": {
+   "name": "2009, the peak",
+   "color": "#2E6E96"
+  },
+  "s12": {
+   "name": "2012",
+   "color": "#9aa5b1"
+  },
+  "s15": {
+   "name": "2015, the trough",
+   "color": "#9aa5b1"
+  },
+  "s17": {
+   "name": "2017",
+   "color": "#9aa5b1"
+  },
+  "s19": {
+   "name": "2019, the finale",
+   "color": "#e05c2a"
+  },
+  "m35f": {
+   "name": "3.5, front-drive",
+   "color": "#2E6E96"
+  },
+  "m35a": {
+   "name": "3.5, all-wheel drive",
+   "color": "#2E6E96"
+  },
+  "meb": {
+   "name": "EcoBoost",
+   "color": "#e05c2a"
+  }
+ },
+ "charts": {
+  "power": {
+   "n": 1,
+   "title": "The fastest refrigerator ladder",
+   "sub": "Horsepower by engine and era.",
+   "source": "Ford specifications",
+   "bars": [
+    [
+     "h09",
+     262,
+     "262 hp"
+    ],
+    [
+     "h13",
+     287,
+     "287 hp"
+    ],
+    [
+     "h10",
+     355,
+     "355 hp"
+    ],
+    [
+     "h13e",
+     365,
+     "365 hp"
+    ]
+   ]
+  },
+  "sales": {
+   "n": 2,
+   "title": "A cult, measured annually",
+   "sub": "US sales in selected calendar years — 307,145 across 11 years, and year 1 was the peak.",
+   "source": "Ford US sales figures",
+   "bars": [
+    [
+     "s09",
+     38717,
+     "38,717"
+    ],
+    [
+     "s12",
+     28224,
+     "28,224"
+    ],
+    [
+     "s15",
+     19570,
+     "19,570"
+    ],
+    [
+     "s17",
+     22389,
+     "22,389"
+    ],
+    [
+     "s19",
+     24484,
+     "24,484"
+    ]
+   ]
+  },
+  "mpg": {
+   "n": 3,
+   "title": "EPA combined fuel economy",
+   "sub": "Miles per gallon, post-2013 figures.",
+   "source": "US EPA figures, via UseCarScout's model history",
+   "bars": [
+    [
+     "meb",
+     18,
+     "18 mpg"
+    ],
+    [
+     "m35a",
+     19,
+     "19 mpg"
+    ],
+    [
+     "m35f",
+     20,
+     "20 mpg"
+    ]
+   ]
+  }
+ },
+ "photos": {
+  "hub-hero": {
+   "credit": "Raf24~commonswiki",
+   "page": "https://commons.wikimedia.org/wiki/File:Ford_Flex,_WAW.jpg",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "alt": "A white Ford Flex with a black roof parked on cobblestones on a Warsaw street"
+  },
+  "ch1-hero": {
+   "credit": "IFCAR",
+   "page": "https://commons.wikimedia.org/wiki/File:2013_Ford_Flex_--_2012_NYIAS.JPG",
+   "license": "Public domain",
+   "licenseUrl": "https://commons.wikimedia.org/wiki/File:2013_Ford_Flex_--_2012_NYIAS.JPG",
+   "alt": "A silver 2013 Ford Flex on the Ford stand at the 2012 New York auto show"
+  },
+  "ch2-hero": {
+   "credit": "OWS Photography",
+   "page": "https://commons.wikimedia.org/wiki/File:Ford_Flex_Washington_DC_Metro_Area,_USA_(1).jpg",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "alt": "A red Ford Flex Limited driving past bare winter trees in the Washington DC area"
+  }
+ },
+ "find": {
+  "picker": [
+   {
+    "model": "Flex",
+    "years": "2009–2019",
+    "ch": "the-box"
+   }
+  ],
+  "terms": {
+   "": [
+    "Flex",
+    "Ford Flex",
+    "3-row crossover",
+    "7 seater",
+    "box wagon"
+   ],
+   "the-box": [
+    "Fairlane concept",
+    "EcoBoost Flex",
+    "Vista Roof",
+    "refrigerator console",
+    "white roof"
+   ],
+   "used-checklist": [
+    "used Flex",
+    "Flex problems",
+    "water pump",
+    "PTU"
+   ]
+  }
+ }
+}

@@ -55790,5 +55790,136 @@ const CARS = [
       "pos": ""
     },
     "match": []
+  },
+  {
+    "id": "ford-flex",
+    "family": {
+      "id": "ford-flex",
+      "name": "Ford Flex"
+    },
+    "name": "Ford Flex",
+    "aka": [
+      "Fairlane concept",
+      "Flex SEL",
+      "Flex Limited",
+      "Flex Titanium"
+    ],
+    "make": "Ford",
+    "maker": "Ford (Oakville Assembly, Ontario, Canada)",
+    "country": "Canada",
+    "years": "2009–2019",
+    "start": 2009,
+    "end": 2019,
+    "shop": {
+      "cargurus": "d1049"
+    },
+    "body": "3-row box-on-purpose full-size crossover — 7 seats, Vista Roof, available refrigerator between the second-row seats",
+    "engine": "3.5 Duratec V6; 3.5 twin-turbo EcoBoost from 2010",
+    "drive": "Front-wheel drive; all-wheel drive optional, standard with EcoBoost",
+    "gearbox": "6-speed automatic",
+    "specsFor": "2013 Flex SEL 3.5",
+    "power": {
+      "hp": 287,
+      "note": "3.5 Ti-VCT V6, post-refresh; 254 lb-ft. The 2009–12 original made 262",
+      "src": "https://en.wikipedia.org/wiki/Ford_Cyclone_engine"
+    },
+    "weight": {
+      "kg": 2027,
+      "lb": 4468,
+      "note": "Curb weight, front-drive",
+      "src": "https://en.wikipedia.org/wiki/Ford_Flex"
+    },
+    "zero60": {
+      "sec": 7.8,
+      "kind": "estimated",
+      "note": "Period tests of the Duratec"
+    },
+    "top": {
+      "mph": 115,
+      "kind": "estimated",
+      "note": "Speed-limited, approximate"
+    },
+    "mpg": {
+      "combined": 20,
+      "unit": "mpg",
+      "kind": "epa",
+      "src": "https://usecarscout.com/blog/used-ford-flex-1st-gen-buying-guide",
+      "note": "EPA combined, front-drive; 19 with all-wheel drive"
+    },
+    "built": {
+      "count": 307145,
+      "approx": true,
+      "note": "Sold in the US, 2009–2019 calendar years; production passed 300,000 in all",
+      "src": "https://en.wikipedia.org/wiki/Ford_Flex"
+    },
+    "versions": [
+      {
+        "name": "3.5 Duratec",
+        "detail": "The box as drawn — 262 hp at launch, 287 with the 2013 refresh"
+      },
+      {
+        "name": "3.5 EcoBoost (2010–19)",
+        "detail": "The twin-turbo sleeper — 355 hp, then 365, always all-wheel drive",
+        "power": {
+          "hp": 365,
+          "note": "350 lb-ft; 355 hp before the 2013 refresh",
+          "src": "https://usecarscout.com/blog/used-ford-flex-1st-gen-buying-guide"
+        },
+        "weight": {
+          "kg": 2105,
+          "lb": 4640,
+          "note": "Curb weight, all-wheel drive",
+          "src": "https://en.wikipedia.org/wiki/Ford_Flex"
+        },
+        "zero60": {
+          "sec": 6.3,
+          "kind": "estimated",
+          "note": "Period tests ran the low-to-mid 6s"
+        },
+        "top": {
+          "mph": 115,
+          "kind": "estimated",
+          "note": "Speed-limited, approximate"
+        },
+        "mpg": {
+          "combined": 18,
+          "unit": "mpg",
+          "kind": "epa",
+          "src": "https://usecarscout.com/blog/used-ford-flex-1st-gen-buying-guide",
+          "note": "EPA combined; 17 before the refresh"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Ford Taurus X / Freestyle",
+      "id": null
+    },
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Ford Explorer",
+        "id": null
+      },
+      {
+        "name": "Ford Edge (first generation)",
+        "id": "ford-edge-1st-gen"
+      }
+    ],
+    "quick": "The 2005 Fairlane concept made production almost unchanged: a 7-seat box with a fridge between the seats and an optional 365-hp twin-turbo — too cool to sell, too loved to forget.",
+    "story": [
+      "The Flex went into production on June 3, 2008 looking exactly like the 2005 Fairlane concept that previewed it, which almost never happens: a long, low, slab-sided 3-row on the D4 platform under the Explorer and Lincoln MKT, styled under Peter Horbury with grooved doors, a floating white roof option and, gloriously, an available refrigerated console between the second-row seats. It started at $28,295 — about $44,400 in 2026 dollars — with a 262-hp 3.5; from 2010 the EcoBoost twin-turbo gave this family box 355 hp, and the 2013 refresh raised the pair to 287 and 365.",
+      "America admired it and bought the Explorer instead. Sales peaked in year 1 at 38,717, settled near 20,000-something annually, and never grew — yet never collapsed either, carried by a devoted cult (surfers, airport-shuttle fleets, Hollywood, people allergic to fake ruggedness) that kept it alive 11 years with 1 refresh. Production ended in 2019 at just over 300,000 with no successor, and the afterlife is telling: the Flex trades on more affection than almost any discontinued family Ford, because nothing else looks like it, and the EcoBoost ones remain the fastest refrigerators ever sold."
+    ],
+    "articles": [],
+    "photo": {
+      "file": "2010_Ford_Flex_Limited_2_--_11-25-2009.jpg",
+      "credit": "IFCAR",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:2010_Ford_Flex_Limited_2_--_11-25-2009.jpg",
+      "pos": ""
+    },
+    "match": [
+      "Ford Flex"
+    ]
   }
 ];

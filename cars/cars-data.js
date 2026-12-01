@@ -4827,7 +4827,7 @@ const CARS_INDEX = [
   "prev": null,
   "next": null,
   "photo": {
-   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e4/Chevrolet_Corvair,_Blenheim_Classics_Auto_Show,_Blenheim,_Ontario,_2025-06-21_01.jpg/960px-Chevrolet_Corvair,_Blenheim_Classics_Auto_Show,_Blenheim,_Ontario,_2025-06-21_01.jpg",
+   "card": "/assets/images/cars/chevrolet-corvair.jpg?v=c57e4555",
    "pos": "",
    "fit": ""
   }
@@ -4958,7 +4958,7 @@ const CARS_INDEX = [
    }
   ],
   "prev": {
-   "id": null,
+   "id": "pontiac-fiero",
    "name": "Pontiac Fiero"
   },
   "next": null,
@@ -7377,7 +7377,11 @@ const CARS_INDEX = [
    "id": "toyota-gr-supra-a90",
    "name": "Toyota GR Supra (A90)"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/toyota-supra-a80.jpg?v=aa069fd1",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "toyota-gr-supra-a90",
@@ -7735,13 +7739,16 @@ const CARS_INDEX = [
   "country": "Japan",
   "quick": "The Celica Camry, 1980–1982: a rear-wheel-drive Japanese sedan dressed to look like a Celica, and the car that gave the Camry its name.",
   "articles": [
+   "industry-brief-2026-11-30",
+   "the-camry-goes-home",
    "industry-brief-2026-10-05",
    "losing-at-home",
    "the-prius-paradox"
   ],
-  "latest": "2026-10-05",
+  "latest": "2026-11-30",
   "ownDates": [],
   "dates": [
+   "2026-11-30",
    "2026-10-05"
   ],
   "drive": "Rear-wheel drive",
@@ -7799,13 +7806,16 @@ const CARS_INDEX = [
   "country": "Japan",
   "quick": "The first Camry, 1983–1986: Toyota's first front-wheel-drive car with a sideways-mounted engine, built to take on the Honda Accord.",
   "articles": [
+   "industry-brief-2026-11-30",
+   "the-camry-goes-home",
    "industry-brief-2026-10-05",
    "losing-at-home",
    "the-prius-paradox"
   ],
-  "latest": "2026-10-05",
+  "latest": "2026-11-30",
   "ownDates": [],
   "dates": [
+   "2026-11-30",
    "2026-10-05"
   ],
   "drive": "Front-wheel drive",
@@ -7868,13 +7878,16 @@ const CARS_INDEX = [
   "country": "Japan and United States",
   "quick": "The second Camry, 1987–1991: softer, sleeker and better built, the first Camry made in Kentucky, with a V6 and All-Trac all-wheel drive from 1988.",
   "articles": [
+   "industry-brief-2026-11-30",
+   "the-camry-goes-home",
    "industry-brief-2026-10-05",
    "losing-at-home",
    "the-prius-paradox"
   ],
-  "latest": "2026-10-05",
+  "latest": "2026-11-30",
   "ownDates": [],
   "dates": [
+   "2026-11-30",
    "2026-10-05"
   ],
   "drive": "Front-wheel drive; All-Trac all-wheel drive from 1988",
@@ -7937,13 +7950,16 @@ const CARS_INDEX = [
   "country": "Japan and United States",
   "quick": "The third Camry, 1992–1996: the first wide-body, American-sized Camry, reshaped at the urging of Toyota's US executives and twice on Car and Driver's 10Best list.",
   "articles": [
+   "industry-brief-2026-11-30",
+   "the-camry-goes-home",
    "industry-brief-2026-10-05",
    "losing-at-home",
    "the-prius-paradox"
   ],
-  "latest": "2026-10-05",
+  "latest": "2026-11-30",
   "ownDates": [],
   "dates": [
+   "2026-11-30",
    "2026-10-05"
   ],
   "drive": "Front-wheel drive",
@@ -8005,13 +8021,16 @@ const CARS_INDEX = [
   "country": "Japan and United States",
   "quick": "The fourth Camry, 1997–2001: a sedan-only Camry in America, with a 133-hp 4-cylinder or a 194-hp V6, and the country's best-selling car from 1997 to 2000.",
   "articles": [
+   "industry-brief-2026-11-30",
+   "the-camry-goes-home",
    "industry-brief-2026-10-05",
    "losing-at-home",
    "the-prius-paradox"
   ],
-  "latest": "2026-10-05",
+  "latest": "2026-11-30",
   "ownDates": [],
   "dates": [
+   "2026-11-30",
    "2026-10-05"
   ],
   "drive": "Front-wheel drive",
@@ -8073,13 +8092,16 @@ const CARS_INDEX = [
   "country": "Japan and United States",
   "quick": "The fifth Camry, 2002–2006: bigger and taller, sedan only, with a sporty SE back in the lineup, and the start of the Camry's long run as America's best-selling car.",
   "articles": [
+   "industry-brief-2026-11-30",
+   "the-camry-goes-home",
    "industry-brief-2026-10-05",
    "losing-at-home",
    "the-prius-paradox"
   ],
-  "latest": "2026-10-05",
+  "latest": "2026-11-30",
   "ownDates": [],
   "dates": [
+   "2026-11-30",
    "2026-10-05"
   ],
   "drive": "Front-wheel drive",
@@ -8141,13 +8163,16 @@ const CARS_INDEX = [
   "country": "Japan and United States",
   "quick": "The sixth Camry, 2007–2011: the first Camry Hybrid, a 268-hp V6 that ran to 60 in under 6 seconds, and the Camry's best US sales year, 2007.",
   "articles": [
+   "industry-brief-2026-11-30",
+   "the-camry-goes-home",
    "industry-brief-2026-10-05",
    "losing-at-home",
    "the-prius-paradox"
   ],
-  "latest": "2026-10-05",
+  "latest": "2026-11-30",
   "ownDates": [],
   "dates": [
+   "2026-11-30",
    "2026-10-05"
   ],
   "drive": "Front-wheel drive",
@@ -8204,13 +8229,16 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "The last of the older Camrys: a roomy, quiet front-drive sedan with a choice of 4-cylinder, V6 or hybrid power. Comfortable and sensible rather than exciting, and a generation behind the 2018 car in cabin and safety tech.",
   "articles": [
+   "industry-brief-2026-11-30",
+   "the-camry-goes-home",
    "industry-brief-2026-10-05",
    "losing-at-home",
    "the-prius-paradox"
   ],
-  "latest": "2026-10-05",
+  "latest": "2026-11-30",
   "ownDates": [],
   "dates": [
+   "2026-11-30",
    "2026-10-05"
   ],
   "drive": "Front-wheel drive",
@@ -8278,13 +8306,16 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "The Camry that shook off its dull image: lower, sharper and better to drive, with a 203-hp 4-cylinder, a 301-hp V6 and a 52-mpg hybrid. All-wheel drive arrived for 2020, and so did a TRD version with a rear wing.",
   "articles": [
+   "industry-brief-2026-11-30",
+   "the-camry-goes-home",
    "industry-brief-2026-10-05",
    "losing-at-home",
    "the-prius-paradox"
   ],
-  "latest": "2026-10-05",
+  "latest": "2026-11-30",
   "ownDates": [],
   "dates": [
+   "2026-11-30",
    "2026-10-05"
   ],
   "drive": "Front-wheel drive (all-wheel drive on 4-cylinder models, 2020–2024)",
@@ -8352,13 +8383,16 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "The first Camry sold only as a hybrid: 225 hp with front-wheel drive or 232 hp with all-wheel drive, which is available on every grade, and up to 51 mpg. Built in Kentucky, it's also the most powerful base Camry yet.",
   "articles": [
+   "industry-brief-2026-11-30",
+   "the-camry-goes-home",
    "industry-brief-2026-10-05",
    "losing-at-home",
    "the-prius-paradox"
   ],
-  "latest": "2026-10-05",
+  "latest": "2026-11-30",
   "ownDates": [],
   "dates": [
+   "2026-11-30",
    "2026-10-05"
   ],
   "drive": "Front-wheel drive or all-wheel drive",
@@ -9945,10 +9979,15 @@ const CARS_INDEX = [
   "engine": "2.4-liter 4-cylinder; 3.0-liter V6 (3.3-liter from 2004); 3.3-liter V6 hybrid (2006–2007)",
   "country": "Japan",
   "quick": "The first Highlander, 2001–2007: a car-based family SUV that put on-road comfort ahead of off-roading, and from 2006 Toyota's first 7-seat hybrid.",
-  "articles": [],
-  "latest": "",
+  "articles": [
+   "the-generator-car",
+   "the-camry-goes-home"
+  ],
+  "latest": "2026-11-30",
   "ownDates": [],
-  "dates": [],
+  "dates": [
+   "2026-11-30"
+  ],
   "drive": "Front-wheel drive or full-time 4-wheel drive",
   "gearbox": "4-speed automatic; 5-speed automatic with the 3.3-liter V6; CVT (Hybrid)",
   "specsFor": "2001 Toyota Highlander Limited V6, 4-wheel drive, US market (Car and Driver test)",
@@ -10004,10 +10043,15 @@ const CARS_INDEX = [
   "engine": "3.5-liter V6; 2.7-liter 4-cylinder from 2009; V6 hybrid",
   "country": "Japan and United States",
   "quick": "The second Highlander, 2008–2013: bigger and heavier, with a 270-hp V6 that ran to 60 in 7 seconds, and built in Indiana from late 2009.",
-  "articles": [],
-  "latest": "",
+  "articles": [
+   "the-generator-car",
+   "the-camry-goes-home"
+  ],
+  "latest": "2026-11-30",
   "ownDates": [],
-  "dates": [],
+  "dates": [
+   "2026-11-30"
+  ],
   "drive": "Front-wheel drive or 4-wheel drive",
   "gearbox": "5-speed automatic; 6-speed automatic (4-cylinder); CVT (Hybrid)",
   "specsFor": "2008 Toyota Highlander Limited, 3.5-liter V6, front-wheel drive, US market (Car and Driver test)",
@@ -10063,10 +10107,15 @@ const CARS_INDEX = [
   "engine": "2.7-liter 4-cylinder, 3.5-liter V6 or 3.5-liter V6 hybrid",
   "country": "United States",
   "quick": "The third-generation Highlander, refreshed for 2017 with a 295-hp V6, an 8-speed automatic and standard automatic emergency braking. The 306-hp V6 hybrid gained cheaper LE and XLE grades.",
-  "articles": [],
-  "latest": "",
+  "articles": [
+   "the-generator-car",
+   "the-camry-goes-home"
+  ],
+  "latest": "2026-11-30",
   "ownDates": [],
-  "dates": [],
+  "dates": [
+   "2026-11-30"
+  ],
   "drive": "Front-wheel drive or all-wheel drive (hybrid: all-wheel drive)",
   "gearbox": "8-speed automatic with the V6 from 2017 (4-cylinder: 6-speed automatic; hybrid: CVT)",
   "specsFor": "2017 Toyota Highlander XLE V6 AWD, US market (Car and Driver test car)",
@@ -10133,10 +10182,15 @@ const CARS_INDEX = [
   "engine": "3.5-liter V6 (2020–2022), 2.4-liter turbo 4-cylinder (2023–2026) or 2.5-liter hybrid",
   "country": "United States",
   "quick": "The fourth-generation Highlander: a 295-hp V6 until 2022, a 265-hp turbo 4-cylinder from 2023 and a 243-hp hybrid rated at up to 36 mpg. The 2026 is the last gas and hybrid Highlander.",
-  "articles": [],
-  "latest": "",
+  "articles": [
+   "the-generator-car",
+   "the-camry-goes-home"
+  ],
+  "latest": "2026-11-30",
   "ownDates": [],
-  "dates": [],
+  "dates": [
+   "2026-11-30"
+  ],
   "drive": "Front-wheel drive or all-wheel drive (standard on hybrids from 2025 and on every model for 2026)",
   "gearbox": "8-speed automatic (hybrid: CVT)",
   "specsFor": "2020 Toyota Highlander Platinum V6 AWD, US market (CarPro test car, with Car and Driver's 0–60 time)",
@@ -10543,10 +10597,15 @@ const CARS_INDEX = [
   "engine": "3.4-liter V6 (4.0-liter from 2005); 4.7-liter V8",
   "country": "United States",
   "quick": "The first Tundra, 2000–2006: the first Toyota pickup with a V8, built in Indiana and Motor Trend's Truck of the Year for 2000.",
-  "articles": [],
-  "latest": "",
+  "articles": [
+   "industry-brief-2026-11-30",
+   "the-camry-goes-home"
+  ],
+  "latest": "2026-11-30",
   "ownDates": [],
-  "dates": [],
+  "dates": [
+   "2026-11-30"
+  ],
   "drive": "Rear-wheel drive or 4-wheel drive",
   "gearbox": "5-speed manual or 4-speed automatic; 5-speed automatic from 2005",
   "specsFor": "2000 Toyota Tundra SR5 Access Cab, 4.7-liter V8, 4-wheel drive, US market (Car and Driver test)",
@@ -10602,10 +10661,15 @@ const CARS_INDEX = [
   "engine": "5.7-liter V8 or 4.6-liter V8",
   "country": "United States",
   "quick": "The long-running V8 Tundra, built in San Antonio, Texas, with a 381-hp 5.7-liter V8, a 6-speed automatic and leaf springs at the back. Properly equipped, a 2017 was rated to tow 4,763 kg (10,500 lb).",
-  "articles": [],
-  "latest": "",
+  "articles": [
+   "industry-brief-2026-11-30",
+   "the-camry-goes-home"
+  ],
+  "latest": "2026-11-30",
   "ownDates": [],
-  "dates": [],
+  "dates": [
+   "2026-11-30"
+  ],
   "drive": "Rear-wheel drive or part-time 4-wheel drive with low range",
   "gearbox": "6-speed automatic",
   "specsFor": "2020 Toyota Tundra TRD Pro, US market (Car and Driver test)",
@@ -10676,10 +10740,15 @@ const CARS_INDEX = [
   "engine": "3.4-liter twin-turbo V6, or the same engine with an electric motor (i-FORCE MAX hybrid)",
   "country": "United States",
   "quick": "The all-new Tundra on the TNGA-F frame, with a twin-turbo V6 in place of the V8, a 10-speed automatic, coil springs at the back and a 437-hp, 583-lb-ft i-FORCE MAX hybrid. It tows up to 5,443 kg (12,000 lb).",
-  "articles": [],
-  "latest": "",
+  "articles": [
+   "industry-brief-2026-11-30",
+   "the-camry-goes-home"
+  ],
+  "latest": "2026-11-30",
   "ownDates": [],
-  "dates": [],
+  "dates": [
+   "2026-11-30"
+  ],
   "drive": "Rear-wheel drive or part-time 4-wheel drive with low range",
   "gearbox": "10-speed automatic",
   "specsFor": "2022 Toyota Tundra TRD Pro i-FORCE MAX, US market (Car and Driver test truck)",
@@ -12521,13 +12590,15 @@ const CARS_INDEX = [
   "country": "Japan",
   "quick": "The first Prius, sold in America from 2001 to 2003: the world's first mass-produced hybrid car, launched in Japan in 1997.",
   "articles": [
+   "the-generator-car",
    "industry-brief-2026-10-05",
    "the-prius-paradox",
    "natural-selection"
   ],
-  "latest": "2026-10-05",
+  "latest": "2026-11-30",
   "ownDates": [],
   "dates": [
+   "2026-11-30",
    "2026-10-05",
    "2026-09-28"
   ],
@@ -12587,13 +12658,15 @@ const CARS_INDEX = [
   "country": "Japan",
   "quick": "The second Prius, 2004–2009: the liftback that made the hybrid mainstream, Motor Trend's 2004 Car of the Year and European Car of the Year for 2005.",
   "articles": [
+   "the-generator-car",
    "industry-brief-2026-10-05",
    "the-prius-paradox",
    "natural-selection"
   ],
-  "latest": "2026-10-05",
+  "latest": "2026-11-30",
   "ownDates": [],
   "dates": [
+   "2026-11-30",
    "2026-10-05",
    "2026-09-28"
   ],
@@ -12657,13 +12730,15 @@ const CARS_INDEX = [
   "country": "Japan",
   "quick": "The third Prius, 2010–2015: a bigger 1.8-liter engine that used less fuel, plant-based plastics inside, and 50 mpg on the EPA's combined scale.",
   "articles": [
+   "the-generator-car",
    "industry-brief-2026-10-05",
    "the-prius-paradox",
    "natural-selection"
   ],
-  "latest": "2026-10-05",
+  "latest": "2026-11-30",
   "ownDates": [],
   "dates": [
+   "2026-11-30",
    "2026-10-05",
    "2026-09-28"
   ],
@@ -12728,13 +12803,15 @@ const CARS_INDEX = [
   "country": "Japan",
   "quick": "The fourth-generation Prius, sold in the US for 2016–2022: a 121-hp hybrid hatchback rated at 52 mpg combined, or 56 in the Eco grades, with Toyota Safety Sense P standard from 2017 and electric all-wheel drive from 2019.",
   "articles": [
+   "the-generator-car",
    "industry-brief-2026-10-05",
    "the-prius-paradox",
    "natural-selection"
   ],
-  "latest": "2026-10-05",
+  "latest": "2026-11-30",
   "ownDates": [],
   "dates": [
+   "2026-11-30",
    "2026-10-05",
    "2026-09-28"
   ],
@@ -12810,13 +12887,15 @@ const CARS_INDEX = [
   "country": "Japan",
   "quick": "The fifth-generation Prius, from 2023: low, sleek and much quicker than before, with a 194-hp 2.0-liter hybrid, available all-wheel drive and an EPA rating of up to 57 mpg combined.",
   "articles": [
+   "the-generator-car",
    "industry-brief-2026-10-05",
    "the-prius-paradox",
    "natural-selection"
   ],
-  "latest": "2026-10-05",
+  "latest": "2026-11-30",
   "ownDates": [],
   "dates": [
+   "2026-11-30",
    "2026-10-05",
    "2026-09-28"
   ],
@@ -22317,7 +22396,7 @@ const CARS_INDEX = [
   ],
   "prev": null,
   "next": {
-   "id": null,
+   "id": "porsche-550-spyder",
    "name": "Porsche 550 Spyder"
   },
   "photo": {
@@ -22374,7 +22453,7 @@ const CARS_INDEX = [
   "built": null,
   "alongside": [],
   "prev": {
-   "id": null,
+   "id": "porsche-550-spyder",
    "name": "Porsche 550 Spyder"
   },
   "next": {
@@ -26452,11 +26531,13 @@ const CARS_INDEX = [
   "country": "Japan",
   "quick": "The car that invented the Japanese luxury brand: Acura launched in March 1986 with the Legend, 3 years before Lexus or Infiniti existed, and the formula — Honda bones, V6 smoothness, German prices minus a third — worked immediately.",
   "articles": [
+   "the-camry-goes-home",
    "last-place-every-time"
   ],
-  "latest": "2026-08-31",
+  "latest": "2026-11-30",
   "ownDates": [],
   "dates": [
+   "2026-11-30",
    "2026-08-31"
   ],
   "drive": "Front-wheel drive",
@@ -32532,7 +32613,7 @@ const CARS_INDEX = [
   },
   "alongside": [],
   "prev": {
-   "id": null,
+   "id": "ford-gt40",
    "name": "Ford GT40"
   },
   "next": {
@@ -32613,6 +32694,3150 @@ const CARS_INDEX = [
   "next": null,
   "photo": {
    "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/2017_Ford_GT_(94302).jpg/960px-2017_Ford_GT_(94302).jpg",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "rambler-cross-country",
+  "name": "Rambler Cross Country",
+  "aka": [
+   "Rambler Six Cross Country",
+   "Rambler Rebel Cross Country",
+   "Nash Rambler Cross Country",
+   "Hudson Rambler Cross Country"
+  ],
+  "make": "Rambler",
+  "maker": "American Motors Corporation (Kenosha, Wisconsin)",
+  "years": "1956–1960",
+  "start": 1956,
+  "body": "5-door station wagon; 4-door hardtop wagon (1956–1957)",
+  "engine": "3.2-liter inline-6 or 4.1-liter V8",
+  "country": "United States",
+  "quick": "American Motors' compact station wagon for 1956–1960: a 108-inch-wheelbase Rambler with a standard roof rack, seats that folded into a bed and a six tuned for economy. Wagons made up about half of Rambler's 1959 sales, so the Cross Country was the body that carried the company's late-1950s boom.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "3-speed manual (overdrive optional); automatic optional",
+  "specsFor": "1960 Rambler Six Cross Country wagon, 127-hp six",
+  "guide": null,
+  "shop": null,
+  "hp": 127,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Rambler American"
+   },
+   {
+    "id": null,
+    "name": "Ambassador"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Nash Rambler (1950–1955)"
+  },
+  "next": {
+   "id": null,
+   "name": "Rambler Classic (1961–1966)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/rambler-cross-country.jpg?v=ba81e639",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "volvo-amazon",
+  "name": "Volvo Amazon",
+  "aka": [
+   "Volvo 120 series",
+   "Volvo 121",
+   "Volvo 122S",
+   "Volvo 123GT",
+   "Volvo 220 (wagon)",
+   "Volvo Amason"
+  ],
+  "make": "Volvo",
+  "maker": "Volvo (Lundby and Torslanda, Gothenburg)",
+  "years": "1956–1970",
+  "start": 1956,
+  "body": "2- and 4-door sedan, 5-door wagon",
+  "engine": "1.6- to 2.0-liter inline-4",
+  "country": "Sweden",
+  "quick": "Volvo's family car from 1956 to 1970, sold outside Sweden as the 121 and 122S: a rounded, overbuilt sedan and wagon that was among the first cars with standard 3-point front belts, from 1959. Volvo built 667,791, and it made the brand's name for durability in America.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "3- or 4-speed manual (overdrive optional); 3-speed automatic from 1964",
+  "specsFor": "1963 122S, B18D twin-carb engine, 4-speed manual",
+  "guide": null,
+  "shop": null,
+  "hp": 90,
+  "kg": 1023,
+  "kgNote": "Conceptcarz spec sheet",
+  "lbs": 2255,
+  "z60": {
+   "sec": 14.6,
+   "kind": "estimated",
+   "note": "Conceptcarz spec sheet; test not named"
+  },
+  "top": {
+   "mph": 100,
+   "kind": "estimated",
+   "note": "Conceptcarz spec sheet"
+  },
+  "mpg": null,
+  "built": {
+   "count": 667791,
+   "approx": false,
+   "note": "All 120-series cars, 1956–1970"
+  },
+  "alongside": [
+   {
+    "id": "volvo-p1800",
+    "name": "Volvo P1800"
+   },
+   {
+    "id": null,
+    "name": "Volvo PV544"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Volvo PV444/544"
+  },
+  "next": {
+   "id": null,
+   "name": "Volvo 140 series"
+  },
+  "photo": {
+   "card": "/assets/images/cars/volvo-amazon.jpg?v=48065dd4",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "bmw-i3",
+  "name": "BMW i3",
+  "aka": [
+   "BMW i3s",
+   "BMW i3 REx",
+   "BMW I01"
+  ],
+  "make": "BMW",
+  "maker": "BMW (Leipzig, Germany)",
+  "years": "2013–2022",
+  "start": 2013,
+  "body": "4-door hatchback with rear-hinged back doors",
+  "engine": "Electric motor; optional 0.65-liter 2-cylinder range extender",
+  "country": "Germany",
+  "quick": "BMW's first mass-production electric car, 2013–2022: a tall, narrow 4-seater with a carbon-fiber passenger cell, rear-hinged back doors and an optional scooter-engine range extender. BMW built about 250,000 in Leipzig.",
+  "articles": [
+   "natural-selection",
+   "three-cylinders-no-apologies",
+   "dying-star"
+  ],
+  "latest": "2026-09-28",
+  "ownDates": [],
+  "dates": [
+   "2026-09-28",
+   "2026-08-21",
+   "2026-08-18"
+  ],
+  "drive": "Rear-wheel drive",
+  "gearbox": "Single-speed",
+  "specsFor": "2019 i3s, 120 Ah battery, no range extender (US)",
+  "guide": null,
+  "shop": null,
+  "hp": 181,
+  "kg": 1376,
+  "kgNote": "Curb, BMW US spec",
+  "lbs": 3034,
+  "z60": {
+   "sec": 6.8,
+   "kind": "claimed",
+   "note": "BMW's claim"
+  },
+  "top": {
+   "mph": 99,
+   "kind": "claimed",
+   "note": "BMW's claim"
+  },
+  "mpg": {
+   "combined": 113,
+   "city": 124,
+   "hwy": 102,
+   "unit": "MPGe",
+   "kind": "epa",
+   "note": "EPA, 2019 i3s; 153-mile range"
+  },
+  "built": {
+   "count": 250000,
+   "approx": true,
+   "note": "All i3 versions, 2013–2022 (BMW)"
+  },
+  "alongside": [
+   {
+    "id": "bmw-i8",
+    "name": "BMW i8"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/bmw-i3.jpg?v=b93c5afb",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-ck-gmt400",
+  "name": "Chevrolet C/K (GMT400)",
+  "aka": [
+   "Chevrolet C1500",
+   "Chevrolet K1500",
+   "Chevrolet C/K 1500",
+   "Chevrolet 454 SS",
+   "GMT400",
+   "OBS Chevy"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Fort Wayne, Indiana; Pontiac and Flint, Michigan; Oshawa, Ontario; and others)",
+  "years": "1988–1998",
+  "start": 1988,
+  "body": "Regular, extended and crew cab pickups; chassis cab",
+  "engine": "4.3-liter V6 to 7.4-liter V8; 6.2- and 6.5-liter diesel V8",
+  "country": "United States",
+  "quick": "Chevrolet's full-size pickup for the 1988–1998 model years: a flush-glass truck with independent front suspension that replaced the square-body C/K and became the raw material for a generation of street trucks. Its wildest version was the 1990–1993 454 SS.",
+  "articles": [
+   "muscle-memory"
+  ],
+  "latest": "2026-10-05",
+  "ownDates": [],
+  "dates": [
+   "2026-10-05"
+  ],
+  "drive": "Rear-wheel drive (C) or 4-wheel drive (K)",
+  "gearbox": "4- or 5-speed manual; 3- or 4-speed automatic",
+  "specsFor": "1990 C1500 454 SS (regular cab, short bed)",
+  "guide": null,
+  "shop": null,
+  "hp": 230,
+  "kg": 2041,
+  "kgNote": "Curb, approx.",
+  "lbs": 4500,
+  "z60": {
+   "sec": 7.7,
+   "kind": "tested",
+   "note": "MotorWeek test"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 9,
+   "city": 9,
+   "hwy": 10,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 1990 C1500 7.4-liter, 3-speed automatic"
+  },
+  "built": {
+   "count": 16953,
+   "approx": false,
+   "note": "454 SS only, 1990–1993 (13,748 in 1990)"
+  },
+  "alongside": [
+   {
+    "id": "gmc-yukon-gmt400",
+    "name": "GMC Yukon (first generation)"
+   },
+   {
+    "id": null,
+    "name": "GMC Sierra (GMT400)"
+   },
+   {
+    "id": null,
+    "name": "Chevrolet Tahoe and Suburban"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet C/K (third generation)"
+  },
+  "next": {
+   "id": null,
+   "name": "Chevrolet Silverado (GMT800)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-ck-gmt400.jpg?v=64cb1708",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "volkswagen-jetta-mk1",
+  "name": "Volkswagen Jetta (Mk1)",
+  "aka": [
+   "Volkswagen Jetta A1",
+   "Volkswagen Jetta GLI",
+   "Volkswagen Atlantic"
+  ],
+  "make": "Volkswagen",
+  "maker": "Volkswagen (Wolfsburg, Germany)",
+  "years": "1979–1984",
+  "start": 1979,
+  "body": "2- and 4-door sedan",
+  "engine": "1.1- to 1.8-liter inline-4, gas or diesel",
+  "country": "Germany",
+  "quick": "The first Jetta, 1979–1984: a Golf with a trunk, built in Wolfsburg for buyers, Americans above all, who wanted a small car shaped like a grown-up sedan. It became the best-selling European car in the US, Canada and Mexico.",
+  "articles": [
+   "the-one-and-only"
+  ],
+  "latest": "2026-09-08",
+  "ownDates": [],
+  "dates": [
+   "2026-09-08"
+  ],
+  "drive": "Front-wheel drive",
+  "gearbox": "4- or 5-speed manual; 3-speed automatic",
+  "specsFor": "1980 Jetta 4-door, 1.6-liter (US)",
+  "guide": null,
+  "shop": null,
+  "hp": 76,
+  "kg": 862,
+  "kgNote": "About 1,900 lb curb, US car (Hagerty)",
+  "lbs": 1900,
+  "z60": {
+   "sec": 12.1,
+   "kind": "tested",
+   "note": "Road & Track test, 1980 sedan"
+  },
+  "top": null,
+  "mpg": null,
+  "built": {
+   "count": 700000,
+   "approx": true,
+   "note": "German production only"
+  },
+  "alongside": [
+   {
+    "id": "volkswagen-golf-gti-mk1",
+    "name": "Volkswagen Golf GTI (Mk1)"
+   },
+   {
+    "id": "vw-rabbit-pickup",
+    "name": "Volkswagen Rabbit Pickup"
+   }
+  ],
+  "prev": null,
+  "next": {
+   "id": null,
+   "name": "Volkswagen Jetta (Mk2)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/volkswagen-jetta-mk1.jpg?v=050cf617",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "volkswagen-type-2-t1",
+  "name": "Volkswagen Type 2 (T1)",
+  "aka": [
+   "Volkswagen Transporter (T1)",
+   "Volkswagen Bus",
+   "Volkswagen Microbus",
+   "Volkswagen Kombi",
+   "Volkswagen Samba",
+   "Bulli",
+   "Split-window bus"
+  ],
+  "make": "Volkswagen",
+  "maker": "Volkswagen (Wolfsburg; Hanover from 1956)",
+  "years": "1950–1967",
+  "start": 1950,
+  "body": "Panel van, Kombi, microbus and Deluxe (Samba) bus, single- and double-cab pickups",
+  "engine": "1.1- to 1.5-liter air-cooled flat-4",
+  "country": "Germany",
+  "quick": "Volkswagen's first van, built in Germany from 1950 to 1967: a Beetle-engined box with the driver over the front wheels and the engine at the back. The deluxe Samba, with up to 23 windows and a fabric sunroof, is now one of the most valuable Volkswagens of all.",
+  "articles": [
+   "best-vehicle-ever-designed",
+   "everything-is-two-cars"
+  ],
+  "latest": "2026-08-18",
+  "ownDates": [],
+  "dates": [
+   "2026-08-18",
+   "2026-05-27"
+  ],
+  "drive": "Rear-wheel drive, rear engine",
+  "gearbox": "4-speed manual",
+  "specsFor": "1961 US Deluxe Station Wagon (Samba), 1.2-liter, 40 hp",
+  "guide": null,
+  "shop": null,
+  "hp": 40,
+  "kg": 1043,
+  "kgNote": "DeLuxe Wagon (Conceptcarz)",
+  "lbs": 2300,
+  "z60": null,
+  "top": {
+   "mph": 59,
+   "kind": "tested",
+   "note": "Car Life test, 1961 Station Wagon"
+  },
+  "mpg": null,
+  "built": {
+   "count": 1800000,
+   "approx": true,
+   "note": "Through 1967, German production"
+  },
+  "alongside": [
+   {
+    "id": "volkswagen-beetle",
+    "name": "Volkswagen Beetle"
+   }
+  ],
+  "prev": null,
+  "next": {
+   "id": null,
+   "name": "Volkswagen Type 2 (T2)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/volkswagen-type-2-t1.jpg?v=3edd05d1",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "volkswagen-beetle",
+  "name": "Volkswagen Beetle",
+  "aka": [
+   "Volkswagen Type 1",
+   "Volkswagen Käfer",
+   "Volkswagen 1200",
+   "VW Bug",
+   "Volkswagen Fusca",
+   "Volkswagen Vocho"
+  ],
+  "make": "Volkswagen",
+  "maker": "Volkswagen (Wolfsburg and other plants; Puebla, Mexico, to 2003)",
+  "years": "1938–2003",
+  "start": 1938,
+  "body": "2-door sedan, sunroof sedan, convertible",
+  "engine": "1.0- to 1.6-liter air-cooled flat-4",
+  "country": "Germany",
+  "quick": "The Type 1 Volkswagen, 1938–2003: an air-cooled, rear-engined small car that put postwar Germany, then much of the world, on wheels. Volkswagen built 21,529,464, and in 1972 it passed the Ford Model T as the most-produced car of a single design.",
+  "articles": [
+   "it-died-so-you-could-live"
+  ],
+  "latest": "2026-09-01",
+  "ownDates": [],
+  "dates": [
+   "2026-09-01"
+  ],
+  "drive": "Rear-wheel drive, rear engine",
+  "gearbox": "4-speed manual; 3-speed semi-automatic optional from 1968",
+  "specsFor": "1963 US-market 1200 sedan, 40 hp",
+  "guide": null,
+  "shop": null,
+  "hp": 40,
+  "kg": 726,
+  "kgNote": "Sedan (Conceptcarz)",
+  "lbs": 1600,
+  "z60": {
+   "sec": 29.5,
+   "kind": "tested",
+   "note": "Motor Trend test, 1964 1200"
+  },
+  "top": {
+   "mph": 71,
+   "kind": "tested",
+   "note": "115 km/h, Automobil Revue 1961 test"
+  },
+  "mpg": null,
+  "built": {
+   "count": 21529464,
+   "approx": false,
+   "note": "All Type 1 Beetles, 1938–2003"
+  },
+  "alongside": [
+   {
+    "id": "volkswagen-type-2-t1",
+    "name": "Volkswagen Type 2 (T1)"
+   },
+   {
+    "id": "porsche-356",
+    "name": "Porsche 356"
+   },
+   {
+    "id": null,
+    "name": "Volkswagen Karmann Ghia"
+   }
+  ],
+  "prev": null,
+  "next": {
+   "id": null,
+   "name": "Volkswagen Golf"
+  },
+  "photo": {
+   "card": "/assets/images/cars/volkswagen-beetle.jpg?v=f8262b76",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "mini-cooper-s-r53",
+  "name": "MINI Cooper S (R53)",
+  "aka": [
+   "MINI Cooper S (first generation)",
+   "MINI Cooper S Hardtop",
+   "R53"
+  ],
+  "make": "MINI",
+  "maker": "BMW Group (Plant Oxford, England)",
+  "years": "2002–2006",
+  "start": 2002,
+  "body": "3-door hatchback",
+  "engine": "1.6-liter supercharged inline-4",
+  "country": "United Kingdom",
+  "quick": "The first BMW-era MINI Cooper S, built from 2002 to 2006 with a supercharged 1.6-liter 4-cylinder. It turned a retro shape into a quick, sharp-handling small car, and its supercharger whine is still the signature sound of the modern MINI.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "6-speed manual; 6-speed automatic",
+  "specsFor": "2002–2004 Cooper S hardtop (US), 6-speed manual, 163 hp",
+  "guide": null,
+  "shop": null,
+  "hp": 163,
+  "kg": 1215,
+  "kgNote": "UK-market figure",
+  "lbs": 2678,
+  "z60": {
+   "sec": 7.0,
+   "kind": "tested",
+   "note": "MotorWeek test, 2002"
+  },
+  "top": {
+   "mph": 135,
+   "kind": "claimed",
+   "note": "Maker's claim"
+  },
+  "mpg": {
+   "combined": 25,
+   "city": 22,
+   "hwy": 31,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 2003 Cooper S manual"
+  },
+  "built": {
+   "count": 800000,
+   "approx": true,
+   "note": "All first-gen MINIs (One, Cooper, Cooper S), 2001–2006"
+  },
+  "alongside": [
+   {
+    "id": null,
+    "name": "MINI Cooper (R50)"
+   },
+   {
+    "id": null,
+    "name": "MINI Convertible (R52)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Mini Cooper S (original)"
+  },
+  "next": {
+   "id": null,
+   "name": "MINI Cooper S (R56)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/mini-cooper-s-r53.jpg?v=a20fca29",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "mini-hardtop-f56",
+  "name": "MINI Hardtop (F56)",
+  "aka": [
+   "MINI Cooper Hardtop 2 Door",
+   "MINI Cooper S Hardtop",
+   "MINI 3-door Hatch",
+   "MINI Cooper (third generation)"
+  ],
+  "make": "MINI",
+  "maker": "BMW Group (Plant Oxford, England, and VDL Nedcar, Born, Netherlands)",
+  "years": "2014–2024",
+  "start": 2014,
+  "body": "3-door hatchback",
+  "engine": "1.5-liter turbo inline-3; 2.0-liter turbo inline-4; electric (Cooper SE)",
+  "country": "United Kingdom",
+  "quick": "The third-generation BMW MINI hatch, sold from 2014 to 2024 with 3- and 4-cylinder turbo engines and, later, an electric version. Bigger, quieter and better built than earlier MINIs, it traded some of their nervous energy for comfort.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "6-speed manual; 6-speed automatic, later 7-speed dual-clutch; 8-speed automatic (JCW)",
+  "specsFor": "2014 Cooper S Hardtop 2 Door (US), 6-speed automatic, 189 hp (not determined from the photo)",
+  "guide": null,
+  "shop": null,
+  "hp": 189,
+  "kg": 1268,
+  "kgNote": "Curb, Autoblog test car (automatic)",
+  "lbs": 2795,
+  "z60": {
+   "sec": 6.4,
+   "kind": "claimed",
+   "note": "Maker's claim, via Autoblog"
+  },
+  "top": {
+   "mph": 146,
+   "kind": "claimed",
+   "note": "Maker's claim (235 km/h)"
+  },
+  "mpg": {
+   "combined": 29,
+   "city": 26,
+   "hwy": 34,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 2014 Cooper S automatic"
+  },
+  "built": {
+   "count": 1000000,
+   "approx": true,
+   "note": "Millionth 3-door built April 2023; final total unpublished"
+  },
+  "alongside": [
+   {
+    "id": null,
+    "name": "MINI Hardtop 4 Door (F55)"
+   },
+   {
+    "id": null,
+    "name": "MINI Convertible (F57)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "MINI Hardtop (R56)"
+  },
+  "next": {
+   "id": null,
+   "name": "MINI Cooper (F66)"
+  },
+  "photo": {
+   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/74/2021_Mini_Hatch_(F56)_IMG_8429.jpg/960px-2021_Mini_Hatch_(F56)_IMG_8429.jpg",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "mini-cooper-f66",
+  "name": "MINI Cooper (F66)",
+  "aka": [
+   "MINI Cooper 2 Door",
+   "MINI Hardtop 2 Door",
+   "MINI Cooper C",
+   "MINI Cooper S",
+   "MINI John Cooper Works",
+   "MINI Cooper (fourth generation)"
+  ],
+  "make": "MINI",
+  "maker": "BMW Group (Plant Oxford, England)",
+  "years": "2024–present",
+  "start": 2024,
+  "body": "3-door hatchback",
+  "engine": "1.5-liter turbo inline-3; 2.0-liter turbo inline-4",
+  "country": "United Kingdom",
+  "quick": "The gas-powered MINI Cooper hatch launched in 2024, built in Oxford on a heavily reworked version of the F56 underneath. It shares its name and its new look with the electric J01 Cooper, and tops out with a 228-hp John Cooper Works.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "7-speed dual-clutch automatic",
+  "specsFor": "2025 John Cooper Works 2 Door (US), 7-speed dual-clutch automatic",
+  "guide": null,
+  "shop": null,
+  "hp": 228,
+  "kg": 1382,
+  "kgNote": "Curb, US-spec JCW",
+  "lbs": 3047,
+  "z60": {
+   "sec": 5.9,
+   "kind": "claimed",
+   "note": "Maker's claim"
+  },
+  "top": {
+   "mph": 155,
+   "kind": "claimed",
+   "note": "Maker's claim (250 km/h)"
+  },
+  "mpg": {
+   "combined": 30,
+   "city": 27,
+   "hwy": 37,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 2025 JCW Hardtop 2 Door"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "MINI Cooper E / SE (J01, electric)"
+   },
+   {
+    "id": null,
+    "name": "MINI Convertible (F67)"
+   },
+   {
+    "id": null,
+    "name": "MINI Cooper 4 Door (F65)"
+   }
+  ],
+  "prev": {
+   "id": "mini-hardtop-f56",
+   "name": "MINI Hardtop (F56)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/mini-cooper-f66.jpg?v=a4be4dc5",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "bmw-m3-e46",
+  "name": "BMW M3 (E46)",
+  "aka": [
+   "BMW M3 (third generation)",
+   "E46 M3"
+  ],
+  "make": "BMW",
+  "maker": "BMW M GmbH (Germany)",
+  "years": "2000–2006",
+  "start": 2000,
+  "body": "2-door coupe, 2-door convertible",
+  "engine": "3.2-liter inline-6",
+  "country": "Germany",
+  "quick": "The third-generation BMW M3, built from 2000 to 2006 around a 333-hp inline-6 that revved to 8,000 rpm. For many drivers it is the M3 that best balanced speed, feel and everyday usability.",
+  "articles": [
+   "homage-by-accident",
+   "seventy-dollars-apart",
+   "cheapest-car-in-the-fight",
+   "when-the-engineers-won",
+   "zenith-bmw-z4-35is"
+  ],
+  "latest": "2026-08-26",
+  "ownDates": [],
+  "dates": [
+   "2026-08-26",
+   "2026-08-25",
+   "2026-08-18",
+   "2026-08-14",
+   "2026-07-23"
+  ],
+  "drive": "Rear-wheel drive",
+  "gearbox": "6-speed manual; 6-speed SMG II automated manual",
+  "specsFor": "2001 M3 coupe (US), 6-speed manual, S54 engine",
+  "guide": null,
+  "shop": {
+   "list": "collector"
+  },
+  "hp": 333,
+  "kg": 1565,
+  "kgNote": "Coupe",
+  "lbs": 3450,
+  "z60": {
+   "sec": 5.0,
+   "kind": "tested",
+   "note": "MotorWeek test, 2001, no rollout"
+  },
+  "top": {
+   "mph": 155,
+   "kind": "claimed",
+   "note": "Electronically limited"
+  },
+  "mpg": {
+   "combined": 17,
+   "city": 15,
+   "hwy": 22,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 2001 M3 manual"
+  },
+  "built": {
+   "count": 85766,
+   "approx": false,
+   "note": "56,133 coupes and 29,633 convertibles"
+  },
+  "alongside": [
+   {
+    "id": "bmw-z3-m-coupe",
+    "name": "BMW Z3 M Coupe"
+   },
+   {
+    "id": "bmw-z4-m-coupe",
+    "name": "BMW Z4 M Coupe"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "BMW M3 (E36)"
+  },
+  "next": {
+   "id": null,
+   "name": "BMW M3 (E90/E92/E93)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/bmw-m3-e46.jpg?v=b53f80dd",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "bmw-3-series-e30",
+  "name": "BMW 3 Series (E30)",
+  "aka": [
+   "BMW 325i",
+   "BMW 325is",
+   "BMW 318i",
+   "BMW 325e",
+   "BMW 325iX"
+  ],
+  "make": "BMW",
+  "maker": "BMW (Munich and Regensburg, Germany; Rosslyn, South Africa)",
+  "years": "1982–1994",
+  "start": 1982,
+  "body": "2- and 4-door sedan, 2-door convertible, 5-door wagon (Touring)",
+  "engine": "1.6- to 2.7-liter inline-4 and inline-6, gas and diesel; 2.3-liter inline-4 (M3)",
+  "country": "Germany",
+  "quick": "BMW's second 3 Series, sold from 1982 to 1994 as a sedan, convertible and wagon. Small, light and balanced, it set the template for the compact sports sedan and spawned the first M3.",
+  "articles": [
+   "homage-by-accident"
+  ],
+  "latest": "2026-08-25",
+  "ownDates": [],
+  "dates": [
+   "2026-08-25"
+  ],
+  "drive": "Rear-wheel drive; all-wheel drive (325iX)",
+  "gearbox": "5-speed manual; automatic",
+  "specsFor": "1987 325is 2-door (US), 5-speed manual, 2.5-liter inline-6",
+  "guide": null,
+  "shop": null,
+  "hp": 168,
+  "kg": 1276,
+  "kgNote": "1987 325is",
+  "lbs": 2813,
+  "z60": {
+   "sec": 7.4,
+   "kind": "tested",
+   "note": "Car and Driver test (via e30info)"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 18,
+   "city": 16,
+   "hwy": 22,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 1987 3 Series 2.5 manual"
+  },
+  "built": {
+   "count": 2300000,
+   "approx": true,
+   "note": "BMW: “more than 2.3 million”"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "BMW 3 Series (E21)"
+  },
+  "next": {
+   "id": null,
+   "name": "BMW 3 Series (E36)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/bmw-3-series-e30.jpg?v=f3aa486f",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "datsun-520-pickup",
+  "name": "Datsun 521 pickup",
+  "aka": [
+   "Datsun 520 pickup",
+   "Datsun 1600 pickup",
+   "Datsun 1500 pickup",
+   "Datsun 1300 truck",
+   "Nissan Datsun Truck (520/521)"
+  ],
+  "make": "Datsun",
+  "maker": "Nissan Motor Co. (Japan)",
+  "years": "1965–1972",
+  "start": 1965,
+  "body": "2-door pickup (also double cab and van)",
+  "engine": "1.3- to 1.6-liter inline-4",
+  "country": "Japan",
+  "quick": "Nissan's compact pickup of 1965 to 1972, sold as the 520 and, after a 1968 facelift, as the 521. A simple, light working truck whose survivors are now favorites of the custom mini-truck scene.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "4-speed manual (column or floor shift)",
+  "specsFor": "521 with the L16 1.6-liter engine (US), 4-speed manual",
+  "guide": null,
+  "shop": null,
+  "hp": 94,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Datsun 320 truck"
+  },
+  "next": {
+   "id": null,
+   "name": "Datsun 620"
+  },
+  "photo": {
+   "card": "/assets/images/cars/datsun-520-pickup.jpg?v=8fa581cc",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "bmw-5-series-e34",
+  "name": "BMW 5 Series (E34)",
+  "aka": [
+   "BMW 525i",
+   "BMW 535i",
+   "BMW 530i",
+   "BMW 540i"
+  ],
+  "make": "BMW",
+  "maker": "BMW (Dingolfing, Germany; Rosslyn, South Africa)",
+  "years": "1988–1996",
+  "start": 1988,
+  "body": "4-door sedan, 5-door wagon (Touring)",
+  "engine": "1.8- to 3.8-liter inline-4 and inline-6, 3.0- and 4.0-liter V8, diesels",
+  "country": "Germany",
+  "quick": "The third-generation BMW 5 Series, built from 1988 to 1996 as a sedan and a Touring wagon. With inline-6 and V8 engines and a calm, modern shape, it became the benchmark midsize sport sedan of its era.",
+  "articles": [
+   "the-fastest-argument-in-the-room"
+  ],
+  "latest": "2026-09-01",
+  "ownDates": [],
+  "dates": [
+   "2026-09-01"
+  ],
+  "drive": "Rear-wheel drive; all-wheel drive (525iX)",
+  "gearbox": "5- and 6-speed manual; 4- and 5-speed automatic",
+  "specsFor": "535i sedan, 5-speed manual, 3.4-liter M30 inline-6 (208 hp / 211 PS)",
+  "guide": null,
+  "shop": null,
+  "hp": 208,
+  "kg": 1601,
+  "kgNote": "Curb",
+  "lbs": 3530,
+  "z60": {
+   "sec": 7.4,
+   "kind": "tested",
+   "note": "Autocar test, 1988 UK car"
+  },
+  "top": {
+   "mph": 141,
+   "kind": "tested",
+   "note": "Autocar mean maximum, 1988"
+  },
+  "mpg": {
+   "combined": 16,
+   "city": 14,
+   "hwy": 21,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 1989 535i manual"
+  },
+  "built": {
+   "count": 1333412,
+   "approx": false,
+   "note": "All E34 sedans and Tourings"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "BMW 5 Series (E28)"
+  },
+  "next": {
+   "id": null,
+   "name": "BMW 5 Series (E39)"
+  },
+  "photo": {
+   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/BMW_535i_E34_(7200160506).jpg/960px-BMW_535i_E34_(7200160506).jpg",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "bentley-turbo-r",
+  "name": "Bentley Turbo R",
+  "aka": [
+   "Bentley Turbo R LWB",
+   "Bentley New Turbo R"
+  ],
+  "make": "Bentley",
+  "maker": "Rolls-Royce Motors (Crewe, England)",
+  "years": "1985–1997",
+  "start": 1985,
+  "body": "4-door sedan (standard and long wheelbase)",
+  "engine": "6.75-liter turbocharged V8",
+  "country": "United Kingdom",
+  "quick": "Bentley's turbocharged flagship sedan from 1985 to 1997, a stiffened Mulsanne Turbo with a 6.75-liter V8. It gave Bentley a sporting identity separate from Rolls-Royce and pointed the brand toward the performance cars it builds today.",
+  "articles": [
+   "grey-poupon"
+  ],
+  "latest": "2026-06-03",
+  "ownDates": [],
+  "dates": [
+   "2026-06-03"
+  ],
+  "drive": "Rear-wheel drive",
+  "gearbox": "3-speed automatic; 4-speed automatic from about 1992",
+  "specsFor": "Fuel-injected Turbo R, 1987–1991, 3-speed automatic",
+  "guide": null,
+  "shop": null,
+  "hp": 296,
+  "kg": 2450,
+  "kgNote": "Approximate",
+  "lbs": 5400,
+  "z60": {
+   "sec": 6.6,
+   "kind": "tested",
+   "note": "CAR test, long-wheelbase car (via Retro Motor)"
+  },
+  "top": {
+   "mph": 135,
+   "kind": "claimed",
+   "note": "Governed, per Retro Motor"
+  },
+  "mpg": {
+   "combined": 10,
+   "city": 9,
+   "hwy": 12,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 1989 Turbo R"
+  },
+  "built": {
+   "count": 7230,
+   "approx": false,
+   "note": "Turbo R and New Turbo R, both wheelbases"
+  },
+  "alongside": [
+   {
+    "id": null,
+    "name": "Rolls-Royce Silver Spirit"
+   },
+   {
+    "id": null,
+    "name": "Bentley Continental R"
+   },
+   {
+    "id": "rolls-royce-corniche",
+    "name": "Rolls-Royce Corniche"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Bentley Mulsanne Turbo"
+  },
+  "next": {
+   "id": null,
+   "name": "Bentley Arnage"
+  },
+  "photo": {
+   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/1993_Bentley_Turbo_R.jpg/960px-1993_Bentley_Turbo_R.jpg",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "daimler-double-six",
+  "name": "Daimler Double-Six",
+  "aka": [
+   "Double-Six 50",
+   "Double-Six 30",
+   "Double-Six 30/40",
+   "Double-Six 40/50",
+   "Daimler V12"
+  ],
+  "make": "Daimler",
+  "maker": "The Daimler Company (Coventry); bodies by Daimler, Hooper, Corsica and others",
+  "years": "1926–1938",
+  "start": 1926,
+  "body": "Chassis for custom bodies: limousines, landaulets, sedans and convertible coupes",
+  "engine": "3.7- to 7.1-liter sleeve-valve V12 (poppet valves on the last few)",
+  "country": "United Kingdom",
+  "quick": "Daimler's answer to the question of how smooth a car could be: 2 of its quiet sleeve-valve sixes joined on a single crankcase to make a V12 that pulled from 2 mph to 82 mph in top gear. It carried King George V, and Double-Sixes have twice been named Best of Show at Pebble Beach.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "4-speed manual; fluid flywheel and Wilson preselector from 1930",
+  "specsFor": "1926–1930 Double-Six 50, 7,136 cc",
+  "guide": null,
+  "shop": null,
+  "hp": 150,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": {
+   "count": 500,
+   "approx": true,
+   "note": "All Double-Six sizes; an estimate"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Daimler 57 hp six"
+  },
+  "next": {
+   "id": null,
+   "name": "Daimler Straight-Eight"
+  },
+  "photo": {
+   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/2d/1935_Daimler_Double-Six.jpg/960px-1935_Daimler_Double-Six.jpg",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "talbot-lago-t26-grand-sport",
+  "name": "Talbot-Lago T26 Grand Sport",
+  "aka": [
+   "T26 GS",
+   "Talbot-Lago Grand Sport",
+   "Talbot Grand Sport 26CV",
+   "Lago Grand Sport"
+  ],
+  "make": "Talbot-Lago",
+  "maker": "Automobiles Talbot (Suresnes, Paris); bodies by Saoutchik, Chapron, Pennock and others",
+  "years": "1947–1953",
+  "start": 1947,
+  "body": "Chassis for custom bodies: coupes and convertibles",
+  "engine": "4.5-liter inline-6",
+  "country": "France",
+  "quick": "Anthony Lago's postwar grand tourer: a chassis shortened from his Grand Prix car, a 190-hp 4.5-liter six and a preselector gearbox, sold bare to the best coachbuilders in Europe. About 30 were made, and a competition version won Le Mans in 1950.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "4-speed Wilson preselector",
+  "specsFor": "T26 Grand Sport, 4,482 cc, 3 carburetors",
+  "guide": null,
+  "shop": null,
+  "hp": 190,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": {
+   "mph": 124,
+   "kind": "claimed",
+   "note": "About 200 km/h, depending on the body"
+  },
+  "mpg": null,
+  "built": {
+   "count": 32,
+   "approx": true,
+   "note": "Grand Sport chassis; counts run from 29 to 36"
+  },
+  "alongside": [
+   {
+    "id": null,
+    "name": "Talbot-Lago T26 Record"
+   },
+   {
+    "id": null,
+    "name": "Talbot-Lago T26C"
+   }
+  ],
+  "prev": {
+   "id": "talbot-lago-t150c",
+   "name": "Talbot-Lago T150-C SS"
+  },
+  "next": {
+   "id": null,
+   "name": "Talbot-Lago T14 LS"
+  },
+  "photo": {
+   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/1950_Talbot_Lago_T26_GS_Pennock_Coupe_(42937320120).jpg/960px-1950_Talbot_Lago_T26_GS_Pennock_Coupe_(42937320120).jpg",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "alfa-romeo-6c-1750",
+  "name": "Alfa Romeo 6C 1750",
+  "aka": [
+   "6C 1750 Gran Sport",
+   "6C 1750 Super Sport",
+   "6C 1750 Gran Turismo",
+   "Alfa Romeo Flying Star"
+  ],
+  "make": "Alfa Romeo",
+  "maker": "Alfa Romeo (Portello, Milan); bodies by Zagato, Touring, Castagna and others",
+  "years": "1929–1933",
+  "start": 1929,
+  "body": "Chassis for custom bodies: spiders, convertibles, coupes and sedans",
+  "engine": "1.75-liter inline-6, twin-cam and supercharged in sporting versions",
+  "country": "Italy",
+  "quick": "Vittorio Jano's small twin-cam six, supercharged in its Gran Sport form, won the Mille Miglia in 1929 and 1930 and most of what else it entered. Sold as a bare chassis, it also wore some of the loveliest bodies of its time, including Touring's white 1931 Flying Star.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "4-speed manual",
+  "specsFor": "6C 1750 Gran Sport, Zagato spider, as Museo Alfa Romeo lists it",
+  "guide": null,
+  "shop": null,
+  "hp": 85,
+  "kg": 920,
+  "kgNote": "Zagato Gran Sport spider",
+  "lbs": 2028,
+  "z60": null,
+  "top": {
+   "mph": 90,
+   "kind": "claimed",
+   "note": "145 km/h, Museo Alfa Romeo's figure"
+  },
+  "mpg": null,
+  "built": {
+   "count": 2579,
+   "approx": true,
+   "note": "All 6 series, 1929–1933"
+  },
+  "alongside": [
+   {
+    "id": "alfa-romeo-8c-2300",
+    "name": "Alfa Romeo 8C 2300"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Alfa Romeo 6C 1500"
+  },
+  "next": {
+   "id": null,
+   "name": "Alfa Romeo 6C 1900"
+  },
+  "photo": {
+   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Alfa_Romeo_6C_1750_Testa_Fissa_(1929)_Classic-Gala_2022_1X7A0113.jpg/960px-Alfa_Romeo_6C_1750_Testa_Fissa_(1929)_Classic-Gala_2022_1X7A0113.jpg",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "auto-union-type-c",
+  "name": "Auto Union Type C",
+  "aka": [
+   "Auto Union Typ C",
+   "Auto Union V16",
+   "Silver Arrow"
+  ],
+  "make": "Auto Union",
+  "maker": "Auto Union racing department (Zwickau); designed by Ferdinand Porsche's office",
+  "years": "1936–1937",
+  "start": 1936,
+  "body": "Single-seat Grand Prix car; streamlined versions for fast circuits and records",
+  "engine": "6.0-liter supercharged V16",
+  "country": "Germany",
+  "quick": "Ferdinand Porsche's mid-engined, supercharged V16 Grand Prix car: 520 hp in a car built to a 750-kg limit. Bernd Rosemeyer drove it to the 1936 European Championship and, in streamlined form, became the first driver to pass 400 km/h on an ordinary road.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive (mid-engine)",
+  "gearbox": "Manual",
+  "specsFor": "1936 Type C Grand Prix car, 6.0-liter V16",
+  "guide": null,
+  "shop": null,
+  "hp": 520,
+  "kg": 734,
+  "kgNote": "Built to the 750-kg formula (no fuel, oil, water, tires)",
+  "lbs": 1618,
+  "z60": null,
+  "top": {
+   "mph": 211,
+   "kind": "claimed",
+   "note": "340 km/h, Audi Tradition's figure"
+  },
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Auto Union Type B"
+  },
+  "next": {
+   "id": null,
+   "name": "Auto Union Type D"
+  },
+  "photo": {
+   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Auto-Union_Typ_C_IAA_2025_DSC_2008.jpg/960px-Auto-Union_Typ_C_IAA_2025_DSC_2008.jpg",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "ford-model-40",
+  "name": "Ford Model 40 (1933–1934 V8)",
+  "aka": [
+   "1933 Ford",
+   "1934 Ford",
+   "Ford V8",
+   "Ford V8-40",
+   "Model 40A",
+   "'33 Ford coupe",
+   "'34 Ford coupe"
+  ],
+  "make": "Ford",
+  "maker": "Ford Motor Company (Dearborn, Michigan, and plants worldwide)",
+  "years": "1933–1934",
+  "start": 1933,
+  "body": "Coupes (3- and 5-window), roadster, cabriolet, Victoria, Tudor and Fordor sedans, phaeton, wagon",
+  "engine": "3.6-liter (221-cu-in) flathead V8; 3.3-liter inline-4 also offered",
+  "country": "United States",
+  "quick": "The 1933–1934 Ford V8: longer, lower and far better looking than the 1932 car, with a 75- to 85-hp flathead V8 at prices from $475, about $12,300 in 2026 dollars. Clyde Barrow liked it for getaways, and its 3-window coupe became one of the defining shapes of the American hot rod.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "3-speed manual",
+  "specsFor": "1933 Model 40 V8 Deluxe 3-window coupe",
+  "guide": null,
+  "shop": null,
+  "hp": 75,
+  "kg": 1152,
+  "kgNote": "1933 3-window coupe",
+  "lbs": 2540,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": {
+   "count": 895257,
+   "approx": true,
+   "note": "All Model 40s, 1933–1934; totals vary by source"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Ford Model 18 and Model B (1932)"
+  },
+  "next": {
+   "id": null,
+   "name": "Ford Model 48 (1935)"
+  },
+  "photo": {
+   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/a1/1934_Ford_V8_Coupe_(9504485253).jpg/960px-1934_Ford_V8_Coupe_(9504485253).jpg",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "porsche-550-spyder",
+  "name": "Porsche 550 Spyder",
+  "aka": [
+   "Porsche 550",
+   "550 RS Spyder",
+   "550A",
+   "Type 550"
+  ],
+  "make": "Porsche",
+  "maker": "Porsche (Zuffenhausen, Stuttgart)",
+  "years": "1953–1956",
+  "start": 1953,
+  "body": "2-seat open race car; the first prototypes were coupes",
+  "engine": "1.5-liter air-cooled flat-4, 4 overhead camshafts",
+  "country": "Germany",
+  "quick": "The first Porsche designed from the start as a race car: a tiny aluminum spyder with a 4-cam flat-4 behind the driver, which won its class at Le Mans in its first year and gave Porsche its first major overall win at the 1956 Targa Florio. It is also the car in which James Dean died.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive (mid-engine)",
+  "gearbox": "4-speed manual; 5-speed from 1956",
+  "specsFor": "550 Spyder, Type 547 engine, first version",
+  "guide": null,
+  "shop": null,
+  "hp": 108,
+  "kg": 550,
+  "kgNote": "Approximate curb weight",
+  "lbs": 1213,
+  "z60": null,
+  "top": {
+   "mph": 137,
+   "kind": "claimed",
+   "note": "220 km/h, Porsche Museum figure"
+  },
+  "mpg": null,
+  "built": {
+   "count": 90,
+   "approx": false,
+   "note": "550s, prototypes included; about 40 550As followed"
+  },
+  "alongside": [
+   {
+    "id": "porsche-356",
+    "name": "Porsche 356"
+   }
+  ],
+  "prev": {
+   "id": "porsche-356-sl",
+   "name": "Porsche 356 SL"
+  },
+  "next": {
+   "id": "porsche-718-rs",
+   "name": "Porsche 718 (RSK, RS 60 and RS 61)"
+  },
+  "photo": {
+   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Porsche_550_Spyder_from_1957_in_the_Porsche-Museum_(2009)_1X7A0325.jpg/960px-Porsche_550_Spyder_from_1957_in_the_Porsche-Museum_(2009)_1X7A0325.jpg",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "ford-gt40",
+  "name": "Ford GT40",
+  "aka": [
+   "GT40 Mk I",
+   "GT40 Mk II",
+   "GT40 Mk III",
+   "Ford Mk IV",
+   "Ford J-car"
+  ],
+  "make": "Ford",
+  "maker": "Ford Advanced Vehicles (Slough, England), Shelby American (Los Angeles) and J.W. Automotive",
+  "years": "1964–1969",
+  "start": 1964,
+  "body": "2-door mid-engine coupe, in race and road versions",
+  "engine": "4.2- to 7.0-liter V8 (4.7-liter 289 in most)",
+  "country": "United States and United Kingdom",
+  "quick": "The car Ford built after Enzo Ferrari backed out of selling his company: a 40-inch-tall mid-engine coupe developed in England and America that won Le Mans 4 years running, 1966 through 1969. About 105 were made, including a handful of road cars that were barely civilized.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive (mid-engine)",
+  "gearbox": "5-speed ZF manual in the 4.7-liter cars; 4-speed in the 7.0-liter cars",
+  "specsFor": "1967 GT40 Mk III road car, 289 V8",
+  "guide": null,
+  "shop": null,
+  "hp": 306,
+  "kg": 1225,
+  "kgNote": "Mk III road car",
+  "lbs": 2700,
+  "z60": {
+   "sec": 5.1,
+   "kind": "tested",
+   "note": "Car and Driver test, 1967, as Jalopnik reports it"
+  },
+  "top": {
+   "mph": 164,
+   "kind": "claimed",
+   "note": "Published figure for the Mk III"
+  },
+  "mpg": null,
+  "built": {
+   "count": 105,
+   "approx": true,
+   "note": "All versions; Wikipedia's text also says around 100"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Lola Mk6 GT"
+  },
+  "next": {
+   "id": "ford-gt-2005",
+   "name": "Ford GT (2005–2006)"
+  },
+  "photo": {
+   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8d/Ford_GT40_Mk_I_(16320237582).jpg/960px-Ford_GT40_Mk_I_(16320237582).jpg",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "ferrari-512-tr",
+  "name": "Ferrari 512 TR",
+  "aka": [
+   "Ferrari 512TR"
+  ],
+  "make": "Ferrari",
+  "maker": "Ferrari (Maranello)",
+  "years": "1991–1994",
+  "start": 1991,
+  "body": "2-door coupe",
+  "engine": "4.9-liter flat-12",
+  "country": "Italy",
+  "quick": "Ferrari's thorough rework of the Testarossa: more power from the 4.9-liter flat-12, an engine and gearbox mounted 30 mm lower, and a nose that matched the new 348. It kept the side strakes and the pop-up lights, and it was the last Ferrari to wear both.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "5-speed manual",
+  "specsFor": "1993 512 TR, US market (weight is the maker's figure)",
+  "guide": null,
+  "shop": null,
+  "hp": 421,
+  "kg": 1473,
+  "kgNote": "Maker's figure, 33 kg under the Testarossa",
+  "lbs": null,
+  "z60": {
+   "sec": 4.7,
+   "kind": "tested",
+   "note": "Motor Trend test, 1993 car"
+  },
+  "top": {
+   "mph": 195,
+   "kind": "claimed",
+   "note": "Maker's claim"
+  },
+  "mpg": {
+   "combined": 11,
+   "city": 10,
+   "hwy": 15,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 1993 512 TR"
+  },
+  "built": {
+   "count": 2261,
+   "approx": false,
+   "note": "Chassis 89100 to 99743; 408 went to North America"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Ferrari Testarossa"
+  },
+  "next": {
+   "id": null,
+   "name": "Ferrari F512 M"
+  },
+  "photo": {
+   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Ferrari_512_TR_Monaco_1.jpg/960px-Ferrari_512_TR_Monaco_1.jpg",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "ferrari-mondial-t",
+  "name": "Ferrari Mondial t",
+  "aka": [
+   "Ferrari Mondial T",
+   "Ferrari Mondial t Cabriolet"
+  ],
+  "make": "Ferrari",
+  "maker": "Ferrari (Maranello)",
+  "years": "1989–1993",
+  "start": 1989,
+  "body": "2-door 2+2 coupe and cabriolet",
+  "engine": "3.4-liter V8",
+  "country": "Italy",
+  "quick": "The last and most thoroughly reworked version of Ferrari's mid-engined 4-seater, sold as a coupe and a cabriolet. Its 3.4-liter V8 was turned lengthwise ahead of a crosswise gearbox, the layout it shared with the 348, and it was the first Ferrari with power steering.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "5-speed manual; Valeo clutchless manual optional on late cars",
+  "specsFor": "Mondial t coupe, UK market (Motor Sport road test, February 1992)",
+  "guide": null,
+  "shop": null,
+  "hp": 300,
+  "kg": 1500,
+  "kgNote": "Curb, Motor Sport (\"over 3,300 lb\")",
+  "lbs": 3300,
+  "z60": {
+   "sec": 6.5,
+   "kind": "tested",
+   "note": "Motor Sport test"
+  },
+  "top": {
+   "mph": 153,
+   "kind": "tested",
+   "note": "Motor Sport, best flying quarter-mile"
+  },
+  "mpg": {
+   "combined": 13,
+   "city": 11,
+   "hwy": 16,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 1991 coupe/cabriolet, manual"
+  },
+  "built": {
+   "count": 1875,
+   "approx": false,
+   "note": "858 coupes and 1,017 cabriolets"
+  },
+  "alongside": [
+   {
+    "id": null,
+    "name": "Ferrari 348"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Ferrari Mondial 3.2"
+  },
+  "next": null,
+  "photo": {
+   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3b/1990_Ferrari_Mondial_Cabriolet_t,_front_left,_10-01-2023.jpg/960px-1990_Ferrari_Mondial_Cabriolet_t,_front_left,_10-01-2023.jpg",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "cizeta-v16t",
+  "name": "Cizeta-Moroder V16T",
+  "aka": [
+   "Cizeta V16T",
+   "Cizeta Fenice TTJ Spyder"
+  ],
+  "make": "Cizeta",
+  "maker": "Cizeta Automobili (Modena, Italy; later Fountain Valley, California)",
+  "years": "1991–2003",
+  "start": 1991,
+  "body": "2-door coupe; 1 Spyder",
+  "engine": "6.0-liter V16, mounted crosswise",
+  "country": "Italy",
+  "quick": "A hand-built supercar with a crosswise 6.0-liter V16 and a body Marcello Gandini drew from his original Lamborghini Diablo proposal. Claudio Zampolli built about 8 in Modena in the early 1990s and a few more in California later.",
+  "articles": [
+   "it-was-always-trying-to-kill-you"
+  ],
+  "latest": "2026-09-14",
+  "ownDates": [],
+  "dates": [
+   "2026-09-14"
+  ],
+  "drive": "Rear-wheel drive",
+  "gearbox": "5-speed ZF manual",
+  "specsFor": "V16T coupe, maker's figures (weight is the 1988 prototype's)",
+  "guide": null,
+  "shop": null,
+  "hp": 540,
+  "kg": 1701,
+  "kgNote": "1988 prototype, per CAR; target was 3,100 lb",
+  "lbs": 3750,
+  "z60": {
+   "sec": 4.5,
+   "kind": "claimed",
+   "note": "Maker's claim; never independently measured"
+  },
+  "top": {
+   "mph": 204,
+   "kind": "claimed",
+   "note": "Projected from gearing, per CAR (1989)"
+  },
+  "mpg": null,
+  "built": {
+   "count": 11,
+   "approx": true,
+   "note": "About 8 in Modena (incl. prototype), 3 in California"
+  },
+  "alongside": [
+   {
+    "id": "lamborghini-diablo-sv",
+    "name": "Lamborghini Diablo SV"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/e9/Cizeta-Moroder_V16T_-_Concorso_Italiano_2003_-_fvr.jpg/960px-Cizeta-Moroder_V16T_-_Concorso_Italiano_2003_-_fvr.jpg",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "lotus-esprit-turbo-se",
+  "name": "Lotus Esprit Turbo SE",
+  "aka": [
+   "Lotus Esprit SE"
+  ],
+  "make": "Lotus",
+  "maker": "Lotus (Hethel, Norfolk)",
+  "years": "1989–1993",
+  "start": 1989,
+  "body": "2-door coupe",
+  "engine": "2.2-liter turbocharged inline-4",
+  "country": "United Kingdom",
+  "quick": "The 1989 top of the Peter Stevens-styled Esprit range: a chargecooled 2.2-liter turbo 4 with 264 hp, or 280 on overboost, plus skirts and a rear spoiler. It was the most powerful and most expensive Esprit Lotus had built to that point.",
+  "articles": [
+   "won-on-paper",
+   "bright-idea",
+   "the-shape-children-draw"
+  ],
+  "latest": "2026-11-16",
+  "ownDates": [],
+  "dates": [
+   "2026-11-16",
+   "2026-10-26",
+   "2026-09-02"
+  ],
+  "drive": "Rear-wheel drive",
+  "gearbox": "5-speed manual",
+  "specsFor": "1989–1991 Turbo SE (power and weight: Lotus UK figures; 0-60: Car and Driver test of a 1990 US car)",
+  "guide": null,
+  "shop": null,
+  "hp": 264,
+  "kg": 1305,
+  "kgNote": "Curb",
+  "lbs": null,
+  "z60": {
+   "sec": 4.8,
+   "kind": "tested",
+   "note": "Car and Driver test, 1990 US car"
+  },
+  "top": {
+   "mph": 159,
+   "kind": "claimed",
+   "note": "Lotus's launch claim (later 165 mph)"
+  },
+  "mpg": {
+   "combined": 19,
+   "city": 15,
+   "hwy": 25,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 1990 US Esprit Turbo, chargecooled"
+  },
+  "built": {
+   "count": 1608,
+   "approx": true,
+   "note": "Per Esprit model histories; not fully confirmed"
+  },
+  "alongside": [
+   {
+    "id": null,
+    "name": "Lotus Esprit X180R"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Lotus Esprit Turbo (1987, Stevens restyle)"
+  },
+  "next": {
+   "id": null,
+   "name": "Lotus Esprit S4"
+  },
+  "photo": {
+   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/1989_Lotus_Esprit_Turbo_SE_1.jpg/960px-1989_Lotus_Esprit_Turbo_SE_1.jpg",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "panther-kallista",
+  "name": "Panther Kallista",
+  "aka": [
+   "SsangYong Kallista"
+  ],
+  "make": "Panther",
+  "maker": "Panther Westwinds (Byfleet, Brooklands and Harlow, England); SsangYong (Korea) from 1991",
+  "years": "1982–1993",
+  "start": 1982,
+  "body": "2-door roadster",
+  "engine": "1.6-liter inline-4 to 2.9-liter V6 (Ford)",
+  "country": "United Kingdom",
+  "quick": "A 1930s-style roadster with an aluminum body, a steel chassis and Ford running gear, assembled in England from bodies and frames made in Korea. It kept Panther in business through the 1980s and finished its life being built in Korea by SsangYong.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "4- and 5-speed manual; 3-speed automatic",
+  "specsFor": "1984 Kallista 2.8 (carbureted V6, 5-speed), UK market, Motor Sport",
+  "guide": null,
+  "shop": null,
+  "hp": 135,
+  "kg": 995,
+  "kgNote": "As quoted by Motor Sport",
+  "lbs": null,
+  "z60": {
+   "sec": 7.8,
+   "kind": "claimed",
+   "note": "Quoted by Motor Sport, 1984 and 1988"
+  },
+  "top": {
+   "mph": 110,
+   "kind": "claimed",
+   "note": "2.8 V6, quoted by Motor Sport, 1988"
+  },
+  "mpg": {
+   "combined": 21,
+   "city": 19,
+   "hwy": 24,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 1986 US Kallista 2.3, 4-speed manual"
+  },
+  "built": {
+   "count": 1437,
+   "approx": true,
+   "note": "Built in England 1982–1990; plus about 75 in Korea"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Panther Lima"
+  },
+  "next": null,
+  "photo": {
+   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/bc/Panther_Kallista_2,8_L_(2015-09-12_3660_b).JPG/960px-Panther_Kallista_2,8_L_(2015-09-12_3660_b).JPG",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "callaway-c8",
+  "name": "Callaway C8",
+  "aka": [
+   "Callaway Camaro C8",
+   "Callaway C8 SuperNatural Camaro"
+  ],
+  "make": "Callaway",
+  "maker": "Callaway Cars (Old Lyme, Connecticut), from Chevrolet Camaro Z28s",
+  "years": "1994–1997",
+  "start": 1994,
+  "body": "2-door coupe and convertible",
+  "engine": "6.3-liter (383 cu in) V8",
+  "country": "United States",
+  "quick": "Callaway Cars' reworked fourth-generation Camaro Z28, with Paul Deutschman's longer, lower CamAerobody and a 404-hp, 6.3-liter SuperNatural V8. Only 18 were built between 1994 and 1997, ordered through a Connecticut Chevrolet dealer or converted from owners' own cars.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "6-speed manual",
+  "specsFor": "1994–1995 Callaway C8, SuperNatural 383 in its 404-hp tune",
+  "guide": null,
+  "shop": null,
+  "hp": 404,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": {
+   "sec": 4.7,
+   "kind": "estimated",
+   "note": "Spec-sheet figure, source not stated"
+  },
+  "top": {
+   "mph": 170,
+   "kind": "claimed",
+   "note": "Callaway's claim"
+  },
+  "mpg": null,
+  "built": {
+   "count": 18,
+   "approx": false,
+   "note": "13 coupes and 5 convertibles"
+  },
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": null
+ },
+ {
+  "id": "mercedes-benz-s-class-coupe-c140",
+  "name": "Mercedes-Benz S-Class Coupe (C140)",
+  "aka": [
+   "Mercedes-Benz 500 SEC",
+   "Mercedes-Benz 600 SEC",
+   "Mercedes-Benz S 500 Coupe",
+   "Mercedes-Benz S 600 Coupe",
+   "Mercedes-Benz S 420 Coupe",
+   "Mercedes-Benz CL 500",
+   "Mercedes-Benz CL 600",
+   "Mercedes-Benz CL 420"
+  ],
+  "make": "Mercedes-Benz",
+  "maker": "Mercedes-Benz (Sindelfingen)",
+  "years": "1992–1998",
+  "start": 1992,
+  "body": "2-door coupe, no B-pillar",
+  "engine": "4.2- and 5.0-liter V8; 6.0-liter V12",
+  "country": "Germany",
+  "quick": "The big S-Class coupe of the 1990s, sold as the 500 SEC and 600 SEC, then the S-Class Coupe and finally the first CL. It rode on a shortened W140 platform with no B-pillar and a V8 or V12, and the 600 SEC was the most expensive series-production car built in Germany when it arrived.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "4-speed automatic; 5-speed automatic from 1995–1996",
+  "specsFor": "1993 600 SEC, German market (ADAC catalog data)",
+  "guide": null,
+  "shop": null,
+  "hp": 389,
+  "kg": 2240,
+  "kgNote": "EU curb",
+  "lbs": null,
+  "z60": {
+   "sec": 6.6,
+   "kind": "claimed",
+   "note": "0-62 mph, maker's claim"
+  },
+  "top": {
+   "mph": 155,
+   "kind": "claimed",
+   "note": "Electronically limited to 250 km/h"
+  },
+  "mpg": {
+   "combined": 12,
+   "city": 11,
+   "hwy": 15,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 1993 600 SEC"
+  },
+  "built": {
+   "count": 26022,
+   "approx": false,
+   "note": "All C140 coupes, V8 and V12"
+  },
+  "alongside": [
+   {
+    "id": null,
+    "name": "Mercedes-Benz S-Class (W140)"
+   }
+  ],
+  "prev": {
+   "id": "mercedes-benz-s-class-w126",
+   "name": "Mercedes-Benz SEC (C126)"
+  },
+  "next": {
+   "id": null,
+   "name": "Mercedes-Benz CL-Class (C215)"
+  },
+  "photo": {
+   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Mercedes-Benz_S600_Coup%C3%A9_C140_(8495384855).jpg/960px-Mercedes-Benz_S600_Coup%C3%A9_C140_(8495384855).jpg",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "eagle-mkiii",
+  "name": "Eagle MkIII (Toyota)",
+  "aka": [
+   "Toyota Eagle MkIII",
+   "Toyota Eagle GTP Mk III",
+   "AAR Eagle Mk III",
+   "WFO 91"
+  ],
+  "make": "Toyota",
+  "maker": "All American Racers (Santa Ana, California), for Toyota",
+  "years": "1991–1993",
+  "start": 1991,
+  "body": "Closed IMSA GTP prototype",
+  "engine": "2.1-liter turbocharged Toyota 3S-GTM inline-4",
+  "country": "United States",
+  "quick": "Dan Gurney's All American Racers built it for Toyota, and it won 21 of the 27 IMSA races it entered between 1991 and 1993. A 2.1-liter turbocharged 4-cylinder gave it about 750 hp, and it was still winning when the GTP class closed at the end of 1993.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive (mid-engine)",
+  "gearbox": "5-speed manual (March)",
+  "specsFor": "1992 IMSA GTP race specification",
+  "guide": null,
+  "shop": null,
+  "hp": 750,
+  "kg": 832,
+  "kgNote": "1992 spec; 914 kg after the 1993 weight rule",
+  "lbs": 1834,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": {
+   "count": 6,
+   "approx": false,
+   "note": "Chassis built by All American Racers, 1991–1993"
+  },
+  "alongside": [
+   {
+    "id": "porsche-962",
+    "name": "Porsche 962"
+   },
+   {
+    "id": null,
+    "name": "Jaguar XJR-14"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Eagle HF90"
+  },
+  "next": null,
+  "photo": {
+   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/Eagle_MkIII_Front_Quarter.JPG/960px-Eagle_MkIII_Front_Quarter.JPG",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-lumina-nascar-earnhardt",
+  "name": "Chevrolet Lumina NASCAR (Dale Earnhardt No. 3)",
+  "aka": [
+   "GM Goodwrench Chevrolet Lumina",
+   "No. 3 Goodwrench Lumina"
+  ],
+  "make": "Chevrolet",
+  "maker": "Richard Childress Racing (Welcome, North Carolina)",
+  "years": "1989–1994",
+  "start": 1989,
+  "body": "NASCAR Winston Cup stock car: Lumina-shaped 2-door body on a steel-tube frame",
+  "engine": "5.9-liter (358 cu in) Chevrolet small-block V8, single 4-barrel carburetor",
+  "country": "United States",
+  "quick": "Dale Earnhardt's black No. 3 from Richard Childress Racing, run with a Chevrolet Lumina body from 1989 through 1994. Earnhardt won 29 races and 4 Winston Cup titles in it, in 1990, 1991, 1993 and 1994.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "4-speed manual",
+  "specsFor": "Early-1990s Lumina Winston Cup car, unrestricted engine",
+  "guide": null,
+  "shop": null,
+  "hp": 700,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Monte Carlo SS (NASCAR)"
+  },
+  "next": {
+   "id": null,
+   "name": "Chevrolet Monte Carlo (NASCAR, 1995)"
+  },
+  "photo": {
+   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Dale_Sr_1994.jpg/960px-Dale_Sr_1994.jpg",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "oldsmobile-cutlass-funny-car-force",
+  "name": "Oldsmobile Cutlass funny car (John Force)",
+  "aka": [
+   "Castrol GTX Oldsmobile",
+   "Castrol GTX Olds"
+  ],
+  "make": "Oldsmobile",
+  "maker": "John Force's Castrol GTX team, crew chief Austin Coil (California)",
+  "years": "1987–1993",
+  "start": 1987,
+  "body": "NHRA Funny Car: tilt-up Oldsmobile Cutlass-shaped shell on a tube chassis",
+  "engine": "Supercharged, nitromethane-fueled Hemi-type V8 (up to 500 cu in)",
+  "country": "United States",
+  "quick": "John Force's Castrol GTX Oldsmobile, the car that turned a long-suffering drag racer into a champion. He scored his first NHRA national event win in an Olds in 1987 and took the Funny Car titles of 1990, 1991 and 1993 in Castrol colors.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "Multi-disc clutch with a reverser",
+  "specsFor": "1990 championship car, Castrol GTX livery",
+  "guide": null,
+  "shop": null,
+  "hp": null,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": null
+ },
+ {
+  "id": "ford-synthesis-2010",
+  "name": "Ford Synthesis 2010",
+  "aka": [
+   "SYNTHESIS-2010"
+  ],
+  "make": "Ford",
+  "maker": "Ford Motor Company (Dearborn, Michigan)",
+  "years": "1993",
+  "start": 1993,
+  "body": "4-door sedan concept with a bonded aluminum unibody",
+  "engine": "1.2-liter 2-stroke inline-3 (later a 1.8-liter Escort inline-4)",
+  "country": "United States",
+  "quick": "A 1993 Ford concept sedan built to show what aluminum could do: its bonded aluminum body structure weighed 46 percent less than the same structure in steel. About the size of a Taurus and roughly 30 percent lighter, it also hinted at the shape of the 1996 Taurus.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "Not published",
+  "specsFor": "1993 show car, 1.2-liter 2-stroke engine",
+  "guide": null,
+  "shop": null,
+  "hp": 80,
+  "kg": 1020,
+  "kgNote": "About 30 percent less than a production Taurus",
+  "lbs": 2250,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Mercury Sable AIV (aluminum-intensive test car)"
+   },
+   {
+    "id": "ford-taurus-2nd-gen",
+    "name": "Ford Taurus (second generation)"
+   }
+  ],
+  "prev": null,
+  "next": {
+   "id": null,
+   "name": "Ford Synergy 2010 (1996 concept)"
+  },
+  "photo": null
+ },
+ {
+  "id": "kelpie-kargo",
+  "name": "Kelpie Kargo",
+  "aka": [
+   "Kelpie truck"
+  ],
+  "make": "Kelpie",
+  "maker": "Kelpie Industries (Australia; US office in Torrance, California)",
+  "years": "1988–1992",
+  "start": 1988,
+  "body": "2-door pickup with a cargo bed that lowers to the ground",
+  "engine": "2.5-liter Chrysler inline-4",
+  "country": "Australia",
+  "quick": "An Australian-designed pickup whose whole cargo bed came down to the pavement for loading, built from a Dodge Dakota with the rear axle taken out. Kelpie Industries signed up American dealers and showed it at the 1989 Chicago Auto Show, but its factory was never built and the company was liquidated in 1992.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "3-speed automatic",
+  "specsFor": "1988 prototype as described by Farm Show magazine",
+  "guide": null,
+  "shop": null,
+  "hp": null,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Dodge Dakota (first generation)"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": null
+ },
+ {
+  "id": "infiniti-q45-g50",
+  "name": "Infiniti Q45 (G50)",
+  "aka": [
+   "Nissan Infiniti Q45",
+   "Q45t",
+   "Q45a"
+  ],
+  "make": "Infiniti",
+  "maker": "Nissan (Tochigi, Japan)",
+  "years": "1990–1996",
+  "start": 1990,
+  "body": "4-door sedan",
+  "engine": "4.5-liter VH45DE V8",
+  "country": "Japan",
+  "quick": "Infiniti's opening statement in America: a 278-hp V8 sedan that went on sale in November 1989 at $38,000 (about $103,400 in 2026 dollars), with no grille and launch ads that never showed the car. It was the bolder of the 2 Japanese flagships launched that year, and it sold far fewer than the Lexus LS 400.",
+  "articles": [
+   "last-place-every-time",
+   "ahead-of-the-applause"
+  ],
+  "latest": "2026-08-31",
+  "ownDates": [],
+  "dates": [
+   "2026-08-31",
+   "2026-08-14"
+  ],
+  "drive": "Rear-wheel drive",
+  "gearbox": "4-speed automatic",
+  "specsFor": "1990 Q45, US market",
+  "guide": null,
+  "shop": null,
+  "hp": 278,
+  "kg": 1792,
+  "kgNote": "Curb",
+  "lbs": 3950,
+  "z60": {
+   "sec": 6.9,
+   "kind": "tested",
+   "note": "Road & Track test; Car and Driver got 7.9"
+  },
+  "top": {
+   "mph": 153,
+   "kind": "estimated",
+   "note": "Reported figure; no maker claim found"
+  },
+  "mpg": {
+   "combined": 17,
+   "city": 15,
+   "hwy": 20,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 1990 Q45"
+  },
+  "built": {
+   "count": 79261,
+   "approx": true,
+   "note": "US sales, 1989–1996; Japan-market cars not counted"
+  },
+  "alongside": [
+   {
+    "id": null,
+    "name": "Nissan President (1990–2002)"
+   },
+   {
+    "id": null,
+    "name": "Lexus LS 400"
+   }
+  ],
+  "prev": null,
+  "next": {
+   "id": null,
+   "name": "Infiniti Q45 (Y33)"
+  },
+  "photo": {
+   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/1990_Nissan_Infiniti_Q45_(18663732560).jpg/960px-1990_Nissan_Infiniti_Q45_(18663732560).jpg",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "jeep-wrangler-yj",
+  "name": "Jeep Wrangler (YJ)",
+  "aka": [
+   "Wrangler YJ",
+   "YJ"
+  ],
+  "make": "Jeep",
+  "maker": "AMC, then Chrysler (Brampton, Ontario, then Toledo, Ohio)",
+  "years": "1987–1995",
+  "start": 1987,
+  "body": "2-door convertible with soft top or hardtop",
+  "engine": "2.5-liter inline-4; 4.2-liter inline-6 (to 1990); 4.0-liter inline-6 (from 1991)",
+  "country": "United States and Canada",
+  "quick": "The first Jeep called Wrangler, on sale in May 1986 as a 1987 model to replace the CJ-7. It was wider, lower and more civilized than the CJ, and its rectangular headlights split Jeep loyalists for its whole run.",
+  "articles": [
+   "less-is-more"
+  ],
+  "latest": "2026-05-30",
+  "ownDates": [],
+  "dates": [
+   "2026-05-30"
+  ],
+  "drive": "Part-time 4-wheel drive",
+  "gearbox": "5-speed manual; 3-speed automatic",
+  "specsFor": "1991 Wrangler, 4.0-liter inline-6, 5-speed manual",
+  "guide": null,
+  "shop": null,
+  "hp": 180,
+  "kg": 1334,
+  "kgNote": "Curb, 1991 with the 4.0",
+  "lbs": 2940,
+  "z60": {
+   "sec": 9.7,
+   "kind": "claimed",
+   "note": "Jeep's claim for the 1991 4.0"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 17,
+   "city": 15,
+   "hwy": 20,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 1991 4.0, 5-speed manual"
+  },
+  "built": {
+   "count": 632231,
+   "approx": false,
+   "note": "Through the 1995 model year"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Jeep CJ-7"
+  },
+  "next": {
+   "id": null,
+   "name": "Jeep Wrangler (TJ)"
+  },
+  "photo": {
+   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Jeep_Wrangler_YJ_Hardtop.JPG/960px-Jeep_Wrangler_YJ_Hardtop.JPG",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "dodge-stratus-1",
+  "name": "Dodge Stratus (first generation)",
+  "aka": [
+   "Chrysler Stratus",
+   "Stratus ES",
+   "Stratus R/T (Mexico)"
+  ],
+  "make": "Dodge",
+  "maker": "Chrysler (Sterling Heights, Michigan)",
+  "years": "1995–2000",
+  "start": 1995,
+  "body": "4-door sedan",
+  "engine": "2.0- and 2.4-liter inline-4; 2.5-liter V6",
+  "country": "United States",
+  "quick": "Dodge's version of Chrysler's cab-forward midsize sedan, sharing almost everything with the Chrysler Cirrus and Plymouth Breeze. It replaced the Spirit, made Car and Driver's 10Best list for 1996 and 1997, and showed that a Detroit family sedan could look like it came from the future.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "5-speed manual (2.0 only); 4-speed automatic, Autostick optional",
+  "specsFor": "1995 Stratus, 2.4 DOHC, 4-speed automatic",
+  "guide": null,
+  "shop": null,
+  "hp": 150,
+  "kg": 1433,
+  "kgNote": "Curb, as listed with the road test",
+  "lbs": 3160,
+  "z60": {
+   "sec": 10.2,
+   "kind": "tested",
+   "note": "The Auto Channel road test, 2.4 automatic"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 21,
+   "city": 18,
+   "hwy": 26,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 1995 2.4 automatic"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Chrysler Cirrus"
+   },
+   {
+    "id": null,
+    "name": "Plymouth Breeze"
+   }
+  ],
+  "prev": {
+   "id": "dodge-spirit",
+   "name": "Dodge Spirit"
+  },
+  "next": {
+   "id": null,
+   "name": "Dodge Stratus (second generation)"
+  },
+  "photo": {
+   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/84/1st_Dodge_Stratus.jpg/960px-1st_Dodge_Stratus.jpg",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "dodge-spirit",
+  "name": "Dodge Spirit",
+  "aka": [
+   "Spirit R/T",
+   "Chrysler Saratoga",
+   "Chrysler Spirit"
+  ],
+  "make": "Dodge",
+  "maker": "Chrysler (Newark, Delaware, and Toluca, Mexico)",
+  "years": "1989–1995",
+  "start": 1989,
+  "body": "4-door sedan",
+  "engine": "2.2- and 2.5-liter inline-4, turbocharged on some versions; 3.0-liter V6",
+  "country": "United States",
+  "quick": "Chrysler's K-car-derived midsize sedan of the early 1990s, bought by more than 460,000 Americans as plain family transport. For 1991 and 1992 it also came as the R/T, whose Lotus-designed 16-valve head and 224-hp turbo made it one of the quickest sedans built in America.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "5-speed manual; 3- and 4-speed automatic",
+  "specsFor": "1991 Spirit R/T, 2.2 Turbo III, 5-speed",
+  "guide": null,
+  "shop": null,
+  "hp": 224,
+  "kg": 1434,
+  "kgNote": "Curb, Car and Driver figure",
+  "lbs": 3162,
+  "z60": {
+   "sec": 5.8,
+   "kind": "tested",
+   "note": "Car and Driver comparison test, 1991"
+  },
+  "top": {
+   "mph": 141,
+   "kind": "estimated",
+   "note": "Widely quoted figure; no period test found"
+  },
+  "mpg": {
+   "combined": 20,
+   "city": 17,
+   "hwy": 25,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 1991 R/T 2.2 turbo, 5-speed"
+  },
+  "built": {
+   "count": 462326,
+   "approx": true,
+   "note": "US sales 1989–1995; excludes Mexico and exports"
+  },
+  "alongside": [
+   {
+    "id": null,
+    "name": "Plymouth Acclaim"
+   },
+   {
+    "id": null,
+    "name": "Chrysler LeBaron sedan"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Dodge Aries"
+  },
+  "next": {
+   "id": "dodge-stratus-1",
+   "name": "Dodge Stratus (first generation)"
+  },
+  "photo": {
+   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/89-92_Dodge_Spirit.jpg/960px-89-92_Dodge_Spirit.jpg",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "dodge-caravan-2nd-gen",
+  "name": "Dodge Caravan (second generation)",
+  "aka": [
+   "Dodge Grand Caravan",
+   "Caravan C/V",
+   "Chrysler Voyager"
+  ],
+  "make": "Dodge",
+  "maker": "Chrysler (Windsor, Ontario, and St. Louis, Missouri)",
+  "years": "1991–1995",
+  "start": 1991,
+  "body": "Minivan with 1 sliding side door; regular or long-wheelbase Grand",
+  "engine": "2.5-liter inline-4; 3.0-, 3.3- and 3.8-liter V6",
+  "country": "United States",
+  "quick": "The second generation of the minivan Chrysler invented, a smoother reworking of the 1984 original rather than a clean sheet. It brought the first driver airbag in a minivan, optional all-wheel drive and fold-out child seats, and kept Chrysler ahead of every rival that tried something stranger.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive; all-wheel drive optional",
+  "gearbox": "5-speed manual (base 4-cylinder, from 1992); 3- and 4-speed automatic",
+  "specsFor": "1995 Caravan, regular length, 3.3 V6, 4-speed automatic",
+  "guide": null,
+  "shop": null,
+  "hp": 162,
+  "kg": 1499,
+  "kgNote": "Curb, regular-length van",
+  "lbs": 3305,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 18,
+   "city": 16,
+   "hwy": 22,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 1995 3.3 front-drive automatic"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Plymouth Voyager"
+   },
+   {
+    "id": null,
+    "name": "Chrysler Town & Country"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Dodge Caravan (first generation)"
+  },
+  "next": {
+   "id": null,
+   "name": "Dodge Caravan (third generation)"
+  },
+  "photo": {
+   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/%2792-%2793_Dodge_Caravan.jpg/960px-%2792-%2793_Dodge_Caravan.jpg",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "geo-storm",
+  "name": "Geo Storm",
+  "aka": [
+   "Storm GSi",
+   "Storm Wagonback"
+  ],
+  "make": "Geo",
+  "maker": "Isuzu (Fujisawa, Japan) for General Motors",
+  "years": "1990–1993",
+  "start": 1990,
+  "body": "3-door hatchback coupe; squared-off 'Wagonback' hatch (1991–1992)",
+  "engine": "1.6-liter inline-4 (SOHC or DOHC); 1.8-liter DOHC inline-4",
+  "country": "Japan",
+  "quick": "An Isuzu Impulse in Geo clothes, built in Japan and sold through Chevrolet-Geo dealers as an inexpensive sport coupe. The GSi, with a twin-cam engine of up to 140 hp, was one of the better small performance buys of the early 1990s.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "5-speed manual; 3- or 4-speed automatic",
+  "specsFor": "1990 Storm GSi, 1.6 DOHC, 5-speed",
+  "guide": null,
+  "shop": null,
+  "hp": 130,
+  "kg": 1035,
+  "kgNote": "Curb, Wikipedia spec box (trim not stated)",
+  "lbs": 2282,
+  "z60": {
+   "sec": 8.0,
+   "kind": "tested",
+   "note": "Period magazine test listed on Wikipedia"
+  },
+  "top": {
+   "mph": 130,
+   "kind": "tested",
+   "note": "Period magazine test listed on Wikipedia"
+  },
+  "mpg": {
+   "combined": 26,
+   "city": 23,
+   "hwy": 31,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 1990 GSi DOHC, 5-speed"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Isuzu Impulse (second generation)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Geo Spectrum"
+  },
+  "next": null,
+  "photo": {
+   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/Geo_Storm_--_-07-09-2009.jpg/960px-Geo_Storm_--_-07-09-2009.jpg",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "isuzu-amigo",
+  "name": "Isuzu Amigo (first generation)",
+  "aka": [
+   "Isuzu MU",
+   "Opel Frontera Sport",
+   "Vauxhall Frontera Sport",
+   "Holden Frontera Sport"
+  ],
+  "make": "Isuzu",
+  "maker": "Isuzu (Japan)",
+  "years": "1989–1994",
+  "start": 1989,
+  "body": "2-door SUV with a hard roof over the front seats and a canvas rear top",
+  "engine": "2.3- and 2.6-liter inline-4",
+  "country": "Japan",
+  "quick": "A small 2-door off-roader with a canvas top over the back seats, built on Isuzu pickup hardware and aimed at the beach. It was the short, open-backed sibling of the Rodeo and was sold in Europe and Japan under several other names.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or part-time 4-wheel drive",
+  "gearbox": "5-speed manual; 4-speed automatic (2.6, 1992–1993)",
+  "specsFor": "1989 Amigo XS 4WD, 2.6, 5-speed",
+  "guide": null,
+  "shop": null,
+  "hp": 120,
+  "kg": 1481,
+  "kgNote": "Curb, 4WD",
+  "lbs": 3265,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 16,
+   "city": 15,
+   "hwy": 18,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 1989 2.6 4WD, 5-speed"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Isuzu Rodeo (first generation)"
+   }
+  ],
+  "prev": null,
+  "next": {
+   "id": null,
+   "name": "Isuzu Amigo (second generation)"
+  },
+  "photo": {
+   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/1993_Opel_Frontera_Sport_2.0i_Van.jpg/960px-1993_Opel_Frontera_Sport_2.0i_Van.jpg",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-nx",
+  "name": "Nissan NX",
+  "aka": [
+   "NX1600",
+   "NX2000",
+   "Nissan 100NX",
+   "Nissan Sunny NX Coupé"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan (Oppama, Yokosuka, Japan)",
+  "years": "1991–1993",
+  "start": 1991,
+  "body": "2-door coupe; removable T-top panels on most cars",
+  "engine": "1.6- or 2.0-liter DOHC inline-4",
+  "country": "Japan",
+  "quick": "Nissan's ovoid small coupe of the early 1990s, built on the Sentra's B13 platform and styled in San Diego. The NX2000 used the Sentra SE-R's 140-hp twin-cam and limited-slip differential, which made it one of the best-handling inexpensive cars of its day, even if few people bought one.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "5-speed manual or 4-speed automatic",
+  "specsFor": "1992 NX2000, 5-speed (Car and Driver test car)",
+  "guide": null,
+  "shop": null,
+  "hp": 140,
+  "kg": 1116,
+  "kgNote": "Curb, NX 2000 5-speed",
+  "lbs": 2461,
+  "z60": {
+   "sec": 7.5,
+   "kind": "tested",
+   "note": "Car and Driver test, April 1991"
+  },
+  "top": {
+   "mph": 126,
+   "kind": "tested",
+   "note": "Car and Driver test, April 1991"
+  },
+  "mpg": {
+   "combined": 23,
+   "city": 20,
+   "hwy": 28,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 1992 NX 2.0, 5-speed"
+  },
+  "built": {
+   "count": 22280,
+   "approx": true,
+   "note": "US sales 1991–1993; world total unpublished"
+  },
+  "alongside": [
+   {
+    "id": null,
+    "name": "Nissan Sentra (B13)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Nissan Pulsar NX"
+  },
+  "next": {
+   "id": null,
+   "name": "Nissan 200SX"
+  },
+  "photo": {
+   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f5/1993_Nissan_NX_(B13)_R_coupe_(2003-02-01)_01.jpg/960px-1993_Nissan_NX_(B13)_R_coupe_(2003-02-01)_01.jpg",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "mazda-mx-3",
+  "name": "Mazda MX-3",
+  "aka": [
+   "Mazda MX-3 Precidia",
+   "Eunos Presso",
+   "Autozam AZ-3",
+   "Eunos 30X"
+  ],
+  "make": "Mazda",
+  "maker": "Mazda (Hofu, Japan)",
+  "years": "1991–1998",
+  "start": 1991,
+  "body": "3-door hatchback coupe",
+  "engine": "1.6-liter inline-4; 1.8-liter V6",
+  "country": "Japan",
+  "quick": "A compact front-drive hatchback coupe from Mazda's early-1990s expansion, sold with an ordinary 1.6-liter 4-cylinder or a 1.8-liter V6. That V6, at 1,845 cc, was the smallest one on sale anywhere when the car arrived in 1991.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "5-speed manual or 4-speed automatic",
+  "specsFor": "1992 MX-3 GS, 1.8 V6, 5-speed",
+  "guide": null,
+  "shop": null,
+  "hp": 130,
+  "kg": 1153,
+  "kgNote": "Curb, GS with manual",
+  "lbs": 2541,
+  "z60": {
+   "sec": 8.2,
+   "kind": "tested",
+   "note": "MotorWeek test, 1992 GS 5-speed"
+  },
+  "top": {
+   "mph": 126,
+   "kind": "claimed",
+   "note": "Maker's claim, European V6 (202 km/h)"
+  },
+  "mpg": {
+   "combined": 22,
+   "city": 20,
+   "hwy": 26,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 1992 V6, 5-speed"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Mazda Étude"
+  },
+  "next": null,
+  "photo": {
+   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Mazda_MX-3_front_20080820.jpg/960px-Mazda_MX-3_front_20080820.jpg",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "pontiac-fiero",
+  "name": "Pontiac Fiero",
+  "aka": [
+   "Fiero 2M4",
+   "Fiero SE",
+   "Fiero GT",
+   "Fiero Formula"
+  ],
+  "make": "Pontiac",
+  "maker": "Pontiac (Pontiac Assembly, Pontiac, Michigan)",
+  "years": "1984–1988",
+  "start": 1984,
+  "body": "2-seat mid-engine coupe (notchback; fastback GT from 1986)",
+  "engine": "2.5-liter inline-4; 2.8-liter V6 from 1985",
+  "country": "United States",
+  "quick": "Pontiac's mid-engine 2-seater, sold to GM's bosses as a thrifty commuter and to buyers as a sports car. Pontiac built 136,840 in the first model year, the car earned a reputation for engine fires, and it got the suspension it deserved only in 1988, its final year.",
+  "articles": [
+   "last-light"
+  ],
+  "latest": "2026-10-01",
+  "ownDates": [],
+  "dates": [
+   "2026-10-01"
+  ],
+  "drive": "Rear-wheel drive (mid-engine)",
+  "gearbox": "4- or 5-speed manual; 3-speed automatic",
+  "specsFor": "1988 Fiero Formula, 2.8-liter V6, 5-speed manual",
+  "guide": null,
+  "shop": null,
+  "hp": 135,
+  "kg": 1259,
+  "kgNote": "Curb, 1988 Formula",
+  "lbs": 2775,
+  "z60": {
+   "sec": 8.0,
+   "kind": "tested",
+   "note": "Road & Track test, 1988 Formula"
+  },
+  "top": {
+   "mph": 125,
+   "kind": "tested",
+   "note": "Road & Track test, V6 GT"
+  },
+  "mpg": {
+   "combined": 19,
+   "city": 15,
+   "hwy": 25,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 1988 V6, 5-speed manual"
+  },
+  "built": {
+   "count": 370168,
+   "approx": false,
+   "note": "All model years, 1984–1988"
+  },
+  "alongside": [],
+  "prev": null,
+  "next": {
+   "id": "pontiac-solstice",
+   "name": "Pontiac Solstice"
+  },
+  "photo": {
+   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/Pontiac_Fiero_(3597354955).jpg/960px-Pontiac_Fiero_(3597354955).jpg",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "honda-crx-2nd-gen",
+  "name": "Honda CRX (second generation)",
+  "aka": [
+   "CR-X",
+   "Civic CRX",
+   "CRX Si",
+   "CRX HF",
+   "CR-X SiR",
+   "CRX 1.6i-VT"
+  ],
+  "make": "Honda",
+  "maker": "Honda (Suzuka, Japan)",
+  "years": "1988–1991",
+  "start": 1988,
+  "body": "2-seat 3-door hatchback coupe",
+  "engine": "1.5-liter inline-4 (8- or 16-valve); 1.6-liter 16-valve in the Si",
+  "country": "Japan",
+  "quick": "Honda's second CRX was a 2-seat hatchback sold as a fuel miser (the HF) or a small sports car (the Si) on the same body. It made Car and Driver's 10Best for 1988 and gave way to the del Sol after 1991.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "5-speed manual; 4-speed automatic on the base car",
+  "specsFor": "1991 CRX Si, 1.6-liter, 5-speed manual, US market",
+  "guide": null,
+  "shop": null,
+  "hp": 108,
+  "kg": 986,
+  "kgNote": "Curb, 1990–1991 Si manual",
+  "lbs": 2174,
+  "z60": {
+   "sec": 8.9,
+   "kind": "tested",
+   "note": "Road & Track test, 1991 Si"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 27,
+   "city": 24,
+   "hwy": 30,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 1991 Si, 5-speed manual"
+  },
+  "built": {
+   "count": 171393,
+   "approx": false,
+   "note": "US-market cars, 1988–1991"
+  },
+  "alongside": [
+   {
+    "id": "honda-civic-4th-gen",
+    "name": "Honda Civic (fourth generation)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Honda CRX (first generation)"
+  },
+  "next": {
+   "id": null,
+   "name": "Honda CR-X del Sol"
+  },
+  "photo": {
+   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/1990_Honda_CRX_VTEC.jpg/960px-1990_Honda_CRX_VTEC.jpg",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "oldsmobile-aurora-1",
+  "name": "Oldsmobile Aurora (first generation)",
+  "aka": [
+   "Aurora by Oldsmobile"
+  ],
+  "make": "Oldsmobile",
+  "maker": "Oldsmobile (Orion Assembly, Lake Orion, Michigan)",
+  "years": "1995–1999",
+  "start": 1995,
+  "body": "4-door luxury sedan",
+  "engine": "4.0-liter DOHC 32-valve V8 (L47), derived from the Cadillac Northstar",
+  "country": "United States",
+  "quick": "Oldsmobile's fresh start: a grille-less, almost unbadged sedan with a 250-hp 4.0-liter V8 derived from Cadillac's Northstar. It beat German and Japanese rivals in Motor Trend comparisons and sold 145,247 copies over 5 model years, but it could not save the brand that built it.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "4-speed automatic (4T80-E)",
+  "specsFor": "1995 Aurora sedan, 4.0-liter V8, 4-speed automatic",
+  "guide": null,
+  "shop": null,
+  "hp": 250,
+  "kg": 1799,
+  "kgNote": "Curb",
+  "lbs": 3967,
+  "z60": {
+   "sec": 8.2,
+   "kind": "tested",
+   "note": "Consumer Guide test, 1996 car"
+  },
+  "top": {
+   "mph": 135,
+   "kind": "estimated",
+   "note": "Estimate in a 1995 newspaper road test"
+  },
+  "mpg": {
+   "combined": 17,
+   "city": 15,
+   "hwy": 22,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 1995"
+  },
+  "built": {
+   "count": 145247,
+   "approx": false,
+   "note": "Production, 1995–1999 model years"
+  },
+  "alongside": [
+   {
+    "id": null,
+    "name": "Buick Riviera (1995–1999)"
+   },
+   {
+    "id": "cadillac-eldorado-1992",
+    "name": "Cadillac Eldorado (1992–2002)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Oldsmobile Toronado"
+  },
+  "next": {
+   "id": null,
+   "name": "Oldsmobile Aurora (second generation)"
+  },
+  "photo": {
+   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/1st_Oldsmobile_Aurora_.jpg/960px-1st_Oldsmobile_Aurora_.jpg",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "peugeot-405-mi16",
+  "name": "Peugeot 405 Mi16",
+  "aka": [
+   "405 Mi 16",
+   "405 Mi16x4"
+  ],
+  "make": "Peugeot",
+  "maker": "Peugeot (Sochaux, France; right-hand-drive cars at Ryton, England)",
+  "years": "1988–1995",
+  "start": 1988,
+  "body": "4-door sedan",
+  "engine": "1.9-liter DOHC 16-valve inline-4; 2.0-liter from 1992",
+  "country": "France",
+  "quick": "The fast version of Pininfarina's 405 sedan, with a 16-valve 1.9-liter twin-cam making 160 PS (158 hp) in Europe. America got a 150-hp version for the 1989 to 1991 model years, which made it one of the last new Peugeots sold in the US.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive; permanent 4-wheel drive on the Mi16x4",
+  "gearbox": "5-speed manual",
+  "specsFor": "1988 405 Mi16, European market without catalytic converter, 1.9-liter, 5-speed manual",
+  "guide": null,
+  "shop": null,
+  "hp": 158,
+  "kg": 1150,
+  "kgNote": "Maker's figure",
+  "lbs": null,
+  "z60": {
+   "sec": 8.8,
+   "kind": "claimed",
+   "note": "Figure quoted by Motor Sport, 1989"
+  },
+  "top": {
+   "mph": 137,
+   "kind": "claimed",
+   "note": "220 km/h, maker's figure, no catalyst"
+  },
+  "mpg": {
+   "combined": 21,
+   "city": 18,
+   "hwy": 26,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 1990 US Mi16 (150 hp)"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": {
+   "id": null,
+   "name": "Peugeot 406"
+  },
+  "photo": {
+   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/81/1989_Peugeot_405_Mi16_(5665852775).jpg/960px-1989_Peugeot_405_Mi16_(5665852775).jpg",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "suzuki-swift-gt",
+  "name": "Suzuki Swift GT",
+  "aka": [
+   "Suzuki Swift GTi",
+   "Suzuki Cultus GT-i",
+   "Swift 1.3 GTi"
+  ],
+  "make": "Suzuki",
+  "maker": "Suzuki (Japan)",
+  "years": "1989–1994",
+  "start": 1989,
+  "body": "3-door hatchback",
+  "engine": "1.3-liter DOHC 16-valve inline-4 (G13B)",
+  "country": "Japan",
+  "quick": "Suzuki's second-generation Swift GT was a 3-door subcompact with a 100-hp twin-cam 16-valve 1.3-liter, 4-wheel disc brakes and a curb weight around 771 kg (1,700 lb). It shared its body with the Geo Metro and carried the GTi name for 1 model year before Volkswagen objected.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "5-speed manual; 3-speed automatic listed by the EPA for 1989–1990",
+  "specsFor": "1989 Swift GTi 3-door, 1.3-liter, 5-speed manual, US market",
+  "guide": null,
+  "shop": null,
+  "hp": 100,
+  "kg": 771,
+  "kgNote": "About 1,700 lb, 1989 Chicago Tribune review",
+  "lbs": 1700,
+  "z60": {
+   "sec": 8.2,
+   "kind": "claimed",
+   "note": "8.18 s, given in a 1989 Chicago Tribune review"
+  },
+  "top": {
+   "mph": 113,
+   "kind": "claimed",
+   "note": "182 km/h, maker's claim, European GTi"
+  },
+  "mpg": {
+   "combined": 28,
+   "city": 25,
+   "hwy": 33,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 1989 GTi, 5-speed manual"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Geo Metro"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Suzuki Swift GTi (first generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/1991_Swift_GT.jpg/960px-1991_Swift_GT.jpg",
    "pos": "",
    "fit": ""
   }

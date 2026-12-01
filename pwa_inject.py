@@ -6,8 +6,10 @@ Preview without writing:   python3 pwa_inject.py --check
 
 It puts a small <!-- carveyance-pwa --> block in each page's <head>: the app manifest, the
 home screen icon, the theme color and the line that registers /sw.js. It's safe to run again:
-it replaces its own block instead of adding a second one. FitDrive (fitdrive/) is skipped because
-it has its own. Run it after seo_inject.py, and again whenever new pages are added.
+it replaces its own block instead of adding a second one. FitDrive (fitdrive/) and Events (events/)
+are skipped because each is its own home-screen app with its own manifest and service worker, and
+pages that only redirect somewhere else are skipped too. Run it after seo_inject.py, and again
+whenever new pages are added.
 """
 import os, re, sys
 
@@ -20,9 +22,10 @@ BLOCK = """<!-- carveyance-pwa -->
 <meta name="apple-mobile-web-app-title" content="Carveyance">
 <script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){});});}</script>
 <!-- /carveyance-pwa -->"""
-SKIP_DIRS = {".git", "fitdrive", "node_modules", "_wordmark_backup", "netlify"}
+SKIP_DIRS = {".git", "fitdrive", "events", "node_modules", "_wordmark_backup", "netlify"}
 OLD = re.compile(r"<!-- carveyance-pwa -->.*?<!-- /carveyance-pwa -->", re.S)
 HEAD = re.compile(r"<head[^>]*>", re.I)
+REDIRECT = re.compile(r"<meta[^>]+http-equiv=[\"']?refresh", re.I)
 
 def main():
     check = "--check" in sys.argv
@@ -35,6 +38,8 @@ def main():
             path = os.path.join(root, name)
             with open(path, encoding="utf-8") as f:
                 html = f.read()
+            if REDIRECT.search(html):
+                continue
             if OLD.search(html):
                 new = OLD.sub(lambda m: BLOCK, html, count=1)
                 if new == html:

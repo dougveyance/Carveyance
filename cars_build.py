@@ -15,11 +15,13 @@ Builds The Car Index from cars.js:
     engines and phones without JavaScript see every car too
 
 Run it from the top level of the repo after cars.js or articles.js
-changes, then run seo_inject.py (it adds the car pages to sitemap.xml):
+changes, then run seo_inject.py (it adds the car pages to sitemap.xml) and
+pwa_inject.py (it puts the home-screen tags back on the rebuilt pages):
 
     cd ~/GitHub/Carveyance
     python3 cars_build.py
     python3 seo_inject.py
+    python3 pwa_inject.py
 
 Two optional extras, for your own Mac (both need the internet):
 
@@ -1046,7 +1048,7 @@ def main():
     print(f"\nCar pages built: {len(keep)}" + (f" (removed {removed} old ones)" if removed else ""))
     if no_photo:
         print("Still waiting for a photo: " + ", ".join(no_photo))
-    print("Next: python3 seo_inject.py (adds the car pages to sitemap.xml)")
+    print("Next: python3 seo_inject.py (adds the car pages to sitemap.xml), then python3 pwa_inject.py")
 
 
 if __name__ == "__main__":

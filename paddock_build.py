@@ -365,7 +365,7 @@ def main():
             src = src[:a] + "\n" + static_list(items) + "\n" + src[b:]
             open(hub, "w", encoding="utf-8").write(src)
     print(f"paddock pages: {len(items)} listings, {ncat} categories, {removed} removed")
-    print("Next: python3 seo_inject.py (adds The Paddock pages to sitemap.xml)")
+    print("Next: python3 seo_inject.py (adds The Paddock pages to sitemap.xml), then python3 pwa_inject.py")
 
 
 if __name__ == "__main__":

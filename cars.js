@@ -58450,5 +58450,328 @@ const CARS = [
       "Terrain Elevation",
       "Terrain Denali 2026"
     ]
+  },
+  {
+    "id": "gmc-canyon-1st-gen",
+    "family": {
+      "id": "gmc-canyon",
+      "name": "GMC Canyon"
+    },
+    "name": "GMC Canyon (first generation)",
+    "aka": [
+      "GMT355",
+      "Canyon Z71",
+      "Canyon ZQ8"
+    ],
+    "make": "GMC",
+    "maker": "General Motors (Shreveport, Louisiana)",
+    "country": "United States",
+    "years": "2004–2012",
+    "start": 2004,
+    "end": 2012,
+    "shop": null,
+    "body": "Regular, extended or crew-cab compact pickup",
+    "engine": "2.8 (later 2.9) inline-4, 3.5 (later 3.7) inline-5, or 5.3 V8",
+    "drive": "Rear-wheel drive or 4-wheel drive",
+    "gearbox": "5-speed manual or 4-speed automatic",
+    "specsFor": "2004 Canyon SLE, 3.5 inline-5, extended cab 4WD",
+    "power": {
+      "hp": 220,
+      "note": "The 3.5 inline-5; a 300-hp 5.3 V8 arrived for 2009",
+      "src": "https://www.kbb.com/gmc/canyon-extended-cab/2004"
+    },
+    "weight": {
+      "kg": 1658,
+      "lb": 3656,
+      "note": "Curb weight, extended cab",
+      "src": "https://www.kbb.com/gmc/canyon-extended-cab/2004/specs"
+    },
+    "zero60": {
+      "na": "Instrumented tests of the inline-5 era are scarce"
+    },
+    "top": {
+      "na": "Not a number anyone asked of it"
+    },
+    "mpg": {
+      "combined": 18,
+      "unit": "mpg",
+      "kind": "epa",
+      "src": "https://www.cargurus.com/Cars/2004-GMC-Canyon-Reviews-c1915",
+      "note": "EPA combined, 3.5 4WD; the 4-cylinder managed 21"
+    },
+    "built": {
+      "na": "GM published no Canyon-only production split from the Chevrolet Colorado"
+    },
+    "versions": [
+      {
+        "name": "2.8 I4",
+        "power": {
+          "hp": 175,
+          "note": "185-hp 2.9 from 2007"
+        },
+        "detail": "The work-truck base engine"
+      },
+      {
+        "name": "3.7 I5",
+        "power": {
+          "hp": 242,
+          "note": "From 2007"
+        },
+        "detail": "The odd-cylinder-count middle child, a Trailblazer 4.2 minus a pot"
+      },
+      {
+        "name": "5.3 V8",
+        "power": {
+          "hp": 300,
+          "note": "2009–2012"
+        },
+        "detail": "The quiet hot rod — a small-block in a compact truck, rare and increasingly collected"
+      }
+    ],
+    "predecessor": {
+      "name": "GMC Sonoma",
+      "id": null
+    },
+    "successor": {
+      "name": "GMC Canyon (second generation)",
+      "id": "gmc-canyon-2nd-gen"
+    },
+    "alongside": [
+      {
+        "name": "Chevrolet Colorado",
+        "id": null
+      },
+      {
+        "name": "GMC Sierra (GMT800)",
+        "id": "gmc-sierra-gmt800"
+      }
+    ],
+    "quick": "GM's odd-cylinder compact truck — inline-4s and inline-5s for the sensible, and from 2009 a 300-hp small-block V8 for the sly.",
+    "story": [
+      "The 2004 Canyon replaced the Sonoma with engineering borrowed from the Trailblazer's corporate inline-6, sliced down: a 175-hp 2.8-liter 4 and a 220-hp 3.5-liter inline-5, both twin-cam, driving through a 5-speed manual or 4-speed automatic. An SL started at $16,660 — about $29,700 in 2026 dollars — and a loaded SLE Z71 crew cab reached $25,800 ($45,900). The 5-cylinder's offbeat hum was the character note; mid-cycle updates brought a 185-hp 2.9 and a 242-hp 3.7, and then the 2009 surprise: GM dropped its 300-hp 5.3-liter V8 into extended and crew cabs, creating the cheapest way into small-block thrust the company sold.",
+      "Today the first Canyon is honest used-truck currency. The 4s and 5s run forever on basic care, though the inline engines' valve-seat wear on early 3.5s is the known flag, and Shreveport-built interiors wear their miles openly. The V8 trucks are the ones to hunt — rare when new, rarer now, and still cheap for what they do. Rust is the real sorter: these trucks worked for a living, so the frame and rockers decide the price before the odometer does."
+    ],
+    "articles": [],
+    "photo": null,
+    "match": [
+      "GMC Canyon 2004",
+      "Canyon inline-5",
+      "Canyon 5.3 V8"
+    ]
+  },
+  {
+    "id": "gmc-canyon-2nd-gen",
+    "family": {
+      "id": "gmc-canyon",
+      "name": "GMC Canyon"
+    },
+    "name": "GMC Canyon (second generation)",
+    "aka": [
+      "GMT 31XX",
+      "Canyon Denali",
+      "Canyon Duramax",
+      "Canyon AT4"
+    ],
+    "make": "GMC",
+    "maker": "General Motors (Wentzville, Missouri)",
+    "country": "United States",
+    "years": "2015–2022",
+    "start": 2015,
+    "end": 2022,
+    "shop": {
+      "cargurus": "d103"
+    },
+    "body": "Extended or crew-cab mid-size pickup",
+    "engine": "2.5 inline-4, 3.6 V6, or 2.8 Duramax turbodiesel",
+    "drive": "Rear-wheel drive or 4-wheel drive",
+    "gearbox": "6-speed manual, or 6- and 8-speed automatic",
+    "specsFor": "2016 Canyon SLT, 3.6 V6, 4WD crew cab",
+    "power": {
+      "hp": 305,
+      "note": "The 3.6 V6; paired with an 8-speed automatic from 2017",
+      "src": "https://www.kbb.com/gmc/canyon-crew-cab/2016"
+    },
+    "weight": {
+      "kg": 2005,
+      "lb": 4420,
+      "note": "Curb weight, SLT crew cab 4WD",
+      "src": "https://www.kbb.com/gmc/canyon-crew-cab/2016"
+    },
+    "zero60": {
+      "sec": 6.3,
+      "kind": "tested",
+      "note": "Car and Driver, 2017 V6 crew cab 4x4",
+      "src": "https://autos.yahoo.com/2017-gmc-canyon-v-6-223400704.html"
+    },
+    "top": {
+      "mph": 99,
+      "kind": "tested",
+      "note": "Governor-limited, Car and Driver"
+    },
+    "mpg": {
+      "combined": 20,
+      "unit": "mpg",
+      "kind": "epa",
+      "src": "https://www.kbb.com/gmc/canyon-crew-cab/2016",
+      "note": "EPA combined, V6 crew 4WD; the Duramax diesel was rated 20 city, 29 highway"
+    },
+    "built": {
+      "na": "GM published no Canyon-only production split from the Chevrolet Colorado"
+    },
+    "versions": [
+      {
+        "name": "2.5 I4",
+        "power": {
+          "hp": 200,
+          "note": "The base engine"
+        },
+        "detail": "Adequate for the fleet lots, rare at retail"
+      },
+      {
+        "name": "2.8 Duramax",
+        "power": {
+          "hp": 181,
+          "note": "369 lb-ft"
+        },
+        "detail": "The class's first diesel — 3,493-kg (7,700-lb) towing, 29 mpg highway, 9.4 seconds to 60 in Car and Driver's test, and a $3,730 option"
+      },
+      {
+        "name": "Denali",
+        "detail": "From 2017; chrome, leather and the V6 — the first luxury mid-size pickup play"
+      },
+      {
+        "name": "AT4",
+        "detail": "From 2021; the off-road trim dress rehearsal for the next generation"
+      }
+    ],
+    "predecessor": {
+      "name": "GMC Canyon (first generation)",
+      "id": "gmc-canyon-1st-gen"
+    },
+    "successor": {
+      "name": "GMC Canyon (third generation)",
+      "id": "gmc-canyon-3rd-gen"
+    },
+    "alongside": [
+      {
+        "name": "Chevrolet Colorado",
+        "id": null
+      },
+      {
+        "name": "GMC Sierra (K2XX)",
+        "id": "gmc-sierra-k2xx"
+      }
+    ],
+    "quick": "The truck that revived the American mid-size pickup — and the only one you could order with a diesel, a Denali badge, or both.",
+    "story": [
+      "After a 2-year gap, the 2015 Canyon returned to a segment everyone said was dead and promptly helped resurrect it. The formula was breadth: a 200-hp 2.5 for fleets, a 305-hp 3.6 V6 that Car and Driver ran to 60 mph in 6.3 seconds (crew cab, 4x4, 2,005 kg/4,420 lb), and — a class first — a 2.8-liter Duramax turbodiesel with 369 lb-ft, 7,700 lb of towing and 29 mpg highway. The diesel cost $3,730 over the V6 and pushed a loaded crew cab to $44,365 in 2016, about $62,200 in 2026 dollars; the 2017 Denali trim then invented the luxury mid-size pickup outright.",
+      "Used, the sorting is by engine and paperwork. The V6 is the default and durable, with the 8-speed (2017-on) wanting the same fluid-service bulletin as its full-size GM siblings. The Duramax is the long-haul favorite — owners report heroic economy — with the usual modern-diesel homework: DEF system health, emissions-service history, and a seller who understood both. The 2.5 is honest and slow. Rustproofing was better than the first generation's, interiors age well, and a Denali diesel crew cab remains the segment's unicorn spec."
+    ],
+    "articles": [],
+    "photo": null,
+    "match": [
+      "GMC Canyon 2016",
+      "Canyon Duramax",
+      "Canyon Denali",
+      "Canyon V6"
+    ]
+  },
+  {
+    "id": "gmc-canyon-3rd-gen",
+    "family": {
+      "id": "gmc-canyon",
+      "name": "GMC Canyon"
+    },
+    "name": "GMC Canyon (third generation)",
+    "aka": [
+      "Canyon AT4X",
+      "Canyon Elevation",
+      "TurboMax"
+    ],
+    "make": "GMC",
+    "maker": "General Motors (Wentzville, Missouri)",
+    "country": "United States",
+    "years": "2023–present",
+    "start": 2023,
+    "end": null,
+    "shop": {
+      "cargurus": "d103"
+    },
+    "body": "Crew-cab mid-size pickup",
+    "engine": "2.7-liter turbocharged inline-4",
+    "drive": "Rear-wheel drive or 4-wheel drive",
+    "gearbox": "8-speed automatic",
+    "specsFor": "2023 Canyon AT4X, 2.7 TurboMax, 4WD",
+    "power": {
+      "hp": 310,
+      "note": "430 lb-ft; the single engine for every trim",
+      "src": "https://www.jdpower.com/cars/2023/gmc/canyon"
+    },
+    "weight": {
+      "kg": 2254,
+      "lb": 4970,
+      "note": "Curb weight, AT4X crew cab",
+      "src": "https://www.kbb.com/gmc/canyon-crew-cab/2023/at4x"
+    },
+    "zero60": {
+      "sec": 6.9,
+      "kind": "tested",
+      "note": "Consumer Reports, Elevation 4WD",
+      "src": "https://www.consumerreports.org/cars/gmc/canyon/2023/road-test-report/"
+    },
+    "top": {
+      "na": "Governed; tests do not publish one"
+    },
+    "mpg": {
+      "combined": 16,
+      "unit": "mpg",
+      "kind": "epa",
+      "src": "https://www.kbb.com/gmc/canyon-crew-cab/2023/at4x",
+      "note": "EPA combined, AT4X on all-terrain tires; road trims do better"
+    },
+    "built": {
+      "na": "GM publishes no Canyon-only production split from the Chevrolet Colorado"
+    },
+    "versions": [
+      {
+        "name": "Elevation",
+        "detail": "The base trim at $38,890 in 2023 ($42,900 in 2026 dollars) — no more work-truck Canyon"
+      },
+      {
+        "name": "Denali",
+        "detail": "Wood, leather and the big screens — the luxury play, continued"
+      },
+      {
+        "name": "AT4X",
+        "detail": "Multimatic DSSV dampers, front and rear lockers and a Baja mode; the Edition 1 launched at $64,845 ($71,600)"
+      }
+    ],
+    "predecessor": {
+      "name": "GMC Canyon (second generation)",
+      "id": "gmc-canyon-2nd-gen"
+    },
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Chevrolet Colorado",
+        "id": null
+      },
+      {
+        "name": "GMC Sierra (T1XX)",
+        "id": "gmc-sierra-t1xx"
+      }
+    ],
+    "quick": "One engine, one cab, aimed straight uphill — the Canyon stopped being a small work truck and became a scaled-down Sierra with a $64,845 flagship.",
+    "story": [
+      "The 2023 redesign made the Canyon's ambitions explicit: crew cab only, a wider track, a 3/4-scale Sierra face, and a single engine — the 310-hp, 430-lb-ft 2.7-liter TurboMax — for every trim from the $38,890 Elevation (about $42,900 in 2026 dollars) to the AT4X Edition 1 at $64,845 ($71,600). Consumer Reports clocked 60 mph in 6.9 seconds, quick for the class, and the AT4X added Multimatic spool-valve dampers, twin lockers and a Baja mode that made it the Colorado ZR2's better-dressed twin at 2,254 kg (4,970 lb).",
+      "What vanished was the entry point: no V6 option, no diesel, no extended cab, and a base price $11,000 up on the old truck's. GMC's bet is that mid-size buyers now shop like full-size ones — on trim, tech and capability theater — and the segment's direction suggests the house wins. Early used examples are now surfacing off lease; the TurboMax has been solid in the Sierra since 2019, the 8-speed behind it unremarkable in the good sense, and the AT4X's dampers are the one line item worth a specialist's inspection before money changes hands."
+    ],
+    "articles": [],
+    "photo": null,
+    "match": [
+      "GMC Canyon 2023",
+      "Canyon AT4X",
+      "Canyon TurboMax"
+    ]
   }
 ];

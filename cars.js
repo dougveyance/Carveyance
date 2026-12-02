@@ -58831,20 +58831,33 @@ const CARS = [
     },
     "versions": [
       {
-        "name": "4.3 V6",
-        "power": {
-          "hp": 200,
-          "note": "Vortec 4300"
-        },
-        "detail": "The base engine, 1500 series only"
-      },
-      {
         "name": "5.7 V8",
         "power": {
           "hp": 245,
           "note": "Vortec 5700"
         },
         "detail": "The volume engine across all 3 weight ratings"
+      },
+      {
+        "name": "4.3 V6",
+        "power": {
+          "hp": 200,
+          "note": "Vortec 4300"
+        },
+        "detail": "The base engine, 1500 series only",
+        "weight": {
+          "kg": 2105,
+          "lb": 4641,
+          "note": "1500 Cargo",
+          "src": "https://www.kbb.com/gmc/savana-1500-cargo/1996/specs"
+        },
+        "mpg": {
+          "combined": 14,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 1500 Cargo — 12 city/16 highway",
+          "src": "https://www.kbb.com/gmc/savana-1500-cargo/1996/specs"
+        }
       },
       {
         "name": "6.5 turbodiesel",
@@ -58956,44 +58969,13 @@ const CARS = [
     },
     "versions": [
       {
-        "name": "4.8/5.3/6.0 V8",
-        "power": {
-          "hp": 300,
-          "note": "The 6.0, later 323 hp"
-        },
-        "detail": "The 2003–2020 gas workhorses"
-      },
-      {
-        "name": "8.1 V8",
-        "power": {
-          "hp": 340,
-          "note": "2003–2005"
-        },
-        "detail": "The short-lived big-block option"
-      },
-      {
-        "name": "6.6 Duramax V8 diesel",
-        "power": {
-          "hp": 250,
-          "note": "2006–2016"
-        },
-        "detail": "The heavy-duty diesel era"
-      },
-      {
-        "name": "2.8 Duramax I4 diesel",
-        "power": {
-          "hp": 181,
-          "note": "2017–2022"
-        },
-        "detail": "The small-diesel experiment, dropped for 2023"
-      },
-      {
         "name": "4.3 V6 LV1",
         "power": {
           "hp": 276,
-          "note": "From 2018"
+          "note": "298 lb-ft — today's standard engine",
+          "src": "https://www.gmc.com/vans/savana/cargo"
         },
-        "detail": "Today's standard engine"
+        "detail": "Today's standard engine; the figures shown are for the 2026 2500 Cargo"
       },
       {
         "name": "6.6 V8 L8T",
@@ -59001,7 +58983,39 @@ const CARS = [
           "hp": 401,
           "note": "From 2021"
         },
-        "detail": "464 lb-ft and 4,536-kg (10,000-lb) towing — the strongest engine ever in this van"
+        "detail": "464 lb-ft and 4,536-kg (10,000-lb) towing — the strongest engine ever in this van (heavy-duty, so no EPA rating)"
+      },
+      {
+        "name": "4.8/5.3/6.0 V8",
+        "power": {
+          "hp": 300,
+          "note": "The 6.0, later 323 hp"
+        },
+        "detail": "The 2003–2020 gas workhorses (heavy-duty, so no EPA rating)"
+      },
+      {
+        "name": "8.1 V8",
+        "power": {
+          "hp": 340,
+          "note": "2003–2005"
+        },
+        "detail": "The short-lived big-block option (heavy-duty, so no EPA rating)"
+      },
+      {
+        "name": "6.6 Duramax V8 diesel",
+        "power": {
+          "hp": 250,
+          "note": "2006–2016"
+        },
+        "detail": "The heavy-duty diesel era (heavy-duty, so no EPA rating)"
+      },
+      {
+        "name": "2.8 Duramax I4 diesel",
+        "power": {
+          "hp": 181,
+          "note": "2017–2022"
+        },
+        "detail": "The small-diesel experiment, dropped for 2023 (heavy-duty, so no EPA rating)"
       }
     ],
     "predecessor": {

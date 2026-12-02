@@ -56044,7 +56044,13 @@ const CARS = [
       "It sold better than its reviews — 54,348 the first year, a best of 64,708 in 2019, nearly 250,000 in all — but the math never worked. The trucklet sat at the bottom of a lineup Ford was pushing upmarket, and when Ford wound down its India manufacturing in September 2021, the EcoSport lost its factory. US sales ended in mid-2022 with no successor; the cheapest Fords became the Maverick pickup and Bronco Sport, both bigger, both better, both more expensive. The EcoSport remains the oddest kind of used bargain: a city-sized high-seat runabout whose 2.0 AWD versions are honest, slow, cheap transport — and whose 1.0s are best test-driven with a skeptic's ear."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {
+      "file": "2018_Ford_EcoSport_SE_4WD,_Front_Right,_09-25-2020.jpg",
+      "credit": "SsmIntrigue",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "pos": ""
+    },
     "match": [
       "Ford EcoSport",
       "EcoSport"
@@ -56171,7 +56177,13 @@ const CARS = [
       "The number was the problem. Ford had never tested the C-Max on the EPA cycle — a loophole let it reuse the sleeker Fusion Hybrid's figures — and when Consumer Reports measured 37 mpg, the unraveling began. Ford cut the rating to 43 in August 2013 and mailed owners $550; an internal audit cut it again to 40 in June 2014, with more checks, and the Energi fell to 38 mpg, 88 MPGe and 19 miles of range. The car underneath was never the scandal, and that is the used-market opportunity: sales slid every year until production ended in 2018, 142,838 in all, leaving a quick, roomy, deeply unfashionable hybrid that costs thousands less than the Toyota that outlived it."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {
+      "file": "Ford_C-MAX_Hybrid_(14425062540).jpg",
+      "credit": "Rutger van der Maar",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "pos": ""
+    },
     "match": [
       "Ford C-Max",
       "C-Max",

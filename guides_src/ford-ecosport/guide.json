@@ -127,25 +127,25 @@
  },
  "photos": {
   "hub-hero": {
-   "credit": "TBD",
-   "page": "",
-   "license": "",
-   "licenseUrl": "",
-   "alt": ""
+   "credit": "Kevauto",
+   "page": "https://commons.wikimedia.org/wiki/File:2018_Ford_EcoSport_front_2.24.18.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "alt": "A black Ford EcoSport parked on a wet street in Queens, New York"
   },
   "ch1-hero": {
-   "credit": "TBD",
-   "page": "",
-   "license": "",
-   "licenseUrl": "",
-   "alt": ""
+   "credit": "Bull-Doser",
+   "page": "https://commons.wikimedia.org/wiki/File:2018_Ford_EcoSport_(MIAS_'17).jpg",
+   "license": "Public domain",
+   "licenseUrl": "https://commons.wikimedia.org/wiki/File:2018_Ford_EcoSport_(MIAS_'17).jpg",
+   "alt": "A black 2018 Ford EcoSport on the Ford stand at the 2017 Montreal auto show"
   },
   "ch2-hero": {
-   "credit": "TBD",
-   "page": "",
-   "license": "",
-   "licenseUrl": "",
-   "alt": ""
+   "credit": "Zytonits",
+   "page": "https://commons.wikimedia.org/wiki/File:2018_Ford_EcoSport_1_(32543810532).jpg",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "alt": "A copper Ford EcoSport under the lights on an auto-show stand"
   }
  },
  "find": {

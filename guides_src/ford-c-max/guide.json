@@ -154,25 +154,25 @@
  },
  "photos": {
   "hub-hero": {
-   "credit": "TBD",
-   "page": "",
-   "license": "",
-   "licenseUrl": "",
-   "alt": ""
+   "credit": "© M 93 / Wikimedia Commons",
+   "page": "https://commons.wikimedia.org/wiki/File:Ford_C-Max_Hybrid_SE_(II)_%E2%80%93_f_26072025.jpg",
+   "license": "CC BY-SA 3.0 DE",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+   "alt": "A gray Ford C-Max Hybrid SE parked on a street"
   },
   "ch1-hero": {
-   "credit": "TBD",
-   "page": "",
-   "license": "",
-   "licenseUrl": "",
-   "alt": ""
+   "credit": "Dwight Burdette",
+   "page": "https://commons.wikimedia.org/wiki/File:Ford_C-Max_Hybrid_Automobile_on_Display_at_the_Entrance_to_the_Ford_Michigan_Assembly_Plant.JPG",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "alt": "A Ford C-Max Hybrid displayed on an arch at the entrance to Ford's Michigan Assembly plant in Wayne"
   },
   "ch2-hero": {
-   "credit": "TBD",
-   "page": "",
-   "license": "",
-   "licenseUrl": "",
-   "alt": ""
+   "credit": "Mariordo - Mario Roberto Durán Ortiz",
+   "page": "https://commons.wikimedia.org/wiki/File:Ford_C_Max_Energi_PHEV_with_badging_WAS_2011_897.jpg",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "alt": "A silver Ford C-Max Energi with its badge at the 2011 Washington Auto Show"
   }
  },
  "find": {

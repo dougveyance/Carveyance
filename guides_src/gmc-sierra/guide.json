@@ -1,0 +1,273 @@
+{
+ "id": "gmc-sierra",
+ "make": "GMC",
+ "model": "Sierra",
+ "years": "2014–2026",
+ "byline": "Douglas James",
+ "published": "2026-12-02",
+ "updated": "2026-12-02",
+ "cars": [
+  "gmc-sierra-k2xx",
+  "gmc-sierra-t1xx",
+  "gmc-sierra-hd-t1",
+  "gmc-sierra-ev"
+ ],
+ "shop": {
+  "cargurus": "d116"
+ },
+ "chapters": [
+  "2019-2026",
+  "2014-2018",
+  "hd-and-ev",
+  "used-checklist"
+ ],
+ "series": {
+  "p53": {
+   "name": "5.3 V8",
+   "color": "#9aa5b1"
+  },
+  "p62": {
+   "name": "6.2 V8",
+   "color": "#2E6E96"
+  },
+  "p27": {
+   "name": "2.7 Turbo",
+   "color": "#9aa5b1"
+  },
+  "p30": {
+   "name": "3.0 Duramax",
+   "color": "#1d7f6e"
+  },
+  "pev": {
+   "name": "Sierra EV, Max Power",
+   "color": "#8a4fbf"
+  },
+  "phd": {
+   "name": "HD Duramax",
+   "color": "#e05c2a"
+  },
+  "s14": {
+   "name": "2014",
+   "color": "#9aa5b1"
+  },
+  "s18": {
+   "name": "2018",
+   "color": "#9aa5b1"
+  },
+  "s19": {
+   "name": "2019, new truck",
+   "color": "#2E6E96"
+  },
+  "s22": {
+   "name": "2022",
+   "color": "#9aa5b1"
+  },
+  "s24": {
+   "name": "2024",
+   "color": "#2E6E96"
+  },
+  "s25": {
+   "name": "2025, the record",
+   "color": "#e05c2a"
+  },
+  "m53": {
+   "name": "5.3 V8, 4WD",
+   "color": "#9aa5b1"
+  },
+  "m62": {
+   "name": "6.2 V8",
+   "color": "#2E6E96"
+  },
+  "m27": {
+   "name": "2.7 Turbo, 2WD",
+   "color": "#9aa5b1"
+  },
+  "m30": {
+   "name": "3.0 Duramax, 2WD",
+   "color": "#1d7f6e"
+  }
+ },
+ "charts": {
+  "power": {
+   "n": 1,
+   "title": "The horsepower staircase",
+   "sub": "Peak output by engine, 2014 to today.",
+   "source": "GM specifications",
+   "bars": [
+    [
+     "p27",
+     310,
+     "310 hp"
+    ],
+    [
+     "p53",
+     355,
+     "355 hp"
+    ],
+    [
+     "p62",
+     420,
+     "420 hp"
+    ],
+    [
+     "phd",
+     470,
+     "470 hp"
+    ],
+    [
+     "pev",
+     754,
+     "754 hp"
+    ]
+   ]
+  },
+  "sales": {
+   "n": 2,
+   "title": "Up and to the right",
+   "sub": "US Sierra sales by calendar year, HD included — 2025 set the nameplate's all-time record.",
+   "source": "GM sales reports via GoodCarBadCar",
+   "bars": [
+    [
+     "s14",
+     211833,
+     "211,833"
+    ],
+    [
+     "s18",
+     219554,
+     "219,554"
+    ],
+    [
+     "s19",
+     232325,
+     "232,325"
+    ],
+    [
+     "s22",
+     241521,
+     "241,521"
+    ],
+    [
+     "s24",
+     324734,
+     "324,734"
+    ],
+    [
+     "s25",
+     353347,
+     "353,347"
+    ]
+   ]
+  },
+  "mpg": {
+   "n": 3,
+   "title": "EPA combined, by engine",
+   "sub": "Current-generation figures — the diesel is the economy play.",
+   "source": "US EPA figures",
+   "bars": [
+    [
+     "m62",
+     17,
+     "17 mpg"
+    ],
+    [
+     "m53",
+     17,
+     "17 mpg"
+    ],
+    [
+     "m27",
+     21,
+     "21 mpg"
+    ],
+    [
+     "m30",
+     26,
+     "26 mpg"
+    ]
+   ]
+  }
+ },
+ "photos": {
+  "hub-hero": {
+   "credit": "GMC",
+   "alt": "A GMC Sierra Denali Ultimate driving a coastal highway at sunset"
+  },
+  "ch1-hero": {
+   "credit": "GMC",
+   "alt": "A gray GMC Sierra AT4X AEV Edition parked in high-desert terrain"
+  },
+  "ch2-hero": {
+   "credit": "Kevauto",
+   "page": "https://commons.wikimedia.org/wiki/File:2018_GMC_Sierra_1500_SLT,_front_5.19.20.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "alt": "A white 2018 GMC Sierra 1500 SLT parked at North Hempstead Beach Park in New York"
+  },
+  "ch3-hero": {
+   "credit": "GMC",
+   "alt": "The GMC Sierra EV lineup — Denali, AT4 and Elevation — parked in a row"
+  },
+  "ch4-hero": {
+   "credit": "GMC",
+   "alt": "A close-up of the Duramax badge on a GMC Sierra HD hood"
+  }
+ },
+ "find": {
+  "picker": [
+   {
+    "model": "Sierra 1500",
+    "years": "2019–2026",
+    "ch": "2019-2026"
+   },
+   {
+    "model": "Sierra 1500",
+    "years": "2014–2018",
+    "ch": "2014-2018"
+   },
+   {
+    "model": "Sierra HD / EV",
+    "years": "2015–2026",
+    "ch": "hd-and-ev"
+   }
+  ],
+  "terms": {
+   "": [
+    "Sierra",
+    "GMC Sierra",
+    "Sierra 1500",
+    "full-size truck",
+    "half-ton"
+   ],
+   "2019-2026": [
+    "MultiPro tailgate",
+    "CarbonPro",
+    "AT4",
+    "AT4X",
+    "Denali Ultimate",
+    "Super Cruise",
+    "3.0 Duramax"
+   ],
+   "2014-2018": [
+    "K2XX",
+    "EcoTec3",
+    "8-speed shudder",
+    "Sierra Denali 6.2"
+   ],
+   "hd-and-ev": [
+    "Sierra 2500HD",
+    "Sierra 3500HD",
+    "Duramax",
+    "Sierra EV",
+    "CrabWalk"
+   ],
+   "used-checklist": [
+    "used Sierra",
+    "Sierra problems",
+    "AFM lifter",
+    "transmission shudder",
+    "DEF"
+   ]
+  }
+ }
+}

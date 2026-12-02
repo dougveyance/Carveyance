@@ -36224,5 +36224,586 @@ const CARS_INDEX = [
    "pos": "",
    "fit": ""
   }
+ },
+ {
+  "id": "gmc-sierra-gmt400",
+  "name": "GMC Sierra (GMT400)",
+  "aka": [
+   "Sierra 1500",
+   "Sierra SLE",
+   "Sierra SLT",
+   "K1500"
+  ],
+  "make": "GMC",
+  "maker": "General Motors (Fort Wayne, Pontiac East and Oshawa plants)",
+  "years": "1988–1998",
+  "start": 1988,
+  "body": "Full-size pickup — regular, extended and crew cabs; the cleanly drawn truck the industry still calls by its platform code",
+  "engine": "4.3 V6; 5.0, 5.7 and 7.4 V8s; 6.2 and 6.5 diesels",
+  "country": "United States",
+  "quick": "The 1988 GMT400 gave GMC's truck a single name — Sierra — and a clean, lasting shape. The 1996 Vortec engines made the late ones the keepers.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive; part-time 4-wheel drive (K models)",
+  "gearbox": "5-speed manual or 4-speed automatic",
+  "specsFor": "1992 Sierra K1500 SLE 5.7",
+  "guide": null,
+  "shop": {
+   "cargurus": "d116"
+  },
+  "hp": 210,
+  "kg": 2069,
+  "kgNote": "Period figure for a 5.7 truck; regular cabs ran lighter",
+  "lbs": 4562,
+  "z60": {
+   "sec": 9.5,
+   "kind": "estimated",
+   "note": "Period V8 road tests clustered between 9 and 12 seconds"
+  },
+  "top": {
+   "mph": 100,
+   "kind": "estimated",
+   "note": "Governed; nobody asked for more from a 1990s pickup"
+  },
+  "mpg": {
+   "combined": 14,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "estimated",
+   "note": "Period EPA-method figures for the 5.7 ran 12–16"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "gmc-yukon-gmt400",
+    "name": "GMC Yukon (GMT400)"
+   },
+   {
+    "id": null,
+    "name": "GMC Suburban"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "GMC C/K (Rounded Line)"
+  },
+  "next": {
+   "id": "gmc-sierra-gmt800",
+   "name": "GMC Sierra (GMT800)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/gmc-sierra-gmt400.jpg?v=edf1f2c8",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "gmc-sierra-gmt800",
+  "name": "GMC Sierra (GMT800)",
+  "aka": [
+   "Sierra 1500",
+   "Sierra C3",
+   "Sierra Denali",
+   "Sierra Classic"
+  ],
+  "make": "GMC",
+  "maker": "General Motors (Fort Wayne, Pontiac and Oshawa plants)",
+  "years": "1999–2007",
+  "start": 1999,
+  "body": "Full-size pickup; the last year ran alongside its replacement wearing a Classic badge",
+  "engine": "4.3 V6; 4.8, 5.3 and 6.0 V8s",
+  "country": "United States",
+  "quick": "The GMT800 modernized the Sierra and invented the luxury-truck playbook: the 2002 Sierra Denali had AWD, a 6.0 V8 and 4-wheel steering when rivals were still selling vinyl floors.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive; 4-wheel drive; full-time AWD on the Denali",
+  "gearbox": "4-speed automatic (5-speed manual on base trucks)",
+  "specsFor": "2003 Sierra 1500 SLT 5.3 4WD",
+  "guide": null,
+  "shop": {
+   "cargurus": "d116"
+  },
+  "hp": 285,
+  "kg": 2218,
+  "kgNote": "Curb weight, 5.3 4WD",
+  "lbs": 4890,
+  "z60": {
+   "sec": 8.5,
+   "kind": "estimated",
+   "note": "5.3 4WD; the Denali ran the low 7s"
+  },
+  "top": {
+   "mph": 98,
+   "kind": "estimated",
+   "note": "Governed, tire-rated"
+  },
+  "mpg": {
+   "combined": 16,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "5.3 4WD, 14 city / 18 highway"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "GMC Yukon"
+   },
+   {
+    "id": null,
+    "name": "GMC Sierra HD"
+   }
+  ],
+  "prev": {
+   "id": "gmc-sierra-gmt400",
+   "name": "GMC Sierra (GMT400)"
+  },
+  "next": {
+   "id": "gmc-sierra-gmt900",
+   "name": "GMC Sierra (GMT900)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/gmc-sierra-gmt800.jpg?v=1711032f",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "gmc-sierra-gmt900",
+  "name": "GMC Sierra (GMT900)",
+  "aka": [
+   "Sierra 1500",
+   "Sierra SLE",
+   "Sierra SLT",
+   "Sierra Denali",
+   "Sierra Hybrid"
+  ],
+  "make": "GMC",
+  "maker": "General Motors (Fort Wayne, Pontiac East, Silao)",
+  "years": "2007–2013",
+  "start": 2007,
+  "body": "Full-size pickup with the stiffest structure and cleanest interior GM trucks had yet seen",
+  "engine": "4.3 V6; 4.8, 5.3 and 6.2 V8s; 6.0 two-mode hybrid",
+  "country": "United States",
+  "quick": "The GMT900 Sierra gave the Denali real teeth — a 403-hp 6.2 and a 6.3-second 0-60 — then rode out the financial crisis that remade GM around trucks exactly like it.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive; 4-wheel drive; AWD on the Denali",
+  "gearbox": "4- and 6-speed automatics",
+  "specsFor": "2007 Sierra Denali 6.2",
+  "guide": null,
+  "shop": {
+   "cargurus": "d116"
+  },
+  "hp": 403,
+  "kg": 2404,
+  "kgNote": "Approximate; Denali crew cab AWD",
+  "lbs": 5300,
+  "z60": {
+   "sec": 6.3,
+   "kind": "claimed",
+   "note": "GM's figure for the Denali; period road tests matched it"
+  },
+  "top": {
+   "mph": 110,
+   "kind": "estimated",
+   "note": "Governed"
+  },
+  "mpg": {
+   "combined": 16,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "6.2 2WD, 14 city / 20 highway"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "GMC Yukon"
+   },
+   {
+    "id": null,
+    "name": "GMC Acadia"
+   }
+  ],
+  "prev": {
+   "id": "gmc-sierra-gmt800",
+   "name": "GMC Sierra (GMT800)"
+  },
+  "next": {
+   "id": "gmc-sierra-k2xx",
+   "name": "GMC Sierra (K2XX)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/gmc-sierra-gmt900.jpg?v=77cc8740",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "gmc-sierra-k2xx",
+  "name": "GMC Sierra (K2XX)",
+  "aka": [
+   "Sierra 1500",
+   "Sierra SLT",
+   "Sierra Denali",
+   "Sierra All Terrain",
+   "Sierra Elevation"
+  ],
+  "make": "GMC",
+  "maker": "General Motors (Fort Wayne and Silao)",
+  "years": "2014–2018",
+  "start": 2014,
+  "body": "Full-size pickup — squarer, quieter, aluminum-hooded",
+  "engine": "EcoTec3 4.3 V6, 5.3 V8, 6.2 V8 — all direct-injected with cylinder deactivation",
+  "country": "United States",
+  "quick": "The K2XX Sierra brought direct injection, an aluminum hood and a $25,085 base sticker — about $35,600 today — and quietly sold 1.1 million trucks in 5 years.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive; 4-wheel drive",
+  "gearbox": "6-speed automatic; 8-speed with the 6.2 from 2015",
+  "specsFor": "2016 Sierra SLT 5.3 crew cab 4WD",
+  "guide": null,
+  "shop": {
+   "cargurus": "d116"
+  },
+  "hp": 355,
+  "kg": 2404,
+  "kgNote": "Approximate; crew cab 4WD",
+  "lbs": 5300,
+  "z60": {
+   "sec": 6.7,
+   "kind": "tested",
+   "note": "Car and Driver, on the mechanically identical Silverado 5.3 crew"
+  },
+  "top": {
+   "mph": 110,
+   "kind": "estimated",
+   "note": "Governed"
+  },
+  "mpg": {
+   "combined": 18,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "5.3 4WD, 16 city / 22 highway"
+  },
+  "built": {
+   "count": 1095149,
+   "approx": true,
+   "note": "US Sierra sales, 2014–2018 calendar years, HD included — GM reports them together"
+  },
+  "alongside": [
+   {
+    "id": null,
+    "name": "GMC Canyon"
+   },
+   {
+    "id": null,
+    "name": "GMC Yukon"
+   }
+  ],
+  "prev": {
+   "id": "gmc-sierra-gmt900",
+   "name": "GMC Sierra (GMT900)"
+  },
+  "next": {
+   "id": "gmc-sierra-t1xx",
+   "name": "GMC Sierra (T1XX)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/gmc-sierra-k2xx.jpg?v=236501a4",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "gmc-sierra-t1xx",
+  "name": "GMC Sierra (T1XX)",
+  "aka": [
+   "Sierra 1500",
+   "Sierra AT4",
+   "Sierra AT4X",
+   "Sierra Denali",
+   "Sierra Denali Ultimate",
+   "Sierra Elevation"
+  ],
+  "make": "GMC",
+  "maker": "General Motors (Fort Wayne, Silao, Oshawa)",
+  "years": "2019–present",
+  "start": 2019,
+  "body": "Full-size pickup with the industry's first carbon-fiber bed option and a tailgate that folds 6 ways",
+  "engine": "2.7 turbo 4; 5.3 and 6.2 V8s; 3.0 Duramax diesel inline-6",
+  "country": "United States",
+  "quick": "The T1XX Sierra finally split from its Chevy twin on substance — MultiPro tailgate, carbon-fiber bed, Super Cruise — and rode the strategy to the nameplate's best sales year ever in 2025.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive; 4-wheel drive",
+  "gearbox": "8- and 10-speed automatics",
+  "specsFor": "2019 Sierra Denali 6.2",
+  "guide": null,
+  "shop": {
+   "cargurus": "d116"
+  },
+  "hp": 420,
+  "kg": 2359,
+  "kgNote": "Approximate; Denali crew 4WD",
+  "lbs": 5200,
+  "z60": {
+   "sec": 6.2,
+   "kind": "tested",
+   "note": "Edmunds; Car and Driver saw 5.4 from the twin Silverado High Country"
+  },
+  "top": {
+   "mph": 112,
+   "kind": "estimated",
+   "note": "Governed"
+  },
+  "mpg": {
+   "combined": 17,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "5.3 crew 4WD; the 6.2 rates 17 as well"
+  },
+  "built": {
+   "count": 1949602,
+   "approx": true,
+   "note": "US Sierra sales, 2019–2025 calendar years, HD and EV included; 353,347 in 2025 was the nameplate's best year ever"
+  },
+  "alongside": [
+   {
+    "id": "gmc-sierra-ev",
+    "name": "GMC Sierra EV"
+   },
+   {
+    "id": "gmc-sierra-hd-t1",
+    "name": "GMC Sierra HD"
+   },
+   {
+    "id": null,
+    "name": "GMC Hummer EV"
+   }
+  ],
+  "prev": {
+   "id": "gmc-sierra-k2xx",
+   "name": "GMC Sierra (K2XX)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/gmc-sierra-t1xx.jpg?v=a9cb49be",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "gmc-sierra-ev",
+  "name": "GMC Sierra EV",
+  "aka": [
+   "Sierra EV Denali",
+   "Sierra EV Denali Edition 1",
+   "Sierra EV AT4",
+   "Sierra EV Elevation"
+  ],
+  "make": "GMC",
+  "maker": "General Motors (Factory ZERO, Detroit-Hamtramck)",
+  "years": "2024–present",
+  "start": 2024,
+  "body": "Full-size electric pickup on GM's Ultium platform, with a pass-through MidGate and a front eTrunk",
+  "engine": "Dual electric motors; about 205 kWh of battery",
+  "country": "United States",
+  "quick": "GMC's electric Sierra launched at $99,495 with 754 hp, 440 miles of range and a sideways party trick — then spent its second year learning to cost what trucks cost.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "e4WD with 4-wheel steering, CrabWalk included",
+  "gearbox": "Single-speed",
+  "specsFor": "2024 Sierra EV Denali Edition 1",
+  "guide": null,
+  "shop": null,
+  "hp": 754,
+  "kg": 3992,
+  "kgNote": "Curb weight — more than 2 GMT400s",
+  "lbs": 8800,
+  "z60": {
+   "sec": 4.5,
+   "kind": "claimed",
+   "note": "GM's figure in Max Power mode"
+  },
+  "top": {
+   "mph": 110,
+   "kind": "estimated",
+   "note": "Governed, as EV trucks are"
+  },
+  "mpg": {
+   "combined": 64,
+   "city": null,
+   "hwy": null,
+   "unit": "mpge",
+   "kind": "epa",
+   "note": "Extended Range figure; EPA range 440 miles for the Edition 1"
+  },
+  "built": {
+   "count": 1788,
+   "approx": true,
+   "note": "First-year US sales, 2024; volumes ramped with cheaper trims for 2025–26"
+  },
+  "alongside": [
+   {
+    "id": "gmc-sierra-t1xx",
+    "name": "GMC Sierra (T1XX)"
+   },
+   {
+    "id": null,
+    "name": "GMC Hummer EV"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/gmc-sierra-ev.jpg?v=3fc23f60",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "gmc-sierra-hd-k2",
+  "name": "GMC Sierra HD (2015–2019)",
+  "aka": [
+   "Sierra 2500HD",
+   "Sierra 3500HD",
+   "Sierra HD Denali",
+   "Sierra HD All Terrain"
+  ],
+  "make": "GMC",
+  "maker": "General Motors (Flint Assembly)",
+  "years": "2015–2019",
+  "start": 2015,
+  "body": "Heavy-duty pickup — 2500 and 3500, single and dual rear wheels",
+  "engine": "6.0 Vortec gas V8; 6.6 Duramax turbo-diesel V8",
+  "country": "United States",
+  "quick": "The K2-era Sierra HD is the used diesel sweet spot: the 2017-on L5P Duramax made 445 hp and 910 lb-ft and shed its predecessor's emissions-era baggage.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive; 4-wheel drive",
+  "gearbox": "6-speed automatics (Allison with the Duramax)",
+  "specsFor": "2017 Sierra 2500HD Denali Duramax",
+  "guide": null,
+  "shop": null,
+  "hp": 445,
+  "kg": 3447,
+  "kgNote": "Approximate; diesel crew 4WD",
+  "lbs": 7600,
+  "z60": {
+   "sec": 7.0,
+   "kind": "estimated",
+   "note": "Unloaded; nobody buys it for this"
+  },
+  "top": {
+   "mph": 98,
+   "kind": "estimated",
+   "note": "Governed"
+  },
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": "gmc-sierra-k2xx",
+    "name": "GMC Sierra (K2XX)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Sierra HD (GMT900 era)"
+  },
+  "next": {
+   "id": "gmc-sierra-hd-t1",
+   "name": "GMC Sierra HD (2020–present)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/gmc-sierra-hd-k2.jpg?v=d55d8e99",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "gmc-sierra-hd-t1",
+  "name": "GMC Sierra HD (2020–present)",
+  "aka": [
+   "Sierra 2500HD",
+   "Sierra 3500HD",
+   "Sierra HD AT4",
+   "Sierra HD AT4X",
+   "Sierra HD Denali Ultimate"
+  ],
+  "make": "GMC",
+  "maker": "General Motors (Flint Assembly)",
+  "years": "2020–present",
+  "start": 2020,
+  "body": "Heavy-duty pickup — visually split from the 1500 for the first time, and physically enormous",
+  "engine": "6.6 gas V8; 6.6 Duramax turbo-diesel V8",
+  "country": "United States",
+  "quick": "The current Sierra HD tows up to 36,000 lb with a 470-hp, 975-lb-ft Duramax — numbers that were semi-truck territory a generation ago, wrapped in massaging seats if you tick Denali Ultimate.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive; 4-wheel drive",
+  "gearbox": "6-speed (gas, to 2023) and Allison 10-speed automatics",
+  "specsFor": "2024 Sierra 2500HD Denali Duramax",
+  "guide": null,
+  "shop": null,
+  "hp": 470,
+  "kg": 3629,
+  "kgNote": "Approximate; diesel crew 4WD",
+  "lbs": 8000,
+  "z60": {
+   "sec": 6.9,
+   "kind": "estimated",
+   "note": "Unloaded; absurd for something this size"
+  },
+  "top": {
+   "mph": 98,
+   "kind": "estimated",
+   "note": "Governed"
+  },
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": "gmc-sierra-t1xx",
+    "name": "GMC Sierra (T1XX)"
+   }
+  ],
+  "prev": {
+   "id": "gmc-sierra-hd-k2",
+   "name": "GMC Sierra HD (2015–2019)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/gmc-sierra-hd-t1.jpg?v=ed5968a0",
+   "pos": "",
+   "fit": ""
+  }
  }
 ];

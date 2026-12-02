@@ -1,0 +1,146 @@
+{
+ "id": "gmc-canyon",
+ "make": "GMC",
+ "model": "Canyon",
+ "years": "2015–2026",
+ "byline": "Douglas James",
+ "published": "2026-12-02",
+ "updated": "2026-12-02",
+ "cars": [
+  "gmc-canyon-2nd-gen",
+  "gmc-canyon-3rd-gen"
+ ],
+ "shop": {
+  "cargurus": "d103"
+ },
+ "chapters": [
+  "2023-2026",
+  "2015-2022",
+  "used-checklist"
+ ],
+ "series": {
+  "p35": {
+   "name": "3.5 I5 (2004)",
+   "color": "#9aa5b1"
+  },
+  "p53": {
+   "name": "5.3 V8 (2009–12)",
+   "color": "#9aa5b1"
+  },
+  "p36": {
+   "name": "3.6 V6 (2015–22)",
+   "color": "#2E6E96"
+  },
+  "p27": {
+   "name": "2.7 TurboMax (2023–)",
+   "color": "#e05c2a"
+  },
+  "c04": {
+   "name": "2004 Canyon SL",
+   "color": "#9aa5b1"
+  },
+  "c23": {
+   "name": "2023 Elevation",
+   "color": "#2E6E96"
+  },
+  "c23x": {
+   "name": "2023 AT4X Edition 1",
+   "color": "#e05c2a"
+  },
+  "m36": {
+   "name": "3.6 V6, 4WD crew",
+   "color": "#2E6E96"
+  },
+  "mdsl": {
+   "name": "2.8 Duramax",
+   "color": "#1d7f6e"
+  },
+  "m27": {
+   "name": "2.7 TurboMax, AT4X",
+   "color": "#e05c2a"
+  }
+ },
+ "charts": {
+  "power": {
+   "n": 1,
+   "title": "4 roads to 300 horsepower",
+   "sub": "Peak output by headline engine, 2004 to today.",
+   "source": "GM specifications",
+   "bars": [
+    ["p35", 220, "220 hp"],
+    ["p53", 300, "300 hp"],
+    ["p36", 305, "305 hp"],
+    ["p27", 310, "310 hp"]
+   ]
+  },
+  "price": {
+   "n": 2,
+   "title": "The upmarket march",
+   "sub": "Base and flagship stickers in 2026 dollars — the work truck left the building.",
+   "source": "Original MSRPs, CPI-adjusted",
+   "bars": [
+    ["c04", 29700, "$29,700"],
+    ["c23", 42900, "$42,900"],
+    ["c23x", 71600, "$71,600"]
+   ]
+  },
+  "mpg": {
+   "n": 3,
+   "title": "EPA combined, by engine",
+   "sub": "The departed diesel still owns the economy crown; the AT4X pays a tire tax.",
+   "source": "US EPA figures",
+   "bars": [
+    ["m27", 16, "16 mpg"],
+    ["m36", 20, "20 mpg"],
+    ["mdsl", 23, "23 mpg"]
+   ]
+  }
+ },
+ "photos": {
+  "hub-hero": "TBD",
+  "ch1-hero": "TBD",
+  "ch2-hero": "TBD",
+  "ch3-hero": "TBD"
+ },
+ "find": {
+  "picker": [
+   {
+    "model": "Canyon",
+    "years": "2023–2026",
+    "ch": "2023-2026"
+   },
+   {
+    "model": "Canyon",
+    "years": "2015–2022",
+    "ch": "2015-2022"
+   }
+  ],
+  "terms": {
+   "": [
+    "Canyon",
+    "GMC Canyon",
+    "mid-size truck",
+    "midsize pickup"
+   ],
+   "2023-2026": [
+    "Canyon AT4X",
+    "TurboMax",
+    "Multimatic DSSV",
+    "Canyon Denali 2023"
+   ],
+   "2015-2022": [
+    "Canyon Duramax",
+    "Canyon diesel",
+    "Canyon Denali",
+    "Canyon V6"
+   ],
+   "used-checklist": [
+    "used Canyon",
+    "Canyon problems",
+    "8-speed shudder",
+    "DEF",
+    "Duramax service"
+   ]
+  }
+ }
+}

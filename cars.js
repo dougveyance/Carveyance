@@ -57898,7 +57898,13 @@ const CARS = [
       "The gamble became a franchise. A Denali trim arrived for 2011 and a heavy facelift for 2013, and when the all-new, smaller Acadia launched in 2017, dealers kept selling the old big one as the Acadia Limited for a year because customers kept asking for it. Used, the things to know are the era's GM habits: the 3.6's timing chains stretch when oil changes were skipped, and the transmission's wave plate is the known weak point on high-mile examples."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {
+      "file": "GMC Acadia.JPG",
+      "credit": "Bull-Doser",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:GMC_Acadia.JPG",
+      "pos": ""
+    },
     "match": [
       "GMC Acadia 2007",
       "Acadia Lambda",
@@ -58007,7 +58013,13 @@ const CARS = [
       "The market's verdict was more complicated. Families who had loved the Acadia precisely for its size drifted to the Chevy Traverse, which kept the big footprint, and Acadia sales settled around 50,000 a year — solid, not spectacular. That ambivalence is the used buyer's gain: a 2018–2021 V6 Acadia is one of the cheapest ways into a 310-hp, 6-second 3-row, and the known checks are short — the 3.6's oil-change history, the 9-speed's software updates, and the usual GM infotainment gremlins."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {
+      "file": "2017 GMC Acadia front 3.23.18.jpg",
+      "credit": "Kevauto",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "pos": ""
+    },
     "match": [
       "GMC Acadia 2017",
       "Acadia C1XX",

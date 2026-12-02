@@ -163,7 +163,13 @@
    "credit": "GMC",
    "alt": "A white 2026 GMC Acadia Denali Ultimate in profile on a country road"
   },
-  "ch2-hero": "TBD",
+  "ch2-hero": {
+   "credit": "Kevauto",
+   "page": "https://commons.wikimedia.org/wiki/File:2017_GMC_Acadia_front_3.23.18.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "alt": "A silver 2017 GMC Acadia SLT parked on a street in Queens, New York"
+  },
   "ch3-hero": {
    "credit": "GMC",
    "alt": "A driver using Super Cruise hands-free in a 2026 GMC Acadia Denali Ultimate"

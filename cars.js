@@ -56909,7 +56909,9 @@ const CARS = [
       "The strategy worked beyond argument. Sierra sales climbed nearly every year of the T1XX run — 232,325 in 2019 to 324,734 in 2024 and a record 353,347 in 2025, almost 2 million trucks across the generation counting the HDs and the new EV. Somewhere in those years the Sierra stopped being the junior partner; GMC now routinely outsells its own history, and roughly 1 in 5 Sierras leaves the lot as a Denali. Used, the math is simple: the 5.3 SLT is the value, the Duramax is the long-hauler, and the early 2019 trucks carry the usual first-year software grumbles the checklist covers."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {
+      "credit": "GMC"
+    },
     "match": [
       "GMC Sierra T1XX",
       "Sierra AT4",
@@ -57032,7 +57034,9 @@ const CARS = [
       "Year 1 was a boutique exercise: 1,788 US sales, partly because almost nobody cross-shops 6-figure pickups. The correction came fast — for 2025 the Denali added Extended Range and Max Range versions from $91,995, and the lineup stretched down to an Elevation trim near $62,400, while range options ran from 390 to the mid-400s of miles. The bet underneath is the same one GMC made with the first Denali in 2001: that truck buyers will pay for the premium version of the future once it stops being a concept — and judging by the Sierra nameplate's record 2025, the brand can afford the patience."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {
+      "credit": "GMC"
+    },
     "match": [
       "Sierra EV",
       "Sierra EV Denali",
@@ -57166,7 +57170,9 @@ const CARS = [
       "These are the heavy trucks the 10-year used window likes best. The Allison-backed diesels tow 15,000-plus pounds without drama, the interiors share the K2 half-ton's honest layout, and a Denali HD delivers the leather-lined-anvil experience for a fraction of today's six-figure stickers. The checklist items are the class standards — DEF-system health, lift-pump history on diesels, frame rust by region — and the L5P trucks in particular have settled into a reputation the Duramax faithful state plainly: the one to own."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {
+      "credit": "GMC"
+    },
     "match": [
       "Sierra 2500HD",
       "Sierra HD Duramax",
@@ -57302,7 +57308,9 @@ const CARS = [
       "That 36,000-pound figure deserves a second look: it is roughly the weight of 9 Ford Flexes, moved by a pickup truck with a back seat bigger than most sedans'. The HDs now account for about a third of all Sierra sales — 108,127 of 2024's 324,734 — because the segment quietly became both work fleet and luxury flagship at once. Used examples in the 10-year window hold value stubbornly; the gas 6.6 is the budget pick for plow and ranch duty, while the Duramax carries the premium and, with DEF records in hand, earns it."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {
+      "credit": "GMC"
+    },
     "match": [
       "Sierra 2500HD",
       "Sierra 3500HD",

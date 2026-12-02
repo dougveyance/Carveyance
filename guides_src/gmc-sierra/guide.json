@@ -190,18 +190,12 @@
  },
  "photos": {
   "hub-hero": {
-   "credit": "TBD",
-   "page": "",
-   "license": "",
-   "licenseUrl": "",
-   "alt": ""
+   "credit": "GMC",
+   "alt": "A GMC Sierra Denali Ultimate driving a coastal highway at sunset"
   },
   "ch1-hero": {
-   "credit": "TBD",
-   "page": "",
-   "license": "",
-   "licenseUrl": "",
-   "alt": ""
+   "credit": "GMC",
+   "alt": "A gray GMC Sierra AT4X AEV Edition parked in high-desert terrain"
   },
   "ch2-hero": {
    "credit": "TBD",
@@ -211,18 +205,12 @@
    "alt": ""
   },
   "ch3-hero": {
-   "credit": "TBD",
-   "page": "",
-   "license": "",
-   "licenseUrl": "",
-   "alt": ""
+   "credit": "GMC",
+   "alt": "The GMC Sierra EV lineup — Denali, AT4 and Elevation — parked in a row"
   },
   "ch4-hero": {
-   "credit": "TBD",
-   "page": "",
-   "license": "",
-   "licenseUrl": "",
-   "alt": ""
+   "credit": "GMC",
+   "alt": "A close-up of the Duramax badge on a GMC Sierra HD hood"
   }
  },
  "find": {

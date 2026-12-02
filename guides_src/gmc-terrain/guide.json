@@ -1,0 +1,161 @@
+{
+ "id": "gmc-terrain",
+ "make": "GMC",
+ "model": "Terrain",
+ "years": "2018–2026",
+ "byline": "Douglas James",
+ "published": "2026-12-02",
+ "updated": "2026-12-02",
+ "cars": [
+  "gmc-terrain-2nd-gen",
+  "gmc-terrain-3rd-gen"
+ ],
+ "shop": {
+  "cargurus": "d2042"
+ },
+ "chapters": [
+  "2025-2026",
+  "2018-2024",
+  "used-checklist"
+ ],
+ "series": {
+  "p16": {
+   "name": "1.6 Diesel (2018–19)",
+   "color": "#1d7f6e"
+  },
+  "p15": {
+   "name": "1.5 Turbo (2018–24)",
+   "color": "#9aa5b1"
+  },
+  "p15b": {
+   "name": "1.5 Turbo (2025–)",
+   "color": "#e05c2a"
+  },
+  "p20": {
+   "name": "2.0 Turbo (2018–19)",
+   "color": "#2E6E96"
+  },
+  "s10": {
+   "name": "2010, launch",
+   "color": "#9aa5b1"
+  },
+  "s15": {
+   "name": "2015",
+   "color": "#9aa5b1"
+  },
+  "s18": {
+   "name": "2018, the peak",
+   "color": "#2E6E96"
+  },
+  "s21": {
+   "name": "2021, chip crisis",
+   "color": "#e05c2a"
+  },
+  "s23": {
+   "name": "2023",
+   "color": "#9aa5b1"
+  },
+  "m15f": {
+   "name": "1.5 Turbo, FWD (2025)",
+   "color": "#e05c2a"
+  },
+  "m15a": {
+   "name": "1.5 Turbo, AWD (2025)",
+   "color": "#9aa5b1"
+  },
+  "m20": {
+   "name": "2.0 Turbo, AWD (2018)",
+   "color": "#2E6E96"
+  },
+  "mdsl": {
+   "name": "1.6 Diesel, FWD (2018)",
+   "color": "#1d7f6e"
+  }
+ },
+ "charts": {
+  "power": {
+   "n": 1,
+   "title": "The engine menu, 2018 to today",
+   "sub": "Peak output by engine — the 252-hp 2.0 Turbo lasted 2 years; the 1.5 outlived everything.",
+   "source": "GM specifications",
+   "bars": [
+    ["p16", 137, "137 hp"],
+    ["p15", 170, "170 hp"],
+    ["p15b", 175, "175 hp"],
+    ["p20", 252, "252 hp"]
+   ]
+  },
+  "sales": {
+   "n": 2,
+   "title": "Twice past 100,000",
+   "sub": "US Terrain sales by calendar year — a 2018 peak, a chip-crisis trough, and a steady climb back.",
+   "source": "GM sales reports via CarSalesBase",
+   "bars": [
+    ["s10", 60519, "60,519"],
+    ["s15", 112030, "112,030"],
+    ["s18", 114311, "114,311"],
+    ["s21", 47488, "47,488"],
+    ["s23", 71856, "71,856"]
+   ]
+  },
+  "mpg": {
+   "n": 3,
+   "title": "EPA combined, by engine",
+   "sub": "The short-lived diesel still owns the economy crown.",
+   "source": "US EPA figures",
+   "bars": [
+    ["m20", 23, "23 mpg"],
+    ["m15a", 25, "25 mpg"],
+    ["m15f", 27, "27 mpg"],
+    ["mdsl", 32, "32 mpg"]
+   ]
+  }
+ },
+ "photos": {
+  "hub-hero": "TBD",
+  "ch1-hero": "TBD",
+  "ch2-hero": "TBD",
+  "ch3-hero": "TBD"
+ },
+ "find": {
+  "picker": [
+   {
+    "model": "Terrain",
+    "years": "2025–2026",
+    "ch": "2025-2026"
+   },
+   {
+    "model": "Terrain",
+    "years": "2018–2024",
+    "ch": "2018-2024"
+   }
+  ],
+  "terms": {
+   "": [
+    "Terrain",
+    "GMC Terrain",
+    "compact SUV",
+    "compact crossover"
+   ],
+   "2025-2026": [
+    "Terrain Elevation",
+    "Terrain AT4",
+    "Terrain Denali 2026",
+    "15-inch screen"
+   ],
+   "2018-2024": [
+    "Terrain diesel",
+    "Terrain 2.0T",
+    "9-speed",
+    "push-button shifter"
+   ],
+   "used-checklist": [
+    "used Terrain",
+    "Terrain problems",
+    "oil consumption",
+    "9-speed update",
+    "stop-start"
+   ]
+  }
+ }
+}

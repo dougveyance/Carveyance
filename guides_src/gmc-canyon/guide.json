@@ -137,13 +137,19 @@
   }
  },
  "photos": {
-  "hub-hero": "TBD",
+  "hub-hero": {
+   "want": "A 2023–2026 Canyon AT4 or Denali, front three-quarter, outdoors"
+  },
   "ch1-hero": {
    "credit": "Carveyance",
    "alt": "A red 2026 GMC Canyon AT4 with its hood raised on the GMC stand at the 2026 LA Auto Show"
   },
-  "ch2-hero": "TBD",
-  "ch3-hero": "TBD"
+  "ch2-hero": {
+   "want": "A 2015–2022 Canyon, ideally a Denali or Duramax crew cab"
+  },
+  "ch3-hero": {
+   "want": "A Canyon engine bay or interior detail"
+  }
  },
  "find": {
   "picker": [

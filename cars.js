@@ -36065,6 +36065,10 @@ const CARS = [
   },
   {
     "id": "gmc-yukon-gmt400",
+    "family": {
+      "id": "gmc-yukon",
+      "name": "GMC Yukon"
+    },
     "name": "GMC Yukon (first generation)",
     "aka": [
       "GMT400",
@@ -36128,7 +36132,7 @@ const CARS = [
     "predecessor": null,
     "successor": {
       "name": "GMC Yukon (GMT800)",
-      "id": null
+      "id": "gmc-yukon-gmt800"
     },
     "quick": "The Tahoe's GMC twin on GM's GMT400 bones — and for its first years you could only have it as a 2-door, a format the full-size SUV world has since abandoned entirely.",
     "story": [
@@ -57340,6 +57344,466 @@ const CARS = [
       "Sierra 3500HD",
       "Sierra HD Denali Ultimate",
       "36000"
+    ]
+  },
+  {
+    "id": "gmc-yukon-gmt800",
+    "family": {
+      "id": "gmc-yukon",
+      "name": "GMC Yukon"
+    },
+    "name": "GMC Yukon (GMT800)",
+    "aka": [
+      "GMT800",
+      "Yukon XL",
+      "Yukon Denali"
+    ],
+    "make": "GMC",
+    "maker": "General Motors (Arlington, Texas)",
+    "country": "United States",
+    "years": "2000–2006",
+    "start": 2000,
+    "end": 2006,
+    "shop": null,
+    "body": "4-door full-size SUV",
+    "engine": "4.8, 5.3 or 6.0-liter small-block V8",
+    "drive": "Rear-wheel drive, 4-wheel drive or full-time AWD",
+    "gearbox": "4-speed automatic",
+    "specsFor": "2001 Yukon Denali, 6.0 V8, AWD",
+    "power": {
+      "hp": 320,
+      "note": "The Denali's 6.0 V8; 365 lb-ft of torque",
+      "src": "https://www.cars.com/research/gmc-yukon-2001/specs/6358"
+    },
+    "weight": {
+      "kg": 2461,
+      "lb": 5425,
+      "note": "Curb weight, Denali AWD",
+      "src": "https://www.edmunds.com/gmc/yukon/2001/st-100001195/features-specs"
+    },
+    "zero60": {
+      "sec": 7.5,
+      "kind": "estimated",
+      "note": "Period instrumented tests are scarce; simulation estimate",
+      "src": "https://www.motormatchup.com/catalog/GMC/Yukon/2001/Denali-4DR-4X4"
+    },
+    "top": {
+      "na": "Governed low and never a number anyone published"
+    },
+    "mpg": {
+      "combined": 12,
+      "unit": "mpg",
+      "kind": "epa",
+      "src": "https://fueleconomy.gov/feg/bymodel/2002_GMC_Yukon.shtml",
+      "note": "EPA combined, 2002 Denali AWD"
+    },
+    "built": {
+      "na": "GM published no Yukon-only production; US sales of Yukon and Yukon XL together ran about 127,000 in 2005 alone"
+    },
+    "versions": [
+      {
+        "name": "5.3 V8",
+        "power": {
+          "hp": 285,
+          "note": "The Vortec 5300"
+        },
+        "detail": "The volume Yukon — SLE and SLT trims, from $32,450 in 2001 ($61,600 in 2026 dollars)"
+      },
+      {
+        "name": "4.8 V8",
+        "power": {
+          "hp": 275,
+          "note": "The Vortec 4800"
+        },
+        "detail": "The base engine, mostly rear-drive fleet trucks"
+      },
+      {
+        "name": "Yukon XL",
+        "detail": "The Suburban-length twin in 1500 and 2500 series; the 2500 carried the 6.0, or the 8.1-liter big-block for serious towing"
+      }
+    ],
+    "predecessor": {
+      "name": "GMC Yukon (first generation)",
+      "id": "gmc-yukon-gmt400"
+    },
+    "successor": {
+      "name": "GMC Yukon (GMT900)",
+      "id": "gmc-yukon-gmt900"
+    },
+    "alongside": [
+      {
+        "name": "GMC Sierra (GMT800)",
+        "id": "gmc-sierra-gmt800"
+      },
+      {
+        "name": "Chevrolet Tahoe",
+        "id": null
+      }
+    ],
+    "quick": "The Yukon that invented the Denali formula — a 320-hp 6.0, full-time AWD and a leather-lined cabin, one rung below the Escalade it shared everything with.",
+    "story": [
+      "GM's GMT800 platform arrived for 2000 with a hydroformed frame and a coil-sprung 5-link rear axle, and the Yukon stopped riding like the pickup it technically still was. The news, though, was the 2001 Denali: a 320-hp 6.0-liter V8, full-time all-wheel drive and nearly every option as standard, for $46,150 — about $87,600 in 2026 dollars, which not coincidentally was Escalade money minus the jewelry. It worked. The Denali went from a trim package to a franchise, and a quarter of a century later it still outsells most of the luxury brands it undercuts.",
+      "The honest buys were cheaper. An SLE with the 285-hp 5.3 started at $32,450 ($61,600 today) and did everything the Denali did at 9/10ths the pace, and the Suburban-length Yukon XL added a yard of cargo floor for a small premium. These are 20-year-old trucks now, so condition is everything — but the small-blocks shrug off 200,000 miles when the maintenance was done, which is why clean ones still change hands briskly."
+    ],
+    "articles": [],
+    "photo": {
+      "file": "01-06_GMC_Yukon_XL_Denali.jpg",
+      "credit": "IFCAR",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:01-06_GMC_Yukon_XL_Denali.jpg",
+      "pos": ""
+    },
+    "match": [
+      "GMC Yukon GMT800",
+      "Yukon Denali 2001",
+      "Yukon XL 2500"
+    ]
+  },
+  {
+    "id": "gmc-yukon-gmt900",
+    "family": {
+      "id": "gmc-yukon",
+      "name": "GMC Yukon"
+    },
+    "name": "GMC Yukon (GMT900)",
+    "aka": [
+      "GMT900",
+      "Yukon Hybrid",
+      "Yukon XL"
+    ],
+    "make": "GMC",
+    "maker": "General Motors (Arlington, Texas)",
+    "country": "United States",
+    "years": "2007–2014",
+    "start": 2007,
+    "end": 2014,
+    "shop": null,
+    "body": "4-door full-size SUV",
+    "engine": "4.8, 5.3 or 6.2-liter V8, or 6.0 two-mode hybrid",
+    "drive": "Rear-wheel drive, 4-wheel drive or AWD",
+    "gearbox": "4- or 6-speed automatic",
+    "specsFor": "2007 Yukon Denali, 6.2 V8, AWD",
+    "power": {
+      "hp": 380,
+      "note": "The 6.2 L92; raised to 403 hp from 2009",
+      "src": "https://consumerguide.com/used/2007-14-gmc-yukondenali"
+    },
+    "weight": {
+      "kg": 2545,
+      "lb": 5610,
+      "note": "Curb weight as tested by Car and Driver",
+      "src": "https://www.tahoeforum.com/threads/short-take-review-2007-gmc-yukon-denali.71"
+    },
+    "zero60": {
+      "sec": 6.2,
+      "kind": "tested",
+      "note": "Car and Driver, April 2006",
+      "src": "https://www.tahoeforum.com/threads/short-take-review-2007-gmc-yukon-denali.71"
+    },
+    "top": {
+      "na": "Governed; period tests did not publish one"
+    },
+    "mpg": {
+      "combined": 14,
+      "unit": "mpg",
+      "kind": "epa",
+      "src": "https://mpgbuddy.com/cars/gmc/yukon-denali-1500-awd/2007",
+      "note": "EPA combined, Denali AWD; 12 city, 18 highway"
+    },
+    "built": {
+      "count": 517957,
+      "approx": true,
+      "note": "US sales of Yukon and Yukon XL, calendar 2007–2014; GM published no production split",
+      "src": "https://goodcarbadcar.net/gmc-yukon-sales-figures"
+    },
+    "versions": [
+      {
+        "name": "5.3 V8",
+        "power": {
+          "hp": 320,
+          "note": "The volume engine"
+        },
+        "detail": "SLE and SLT; most of the trucks on the used market"
+      },
+      {
+        "name": "Yukon Hybrid",
+        "power": {
+          "hp": 332,
+          "note": "6.0 V8 two-mode hybrid"
+        },
+        "detail": "2008–2013; the first full-size hybrid SUV, 20 mpg city when the regular truck managed 12"
+      },
+      {
+        "name": "Yukon XL",
+        "detail": "Suburban-length; 1500 and 2500 series, the long-load family default"
+      }
+    ],
+    "predecessor": {
+      "name": "GMC Yukon (GMT800)",
+      "id": "gmc-yukon-gmt800"
+    },
+    "successor": {
+      "name": "GMC Yukon (K2XX)",
+      "id": "gmc-yukon-k2xx"
+    },
+    "alongside": [
+      {
+        "name": "GMC Sierra (GMT900)",
+        "id": "gmc-sierra-gmt900"
+      },
+      {
+        "name": "Chevrolet Tahoe",
+        "id": null
+      }
+    ],
+    "quick": "The generation that survived $4 gas and the financial crisis — and gave the Denali a 403-hp Corvette-adjacent 6.2 while it was at it.",
+    "story": [
+      "The GMT900 Yukon landed for 2007 with the best timing in the world and the worst. The truck itself was excellent — stiffer, quieter, handsomer, with a Denali that now packed a 380-hp 6.2 (403 from 2009) and ran to 60 in 6.2 seconds in Car and Driver's hands, embarrassing the previous Escalade. Then gas hit $4 and the economy fell over. Yukon sales dropped from 63,428 in 2007 to 29,411 in 2009, and GM's answer was the strangest Yukon ever: a two-mode hybrid co-developed with Chrysler and BMW that returned 20 mpg in the city, a 65% improvement, in a truck that could still tow 2,722 kg (6,000 lb).",
+      "A 2007 Denali stickered at $47,115 — about $76,400 in 2026 dollars — and today the same truck is a $12,000-to-$18,000 proposition, which makes it one of the cheapest ways into 403 hp and 8 seats that exists. The things to check are the things that age: Active Fuel Management lifters on the 5.3, dash cracks, and the hybrid's battery, which is a fascinating conversation piece until you price a replacement."
+    ],
+    "articles": [],
+    "photo": {
+      "file": "10-14 GMC Yukon.jpg",
+      "credit": "MercurySable99",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "pos": ""
+    },
+    "match": [
+      "GMC Yukon GMT900",
+      "Yukon Denali 403",
+      "Yukon Hybrid"
+    ]
+  },
+  {
+    "id": "gmc-yukon-k2xx",
+    "family": {
+      "id": "gmc-yukon",
+      "name": "GMC Yukon"
+    },
+    "name": "GMC Yukon (K2XX)",
+    "aka": [
+      "K2XX",
+      "Yukon XL",
+      "Yukon Denali"
+    ],
+    "make": "GMC",
+    "maker": "General Motors (Arlington, Texas)",
+    "country": "United States",
+    "years": "2015–2020",
+    "start": 2015,
+    "end": 2020,
+    "shop": {
+      "cargurus": "d130"
+    },
+    "body": "4-door full-size SUV",
+    "engine": "5.3 or 6.2-liter EcoTec3 V8",
+    "drive": "Rear-wheel drive or 4-wheel drive",
+    "gearbox": "6-, 8- or 10-speed automatic",
+    "specsFor": "2015 Yukon Denali, 6.2 V8, 4WD",
+    "power": {
+      "hp": 420,
+      "note": "The 6.2 EcoTec3; 460 lb-ft",
+      "src": "https://www.edmunds.com/gmc/yukon/2015/st-200677155/features-specs"
+    },
+    "weight": {
+      "kg": 2606,
+      "lb": 5746,
+      "note": "Curb weight, Denali 4WD",
+      "src": "https://www.edmunds.com/gmc/yukon/2015/st-200677155/features-specs"
+    },
+    "zero60": {
+      "sec": 5.5,
+      "kind": "tested",
+      "note": "Car and Driver, 2015 Denali 6.2",
+      "src": "https://thetruthaboutcars.com/2015/01/capsule-review-2015-gmc-yukon-denali/"
+    },
+    "top": {
+      "na": "Governed; contemporary tests did not publish one"
+    },
+    "mpg": {
+      "combined": 16,
+      "unit": "mpg",
+      "kind": "epa",
+      "src": "https://edmunds.com/gmc/yukon/2015/features-specs",
+      "note": "EPA combined, Denali 6.2 4WD"
+    },
+    "built": {
+      "count": 467709,
+      "approx": true,
+      "note": "US sales of Yukon and Yukon XL, calendar 2015–2020; GM published no production split",
+      "src": "https://goodcarbadcar.net/gmc-yukon-sales-figures"
+    },
+    "versions": [
+      {
+        "name": "5.3 V8",
+        "power": {
+          "hp": 355,
+          "note": "The volume engine"
+        },
+        "detail": "SLE and SLT; 7.1 seconds to 60 in Car and Driver's Tahoe test of the same drivetrain"
+      },
+      {
+        "name": "Yukon XL Denali",
+        "detail": "The 224-inch flagship; Car and Driver ran 0–60 in 5.8 seconds at 2,733 kg (6,025 lb)"
+      },
+      {
+        "name": "10-speed",
+        "detail": "Denali 6.2 models adopted the 10-speed automatic for 2018, retiring the shudder-prone 8-speed"
+      }
+    ],
+    "predecessor": {
+      "name": "GMC Yukon (GMT900)",
+      "id": "gmc-yukon-gmt900"
+    },
+    "successor": {
+      "name": "GMC Yukon (T1XX)",
+      "id": "gmc-yukon-t1xx"
+    },
+    "alongside": [
+      {
+        "name": "GMC Sierra (K2XX)",
+        "id": "gmc-sierra-k2xx"
+      },
+      {
+        "name": "Chevrolet Tahoe",
+        "id": null
+      }
+    ],
+    "quick": "The Yukon that made 420 hp a family-hauler number — and quietly became one of the best used-SUV values GM ever built.",
+    "story": [
+      "The 2015 redesign gave the Yukon the K2XX treatment that was working so well on the Sierra: a stiffer frame, direct-injected EcoTec3 V8s, and a cabin that finally matched the price. The Denali's 420-hp 6.2 shoved 2,606 kg (5,746 lb) to 60 mph in 5.5 seconds in Car and Driver's testing — sports-sedan pace from a truck with 3 rows and a trailer hitch. Buyers noticed; family sales climbed from about 74,000 in 2015 to over 90,000 in 2016, and the Denali mix kept rising the whole run.",
+      "An SLE opened at $47,740 in 2015 ($67,700 in 2026 dollars) and a Denali 4WD at $67,520 ($95,800), which is exactly why the used math works now: the depreciation already happened to somebody else. The homework is the same as any GM truck of this era — Active Fuel Management lifters on both engines, the 8-speed's torque-converter shudder on 2015–2019 Denalis (the Mobil 1 LV ATF HP flush bulletin applies here too), and the condensers and magnetic dampers that cost real money when they let go."
+    ],
+    "articles": [],
+    "photo": {
+      "file": "2020 GMC Yukon XL Denali 4WD in Satin Steel Metallic, front left.jpg",
+      "credit": "Mr.choppers",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "pos": ""
+    },
+    "match": [
+      "GMC Yukon K2XX",
+      "Yukon Denali 2015",
+      "Yukon XL 6.2"
+    ]
+  },
+  {
+    "id": "gmc-yukon-t1xx",
+    "family": {
+      "id": "gmc-yukon",
+      "name": "GMC Yukon"
+    },
+    "name": "GMC Yukon (T1XX)",
+    "aka": [
+      "T1XX",
+      "Yukon AT4",
+      "Denali Ultimate",
+      "Yukon XL"
+    ],
+    "make": "GMC",
+    "maker": "General Motors (Arlington, Texas)",
+    "country": "United States",
+    "years": "2021–present",
+    "start": 2021,
+    "end": null,
+    "shop": {
+      "cargurus": "d130"
+    },
+    "body": "4-door full-size SUV",
+    "engine": "5.3 or 6.2-liter V8, or 3.0-liter Duramax diesel inline-6",
+    "drive": "Rear-wheel drive or 4-wheel drive",
+    "gearbox": "10-speed automatic",
+    "specsFor": "2021 Yukon Denali, 6.2 V8, 4WD",
+    "power": {
+      "hp": 420,
+      "note": "The 6.2 V8; 460 lb-ft",
+      "src": "https://www.thedrive.com/new-cars/39396/2021-gmc-yukon-denali-review-one-of-the-best-suvs-but-is-it-really-a-better-buy-than-a-tahoe"
+    },
+    "weight": {
+      "kg": 2643,
+      "lb": 5827,
+      "note": "Curb weight, Denali 4WD",
+      "src": "https://www.kbb.com/gmc/yukon/2021/specs/"
+    },
+    "zero60": {
+      "sec": 6.0,
+      "kind": "tested",
+      "note": "Car and Driver, 2021 Denali 6.2",
+      "src": "https://news.yahoo.com/tested-2021-gmc-yukon-denali-120000306.html"
+    },
+    "top": {
+      "na": "Governed; tests do not publish one"
+    },
+    "mpg": {
+      "combined": 16,
+      "unit": "mpg",
+      "kind": "epa",
+      "src": "https://www.fueleconomy.gov/feg/bymodel/2021_GMC_Yukon.shtml",
+      "note": "EPA combined, 6.2 4WD; the Duramax diesel manages 22"
+    },
+    "built": {
+      "count": 336220,
+      "approx": true,
+      "note": "US sales of Yukon and Yukon XL, calendar 2021–2024; GM published no production split",
+      "src": "https://goodcarbadcar.net/gmc-yukon-sales-figures"
+    },
+    "versions": [
+      {
+        "name": "5.3 V8",
+        "power": {
+          "hp": 355,
+          "note": "The volume engine"
+        },
+        "detail": "18 mpg combined with 4WD; the sensible default"
+      },
+      {
+        "name": "3.0 Duramax",
+        "power": {
+          "hp": 277,
+          "note": "305 hp and 495 lb-ft from the 2025 refresh"
+        },
+        "detail": "The quiet overachiever — 22 mpg combined with 4WD, 6 better than the 6.2"
+      },
+      {
+        "name": "AT4",
+        "detail": "The off-road trim; 4WD, 2-speed transfer case and all-terrain rubber, joined by a luxury AT4 Ultimate for 2025"
+      },
+      {
+        "name": "Denali Ultimate",
+        "detail": "From 2023; massaging seats, 16.8-inch screen from 2025, and a sticker north of $100,000"
+      }
+    ],
+    "predecessor": {
+      "name": "GMC Yukon (K2XX)",
+      "id": "gmc-yukon-k2xx"
+    },
+    "successor": null,
+    "alongside": [
+      {
+        "name": "GMC Sierra (T1XX)",
+        "id": "gmc-sierra-t1xx"
+      },
+      {
+        "name": "Chevrolet Tahoe",
+        "id": null
+      }
+    ],
+    "quick": "The first Yukon with an independent rear end — which sounds like a spec-sheet footnote and is actually the whole story: more room, better ride, and a third row adults use voluntarily.",
+    "story": [
+      "The 2021 Yukon's headline was hidden under the floor: an independent rear suspension, the first in the model's history, which dropped the cargo deck, freed up 10 inches of third-row legroom and taught 2,643 kg (5,827 lb) of SUV to ride like something expensive. Car and Driver's 6.2 Denali hit 60 in 6.0 seconds, but the smarter engine is the 3.0-liter Duramax diesel — 22 mpg combined against the big V8's 16, with identical torque. The 2025 refresh leaned in, pushing the diesel to 305 hp and 495 lb-ft and offering it in every trim including the new AT4 Ultimate.",
+      "Pricing tells you what the Yukon has become. A 2021 SLE opened at $50,700 ($62,900 in 2026 dollars); the 2025 refresh deleted the SLE and SLT entirely, made Elevation the base trim at $68,895, and sent the Denali Ultimate past $100,000. GMC sold 87,402 Yukons in 2024 — the nameplate's best year since the GMT900 era — which suggests nobody is blinking at the invoice."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "GMC"
+    },
+    "match": [
+      "GMC Yukon T1XX",
+      "Yukon Denali 2021",
+      "Yukon Duramax",
+      "Yukon AT4"
     ]
   }
 ];

@@ -25451,7 +25451,7 @@ const CARS_INDEX = [
   "alongside": [],
   "prev": null,
   "next": {
-   "id": null,
+   "id": "gmc-yukon-gmt800",
    "name": "GMC Yukon (GMT800)"
   },
   "photo": {
@@ -36802,6 +36802,292 @@ const CARS_INDEX = [
   "next": null,
   "photo": {
    "card": "/assets/images/cars/gmc-sierra-hd-t1.jpg?v=ed5968a0",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "gmc-yukon-gmt800",
+  "name": "GMC Yukon (GMT800)",
+  "aka": [
+   "GMT800",
+   "Yukon XL",
+   "Yukon Denali"
+  ],
+  "make": "GMC",
+  "maker": "General Motors (Arlington, Texas)",
+  "years": "2000–2006",
+  "start": 2000,
+  "body": "4-door full-size SUV",
+  "engine": "4.8, 5.3 or 6.0-liter small-block V8",
+  "country": "United States",
+  "quick": "The Yukon that invented the Denali formula — a 320-hp 6.0, full-time AWD and a leather-lined cabin, one rung below the Escalade it shared everything with.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive, 4-wheel drive or full-time AWD",
+  "gearbox": "4-speed automatic",
+  "specsFor": "2001 Yukon Denali, 6.0 V8, AWD",
+  "guide": null,
+  "shop": null,
+  "hp": 320,
+  "kg": 2461,
+  "kgNote": "Curb weight, Denali AWD",
+  "lbs": 5425,
+  "z60": {
+   "sec": 7.5,
+   "kind": "estimated",
+   "note": "Period instrumented tests are scarce; simulation estimate"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 12,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 2002 Denali AWD"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "gmc-sierra-gmt800",
+    "name": "GMC Sierra (GMT800)"
+   },
+   {
+    "id": null,
+    "name": "Chevrolet Tahoe"
+   }
+  ],
+  "prev": {
+   "id": "gmc-yukon-gmt400",
+   "name": "GMC Yukon (first generation)"
+  },
+  "next": {
+   "id": "gmc-yukon-gmt900",
+   "name": "GMC Yukon (GMT900)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/gmc-yukon-gmt800.jpg?v=d61db423",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "gmc-yukon-gmt900",
+  "name": "GMC Yukon (GMT900)",
+  "aka": [
+   "GMT900",
+   "Yukon Hybrid",
+   "Yukon XL"
+  ],
+  "make": "GMC",
+  "maker": "General Motors (Arlington, Texas)",
+  "years": "2007–2014",
+  "start": 2007,
+  "body": "4-door full-size SUV",
+  "engine": "4.8, 5.3 or 6.2-liter V8, or 6.0 two-mode hybrid",
+  "country": "United States",
+  "quick": "The generation that survived $4 gas and the financial crisis — and gave the Denali a 403-hp Corvette-adjacent 6.2 while it was at it.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive, 4-wheel drive or AWD",
+  "gearbox": "4- or 6-speed automatic",
+  "specsFor": "2007 Yukon Denali, 6.2 V8, AWD",
+  "guide": null,
+  "shop": null,
+  "hp": 380,
+  "kg": 2545,
+  "kgNote": "Curb weight as tested by Car and Driver",
+  "lbs": 5610,
+  "z60": {
+   "sec": 6.2,
+   "kind": "tested",
+   "note": "Car and Driver, April 2006"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 14,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, Denali AWD; 12 city, 18 highway"
+  },
+  "built": {
+   "count": 517957,
+   "approx": true,
+   "note": "US sales of Yukon and Yukon XL, calendar 2007–2014; GM published no production split"
+  },
+  "alongside": [
+   {
+    "id": "gmc-sierra-gmt900",
+    "name": "GMC Sierra (GMT900)"
+   },
+   {
+    "id": null,
+    "name": "Chevrolet Tahoe"
+   }
+  ],
+  "prev": {
+   "id": "gmc-yukon-gmt800",
+   "name": "GMC Yukon (GMT800)"
+  },
+  "next": {
+   "id": "gmc-yukon-k2xx",
+   "name": "GMC Yukon (K2XX)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/gmc-yukon-gmt900.jpg?v=1357c0e3",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "gmc-yukon-k2xx",
+  "name": "GMC Yukon (K2XX)",
+  "aka": [
+   "K2XX",
+   "Yukon XL",
+   "Yukon Denali"
+  ],
+  "make": "GMC",
+  "maker": "General Motors (Arlington, Texas)",
+  "years": "2015–2020",
+  "start": 2015,
+  "body": "4-door full-size SUV",
+  "engine": "5.3 or 6.2-liter EcoTec3 V8",
+  "country": "United States",
+  "quick": "The Yukon that made 420 hp a family-hauler number — and quietly became one of the best used-SUV values GM ever built.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or 4-wheel drive",
+  "gearbox": "6-, 8- or 10-speed automatic",
+  "specsFor": "2015 Yukon Denali, 6.2 V8, 4WD",
+  "guide": null,
+  "shop": {
+   "cargurus": "d130"
+  },
+  "hp": 420,
+  "kg": 2606,
+  "kgNote": "Curb weight, Denali 4WD",
+  "lbs": 5746,
+  "z60": {
+   "sec": 5.5,
+   "kind": "tested",
+   "note": "Car and Driver, 2015 Denali 6.2"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 16,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, Denali 6.2 4WD"
+  },
+  "built": {
+   "count": 467709,
+   "approx": true,
+   "note": "US sales of Yukon and Yukon XL, calendar 2015–2020; GM published no production split"
+  },
+  "alongside": [
+   {
+    "id": "gmc-sierra-k2xx",
+    "name": "GMC Sierra (K2XX)"
+   },
+   {
+    "id": null,
+    "name": "Chevrolet Tahoe"
+   }
+  ],
+  "prev": {
+   "id": "gmc-yukon-gmt900",
+   "name": "GMC Yukon (GMT900)"
+  },
+  "next": {
+   "id": "gmc-yukon-t1xx",
+   "name": "GMC Yukon (T1XX)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/gmc-yukon-k2xx.jpg?v=6f12bc70",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "gmc-yukon-t1xx",
+  "name": "GMC Yukon (T1XX)",
+  "aka": [
+   "T1XX",
+   "Yukon AT4",
+   "Denali Ultimate",
+   "Yukon XL"
+  ],
+  "make": "GMC",
+  "maker": "General Motors (Arlington, Texas)",
+  "years": "2021–present",
+  "start": 2021,
+  "body": "4-door full-size SUV",
+  "engine": "5.3 or 6.2-liter V8, or 3.0-liter Duramax diesel inline-6",
+  "country": "United States",
+  "quick": "The first Yukon with an independent rear end — which sounds like a spec-sheet footnote and is actually the whole story: more room, better ride, and a third row adults use voluntarily.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or 4-wheel drive",
+  "gearbox": "10-speed automatic",
+  "specsFor": "2021 Yukon Denali, 6.2 V8, 4WD",
+  "guide": null,
+  "shop": {
+   "cargurus": "d130"
+  },
+  "hp": 420,
+  "kg": 2643,
+  "kgNote": "Curb weight, Denali 4WD",
+  "lbs": 5827,
+  "z60": {
+   "sec": 6.0,
+   "kind": "tested",
+   "note": "Car and Driver, 2021 Denali 6.2"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 16,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 6.2 4WD; the Duramax diesel manages 22"
+  },
+  "built": {
+   "count": 336220,
+   "approx": true,
+   "note": "US sales of Yukon and Yukon XL, calendar 2021–2024; GM published no production split"
+  },
+  "alongside": [
+   {
+    "id": "gmc-sierra-t1xx",
+    "name": "GMC Sierra (T1XX)"
+   },
+   {
+    "id": null,
+    "name": "Chevrolet Tahoe"
+   }
+  ],
+  "prev": {
+   "id": "gmc-yukon-k2xx",
+   "name": "GMC Yukon (K2XX)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/gmc-yukon-t1xx.jpg?v=cad770e8",
    "pos": "",
    "fit": ""
   }

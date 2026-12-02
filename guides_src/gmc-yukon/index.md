@@ -1,0 +1,30 @@
+---
+title: GMC Yukon Buyer's Guide
+seo: GMC Yukon Buyer's Guide (2015–2026): K2XX vs T1XX, Yukon XL, Denali, Diesel, Known Problems
+dek: America's family flagship in GMC trim — 420-hp Denalis, a diesel that sips, and a 2021 rear-suspension change that quietly rebuilt the whole truck. Here is which Yukon to buy, and what to check before you do.
+photo: hub-hero
+---
+The Yukon is what happened when GMC realized the family hauler could be the flagship. The 2015–2020 K2XX trucks gave it sports-sedan pace — Car and Driver ran a 420-hp Denali to 60 mph in 5.5 seconds — and the 2021 T1XX redesign gave it the thing no spec sheet sells: an independent rear suspension that freed 10 inches of third-row legroom, dropped the load floor and taught 2,643 kg (5,827 lb) to ride like a limousine. Add a 3.0-liter Duramax diesel that returns 22 mpg combined where the 6.2 manages 16, and the lineup now runs from honest 8-seater to the $100,000-plus Denali Ultimate.
+
+The used market is the good news. Yukons depreciate like the big SUVs they are, which means the $95,800-in-2026-dollars Denali of 2015 is now a mid-$20,000s truck. The known issues — lifters, a shuddering 8-speed, condensers — are specific and checkable, and the checklist covers every one.
+
+## Quick picks
+
+- **Best used buy:** a 2022–2023 Yukon SLT 5.3 — past the first-year electronics, before the 2025 price climb.
+- **The economy play:** the 3.0 Duramax — 22 mpg combined in a 3-row full-size, with the 6.2's torque.
+- **The value core:** a 2017–2019 Yukon or Yukon XL SLT with the lifter and transmission paper trail — flagship room at mid-size-crossover money.
+- **The flagship move:** a Denali Ultimate — massaging seats, Super Cruise, and the 16.8-inch screen from 2025.
+- **Approach with eyes open:** early K2XX trucks with untreated AFM lifter history, and any 2015–2019 Denali 8-speed without the fluid-flush bulletin done.
+
+## At a glance
+
+|  | K2XX (2015–20) | T1XX (2021–) |
+|---|---|---|
+| Volume V8 | 5.3, 355 hp | 5.3, 355 hp |
+| Top engine | 6.2, 420 hp | 6.2, 420 hp |
+| Diesel | — | 3.0 Duramax, 277–305 hp |
+| Rear suspension | Live axle | Independent |
+| Gearboxes | 6-, 8-, 10-speed | 10-speed |
+| EPA combined | 15–17 mpg | 15–22 mpg |
+
+[[chart:sales]]

@@ -56454,7 +56454,13 @@ const CARS = [
       "Quadrasteer deserved better than it got. The rear wheels steered up to 12 degrees, cutting the turning circle of a full-size pickup to something closer to a sedan's, and buyers ignored it almost completely because it cost thousands and looked like nothing. GM dropped it in 2005; nobody has brought the idea back to a gas pickup since. The GMT800 Sierra soldiered into 2007 wearing a Classic badge alongside its successor — GM's traditional overlap — and settled into its long afterlife as the default used truck of America: cheap, parts everywhere, and that 5.3 going 300,000 miles if you watch the oil."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {
+      "file": "03-06_GMC_Sierra.jpg",
+      "credit": "IFCAR",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:03-06_GMC_Sierra.jpg",
+      "pos": ""
+    },
     "match": [
       "GMC Sierra GMT800",
       "Sierra Denali Quadrasteer",
@@ -56612,7 +56618,13 @@ const CARS = [
       "Then the world ended. The GMT900 launched into $4 gas and the 2008 credit collapse, GM went through bankruptcy in the middle of this truck's run, and full-size pickup sales halved. The trucks themselves never deserved the timing — they towed more, rode better and rusted less than anything GM had built — and the used market figured it out years ago. A clean 5.3 GMT900 is arguably the best pure value in used American trucks: new enough to have stability control and real crash structure, old enough to cost half of what the badge now commands."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {
+      "file": "GMC_Sierra_crew_cab.jpg",
+      "credit": "IFCAR",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:GMC_Sierra_crew_cab.jpg",
+      "pos": ""
+    },
     "match": [
       "GMC Sierra GMT900",
       "Sierra Denali 6.2",
@@ -56746,7 +56758,13 @@ const CARS = [
       "The K2XX years were steady rather than dramatic — 211,833 sales in 2014 rising to 219,554 in 2018, about 1.1 million in all counting the HDs GM lumps into the figure. The trucks earned one asterisk: early 8-speed automatics had a shudder that took GM years and a fluid change to sort, which the used checklist covers. Otherwise this generation aged into exactly what it was designed to be — the respectable middle of the used-truck market, newer than the GMT900 bargains, cheaper than the touchscreen-era T1XX, with the 5.3 still going about its small-block business."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {
+      "file": "2018_GMC_Sierra_1500_SLT,_front_5.19.20.jpg",
+      "credit": "Kevauto",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "pos": ""
+    },
     "match": [
       "GMC Sierra K2XX",
       "Sierra 1500 2014",

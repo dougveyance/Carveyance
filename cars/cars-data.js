@@ -37091,5 +37091,210 @@ const CARS_INDEX = [
    "pos": "",
    "fit": ""
   }
+ },
+ {
+  "id": "gmc-acadia-1st-gen",
+  "name": "GMC Acadia (first generation)",
+  "aka": [
+   "Lambda platform",
+   "Acadia Limited",
+   "Acadia Denali"
+  ],
+  "make": "GMC",
+  "maker": "General Motors (Lansing, Michigan)",
+  "years": "2007–2016",
+  "start": 2007,
+  "body": "4-door, 3-row mid-size crossover",
+  "engine": "3.6-liter V6",
+  "country": "United States",
+  "quick": "GMC's first unibody anything — a 3-row crossover the size of a Yukon that drove like a big car, and promptly outsold most of the lineup.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or AWD",
+  "gearbox": "6-speed automatic",
+  "specsFor": "2007 Acadia SLE, 3.6 V6, FWD",
+  "guide": null,
+  "shop": null,
+  "hp": 275,
+  "kg": 2142,
+  "kgNote": "Curb weight, SLE FWD",
+  "lbs": 4722,
+  "z60": {
+   "sec": 7.6,
+   "kind": "estimated",
+   "note": "Simulation estimate; period tests ran around 8 seconds"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 19,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, FWD"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Chevrolet Traverse"
+   },
+   {
+    "id": null,
+    "name": "Buick Enclave"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "GMC Envoy"
+  },
+  "next": {
+   "id": "gmc-acadia-2nd-gen",
+   "name": "GMC Acadia (second generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/gmc-acadia-1st-gen.jpg?v=6cd6d772",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "gmc-acadia-2nd-gen",
+  "name": "GMC Acadia (second generation)",
+  "aka": [
+   "C1XX",
+   "Acadia All Terrain",
+   "Acadia Denali"
+  ],
+  "make": "GMC",
+  "maker": "General Motors (Spring Hill, Tennessee)",
+  "years": "2017–2023",
+  "start": 2017,
+  "body": "4-door, 3-row mid-size crossover",
+  "engine": "2.5 or 2.0-turbo inline-4, or 3.6-liter V6",
+  "country": "United States",
+  "quick": "GM put the Acadia on a diet — 700 lb lighter, 7 inches shorter — and built the quickest Acadia yet. Buyers mostly wanted the big one back.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or AWD",
+  "gearbox": "6- or 9-speed automatic",
+  "specsFor": "2017 Acadia Denali, 3.6 V6, AWD",
+  "guide": null,
+  "shop": {
+   "cargurus": "d925"
+  },
+  "hp": 310,
+  "kg": 1995,
+  "kgNote": "Curb weight as tested by Car and Driver, Denali AWD",
+  "lbs": 4399,
+  "z60": {
+   "sec": 6.1,
+   "kind": "tested",
+   "note": "Car and Driver, Denali AWD"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 21,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, Denali FWD; AWD runs 18 city, 25 highway"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "GMC Terrain"
+   },
+   {
+    "id": null,
+    "name": "Chevrolet Traverse"
+   }
+  ],
+  "prev": {
+   "id": "gmc-acadia-1st-gen",
+   "name": "GMC Acadia (first generation)"
+  },
+  "next": {
+   "id": "gmc-acadia-3rd-gen",
+   "name": "GMC Acadia (third generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/gmc-acadia-2nd-gen.jpg?v=4d1c20d9",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "gmc-acadia-3rd-gen",
+  "name": "GMC Acadia (third generation)",
+  "aka": [
+   "Acadia AT4",
+   "Acadia Elevation",
+   "Denali Ultimate"
+  ],
+  "make": "GMC",
+  "maker": "General Motors (Lansing, Michigan)",
+  "years": "2024–present",
+  "start": 2024,
+  "body": "4-door, 3-row mid-size crossover",
+  "engine": "2.5-liter turbocharged inline-4",
+  "country": "United States",
+  "quick": "The Acadia grew back. Ten inches longer, a 328-hp turbo 4 in place of the V6, and a Denali Ultimate crown — GMC admitting the 2017 diet was a mistake.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or AWD",
+  "gearbox": "8-speed automatic",
+  "specsFor": "2024 Acadia Elevation, 2.5 Turbo, AWD",
+  "guide": null,
+  "shop": {
+   "cargurus": "d925"
+  },
+  "hp": 328,
+  "kg": 2168,
+  "kgNote": "Curb weight as tested by Consumer Reports, Elevation AWD",
+  "lbs": 4780,
+  "z60": {
+   "sec": 7.6,
+   "kind": "tested",
+   "note": "Consumer Reports, Elevation AWD"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 21,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, Elevation AWD"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "gmc-yukon-t1xx",
+    "name": "GMC Yukon (T1XX)"
+   },
+   {
+    "id": null,
+    "name": "Chevrolet Traverse"
+   }
+  ],
+  "prev": {
+   "id": "gmc-acadia-2nd-gen",
+   "name": "GMC Acadia (second generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/gmc-acadia-3rd-gen.jpg?v=78a84659",
+   "pos": "",
+   "fit": ""
+  }
  }
 ];

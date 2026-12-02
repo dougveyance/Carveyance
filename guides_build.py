@@ -464,7 +464,7 @@ def more_html(g, cars):
         cards += (f'<a class="mlink" href="/cars/{cid}/"><span class="k">The Car Index &middot; {esc(c.get("years", ""))}</span>'
                   f'<b>{esc(c["name"])}</b><span>Numbers, history and the reader score. Rate it out of 10.</span></a>')
     cards += ('<a class="mlink" href="/fitdrive/"><span class="k">FitDrive</span>'
-              f'<b>Shopping for a {esc(g["model"])}?</b><span>See which cars fit your needs and budget, with listings near you.</span></a>')
+              f'<b>Shopping for {"an" if g["model"][0].upper() in "AEIOU" else "a"} {esc(g["model"])}?</b><span>See which cars fit your needs and budget, with listings near you.</span></a>')
     return f'<section class="gmore"><h2 class="h2">Keep going</h2><div class="mgrid2">{cards}</div></section>'
 
 

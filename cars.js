@@ -58106,7 +58106,9 @@ const CARS = [
       "The bet is that families want Yukon presence at crossover money, and the early numbers say it is working well enough: 49,177 sold in 2024, steady against the old model despite the price climb. New-buyer advice is simple — the AT4's standard AWD makes it the value sweet spot — and used examples are just now reaching second owners, with the turbo 4's long-term record still being written."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {
+      "credit": "GMC"
+    },
     "match": [
       "GMC Acadia 2024",
       "Acadia AT4",

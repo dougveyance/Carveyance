@@ -75,9 +75,21 @@
    "sub": "Curb weight by generation — big, then small, then big again. Kilograms shown; the 2017 cut was about 318 kg (700 lb).",
    "source": "Edmunds; Car and Driver; Consumer Reports",
    "bars": [
-    ["w1", 2142, "2,142 kg"],
-    ["w2", 1995, "1,995 kg"],
-    ["w3", 2168, "2,168 kg"]
+    [
+     "w1",
+     2142,
+     "2,142 kg"
+    ],
+    [
+     "w2",
+     1995,
+     "1,995 kg"
+    ],
+    [
+     "w3",
+     2168,
+     "2,168 kg"
+    ]
    ]
   },
   "power": {
@@ -86,10 +98,26 @@
    "sub": "Peak output by engine — the lone 2.5 Turbo now out-powers the old V6.",
    "source": "GM specifications",
    "bars": [
-    ["p25", 194, "194 hp"],
-    ["p20", 228, "228 hp"],
-    ["p36", 310, "310 hp"],
-    ["p25t", 328, "328 hp"]
+    [
+     "p25",
+     194,
+     "194 hp"
+    ],
+    [
+     "p20",
+     228,
+     "228 hp"
+    ],
+    [
+     "p36",
+     310,
+     "310 hp"
+    ],
+    [
+     "p25t",
+     328,
+     "328 hp"
+    ]
    ]
   },
   "sales": {
@@ -98,19 +126,48 @@
    "sub": "US Acadia sales by calendar year — the full-size first gen set the records the smaller one never touched.",
    "source": "GM sales reports via CarFigures and CarSalesBase",
    "bars": [
-    ["s07", 72765, "72,765"],
-    ["s14", 83972, "83,972"],
-    ["s15", 96393, "96,393"],
-    ["s23", 50924, "50,924"],
-    ["s24", 49177, "49,177"]
+    [
+     "s07",
+     72765,
+     "72,765"
+    ],
+    [
+     "s14",
+     83972,
+     "83,972"
+    ],
+    [
+     "s15",
+     96393,
+     "96,393"
+    ],
+    [
+     "s23",
+     50924,
+     "50,924"
+    ],
+    [
+     "s24",
+     49177,
+     "49,177"
+    ]
    ]
   }
  },
  "photos": {
-  "hub-hero": "TBD",
-  "ch1-hero": "TBD",
+  "hub-hero": {
+   "credit": "GMC",
+   "alt": "A white 2026 GMC Acadia Denali Ultimate parked on a gravel drive with mountains behind"
+  },
+  "ch1-hero": {
+   "credit": "GMC",
+   "alt": "A white 2026 GMC Acadia Denali Ultimate in profile on a country road"
+  },
   "ch2-hero": "TBD",
-  "ch3-hero": "TBD"
+  "ch3-hero": {
+   "credit": "GMC",
+   "alt": "A driver using Super Cruise hands-free in a 2026 GMC Acadia Denali Ultimate"
+  }
  },
  "find": {
   "picker": [

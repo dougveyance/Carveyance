@@ -1,0 +1,172 @@
+{
+ "id": "gmc-yukon",
+ "make": "GMC",
+ "model": "Yukon",
+ "years": "2015–2026",
+ "byline": "Douglas James",
+ "published": "2026-12-02",
+ "updated": "2026-12-02",
+ "cars": [
+  "gmc-yukon-k2xx",
+  "gmc-yukon-t1xx"
+ ],
+ "shop": {
+  "cargurus": "d130"
+ },
+ "chapters": [
+  "2021-2026",
+  "2015-2020",
+  "which-yukon",
+  "used-checklist"
+ ],
+ "series": {
+  "p30": {
+   "name": "3.0 Duramax",
+   "color": "#1d7f6e"
+  },
+  "p53": {
+   "name": "5.3 V8",
+   "color": "#9aa5b1"
+  },
+  "p62": {
+   "name": "6.2 V8",
+   "color": "#2E6E96"
+  },
+  "s19": {
+   "name": "2019",
+   "color": "#9aa5b1"
+  },
+  "s20": {
+   "name": "2020, sell-down",
+   "color": "#9aa5b1"
+  },
+  "s21": {
+   "name": "2021, new truck",
+   "color": "#2E6E96"
+  },
+  "s22": {
+   "name": "2022",
+   "color": "#9aa5b1"
+  },
+  "s23": {
+   "name": "2023",
+   "color": "#9aa5b1"
+  },
+  "s24": {
+   "name": "2024, the peak",
+   "color": "#e05c2a"
+  },
+  "m62": {
+   "name": "6.2 V8, 4WD",
+   "color": "#2E6E96"
+  },
+  "m53": {
+   "name": "5.3 V8, 4WD",
+   "color": "#9aa5b1"
+  },
+  "m30": {
+   "name": "3.0 Duramax, 4WD",
+   "color": "#1d7f6e"
+  }
+ },
+ "charts": {
+  "power": {
+   "n": 1,
+   "title": "The engine menu, 2021–2026",
+   "sub": "Peak output by engine — the diesel closed the gap in 2025.",
+   "source": "GM specifications",
+   "bars": [
+    ["p30", 305, "305 hp"],
+    ["p53", 355, "355 hp"],
+    ["p62", 420, "420 hp"]
+   ]
+  },
+  "sales": {
+   "n": 2,
+   "title": "The family hauler that keeps growing",
+   "sub": "US Yukon and Yukon XL sales by calendar year — 2024 was the nameplate's best since 2004.",
+   "source": "GM sales reports via GoodCarBadCar",
+   "bars": [
+    ["s19", 74672, "74,672"],
+    ["s20", 63442, "63,442"],
+    ["s21", 84243, "84,243"],
+    ["s22", 82305, "82,305"],
+    ["s23", 82270, "82,270"],
+    ["s24", 87402, "87,402"]
+   ]
+  },
+  "mpg": {
+   "n": 3,
+   "title": "EPA combined, by engine",
+   "sub": "Current-generation 4WD figures — the Duramax is 6 mpg clear of the big V8.",
+   "source": "US EPA figures",
+   "bars": [
+    ["m62", 16, "16 mpg"],
+    ["m53", 18, "18 mpg"],
+    ["m30", 22, "22 mpg"]
+   ]
+  }
+ },
+ "photos": {
+  "hub-hero": "TBD",
+  "ch1-hero": "TBD",
+  "ch2-hero": "TBD",
+  "ch3-hero": "TBD",
+  "ch4-hero": "TBD"
+ },
+ "find": {
+  "picker": [
+   {
+    "model": "Yukon / Yukon XL",
+    "years": "2021–2026",
+    "ch": "2021-2026"
+   },
+   {
+    "model": "Yukon / Yukon XL",
+    "years": "2015–2020",
+    "ch": "2015-2020"
+   },
+   {
+    "model": "Denali, AT4, XL or diesel",
+    "years": "2015–2026",
+    "ch": "which-yukon"
+   }
+  ],
+  "terms": {
+   "": [
+    "Yukon",
+    "GMC Yukon",
+    "Yukon XL",
+    "full-size SUV",
+    "3-row SUV"
+   ],
+   "2021-2026": [
+    "T1XX",
+    "independent rear suspension",
+    "Yukon AT4",
+    "Denali Ultimate",
+    "3.0 Duramax",
+    "Super Cruise"
+   ],
+   "2015-2020": [
+    "K2XX",
+    "EcoTec3",
+    "Yukon Denali 6.2",
+    "8-speed shudder"
+   ],
+   "which-yukon": [
+    "Yukon XL vs Yukon",
+    "Yukon diesel",
+    "Denali vs SLT",
+    "Yukon AT4"
+   ],
+   "used-checklist": [
+    "used Yukon",
+    "Yukon problems",
+    "AFM lifter",
+    "condenser",
+    "magnetic ride"
+   ]
+  }
+ }
+}

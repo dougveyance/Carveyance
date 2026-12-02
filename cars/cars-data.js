@@ -36476,7 +36476,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive; 4-wheel drive",
   "gearbox": "6-speed automatic; 8-speed with the 6.2 from 2015",
   "specsFor": "2016 Sierra SLT 5.3 crew cab 4WD",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/gmc-sierra/",
+   "title": "The GMC Sierra Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d116"
   },
@@ -36557,7 +36560,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive; 4-wheel drive",
   "gearbox": "8- and 10-speed automatics",
   "specsFor": "2019 Sierra Denali 6.2",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/gmc-sierra/",
+   "title": "The GMC Sierra Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d116"
   },
@@ -36637,7 +36643,10 @@ const CARS_INDEX = [
   "drive": "e4WD with 4-wheel steering, CrabWalk included",
   "gearbox": "Single-speed",
   "specsFor": "2024 Sierra EV Denali Edition 1",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/gmc-sierra/",
+   "title": "The GMC Sierra Buyer's Guide"
+  },
   "shop": null,
   "hp": 754,
   "kg": 3992,
@@ -36771,7 +36780,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive; 4-wheel drive",
   "gearbox": "6-speed (gas, to 2023) and Allison 10-speed automatics",
   "specsFor": "2024 Sierra 2500HD Denali Duramax",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/gmc-sierra/",
+   "title": "The GMC Sierra Buyer's Guide"
+  },
   "shop": null,
   "hp": 470,
   "kg": 3629,
@@ -36969,7 +36981,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive or 4-wheel drive",
   "gearbox": "6-, 8- or 10-speed automatic",
   "specsFor": "2015 Yukon Denali, 6.2 V8, 4WD",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/gmc-yukon/",
+   "title": "The GMC Yukon Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d130"
   },
@@ -37044,7 +37059,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive or 4-wheel drive",
   "gearbox": "10-speed automatic",
   "specsFor": "2021 Yukon Denali, 6.2 V8, 4WD",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/gmc-yukon/",
+   "title": "The GMC Yukon Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d130"
   },
@@ -37183,7 +37201,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive or AWD",
   "gearbox": "6- or 9-speed automatic",
   "specsFor": "2017 Acadia Denali, 3.6 V6, AWD",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/gmc-acadia/",
+   "title": "The GMC Acadia Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d925"
   },
@@ -37253,7 +37274,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive or AWD",
   "gearbox": "8-speed automatic",
   "specsFor": "2024 Acadia Elevation, 2.5 Turbo, AWD",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/gmc-acadia/",
+   "title": "The GMC Acadia Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d925"
   },
@@ -37387,7 +37411,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive or AWD",
   "gearbox": "6- or 9-speed automatic",
   "specsFor": "2018 Terrain Denali, 2.0 Turbo, AWD",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/gmc-terrain/",
+   "title": "The GMC Terrain Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d2042"
   },
@@ -37457,7 +37484,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive or AWD",
   "gearbox": "8-speed automatic",
   "specsFor": "2025 Terrain Elevation, 1.5 Turbo, AWD",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/gmc-terrain/",
+   "title": "The GMC Terrain Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d2042"
   },
@@ -37500,5 +37530,205 @@ const CARS_INDEX = [
    "pos": "",
    "fit": ""
   }
+ },
+ {
+  "id": "gmc-canyon-1st-gen",
+  "name": "GMC Canyon (first generation)",
+  "aka": [
+   "GMT355",
+   "Canyon Z71",
+   "Canyon ZQ8"
+  ],
+  "make": "GMC",
+  "maker": "General Motors (Shreveport, Louisiana)",
+  "years": "2004–2012",
+  "start": 2004,
+  "body": "Regular, extended or crew-cab compact pickup",
+  "engine": "2.8 (later 2.9) inline-4, 3.5 (later 3.7) inline-5, or 5.3 V8",
+  "country": "United States",
+  "quick": "GM's odd-cylinder compact truck — inline-4s and inline-5s for the sensible, and from 2009 a 300-hp small-block V8 for the sly.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or 4-wheel drive",
+  "gearbox": "5-speed manual or 4-speed automatic",
+  "specsFor": "2004 Canyon SLE, 3.5 inline-5, extended cab 4WD",
+  "guide": null,
+  "shop": null,
+  "hp": 220,
+  "kg": 1658,
+  "kgNote": "Curb weight, extended cab",
+  "lbs": 3656,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 18,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 3.5 4WD; the 4-cylinder managed 21"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Chevrolet Colorado"
+   },
+   {
+    "id": "gmc-sierra-gmt800",
+    "name": "GMC Sierra (GMT800)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "GMC Sonoma"
+  },
+  "next": {
+   "id": "gmc-canyon-2nd-gen",
+   "name": "GMC Canyon (second generation)"
+  },
+  "photo": null
+ },
+ {
+  "id": "gmc-canyon-2nd-gen",
+  "name": "GMC Canyon (second generation)",
+  "aka": [
+   "GMT 31XX",
+   "Canyon Denali",
+   "Canyon Duramax",
+   "Canyon AT4"
+  ],
+  "make": "GMC",
+  "maker": "General Motors (Wentzville, Missouri)",
+  "years": "2015–2022",
+  "start": 2015,
+  "body": "Extended or crew-cab mid-size pickup",
+  "engine": "2.5 inline-4, 3.6 V6, or 2.8 Duramax turbodiesel",
+  "country": "United States",
+  "quick": "The truck that revived the American mid-size pickup — and the only one you could order with a diesel, a Denali badge, or both.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or 4-wheel drive",
+  "gearbox": "6-speed manual, or 6- and 8-speed automatic",
+  "specsFor": "2016 Canyon SLT, 3.6 V6, 4WD crew cab",
+  "guide": {
+   "url": "/fitdrive/guides/gmc-canyon/",
+   "title": "The GMC Canyon Buyer's Guide"
+  },
+  "shop": {
+   "cargurus": "d103"
+  },
+  "hp": 305,
+  "kg": 2005,
+  "kgNote": "Curb weight, SLT crew cab 4WD",
+  "lbs": 4420,
+  "z60": {
+   "sec": 6.3,
+   "kind": "tested",
+   "note": "Car and Driver, 2017 V6 crew cab 4x4"
+  },
+  "top": {
+   "mph": 99,
+   "kind": "tested",
+   "note": "Governor-limited, Car and Driver"
+  },
+  "mpg": {
+   "combined": 20,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, V6 crew 4WD; the Duramax diesel was rated 20 city, 29 highway"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Chevrolet Colorado"
+   },
+   {
+    "id": "gmc-sierra-k2xx",
+    "name": "GMC Sierra (K2XX)"
+   }
+  ],
+  "prev": {
+   "id": "gmc-canyon-1st-gen",
+   "name": "GMC Canyon (first generation)"
+  },
+  "next": {
+   "id": "gmc-canyon-3rd-gen",
+   "name": "GMC Canyon (third generation)"
+  },
+  "photo": null
+ },
+ {
+  "id": "gmc-canyon-3rd-gen",
+  "name": "GMC Canyon (third generation)",
+  "aka": [
+   "Canyon AT4X",
+   "Canyon Elevation",
+   "TurboMax"
+  ],
+  "make": "GMC",
+  "maker": "General Motors (Wentzville, Missouri)",
+  "years": "2023–present",
+  "start": 2023,
+  "body": "Crew-cab mid-size pickup",
+  "engine": "2.7-liter turbocharged inline-4",
+  "country": "United States",
+  "quick": "One engine, one cab, aimed straight uphill — the Canyon stopped being a small work truck and became a scaled-down Sierra with a $64,845 flagship.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or 4-wheel drive",
+  "gearbox": "8-speed automatic",
+  "specsFor": "2023 Canyon AT4X, 2.7 TurboMax, 4WD",
+  "guide": {
+   "url": "/fitdrive/guides/gmc-canyon/",
+   "title": "The GMC Canyon Buyer's Guide"
+  },
+  "shop": {
+   "cargurus": "d103"
+  },
+  "hp": 310,
+  "kg": 2254,
+  "kgNote": "Curb weight, AT4X crew cab",
+  "lbs": 4970,
+  "z60": {
+   "sec": 6.9,
+   "kind": "tested",
+   "note": "Consumer Reports, Elevation 4WD"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 16,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, AT4X on all-terrain tires; road trims do better"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Chevrolet Colorado"
+   },
+   {
+    "id": "gmc-sierra-t1xx",
+    "name": "GMC Sierra (T1XX)"
+   }
+  ],
+  "prev": {
+   "id": "gmc-canyon-2nd-gen",
+   "name": "GMC Canyon (second generation)"
+  },
+  "next": null,
+  "photo": null
  }
 ];

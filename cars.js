@@ -57562,7 +57562,13 @@ const CARS = [
       "A 2007 Denali stickered at $47,115 — about $76,400 in 2026 dollars — and today the same truck is a $12,000-to-$18,000 proposition, which makes it one of the cheapest ways into 403 hp and 8 seats that exists. The things to check are the things that age: Active Fuel Management lifters on the 5.3, dash cracks, and the hybrid's battery, which is a fascinating conversation piece until you price a replacement."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {
+      "file": "10-14 GMC Yukon.jpg",
+      "credit": "MercurySable99",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "pos": ""
+    },
     "match": [
       "GMC Yukon GMT900",
       "Yukon Denali 403",

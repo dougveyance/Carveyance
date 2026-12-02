@@ -57778,7 +57778,9 @@ const CARS = [
       "Pricing tells you what the Yukon has become. A 2021 SLE opened at $50,700 ($62,900 in 2026 dollars); the 2025 refresh deleted the SLE and SLT entirely, made Elevation the base trim at $68,895, and sent the Denali Ultimate past $100,000. GMC sold 87,402 Yukons in 2024 — the nameplate's best year since the GMT900 era — which suggests nobody is blinking at the invoice."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {
+      "credit": "GMC"
+    },
     "match": [
       "GMC Yukon T1XX",
       "Yukon Denali 2021",

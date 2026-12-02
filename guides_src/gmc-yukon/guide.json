@@ -76,9 +76,21 @@
    "sub": "Peak output by engine — the diesel closed the gap in 2025.",
    "source": "GM specifications",
    "bars": [
-    ["p30", 305, "305 hp"],
-    ["p53", 355, "355 hp"],
-    ["p62", 420, "420 hp"]
+    [
+     "p30",
+     305,
+     "305 hp"
+    ],
+    [
+     "p53",
+     355,
+     "355 hp"
+    ],
+    [
+     "p62",
+     420,
+     "420 hp"
+    ]
    ]
   },
   "sales": {
@@ -87,12 +99,36 @@
    "sub": "US Yukon and Yukon XL sales by calendar year — 2024 was the nameplate's best since 2004.",
    "source": "GM sales reports via GoodCarBadCar",
    "bars": [
-    ["s19", 74672, "74,672"],
-    ["s20", 63442, "63,442"],
-    ["s21", 84243, "84,243"],
-    ["s22", 82305, "82,305"],
-    ["s23", 82270, "82,270"],
-    ["s24", 87402, "87,402"]
+    [
+     "s19",
+     74672,
+     "74,672"
+    ],
+    [
+     "s20",
+     63442,
+     "63,442"
+    ],
+    [
+     "s21",
+     84243,
+     "84,243"
+    ],
+    [
+     "s22",
+     82305,
+     "82,305"
+    ],
+    [
+     "s23",
+     82270,
+     "82,270"
+    ],
+    [
+     "s24",
+     87402,
+     "87,402"
+    ]
    ]
   },
   "mpg": {
@@ -101,18 +137,42 @@
    "sub": "Current-generation 4WD figures — the Duramax is 6 mpg clear of the big V8.",
    "source": "US EPA figures",
    "bars": [
-    ["m62", 16, "16 mpg"],
-    ["m53", 18, "18 mpg"],
-    ["m30", 22, "22 mpg"]
+    [
+     "m62",
+     16,
+     "16 mpg"
+    ],
+    [
+     "m53",
+     18,
+     "18 mpg"
+    ],
+    [
+     "m30",
+     22,
+     "22 mpg"
+    ]
    ]
   }
  },
  "photos": {
-  "hub-hero": "TBD",
-  "ch1-hero": "TBD",
+  "hub-hero": {
+   "credit": "GMC",
+   "alt": "The 2025 GMC Yukon Denali Ultimate and AT4 Ultimate parked together in a desert canyon"
+  },
+  "ch1-hero": {
+   "credit": "GMC",
+   "alt": "A black 2025 GMC Yukon Denali Ultimate parked on desert rock"
+  },
   "ch2-hero": "TBD",
-  "ch3-hero": "TBD",
-  "ch4-hero": "TBD"
+  "ch3-hero": {
+   "credit": "GMC",
+   "alt": "A 2025 GMC Yukon Denali Ultimate in profile against a canyon wall"
+  },
+  "ch4-hero": {
+   "credit": "GMC",
+   "alt": "The 2025 GMC Yukon Denali Ultimate dashboard and center screen"
+  }
  },
  "find": {
   "picker": [

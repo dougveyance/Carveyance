@@ -1,0 +1,157 @@
+{
+ "id": "gmc-acadia",
+ "make": "GMC",
+ "model": "Acadia",
+ "years": "2017–2026",
+ "byline": "Douglas James",
+ "published": "2026-12-02",
+ "updated": "2026-12-02",
+ "cars": [
+  "gmc-acadia-2nd-gen",
+  "gmc-acadia-3rd-gen"
+ ],
+ "shop": {
+  "cargurus": "d925"
+ },
+ "chapters": [
+  "2024-2026",
+  "2017-2023",
+  "used-checklist"
+ ],
+ "series": {
+  "w1": {
+   "name": "2007 (first gen)",
+   "color": "#9aa5b1"
+  },
+  "w2": {
+   "name": "2017 (second gen)",
+   "color": "#2E6E96"
+  },
+  "w3": {
+   "name": "2024 (third gen)",
+   "color": "#e05c2a"
+  },
+  "p25": {
+   "name": "2.5 I4 (2017–19)",
+   "color": "#9aa5b1"
+  },
+  "p20": {
+   "name": "2.0 Turbo (2020–23)",
+   "color": "#9aa5b1"
+  },
+  "p36": {
+   "name": "3.6 V6 (2017–23)",
+   "color": "#2E6E96"
+  },
+  "p25t": {
+   "name": "2.5 Turbo (2024–)",
+   "color": "#e05c2a"
+  },
+  "s07": {
+   "name": "2007, launch",
+   "color": "#9aa5b1"
+  },
+  "s14": {
+   "name": "2014",
+   "color": "#9aa5b1"
+  },
+  "s15": {
+   "name": "2015, the peak",
+   "color": "#2E6E96"
+  },
+  "s23": {
+   "name": "2023",
+   "color": "#9aa5b1"
+  },
+  "s24": {
+   "name": "2024, new gen",
+   "color": "#e05c2a"
+  }
+ },
+ "charts": {
+  "weight": {
+   "n": 1,
+   "title": "The yo-yo diet",
+   "sub": "Curb weight by generation — big, then small, then big again. Kilograms shown; the 2017 cut was about 318 kg (700 lb).",
+   "source": "Edmunds; Car and Driver; Consumer Reports",
+   "bars": [
+    ["w1", 2142, "2,142 kg"],
+    ["w2", 1995, "1,995 kg"],
+    ["w3", 2168, "2,168 kg"]
+   ]
+  },
+  "power": {
+   "n": 2,
+   "title": "The engine menu, 2017 to today",
+   "sub": "Peak output by engine — the lone 2.5 Turbo now out-powers the old V6.",
+   "source": "GM specifications",
+   "bars": [
+    ["p25", 194, "194 hp"],
+    ["p20", 228, "228 hp"],
+    ["p36", 310, "310 hp"],
+    ["p25t", 328, "328 hp"]
+   ]
+  },
+  "sales": {
+   "n": 3,
+   "title": "The case for bringing back big",
+   "sub": "US Acadia sales by calendar year — the full-size first gen set the records the smaller one never touched.",
+   "source": "GM sales reports via CarFigures and CarSalesBase",
+   "bars": [
+    ["s07", 72765, "72,765"],
+    ["s14", 83972, "83,972"],
+    ["s15", 96393, "96,393"],
+    ["s23", 50924, "50,924"],
+    ["s24", 49177, "49,177"]
+   ]
+  }
+ },
+ "photos": {
+  "hub-hero": "TBD",
+  "ch1-hero": "TBD",
+  "ch2-hero": "TBD",
+  "ch3-hero": "TBD"
+ },
+ "find": {
+  "picker": [
+   {
+    "model": "Acadia",
+    "years": "2024–2026",
+    "ch": "2024-2026"
+   },
+   {
+    "model": "Acadia",
+    "years": "2017–2023",
+    "ch": "2017-2023"
+   }
+  ],
+  "terms": {
+   "": [
+    "Acadia",
+    "GMC Acadia",
+    "3-row crossover",
+    "mid-size SUV"
+   ],
+   "2024-2026": [
+    "Acadia AT4",
+    "2.5 turbo",
+    "Denali Ultimate",
+    "Super Cruise",
+    "15-inch screen"
+   ],
+   "2017-2023": [
+    "C1XX",
+    "Acadia All Terrain",
+    "Acadia Denali 3.6",
+    "9-speed"
+   ],
+   "used-checklist": [
+    "used Acadia",
+    "Acadia problems",
+    "timing chain",
+    "9-speed update",
+    "shift to park"
+   ]
+  }
+ }
+}

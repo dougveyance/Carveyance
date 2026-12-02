@@ -57805,5 +57805,313 @@ const CARS = [
       "Yukon Duramax",
       "Yukon AT4"
     ]
+  },
+  {
+    "id": "gmc-acadia-1st-gen",
+    "family": {
+      "id": "gmc-acadia",
+      "name": "GMC Acadia"
+    },
+    "name": "GMC Acadia (first generation)",
+    "aka": [
+      "Lambda platform",
+      "Acadia Limited",
+      "Acadia Denali"
+    ],
+    "make": "GMC",
+    "maker": "General Motors (Lansing, Michigan)",
+    "country": "United States",
+    "years": "2007–2016",
+    "start": 2007,
+    "end": 2016,
+    "shop": null,
+    "body": "4-door, 3-row mid-size crossover",
+    "engine": "3.6-liter V6",
+    "drive": "Front-wheel drive or AWD",
+    "gearbox": "6-speed automatic",
+    "specsFor": "2007 Acadia SLE, 3.6 V6, FWD",
+    "power": {
+      "hp": 275,
+      "note": "Direct injection raised it to 288 hp from 2009",
+      "src": "https://www.cars.com/research/gmc-acadia-2007/specs"
+    },
+    "weight": {
+      "kg": 2142,
+      "lb": 4722,
+      "note": "Curb weight, SLE FWD",
+      "src": "https://www.edmunds.com/gmc/acadia/2007/st-100819746/features-specs"
+    },
+    "zero60": {
+      "sec": 7.6,
+      "kind": "estimated",
+      "note": "Simulation estimate; period tests ran around 8 seconds",
+      "src": "https://www.motormatchup.com/catalog/GMC/Acadia/2007/Sle_1-FWD"
+    },
+    "top": {
+      "na": "Not a number anyone measured on a family crossover"
+    },
+    "mpg": {
+      "combined": 19,
+      "unit": "mpg",
+      "kind": "epa",
+      "src": "https://www.edmunds.com/gmc/acadia/2007/st-100819746/features-specs",
+      "note": "EPA combined, FWD"
+    },
+    "built": {
+      "na": "GM published no Acadia-only production; US sales hit 72,765 in the first full year"
+    },
+    "versions": [
+      {
+        "name": "SLT",
+        "detail": "The leather-and-options middle; AWD SLT-2 stickered at $37,370 in 2007 ($60,600 in 2026 dollars)"
+      },
+      {
+        "name": "Denali",
+        "detail": "From 2011; the chrome-grille flagship that soon drove a third of sales"
+      },
+      {
+        "name": "Acadia Limited",
+        "detail": "The 2013-facelift body sold on through 2017 alongside the new, smaller Acadia"
+      }
+    ],
+    "predecessor": {
+      "name": "GMC Envoy",
+      "id": null
+    },
+    "successor": {
+      "name": "GMC Acadia (second generation)",
+      "id": "gmc-acadia-2nd-gen"
+    },
+    "alongside": [
+      {
+        "name": "Chevrolet Traverse",
+        "id": null
+      },
+      {
+        "name": "Buick Enclave",
+        "id": null
+      }
+    ],
+    "quick": "GMC's first unibody anything — a 3-row crossover the size of a Yukon that drove like a big car, and promptly outsold most of the lineup.",
+    "story": [
+      "The 2007 Acadia was GMC's first unibody vehicle in a century of body-on-frame trucks, and the company hedged by making it enormous: 200.7 inches long, 2,142 kg (4,722 lb), room for 8, and a cargo hold that swallowed 116.9 cubic feet. The 275-hp 3.6 V6 (288 hp with direct injection from 2009) and 6-speed automatic moved it smoothly if never urgently. An SLE opened at $29,255 — about $47,500 in 2026 dollars — and America's families signed up at a rate of 72,765 in the first full year.",
+      "The gamble became a franchise. A Denali trim arrived for 2011 and a heavy facelift for 2013, and when the all-new, smaller Acadia launched in 2017, dealers kept selling the old big one as the Acadia Limited for a year because customers kept asking for it. Used, the things to know are the era's GM habits: the 3.6's timing chains stretch when oil changes were skipped, and the transmission's wave plate is the known weak point on high-mile examples."
+    ],
+    "articles": [],
+    "photo": null,
+    "match": [
+      "GMC Acadia 2007",
+      "Acadia Lambda",
+      "Acadia Limited"
+    ]
+  },
+  {
+    "id": "gmc-acadia-2nd-gen",
+    "family": {
+      "id": "gmc-acadia",
+      "name": "GMC Acadia"
+    },
+    "name": "GMC Acadia (second generation)",
+    "aka": [
+      "C1XX",
+      "Acadia All Terrain",
+      "Acadia Denali"
+    ],
+    "make": "GMC",
+    "maker": "General Motors (Spring Hill, Tennessee)",
+    "country": "United States",
+    "years": "2017–2023",
+    "start": 2017,
+    "end": 2023,
+    "shop": {
+      "cargurus": "d925"
+    },
+    "body": "4-door, 3-row mid-size crossover",
+    "engine": "2.5 or 2.0-turbo inline-4, or 3.6-liter V6",
+    "drive": "Front-wheel drive or AWD",
+    "gearbox": "6- or 9-speed automatic",
+    "specsFor": "2017 Acadia Denali, 3.6 V6, AWD",
+    "power": {
+      "hp": 310,
+      "note": "The direct-injected 3.6; 271 lb-ft",
+      "src": "https://autos.yahoo.com/2017-gmc-acadia-denali-awd-213100769.html"
+    },
+    "weight": {
+      "kg": 1995,
+      "lb": 4399,
+      "note": "Curb weight as tested by Car and Driver, Denali AWD",
+      "src": "https://autos.yahoo.com/2017-gmc-acadia-denali-awd-213100769.html"
+    },
+    "zero60": {
+      "sec": 6.1,
+      "kind": "tested",
+      "note": "Car and Driver, Denali AWD",
+      "src": "https://autos.yahoo.com/2017-gmc-acadia-denali-awd-213100769.html"
+    },
+    "top": {
+      "na": "Governed; tests did not publish one"
+    },
+    "mpg": {
+      "combined": 21,
+      "unit": "mpg",
+      "kind": "epa",
+      "src": "https://www.edmunds.com/gmc/acadia/2017/st-401632850/features-specs",
+      "note": "EPA combined, Denali FWD; AWD runs 18 city, 25 highway"
+    },
+    "built": {
+      "na": "GM published no Acadia-only production; US sales ran about 50,000 a year late in the run"
+    },
+    "versions": [
+      {
+        "name": "2.5 I4",
+        "power": {
+          "hp": 194,
+          "note": "The base engine"
+        },
+        "detail": "Adequate and rare; most buyers paid the $1,095 for the V6"
+      },
+      {
+        "name": "2.0 Turbo",
+        "power": {
+          "hp": 228,
+          "note": "From the 2020 refresh"
+        },
+        "detail": "Replaced the 2.5 alongside a new 9-speed automatic"
+      },
+      {
+        "name": "All Terrain",
+        "detail": "Twin-clutch AWD and no third row — the oddball enthusiast pick"
+      }
+    ],
+    "predecessor": {
+      "name": "GMC Acadia (first generation)",
+      "id": "gmc-acadia-1st-gen"
+    },
+    "successor": {
+      "name": "GMC Acadia (third generation)",
+      "id": "gmc-acadia-3rd-gen"
+    },
+    "alongside": [
+      {
+        "name": "GMC Terrain",
+        "id": null
+      },
+      {
+        "name": "Chevrolet Traverse",
+        "id": null
+      }
+    ],
+    "quick": "GM put the Acadia on a diet — 700 lb lighter, 7 inches shorter — and built the quickest Acadia yet. Buyers mostly wanted the big one back.",
+    "story": [
+      "The 2017 redesign shrank the Acadia by 7 inches and roughly 318 kg (700 lb), moving it to the C1XX architecture and turning a lumbering 8-seater into something that drove like a tall car. The payoff showed up at the test track: Car and Driver ran a 310-hp Denali AWD to 60 mph in 6.1 seconds at just 1,995 kg (4,399 lb) — quicker than the old one by 2 seconds. A base SL opened at $29,995 ($41,200 in 2026 dollars), the Denali topped out past $47,070 ($64,600), and a 2020 refresh swapped the base 2.5 for a 228-hp 2.0 turbo with a 9-speed.",
+      "The market's verdict was more complicated. Families who had loved the Acadia precisely for its size drifted to the Chevy Traverse, which kept the big footprint, and Acadia sales settled around 50,000 a year — solid, not spectacular. That ambivalence is the used buyer's gain: a 2018–2021 V6 Acadia is one of the cheapest ways into a 310-hp, 6-second 3-row, and the known checks are short — the 3.6's oil-change history, the 9-speed's software updates, and the usual GM infotainment gremlins."
+    ],
+    "articles": [],
+    "photo": null,
+    "match": [
+      "GMC Acadia 2017",
+      "Acadia C1XX",
+      "Acadia All Terrain",
+      "Acadia Denali 3.6"
+    ]
+  },
+  {
+    "id": "gmc-acadia-3rd-gen",
+    "family": {
+      "id": "gmc-acadia",
+      "name": "GMC Acadia"
+    },
+    "name": "GMC Acadia (third generation)",
+    "aka": [
+      "Acadia AT4",
+      "Acadia Elevation",
+      "Denali Ultimate"
+    ],
+    "make": "GMC",
+    "maker": "General Motors (Lansing, Michigan)",
+    "country": "United States",
+    "years": "2024–present",
+    "start": 2024,
+    "end": null,
+    "shop": {
+      "cargurus": "d925"
+    },
+    "body": "4-door, 3-row mid-size crossover",
+    "engine": "2.5-liter turbocharged inline-4",
+    "drive": "Front-wheel drive or AWD",
+    "gearbox": "8-speed automatic",
+    "specsFor": "2024 Acadia Elevation, 2.5 Turbo, AWD",
+    "power": {
+      "hp": 328,
+      "note": "326 lb-ft; the single engine for every trim",
+      "src": "https://www.wardsauto.com/news/2024-gmc-acadia-grows-everywhere-but-under-the-hood/778535/"
+    },
+    "weight": {
+      "kg": 2168,
+      "lb": 4780,
+      "note": "Curb weight as tested by Consumer Reports, Elevation AWD",
+      "src": "https://www.consumerreports.org/cars/suvs/2024-gmc-acadia-review-a3638168745/"
+    },
+    "zero60": {
+      "sec": 7.6,
+      "kind": "tested",
+      "note": "Consumer Reports, Elevation AWD",
+      "src": "https://www.consumerreports.org/cars/gmc/acadia/2024/road-test-report/"
+    },
+    "top": {
+      "na": "Governed; tests do not publish one"
+    },
+    "mpg": {
+      "combined": 21,
+      "unit": "mpg",
+      "kind": "epa",
+      "src": "https://www.kbb.com/gmc/acadia/2024/cost-to-own",
+      "note": "EPA combined, Elevation AWD"
+    },
+    "built": {
+      "na": "GM published no Acadia-only production; US sales were 49,177 in 2024"
+    },
+    "versions": [
+      {
+        "name": "AT4",
+        "detail": "Standard AWD, all-terrain tires and a drive-mode for dirt; $50,000 in 2024 ($53,600 in 2026 dollars)"
+      },
+      {
+        "name": "Denali",
+        "detail": "The 15-inch portrait screen and the chrome; from $54,300 in 2024"
+      },
+      {
+        "name": "Denali Ultimate",
+        "detail": "New for 2026 at $64,795 — Vader Chrome grille, massaging seats and standard Super Cruise, the first Acadia Ultimate"
+      }
+    ],
+    "predecessor": {
+      "name": "GMC Acadia (second generation)",
+      "id": "gmc-acadia-2nd-gen"
+    },
+    "successor": null,
+    "alongside": [
+      {
+        "name": "GMC Yukon (T1XX)",
+        "id": "gmc-yukon-t1xx"
+      },
+      {
+        "name": "Chevrolet Traverse",
+        "id": null
+      }
+    ],
+    "quick": "The Acadia grew back. Ten inches longer, a 328-hp turbo 4 in place of the V6, and a Denali Ultimate crown — GMC admitting the 2017 diet was a mistake.",
+    "story": [
+      "For 2024 GMC reversed course: the third-generation Acadia stretched back out to 204 inches — nearly its original size — and gained weight doing it, with Consumer Reports' Elevation AWD scaling 2,168 kg (4,780 lb), 174 kg (384 lb) more than the old Denali they'd tested. The V6 is gone; every Acadia now runs a 328-hp 2.5-liter turbo 4 through an 8-speed, good for 60 mph in 7.6 seconds in CR's hands and 21 mpg combined. An Elevation AWD listed at $44,600 ($47,800 in 2026 dollars), and the trim ladder now reads like a Sierra's: Elevation, the off-road AT4, Denali, and — new for 2026 — a $64,795 Denali Ultimate with massaging seats and Super Cruise.",
+      "The bet is that families want Yukon presence at crossover money, and the early numbers say it is working well enough: 49,177 sold in 2024, steady against the old model despite the price climb. New-buyer advice is simple — the AT4's standard AWD makes it the value sweet spot — and used examples are just now reaching second owners, with the turbo 4's long-term record still being written."
+    ],
+    "articles": [],
+    "photo": null,
+    "match": [
+      "GMC Acadia 2024",
+      "Acadia AT4",
+      "Acadia Denali Ultimate",
+      "Acadia 2.5 turbo"
+    ]
   }
 ];

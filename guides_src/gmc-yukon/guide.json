@@ -164,7 +164,13 @@
    "credit": "GMC",
    "alt": "A black 2025 GMC Yukon Denali Ultimate parked on desert rock"
   },
-  "ch2-hero": "TBD",
+  "ch2-hero": {
+   "credit": "Mr.choppers",
+   "page": "https://commons.wikimedia.org/wiki/File:2020_GMC_Yukon_XL_Denali_4WD_in_Satin_Steel_Metallic,_front_left.jpg",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "alt": "A 2020 GMC Yukon XL Denali in Satin Steel Metallic parked in front of a gray house"
+  },
   "ch3-hero": {
    "credit": "GMC",
    "alt": "A 2025 GMC Yukon Denali Ultimate in profile against a canyon wall"

@@ -57446,7 +57446,13 @@ const CARS = [
       "The honest buys were cheaper. An SLE with the 285-hp 5.3 started at $32,450 ($61,600 today) and did everything the Denali did at 9/10ths the pace, and the Suburban-length Yukon XL added a yard of cargo floor for a small premium. These are 20-year-old trucks now, so condition is everything — but the small-blocks shrug off 200,000 miles when the maintenance was done, which is why clean ones still change hands briskly."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {
+      "file": "01-06_GMC_Yukon_XL_Denali.jpg",
+      "credit": "IFCAR",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:01-06_GMC_Yukon_XL_Denali.jpg",
+      "pos": ""
+    },
     "match": [
       "GMC Yukon GMT800",
       "Yukon Denali 2001",
@@ -57664,7 +57670,13 @@ const CARS = [
       "An SLE opened at $47,740 in 2015 ($67,700 in 2026 dollars) and a Denali 4WD at $67,520 ($95,800), which is exactly why the used math works now: the depreciation already happened to somebody else. The homework is the same as any GM truck of this era — Active Fuel Management lifters on both engines, the 8-speed's torque-converter shudder on 2015–2019 Denalis (the Mobil 1 LV ATF HP flush bulletin applies here too), and the condensers and magnetic dampers that cost real money when they let go."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {
+      "file": "2020 GMC Yukon XL Denali 4WD in Satin Steel Metallic, front left.jpg",
+      "credit": "Mr.choppers",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "pos": ""
+    },
     "match": [
       "GMC Yukon K2XX",
       "Yukon Denali 2015",

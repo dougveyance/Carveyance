@@ -37500,5 +37500,328 @@ const CARS_INDEX = [
    "pos": "",
    "fit": ""
   }
+ },
+ {
+  "id": "gmc-canyon-1st-gen",
+  "name": "GMC Canyon (first generation)",
+  "aka": [
+   "GMT355",
+   "Canyon Z71",
+   "Canyon ZQ8"
+  ],
+  "make": "GMC",
+  "maker": "General Motors (Shreveport, Louisiana)",
+  "years": "2004–2012",
+  "start": 2004,
+  "body": "Regular, extended or crew-cab compact pickup",
+  "engine": "2.8 (later 2.9) inline-4, 3.5 (later 3.7) inline-5, or 5.3 V8",
+  "country": "United States",
+  "quick": "GM's odd-cylinder compact truck — inline-4s and inline-5s for the sensible, and from 2009 a 300-hp small-block V8 for the sly.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or 4-wheel drive",
+  "gearbox": "5-speed manual or 4-speed automatic",
+  "specsFor": "2004 Canyon SLE, 3.5 inline-5, extended cab 4WD",
+  "guide": null,
+  "shop": null,
+  "hp": 220,
+  "kg": 1658,
+  "kgNote": "Curb weight, extended cab",
+  "lbs": 3656,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 18,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 3.5 4WD; the 4-cylinder managed 21"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Chevrolet Colorado"
+   },
+   {
+    "id": "gmc-sierra-gmt800",
+    "name": "GMC Sierra (GMT800)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "GMC Sonoma"
+  },
+  "next": {
+   "id": "gmc-canyon-2nd-gen",
+   "name": "GMC Canyon (second generation)"
+  },
+  "photo": null
+ },
+ {
+  "id": "gmc-canyon-2nd-gen",
+  "name": "GMC Canyon (second generation)",
+  "aka": [
+   "GMT 31XX",
+   "Canyon Denali",
+   "Canyon Duramax",
+   "Canyon AT4"
+  ],
+  "make": "GMC",
+  "maker": "General Motors (Wentzville, Missouri)",
+  "years": "2015–2022",
+  "start": 2015,
+  "body": "Extended or crew-cab mid-size pickup",
+  "engine": "2.5 inline-4, 3.6 V6, or 2.8 Duramax turbodiesel",
+  "country": "United States",
+  "quick": "The truck that revived the American mid-size pickup — and the only one you could order with a diesel, a Denali badge, or both.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or 4-wheel drive",
+  "gearbox": "6-speed manual, or 6- and 8-speed automatic",
+  "specsFor": "2016 Canyon SLT, 3.6 V6, 4WD crew cab",
+  "guide": null,
+  "shop": {
+   "cargurus": "d103"
+  },
+  "hp": 305,
+  "kg": 2005,
+  "kgNote": "Curb weight, SLT crew cab 4WD",
+  "lbs": 4420,
+  "z60": {
+   "sec": 6.3,
+   "kind": "tested",
+   "note": "Car and Driver, 2017 V6 crew cab 4x4"
+  },
+  "top": {
+   "mph": 99,
+   "kind": "tested",
+   "note": "Governor-limited, Car and Driver"
+  },
+  "mpg": {
+   "combined": 20,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, V6 crew 4WD; the Duramax diesel was rated 20 city, 29 highway"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Chevrolet Colorado"
+   },
+   {
+    "id": "gmc-sierra-k2xx",
+    "name": "GMC Sierra (K2XX)"
+   }
+  ],
+  "prev": {
+   "id": "gmc-canyon-1st-gen",
+   "name": "GMC Canyon (first generation)"
+  },
+  "next": {
+   "id": "gmc-canyon-3rd-gen",
+   "name": "GMC Canyon (third generation)"
+  },
+  "photo": null
+ },
+ {
+  "id": "gmc-canyon-3rd-gen",
+  "name": "GMC Canyon (third generation)",
+  "aka": [
+   "Canyon AT4X",
+   "Canyon Elevation",
+   "TurboMax"
+  ],
+  "make": "GMC",
+  "maker": "General Motors (Wentzville, Missouri)",
+  "years": "2023–present",
+  "start": 2023,
+  "body": "Crew-cab mid-size pickup",
+  "engine": "2.7-liter turbocharged inline-4",
+  "country": "United States",
+  "quick": "One engine, one cab, aimed straight uphill — the Canyon stopped being a small work truck and became a scaled-down Sierra with a $64,845 flagship.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or 4-wheel drive",
+  "gearbox": "8-speed automatic",
+  "specsFor": "2023 Canyon AT4X, 2.7 TurboMax, 4WD",
+  "guide": null,
+  "shop": {
+   "cargurus": "d103"
+  },
+  "hp": 310,
+  "kg": 2254,
+  "kgNote": "Curb weight, AT4X crew cab",
+  "lbs": 4970,
+  "z60": {
+   "sec": 6.9,
+   "kind": "tested",
+   "note": "Consumer Reports, Elevation 4WD"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 16,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, AT4X on all-terrain tires; road trims do better"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Chevrolet Colorado"
+   },
+   {
+    "id": "gmc-sierra-t1xx",
+    "name": "GMC Sierra (T1XX)"
+   }
+  ],
+  "prev": {
+   "id": "gmc-canyon-2nd-gen",
+   "name": "GMC Canyon (second generation)"
+  },
+  "next": null,
+  "photo": null
+ },
+ {
+  "id": "gmc-savana-gmt600",
+  "name": "GMC Savana (GMT600)",
+  "aka": [
+   "Savana 1500",
+   "Savana 2500",
+   "Savana 3500",
+   "GMT600"
+  ],
+  "make": "GMC",
+  "maker": "General Motors (Wentzville, Missouri)",
+  "years": "1996–2002",
+  "start": 1996,
+  "body": "Full-size cargo or passenger van",
+  "engine": "4.3 V6; 5.0, 5.7 or 7.4 V8; 6.5 turbodiesel V8",
+  "country": "United States",
+  "quick": "GM's last all-new full-size van — GMT400 truck bones under a box that turned out to be a 30-year design.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "4-speed automatic",
+  "specsFor": "1996 Savana 1500, 5.7 V8",
+  "guide": null,
+  "shop": null,
+  "hp": 245,
+  "kg": 2105,
+  "kgNote": "1500 Cargo; a 2500 Passenger weighed 2,628 kg (5,793 lb)",
+  "lbs": 4641,
+  "z60": {
+   "sec": 10.2,
+   "kind": "tested",
+   "note": "Motor Trend, 1997 Chevrolet Express 1500 5.7 twin"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 14,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 1996 Savana 1500 Cargo — 12 city, 16 highway"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Chevrolet Express"
+   },
+   {
+    "id": "gmc-sierra-gmt400",
+    "name": "GMC Sierra (GMT400)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "GMC Vandura / Rally"
+  },
+  "next": {
+   "id": "gmc-savana-facelift",
+   "name": "GMC Savana (2003 facelift)"
+  },
+  "photo": null
+ },
+ {
+  "id": "gmc-savana-facelift",
+  "name": "GMC Savana (2003 facelift)",
+  "aka": [
+   "GMT610",
+   "Savana Cargo",
+   "Savana Passenger",
+   "Savana Cutaway"
+  ],
+  "make": "GMC",
+  "maker": "General Motors (Wentzville, Missouri)",
+  "years": "2003–present",
+  "start": 2003,
+  "body": "Full-size cargo, passenger or cutaway van",
+  "engine": "4.3 V6 or 6.6 V8 today; 4.8, 5.3, 6.0 and 8.1 V8s and 6.6 and 2.8 Duramax diesels along the way",
+  "country": "United States",
+  "quick": "The work van that outlived its own electric replacement — 1 facelift in 3 decades and still rolling off the Wentzville line.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive; AWD on the 1500 until 2014",
+  "gearbox": "4-, 6- and latterly 8-speed automatics",
+  "specsFor": "2026 Savana 2500 Cargo, 4.3 V6",
+  "guide": null,
+  "shop": {
+   "cargurus": "d114"
+  },
+  "hp": 401,
+  "kg": 2487,
+  "kgNote": "2500 Cargo, regular wheelbase",
+  "lbs": 5483,
+  "z60": {
+   "sec": 8.7,
+   "kind": "tested",
+   "note": "Car and Driver, 2003 Chevrolet Express 1500 5.3 AWD twin"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 16,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2014 Savana 1500 4.3 cargo — the last rated version; 2500/3500 are heavy-duty and exempt"
+  },
+  "built": {
+   "count": 2500000,
+   "approx": true,
+   "note": "Chevrolet Express and GMC Savana combined since 1996"
+  },
+  "alongside": [
+   {
+    "id": null,
+    "name": "Chevrolet Express"
+   }
+  ],
+  "prev": {
+   "id": "gmc-savana-gmt600",
+   "name": "GMC Savana (GMT600)"
+  },
+  "next": null,
+  "photo": null
  }
 ];

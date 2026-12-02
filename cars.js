@@ -58773,5 +58773,260 @@ const CARS = [
       "Canyon AT4X",
       "Canyon TurboMax"
     ]
+  },
+  {
+    "id": "gmc-savana-gmt600",
+    "family": {
+      "id": "gmc-savana",
+      "name": "GMC Savana"
+    },
+    "name": "GMC Savana (GMT600)",
+    "aka": [
+      "Savana 1500",
+      "Savana 2500",
+      "Savana 3500",
+      "GMT600"
+    ],
+    "make": "GMC",
+    "maker": "General Motors (Wentzville, Missouri)",
+    "country": "United States",
+    "years": "1996–2002",
+    "start": 1996,
+    "end": 2002,
+    "shop": null,
+    "body": "Full-size cargo or passenger van",
+    "engine": "4.3 V6; 5.0, 5.7 or 7.4 V8; 6.5 turbodiesel V8",
+    "drive": "Rear-wheel drive",
+    "gearbox": "4-speed automatic",
+    "specsFor": "1996 Savana 1500, 5.7 V8",
+    "power": {
+      "hp": 245,
+      "note": "The volume 5.7 V8; the 7.4 big-block made 290 hp",
+      "src": "https://www.kbb.com/gmc/savana-1500-passenger/1996/van"
+    },
+    "weight": {
+      "kg": 2105,
+      "lb": 4641,
+      "note": "1500 Cargo; a 2500 Passenger weighed 2,628 kg (5,793 lb)",
+      "src": "https://www.kbb.com/gmc/savana/1996/specs"
+    },
+    "zero60": {
+      "sec": 10.2,
+      "kind": "tested",
+      "note": "Motor Trend, 1997 Chevrolet Express 1500 5.7 twin",
+      "src": "https://www.0-60specs.com/chevrolet/express-0-60-times"
+    },
+    "top": {
+      "na": "Nobody instrumented a top-speed run in a work van"
+    },
+    "mpg": {
+      "combined": 14,
+      "unit": "mpg",
+      "kind": "epa",
+      "src": "https://www.kbb.com/gmc/savana-1500-cargo/1996/specs",
+      "note": "EPA, 1996 Savana 1500 Cargo — 12 city, 16 highway"
+    },
+    "built": {
+      "na": "GM never split Savana production from the Chevrolet Express; the pair has passed 2.5 million combined"
+    },
+    "versions": [
+      {
+        "name": "4.3 V6",
+        "power": {
+          "hp": 200,
+          "note": "Vortec 4300"
+        },
+        "detail": "The base engine, 1500 series only"
+      },
+      {
+        "name": "5.7 V8",
+        "power": {
+          "hp": 245,
+          "note": "Vortec 5700"
+        },
+        "detail": "The volume engine across all 3 weight ratings"
+      },
+      {
+        "name": "6.5 turbodiesel",
+        "power": {
+          "hp": 180,
+          "note": "Detroit-built V8"
+        },
+        "detail": "The fleet-mileage option on 2500 and 3500"
+      },
+      {
+        "name": "7.4 V8",
+        "power": {
+          "hp": 290,
+          "note": "Vortec 7400 big-block"
+        },
+        "detail": "Maximum tow — 15-passenger and trailer duty"
+      }
+    ],
+    "predecessor": {
+      "name": "GMC Vandura / Rally",
+      "id": null
+    },
+    "successor": {
+      "name": "GMC Savana (2003 facelift)",
+      "id": "gmc-savana-facelift"
+    },
+    "alongside": [
+      {
+        "name": "Chevrolet Express",
+        "id": null
+      },
+      {
+        "name": "GMC Sierra (GMT400)",
+        "id": "gmc-sierra-gmt400"
+      }
+    ],
+    "quick": "GM's last all-new full-size van — GMT400 truck bones under a box that turned out to be a 30-year design.",
+    "story": [
+      "In January 1996 the Savana replaced the Vandura, a van GM had been building since 1970, and it did so with the company's best truck hardware of the day: the GMT600 platform borrowed its chassis thinking from the GMT400 Sierra, built at Wentzville, Missouri. The lineup ran 1500, 2500 and 3500, cargo and passenger, short and long wheelbase, with engines from a 200-hp 4.3 V6 through the 245-hp 5.7 Vortec volume engine to a 290-hp 7.4 big-block and a 6.5 turbodiesel. A 15-passenger 3500 could seat a church group; a 1500 Cargo weighed 2,105 kg (4,641 lb) and hauled a plumber's life.",
+      "Nobody saved these vans, which is why clean ones are now hard to find: they were bought to work and worked until they stopped. The 5.7 Vortec shares parts with a decade of GMT400 pickups, so keeping one alive is cheap and easy, and the big-block 7.4s and period conversion vans have a following that surprises people. Rust and sheer use decide everything on the used market — the odometer is almost beside the point on a van that may have idled through 10,000 job sites."
+    ],
+    "articles": [],
+    "photo": null,
+    "match": [
+      "GMC Savana 1996",
+      "Savana GMT600",
+      "Savana 7.4"
+    ]
+  },
+  {
+    "id": "gmc-savana-facelift",
+    "family": {
+      "id": "gmc-savana",
+      "name": "GMC Savana"
+    },
+    "name": "GMC Savana (2003 facelift)",
+    "aka": [
+      "GMT610",
+      "Savana Cargo",
+      "Savana Passenger",
+      "Savana Cutaway"
+    ],
+    "make": "GMC",
+    "maker": "General Motors (Wentzville, Missouri)",
+    "country": "United States",
+    "years": "2003–present",
+    "start": 2003,
+    "end": null,
+    "shop": {
+      "cargurus": "d114"
+    },
+    "body": "Full-size cargo, passenger or cutaway van",
+    "engine": "4.3 V6 or 6.6 V8 today; 4.8, 5.3, 6.0 and 8.1 V8s and 6.6 and 2.8 Duramax diesels along the way",
+    "drive": "Rear-wheel drive; AWD on the 1500 until 2014",
+    "gearbox": "4-, 6- and latterly 8-speed automatics",
+    "specsFor": "2026 Savana 2500 Cargo, 4.3 V6",
+    "power": {
+      "hp": 401,
+      "note": "The 6.6 V8 L8T, from 2021; the standard 4.3 V6 makes 276 hp",
+      "src": "https://www.gmc.com/vans/savana/cargo"
+    },
+    "weight": {
+      "kg": 2487,
+      "lb": 5483,
+      "note": "2500 Cargo, regular wheelbase",
+      "src": "https://www.kbb.com/gmc/savana/"
+    },
+    "zero60": {
+      "sec": 8.7,
+      "kind": "tested",
+      "note": "Car and Driver, 2003 Chevrolet Express 1500 5.3 AWD twin",
+      "src": "https://www.0-60specs.com/chevrolet/express-0-60-times"
+    },
+    "top": {
+      "na": "Nobody instrumented a top-speed run in a work van"
+    },
+    "mpg": {
+      "combined": 16,
+      "unit": "mpg",
+      "kind": "epa",
+      "src": "https://mpgbuddy.com/cars/gmc/savana-1500-2wd-cargo/2014",
+      "note": "EPA, 2014 Savana 1500 4.3 cargo — the last rated version; 2500/3500 are heavy-duty and exempt"
+    },
+    "built": {
+      "count": 2500000,
+      "approx": true,
+      "note": "Chevrolet Express and GMC Savana combined since 1996",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Express"
+    },
+    "versions": [
+      {
+        "name": "4.8/5.3/6.0 V8",
+        "power": {
+          "hp": 300,
+          "note": "The 6.0, later 323 hp"
+        },
+        "detail": "The 2003–2020 gas workhorses"
+      },
+      {
+        "name": "8.1 V8",
+        "power": {
+          "hp": 340,
+          "note": "2003–2005"
+        },
+        "detail": "The short-lived big-block option"
+      },
+      {
+        "name": "6.6 Duramax V8 diesel",
+        "power": {
+          "hp": 250,
+          "note": "2006–2016"
+        },
+        "detail": "The heavy-duty diesel era"
+      },
+      {
+        "name": "2.8 Duramax I4 diesel",
+        "power": {
+          "hp": 181,
+          "note": "2017–2022"
+        },
+        "detail": "The small-diesel experiment, dropped for 2023"
+      },
+      {
+        "name": "4.3 V6 LV1",
+        "power": {
+          "hp": 276,
+          "note": "From 2018"
+        },
+        "detail": "Today's standard engine"
+      },
+      {
+        "name": "6.6 V8 L8T",
+        "power": {
+          "hp": 401,
+          "note": "From 2021"
+        },
+        "detail": "464 lb-ft and 4,536-kg (10,000-lb) towing — the strongest engine ever in this van"
+      }
+    ],
+    "predecessor": {
+      "name": "GMC Savana (GMT600)",
+      "id": "gmc-savana-gmt600"
+    },
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Chevrolet Express",
+        "id": null
+      }
+    ],
+    "quick": "The work van that outlived its own electric replacement — 1 facelift in 3 decades and still rolling off the Wentzville line.",
+    "story": [
+      "The 2003 revision gave the Savana a new face, 4-wheel disc brakes, a driver-side rear passenger door and — unique in the class — optional all-wheel drive on the 1500. From there the formula barely moved while the engines paraded through: 4.8, 5.3 and 6.0 V8s, a 340-hp 8.1 big-block, 6.6 Duramax diesels, a little 2.8 Duramax 4-cylinder, and since 2021 the 401-hp 6.6 L8T that tows 4,536 kg (10,000 lb). The half-ton 1500 died in 2014; the 2500 and 3500, cargo, 12-to-15-passenger and cutaway, carried on. A 2014 Savana started at $36,030 — about $51,200 in 2026 dollars — while the 2026 van runs $44,595 to $52,445.",
+      "The remarkable part is that the obituary was already written. In 2022 the industry reported the Savana would die after 2025, replaced by GM's BrightDrop electric van — and instead BrightDrop's production was suspended in May 2025 and then ended for good, while the Savana rolled into a 32nd model year for 2027. It persists because it is paid-for engineering that fleets understand: body-on-frame, pushrod engines, parts everywhere, nothing to relearn. The Ford Transit outsells it many times over, and the Savana itself is outsold 3 to 1 by its Chevrolet Express twin, yet GMC still moved 21,788 of them in the US in 2023 — buyers who want exactly this and nothing newer."
+    ],
+    "articles": [],
+    "photo": null,
+    "match": [
+      "GMC Savana 2026",
+      "Savana 2500",
+      "Savana cutaway",
+      "Savana L8T"
+    ]
   }
 ];

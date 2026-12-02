@@ -58127,5 +58127,328 @@ const CARS = [
       "Acadia Denali Ultimate",
       "Acadia 2.5 turbo"
     ]
+  },
+  {
+    "id": "gmc-terrain-1st-gen",
+    "family": {
+      "id": "gmc-terrain",
+      "name": "GMC Terrain"
+    },
+    "name": "GMC Terrain (first generation)",
+    "aka": [
+      "Theta platform",
+      "Terrain Denali"
+    ],
+    "make": "GMC",
+    "maker": "General Motors (Ingersoll, Ontario)",
+    "country": "Canada",
+    "years": "2010–2017",
+    "start": 2010,
+    "end": 2017,
+    "shop": null,
+    "body": "4-door compact crossover",
+    "engine": "2.4-liter inline-4, or 3.0 (later 3.6) V6",
+    "drive": "Front-wheel drive or AWD",
+    "gearbox": "6-speed automatic",
+    "specsFor": "2010 Terrain SLE-1, 2.4, FWD",
+    "power": {
+      "hp": 182,
+      "note": "The direct-injected 2.4; the V6 grew from 264 hp (3.0) to 301 hp (3.6) in 2013",
+      "src": "https://www.cars.com/research/gmc-terrain-2010/specs"
+    },
+    "weight": {
+      "kg": 1718,
+      "lb": 3788,
+      "note": "Curb weight, SLE-1 FWD",
+      "src": "https://www.edmunds.com/gmc/terrain/2010/st-101162027/features-specs"
+    },
+    "zero60": {
+      "sec": 8.5,
+      "kind": "estimated",
+      "note": "Simulation estimate for the 2.4; the 301-hp 3.6 was far brisker",
+      "src": "https://www.motormatchup.com/catalog/GMC/Terrain/2010/Sle_1-FWD-SUV"
+    },
+    "top": {
+      "na": "Not a number anyone measured on a compact crossover"
+    },
+    "mpg": {
+      "combined": 26,
+      "unit": "mpg",
+      "kind": "epa",
+      "src": "https://www.edmunds.com/gmc/terrain/2010/suv/features-specs",
+      "note": "EPA combined, 2.4 FWD; 22 city, 32 highway"
+    },
+    "built": {
+      "na": "GM published no Terrain-only production; US sales peaked at 112,030 in 2015"
+    },
+    "versions": [
+      {
+        "name": "3.0 V6",
+        "power": {
+          "hp": 264,
+          "note": "2010–2012"
+        },
+        "detail": "The original 6-cylinder option, thirsty for what it gave"
+      },
+      {
+        "name": "3.6 V6",
+        "power": {
+          "hp": 301,
+          "note": "From 2013"
+        },
+        "detail": "The real engine — nearly 40 hp more at the same EPA numbers"
+      },
+      {
+        "name": "Denali",
+        "detail": "From 2013; satin chrome and the 3.6, the junior-Yukon act"
+      }
+    ],
+    "predecessor": {
+      "name": "Pontiac Torrent",
+      "id": null
+    },
+    "successor": {
+      "name": "GMC Terrain (second generation)",
+      "id": "gmc-terrain-2nd-gen"
+    },
+    "alongside": [
+      {
+        "name": "Chevrolet Equinox",
+        "id": null
+      },
+      {
+        "name": "GMC Acadia (first generation)",
+        "id": "gmc-acadia-1st-gen"
+      }
+    ],
+    "quick": "The square-jawed Equinox — a compact crossover styled like a little truck, which turned out to be exactly what 100,000 buyers a year wanted.",
+    "story": [
+      "The 2010 Terrain was GMC's entry into the compact-crossover gold rush, and it hedged nothing on the styling: squared fenders and an upright grille that made an Equinox-based soft-roader read as a scale-model Sierra. Under it sat honest, unexciting hardware — a 182-hp direct-injected 2.4 with an EPA-rated 32 mpg highway, a 6-speed automatic, and an optional V6 that grew from a 264-hp 3.0 to a 301-hp 3.6 for 2013, the year the Denali trim arrived. An SLE-1 opened at $24,250, about $37,400 in 2026 dollars.",
+      "The formula printed money. Terrain sales crossed 100,000 in 2012 and peaked at 112,030 in 2015, making it one of GMC's best-selling vehicles, full stop. Used examples are everywhere and cheap, and the homework is the era's known GM material: the 2.4's oil-consumption habit (a class-action engine, piston rings the culprit) is the single thing to investigate, which makes a documented oil-consumption fix — or the burly, trouble-free 3.6 — the difference between a bargain and a quart-a-week commitment."
+    ],
+    "articles": [],
+    "photo": {
+      "file": "2010 GMC Terrain SLE 2 -- 11-13-2009.jpg",
+      "credit": "IFCAR",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:2010_GMC_Terrain_SLE_2_--_11-13-2009.jpg",
+      "pos": ""
+    },
+    "match": [
+      "GMC Terrain 2010",
+      "Terrain Denali 3.6",
+      "Terrain 2.4 oil"
+    ]
+  },
+  {
+    "id": "gmc-terrain-2nd-gen",
+    "family": {
+      "id": "gmc-terrain",
+      "name": "GMC Terrain"
+    },
+    "name": "GMC Terrain (second generation)",
+    "aka": [
+      "Terrain diesel",
+      "Terrain AT4",
+      "Terrain Denali"
+    ],
+    "make": "GMC",
+    "maker": "General Motors (San Luis Potosí, Mexico)",
+    "country": "Mexico",
+    "years": "2018–2024",
+    "start": 2018,
+    "end": 2024,
+    "shop": {
+      "cargurus": "d2042"
+    },
+    "body": "4-door compact crossover",
+    "engine": "1.5 or 2.0-liter turbo inline-4, or 1.6 turbodiesel",
+    "drive": "Front-wheel drive or AWD",
+    "gearbox": "6- or 9-speed automatic",
+    "specsFor": "2018 Terrain Denali, 2.0 Turbo, AWD",
+    "power": {
+      "hp": 252,
+      "note": "The 2.0 turbo; dropped after 2019, leaving the 170-hp 1.5",
+      "src": "https://uk.news.yahoo.com/2018-gmc-terrain-211500362.html"
+    },
+    "weight": {
+      "kg": 1704,
+      "lb": 3756,
+      "note": "Curb weight as tested, Denali 2.0T AWD",
+      "src": "https://www.wardsauto.com/news/archive-wards--18-gmc-terrain-pr-t-porter-crossover/791146/"
+    },
+    "zero60": {
+      "sec": 6.4,
+      "kind": "estimated",
+      "note": "Car and Driver estimate for the 2.0 turbo; the diesel tested at 9.7",
+      "src": "https://uk.news.yahoo.com/2018-gmc-terrain-211500362.html"
+    },
+    "top": {
+      "na": "Governed; tests did not publish one"
+    },
+    "mpg": {
+      "combined": 23,
+      "unit": "mpg",
+      "kind": "epa",
+      "src": "https://www.wardsauto.com/news/archive-wards--18-gmc-terrain-pr-t-porter-crossover/791146/",
+      "note": "EPA, 2.0T AWD (21 city, 26 highway); the diesel was rated up to 39 highway"
+    },
+    "built": {
+      "na": "GM published no Terrain-only production; US sales peaked at 114,311 in 2018"
+    },
+    "versions": [
+      {
+        "name": "1.5 Turbo",
+        "power": {
+          "hp": 170,
+          "note": "The volume engine; the only one from 2020"
+        },
+        "detail": "About 60% of early sales, 100% of late ones"
+      },
+      {
+        "name": "1.6 Diesel",
+        "power": {
+          "hp": 137,
+          "note": "2018–2019 only"
+        },
+        "detail": "Car and Driver averaged 34 mpg over 1,200 miles — and tested 0–60 in 9.7 seconds"
+      },
+      {
+        "name": "AT4",
+        "detail": "From 2022; all-terrain tires and black trim on the facelifted body"
+      }
+    ],
+    "predecessor": {
+      "name": "GMC Terrain (first generation)",
+      "id": "gmc-terrain-1st-gen"
+    },
+    "successor": {
+      "name": "GMC Terrain (third generation)",
+      "id": "gmc-terrain-3rd-gen"
+    },
+    "alongside": [
+      {
+        "name": "Chevrolet Equinox",
+        "id": null
+      },
+      {
+        "name": "GMC Acadia (second generation)",
+        "id": "gmc-acadia-2nd-gen"
+      }
+    ],
+    "quick": "Smaller, lighter, turbo-everything — including GMC's only diesel crossover, a 39-mpg-highway curiosity that lasted exactly 2 model years.",
+    "story": [
+      "The 2018 redesign shrank the Terrain by 3 inches and roughly 159 kg (350 lb) and went all-turbo: a 170-hp 1.5 for the many, a 252-hp 2.0 with a 9-speed for the Denali crowd, and — briefly — a 137-hp 1.6-liter turbodiesel rated at 39 mpg highway. Car and Driver averaged 34 mpg over 1,200 miles in the diesel while timing its 0–60 saunter at 9.7 seconds; buyers mostly declined, and both the diesel and the 2.0 were gone after 2019, leaving the 1.5 to carry the line. An SLE opened at $24,995, about $33,500 in 2026 dollars; a Denali listed at $37,995 ($50,900).",
+      "Sales told a stranger story: a 114,311 peak in 2018, a collapse to 47,488 in the chip-starved 2021, and a recovery to the 70,000s. For used buyers the sorting is by engine. The 2018–2019 2.0T Denali is the quick, well-equipped sleeper; the 1.5 is slow but has proven durable with oil-change discipline; the diesel is a frugal oddity best bought from a specialist's driveway. The 9-speed wants its software updates, the stop-start system its clean battery, and the push-button shifter a patient first week."
+    ],
+    "articles": [],
+    "photo": {
+      "file": "2019 GMC Terrain Denali, front 2.29.20.jpg",
+      "credit": "Kevauto",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "pos": ""
+    },
+    "match": [
+      "GMC Terrain 2018",
+      "Terrain diesel",
+      "Terrain Denali 2.0T"
+    ]
+  },
+  {
+    "id": "gmc-terrain-3rd-gen",
+    "family": {
+      "id": "gmc-terrain",
+      "name": "GMC Terrain"
+    },
+    "name": "GMC Terrain (third generation)",
+    "aka": [
+      "Terrain Elevation",
+      "Terrain AT4",
+      "Terrain Denali"
+    ],
+    "make": "GMC",
+    "maker": "General Motors (San Luis Potosí, Mexico)",
+    "country": "Mexico",
+    "years": "2025–present",
+    "start": 2025,
+    "end": null,
+    "shop": {
+      "cargurus": "d2042"
+    },
+    "body": "4-door compact crossover",
+    "engine": "1.5-liter turbocharged inline-4",
+    "drive": "Front-wheel drive or AWD",
+    "gearbox": "8-speed automatic",
+    "specsFor": "2025 Terrain Elevation, 1.5 Turbo, AWD",
+    "power": {
+      "hp": 175,
+      "note": "203 lb-ft with AWD; 184 with FWD",
+      "src": "https://www.kbb.com/gmc/terrain/2026/depreciation"
+    },
+    "weight": {
+      "kg": 1632,
+      "lb": 3598,
+      "note": "Curb weight, Elevation AWD",
+      "src": "https://www.kbb.com/gmc/terrain/2025/specs"
+    },
+    "zero60": {
+      "sec": 9.1,
+      "kind": "tested",
+      "note": "Consumer Reports, Elevation AWD",
+      "src": "https://onlocation.consumerreports.org/cars/gmc/terrain/2025/road-test-report/"
+    },
+    "top": {
+      "na": "Governed; tests do not publish one"
+    },
+    "mpg": {
+      "combined": 25,
+      "unit": "mpg",
+      "kind": "epa",
+      "src": "https://www.kbb.com/gmc/terrain/2025/specs",
+      "note": "EPA combined, AWD; FWD manages 27"
+    },
+    "built": {
+      "na": "GM publishes no Terrain-only production; the generation launched mid-2024 as a 2025 model"
+    },
+    "versions": [
+      {
+        "name": "AT4",
+        "detail": "From 2026 at $39,995 — standard AWD, all-terrain tires, the trail-dress package"
+      },
+      {
+        "name": "Denali",
+        "detail": "From 2026 at $42,395 — the first compact Denali with the Vader-chrome treatment and a camera mirror"
+      }
+    ],
+    "predecessor": {
+      "name": "GMC Terrain (second generation)",
+      "id": "gmc-terrain-2nd-gen"
+    },
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Chevrolet Equinox",
+        "id": null
+      },
+      {
+        "name": "GMC Acadia (third generation)",
+        "id": "gmc-acadia-3rd-gen"
+      }
+    ],
+    "quick": "A bold new suit over a carried-over 175-hp heart — the Terrain bets that a 15-inch screen and Denali chrome matter more than pace. The sales charts may prove it right.",
+    "story": [
+      "The 2025 Terrain is a redesign of everything the eye lands on and almost nothing underneath: new squared-off bodywork, a cabin built around a 15-inch portrait touchscreen, and the same 175-hp 1.5-liter turbo, now through an 8-speed. Consumer Reports bought an Elevation AWD for $37,540, weighed it at 1,632 kg (3,598 lb), and clocked 0–60 in a leisurely 9.1 seconds — among the slowest in the class, in a package among the best-looking. EPA figures run 25 combined with AWD, 27 with front drive.",
+      "GMC launched with a single Elevation trim at $31,395, then widened the range for 2026 with the AT4 at $39,995 and the first-ever Terrain Denali at $42,395, both with standard AWD. It is a familiar bet — style, screens and badge-craft over outright pace — and it is the same one the slow-but-handsome second generation won with for 7 years. Early buyers should shop the 2026 trims; the 2025-only Elevation will be the depreciation value pick in 3 years' time."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "GMC"
+    },
+    "match": [
+      "GMC Terrain 2025",
+      "Terrain Elevation",
+      "Terrain Denali 2026"
+    ]
   }
 ];

@@ -36476,7 +36476,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive; 4-wheel drive",
   "gearbox": "6-speed automatic; 8-speed with the 6.2 from 2015",
   "specsFor": "2016 Sierra SLT 5.3 crew cab 4WD",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/gmc-sierra/",
+   "title": "The GMC Sierra Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d116"
   },
@@ -36557,7 +36560,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive; 4-wheel drive",
   "gearbox": "8- and 10-speed automatics",
   "specsFor": "2019 Sierra Denali 6.2",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/gmc-sierra/",
+   "title": "The GMC Sierra Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d116"
   },
@@ -36637,7 +36643,10 @@ const CARS_INDEX = [
   "drive": "e4WD with 4-wheel steering, CrabWalk included",
   "gearbox": "Single-speed",
   "specsFor": "2024 Sierra EV Denali Edition 1",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/gmc-sierra/",
+   "title": "The GMC Sierra Buyer's Guide"
+  },
   "shop": null,
   "hp": 754,
   "kg": 3992,
@@ -36771,7 +36780,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive; 4-wheel drive",
   "gearbox": "6-speed (gas, to 2023) and Allison 10-speed automatics",
   "specsFor": "2024 Sierra 2500HD Denali Duramax",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/gmc-sierra/",
+   "title": "The GMC Sierra Buyer's Guide"
+  },
   "shop": null,
   "hp": 470,
   "kg": 3629,
@@ -36969,7 +36981,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive or 4-wheel drive",
   "gearbox": "6-, 8- or 10-speed automatic",
   "specsFor": "2015 Yukon Denali, 6.2 V8, 4WD",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/gmc-yukon/",
+   "title": "The GMC Yukon Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d130"
   },
@@ -37044,7 +37059,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive or 4-wheel drive",
   "gearbox": "10-speed automatic",
   "specsFor": "2021 Yukon Denali, 6.2 V8, 4WD",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/gmc-yukon/",
+   "title": "The GMC Yukon Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d130"
   },
@@ -37183,7 +37201,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive or AWD",
   "gearbox": "6- or 9-speed automatic",
   "specsFor": "2017 Acadia Denali, 3.6 V6, AWD",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/gmc-acadia/",
+   "title": "The GMC Acadia Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d925"
   },
@@ -37253,7 +37274,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive or AWD",
   "gearbox": "8-speed automatic",
   "specsFor": "2024 Acadia Elevation, 2.5 Turbo, AWD",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/gmc-acadia/",
+   "title": "The GMC Acadia Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d925"
   },
@@ -37387,7 +37411,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive or AWD",
   "gearbox": "6- or 9-speed automatic",
   "specsFor": "2018 Terrain Denali, 2.0 Turbo, AWD",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/gmc-terrain/",
+   "title": "The GMC Terrain Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d2042"
   },
@@ -37457,7 +37484,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive or AWD",
   "gearbox": "8-speed automatic",
   "specsFor": "2025 Terrain Elevation, 1.5 Turbo, AWD",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/gmc-terrain/",
+   "title": "The GMC Terrain Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d2042"
   },
@@ -37585,7 +37615,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive or 4-wheel drive",
   "gearbox": "6-speed manual, or 6- and 8-speed automatic",
   "specsFor": "2016 Canyon SLT, 3.6 V6, 4WD crew cab",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/gmc-canyon/",
+   "title": "The GMC Canyon Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d103"
   },
@@ -37655,7 +37688,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive or 4-wheel drive",
   "gearbox": "8-speed automatic",
   "specsFor": "2023 Canyon AT4X, 2.7 TurboMax, 4WD",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/gmc-canyon/",
+   "title": "The GMC Canyon Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d103"
   },

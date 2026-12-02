@@ -36120,12 +36120,31 @@ const CARS = [
       },
       {
         "name": "4-door",
-        "power": {"hp": 200, "note": "Same 5.7 TBI V8"},
-        "detail": "1995–1999; the shape that took over the world"
+        "power": {
+          "hp": 200,
+          "note": "Same 5.7 TBI V8"
+        },
+        "detail": "1995–1999; the shape that took over the world",
+        "weight": {
+          "kg": 2329,
+          "lb": 5134,
+          "note": "Curb, 1995 4-door",
+          "src": "https://www.kbb.com/gmc/yukon/1995/sport-utility-4d"
+        },
+        "mpg": {
+          "combined": 12,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 11 city/14 highway",
+          "src": "https://www.kbb.com/gmc/yukon/1995/"
+        }
       },
       {
         "name": "6.5 turbodiesel",
-        "power": {"hp": 190, "note": "6.5-liter turbodiesel"},
+        "power": {
+          "hp": 190,
+          "note": "6.5-liter turbodiesel"
+        },
         "detail": "The rare oil-burner option"
       }
     ],
@@ -56570,7 +56589,25 @@ const CARS = [
       },
       {
         "name": "Denali 6.2",
-        "detail": "The 403-hp flagship — quickest half-ton of its launch year"
+        "detail": "The 403-hp flagship — quickest half-ton of its launch year",
+        "power": {
+          "hp": 403,
+          "note": "6.2L, AWD available",
+          "src": "https://www.carvana.com/buy/2011-gmc-sierra-1500/"
+        },
+        "weight": {
+          "kg": 2352,
+          "lb": 5185,
+          "note": "Denali crew cab 2WD",
+          "src": "https://www.edmunds.com/gmc/sierra-1500/2011/st-101344067/features-specs"
+        },
+        "mpg": {
+          "combined": 14,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 13 city/18 highway",
+          "src": "https://www.edmunds.com/gmc/sierra-1500/2011/crew-cab/st-101344067/features-specs"
+        }
       },
       {
         "name": "Sierra Hybrid (2009–13)",
@@ -56741,7 +56778,12 @@ const CARS = [
       },
       {
         "name": "eAssist (2016–18)",
-        "detail": "A rare mild-hybrid 5.3 sold in 2 states at a time — the quiet dry run for today's hybrid trucks"
+        "detail": "A rare mild-hybrid 5.3 sold in 2 states at a time — the quiet dry run for today's hybrid trucks",
+        "power": {
+          "hp": 355,
+          "note": "The 5.3 V8 with a mild-hybrid e-boost",
+          "src": "https://www.kbb.com/gmc/sierra-1500-regular-cab/2014/"
+        }
       }
     ],
     "predecessor": {
@@ -56779,7 +56821,12 @@ const CARS = [
       "GMC Sierra K2XX",
       "Sierra 1500 2014",
       "Sierra Denali 6.2"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/gmc-sierra/",
+      "title": "The GMC Sierra Buyer's Guide",
+      "blurb": "The 2019-on and 2014-2018 trucks, the HD and the EV, and the used-truck checklist with the recalls to check, in 4 chapters."
+    }
   },
   {
     "id": "gmc-sierra-t1xx",
@@ -56909,7 +56956,31 @@ const CARS = [
       },
       {
         "name": "6.2 V8 (AT4/Denali)",
-        "detail": "The 420-hp headliner, later with Super Cruise hands-free towing"
+        "detail": "The 420-hp headliner, later with Super Cruise hands-free towing",
+        "power": {
+          "hp": 420,
+          "note": "460 lb-ft, 10-speed automatic",
+          "src": "https://www.thedrive.com/new-cars/26055/2019-gmc-sierra-denali-1500-review-a-nice-pickup-truck-sure-but-not-68000-nice"
+        },
+        "weight": {
+          "kg": 2541,
+          "lb": 5602,
+          "note": "As tested by Car and Driver, 2019 Denali 6.2 crew 4WD",
+          "src": "https://liftkits4less.com/blog/2019-gmc-sierra-4x4-crew-cab-6-2l-by-the-numbers"
+        },
+        "zero60": {
+          "sec": 5.5,
+          "kind": "tested",
+          "note": "Car and Driver, 2019 Denali 6.2 crew 4WD",
+          "src": "https://liftkits4less.com/blog/2019-gmc-sierra-4x4-crew-cab-6-2l-by-the-numbers"
+        },
+        "mpg": {
+          "combined": 16,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 6.2 4WD — 15 city/20 highway",
+          "src": "https://www.thedrive.com/new-cars/26055/2019-gmc-sierra-denali-1500-review-a-nice-pickup-truck-sure-but-not-68000-nice"
+        }
       }
     ],
     "predecessor": {
@@ -56945,7 +57016,12 @@ const CARS = [
       "Sierra AT4",
       "Sierra Denali Ultimate",
       "MultiPro"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/gmc-sierra/",
+      "title": "The GMC Sierra Buyer's Guide",
+      "blurb": "The 2019-on and 2014-2018 trucks, the HD and the EV, and the used-truck checklist with the recalls to check, in 4 chapters."
+    }
   },
   {
     "id": "gmc-sierra-ev",
@@ -57069,7 +57145,12 @@ const CARS = [
       "Sierra EV",
       "Sierra EV Denali",
       "GMC electric truck"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/gmc-sierra/",
+      "title": "The GMC Sierra Buyer's Guide",
+      "blurb": "The 2019-on and 2014-2018 trucks, the HD and the EV, and the used-truck checklist with the recalls to check, in 4 chapters."
+    }
   },
   {
     "id": "gmc-sierra-hd-k2",
@@ -57316,7 +57397,12 @@ const CARS = [
       },
       {
         "name": "Duramax 470 (2024–)",
-        "detail": "The current 470-hp, 975-lb-ft unit behind the 36,000-lb tow rating"
+        "detail": "The current 470-hp, 975-lb-ft unit behind the 36,000-lb tow rating",
+        "power": {
+          "hp": 470,
+          "note": "975 lb-ft — the 2024 diesel update",
+          "src": "https://www.gmc.com/trucks/previous-year/sierra/2500hd-3500hd"
+        }
       }
     ],
     "predecessor": {
@@ -57344,7 +57430,12 @@ const CARS = [
       "Sierra 3500HD",
       "Sierra HD Denali Ultimate",
       "36000"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/gmc-sierra/",
+      "title": "The GMC Sierra Buyer's Guide",
+      "blurb": "The 2019-on and 2014-2018 trucks, the HD and the EV, and the used-truck checklist with the recalls to check, in 4 chapters."
+    }
   },
   {
     "id": "gmc-yukon-gmt800",
@@ -57415,11 +57506,36 @@ const CARS = [
           "hp": 275,
           "note": "The Vortec 4800"
         },
-        "detail": "The base engine, mostly rear-drive fleet trucks"
+        "detail": "The base engine, mostly rear-drive fleet trucks",
+        "mpg": {
+          "combined": 14,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 13 city/17 highway",
+          "src": "https://www.kbb.com/gmc/yukon/2003/specs"
+        }
       },
       {
         "name": "Yukon XL",
-        "detail": "The Suburban-length twin in 1500 and 2500 series; the 2500 carried the 6.0, or the 8.1-liter big-block for serious towing"
+        "detail": "The Suburban-length twin in 1500 and 2500 series; the 2500 carried the 6.0, or the 8.1-liter big-block for serious towing",
+        "power": {
+          "hp": 320,
+          "note": "XL Denali 6.0; 285-hp 5.3 on SLE and SLT",
+          "src": "https://www.kbb.com/gmc/yukon-xl-1500/2003/specs"
+        },
+        "weight": {
+          "kg": 2525,
+          "lb": 5567,
+          "note": "XL 1500 4WD",
+          "src": "https://www.iseecars.com/car/2003-gmc-yukon_xl-specs"
+        },
+        "mpg": {
+          "combined": 13,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, XL Denali 6.0 AWD",
+          "src": "https://www.edmunds.com/gmc/yukon-xl/2003/st-100104501/features-specs"
+        }
       }
     ],
     "predecessor": {
@@ -57531,11 +57647,36 @@ const CARS = [
           "hp": 332,
           "note": "6.0 V8 two-mode hybrid"
         },
-        "detail": "2008–2013; the first full-size hybrid SUV, 20 mpg city when the regular truck managed 12"
+        "detail": "2008–2013; the first full-size hybrid SUV, 20 mpg city when the regular truck managed 12",
+        "weight": {
+          "kg": 2539,
+          "lb": 5598,
+          "note": "Two-mode hybrid, 2WD",
+          "src": "https://www.edmunds.com/gmc/yukon-hybrid/2012/st-101404956/features-specs"
+        },
+        "mpg": {
+          "combined": 21,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 20 city/23 highway — city economy a regular Yukon couldn't touch",
+          "src": "https://www.edmunds.com/gmc/yukon-hybrid/2012/st-101404956/features-specs"
+        }
       },
       {
         "name": "Yukon XL",
-        "detail": "Suburban-length; 1500 and 2500 series, the long-load family default"
+        "detail": "Suburban-length; 1500 and 2500 series, the long-load family default",
+        "power": {
+          "hp": 403,
+          "note": "XL Denali 6.2; 5.3 and 6.0 on lesser trims",
+          "src": "https://consumerguide.com/used/2007-14-gmc-yukondenali"
+        },
+        "mpg": {
+          "combined": 15,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, Denali — 13 city/18 highway",
+          "src": "https://www.kbb.com/gmc/yukon/2012/specs"
+        }
       }
     ],
     "predecessor": {
@@ -57645,11 +57786,28 @@ const CARS = [
       },
       {
         "name": "Yukon XL Denali",
-        "detail": "The 224-inch flagship; Car and Driver ran 0–60 in 5.8 seconds at 2,733 kg (6,025 lb)"
+        "detail": "The 224-inch flagship; Car and Driver ran 0–60 in 5.8 seconds at 2,733 kg (6,025 lb)",
+        "power": {
+          "hp": 420,
+          "note": "6.2 V8, like the regular Denali",
+          "src": "https://www.edmunds.com/gmc/yukon/2015/st-200677155/features-specs"
+        },
+        "mpg": {
+          "combined": 16,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, Denali 6.2",
+          "src": "https://edmunds.com/gmc/yukon/2015/features-specs"
+        }
       },
       {
         "name": "10-speed",
-        "detail": "Denali 6.2 models adopted the 10-speed automatic for 2018, retiring the shudder-prone 8-speed"
+        "detail": "Denali 6.2 models adopted the 10-speed automatic for 2018, retiring the shudder-prone 8-speed",
+        "power": {
+          "hp": 420,
+          "note": "Denali 6.2, 2018 on",
+          "src": "https://www.edmunds.com/gmc/yukon/2015/st-200677155/features-specs"
+        }
       }
     ],
     "predecessor": {
@@ -57687,7 +57845,12 @@ const CARS = [
       "GMC Yukon K2XX",
       "Yukon Denali 2015",
       "Yukon XL 6.2"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/gmc-yukon/",
+      "title": "The GMC Yukon Buyer's Guide",
+      "blurb": "The 2021-on and 2015-2020 Yukons, which Yukon fits your family, and the used-SUV checklist with the recalls to check, in 4 chapters."
+    }
   },
   {
     "id": "gmc-yukon-t1xx",
@@ -57764,15 +57927,58 @@ const CARS = [
           "hp": 277,
           "note": "305 hp and 495 lb-ft from the 2025 refresh"
         },
-        "detail": "The quiet overachiever — 22 mpg combined with 4WD, 6 better than the 6.2"
+        "detail": "The quiet overachiever — 22 mpg combined with 4WD, 6 better than the 6.2",
+        "mpg": {
+          "combined": 23,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, diesel 2WD — 21 city/27 highway",
+          "src": "https://carmax.com/research/gmc/yukon/2024"
+        }
       },
       {
         "name": "AT4",
-        "detail": "The off-road trim; 4WD, 2-speed transfer case and all-terrain rubber, joined by a luxury AT4 Ultimate for 2025"
+        "detail": "The off-road trim; 4WD, 2-speed transfer case and all-terrain rubber, joined by a luxury AT4 Ultimate for 2025",
+        "power": {
+          "hp": 355,
+          "note": "5.3 standard; the 6.2 optional from 2024",
+          "src": "https://www.truecar.com/overview/gmc/yukon/2024/"
+        },
+        "weight": {
+          "kg": 2570,
+          "lb": 5666,
+          "note": "As-spec'd curb, 2024 AT4",
+          "src": "https://www.cars.com/research/gmc-yukon-2024/specs/447284/"
+        },
+        "mpg": {
+          "combined": 17,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 5.3 4WD — 15 city/20 highway",
+          "src": "https://carmax.com/research/gmc/yukon/2024"
+        }
       },
       {
         "name": "Denali Ultimate",
-        "detail": "From 2023; massaging seats, 16.8-inch screen from 2025, and a sticker north of $100,000"
+        "detail": "From 2023; massaging seats, 16.8-inch screen from 2025, and a sticker north of $100,000",
+        "power": {
+          "hp": 420,
+          "note": "6.2 standard",
+          "src": "https://www.truecar.com/overview/gmc/yukon/2024/"
+        },
+        "weight": {
+          "kg": 2590,
+          "lb": 5709,
+          "note": "As-spec'd curb, 2024",
+          "src": "https://www.cars.com/research/gmc-yukon-2024/specs/447286"
+        },
+        "mpg": {
+          "combined": 16,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA — 14 city/18 highway",
+          "src": "https://carmax.com/research/gmc/yukon/2024"
+        }
       }
     ],
     "predecessor": {
@@ -57804,7 +58010,12 @@ const CARS = [
       "Yukon Denali 2021",
       "Yukon Duramax",
       "Yukon AT4"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/gmc-yukon/",
+      "title": "The GMC Yukon Buyer's Guide",
+      "blurb": "The 2021-on and 2015-2020 Yukons, which Yukon fits your family, and the used-SUV checklist with the recalls to check, in 4 chapters."
+    }
   },
   {
     "id": "gmc-acadia-1st-gen",
@@ -57867,11 +58078,47 @@ const CARS = [
       },
       {
         "name": "Denali",
-        "detail": "From 2011; the chrome-grille flagship that soon drove a third of sales"
+        "detail": "From 2011; the chrome-grille flagship that soon drove a third of sales",
+        "power": {
+          "hp": 288,
+          "note": "The 3.6 V6, standard across the line",
+          "src": "https://www.kbb.com/gmc/acadia/2011/specs"
+        },
+        "weight": {
+          "kg": 2203,
+          "lb": 4857,
+          "note": "Denali AWD",
+          "src": "https://www.edmunds.com/gmc/acadia/2012/suv/st-101391138/features-specs"
+        },
+        "mpg": {
+          "combined": 19,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, AWD — 16 city/23 highway",
+          "src": "https://www.kbb.com/gmc/acadia/2011/specs"
+        }
       },
       {
         "name": "Acadia Limited",
-        "detail": "The 2013-facelift body sold on through 2017 alongside the new, smaller Acadia"
+        "detail": "The 2013-facelift body sold on through 2017 alongside the new, smaller Acadia",
+        "power": {
+          "hp": 288,
+          "note": "The carryover 3.6",
+          "src": "https://www.kbb.com/gmc/acadia/2011/specs"
+        },
+        "weight": {
+          "kg": 2203,
+          "lb": 4857,
+          "note": "AWD",
+          "src": "https://www.edmunds.com/gmc/acadia/2012/suv/st-101391138/features-specs"
+        },
+        "mpg": {
+          "combined": 19,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, AWD",
+          "src": "https://www.kbb.com/gmc/acadia/2011/specs"
+        }
       }
     ],
     "predecessor": {
@@ -57969,12 +58216,29 @@ const CARS = [
     },
     "versions": [
       {
+        "name": "3.6 V6",
+        "detail": "The volume engine — the figures shown are Car and Driver's Denali AWD test"
+      },
+      {
         "name": "2.5 I4",
         "power": {
           "hp": 194,
           "note": "The base engine"
         },
-        "detail": "Adequate and rare; most buyers paid the $1,095 for the V6"
+        "detail": "Adequate and rare; most buyers paid the $1,095 for the V6",
+        "weight": {
+          "kg": 1780,
+          "lb": 3923,
+          "note": "SLE FWD",
+          "src": "https://www.cars.com/research/gmc-acadia-2020/specs/407935"
+        },
+        "mpg": {
+          "combined": 23,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, FWD",
+          "src": "https://www.kbb.com/gmc/acadia/2020/specs/"
+        }
       },
       {
         "name": "2.0 Turbo",
@@ -57982,11 +58246,42 @@ const CARS = [
           "hp": 228,
           "note": "From the 2020 refresh"
         },
-        "detail": "Replaced the 2.5 alongside a new 9-speed automatic"
+        "detail": "Replaced the 2.5 alongside a new 9-speed automatic",
+        "weight": {
+          "kg": 1829,
+          "lb": 4031,
+          "note": "SLT FWD",
+          "src": "https://www.carspecs.us/cars/2020/gmc/acadia/82567"
+        },
+        "mpg": {
+          "combined": 24,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, AWD — 21 city/27 highway",
+          "src": "https://www.jdpower.com/cars/2020/gmc/acadia/utility-4d-slt-awd-i4/specs"
+        }
       },
       {
         "name": "All Terrain",
-        "detail": "Twin-clutch AWD and no third row — the oddball enthusiast pick"
+        "detail": "Twin-clutch AWD and no third row — the oddball enthusiast pick",
+        "power": {
+          "hp": 310,
+          "note": "3.6 V6 only",
+          "src": "https://www.truecar.com/gmc/acadia/denali-awd/specs/"
+        },
+        "weight": {
+          "kg": 1953,
+          "lb": 4306,
+          "note": "V6 AWD, AT4-spec",
+          "src": "https://www.cars.com/research/gmc-acadia-2020/specs/407940"
+        },
+        "mpg": {
+          "combined": 21,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, V6 AWD — 18 city/25 highway",
+          "src": "https://www.truecar.com/gmc/acadia/2020/"
+        }
       }
     ],
     "predecessor": {
@@ -58025,7 +58320,12 @@ const CARS = [
       "Acadia C1XX",
       "Acadia All Terrain",
       "Acadia Denali 3.6"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/gmc-acadia/",
+      "title": "The GMC Acadia Buyer's Guide",
+      "blurb": "The big 2024-on Acadia, the 2017-2023 value play, and the used-crossover checklist with the recalls to check, in 3 chapters."
+    }
   },
   {
     "id": "gmc-acadia-3rd-gen",
@@ -58085,16 +58385,80 @@ const CARS = [
     },
     "versions": [
       {
+        "name": "Elevation",
+        "detail": "The volume trim; $42,600 to start in 2024 ($45,700 in 2026 dollars)"
+      },
+      {
         "name": "AT4",
-        "detail": "Standard AWD, all-terrain tires and a drive-mode for dirt; $50,000 in 2024 ($53,600 in 2026 dollars)"
+        "detail": "Standard AWD, all-terrain tires and a drive-mode for dirt; $50,000 in 2024 ($53,600 in 2026 dollars)",
+        "power": {
+          "hp": 328,
+          "note": "The same 2.5T as every trim",
+          "src": "https://www.kbb.com/gmc/acadia/2024/cost-to-own"
+        },
+        "weight": {
+          "kg": 2130,
+          "lb": 4696,
+          "note": "AWD",
+          "src": "https://www.iseecars.com/car/2024-gmc-acadia-specs"
+        },
+        "zero60": {
+          "sec": 7.6,
+          "kind": "estimated",
+          "note": "Same powertrain; Consumer Reports' Elevation AWD figure",
+          "src": "https://www.consumerreports.org/cars/gmc/acadia/2024/road-test-report/"
+        },
+        "mpg": {
+          "combined": 21,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, AWD",
+          "src": "https://www.kbb.com/gmc/acadia/2024/cost-to-own"
+        }
       },
       {
         "name": "Denali",
-        "detail": "The 15-inch portrait screen and the chrome; from $54,300 in 2024"
+        "detail": "The 15-inch portrait screen and the chrome; from $54,300 in 2024",
+        "power": {
+          "hp": 328,
+          "note": "The same 2.5T as every trim",
+          "src": "https://www.kbb.com/gmc/acadia/2024/cost-to-own"
+        },
+        "weight": {
+          "kg": 2130,
+          "lb": 4696,
+          "note": "Denali AWD",
+          "src": "https://www.auto123.com/en/specs/gmc/acadia/gmc-acadia-2025-denali-awd-4dr-462747/"
+        },
+        "zero60": {
+          "sec": 7.6,
+          "kind": "estimated",
+          "note": "Same powertrain; Consumer Reports' Elevation AWD figure",
+          "src": "https://www.consumerreports.org/cars/gmc/acadia/2024/road-test-report/"
+        },
+        "mpg": {
+          "combined": 21,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, AWD",
+          "src": "https://www.kbb.com/gmc/acadia/2024/cost-to-own"
+        }
       },
       {
         "name": "Denali Ultimate",
-        "detail": "New for 2026 at $64,795 — Vader Chrome grille, massaging seats and standard Super Cruise, the first Acadia Ultimate"
+        "detail": "New for 2026 at $64,795 — Vader Chrome grille, massaging seats and standard Super Cruise, the first Acadia Ultimate",
+        "power": {
+          "hp": 328,
+          "note": "The same 2.5T as every trim",
+          "src": "https://www.kbb.com/gmc/acadia/2024/cost-to-own"
+        },
+        "mpg": {
+          "combined": 21,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, AWD",
+          "src": "https://www.kbb.com/gmc/acadia/2024/cost-to-own"
+        }
       }
     ],
     "predecessor": {
@@ -58126,7 +58490,12 @@ const CARS = [
       "Acadia AT4",
       "Acadia Denali Ultimate",
       "Acadia 2.5 turbo"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/gmc-acadia/",
+      "title": "The GMC Acadia Buyer's Guide",
+      "blurb": "The big 2024-on Acadia, the 2017-2023 value play, and the used-crossover checklist with the recalls to check, in 3 chapters."
+    }
   },
   {
     "id": "gmc-terrain-1st-gen",
@@ -58196,11 +58565,54 @@ const CARS = [
           "hp": 301,
           "note": "From 2013"
         },
-        "detail": "The real engine — nearly 40 hp more at the same EPA numbers"
+        "detail": "The real engine — nearly 40 hp more at the same EPA numbers",
+        "weight": {
+          "kg": 1836,
+          "lb": 4049,
+          "note": "V6 AWD",
+          "src": "https://www.edmunds.com/gmc/terrain/2013/st-200429728/features-specs"
+        },
+        "zero60": {
+          "sec": 6.7,
+          "kind": "claimed",
+          "note": "GM's figure, 3.6 AWD",
+          "src": "https://www.autoblog.com/2012/06/14/2013-gmc-terrain-denali-first-drive-review/"
+        },
+        "mpg": {
+          "combined": 19,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, AWD — 16 city/23 highway",
+          "src": "https://www.jdpower.com/cars/2013/gmc/terrain"
+        }
       },
       {
         "name": "Denali",
-        "detail": "From 2013; satin chrome and the 3.6, the junior-Yukon act"
+        "detail": "From 2013; satin chrome and the 3.6, the junior-Yukon act",
+        "power": {
+          "hp": 301,
+          "note": "With the 3.6; the 2.4 was the base",
+          "src": "https://www.kbb.com/gmc/terrain/2013/specs/"
+        },
+        "weight": {
+          "kg": 1836,
+          "lb": 4049,
+          "note": "Denali V6 AWD",
+          "src": "https://www.edmunds.com/gmc/terrain/2013/st-200429728/features-specs"
+        },
+        "zero60": {
+          "sec": 6.7,
+          "kind": "claimed",
+          "note": "GM's figure, 3.6 AWD",
+          "src": "https://www.autoblog.com/2012/06/14/2013-gmc-terrain-denali-first-drive-review/"
+        },
+        "mpg": {
+          "combined": 19,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, V6 AWD",
+          "src": "https://www.jdpower.com/cars/2013/gmc/terrain"
+        }
       }
     ],
     "predecessor": {
@@ -58311,11 +58723,42 @@ const CARS = [
           "hp": 137,
           "note": "2018–2019 only"
         },
-        "detail": "Car and Driver averaged 34 mpg over 1,200 miles — and tested 0–60 in 9.7 seconds"
+        "detail": "Car and Driver averaged 34 mpg over 1,200 miles — and tested 0–60 in 9.7 seconds",
+        "zero60": {
+          "sec": 9.7,
+          "kind": "tested",
+          "note": "Car and Driver",
+          "src": "https://uk.news.yahoo.com/2018-gmc-terrain-211500362.html"
+        },
+        "mpg": {
+          "combined": 32,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, FWD — 28 city/39 highway",
+          "src": "https://www.fueleconomy.gov/"
+        }
       },
       {
         "name": "AT4",
-        "detail": "From 2022; all-terrain tires and black trim on the facelifted body"
+        "detail": "From 2022; all-terrain tires and black trim on the facelifted body",
+        "power": {
+          "hp": 170,
+          "note": "1.5T; re-rated 175 hp from 2023",
+          "src": "https://www.kbb.com/gmc/terrain/2022/specs"
+        },
+        "weight": {
+          "kg": 1660,
+          "lb": 3659,
+          "note": "AT4 AWD",
+          "src": "https://www.edmunds.com/gmc/terrain/2022/st-401895279/features-specs"
+        },
+        "mpg": {
+          "combined": 26,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, AWD",
+          "src": "https://www.edmunds.com/gmc/terrain/2022/st-401895279/features-specs"
+        }
       }
     ],
     "predecessor": {
@@ -58353,7 +58796,12 @@ const CARS = [
       "GMC Terrain 2018",
       "Terrain diesel",
       "Terrain Denali 2.0T"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/gmc-terrain/",
+      "title": "The GMC Terrain Buyer's Guide",
+      "blurb": "The 2025-on and 2018-2024 Terrains and the used-SUV checklist with the recalls to check, in 3 chapters."
+    }
   },
   {
     "id": "gmc-terrain-3rd-gen",
@@ -58413,12 +58861,64 @@ const CARS = [
     },
     "versions": [
       {
+        "name": "Elevation",
+        "detail": "The 2025 launch trim; $31,395 to start"
+      },
+      {
         "name": "AT4",
-        "detail": "From 2026 at $39,995 — standard AWD, all-terrain tires, the trail-dress package"
+        "detail": "From 2026 at $39,995 — standard AWD, all-terrain tires, the trail-dress package",
+        "power": {
+          "hp": 175,
+          "note": "The same 1.5T as every trim",
+          "src": "https://www.kbb.com/gmc/terrain/2025/specs"
+        },
+        "weight": {
+          "kg": 1632,
+          "lb": 3598,
+          "note": "2026 figure",
+          "src": "https://www.kbb.com/gmc/terrain/2026/specs"
+        },
+        "zero60": {
+          "sec": 9.1,
+          "kind": "estimated",
+          "note": "Same powertrain; Consumer Reports' Elevation figure",
+          "src": "https://onlocation.consumerreports.org/cars/gmc/terrain/2025/road-test-report/"
+        },
+        "mpg": {
+          "combined": 25,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, AWD",
+          "src": "https://www.wardsauto.com/news/2026-gmc-terrain-reliable-but-not-electrifying/798590/"
+        }
       },
       {
         "name": "Denali",
-        "detail": "From 2026 at $42,395 — the first compact Denali with the Vader-chrome treatment and a camera mirror"
+        "detail": "From 2026 at $42,395 — the first compact Denali with the Vader-chrome treatment and a camera mirror",
+        "power": {
+          "hp": 175,
+          "note": "The same 1.5T as every trim",
+          "src": "https://www.kbb.com/gmc/terrain/2025/specs"
+        },
+        "weight": {
+          "kg": 1691,
+          "lb": 3728,
+          "note": "Denali AWD",
+          "src": "https://www.kbb.com/gmc/terrain/2027/denali"
+        },
+        "zero60": {
+          "sec": 9.1,
+          "kind": "estimated",
+          "note": "Same powertrain; Consumer Reports' Elevation figure",
+          "src": "https://onlocation.consumerreports.org/cars/gmc/terrain/2025/road-test-report/"
+        },
+        "mpg": {
+          "combined": 25,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, AWD",
+          "src": "https://www.wardsauto.com/news/2026-gmc-terrain-reliable-but-not-electrifying/798590/"
+        }
       }
     ],
     "predecessor": {
@@ -58449,7 +58949,12 @@ const CARS = [
       "GMC Terrain 2025",
       "Terrain Elevation",
       "Terrain Denali 2026"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/gmc-terrain/",
+      "title": "The GMC Terrain Buyer's Guide",
+      "blurb": "The 2025-on and 2018-2024 Terrains and the used-SUV checklist with the recalls to check, in 3 chapters."
+    }
   },
   {
     "id": "gmc-canyon-1st-gen",
@@ -58517,7 +59022,20 @@ const CARS = [
           "hp": 242,
           "note": "From 2007"
         },
-        "detail": "The odd-cylinder-count middle child, a Trailblazer 4.2 minus a pot"
+        "detail": "The odd-cylinder-count middle child, a Trailblazer 4.2 minus a pot",
+        "weight": {
+          "kg": 1685,
+          "lb": 3714,
+          "note": "Extended cab 2WD",
+          "src": "https://www.edmunds.com/gmc/canyon/2009/features-specs"
+        },
+        "mpg": {
+          "combined": 18,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2WD",
+          "src": "https://www.truecar.com/gmc/canyon/2009/"
+        }
       },
       {
         "name": "5.3 V8",
@@ -58525,7 +59043,26 @@ const CARS = [
           "hp": 300,
           "note": "2009–2012"
         },
-        "detail": "The quiet hot rod — a small-block in a compact truck, rare and increasingly collected"
+        "detail": "The quiet hot rod — a small-block in a compact truck, rare and increasingly collected",
+        "weight": {
+          "kg": 1851,
+          "lb": 4081,
+          "note": "Crew cab 4WD",
+          "src": "https://www.kbb.com/gmc/canyon/2009/specs/"
+        },
+        "zero60": {
+          "sec": 7.0,
+          "kind": "claimed",
+          "note": "GM: 'less than 7 seconds'",
+          "src": "https://www.conceptcarz.com/vehicle/z15958/GMC-Canyon.aspx"
+        },
+        "mpg": {
+          "combined": 17,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2WD",
+          "src": "https://www.truecar.com/gmc/canyon/2009/"
+        }
       }
     ],
     "predecessor": {
@@ -58633,15 +59170,70 @@ const CARS = [
           "hp": 181,
           "note": "369 lb-ft"
         },
-        "detail": "The class's first diesel — 3,493-kg (7,700-lb) towing, 29 mpg highway, 9.4 seconds to 60 in Car and Driver's test, and a $3,730 option"
+        "detail": "The class's first diesel — 3,493-kg (7,700-lb) towing, 29 mpg highway, 9.4 seconds to 60 in Car and Driver's test, and a $3,730 option",
+        "weight": {
+          "kg": 2109,
+          "lb": 4650,
+          "note": "Crew cab 4WD diesel",
+          "src": "https://www.kbb.com/gmc/canyon/2021/specs/"
+        },
+        "zero60": {
+          "sec": 9.4,
+          "kind": "tested",
+          "note": "Car and Driver",
+          "src": "https://autos.yahoo.com/2017-gmc-canyon-v-6-223400704.html"
+        },
+        "mpg": {
+          "combined": 23,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2WD — 30 highway",
+          "src": "https://www.kbb.com/gmc/canyon/2021/"
+        }
       },
       {
         "name": "Denali",
-        "detail": "From 2017; chrome, leather and the V6 — the first luxury mid-size pickup play"
+        "detail": "From 2017; chrome, leather and the V6 — the first luxury mid-size pickup play",
+        "power": {
+          "hp": 308,
+          "note": "3.6 V6 standard; diesel optional",
+          "src": "https://www.truecar.com/gmc/canyon/2021/denali-crew-cab-short-box-2wd/specs/"
+        },
+        "weight": {
+          "kg": 1912,
+          "lb": 4216,
+          "note": "Denali crew cab 2WD",
+          "src": "https://www.edmunds.com/gmc/canyon/2021/st-401859098/features-specs"
+        },
+        "mpg": {
+          "combined": 19,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, V6 4WD",
+          "src": "https://www.jdpower.com/cars/2021/gmc/canyon/crew-cab-at4-4wd-v6/specs"
+        }
       },
       {
         "name": "AT4",
-        "detail": "From 2021; the off-road trim dress rehearsal for the next generation"
+        "detail": "From 2021; the off-road trim dress rehearsal for the next generation",
+        "power": {
+          "hp": 308,
+          "note": "3.6 V6; diesel optional",
+          "src": "https://www.edmunds.com/gmc/canyon/2021/st-401859091/features-specs"
+        },
+        "weight": {
+          "kg": 2007,
+          "lb": 4425,
+          "note": "AT4 crew cab 4WD",
+          "src": "https://www.edmunds.com/gmc/canyon/2021/st-401859091/features-specs"
+        },
+        "mpg": {
+          "combined": 19,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 4WD",
+          "src": "https://www.edmunds.com/gmc/canyon/2021/st-401859091/features-specs"
+        }
       }
     ],
     "predecessor": {
@@ -58674,7 +59266,12 @@ const CARS = [
       "Canyon Duramax",
       "Canyon Denali",
       "Canyon V6"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/gmc-canyon/",
+      "title": "The GMC Canyon Buyer's Guide",
+      "blurb": "The 2023-on and 2015-2022 trucks and the used-truck checklist with the recalls to check, in 3 chapters."
+    }
   },
   {
     "id": "gmc-canyon-3rd-gen",
@@ -58735,15 +59332,70 @@ const CARS = [
     "versions": [
       {
         "name": "Elevation",
-        "detail": "The base trim at $38,890 in 2023 ($42,900 in 2026 dollars) — no more work-truck Canyon"
+        "detail": "The base trim at $38,890 in 2023 ($42,900 in 2026 dollars) — no more work-truck Canyon",
+        "specsFor": "2024 Canyon Elevation, 2.7 TurboMax, crew cab 4WD",
+        "power": {
+          "hp": 310,
+          "note": "The TurboMax 2.7, like every trim",
+          "src": "https://www.kbb.com/gmc/canyon/2024/specs"
+        },
+        "weight": {
+          "kg": 2100,
+          "lb": 4630,
+          "note": "Crew cab 4WD",
+          "src": "https://www.kbb.com/gmc/canyon/2024/specs"
+        },
+        "mpg": {
+          "combined": 20,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2WD — 19 city/23 highway",
+          "src": "https://autoblog.com/buy/2024-GMC-Canyon/review/"
+        }
       },
       {
         "name": "Denali",
-        "detail": "Wood, leather and the big screens — the luxury play, continued"
+        "detail": "Wood, leather and the big screens — the luxury play, continued",
+        "power": {
+          "hp": 310,
+          "note": "The TurboMax 2.7, like every trim",
+          "src": "https://www.kbb.com/gmc/canyon/2024/specs"
+        },
+        "weight": {
+          "kg": 2204,
+          "lb": 4860,
+          "note": "Crew cab 4WD",
+          "src": "https://www.kbb.com/gmc/canyon/2024/specs"
+        },
+        "mpg": {
+          "combined": 19,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 4WD — 18 city/22 highway",
+          "src": "https://www.carmax.com/research/gmc/canyon/2024"
+        }
       },
       {
         "name": "AT4X",
-        "detail": "Multimatic DSSV dampers, front and rear lockers and a Baja mode; the Edition 1 launched at $64,845 ($71,600)"
+        "detail": "Multimatic DSSV dampers, front and rear lockers and a Baja mode; the Edition 1 launched at $64,845 ($71,600)",
+        "power": {
+          "hp": 310,
+          "note": "430 lb-ft",
+          "src": "https://www.kbb.com/gmc/canyon/2024/specs"
+        },
+        "weight": {
+          "kg": 2254,
+          "lb": 4970,
+          "note": "The heaviest Canyon",
+          "src": "https://www.kbb.com/gmc/canyon/2024/specs"
+        },
+        "mpg": {
+          "combined": 16,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA — 16 city/16 highway",
+          "src": "https://autoblog.com/buy/2024-GMC-Canyon/review/"
+        }
       }
     ],
     "predecessor": {
@@ -58772,7 +59424,12 @@ const CARS = [
       "GMC Canyon 2023",
       "Canyon AT4X",
       "Canyon TurboMax"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/gmc-canyon/",
+      "title": "The GMC Canyon Buyer's Guide",
+      "blurb": "The 2023-on and 2015-2022 trucks and the used-truck checklist with the recalls to check, in 3 chapters."
+    }
   },
   {
     "id": "gmc-savana-gmt600",

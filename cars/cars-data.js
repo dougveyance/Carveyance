@@ -37296,5 +37296,209 @@ const CARS_INDEX = [
    "pos": "",
    "fit": ""
   }
+ },
+ {
+  "id": "gmc-terrain-1st-gen",
+  "name": "GMC Terrain (first generation)",
+  "aka": [
+   "Theta platform",
+   "Terrain Denali"
+  ],
+  "make": "GMC",
+  "maker": "General Motors (Ingersoll, Ontario)",
+  "years": "2010–2017",
+  "start": 2010,
+  "body": "4-door compact crossover",
+  "engine": "2.4-liter inline-4, or 3.0 (later 3.6) V6",
+  "country": "Canada",
+  "quick": "The square-jawed Equinox — a compact crossover styled like a little truck, which turned out to be exactly what 100,000 buyers a year wanted.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or AWD",
+  "gearbox": "6-speed automatic",
+  "specsFor": "2010 Terrain SLE-1, 2.4, FWD",
+  "guide": null,
+  "shop": null,
+  "hp": 182,
+  "kg": 1718,
+  "kgNote": "Curb weight, SLE-1 FWD",
+  "lbs": 3788,
+  "z60": {
+   "sec": 8.5,
+   "kind": "estimated",
+   "note": "Simulation estimate for the 2.4; the 301-hp 3.6 was far brisker"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 26,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 2.4 FWD; 22 city, 32 highway"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Chevrolet Equinox"
+   },
+   {
+    "id": "gmc-acadia-1st-gen",
+    "name": "GMC Acadia (first generation)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Pontiac Torrent"
+  },
+  "next": {
+   "id": "gmc-terrain-2nd-gen",
+   "name": "GMC Terrain (second generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/gmc-terrain-1st-gen.jpg?v=fae35e7b",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "gmc-terrain-2nd-gen",
+  "name": "GMC Terrain (second generation)",
+  "aka": [
+   "Terrain diesel",
+   "Terrain AT4",
+   "Terrain Denali"
+  ],
+  "make": "GMC",
+  "maker": "General Motors (San Luis Potosí, Mexico)",
+  "years": "2018–2024",
+  "start": 2018,
+  "body": "4-door compact crossover",
+  "engine": "1.5 or 2.0-liter turbo inline-4, or 1.6 turbodiesel",
+  "country": "Mexico",
+  "quick": "Smaller, lighter, turbo-everything — including GMC's only diesel crossover, a 39-mpg-highway curiosity that lasted exactly 2 model years.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or AWD",
+  "gearbox": "6- or 9-speed automatic",
+  "specsFor": "2018 Terrain Denali, 2.0 Turbo, AWD",
+  "guide": null,
+  "shop": {
+   "cargurus": "d2042"
+  },
+  "hp": 252,
+  "kg": 1704,
+  "kgNote": "Curb weight as tested, Denali 2.0T AWD",
+  "lbs": 3756,
+  "z60": {
+   "sec": 6.4,
+   "kind": "estimated",
+   "note": "Car and Driver estimate for the 2.0 turbo; the diesel tested at 9.7"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 23,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2.0T AWD (21 city, 26 highway); the diesel was rated up to 39 highway"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Chevrolet Equinox"
+   },
+   {
+    "id": "gmc-acadia-2nd-gen",
+    "name": "GMC Acadia (second generation)"
+   }
+  ],
+  "prev": {
+   "id": "gmc-terrain-1st-gen",
+   "name": "GMC Terrain (first generation)"
+  },
+  "next": {
+   "id": "gmc-terrain-3rd-gen",
+   "name": "GMC Terrain (third generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/gmc-terrain-2nd-gen.jpg?v=110a2b09",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "gmc-terrain-3rd-gen",
+  "name": "GMC Terrain (third generation)",
+  "aka": [
+   "Terrain Elevation",
+   "Terrain AT4",
+   "Terrain Denali"
+  ],
+  "make": "GMC",
+  "maker": "General Motors (San Luis Potosí, Mexico)",
+  "years": "2025–present",
+  "start": 2025,
+  "body": "4-door compact crossover",
+  "engine": "1.5-liter turbocharged inline-4",
+  "country": "Mexico",
+  "quick": "A bold new suit over a carried-over 175-hp heart — the Terrain bets that a 15-inch screen and Denali chrome matter more than pace. The sales charts may prove it right.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or AWD",
+  "gearbox": "8-speed automatic",
+  "specsFor": "2025 Terrain Elevation, 1.5 Turbo, AWD",
+  "guide": null,
+  "shop": {
+   "cargurus": "d2042"
+  },
+  "hp": 175,
+  "kg": 1632,
+  "kgNote": "Curb weight, Elevation AWD",
+  "lbs": 3598,
+  "z60": {
+   "sec": 9.1,
+   "kind": "tested",
+   "note": "Consumer Reports, Elevation AWD"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 25,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, AWD; FWD manages 27"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Chevrolet Equinox"
+   },
+   {
+    "id": "gmc-acadia-3rd-gen",
+    "name": "GMC Acadia (third generation)"
+   }
+  ],
+  "prev": {
+   "id": "gmc-terrain-2nd-gen",
+   "name": "GMC Terrain (second generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/gmc-terrain-3rd-gen.jpg?v=21b68ffb",
+   "pos": "",
+   "fit": ""
+  }
  }
 ];

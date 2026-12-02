@@ -172,7 +172,13 @@
    "credit": "GMC",
    "alt": "A black 2025 GMC Terrain Elevation from the rear three-quarter by a barn"
   },
-  "ch2-hero": "TBD",
+  "ch2-hero": {
+   "credit": "Kevauto",
+   "page": "https://commons.wikimedia.org/wiki/File:2019_GMC_Terrain_Denali,_front_2.29.20.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "alt": "A white 2019 GMC Terrain Denali on a street in Huntington, New York"
+  },
   "ch3-hero": {
    "credit": "GMC",
    "alt": "The center console and portrait touchscreen of the 2025 GMC Terrain"

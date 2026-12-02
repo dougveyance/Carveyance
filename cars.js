@@ -58227,7 +58227,13 @@ const CARS = [
       "The formula printed money. Terrain sales crossed 100,000 in 2012 and peaked at 112,030 in 2015, making it one of GMC's best-selling vehicles, full stop. Used examples are everywhere and cheap, and the homework is the era's known GM material: the 2.4's oil-consumption habit (a class-action engine, piston rings the culprit) is the single thing to investigate, which makes a documented oil-consumption fix — or the burly, trouble-free 3.6 — the difference between a bargain and a quart-a-week commitment."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {
+      "file": "2010 GMC Terrain SLE 2 -- 11-13-2009.jpg",
+      "credit": "IFCAR",
+      "license": "Public domain",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:2010_GMC_Terrain_SLE_2_--_11-13-2009.jpg",
+      "pos": ""
+    },
     "match": [
       "GMC Terrain 2010",
       "Terrain Denali 3.6",
@@ -58336,7 +58342,13 @@ const CARS = [
       "Sales told a stranger story: a 114,311 peak in 2018, a collapse to 47,488 in the chip-starved 2021, and a recovery to the 70,000s. For used buyers the sorting is by engine. The 2018–2019 2.0T Denali is the quick, well-equipped sleeper; the 1.5 is slow but has proven durable with oil-change discipline; the diesel is a frugal oddity best bought from a specialist's driveway. The 9-speed wants its software updates, the stop-start system its clean battery, and the push-button shifter a patient first week."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {
+      "file": "2019 GMC Terrain Denali, front 2.29.20.jpg",
+      "credit": "Kevauto",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "pos": ""
+    },
     "match": [
       "GMC Terrain 2018",
       "Terrain diesel",

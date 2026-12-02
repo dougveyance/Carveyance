@@ -36069,5 +36069,160 @@ const CARS_INDEX = [
    "pos": "",
    "fit": ""
   }
+ },
+ {
+  "id": "ford-ecosport",
+  "name": "Ford EcoSport",
+  "aka": [
+   "EcoSport S",
+   "EcoSport SE",
+   "EcoSport SES",
+   "EcoSport Titanium"
+  ],
+  "make": "Ford",
+  "maker": "Ford (Chennai, India — the first high-volume India-built vehicle sold in the US)",
+  "years": "2018–2022",
+  "start": 2018,
+  "body": "Subcompact 5-seat crossover with a side-hinged rear door instead of a hatch — swing it open against a wall and you will understand the reviews",
+  "engine": "1.0 EcoBoost turbo 3-cylinder; 2.0 Ti-VCT 4-cylinder with AWD",
+  "country": "India",
+  "quick": "Ford's smallest SUV and its biggest outsourcing experiment — a Fiesta-based box built in Chennai, sold on a $19,995 sticker and a chilled glovebox, gone when Ford left India.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive (1.0); all-wheel drive (2.0, standard for 2022)",
+  "gearbox": "6-speed automatic",
+  "specsFor": "2018 EcoSport 2.0 AWD",
+  "guide": null,
+  "shop": {
+   "cargurus": "d2506"
+  },
+  "hp": 166,
+  "kg": 1528,
+  "kgNote": "Curb weight, 2.0 AWD; the 1.0 FWD ran about 1,370 kg (3,020 lb)",
+  "lbs": 3369,
+  "z60": {
+   "sec": 10.0,
+   "kind": "tested",
+   "note": "MotorWeek, 2.0 AWD; Car and Driver got 9.8"
+  },
+  "top": {
+   "mph": 112,
+   "kind": "estimated",
+   "note": "European-market rating for the 1.0; the 2.0 ran about the same"
+  },
+  "mpg": {
+   "combined": 25,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 2.0 AWD (23 city / 29 highway); the 1.0 FWD managed 28"
+  },
+  "built": {
+   "count": 249453,
+   "approx": true,
+   "note": "US sales, 2018–2022 calendar years; 64,708 in 2019 was the best of it"
+  },
+  "alongside": [
+   {
+    "id": null,
+    "name": "Ford Escape"
+   },
+   {
+    "id": null,
+    "name": "Ford Bronco Sport"
+   },
+   {
+    "id": null,
+    "name": "Ford Fiesta"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/ford-ecosport.jpg?v=cfa2d59f",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "ford-c-max",
+  "name": "Ford C-Max",
+  "aka": [
+   "C-MAX Hybrid",
+   "C-MAX Energi",
+   "C-Max SE",
+   "C-Max SEL",
+   "C-Max Titanium"
+  ],
+  "make": "Ford",
+  "maker": "Ford (Michigan Assembly, Wayne, Michigan)",
+  "years": "2013–2018",
+  "start": 2013,
+  "body": "Tall 5-door hybrid-only hatchback on the Focus platform — Ford's first hybrid-only model line in the US",
+  "engine": "2.0 Atkinson-cycle 4-cylinder plus electric motor, 188 hp net; Energi adds a 7.6-kWh plug-in battery",
+  "country": "United States",
+  "quick": "Ford's hybrid-only Prius fighter was quicker and nicer to drive than the Toyota — then the 47-mpg sticker collapsed twice, the checks went out, and the car never recovered.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "eCVT (power-split, continuously variable)",
+  "specsFor": "2013 C-Max Hybrid SE",
+  "guide": null,
+  "shop": {
+   "cargurus": "d2920"
+  },
+  "hp": 188,
+  "kg": 1651,
+  "kgNote": "Curb weight, Hybrid",
+  "lbs": 3640,
+  "z60": {
+   "sec": 8.1,
+   "kind": "tested",
+   "note": "Edmunds — about 2 seconds quicker than the Prius V it hunted"
+  },
+  "top": {
+   "mph": 115,
+   "kind": "tested",
+   "note": "MotorWeek; the heavier Energi topped out at 102"
+  },
+  "mpg": {
+   "combined": 40,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "Final EPA rating (42 city / 37 highway) — the window sticker originally said 47/47/47, cut to 43 in 2013 and 40 in 2014"
+  },
+  "built": {
+   "count": 142838,
+   "approx": true,
+   "note": "US sales, 2012–2019 calendar years; about 40,700 were Energi plug-ins"
+  },
+  "alongside": [
+   {
+    "id": null,
+    "name": "Ford Fusion"
+   },
+   {
+    "id": null,
+    "name": "Ford Focus"
+   },
+   {
+    "id": null,
+    "name": "Ford Escape"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/ford-c-max.jpg?v=8c12f6f1",
+   "pos": "",
+   "fit": ""
+  }
  }
 ];

@@ -55921,5 +55921,273 @@ const CARS = [
     "match": [
       "Ford Flex"
     ]
+  },
+  {
+    "id": "ford-ecosport",
+    "family": {
+      "id": "ford-ecosport",
+      "name": "Ford EcoSport"
+    },
+    "name": "Ford EcoSport",
+    "aka": [
+      "EcoSport S",
+      "EcoSport SE",
+      "EcoSport SES",
+      "EcoSport Titanium"
+    ],
+    "make": "Ford",
+    "maker": "Ford (Chennai, India — the first high-volume India-built vehicle sold in the US)",
+    "country": "India",
+    "years": "2018–2022",
+    "start": 2018,
+    "end": 2022,
+    "shop": {
+      "cargurus": "d2506"
+    },
+    "body": "Subcompact 5-seat crossover with a side-hinged rear door instead of a hatch — swing it open against a wall and you will understand the reviews",
+    "engine": "1.0 EcoBoost turbo 3-cylinder; 2.0 Ti-VCT 4-cylinder with AWD",
+    "drive": "Front-wheel drive (1.0); all-wheel drive (2.0, standard for 2022)",
+    "gearbox": "6-speed automatic",
+    "specsFor": "2018 EcoSport 2.0 AWD",
+    "power": {
+      "hp": 166,
+      "note": "2.0 Ti-VCT 4-cylinder, 149 lb-ft; the base 1.0 EcoBoost made 123",
+      "src": "https://www.kbb.com/ford/ecosport/2021/"
+    },
+    "weight": {
+      "kg": 1528,
+      "lb": 3369,
+      "note": "Curb weight, 2.0 AWD; the 1.0 FWD ran about 1,370 kg (3,020 lb)",
+      "src": "https://www.060specs.com/ford/ecosport"
+    },
+    "zero60": {
+      "sec": 10.0,
+      "kind": "tested",
+      "note": "MotorWeek, 2.0 AWD; Car and Driver got 9.8",
+      "src": "https://motorweek.org/road_tests/2018-ford-ecosport/"
+    },
+    "top": {
+      "mph": 112,
+      "kind": "estimated",
+      "note": "European-market rating for the 1.0; the 2.0 ran about the same"
+    },
+    "mpg": {
+      "combined": 25,
+      "unit": "mpg",
+      "kind": "epa",
+      "src": "https://driveclean.ca.gov/taxonomy/term/36301",
+      "note": "EPA combined, 2.0 AWD (23 city / 29 highway); the 1.0 FWD managed 28"
+    },
+    "built": {
+      "count": 249453,
+      "approx": true,
+      "note": "US sales, 2018–2022 calendar years; 64,708 in 2019 was the best of it",
+      "src": "https://fordauthority.com/fmc/ford-motor-company-sales-numbers/ford-sales-numbers/ford-ecosport-sales-numbers/"
+    },
+    "versions": [
+      {
+        "name": "1.0 EcoBoost FWD (2018–21)",
+        "detail": "The 3-cylinder base car — 123 hp, front-drive only, and the better EPA number",
+        "power": {
+          "hp": 123,
+          "note": "1.0 turbo 3-cylinder, 125 lb-ft",
+          "src": "https://www.cargurus.com/research/2018-Ford-EcoSport-c26605"
+        },
+        "weight": {
+          "kg": 1370,
+          "lb": 3020,
+          "note": "Curb weight, front-drive",
+          "src": "https://carbuzz.com/cars/ford/ecosport/2018/"
+        },
+        "zero60": {
+          "sec": 11.0,
+          "kind": "estimated",
+          "note": "Period road tests clustered around 11 seconds"
+        },
+        "top": {
+          "mph": 112,
+          "kind": "claimed",
+          "note": "European-market rating"
+        },
+        "mpg": {
+          "combined": 28,
+          "unit": "mpg",
+          "kind": "epa",
+          "src": "https://driveclean.ca.gov/taxonomy/term/36134?page=47",
+          "note": "EPA combined, 27 city / 29 highway"
+        }
+      },
+      {
+        "name": "2.0 Ti-VCT AWD",
+        "detail": "The 4-cylinder with all-wheel drive — 166 hp, and the only EcoSport you could buy for 2022"
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Ford Escape",
+        "id": null
+      },
+      {
+        "name": "Ford Bronco Sport",
+        "id": null
+      },
+      {
+        "name": "Ford Fiesta",
+        "id": null
+      }
+    ],
+    "quick": "Ford's smallest SUV and its biggest outsourcing experiment — a Fiesta-based box built in Chennai, sold on a $19,995 sticker and a chilled glovebox, gone when Ford left India.",
+    "story": [
+      "The EcoSport was born in Brazil in 2003, reinvented on the Fiesta's platform in 2012, and finally sent to America for 2018 — from Ford's Chennai plant, making it the first vehicle built in India and sold in the US in real volume. At $19,995 to start — about $26,800 in 2026 dollars — it was Ford's cheapest SUV, and it came with genuine quirks: a side-hinged rear door that opened like a cabinet, a glovebox that chilled drinks, and a 123-hp 1.0-liter 3-cylinder that CarGurus felt obliged to remind readers was pronounced ECHO-sport. The 166-hp 2.0 with all-wheel drive was the one to have, and for the final 2022 year it was the only one offered.",
+      "It sold better than its reviews — 54,348 the first year, a best of 64,708 in 2019, nearly 250,000 in all — but the math never worked. The trucklet sat at the bottom of a lineup Ford was pushing upmarket, and when Ford wound down its India manufacturing in September 2021, the EcoSport lost its factory. US sales ended in mid-2022 with no successor; the cheapest Fords became the Maverick pickup and Bronco Sport, both bigger, both better, both more expensive. The EcoSport remains the oddest kind of used bargain: a city-sized high-seat runabout whose 2.0 AWD versions are honest, slow, cheap transport — and whose 1.0s are best test-driven with a skeptic's ear."
+    ],
+    "articles": [],
+    "photo": {
+      "file": "2018_Ford_EcoSport_SE_4WD,_Front_Right,_09-25-2020.jpg",
+      "credit": "SsmIntrigue",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "pos": ""
+    },
+    "match": [
+      "Ford EcoSport",
+      "EcoSport"
+    ]
+  },
+  {
+    "id": "ford-c-max",
+    "family": {
+      "id": "ford-c-max",
+      "name": "Ford C-Max"
+    },
+    "name": "Ford C-Max",
+    "aka": [
+      "C-MAX Hybrid",
+      "C-MAX Energi",
+      "C-Max SE",
+      "C-Max SEL",
+      "C-Max Titanium"
+    ],
+    "make": "Ford",
+    "maker": "Ford (Michigan Assembly, Wayne, Michigan)",
+    "country": "United States",
+    "years": "2013–2018",
+    "start": 2013,
+    "end": 2018,
+    "shop": {
+      "cargurus": "d2920"
+    },
+    "body": "Tall 5-door hybrid-only hatchback on the Focus platform — Ford's first hybrid-only model line in the US",
+    "engine": "2.0 Atkinson-cycle 4-cylinder plus electric motor, 188 hp net; Energi adds a 7.6-kWh plug-in battery",
+    "drive": "Front-wheel drive",
+    "gearbox": "eCVT (power-split, continuously variable)",
+    "specsFor": "2013 C-Max Hybrid SE",
+    "power": {
+      "hp": 188,
+      "note": "Net system output, 129 lb-ft; 2.0 Atkinson 4-cylinder plus AC motor",
+      "src": "https://www.kbb.com/ford/c-max-hybrid/"
+    },
+    "weight": {
+      "kg": 1651,
+      "lb": 3640,
+      "note": "Curb weight, Hybrid",
+      "src": "https://www.autoblog.com/buy/2013-Ford-C_Max+Hybrid/review/"
+    },
+    "zero60": {
+      "sec": 8.1,
+      "kind": "tested",
+      "note": "Edmunds — about 2 seconds quicker than the Prius V it hunted",
+      "src": "https://www.edmunds.com/ford/c-max-hybrid/2013/review"
+    },
+    "top": {
+      "mph": 115,
+      "kind": "tested",
+      "note": "MotorWeek; the heavier Energi topped out at 102",
+      "src": "https://motorweek.org/road_tests/2013_ford_c_max_energi/"
+    },
+    "mpg": {
+      "combined": 40,
+      "unit": "mpg",
+      "kind": "epa",
+      "src": "https://www.cars.com/reviews/our-view-2013-ford-c-max-hybrid-1420689342901",
+      "note": "Final EPA rating (42 city / 37 highway) — the window sticker originally said 47/47/47, cut to 43 in 2013 and 40 in 2014"
+    },
+    "built": {
+      "count": 142838,
+      "approx": true,
+      "note": "US sales, 2012–2019 calendar years; about 40,700 were Energi plug-ins",
+      "src": "https://www.goodcarbadcar.net/ford-cmax-sales-figures/"
+    },
+    "versions": [
+      {
+        "name": "Hybrid",
+        "detail": "The Prius-fighter — 188 hp net, quicker than any Prius, and the car at the center of the 47-mpg affair"
+      },
+      {
+        "name": "Energi plug-in",
+        "detail": "The same drivetrain with a 7.6-kWh battery — 19 miles of EV range and a $33,745 sticker",
+        "weight": {
+          "kg": 1769,
+          "lb": 3899,
+          "note": "Curb weight, Energi",
+          "src": "https://www.topspeed.com/cars/ford/2013-ford-c-max-ar157330.html"
+        },
+        "zero60": {
+          "sec": 7.9,
+          "kind": "tested",
+          "note": "Car and Driver — the battery weight helped it launch",
+          "src": "https://www.0-60specs.com/ford/c-max-0-60-times"
+        },
+        "top": {
+          "mph": 102,
+          "kind": "tested",
+          "note": "MotorWeek; up to 85 mph on electricity alone",
+          "src": "https://motorweek.org/road_tests/2013_ford_c_max_energi/"
+        },
+        "mpg": {
+          "combined": 38,
+          "unit": "mpg",
+          "kind": "epa",
+          "src": "https://capedge.com/filing/37996/0000037996-14-000034/F-8K/file/2",
+          "note": "Gas-only, after the 2014 re-rating, with 88 MPGe and 19 miles of EV range; the original sticker said 43, 100 MPGe and 21 miles"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Ford Fusion",
+        "id": null
+      },
+      {
+        "name": "Ford Focus",
+        "id": null
+      },
+      {
+        "name": "Ford Escape",
+        "id": null
+      }
+    ],
+    "quick": "Ford's hybrid-only Prius fighter was quicker and nicer to drive than the Toyota — then the 47-mpg sticker collapsed twice, the checks went out, and the car never recovered.",
+    "story": [
+      "Europe had the C-Max as an ordinary compact MPV since 2003; America got it in September 2012 as something more ambitious — Ford's first hybrid-only model line, built at Michigan Assembly in Wayne and aimed squarely at the Toyota Prius V. The hardware deserved the fight: 188 net hp made it about 2 seconds quicker to 60 than the Toyota, it steered like the Focus underneath, and the $25,200 Hybrid — about $36,400 in 2026 dollars — undercut the Prius V. The $33,745 Energi plug-in (about $48,700 today) added a 7.6-kWh battery and 21 claimed miles of electric range. The sticker said 47 mpg city, 47 highway, 47 combined, and 35,210 Americans bought one in 2013.",
+      "The number was the problem. Ford had never tested the C-Max on the EPA cycle — a loophole let it reuse the sleeker Fusion Hybrid's figures — and when Consumer Reports measured 37 mpg, the unraveling began. Ford cut the rating to 43 in August 2013 and mailed owners $550; an internal audit cut it again to 40 in June 2014, with more checks, and the Energi fell to 38 mpg, 88 MPGe and 19 miles of range. The car underneath was never the scandal, and that is the used-market opportunity: sales slid every year until production ended in 2018, 142,838 in all, leaving a quick, roomy, deeply unfashionable hybrid that costs thousands less than the Toyota that outlived it."
+    ],
+    "articles": [],
+    "photo": {
+      "file": "Ford_C-MAX_Hybrid_(14425062540).jpg",
+      "credit": "Rutger van der Maar",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "pos": ""
+    },
+    "match": [
+      "Ford C-Max",
+      "C-Max",
+      "C-MAX Energi"
+    ]
   }
 ];

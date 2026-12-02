@@ -1,0 +1,181 @@
+{
+ "id": "ford-ecosport",
+ "make": "Ford",
+ "model": "EcoSport",
+ "years": "2018–2022",
+ "byline": "Douglas James",
+ "published": "2026-12-01",
+ "updated": "2026-12-01",
+ "cars": [
+  "ford-ecosport"
+ ],
+ "shop": {
+  "cargurus": "d2506"
+ },
+ "chapters": [
+  "the-import",
+  "used-checklist"
+ ],
+ "series": {
+  "p10": {
+   "name": "1.0 EcoBoost",
+   "color": "#9aa5b1"
+  },
+  "p20": {
+   "name": "2.0 Ti-VCT AWD",
+   "color": "#2E6E96"
+  },
+  "s18": {
+   "name": "2018",
+   "color": "#9aa5b1"
+  },
+  "s19": {
+   "name": "2019, the peak",
+   "color": "#2E6E96"
+  },
+  "s20": {
+   "name": "2020",
+   "color": "#9aa5b1"
+  },
+  "s21": {
+   "name": "2021, India exits",
+   "color": "#e05c2a"
+  },
+  "s22": {
+   "name": "2022, the finale",
+   "color": "#e05c2a"
+  },
+  "m10": {
+   "name": "1.0 FWD",
+   "color": "#2E6E96"
+  },
+  "m20": {
+   "name": "2.0 AWD",
+   "color": "#9aa5b1"
+  }
+ },
+ "charts": {
+  "power": {
+   "n": 1,
+   "title": "123 vs 166",
+   "sub": "Horsepower by engine — the 2.0 with AWD is the pick.",
+   "source": "Ford specifications",
+   "bars": [
+    [
+     "p10",
+     123,
+     "123 hp"
+    ],
+    [
+     "p20",
+     166,
+     "166 hp"
+    ]
+   ]
+  },
+  "sales": {
+   "n": 2,
+   "title": "5 years, downhill after 2019",
+   "sub": "US sales by calendar year — 249,453 in all.",
+   "source": "Ford US sales figures",
+   "bars": [
+    [
+     "s18",
+     54348,
+     "54,348"
+    ],
+    [
+     "s19",
+     64708,
+     "64,708"
+    ],
+    [
+     "s20",
+     60545,
+     "60,545"
+    ],
+    [
+     "s21",
+     40659,
+     "40,659"
+    ],
+    [
+     "s22",
+     29193,
+     "29,193"
+    ]
+   ]
+  },
+  "mpg": {
+   "n": 3,
+   "title": "EPA combined fuel economy",
+   "sub": "The eco in EcoSport was relative.",
+   "source": "US EPA figures",
+   "bars": [
+    [
+     "m20",
+     25,
+     "25 mpg"
+    ],
+    [
+     "m10",
+     28,
+     "28 mpg"
+    ]
+   ]
+  }
+ },
+ "photos": {
+  "hub-hero": {
+   "credit": "Kevauto",
+   "page": "https://commons.wikimedia.org/wiki/File:2018_Ford_EcoSport_front_2.24.18.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "alt": "A black Ford EcoSport parked on a wet street in Queens, New York"
+  },
+  "ch1-hero": {
+   "credit": "Bull-Doser",
+   "page": "https://commons.wikimedia.org/wiki/File:2018_Ford_EcoSport_(MIAS_'17).jpg",
+   "license": "Public domain",
+   "licenseUrl": "https://commons.wikimedia.org/wiki/File:2018_Ford_EcoSport_(MIAS_'17).jpg",
+   "alt": "A black 2018 Ford EcoSport on the Ford stand at the 2017 Montreal auto show"
+  },
+  "ch2-hero": {
+   "credit": "Zytonits",
+   "page": "https://commons.wikimedia.org/wiki/File:2018_Ford_EcoSport_1_(32543810532).jpg",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "alt": "A copper Ford EcoSport under the lights on an auto-show stand"
+  }
+ },
+ "find": {
+  "picker": [
+   {
+    "model": "EcoSport",
+    "years": "2018–2022",
+    "ch": "the-import"
+   }
+  ],
+  "terms": {
+   "": [
+    "EcoSport",
+    "Ford EcoSport",
+    "subcompact SUV",
+    "small Ford SUV"
+   ],
+   "the-import": [
+    "Chennai",
+    "India built",
+    "side-hinged door",
+    "chilled glovebox",
+    "1.0 EcoBoost"
+   ],
+   "used-checklist": [
+    "used EcoSport",
+    "EcoSport problems",
+    "1.0 coolant",
+    "oil pump belt recall"
+   ]
+  }
+ }
+}

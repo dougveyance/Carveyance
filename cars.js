@@ -56297,7 +56297,13 @@ const CARS = [
       "The generation improved steadily rather than dramatically. The 1996 Vortec heads woke the 5.7 from 210 hp to 255, the third door arrived on extended cabs the same year, and by the time the GMT800 replaced it in 1998 the old truck had earned the nickname history assigned it: the OBS — original body style — truck. Clean examples have crossed from used-truck money to collector money, because the GMT400 turned out to be the last full-size GM pickup styled with a ruler and sold without a touchscreen, and an entire generation learned to drive in one."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {
+      "file": "1998 GMC Sierra 1500 SLT 4WD Z71 Extended Cab, front left, 08-05-2023.jpg",
+      "credit": "MercurySable99",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "pos": ""
+    },
     "match": [
       "GMC Sierra GMT400",
       "OBS Sierra",

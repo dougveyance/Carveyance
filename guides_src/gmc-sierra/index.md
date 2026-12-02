@@ -1,0 +1,30 @@
+---
+title: GMC Sierra Buyer's Guide
+seo: GMC Sierra Buyer's Guide (2014–2026): K2XX vs T1XX, Which Engine, HD and EV, Known Problems
+dek: The professional-grade sales pitch finally came true. Between the clever-tailgate 2019 redesign, a 470-hp diesel HD and a 754-hp EV, the Sierra went from Silverado-with-chrome to GM's premium truck franchise — and 2025 was its best year ever.
+photo: hub-hero
+---
+The Sierra used to be the easy joke: a Chevy Silverado that went to business school. The last 2 generations retired the joke. The 2014–2018 K2XX trucks brought the direct-injection EcoTec3 V8s and a $25,085 base sticker — about $35,600 in 2026 dollars; the 2019-on T1XX split from the Chevy on substance with the 6-way MultiPro tailgate, a carbon-fiber bed option, the AT4 off-road line and a 30-mpg-highway Duramax diesel. Then GMC stacked the deck upward: heavy-duty trucks towing up to 16,329 kg (36,000 lb), and an electric Sierra with 754 hp. The market voted — 353,347 Sierras in 2025, the nameplate's record.
+
+Used, the spread is wide and mostly friendly: K2XX trucks are the value core, early T1XX trucks have hit real depreciation, and the engines mostly earn their reputations. The exceptions — lifters, a shuddering 8-speed, DEF systems — are known, specific, and covered in the checklist.
+
+## Quick picks
+
+- **Best used buy:** a 2020–2022 Sierra SLT or AT4 5.3 — past the first-year software, before the big price climb.
+- **The economy play:** the 3.0 Duramax diesel — 26 mpg combined in a full-size crew cab.
+- **The value core:** a 2016–2018 K2XX SLT 5.3 with the 8-speed service bulletin done — honest truck, Denali looks, used-Camry money per pound.
+- **The flagship move:** a Denali Ultimate with Super Cruise — hands-free highway towing is the rare gadget that changes trips.
+- **Approach with eyes open:** any 5.3/6.2 with untreated AFM lifter history, and early 8-speed trucks without the fluid-change paper trail.
+
+## At a glance
+
+|  | K2XX (2014–18) | T1XX (2019–) |
+|---|---|---|
+| Base engine | 4.3 V6, 285 hp | 2.7 Turbo, 310 hp |
+| Volume V8 | 5.3, 355 hp | 5.3, 355 hp |
+| Top engine | 6.2, 420 hp | 6.2, 420 hp |
+| Diesel | — | 3.0 Duramax, 277–305 hp |
+| Gearboxes | 6- and 8-speed | 8- and 10-speed |
+| EPA combined | 17–19 mpg | 17–26 mpg |
+
+[[chart:sales]]

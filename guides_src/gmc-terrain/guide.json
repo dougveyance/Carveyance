@@ -79,10 +79,26 @@
    "sub": "Peak output by engine — the 252-hp 2.0 Turbo lasted 2 years; the 1.5 outlived everything.",
    "source": "GM specifications",
    "bars": [
-    ["p16", 137, "137 hp"],
-    ["p15", 170, "170 hp"],
-    ["p15b", 175, "175 hp"],
-    ["p20", 252, "252 hp"]
+    [
+     "p16",
+     137,
+     "137 hp"
+    ],
+    [
+     "p15",
+     170,
+     "170 hp"
+    ],
+    [
+     "p15b",
+     175,
+     "175 hp"
+    ],
+    [
+     "p20",
+     252,
+     "252 hp"
+    ]
    ]
   },
   "sales": {
@@ -91,11 +107,31 @@
    "sub": "US Terrain sales by calendar year — a 2018 peak, a chip-crisis trough, and a steady climb back.",
    "source": "GM sales reports via CarSalesBase",
    "bars": [
-    ["s10", 60519, "60,519"],
-    ["s15", 112030, "112,030"],
-    ["s18", 114311, "114,311"],
-    ["s21", 47488, "47,488"],
-    ["s23", 71856, "71,856"]
+    [
+     "s10",
+     60519,
+     "60,519"
+    ],
+    [
+     "s15",
+     112030,
+     "112,030"
+    ],
+    [
+     "s18",
+     114311,
+     "114,311"
+    ],
+    [
+     "s21",
+     47488,
+     "47,488"
+    ],
+    [
+     "s23",
+     71856,
+     "71,856"
+    ]
    ]
   },
   "mpg": {
@@ -104,18 +140,43 @@
    "sub": "The short-lived diesel still owns the economy crown.",
    "source": "US EPA figures",
    "bars": [
-    ["m20", 23, "23 mpg"],
-    ["m15a", 25, "25 mpg"],
-    ["m15f", 27, "27 mpg"],
-    ["mdsl", 32, "32 mpg"]
+    [
+     "m20",
+     23,
+     "23 mpg"
+    ],
+    [
+     "m15a",
+     25,
+     "25 mpg"
+    ],
+    [
+     "m15f",
+     27,
+     "27 mpg"
+    ],
+    [
+     "mdsl",
+     32,
+     "32 mpg"
+    ]
    ]
   }
  },
  "photos": {
-  "hub-hero": "TBD",
-  "ch1-hero": "TBD",
+  "hub-hero": {
+   "credit": "GMC",
+   "alt": "The 2025 GMC Terrain lineup parked together on a gravel field"
+  },
+  "ch1-hero": {
+   "credit": "GMC",
+   "alt": "A black 2025 GMC Terrain Elevation from the rear three-quarter by a barn"
+  },
   "ch2-hero": "TBD",
-  "ch3-hero": "TBD"
+  "ch3-hero": {
+   "credit": "GMC",
+   "alt": "The center console and portrait touchscreen of the 2025 GMC Terrain"
+  }
  },
  "find": {
   "picker": [

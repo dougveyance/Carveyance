@@ -58430,7 +58430,9 @@ const CARS = [
       "GMC launched with a single Elevation trim at $31,395, then widened the range for 2026 with the AT4 at $39,995 and the first-ever Terrain Denali at $42,395, both with standard AWD. It is a familiar bet — style, screens and badge-craft over outright pace — and it is the same one the slow-but-handsome second generation won with for 7 years. Early buyers should shop the 2026 trims; the 2025-only Elevation will be the depreciation value pick in 3 years' time."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {
+      "credit": "GMC"
+    },
     "match": [
       "GMC Terrain 2025",
       "Terrain Elevation",

@@ -1,14 +1,14 @@
 ---
 slug: trims-and-towing
 nav: Trims and towing
-title: From Eddie Bauer to ST-Line
+title: From XLT to ST
 seo: Ford Explorer Trims Compared: XLT vs Limited vs Timberline vs Platinum vs ST, Towing Capacity
 kicker: 2011–2026 · Grades and the hitch
-dek: The Explorer invented the aspirational family-SUV trim 3 decades ago, and it has been selling the ladder ever since. What each badge buys in both modern generations — and the tow numbers that barely move between any of them.
+dek: Six badges have come and gone across the 2 modern generations, and only a few are worth paying for. What each trim buys, which rungs are the smart money — and the tow numbers that barely move between any of them.
 photo: ch4-hero
-stats: $38,465 = the 2026 Active 100A | $56,905 = the 2026 ST with AWD | 2,404 kg = max towing (5,300 lb) | 1991 = when Eddie Bauer started this
+stats: $38,465 = 2026 Active, to start | $56,905 = 2026 ST with AWD | 2,404 kg = max towing (5,300 lb) | 5 = trims on the 2026 ladder
 ---
-Trim theater is an Explorer tradition — the Eddie Bauer editions of the 1990s taught America that a family truck could be a status purchase, and every badge since works the same instinct. Knowing which rungs carry hardware and which carry upholstery is most of the buying skill.
+Trim theater is an Explorer tradition, and every badge on the ladder works the same instinct: some rungs carry hardware, some carry upholstery, and telling them apart is most of the buying skill. This chapter sorts both modern ladders rung by rung.
 
 ## The 2011–2019 ladder
 
@@ -16,7 +16,7 @@ The range ran base, XLT, Limited and, from 2013, the 365-hp Sport, with Platinum
 
 ## The 2020–2026 ladder
 
-The launch range ran XLT, Limited, Timberline (2021-on, the all-terrain-tires-and-skid-plates one), King Ranch, Platinum and ST. The 2025 refresh cut the roster to 4 — **Active** (from $38,465 in 2026 with the 100A package), **ST-Line** (the ST's look and chassis tune on the 300-hp 2.3), **Platinum** and **ST** ($56,905 with AWD) — and 2026 added the **Tremor**, which replaces Timberline as the off-road dress. BlueCruise is the option worth hunting: optional from ST-Line up, standard on Platinum and ST. The quiet advice mirrors the old truck's: the ST-Line delivers most of the ST experience at Active-adjacent money, and a lightly used King Ranch or Platinum is the depreciation play of the family.
+The launch range ran XLT, Limited, Timberline (2021-on, the all-terrain-tires-and-skid-plates one), King Ranch, Platinum and ST. The 2025 refresh cut the roster to 4 — **Active** (from $38,465 in 2026 — the price of the standard-equipment truck, which Ford’s order sheet and most listings label 100A), **ST-Line** (the ST's look and chassis tune on the 300-hp 2.3), **Platinum** and **ST** ($56,905 with AWD) — and 2026 added the **Tremor**, which replaces Timberline as the off-road dress. BlueCruise is the option worth hunting: optional from ST-Line up, standard on Platinum and ST. The quiet advice mirrors the old truck's: the ST-Line delivers most of the ST experience at Active-adjacent money, and a lightly used King Ranch or Platinum is the depreciation play of the family.
 
 ## Towing: one number, essentially
 
@@ -24,4 +24,4 @@ The Explorer tows like a crossover, not a truck, and the spread is small by desi
 
 ## The smart money
 
-Used 2011–2019: XLT 202A or a 2016+ Limited with records. Used 2020-on: a 2-year-old ST-Line or Platinum after the first owner's depreciation. New: the Active 100A is the rational door in, the ST the emotional one — and either way, the tow package bought now costs a fraction of what its absence costs at resale.
+Used 2011–2019: XLT 202A or a 2016+ Limited with records. Used 2020-on: a 2-year-old ST-Line or Platinum after the first owner's depreciation. New: the standard-equipment Active is the rational door in, the ST the emotional one — and either way, the tow package bought now costs a fraction of what its absence costs at resale.

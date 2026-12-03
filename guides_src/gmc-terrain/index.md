@@ -6,7 +6,7 @@ photo: hub-hero
 ---
 The Terrain is proof that in compact crossovers, presentation beats pace. The 2018–2024 second generation offered 3 turbo engines — a 170-hp 1.5 for most, a 252-hp 2.0 for the Denali crowd, and a 2-years-only 137-hp diesel rated at 39 mpg highway — before settling on the 1.5 alone. The 2025 redesign kept that modest heart, wrapped it in the boldest styling in the class and a 15-inch screen, and added the first Terrain AT4 and Denali trims for 2026. Consumer Reports timed the new one at 9.1 seconds to 60; buyers keep not caring.
 
-Used, the market splits by engine, not by year. A 2018–2019 2.0T Denali is the quick sleeper; the 1.5 is slow, frugal and durable with clean oil history; the diesel is a 34-mpg curiosity for the committed. The checklist sorts them all.
+Which one is better depends on what you were going to pay extra for anyway. This guide has 6 chapters — start with the generation you're shopping, read the space and towing chapters if those are your deciders, or go straight to the checklist if you're about to look at one. Used, the market splits by engine, not by year. A 2018–2019 2.0T Denali is the quick sleeper; the 1.5 is slow, frugal and durable with clean oil history; the diesel is a 34-mpg curiosity for the committed. The checklist sorts them all.
 
 ## Quick picks
 
@@ -26,5 +26,23 @@ Used, the market splits by engine, not by year. A 2018–2019 2.0T Denali is the
 | 0–60 | 6.4 s (2.0T, est.) – 9.7 s (diesel, tested) | 9.1 s (tested) |
 | EPA combined | 23–32 mpg | 25–27 mpg |
 | Trims | SLE, SLT, AT4, Denali | Elevation, AT4, Denali |
+| Cargo, behind seats / max | 29.6 / 63.3 cu ft | 29.8 / 63.5 cu ft |
+| Tows up to | 680 kg (1,500 lb); 1,588 kg (3,500 lb) with the 2.0T | 680 kg (1,500 lb) |
+| Standard driver aids | Optional until 2020; Pro Safety standard 2020-on | Full suite standard, enhanced AEB from 2025 |
+
+- **Think twice if** you need a third row or real towing — that is [Acadia territory](/fitdrive/guides/gmc-acadia/), and the Terrain's Chevrolet Equinox twin is always worth a price check on the same equipment.
 
 [[chart:sales]]
+
+To see the generations head to head on one screen, [compare them side by side](/cars/compare/?ids=gmc-terrain-1st-gen,gmc-terrain-2nd-gen,gmc-terrain-3rd-gen).
+
+## Sources
+
+- [JD Power: the 2025 Terrain's drivetrains, cargo and safety suite](https://www.jdpower.com/cars/2025/gmc/terrain)
+- [Edmunds: the Terrain cargo test against the class](https://www.edmunds.com/car-news/gmc-terrain-cargo-test.html)
+- [GM Authority: the 2025 safety-feature table against 2024](https://gmauthority.com/blog/2024/08/all-new-2025-gmc-terrain-offers-many-new-safety-features/amp)
+- [Cars.com: GMC Pro Safety standard across the 2020 Terrain](https://www.cars.com/articles/whats-new-with-gmc-for-2020-407354)
+- [TrueCar: the 2018 engine lineup](https://www.truecar.com/overview/gmc/terrain/2018/)
+- [CarMax: the 2019 trims and the diesel](https://carmax.com/research/gmc/terrain/2019)
+- [GMC: the 2027 Terrain lineup and pricing](https://www.gmc.com/suvs/terrain)
+- [GMC Terrain recall campaigns — NHTSA data via Cars.com](https://www.cars.com/research/gmc-terrain/recalls)

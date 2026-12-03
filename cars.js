@@ -57282,7 +57282,7 @@ const CARS = [
     "guide": {
       "url": "/fitdrive/guides/gmc-sierra/",
       "title": "The GMC Sierra Buyer's Guide",
-      "blurb": "The 2019-on and 2014-2018 trucks, the HD and the EV, and the used-truck checklist with the recalls to check, in 4 chapters."
+      "blurb": "Both 1500 generations, beds and payload, trims and towing, the HD and EV extremes, old against new, and the used checklist with the full recall file, in 7 chapters."
     }
   },
   {
@@ -57477,7 +57477,7 @@ const CARS = [
     "guide": {
       "url": "/fitdrive/guides/gmc-sierra/",
       "title": "The GMC Sierra Buyer's Guide",
-      "blurb": "The 2019-on and 2014-2018 trucks, the HD and the EV, and the used-truck checklist with the recalls to check, in 4 chapters."
+      "blurb": "Both 1500 generations, beds and payload, trims and towing, the HD and EV extremes, old against new, and the used checklist with the full recall file, in 7 chapters."
     }
   },
   {
@@ -57606,7 +57606,7 @@ const CARS = [
     "guide": {
       "url": "/fitdrive/guides/gmc-sierra/",
       "title": "The GMC Sierra Buyer's Guide",
-      "blurb": "The 2019-on and 2014-2018 trucks, the HD and the EV, and the used-truck checklist with the recalls to check, in 4 chapters."
+      "blurb": "Both 1500 generations, beds and payload, trims and towing, the HD and EV extremes, old against new, and the used checklist with the full recall file, in 7 chapters."
     }
   },
   {
@@ -57891,7 +57891,7 @@ const CARS = [
     "guide": {
       "url": "/fitdrive/guides/gmc-sierra/",
       "title": "The GMC Sierra Buyer's Guide",
-      "blurb": "The 2019-on and 2014-2018 trucks, the HD and the EV, and the used-truck checklist with the recalls to check, in 4 chapters."
+      "blurb": "Both 1500 generations, beds and payload, trims and towing, the HD and EV extremes, old against new, and the used checklist with the full recall file, in 7 chapters."
     }
   },
   {

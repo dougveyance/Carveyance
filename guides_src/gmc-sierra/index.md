@@ -6,7 +6,7 @@ photo: hub-hero
 ---
 The Sierra used to be the easy joke: a Chevy Silverado that went to business school. The last 2 generations retired the joke. The 2014–2018 K2XX trucks brought the direct-injection EcoTec3 V8s and a $25,085 base sticker — about $35,600 in 2026 dollars; the 2019-on T1XX split from the Chevy on substance with the 6-way MultiPro tailgate, a carbon-fiber bed option, the AT4 off-road line and a 30-mpg-highway Duramax diesel. Then GMC stacked the deck upward: heavy-duty trucks towing up to 16,329 kg (36,000 lb), and an electric Sierra with 754 hp. The market voted — 353,347 Sierras in 2025, the nameplate's record.
 
-Used, the spread is wide and mostly friendly: K2XX trucks are the value core, early T1XX trucks have hit real depreciation, and the engines mostly earn their reputations. The exceptions — lifters, a shuddering 8-speed, DEF systems — are known, specific, and covered in the checklist.
+This guide has 7 chapters — the 2 generations of 1500, beds and payload, the trim ladder and towing, the HD and EV extremes, the used checklist with the full recall file, and old-against-new. Used, the spread is wide and mostly friendly: K2XX trucks are the value core, early T1XX trucks have hit real depreciation, and the engines mostly earn their reputations. The exceptions — lifters, a shuddering 8-speed, DEF systems — are known, specific, and covered in the checklist.
 
 ## Quick picks
 
@@ -26,5 +26,23 @@ Used, the spread is wide and mostly friendly: K2XX trucks are the value core, ea
 | Diesel | — | 3.0 Duramax, 277–305 hp |
 | Gearboxes | 6- and 8-speed | 8- and 10-speed |
 | EPA combined | 17–19 mpg | 17–26 mpg |
+| Beds | 69.9 / 79.4 / 97.8 in | 69.9 / 79.4 / 98.2 in |
+| Tows up to | 5,352 kg (11,800 lb) | 5,987 kg (13,200 lb) |
+| Standard driver aids | Optional throughout | AEB standard from 2022 |
+
+- **Think twice if** the daily miles are urban and the bed stays empty — a [Yukon](/fitdrive/guides/gmc-yukon/) carries the family better, and a [Canyon](/fitdrive/guides/gmc-canyon/) does light truck duty in a garage-sized footprint.
 
 [[chart:sales]]
+
+To see the generations head to head on one screen, [compare them side by side](/cars/compare/?ids=gmc-sierra-k2xx,gmc-sierra-t1xx).
+
+## Sources
+
+- [Edmunds: 2016 Sierra 1500 specs — beds, payload and towing](https://www.edmunds.com/gmc/sierra-1500/2016/regular-cab/features-specs/)
+- [Kelley Blue Book: 2016 Sierra tow ratings by configuration](https://www.kbb.com/gmc/sierra-1500/2016/specs/)
+- [Road & Track: the 2024 Sierra's 13,200-lb max tow and 2,240-lb payload](https://autos.yahoo.com/2024-gmc-sierra-1500-information-155800838.html)
+- [Edmunds: 2024 Sierra crew and double cab specs](https://www.edmunds.com/gmc/sierra-1500/2024/crew-cab/features-specs/)
+- [Consumer Reports: the 2022 refresh and standard AEB](https://www.consumerreports.org/cars/pickup-trucks/2022-gmc-sierra-review-a8970553925)
+- [GM Authority: AEB availability across GM, 2021-2024](https://gmauthority.com/blog/2023/12/gm-now-including-automatic-emergency-braking-in-almost-all-its-vehicles/)
+- [CarGurus: Sierra 1500 vs 2500HD capability](https://www.cargurus.com/research/compare/GMC-Sierra-1500-vs-GMC-Sierra-2500HD-d116-d119)
+- [GMC Sierra 1500 recall campaigns — NHTSA data via Cars.com](https://www.cars.com/research/gmc-sierra_1500/recalls/)

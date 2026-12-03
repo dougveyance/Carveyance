@@ -37724,7 +37724,11 @@ const CARS_INDEX = [
    "id": "gmc-canyon-2nd-gen",
    "name": "GMC Canyon (second generation)"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/gmc-canyon-1st-gen.jpg?v=63d5dee4",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "gmc-canyon-2nd-gen",
@@ -38003,6 +38007,554 @@ const CARS_INDEX = [
   "next": null,
   "photo": {
    "card": "/assets/images/cars/gmc-savana-facelift.jpg?v=71142937",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "gmc-jimmy-k5",
+  "name": "GMC Jimmy (1970)",
+  "aka": [
+   "K5 Jimmy",
+   "Jimmy K5"
+  ],
+  "make": "GMC",
+  "maker": "General Motors (Flint, Michigan)",
+  "years": "1970–1972",
+  "start": 1970,
+  "body": "Full-size 2-door SUV, removable hardtop",
+  "engine": "250 or 292 I6; 307 or 350 V8",
+  "country": "United States",
+  "quick": "GMC's answer to the Bronco — a short-wheelbase C/K truck with a lift-off top, built for just 3 model years.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear- or 4-wheel drive",
+  "gearbox": "3-speed manual; 3-speed automatic",
+  "specsFor": "1972 Jimmy 4WD, 350 V8",
+  "guide": null,
+  "shop": null,
+  "hp": 175,
+  "kg": 1950,
+  "kgNote": "4WD with the hardtop; the top lifted off whole",
+  "lbs": 4299,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Chevrolet K5 Blazer"
+   },
+   {
+    "id": null,
+    "name": "Ford Bronco"
+   }
+  ],
+  "prev": null,
+  "next": {
+   "id": "gmc-jimmy-fullsize",
+   "name": "GMC Jimmy (1973–1991)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/gmc-jimmy-k5.jpg?v=e2e66cad",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "gmc-jimmy-fullsize",
+  "name": "GMC Jimmy (1973–1991)",
+  "aka": [
+   "Jimmy V1500",
+   "V-Jimmy",
+   "Rounded Line Jimmy"
+  ],
+  "make": "GMC",
+  "maker": "General Motors (Flint and Janesville)",
+  "years": "1973–1991",
+  "start": 1973,
+  "body": "Full-size 2-door SUV; removable, later fixed rear top",
+  "engine": "250/292 I6; 305/350/400 V8; 6.2 diesel V8",
+  "country": "United States",
+  "quick": "19 years of one body — the square-shouldered full-size Jimmy that eventually became the Yukon.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear- or 4-wheel drive",
+  "gearbox": "3- and 4-speed manuals; 3-speed and 4-speed automatics",
+  "specsFor": "1991 Jimmy V1500 4WD, 5.7 V8",
+  "guide": null,
+  "shop": null,
+  "hp": 210,
+  "kg": 2223,
+  "kgNote": "A late 4WD with the full top",
+  "lbs": 4901,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Chevrolet K5 Blazer"
+   },
+   {
+    "id": null,
+    "name": "GMC Suburban"
+   }
+  ],
+  "prev": {
+   "id": "gmc-jimmy-k5",
+   "name": "GMC Jimmy (1970)"
+  },
+  "next": {
+   "id": null,
+   "name": "GMC Yukon"
+  },
+  "photo": {
+   "card": "/assets/images/cars/gmc-jimmy-fullsize.jpg?v=cf73325c",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "gmc-s15-jimmy",
+  "name": "GMC S-15 Jimmy",
+  "aka": [
+   "S15 Jimmy",
+   "Jimmy (compact, 1983–1994)"
+  ],
+  "make": "GMC",
+  "maker": "General Motors (Pontiac, Michigan)",
+  "years": "1983–1994",
+  "start": 1983,
+  "body": "Compact 2-door, later 4-door SUV",
+  "engine": "1.9 and 2.5 I4; 2.8 and 4.3 V6",
+  "country": "United States",
+  "quick": "The compact Jimmy that helped invent the small SUV — and lent its body to the Typhoon.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear- or 4-wheel drive",
+  "gearbox": "4- and 5-speed manuals; 3- and 4-speed automatics",
+  "specsFor": "1994 Jimmy SLE 4-door 4WD, 4.3 V6",
+  "guide": null,
+  "shop": null,
+  "hp": 195,
+  "kg": 1769,
+  "kgNote": "4-door 4WD; early 2-doors ran closer to 1,500 kg (3,300 lb)",
+  "lbs": 3900,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Chevrolet S-10 Blazer"
+   },
+   {
+    "id": "gmc-sonoma-1st-gen",
+    "name": "GMC Sonoma"
+   }
+  ],
+  "prev": null,
+  "next": {
+   "id": "gmc-jimmy-gmt330",
+   "name": "GMC Jimmy (1995–2001)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/gmc-s15-jimmy.jpg?v=c163eb88",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "gmc-jimmy-gmt330",
+  "name": "GMC Jimmy (1995–2001)",
+  "aka": [
+   "Jimmy GMT330",
+   "Jimmy SLE",
+   "Jimmy Diamond Edition"
+  ],
+  "make": "GMC",
+  "maker": "General Motors (Linden and Moraine)",
+  "years": "1995–2001",
+  "start": 1995,
+  "body": "Compact 2- and 4-door SUV",
+  "engine": "4.3 V6",
+  "country": "United States",
+  "quick": "The last Jimmy — one 4.3 for everyone, a Blazer in a better suit, retired to make room for the Envoy.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear- or 4-wheel drive",
+  "gearbox": "5-speed manual; 4-speed automatic",
+  "specsFor": "1995 Jimmy SLE 4-door 4WD, 4.3 V6",
+  "guide": null,
+  "shop": null,
+  "hp": 195,
+  "kg": 1905,
+  "kgNote": "4-door 4WD",
+  "lbs": 4200,
+  "z60": {
+   "sec": 9.5,
+   "kind": "approx",
+   "note": "Period tests of the 4.3 4-door 4WD clustered in the mid-9s"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 17,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA-era label for the 4.3 4WD automatic"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Chevrolet Blazer"
+   },
+   {
+    "id": "gmc-sonoma-2nd-gen",
+    "name": "GMC Sonoma"
+   }
+  ],
+  "prev": {
+   "id": "gmc-s15-jimmy",
+   "name": "GMC S-15 Jimmy"
+  },
+  "next": {
+   "id": "gmc-envoy-gmt360",
+   "name": "GMC Envoy (2002)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/gmc-jimmy-gmt330.jpg?v=54035686",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "gmc-sonoma-1st-gen",
+  "name": "GMC S-15 / Sonoma",
+  "aka": [
+   "S-15",
+   "S15 pickup",
+   "Sonoma (first generation)"
+  ],
+  "make": "GMC",
+  "maker": "General Motors (Shreveport, Louisiana)",
+  "years": "1982–1993",
+  "start": 1982,
+  "body": "Compact pickup; regular and extended cab",
+  "engine": "1.9, 2.0 and 2.5 I4; 2.8 and 4.3 V6; 2.2 diesel",
+  "country": "United States",
+  "quick": "GMC's first compact pickup — born S-15, renamed Sonoma, and the unlikely donor body of the Syclone.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear- or 4-wheel drive",
+  "gearbox": "4- and 5-speed manuals; 3- and 4-speed automatics",
+  "specsFor": "1991 Sonoma SLE extended cab, 4.3 V6",
+  "guide": null,
+  "shop": null,
+  "hp": 160,
+  "kg": 1406,
+  "kgNote": "Extended-cab V6; base trucks under 1,270 kg (2,800 lb)",
+  "lbs": 3100,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Chevrolet S-10"
+   },
+   {
+    "id": "gmc-s15-jimmy",
+    "name": "GMC S-15 Jimmy"
+   }
+  ],
+  "prev": null,
+  "next": {
+   "id": "gmc-sonoma-2nd-gen",
+   "name": "GMC Sonoma (1994–2004)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/gmc-sonoma-1st-gen.jpg?v=982515e0",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "gmc-sonoma-2nd-gen",
+  "name": "GMC Sonoma (1994–2004)",
+  "aka": [
+   "Sonoma SLS",
+   "Sonoma ZR2",
+   "Sonoma Highrider"
+  ],
+  "make": "GMC",
+  "maker": "General Motors (Shreveport and Linden)",
+  "years": "1994–2004",
+  "start": 1994,
+  "body": "Compact pickup; regular, extended and crew cab",
+  "engine": "2.2 I4; 4.3 V6",
+  "country": "United States",
+  "quick": "The last small GMC pickup — a decade of honest 4.3 work trucks, crowned by the wide-track ZR2.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear- or 4-wheel drive",
+  "gearbox": "5-speed manual; 4-speed automatic",
+  "specsFor": "1998 Sonoma SLS extended cab 4WD, 4.3 V6",
+  "guide": null,
+  "shop": null,
+  "hp": 190,
+  "kg": 1633,
+  "kgNote": "Extended-cab 4WD V6",
+  "lbs": 3600,
+  "z60": {
+   "sec": 8.5,
+   "kind": "approx",
+   "note": "Period tests of 4.3 trucks ran mid-8s — hot-hatch pace in 1990s truck terms"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 17,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "4.3 4WD automatic, by the labels of the day"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Chevrolet S-10"
+   },
+   {
+    "id": "gmc-jimmy-gmt330",
+    "name": "GMC Jimmy (1995–2001)"
+   }
+  ],
+  "prev": {
+   "id": "gmc-sonoma-1st-gen",
+   "name": "GMC S-15 / Sonoma"
+  },
+  "next": {
+   "id": "gmc-canyon-1st-gen",
+   "name": "GMC Canyon (2004)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/gmc-sonoma-2nd-gen.jpg?v=02635029",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "gmc-syclone",
+  "name": "GMC Syclone",
+  "aka": [
+   "Syclone",
+   "Sy"
+  ],
+  "make": "GMC",
+  "maker": "GMC with Production Automotive Services (Troy, Michigan)",
+  "years": "1991",
+  "start": 1991,
+  "body": "Compact performance pickup",
+  "engine": "4.3 turbocharged V6",
+  "country": "United States",
+  "quick": "The 1991 truck that out-dragged a Ferrari — 280 turbocharged horsepower, AWD, black only, 2,995 built.",
+  "articles": [
+   "muscle-memory"
+  ],
+  "latest": "2026-10-05",
+  "ownDates": [],
+  "dates": [
+   "2026-10-05"
+  ],
+  "drive": "All-wheel drive",
+  "gearbox": "4-speed automatic",
+  "specsFor": "1991 Syclone",
+  "guide": null,
+  "shop": null,
+  "hp": 280,
+  "kg": 1633,
+  "kgNote": "The lightness is half the trick",
+  "lbs": 3599,
+  "z60": {
+   "sec": 4.3,
+   "kind": "tested",
+   "note": "Car and Driver — quicker than the Ferrari 348ts it famously raced"
+  },
+  "top": null,
+  "mpg": null,
+  "built": {
+   "count": 2995,
+   "approx": null,
+   "note": "One year, black only, every one numbered in enthusiast memory"
+  },
+  "alongside": [
+   {
+    "id": "gmc-sonoma-1st-gen",
+    "name": "GMC Sonoma"
+   },
+   {
+    "id": null,
+    "name": "Chevrolet 454 SS"
+   }
+  ],
+  "prev": null,
+  "next": {
+   "id": "gmc-typhoon",
+   "name": "GMC Typhoon"
+  },
+  "photo": {
+   "card": "/assets/images/cars/gmc-syclone.jpg?v=ae6cb36c",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "gmc-typhoon",
+  "name": "GMC Typhoon",
+  "aka": [
+   "Typhoon",
+   "Ty"
+  ],
+  "make": "GMC",
+  "maker": "GMC with Production Automotive Services (Troy, Michigan)",
+  "years": "1992–1993",
+  "start": 1992,
+  "body": "Compact performance SUV",
+  "engine": "4.3 turbocharged V6",
+  "country": "United States",
+  "quick": "The first performance SUV — the Syclone's turbo heart in a 2-door Jimmy, 30 years before it was normal.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive",
+  "gearbox": "4-speed automatic",
+  "specsFor": "1992 Typhoon",
+  "guide": null,
+  "shop": null,
+  "hp": 280,
+  "kg": 1734,
+  "kgNote": "The wagon body cost it half a second to the Syclone",
+  "lbs": 3822,
+  "z60": {
+   "sec": 5.3,
+   "kind": "tested",
+   "note": "Car and Driver — still ahead of the Ferrari 348ts"
+  },
+  "top": null,
+  "mpg": null,
+  "built": {
+   "count": 4697,
+   "approx": null,
+   "note": "1992–1993, in colors the Syclone never got"
+  },
+  "alongside": [
+   {
+    "id": "gmc-s15-jimmy",
+    "name": "GMC S-15 Jimmy"
+   },
+   {
+    "id": null,
+    "name": "Ford Explorer"
+   }
+  ],
+  "prev": {
+   "id": "gmc-syclone",
+   "name": "GMC Syclone"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/gmc-typhoon.jpg?v=814e602d",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "gmc-envoy-gmt360",
+  "name": "GMC Envoy (GMT360)",
+  "aka": [
+   "Envoy",
+   "Envoy XL",
+   "Envoy XUV",
+   "Envoy Denali"
+  ],
+  "make": "GMC",
+  "maker": "General Motors (Moraine, Ohio)",
+  "years": "2002–2009",
+  "start": 2002,
+  "body": "Mid-size body-on-frame SUV; XL 3-row and XUV open-bed variants",
+  "engine": "4.2 I6; 5.3 V8",
+  "country": "United States",
+  "quick": "The Jimmy's replacement, built around a 270-hp aluminum straight-6 — plus the strangest GMC of the decade, the XUV.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear- or 4-wheel drive",
+  "gearbox": "4-speed automatic",
+  "specsFor": "2002 Envoy SLE 4WD, 4.2 I6",
+  "guide": null,
+  "shop": null,
+  "hp": 270,
+  "kg": 2101,
+  "kgNote": "4WD SLE; a 2WD weighed 4,417 lb",
+  "lbs": 4632,
+  "z60": {
+   "sec": 8.0,
+   "kind": "approx",
+   "note": "Period tests of the 4.2 ran around 8 seconds — quick for the class"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 17,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2002 SLE 4WD — 15 city, 21 highway"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Chevrolet TrailBlazer"
+   },
+   {
+    "id": "gmc-yukon-gmt800",
+    "name": "GMC Yukon (GMT800)"
+   }
+  ],
+  "prev": {
+   "id": "gmc-jimmy-gmt330",
+   "name": "GMC Jimmy (1995–2001)"
+  },
+  "next": {
+   "id": "gmc-acadia-1st-gen",
+   "name": "GMC Acadia (2007)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/gmc-envoy-gmt360.jpg?v=2c8cdeb8",
    "pos": "",
    "fit": ""
   }

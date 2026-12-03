@@ -28965,7 +28965,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive or 4-wheel drive",
   "gearbox": "6-speed automatic; 10-speed automatic from 2017",
   "specsFor": "2017 F-150 SuperCrew 4x4, 3.5 EcoBoost, 10-speed (Car and Driver test)",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-f-150/",
+   "title": "The Ford F-150 Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d337"
   },
@@ -29051,7 +29054,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive or 4-wheel drive",
   "gearbox": "10-speed automatic",
   "specsFor": "2021 F-150 PowerBoost SuperCrew 4x4 (MotorTrend test)",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-f-150/",
+   "title": "The Ford F-150 Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d337"
   },
@@ -29138,7 +29144,10 @@ const CARS_INDEX = [
   "drive": "4-wheel drive",
   "gearbox": "6-speed automatic; 10-speed from 2017",
   "specsFor": "2024 Raptor R, 5.2-liter supercharged V8 (Car and Driver test of the 700-hp 2023)",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-f-150/",
+   "title": "The Ford F-150 Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d337"
   },
@@ -29310,7 +29319,10 @@ const CARS_INDEX = [
   "drive": "All-wheel drive",
   "gearbox": "Single-speed",
   "specsFor": "2022 Lightning Platinum, extended range (Car and Driver test)",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-f-150-lightning/",
+   "title": "The Ford F-150 Lightning Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d337"
   },
@@ -29534,7 +29546,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive or 4-wheel drive",
   "gearbox": "6-speed automatic",
   "specsFor": "2015 F-250 crew cab 4x4, 6.7 Power Stroke",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-super-duty/",
+   "title": "The Ford Super Duty Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d341"
   },
@@ -29603,7 +29618,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive or 4-wheel drive",
   "gearbox": "6-speed automatic; 10-speed from 2020",
   "specsFor": "2020 F-250 crew cab 4x4, 6.7 Power Stroke",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-super-duty/",
+   "title": "The Ford Super Duty Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d341"
   },
@@ -29672,7 +29690,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive or 4-wheel drive",
   "gearbox": "10-speed automatic",
   "specsFor": "2024 F-250 crew cab 4x4, 6.7 High Output Power Stroke",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-super-duty/",
+   "title": "The Ford Super Duty Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d341"
   },
@@ -30175,7 +30196,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive or all-wheel drive",
   "gearbox": "6-speed automatic",
   "specsFor": "2013 Explorer Sport, 3.5 EcoBoost, AWD",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-explorer/",
+   "title": "The Ford Explorer Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d334"
   },
@@ -30251,7 +30275,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive or all-wheel drive",
   "gearbox": "10-speed automatic",
   "specsFor": "2020 Explorer ST, 3.0 EcoBoost",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-explorer/",
+   "title": "The Ford Explorer Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d334"
   },
@@ -30467,7 +30494,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive or ControlTrac 4-wheel drive",
   "gearbox": "6-speed automatic",
   "specsFor": "2016 Expedition 3.5 EcoBoost 4WD",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-expedition/",
+   "title": "The Ford Expedition Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d333"
   },
@@ -30547,7 +30577,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive or 4-wheel drive",
   "gearbox": "10-speed automatic",
   "specsFor": "2022 Expedition Timberline",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-expedition/",
+   "title": "The Ford Expedition Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d333"
   },
@@ -30627,7 +30660,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive or 4-wheel drive",
   "gearbox": "10-speed automatic",
   "specsFor": "2025 Expedition Max Platinum, high-output",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-expedition/",
+   "title": "The Ford Expedition Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d333"
   },
@@ -30704,7 +30740,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive or all-wheel drive",
   "gearbox": "5-speed manual or 4-speed automatic; CVT for the Hybrid",
   "specsFor": "2001 Escape XLT 3.0 V6 4WD",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-escape/",
+   "title": "The Ford Escape Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d330"
   },
@@ -30780,7 +30819,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive or all-wheel drive",
   "gearbox": "6-speed automatic from 2009; CVT for the Hybrid",
   "specsFor": "2010 Escape XLT 2.5",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-escape/",
+   "title": "The Ford Escape Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d330"
   },
@@ -30859,7 +30901,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive or all-wheel drive",
   "gearbox": "6-speed automatic",
   "specsFor": "2014 Escape Titanium 2.0 EcoBoost AWD",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-escape/",
+   "title": "The Ford Escape Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d330"
   },
@@ -30939,7 +30984,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive or all-wheel drive; the plug-in is front-drive only",
   "gearbox": "8-speed automatic; eCVT for hybrid and plug-in",
   "specsFor": "2020 Escape Titanium 2.0 EcoBoost AWD",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-escape/",
+   "title": "The Ford Escape Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d330"
   },
@@ -31015,7 +31063,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive or all-wheel drive",
   "gearbox": "5- or 6-speed automatic; 5-speed manual on early 4-cylinders; CVT for the Hybrid",
   "specsFor": "2010 Fusion Hybrid",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-fusion/",
+   "title": "The Ford Fusion Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d845"
   },
@@ -31086,7 +31137,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive or all-wheel drive",
   "gearbox": "6-speed automatic; 6-speed manual on the early 1.6; eCVT for Hybrid and Energi",
   "specsFor": "2017 Fusion Sport 2.7 EcoBoost AWD",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-fusion/",
+   "title": "The Ford Fusion Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d845"
   },
@@ -31153,7 +31207,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive",
   "gearbox": "5-speed manual or 4-speed automatic; 6-speed Getrag in the SVT",
   "specsFor": "2000 Focus ZX3 2.0 Zetec",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-focus/",
+   "title": "The Ford Focus Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d346"
   },
@@ -31222,7 +31279,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive",
   "gearbox": "5-speed manual or 4-speed automatic",
   "specsFor": "2009 Focus SES sedan",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-focus/",
+   "title": "The Ford Focus Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d346"
   },
@@ -31293,7 +31353,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive",
   "gearbox": "5- or 6-speed manual; PowerShift 6-speed dual-clutch",
   "specsFor": "2012 Focus Titanium 2.0",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-focus/",
+   "title": "The Ford Focus Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d346"
   },
@@ -31364,7 +31427,10 @@ const CARS_INDEX = [
   "drive": "All-wheel drive with torque-vectoring rear drive unit — and Drift Mode",
   "gearbox": "6-speed manual",
   "specsFor": "2016 Focus RS",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-focus/",
+   "title": "The Ford Focus Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d346"
   },
@@ -31432,7 +31498,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive",
   "gearbox": "4-speed manual",
   "specsFor": "1978 Fiesta S",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-fiesta/",
+   "title": "The Ford Fiesta Buyer's Guide"
+  },
   "shop": {
    "list": "collector"
   },
@@ -31488,7 +31557,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive",
   "gearbox": "5-speed manual or PowerShift 6-speed dual-clutch; 6-speed manual in the ST",
   "specsFor": "2014 Fiesta ST",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-fiesta/",
+   "title": "The Ford Fiesta Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d1060"
   },
@@ -31564,7 +31636,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive",
   "gearbox": "3- and 4-speed automatics; 5-speed manual on the MT-5 and SHO",
   "specsFor": "1989 Taurus SHO",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-taurus/",
+   "title": "The Ford Taurus Buyer's Guide"
+  },
   "shop": {
    "list": "collector"
   },
@@ -31643,7 +31718,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive",
   "gearbox": "4-speed automatic; 5-speed manual held on in the SHO",
   "specsFor": "1994 Taurus GL 3.0",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-taurus/",
+   "title": "The Ford Taurus Buyer's Guide"
+  },
   "shop": {
    "list": "collector"
   },
@@ -31716,7 +31794,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive",
   "gearbox": "4-speed automatic — the SHO's manual was gone",
   "specsFor": "1997 Taurus SHO V8",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-taurus/",
+   "title": "The Ford Taurus Buyer's Guide"
+  },
   "shop": {
    "list": "collector"
   },
@@ -31789,7 +31870,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive",
   "gearbox": "4-speed automatic",
   "specsFor": "2001 Taurus SES Duratec",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-taurus/",
+   "title": "The Ford Taurus Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d355"
   },
@@ -31867,7 +31951,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive or all-wheel drive",
   "gearbox": "6-speed automatic",
   "specsFor": "2008 Taurus Limited",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-taurus/",
+   "title": "The Ford Taurus Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d355"
   },
@@ -31945,7 +32032,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive or all-wheel drive; SHO all-wheel drive only",
   "gearbox": "6-speed automatic",
   "specsFor": "2013 Taurus SHO",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-taurus/",
+   "title": "The Ford Taurus Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d355"
   },
@@ -32022,7 +32112,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive; all-wheel drive from 2020",
   "gearbox": "6-speed automatic; 10-speed from 2020",
   "specsFor": "2020 Transit 250 3.5 EcoBoost",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-transit/",
+   "title": "The Ford Transit Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d1067"
   },
@@ -32096,7 +32189,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive",
   "gearbox": "Single-speed",
   "specsFor": "2024 E-Transit (89 kWh)",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-transit/",
+   "title": "The Ford Transit Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d1067"
   },
@@ -32160,7 +32256,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive",
   "gearbox": "4-speed automatic",
   "specsFor": "2010 Transit Connect XLT cargo van",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-transit-connect/",
+   "title": "The Ford Transit Connect Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d2037"
   },
@@ -32230,7 +32329,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive",
   "gearbox": "6-speed automatic; 8-speed from 2019",
   "specsFor": "2015 Transit Connect 2.5 cargo van",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-transit-connect/",
+   "title": "The Ford Transit Connect Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d2037"
   },
@@ -32306,7 +32408,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive",
   "gearbox": "3-speed manual; 4-speed and automatic optional",
   "specsFor": "1961 Econoline standard van",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-econoline/",
+   "title": "The Ford Econoline Buyer's Guide"
+  },
   "shop": {
    "list": "collector"
   },
@@ -32377,7 +32482,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive",
   "gearbox": "3-speed manual or 3-speed Cruise-O-Matic automatic",
   "specsFor": "1969 Econoline with the 300 six",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-econoline/",
+   "title": "The Ford Econoline Buyer's Guide"
+  },
   "shop": {
    "list": "collector"
   },
@@ -32442,7 +32550,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive",
   "gearbox": "3- and 4-speed manuals and automatics; manuals gone after 1989",
   "specsFor": "1984 E-150 5.0 V8",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-econoline/",
+   "title": "The Ford Econoline Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d2384"
   },
@@ -32515,7 +32626,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive",
   "gearbox": "4-speed automatic; 5-speed TorqShift; 6-speed on late cutaways",
   "specsFor": "2004 E-150 4.6 Triton",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-econoline/",
+   "title": "The Ford Econoline Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d2384"
   },
@@ -32588,7 +32702,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive",
   "gearbox": "Ricardo 6-speed manual",
   "specsFor": "2005 Ford GT",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-gt/",
+   "title": "The Ford GT Buyer's Guide"
+  },
   "shop": {
    "list": "collector"
   },
@@ -32658,7 +32775,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive",
   "gearbox": "Getrag 7-speed dual-clutch",
   "specsFor": "2017 Ford GT",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-gt/",
+   "title": "The Ford GT Buyer's Guide"
+  },
   "shop": {
    "list": "collector"
   },
@@ -32730,7 +32850,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive; all-wheel drive optional",
   "gearbox": "6-speed automatic",
   "specsFor": "2011 Edge SEL 3.5",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-edge/",
+   "title": "The Ford Edge Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d923"
   },
@@ -32802,7 +32925,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive; all-wheel drive optional, standard on ST",
   "gearbox": "6-speed automatic; 8-speed from 2019",
   "specsFor": "2016 Edge 2.0 EcoBoost",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-edge/",
+   "title": "The Ford Edge Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d923"
   },
@@ -36018,7 +36144,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive; all-wheel drive optional, standard with EcoBoost",
   "gearbox": "6-speed automatic",
   "specsFor": "2013 Flex SEL 3.5",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-flex/",
+   "title": "The Ford Flex Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d1049"
   },
@@ -36094,7 +36223,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive (1.0); all-wheel drive (2.0, standard for 2022)",
   "gearbox": "6-speed automatic",
   "specsFor": "2018 EcoSport 2.0 AWD",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-ecosport/",
+   "title": "The Ford EcoSport Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d2506"
   },
@@ -36172,7 +36304,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive",
   "gearbox": "eCVT (power-split, continuously variable)",
   "specsFor": "2013 C-Max Hybrid SE",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-c-max/",
+   "title": "The Ford C-Max Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d2920"
   },

@@ -60165,5 +60165,255 @@ const CARS = [
       "Savana cutaway",
       "Savana L8T"
     ]
+  },
+  {
+    "id": "gmc-hummer-ev-pickup",
+    "family": {
+      "id": "gmc-hummer-ev",
+      "name": "GMC Hummer EV"
+    },
+    "name": "GMC Hummer EV Pickup",
+    "aka": [
+      "Hummer EV",
+      "Edition 1",
+      "EV2X",
+      "EV3X"
+    ],
+    "make": "GMC",
+    "maker": "General Motors (Factory Zero, Detroit-Hamtramck)",
+    "country": "United States",
+    "years": "2022–present",
+    "start": 2022,
+    "end": null,
+    "shop": null,
+    "body": "Full-size electric pickup; removable Infinity Roof panels",
+    "engine": "Dual- or tri-motor Ultium EV, 199.1-kWh battery",
+    "drive": "e4WD with 4-wheel steering",
+    "gearbox": "Single-speed",
+    "specsFor": "2026 Hummer EV Pickup 3X",
+    "power": {
+      "hp": 1000,
+      "note": "Tri-motor 3X and the 2022 Edition 1; the dual-motor 2X makes 570",
+      "src": "https://www.kbb.com/gmc/hummer-ev-pickup/2026/specs/"
+    },
+    "weight": {
+      "kg": 4355,
+      "lb": 9600,
+      "note": "Give or take a passenger — the battery alone weighs as much as a small car",
+      "src": "https://www.truecar.com/gmc/hummer-ev-pickup/specs/"
+    },
+    "zero60": {
+      "sec": 3.0,
+      "kind": "approx",
+      "note": "GM's claim in Watts to Freedom launch mode; magazine tests land in the low 3s",
+      "src": "https://www.consumerreports.org/cars/gmc/hummer-ev/2024/road-test-report/"
+    },
+    "top": {
+      "na": "Limited far below what 1,000 hp implies — the drag coefficient of a federal building"
+    },
+    "mpg": {
+      "combined": 53,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "About 1.6 miles per kWh — the range comes from the 199.1-kWh pack, not efficiency",
+      "src": "https://www.kbb.com/gmc/hummer-ev/2025/"
+    },
+    "built": {
+      "na": "Factory Zero builds pickup and SUV together in deliberately low volumes"
+    },
+    "versions": [
+      {
+        "name": "Edition 1 (2022)",
+        "power": {
+          "hp": 1000,
+          "note": "tri-motor, 329-mile EPA rating"
+        },
+        "detail": "The launch truck — past $110,000 new, about $129,000 in 2026 dollars"
+      },
+      {
+        "name": "3X",
+        "power": {
+          "hp": 1000,
+          "note": "tri-motor, 24-module pack"
+        },
+        "detail": "GM estimates 350-plus miles; $107,195 in 2026"
+      },
+      {
+        "name": "2X",
+        "power": {
+          "hp": 570,
+          "note": "dual-motor"
+        },
+        "detail": "316 miles and $99,095 — the rational Hummer, as far as that goes"
+      },
+      {
+        "name": "Carbon Fiber Edition (2026)",
+        "power": {
+          "hp": 1000,
+          "note": "3X hardware"
+        },
+        "detail": "The new flagship dress for both bodies"
+      }
+    ],
+    "predecessor": {
+      "name": "Hummer H2 and H3 (the brand's gas era)",
+      "id": null
+    },
+    "successor": {
+      "name": null,
+      "id": null
+    },
+    "alongside": [
+      {
+        "name": "GMC Sierra EV",
+        "id": "gmc-sierra-ev"
+      },
+      {
+        "name": "Rivian R1T",
+        "id": null
+      }
+    ],
+    "quick": "1,000 hp, 4-wheel steering and a removable roof on a 199-kWh battery — GM's moonshot truck, reborn electric.",
+    "story": [
+      "GM revived Hummer in 2022 as an electric supertruck and refused to do it by halves: the Edition 1 launched with 1,000 hp from 3 motors, a 199.1-kWh Ultium pack — still among the largest batteries ever put in a production vehicle — 4-wheel steering with the sideways CrabWalk party trick, removable Infinity Roof panels, and a launch mode named Watts to Freedom that lowers the truck and conditions the battery before delivering a 0–60 run in the low 3s. It weighs around 4,355 kg (9,600 lb) and apologizes for none of it.",
+      "The range settled into the dual-motor 2X and tri-motor 3X, with 2026 bringing the Carbon Fiber Edition and prices of $99,095 and $107,195 — which is the used buyer's opportunity, because early trucks depreciated hard from 6 figures. The 8-year, 100,000-mile battery warranty travels with the truck, the recall file is short and software-flavored, and the checklist in the buyer's guide covers the water-sealing and 12-volt gremlins worth knowing about. As a used performance purchase per dollar, almost nothing on sale touches it."
+    ],
+    "articles": [],
+    "match": [
+      "Hummer EV",
+      "Hummer EV pickup",
+      "Edition 1",
+      "CrabWalk"
+    ],
+    "photo": {
+      "credit": "GMC",
+      "caption": "The 2026 Hummer EV Pickup Carbon Fiber Edition"
+    },
+    "guide": {
+      "url": "/fitdrive/guides/gmc-hummer-ev/",
+      "title": "The GMC Hummer EV Buyer's Guide",
+      "blurb": "Pickup and SUV, range and charging, the trim history, and the used checklist with the recalls to check, in 5 chapters."
+    }
+  },
+  {
+    "id": "gmc-hummer-ev-suv",
+    "family": {
+      "id": "gmc-hummer-ev",
+      "name": "GMC Hummer EV"
+    },
+    "name": "GMC Hummer EV SUV",
+    "aka": [
+      "Hummer EV SUV",
+      "EV2X SUV",
+      "EV3X SUV"
+    ],
+    "make": "GMC",
+    "maker": "General Motors (Factory Zero, Detroit-Hamtramck)",
+    "country": "United States",
+    "years": "2024–present",
+    "start": 2024,
+    "end": null,
+    "shop": null,
+    "body": "Full-size electric SUV; removable Infinity Roof panels",
+    "engine": "Dual- or tri-motor Ultium EV, 20-module battery",
+    "drive": "e4WD with 4-wheel steering",
+    "gearbox": "Single-speed",
+    "specsFor": "2026 Hummer EV SUV 3X",
+    "power": {
+      "hp": 830,
+      "note": "Tri-motor 3X; the dual-motor 2X makes 570",
+      "src": "https://www.kbb.com/gmc/hummer-ev-suv/2025/specs/"
+    },
+    "weight": {
+      "kg": 4218,
+      "lb": 9300,
+      "note": "Roughly — shorter than the pickup, barely lighter"
+    },
+    "zero60": {
+      "sec": 3.5,
+      "kind": "approx",
+      "note": "GM's claimed maximum in Watts to Freedom mode",
+      "src": "https://www.consumerreports.org/cars/gmc/hummer-ev/2024/road-test-report/"
+    },
+    "top": {
+      "na": "Irrelevant at this frontal area"
+    },
+    "mpg": {
+      "na": "Low-50s MPGe — the range figures tell the practical story"
+    },
+    "built": {
+      "na": "Factory Zero builds SUV and pickup together in deliberately low volumes"
+    },
+    "versions": [
+      {
+        "name": "3X",
+        "power": {
+          "hp": 830,
+          "note": "tri-motor"
+        },
+        "detail": "312 miles; $107,995 in 2026"
+      },
+      {
+        "name": "2X",
+        "power": {
+          "hp": 570,
+          "note": "dual-motor"
+        },
+        "detail": "315 miles; $99,895 in 2026"
+      },
+      {
+        "name": "Extreme Off-Road Package",
+        "power": {
+          "hp": 830,
+          "note": "on 2X or 3X"
+        },
+        "detail": "35-inch mud-terrains and underbody cameras — range drops to 282–289 miles"
+      },
+      {
+        "name": "Carbon Fiber Edition (2026)",
+        "power": {
+          "hp": 830,
+          "note": "3X hardware"
+        },
+        "detail": "The flagship dress, shared with the pickup"
+      }
+    ],
+    "predecessor": {
+      "name": "Hummer H2 and H3 (the brand's gas era)",
+      "id": null
+    },
+    "successor": {
+      "name": null,
+      "id": null
+    },
+    "alongside": [
+      {
+        "name": "GMC Hummer EV Pickup",
+        "id": "gmc-hummer-ev-pickup"
+      },
+      {
+        "name": "GMC Yukon (T1XX)",
+        "id": "gmc-yukon-t1xx"
+      }
+    ],
+    "quick": "The pickup's hardware in a 9-inch-shorter body — 830 hp, tighter turning, and the same open-sky roof.",
+    "story": [
+      "The SUV joined for 2024 on a wheelbase about 9 inches shorter than the pickup's, which transformed the way the thing maneuvers: with the standard 4-wheel steering the turning circle shrinks to parking-lot-plausible, and the proportions finally look like the H2 silhouette the revival was always chasing. Power peaks at 830 hp in the tri-motor 3X — GM claims 3.5 seconds to 60 — from a 20-module pack rated at 315 miles in 2X form and 312 in 3X.",
+      "It launched as the dearer body; by 2026 GM priced the pair within sight of each other — $99,895 and $107,995 against the pickup's $99,095 and $107,195 — making the choice a cargo-bed-versus-enclosed-trunk question rather than a money one. The used logic mirrors the pickup's: heavy first-owner depreciation, a traveling 8-year battery warranty, and a checklist that is mostly software, seals and tires. The full file is in the buyer's guide."
+    ],
+    "articles": [],
+    "match": [
+      "Hummer EV SUV",
+      "Hummer SUV electric"
+    ],
+    "photo": {
+      "credit": "GMC",
+      "caption": "The 2026 Hummer EV SUV in Granite Drift"
+    },
+    "guide": {
+      "url": "/fitdrive/guides/gmc-hummer-ev/",
+      "title": "The GMC Hummer EV Buyer's Guide",
+      "blurb": "Pickup and SUV, range and charging, the trim history, and the used checklist with the recalls to check, in 5 chapters."
+    }
   }
 ];

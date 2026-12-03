@@ -30390,7 +30390,7 @@ const CARS_INDEX = [
    "name": "Ford Expedition (second generation)"
   },
   "photo": {
-   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/1999_Ford_Expedition.jpg/960px-1999_Ford_Expedition.jpg",
+   "card": "/assets/images/cars/ford-expedition-1st-gen.jpg?v=f7dd692d",
    "pos": "",
    "fit": ""
   }
@@ -30706,7 +30706,7 @@ const CARS_INDEX = [
   },
   "next": null,
   "photo": {
-   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/2025_Ford_Expedition_Tremor,_front_NYIAS_2025.jpg/960px-2025_Ford_Expedition_Tremor,_front_NYIAS_2025.jpg",
+   "card": "/assets/images/cars/ford-expedition-5th-gen.jpg?v=7dbc7a0a",
    "pos": "",
    "fit": ""
   }
@@ -38824,6 +38824,82 @@ const CARS_INDEX = [
   "next": null,
   "photo": {
    "card": "/assets/images/cars/mercury-mountaineer.jpg?v=72ab00d5",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "lincoln-navigator",
+  "name": "Lincoln Navigator",
+  "aka": [
+   "Navigator",
+   "Navigator L",
+   "Navigator Black Label"
+  ],
+  "make": "Lincoln",
+  "maker": "Lincoln (Michigan Assembly to 2009, Kentucky Truck Plant since)",
+  "years": "1998–present",
+  "start": 1998,
+  "body": "5-door full-size luxury SUV; the Ford Expedition's dressed-up twin, 5 generations",
+  "engine": "5.4 V8 through 2017; 3.5 twin-turbo V6 since 2018",
+  "country": "United States",
+  "quick": "Lincoln's first SUV, 1998–present: an Expedition in a tuxedo that invented the American luxury-SUV business and forced Cadillac to build the Escalade.",
+  "articles": [
+   "industry-brief-2026-11-09"
+  ],
+  "latest": "2026-11-09",
+  "ownDates": [],
+  "dates": [
+   "2026-11-09"
+  ],
+  "drive": "Rear-wheel drive or 4-wheel drive",
+  "gearbox": "4-, 6- or 10-speed automatic",
+  "specsFor": "1998 Navigator, 5.4 V8, 4WD",
+  "guide": null,
+  "shop": {
+   "list": "collector"
+  },
+  "hp": 230,
+  "kg": 2540,
+  "kgNote": "Curb weight, 4WD, approximate",
+  "lbs": 5600,
+  "z60": {
+   "sec": 10.0,
+   "kind": "estimated",
+   "note": "Period tests of the 230-hp launch truck"
+  },
+  "top": {
+   "mph": 108,
+   "kind": "estimated",
+   "note": "Speed-limited; period reports"
+  },
+  "mpg": {
+   "combined": 12,
+   "city": 11,
+   "hwy": 15,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 1998, 4WD"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "ford-expedition-1st-gen",
+    "name": "Ford Expedition (first generation)"
+   },
+   {
+    "id": "ford-expedition-4th-gen",
+    "name": "Ford Expedition (fourth generation)"
+   },
+   {
+    "id": "ford-expedition-5th-gen",
+    "name": "Ford Expedition (fifth generation)"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/lincoln-navigator.jpg?v=127b37db",
    "pos": "",
    "fit": ""
   }

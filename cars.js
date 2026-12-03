@@ -45706,11 +45706,8 @@ const CARS = [
     ],
     "articles": [],
     "photo": {
-      "file": "1999 Ford Expedition.jpg",
-      "credit": "Ryan1564",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "pos": ""
+      "credit": "Ford",
+      "caption": "A first-generation Expedition at the campsite, in Ford's period publicity"
     },
     "match": [
       "Ford Expedition"
@@ -46072,7 +46069,7 @@ const CARS = [
     "guide": {
       "url": "/fitdrive/guides/ford-expedition/",
       "title": "The Ford Expedition Buyer's Guide",
-      "blurb": "The 2025-on, 2018-2024 and 2007-2017 Expeditions and the used-SUV checklist with the recalls to check, in 4 chapters."
+      "blurb": "All 3 modern eras plus the new truck, space and the third row, trims and towing, old against new, and the used checklist with the full recall file, in 7 chapters."
     }
   },
   {
@@ -46307,7 +46304,7 @@ const CARS = [
     "guide": {
       "url": "/fitdrive/guides/ford-expedition/",
       "title": "The Ford Expedition Buyer's Guide",
-      "blurb": "The 2025-on, 2018-2024 and 2007-2017 Expeditions and the used-SUV checklist with the recalls to check, in 4 chapters."
+      "blurb": "All 3 modern eras plus the new truck, space and the third row, trims and towing, old against new, and the used checklist with the full recall file, in 7 chapters."
     }
   },
   {
@@ -46458,11 +46455,8 @@ const CARS = [
     ],
     "articles": [],
     "photo": {
-      "file": "2025 Ford Expedition Tremor, front NYIAS 2025.jpg",
-      "credit": "Kevauto",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "pos": ""
+      "credit": "Ford",
+      "caption": "The 2025 Expedition Platinum in Ford's press photography"
     },
     "match": [
       "Ford Expedition"
@@ -46470,7 +46464,7 @@ const CARS = [
     "guide": {
       "url": "/fitdrive/guides/ford-expedition/",
       "title": "The Ford Expedition Buyer's Guide",
-      "blurb": "The 2025-on, 2018-2024 and 2007-2017 Expeditions and the used-SUV checklist with the recalls to check, in 4 chapters."
+      "blurb": "All 3 modern eras plus the new truck, space and the third row, trims and towing, old against new, and the used checklist with the full recall file, in 7 chapters."
     }
   },
   {
@@ -61581,6 +61575,128 @@ const CARS = [
     },
     "match": [
       "Mercury Mountaineer"
+    ]
+  },
+  {
+    "id": "lincoln-navigator",
+    "family": {
+      "id": "lincoln-navigator",
+      "name": "Lincoln Navigator"
+    },
+    "name": "Lincoln Navigator",
+    "aka": [
+      "Navigator",
+      "Navigator L",
+      "Navigator Black Label"
+    ],
+    "make": "Lincoln",
+    "maker": "Lincoln (Michigan Assembly to 2009, Kentucky Truck Plant since)",
+    "country": "United States",
+    "years": "1998–present",
+    "start": 1998,
+    "end": null,
+    "shop": {
+      "list": "collector"
+    },
+    "body": "5-door full-size luxury SUV; the Ford Expedition's dressed-up twin, 5 generations",
+    "engine": "5.4 V8 through 2017; 3.5 twin-turbo V6 since 2018",
+    "drive": "Rear-wheel drive or 4-wheel drive",
+    "gearbox": "4-, 6- or 10-speed automatic",
+    "specsFor": "1998 Navigator, 5.4 V8, 4WD",
+    "power": {
+      "hp": 230,
+      "note": "5.4 Triton SOHC V8 at launch; the DOHC InTech made 300 from 1999",
+      "src": "https://en.wikipedia.org/wiki/Lincoln_Navigator"
+    },
+    "weight": {
+      "kg": 2540,
+      "lb": 5600,
+      "note": "Curb weight, 4WD, approximate"
+    },
+    "zero60": {
+      "sec": 10.0,
+      "kind": "estimated",
+      "note": "Period tests of the 230-hp launch truck"
+    },
+    "top": {
+      "mph": 108,
+      "kind": "estimated",
+      "note": "Speed-limited; period reports"
+    },
+    "mpg": {
+      "combined": 12,
+      "city": 11,
+      "hwy": 15,
+      "unit": "mpg",
+      "kind": "epa",
+      "src": "https://www.fueleconomy.gov/",
+      "note": "EPA, 1998, 4WD"
+    },
+    "built": {
+      "na": "Lincoln reports yearly sales rather than a cumulative total; the Navigator has run roughly 20,000–40,000 a year across its life"
+    },
+    "versions": [
+      {
+        "name": "First generation, 1998–2002",
+        "power": {
+          "hp": 230,
+          "note": "5.4 SOHC; 300-hp DOHC from 1999"
+        },
+        "detail": "America's first full-size luxury SUV; the 1999 DOHC raised towing to 8,500 lb"
+      },
+      {
+        "name": "Second and third generations, 2003–17",
+        "power": {
+          "hp": 300,
+          "note": "5.4 V8; 310 in later years"
+        },
+        "detail": "Independent rear suspension from 2003; the long L joined in 2007"
+      },
+      {
+        "name": "Fourth generation, 2018–24",
+        "power": {
+          "hp": 450,
+          "note": "3.5 twin-turbo V6, 10-speed"
+        },
+        "detail": "Aluminum body, 450 hp, and the Black Label era in full flower"
+      },
+      {
+        "name": "Fifth generation, 2025–",
+        "power": {
+          "hp": 440,
+          "note": "3.5 twin-turbo V6"
+        },
+        "detail": "New truck on the 2025 Expedition's bones, with a panoramic display across the dash"
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Ford Expedition (first generation)",
+        "id": "ford-expedition-1st-gen"
+      },
+      {
+        "name": "Ford Expedition (fourth generation)",
+        "id": "ford-expedition-4th-gen"
+      },
+      {
+        "name": "Ford Expedition (fifth generation)",
+        "id": "ford-expedition-5th-gen"
+      }
+    ],
+    "quick": "Lincoln's first SUV, 1998–present: an Expedition in a tuxedo that invented the American luxury-SUV business and forced Cadillac to build the Escalade.",
+    "story": [
+      "Lincoln launched the Navigator on July 1, 1997, as a 1998 model, and with it a business that did not exist before: the American full-size luxury SUV. Underneath sat the year-old Expedition; on top sat chrome, leather and firsts like power-adjustable pedals. The 230-hp 5.4 at launch gave way in 1999 to a 300-hp DOHC version with 8,500 lb of towing, and the formula startled General Motors into answering — the first Cadillac Escalade arrived barely a year later. For a moment, the battle was Lincoln's to lose.",
+      "It lost the swagger war — the 2002 Escalade's bling era turned the quieter Navigator into the establishment choice — but never the plot. Every generation since has tracked the Expedition's engineering a step up in trim: independent rear suspension in 2003, the long L body, then the 2018 aluminum truck with a 450-hp twin-turbo V6 and the Black Label trims that pushed Lincoln past $100,000. The 2025 generation shares the new Expedition's bones and answers with a dash-wide display and limousine intentions. 28 years in, it remains exactly what it was on day one: the Expedition's case made in a tuxedo."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Lincoln",
+      "caption": "The first-generation Navigator in Lincoln's launch-era photography"
+    },
+    "match": [
+      "Lincoln Navigator"
     ]
   }
 ];

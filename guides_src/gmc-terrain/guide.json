@@ -16,7 +16,10 @@
  "chapters": [
   "2025-2026",
   "2018-2024",
-  "used-checklist"
+  "space",
+  "trims-and-towing",
+  "used-checklist",
+  "one-engine-or-three"
  ],
  "series": {
   "p16": {
@@ -70,6 +73,18 @@
   "mdsl": {
    "name": "1.6 Diesel, FWD (2018)",
    "color": "#1d7f6e"
+  },
+  "g1": {
+   "name": "2010 (first gen)",
+   "color": "#9aa5b1"
+  },
+  "g2": {
+   "name": "2018 (second gen)",
+   "color": "#2E6E96"
+  },
+  "g3": {
+   "name": "2025 (third gen)",
+   "color": "#e05c2a"
   }
  },
  "charts": {
@@ -161,6 +176,52 @@
      "32 mpg"
     ]
    ]
+  },
+  "cargo": {
+   "n": 4,
+   "title": "The constant 30",
+   "sub": "Cargo behind the rear seats, cubic feet — 3 redesigns, barely a cube of movement.",
+   "source": "GM specifications; Edmunds",
+   "bars": [
+    [
+     "g1",
+     31.6,
+     "31.6 cu ft"
+    ],
+    [
+     "g2",
+     29.6,
+     "29.6 cu ft"
+    ],
+    [
+     "g3",
+     29.8,
+     "29.8 cu ft"
+    ]
+   ]
+  },
+  "cargomax": {
+   "n": 5,
+   "title": "Seats folded",
+   "sub": "Maximum cargo, cubic feet — the same steady story.",
+   "source": "GM specifications; Edmunds",
+   "bars": [
+    [
+     "g1",
+     63.9,
+     "63.9 cu ft"
+    ],
+    [
+     "g2",
+     63.3,
+     "63.3 cu ft"
+    ],
+    [
+     "g3",
+     63.5,
+     "63.5 cu ft"
+    ]
+   ]
   }
  },
  "photos": {
@@ -179,9 +240,21 @@
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "alt": "A white 2019 GMC Terrain Denali on a street in Huntington, New York"
   },
-  "ch3-hero": {
+  "ch5-hero": {
    "credit": "GMC",
    "alt": "The center console and portrait touchscreen of the 2025 GMC Terrain"
+  },
+  "ch3-hero": {
+   "credit": "GMC",
+   "alt": "The front seats and panoramic roof of a 2025 GMC Terrain"
+  },
+  "ch4-hero": {
+   "credit": "GMC",
+   "alt": "A black 2025 GMC Terrain Elevation parked on gravel at dusk"
+  },
+  "ch6-hero": {
+   "credit": "GMC",
+   "alt": "A black 2025 GMC Terrain in profile in front of a barn"
   }
  },
  "find": {
@@ -222,6 +295,22 @@
     "oil consumption",
     "9-speed update",
     "stop-start"
+   ],
+   "space": [
+    "Terrain cargo space",
+    "29.8 cubic feet",
+    "Terrain trunk"
+   ],
+   "trims-and-towing": [
+    "Terrain AT4 vs Denali",
+    "Terrain towing",
+    "1,500 lb",
+    "3,500 lb"
+   ],
+   "one-engine-or-three": [
+    "old vs new Terrain",
+    "2024 vs 2025 Terrain",
+    "Terrain diesel vs new"
    ]
   }
  }

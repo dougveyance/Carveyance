@@ -58800,7 +58800,7 @@ const CARS = [
     "guide": {
       "url": "/fitdrive/guides/gmc-terrain/",
       "title": "The GMC Terrain Buyer's Guide",
-      "blurb": "The 2025-on and 2018-2024 Terrains and the used-SUV checklist with the recalls to check, in 3 chapters."
+      "blurb": "Both generations, the engine menu, space and towing compared, old against new, and the used checklist with the recalls to check, in 6 chapters."
     }
   },
   {
@@ -58953,7 +58953,7 @@ const CARS = [
     "guide": {
       "url": "/fitdrive/guides/gmc-terrain/",
       "title": "The GMC Terrain Buyer's Guide",
-      "blurb": "The 2025-on and 2018-2024 Terrains and the used-SUV checklist with the recalls to check, in 3 chapters."
+      "blurb": "Both generations, the engine menu, space and towing compared, old against new, and the used checklist with the recalls to check, in 6 chapters."
     }
   },
   {

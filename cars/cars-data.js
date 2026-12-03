@@ -37730,5 +37730,134 @@ const CARS_INDEX = [
   },
   "next": null,
   "photo": null
+ },
+ {
+  "id": "gmc-savana-gmt600",
+  "name": "GMC Savana (GMT600)",
+  "aka": [
+   "Savana 1500",
+   "Savana 2500",
+   "Savana 3500",
+   "GMT600"
+  ],
+  "make": "GMC",
+  "maker": "General Motors (Wentzville, Missouri)",
+  "years": "1996–2002",
+  "start": 1996,
+  "body": "Full-size cargo or passenger van",
+  "engine": "4.3 V6; 5.0, 5.7 or 7.4 V8; 6.5 turbodiesel V8",
+  "country": "United States",
+  "quick": "GM's last all-new full-size van — GMT400 truck bones under a box that turned out to be a 30-year design.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "4-speed automatic",
+  "specsFor": "1996 Savana 1500, 5.7 V8",
+  "guide": null,
+  "shop": null,
+  "hp": 245,
+  "kg": 2105,
+  "kgNote": "1500 Cargo; a 2500 Passenger weighed 2,628 kg (5,793 lb)",
+  "lbs": 4641,
+  "z60": {
+   "sec": 10.2,
+   "kind": "tested",
+   "note": "Motor Trend, 1997 Chevrolet Express 1500 5.7 twin"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 14,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 1996 Savana 1500 Cargo — 12 city, 16 highway"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Chevrolet Express"
+   },
+   {
+    "id": "gmc-sierra-gmt400",
+    "name": "GMC Sierra (GMT400)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "GMC Vandura / Rally"
+  },
+  "next": {
+   "id": "gmc-savana-facelift",
+   "name": "GMC Savana (2003 facelift)"
+  },
+  "photo": null
+ },
+ {
+  "id": "gmc-savana-facelift",
+  "name": "GMC Savana (2003 facelift)",
+  "aka": [
+   "GMT610",
+   "Savana Cargo",
+   "Savana Passenger",
+   "Savana Cutaway"
+  ],
+  "make": "GMC",
+  "maker": "General Motors (Wentzville, Missouri)",
+  "years": "2003–present",
+  "start": 2003,
+  "body": "Full-size cargo, passenger or cutaway van",
+  "engine": "4.3 V6 or 6.6 V8 today; 4.8, 5.3, 6.0 and 8.1 V8s and 6.6 and 2.8 Duramax diesels along the way",
+  "country": "United States",
+  "quick": "The work van that outlived its own electric replacement — 1 facelift in 3 decades and still rolling off the Wentzville line.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive; AWD on the 1500 until 2014",
+  "gearbox": "4-, 6- and latterly 8-speed automatics",
+  "specsFor": "2026 Savana 2500 Cargo, 4.3 V6",
+  "guide": null,
+  "shop": {
+   "cargurus": "d114"
+  },
+  "hp": 401,
+  "kg": 2487,
+  "kgNote": "2500 Cargo, regular wheelbase",
+  "lbs": 5483,
+  "z60": {
+   "sec": 8.7,
+   "kind": "tested",
+   "note": "Car and Driver, 2003 Chevrolet Express 1500 5.3 AWD twin"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 16,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2014 Savana 1500 4.3 cargo — the last rated version; 2500/3500 are heavy-duty and exempt"
+  },
+  "built": {
+   "count": 2500000,
+   "approx": true,
+   "note": "Chevrolet Express and GMC Savana combined since 1996"
+  },
+  "alongside": [
+   {
+    "id": null,
+    "name": "Chevrolet Express"
+   }
+  ],
+  "prev": {
+   "id": "gmc-savana-gmt600",
+   "name": "GMC Savana (GMT600)"
+  },
+  "next": null,
+  "photo": null
  }
 ];

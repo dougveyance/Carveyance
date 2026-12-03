@@ -5,7 +5,7 @@
  "years": "2014–2026",
  "byline": "Douglas James",
  "published": "2026-12-02",
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "cars": [
   "gmc-sierra-k2xx",
   "gmc-sierra-t1xx",
@@ -18,8 +18,11 @@
  "chapters": [
   "2019-2026",
   "2014-2018",
+  "beds-and-payload",
+  "trims-and-towing",
   "hd-and-ev",
-  "used-checklist"
+  "used-checklist",
+  "old-or-new"
  ],
  "series": {
   "p53": {
@@ -85,6 +88,18 @@
   "m30": {
    "name": "3.0 Duramax, 2WD",
    "color": "#1d7f6e"
+  },
+  "g2": {
+   "name": "K2XX 1500 (2014-18)",
+   "color": "#9aa5b1"
+  },
+  "g3": {
+   "name": "T1XX 1500 (2019-)",
+   "color": "#2E6E96"
+  },
+  "ghd": {
+   "name": "Sierra HD",
+   "color": "#e05c2a"
   }
  },
  "charts": {
@@ -186,6 +201,34 @@
      "26 mpg"
     ]
    ]
+  },
+  "tow": {
+   "n": 4,
+   "title": "The family tow ladder",
+   "sub": "Maximum towing, pounds, properly equipped.",
+   "source": "Kelley Blue Book; Road & Track; CarGurus",
+   "bars": [
+    [
+     "g2",
+     11800,
+     "2016 1500 - 11,800 lb"
+    ],
+    [
+     "g3",
+     13200,
+     "2024 1500 - 13,200 lb"
+    ],
+    [
+     "ghd",
+     22430,
+     "2500HD - 22,430 lb"
+    ],
+    [
+     "ghd",
+     36000,
+     "3500HD dually - 36,000 lb"
+    ]
+   ]
   }
  },
  "photos": {
@@ -204,13 +247,25 @@
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "alt": "A white 2018 GMC Sierra 1500 SLT parked at North Hempstead Beach Park in New York"
   },
-  "ch3-hero": {
+  "ch5-hero": {
    "credit": "GMC",
    "alt": "The GMC Sierra EV lineup — Denali, AT4 and Elevation — parked in a row"
   },
-  "ch4-hero": {
+  "ch6-hero": {
    "credit": "GMC",
    "alt": "A close-up of the Duramax badge on a GMC Sierra HD hood"
+  },
+  "ch3-hero": {
+   "credit": "GMC",
+   "alt": "The MultiPro tailgate of a 2019 GMC Sierra Denali folded into its full-width step"
+  },
+  "ch4-hero": {
+   "credit": "GMC",
+   "alt": "A 2027 GMC Sierra 1500 Denali Ultimate towing a boat at the shore"
+  },
+  "ch7-hero": {
+   "credit": "GMC",
+   "alt": "The interior of a 2022-on GMC Sierra Denali with the 13.4-inch screen"
   }
  },
  "find": {
@@ -229,6 +284,11 @@
     "model": "Sierra HD / EV",
     "years": "2015–2026",
     "ch": "hd-and-ev"
+   },
+   {
+    "model": "Sierra 1500",
+    "years": "old or new?",
+    "ch": "old-or-new"
    }
   ],
   "terms": {
@@ -267,6 +327,23 @@
     "AFM lifter",
     "transmission shudder",
     "DEF"
+   ],
+   "beds-and-payload": [
+    "Sierra bed length",
+    "Sierra payload",
+    "MultiPro tailgate",
+    "CarbonPro bed"
+   ],
+   "trims-and-towing": [
+    "Sierra AT4 vs Denali",
+    "Sierra towing",
+    "13,200 lb",
+    "Max Trailering"
+   ],
+   "old-or-new": [
+    "2018 vs 2019 Sierra",
+    "K2XX vs T1XX Sierra",
+    "old vs new Sierra"
    ]
   }
  }

@@ -5,7 +5,7 @@ title: The Desert Truck Ford Invented
 seo: Ford F-150 Raptor and Raptor R Buyer's Guide: V6 vs Supercharged V8, 35s vs 37s, Which Year to Buy
 kicker: 2010–2026 · Raptor and Raptor R · The factory Baja truck
 dek: 3 generations of factory desert runner, from the 411-hp 6.2 to the 720-hp supercharged Raptor R. What each one does, and which one to buy.
-photo: ch3-hero
+photo: ch5-hero
 stats: 720 hp = Raptor R, 2024 on | 3.6 sec = 0–60, Raptor R, as tested | 120 mph = Speed limiter, 2021 on | 13 in = Rear wheel travel, 2021 on
 ---
 In 2010, Ford's Special Vehicle Team sold a warranty on a truck built to cross deserts at highway speed, and invented a segment. The SVT Raptor was 7 inches wider than a standard F-150, rode on Fox internal-bypass shocks and 35-inch tires, and from 2011 carried a 411-hp 6.2 V8. Nothing else like it existed; everything like it since, from the Ram TRX to the TRD Pros and ZR2s, exists because of it.

@@ -5,7 +5,7 @@ title: Before You Hand Over the Money
 seo: Used Ford F-150 Checklist: Cam Phasers, 10-Speed Shudder, Recalls, Aluminum Repairs, Towing History
 kicker: The checklist · 2015–2026 trucks · One hour, in this order
 dek: The known issues, the recalls, and the questions that separate a good F-150 from a tired one. Bring this, a flashlight and a cold engine.
-photo: ch4-hero
+photo: ch6-hero
 stats: 2 = Minutes of cold-start listening | 741,000 = Trucks in the 2026 park-system recall | 100% = Recalls that should be closed | 1 = Flashlight required
 ---
 Ask the seller not to start the truck before you arrive. Most of what an F-150 will confess, it confesses cold.
@@ -26,6 +26,10 @@ Ask the seller not to start the truck before you arrive. Most of what an F-150 w
 
 - **Aluminum body (2015 on):** no rust, but repairs demand certified shops. Sight down each panel in low light for filler waves, check panel gaps at the doors and bed, and look underneath the bed floor for impact dents. Cheap crash repair is this generation's version of rot.
 - **Steel frame:** in salt states, inspect the frame, not the body, for corrosion, especially 2015–2017 trucks that lived outside.
+
+## The recall file, year by year
+
+The F-150's NHTSA file is long because the fleet is enormous; most of it is routine, and all of it is free to close. **2015–2017** trucks carry the cluster worth confirming: the brake master cylinder campaigns on EcoBoost trucks (leaking fluid into the booster — recalled, then recalled again as 20V332 and 22V150), the transmission-range-sensor item that could force a sudden downshift to second, seat-belt pretensioner fires on 2015–2018 regular and SuperCrew cabs, and door-handle and seat-bolt items. **2015–2019** trucks with the engine block heater share its campaign. **2024** was the busy modern year — 9 campaigns, including a windshield-bonding item (24V486), a steering-column recall (24V329) and the multi-model rearview-camera software fix — and **2024–2025** 3.5 EcoBoost trucks carry the engine cup-plug oil-leak campaign. The **2023–2025** seat-belt-chime recall is rolling out in phases, the big **2026 park-system campaign** covers over 741,000 trucks, and a February 2026 trailer-brake-controller item closes the current list. Five minutes with the VIN at NHTSA answers all of it; on this truck, make those the first 5 minutes.
 
 ## Paper
 

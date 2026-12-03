@@ -42333,11 +42333,8 @@ const CARS = [
     ],
     "articles": [],
     "photo": {
-      "file": "2018 Ford F-150 XLT Crew Cab, front 11.10.19.jpg",
-      "credit": "Kevauto",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "pos": ""
+      "credit": "Ford",
+      "caption": "A 2020 F-150 King Ranch"
     },
     "match": [
       "Ford F-150",
@@ -42346,7 +42343,7 @@ const CARS = [
     "guide": {
       "url": "/fitdrive/guides/ford-f-150/",
       "title": "The Ford F-150 Buyer's Guide",
-      "blurb": "The 2021-on and 2015-2020 trucks, the Raptor, and the used-truck checklist with the recalls to check, in 4 chapters."
+      "blurb": "Both generations, beds and payload, trims and towing, the Raptor, old against new, and the used checklist with the full recall file, in 7 chapters."
     }
   },
   {
@@ -42584,11 +42581,8 @@ const CARS = [
     ],
     "articles": [],
     "photo": {
-      "file": "2024 Ford F-150 Lariat front view.jpg",
-      "credit": "Deathpallie325",
-      "license": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-      "pos": ""
+      "credit": "Ford",
+      "caption": "A 2026 F-150 XLT"
     },
     "match": [
       "Ford F-150",
@@ -42597,7 +42591,7 @@ const CARS = [
     "guide": {
       "url": "/fitdrive/guides/ford-f-150/",
       "title": "The Ford F-150 Buyer's Guide",
-      "blurb": "The 2021-on and 2015-2020 trucks, the Raptor, and the used-truck checklist with the recalls to check, in 4 chapters."
+      "blurb": "Both generations, beds and payload, trims and towing, the Raptor, old against new, and the used checklist with the full recall file, in 7 chapters."
     }
   },
   {
@@ -42807,11 +42801,8 @@ const CARS = [
     ],
     "articles": [],
     "photo": {
-      "file": "2021 Ford F-150 Raptor, front.jpg",
-      "credit": "Kevauto",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "pos": ""
+      "credit": "Ford",
+      "caption": "An F-150 Raptor at work"
     },
     "match": [
       "Ford F-150 Raptor",
@@ -42821,7 +42812,7 @@ const CARS = [
     "guide": {
       "url": "/fitdrive/guides/ford-f-150/",
       "title": "The Ford F-150 Buyer's Guide",
-      "blurb": "The 2021-on and 2015-2020 trucks, the Raptor, and the used-truck checklist with the recalls to check, in 4 chapters."
+      "blurb": "Both generations, beds and payload, trims and towing, the Raptor, old against new, and the used checklist with the full recall file, in 7 chapters."
     }
   },
   {

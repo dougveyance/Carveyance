@@ -38558,5 +38558,135 @@ const CARS_INDEX = [
    "pos": "",
    "fit": ""
   }
+ },
+ {
+  "id": "gmc-hummer-ev-pickup",
+  "name": "GMC Hummer EV Pickup",
+  "aka": [
+   "Hummer EV",
+   "Edition 1",
+   "EV2X",
+   "EV3X"
+  ],
+  "make": "GMC",
+  "maker": "General Motors (Factory Zero, Detroit-Hamtramck)",
+  "years": "2022–present",
+  "start": 2022,
+  "body": "Full-size electric pickup; removable Infinity Roof panels",
+  "engine": "Dual- or tri-motor Ultium EV, 199.1-kWh battery",
+  "country": "United States",
+  "quick": "1,000 hp, 4-wheel steering and a removable roof on a 199-kWh battery — GM's moonshot truck, reborn electric.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "e4WD with 4-wheel steering",
+  "gearbox": "Single-speed",
+  "specsFor": "2026 Hummer EV Pickup 3X",
+  "guide": {
+   "url": "/fitdrive/guides/gmc-hummer-ev/",
+   "title": "The GMC Hummer EV Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 1000,
+  "kg": 4355,
+  "kgNote": "Give or take a passenger — the battery alone weighs as much as a small car",
+  "lbs": 9600,
+  "z60": {
+   "sec": 3.0,
+   "kind": "approx",
+   "note": "GM's claim in Watts to Freedom launch mode; magazine tests land in the low 3s"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 53,
+   "city": null,
+   "hwy": null,
+   "unit": "MPGe",
+   "kind": "epa",
+   "note": "About 1.6 miles per kWh — the range comes from the 199.1-kWh pack, not efficiency"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "gmc-sierra-ev",
+    "name": "GMC Sierra EV"
+   },
+   {
+    "id": null,
+    "name": "Rivian R1T"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Hummer H2 and H3 (the brand's gas era)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/gmc-hummer-ev-pickup.jpg?v=a030b018",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "gmc-hummer-ev-suv",
+  "name": "GMC Hummer EV SUV",
+  "aka": [
+   "Hummer EV SUV",
+   "EV2X SUV",
+   "EV3X SUV"
+  ],
+  "make": "GMC",
+  "maker": "General Motors (Factory Zero, Detroit-Hamtramck)",
+  "years": "2024–present",
+  "start": 2024,
+  "body": "Full-size electric SUV; removable Infinity Roof panels",
+  "engine": "Dual- or tri-motor Ultium EV, 20-module battery",
+  "country": "United States",
+  "quick": "The pickup's hardware in a 9-inch-shorter body — 830 hp, tighter turning, and the same open-sky roof.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "e4WD with 4-wheel steering",
+  "gearbox": "Single-speed",
+  "specsFor": "2026 Hummer EV SUV 3X",
+  "guide": {
+   "url": "/fitdrive/guides/gmc-hummer-ev/",
+   "title": "The GMC Hummer EV Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 830,
+  "kg": 4218,
+  "kgNote": "Roughly — shorter than the pickup, barely lighter",
+  "lbs": 9300,
+  "z60": {
+   "sec": 3.5,
+   "kind": "approx",
+   "note": "GM's claimed maximum in Watts to Freedom mode"
+  },
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": "gmc-hummer-ev-pickup",
+    "name": "GMC Hummer EV Pickup"
+   },
+   {
+    "id": "gmc-yukon-t1xx",
+    "name": "GMC Yukon (T1XX)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Hummer H2 and H3 (the brand's gas era)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/gmc-hummer-ev-suv.jpg?v=b5f3e912",
+   "pos": "",
+   "fit": ""
+  }
  }
 ];

@@ -31034,7 +31034,7 @@ const CARS_INDEX = [
   },
   "next": null,
   "photo": {
-   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/0a/2023_Ford_Escape_front_view.jpg/960px-2023_Ford_Escape_front_view.jpg",
+   "card": "/assets/images/cars/ford-escape-4th-gen.jpg?v=482e50ae",
    "pos": "",
    "fit": ""
   }

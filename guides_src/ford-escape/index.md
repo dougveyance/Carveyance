@@ -7,7 +7,7 @@ photo: hub-hero
 ---
 The Escape got there first. When it arrived in 2000 as a joint Ford-Mazda project, the compact crossover barely existed as a category; by 2017 the Escape was selling 308,296 a year and every brand on earth had copied the recipe. Then Ford's own Bronco Sport and Maverick ate into it from both sides, and in August 2025 Ford announced the end: US production stopped in December 2025, and the Escape leaves after the 2026 model year — a roughly 5.15-million-sale American run.
 
-For a buyer, the ending is the opportunity. The 2026 trucks are the last new ones and start at $30,350. The 2020–2026 generation includes the quickest Escape ever tested (5.7 seconds to 60) and the most efficient (a 101-MPGe plug-in). The 2013–2019 cars are everywhere and cheap. And the hybrid story — which began in 2005 when the Escape became the first hybrid SUV on the US market — gets its own chapter, because it is the best reason to buy one today.
+For a buyer, the ending is the opportunity. The 2026 trucks are the last new ones and start at $30,350. The 2020–2026 generation includes the quickest Escape ever tested (5.7 seconds to 60) and the most efficient (a 101-MPGe plug-in). The 2013–2019 cars are everywhere and cheap. And the hybrid story — which began in 2005 when the Escape became the first hybrid SUV on the US market — gets its own chapter, because it is the best reason to buy one today. 7 chapters in all: the last generation, the used-market flood, the hybrids, space and the sliding seat, trims and towing, the checklist with the full recall file, and old against new.
 
 ## Quick picks
 
@@ -26,6 +26,10 @@ For a buyer, the ending is the opportunity. The 2026 trucks are the last new one
 | 0–60 | high 8s | mid 9s | about 7.0 | 5.7 sec, as tested | 8.0 sec, as tested |
 | Gearbox | 4-speed auto | 6-speed auto | 6-speed auto | 8-speed auto | eCVT |
 | Watch for | CD4E, rust | age, hybrid battery | 1.6 recalls, latches | 1.5 injector recall | not much |
+| Max tow | 3,500 lb (V6) | 3,500 lb (V6) | 3,500 lb (2.0) | 3,500 lb (2.0) | 1,500 lb |
+| Standard driver aids | — | — | Option packages | Co-Pilot360 | Co-Pilot360 |
+
+Put the eras side by side with live data: [compare the 2 modern generations](/cars/compare/?ids=ford-escape-3rd-gen,ford-escape-4th-gen) in the Car Index.
 
 ## Sources
 
@@ -34,3 +38,7 @@ For a buyer, the ending is the opportunity. The 2026 trucks are the last new one
 - [US EPA: Escape fuel economy by year and engine](https://www.fueleconomy.gov/)
 - [Car and Driver: Ford Escape instrumented tests](https://www.caranddriver.com/ford/escape)
 - [MotorWeek: 2020 Escape road test](https://motorweek.org/road_tests/2020-ford-escape-2)
+- [Ford: 2020 Escape technical specifications (cargo, weights)](https://media.ford.com/content/dam/fordmedia/North%20America/US/product/2020/escape/2020-Escape_Tech-Specs.pdf)
+- [Autoblog: Escape luggage tests, gas and hybrid](https://www.autoblog.com/2020/09/18/ford-escape-luggage-test/)
+- [Center for Auto Safety: Escape recalls by model year](https://www.autosafety.org/vehicle-safety-check/2022-ford-escape/)
+- [The Weekly Driver: the 4th generation's repeat recall campaigns](https://theweeklydriver.com/reliability/ford/escape/2020-2025/)

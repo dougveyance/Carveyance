@@ -59546,7 +59546,9 @@ const CARS = [
       "Today the first Canyon is honest used-truck currency. The 4s and 5s run forever on basic care, though the inline engines' valve-seat wear on early 3.5s is the known flag, and Shreveport-built interiors wear their miles openly. The V8 trucks are the ones to hunt — rare when new, rarer now, and still cheap for what they do. Rust is the real sorter: these trucks worked for a living, so the frame and rockers decide the price before the odometer does."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {
+      "caption": "A 2010–2012 GMC Canyon crew cab"
+    },
     "match": [
       "GMC Canyon 2004",
       "Canyon inline-5",

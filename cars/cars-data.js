@@ -37724,7 +37724,11 @@ const CARS_INDEX = [
    "id": "gmc-canyon-2nd-gen",
    "name": "GMC Canyon (second generation)"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/gmc-canyon-1st-gen.jpg?v=63d5dee4",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "gmc-canyon-2nd-gen",

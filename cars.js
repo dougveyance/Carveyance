@@ -42186,8 +42186,16 @@ const CARS = [
       },
       {
         "name": "2.7 EcoBoost",
-        "weight": {"kg": 2250, "lb": 4960, "note": "Approximate curb weight for this engine"},
-        "top": {"mph": 107, "kind": "claimed", "note": "Electronically limited; commonly reported"},
+        "weight": {
+          "kg": 2250,
+          "lb": 4960,
+          "note": "Approximate curb weight for this engine"
+        },
+        "top": {
+          "mph": 107,
+          "kind": "claimed",
+          "note": "Electronically limited; commonly reported"
+        },
         "detail": "The small twin-turbo that surprised everyone",
         "power": {
           "hp": 325,
@@ -42209,7 +42217,11 @@ const CARS = [
       },
       {
         "name": "5.0 Coyote V8",
-        "top": {"mph": 107, "kind": "claimed", "note": "Electronically limited; commonly reported"},
+        "top": {
+          "mph": 107,
+          "kind": "claimed",
+          "note": "Electronically limited; commonly reported"
+        },
         "detail": "385 hp, then 395 from 2018",
         "power": {
           "hp": 395,
@@ -42238,18 +42250,53 @@ const CARS = [
       },
       {
         "name": "3.5 EcoBoost",
-        "power": {"hp": 375, "note": "3.5 EcoBoost, 470 lb-ft; 450 hp in the 2019–20 Limited", "src": "https://en.wikipedia.org/wiki/Ford_F-Series"},
-        "weight": {"kg": 2318, "lb": 5110, "note": "Typical as-tested weight, SuperCrew 4x4"},
-        "zero60": {"sec": 5.7, "kind": "tested", "note": "Car and Driver, 2017, 10-speed 4x4", "src": "https://www.caranddriver.com/reviews/a15100700/2017-ford-f-150-35l-ecoboost-10-speed-automatic-4x4-test-review/"},
-        "top": {"mph": 107, "kind": "claimed", "note": "Electronically limited; commonly reported"},
-        "mpg": {"combined": 19, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/", "note": "EPA combined, 2017, 4x4"},
+        "power": {
+          "hp": 375,
+          "note": "3.5 EcoBoost, 470 lb-ft; 450 hp in the 2019–20 Limited",
+          "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
+        },
+        "weight": {
+          "kg": 2318,
+          "lb": 5110,
+          "note": "Typical as-tested weight, SuperCrew 4x4"
+        },
+        "zero60": {
+          "sec": 5.7,
+          "kind": "tested",
+          "note": "Car and Driver, 2017, 10-speed 4x4",
+          "src": "https://www.caranddriver.com/reviews/a15100700/2017-ford-f-150-35l-ecoboost-10-speed-automatic-4x4-test-review/"
+        },
+        "top": {
+          "mph": 107,
+          "kind": "claimed",
+          "note": "Electronically limited; commonly reported"
+        },
+        "mpg": {
+          "combined": 19,
+          "unit": "mpg",
+          "kind": "epa",
+          "src": "https://www.fueleconomy.gov/",
+          "note": "EPA combined, 2017, 4x4"
+        },
         "detail": "The headline engine; 450 hp in the Limited"
       },
       {
         "name": "3.0 Power Stroke diesel",
-        "weight": {"kg": 2420, "lb": 5335, "note": "Approximate curb weight for this engine"},
-        "zero60": {"sec": 7.5, "kind": "estimated", "note": "Instrumented tests of the diesel ran roughly 7.3–7.8"},
-        "top": {"mph": 107, "kind": "claimed", "note": "Electronically limited; commonly reported"},
+        "weight": {
+          "kg": 2420,
+          "lb": 5335,
+          "note": "Approximate curb weight for this engine"
+        },
+        "zero60": {
+          "sec": 7.5,
+          "kind": "estimated",
+          "note": "Instrumented tests of the diesel ran roughly 7.3–7.8"
+        },
+        "top": {
+          "mph": 107,
+          "kind": "claimed",
+          "note": "Electronically limited; commonly reported"
+        },
         "detail": "2018–21; the F-150's first diesel",
         "power": {
           "hp": 250,
@@ -42274,7 +42321,10 @@ const CARS = [
       "id": "ford-f-series-14th-gen"
     },
     "alongside": [
-      {"name": "Ford F-150 Raptor", "id": "ford-f-150-raptor"}
+      {
+        "name": "Ford F-150 Raptor",
+        "id": "ford-f-150-raptor"
+      }
     ],
     "quick": "Ford bet the best-selling vehicle in America on aluminum, cut up to 750 pounds, and won: the 2018 trucks nearly broke the all-time sales record.",
     "story": [
@@ -42292,7 +42342,12 @@ const CARS = [
     "match": [
       "Ford F-150",
       "Ford F-Series"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-f-150/",
+      "title": "The Ford F-150 Buyer's Guide",
+      "blurb": "The 2021-on and 2015-2020 trucks, the Raptor, and the used-truck checklist with the recalls to check, in 4 chapters."
+    }
   },
   {
     "id": "ford-f-series-14th-gen",
@@ -42381,8 +42436,16 @@ const CARS = [
       },
       {
         "name": "5.0 Coyote V8",
-        "weight": {"kg": 2540, "lb": 5600, "note": "Approximate curb weight for this engine"},
-        "top": {"mph": 107, "kind": "claimed", "note": "Electronically limited; commonly reported"},
+        "weight": {
+          "kg": 2540,
+          "lb": 5600,
+          "note": "Approximate curb weight for this engine"
+        },
+        "top": {
+          "mph": 107,
+          "kind": "claimed",
+          "note": "Electronically limited; commonly reported"
+        },
         "detail": "400 hp; the last V8 in a half-ton Ford",
         "power": {
           "hp": 400,
@@ -42405,8 +42468,16 @@ const CARS = [
       },
       {
         "name": "3.5 EcoBoost",
-        "weight": {"kg": 2570, "lb": 5666, "note": "Approximate curb weight for this engine"},
-        "top": {"mph": 107, "kind": "claimed", "note": "Electronically limited; commonly reported"},
+        "weight": {
+          "kg": 2570,
+          "lb": 5666,
+          "note": "Approximate curb weight for this engine"
+        },
+        "top": {
+          "mph": 107,
+          "kind": "claimed",
+          "note": "Electronically limited; commonly reported"
+        },
         "detail": "400 hp, 500 lb-ft; the Tremor's engine",
         "power": {
           "hp": 400,
@@ -42429,18 +42500,53 @@ const CARS = [
       },
       {
         "name": "3.5 PowerBoost hybrid",
-        "power": {"hp": 430, "note": "3.5 EcoBoost plus an electric motor, 570 lb-ft", "src": "https://en.wikipedia.org/wiki/Ford_F-Series"},
-        "weight": {"kg": 2631, "lb": 5800, "note": "Typical as-tested weight, SuperCrew 4x4"},
-        "zero60": {"sec": 5.3, "kind": "tested", "note": "MotorTrend; Edmunds ran 5.8, TFL 5.6 at altitude", "src": "https://www.motortrend.com/cars/ford/f-150/2021/2021-ford-f-150-hybrid-first-test-review/"},
-        "top": {"mph": 107, "kind": "claimed", "note": "Electronically limited; commonly reported"},
-        "mpg": {"combined": 24, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/", "note": "EPA combined, 2021, 4x4; 24 city, 24 highway"},
+        "power": {
+          "hp": 430,
+          "note": "3.5 EcoBoost plus an electric motor, 570 lb-ft",
+          "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
+        },
+        "weight": {
+          "kg": 2631,
+          "lb": 5800,
+          "note": "Typical as-tested weight, SuperCrew 4x4"
+        },
+        "zero60": {
+          "sec": 5.3,
+          "kind": "tested",
+          "note": "MotorTrend; Edmunds ran 5.8, TFL 5.6 at altitude",
+          "src": "https://www.motortrend.com/cars/ford/f-150/2021/2021-ford-f-150-hybrid-first-test-review/"
+        },
+        "top": {
+          "mph": 107,
+          "kind": "claimed",
+          "note": "Electronically limited; commonly reported"
+        },
+        "mpg": {
+          "combined": 24,
+          "unit": "mpg",
+          "kind": "epa",
+          "src": "https://www.fueleconomy.gov/",
+          "note": "EPA combined, 2021, 4x4; 24 city, 24 highway"
+        },
         "detail": "430 hp, 570 lb-ft, and a generator that can run a job site or a house"
       },
       {
         "name": "3.0 Power Stroke diesel",
-        "weight": {"kg": 2590, "lb": 5710, "note": "Approximate curb weight for this engine"},
-        "zero60": {"sec": 7.0, "kind": "estimated", "note": "Instrumented tests of the diesel"},
-        "top": {"mph": 107, "kind": "claimed", "note": "Electronically limited; commonly reported"},
+        "weight": {
+          "kg": 2590,
+          "lb": 5710,
+          "note": "Approximate curb weight for this engine"
+        },
+        "zero60": {
+          "sec": 7.0,
+          "kind": "estimated",
+          "note": "Instrumented tests of the diesel"
+        },
+        "top": {
+          "mph": 107,
+          "kind": "claimed",
+          "note": "Electronically limited; commonly reported"
+        },
         "detail": "Through 2021 only",
         "power": {
           "hp": 250,
@@ -42462,8 +42568,14 @@ const CARS = [
     },
     "successor": null,
     "alongside": [
-      {"name": "Ford F-150 Raptor", "id": "ford-f-150-raptor"},
-      {"name": "Ford F-150 Lightning", "id": "ford-f-150-lightning"}
+      {
+        "name": "Ford F-150 Raptor",
+        "id": "ford-f-150-raptor"
+      },
+      {
+        "name": "Ford F-150 Lightning",
+        "id": "ford-f-150-lightning"
+      }
     ],
     "quick": "The current truck: hybrid PowerBoost, an onboard power plant, a 2024 refresh, and still the best-selling vehicle in America, 828,832 strong in 2025.",
     "story": [
@@ -42481,7 +42593,12 @@ const CARS = [
     "match": [
       "Ford F-150",
       "Ford F-Series"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-f-150/",
+      "title": "The Ford F-150 Buyer's Guide",
+      "blurb": "The 2021-on and 2015-2020 trucks, the Raptor, and the used-truck checklist with the recalls to check, in 4 chapters."
+    }
   },
   {
     "id": "ford-f-150-raptor",
@@ -42643,11 +42760,35 @@ const CARS = [
       },
       {
         "name": "Raptor R",
-        "power": {"hp": 720, "note": "Supercharged 5.2 V8, 2024 on; 700 hp at launch in 2023", "src": "https://en.wikipedia.org/wiki/Ford_F-Series"},
-        "weight": {"kg": 2756, "lb": 6077, "note": "Curb weight", "src": "https://www.caranddriver.com/reviews/a42512328/2023-ford-f-150-raptor-r-by-the-numbers/"},
-        "zero60": {"sec": 3.6, "kind": "tested", "note": "Car and Driver, 2023, 12.0-second quarter mile", "src": "https://www.caranddriver.com/reviews/a42512328/2023-ford-f-150-raptor-r-by-the-numbers/"},
-        "top": {"mph": 114, "kind": "claimed", "note": "Reported limiter figures range from 112 to 125; MotorWeek trapped 113 mph in the quarter"},
-        "mpg": {"combined": 12, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/", "note": "EPA combined, 2024"},
+        "power": {
+          "hp": 720,
+          "note": "Supercharged 5.2 V8, 2024 on; 700 hp at launch in 2023",
+          "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
+        },
+        "weight": {
+          "kg": 2756,
+          "lb": 6077,
+          "note": "Curb weight",
+          "src": "https://www.caranddriver.com/reviews/a42512328/2023-ford-f-150-raptor-r-by-the-numbers/"
+        },
+        "zero60": {
+          "sec": 3.6,
+          "kind": "tested",
+          "note": "Car and Driver, 2023, 12.0-second quarter mile",
+          "src": "https://www.caranddriver.com/reviews/a42512328/2023-ford-f-150-raptor-r-by-the-numbers/"
+        },
+        "top": {
+          "mph": 114,
+          "kind": "claimed",
+          "note": "Reported limiter figures range from 112 to 125; MotorWeek trapped 113 mph in the quarter"
+        },
+        "mpg": {
+          "combined": 12,
+          "unit": "mpg",
+          "kind": "epa",
+          "src": "https://www.fueleconomy.gov/",
+          "note": "EPA combined, 2024"
+        },
         "detail": "2023 on: the supercharged 5.2 answer to the Ram TRX"
       }
     ],
@@ -42676,7 +42817,12 @@ const CARS = [
       "Ford F-150 Raptor",
       "Ford F-150",
       "Ford F-Series"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-f-150/",
+      "title": "The Ford F-150 Buyer's Guide",
+      "blurb": "The 2021-on and 2015-2020 trucks, the Raptor, and the used-truck checklist with the recalls to check, in 4 chapters."
+    }
   },
   {
     "id": "ford-svt-lightning",
@@ -43048,7 +43194,12 @@ const CARS = [
       "Ford F-150 Lightning",
       "Ford F-150",
       "Ford F-Series"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-f-150-lightning/",
+      "title": "The Ford F-150 Lightning Buyer's Guide",
+      "blurb": "The 2022-2025 electric F-150, real range and charging, and the used checklist with the recalls to check, in 3 chapters."
+    }
   },
   {
     "id": "ford-super-duty-1st-gen",
@@ -43482,11 +43633,29 @@ const CARS = [
       },
       {
         "name": "6.7 Power Stroke, 2015–16",
-        "power": {"hp": 440, "note": "860 lb-ft", "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"},
-        "weight": {"kg": 3580, "lb": 7893, "note": "Curb weight, approximate"},
-        "zero60": {"sec": 7.8, "kind": "estimated", "note": "Instrumented tests ran roughly 7.5–8.2 seconds"},
-        "top": {"mph": 98, "kind": "estimated", "note": "Electronically limited; commonly reported"},
-        "mpg": {"na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"},
+        "power": {
+          "hp": 440,
+          "note": "860 lb-ft",
+          "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
+        },
+        "weight": {
+          "kg": 3580,
+          "lb": 7893,
+          "note": "Curb weight, approximate"
+        },
+        "zero60": {
+          "sec": 7.8,
+          "kind": "estimated",
+          "note": "Instrumented tests ran roughly 7.5–8.2 seconds"
+        },
+        "top": {
+          "mph": 98,
+          "kind": "estimated",
+          "note": "Electronically limited; commonly reported"
+        },
+        "mpg": {
+          "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
+        },
         "detail": "440 hp and 860 lb-ft after the mid-cycle turbo upgrade"
       }
     ],
@@ -43516,7 +43685,12 @@ const CARS = [
       "Ford Super Duty",
       "Ford F-250",
       "Ford F-350"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-super-duty/",
+      "title": "The Ford Super Duty Buyer's Guide",
+      "blurb": "The 2023-on and 2017-2022 trucks, gas or diesel, and the used-truck checklist with the recalls to check, in 4 chapters."
+    }
   },
   {
     "id": "ford-super-duty-4th-gen",
@@ -43655,11 +43829,29 @@ const CARS = [
       },
       {
         "name": "6.7 Power Stroke, 2020–22",
-        "power": {"hp": 475, "note": "1,050 lb-ft", "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"},
-        "weight": {"kg": 3630, "lb": 8003, "note": "Curb weight, approximate"},
-        "zero60": {"sec": 7.0, "kind": "estimated", "note": "Instrumented tests ran roughly 6.8–7.4 seconds"},
-        "top": {"mph": 98, "kind": "estimated", "note": "Electronically limited; commonly reported"},
-        "mpg": {"na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"},
+        "power": {
+          "hp": 475,
+          "note": "1,050 lb-ft",
+          "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
+        },
+        "weight": {
+          "kg": 3630,
+          "lb": 8003,
+          "note": "Curb weight, approximate"
+        },
+        "zero60": {
+          "sec": 7.0,
+          "kind": "estimated",
+          "note": "Instrumented tests ran roughly 6.8–7.4 seconds"
+        },
+        "top": {
+          "mph": 98,
+          "kind": "estimated",
+          "note": "Electronically limited; commonly reported"
+        },
+        "mpg": {
+          "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
+        },
         "detail": "475 hp, 1,050 lb-ft and the 10-speed: the 4-digit-torque era begins"
       }
     ],
@@ -43689,7 +43881,12 @@ const CARS = [
       "Ford Super Duty",
       "Ford F-250",
       "Ford F-350"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-super-duty/",
+      "title": "The Ford Super Duty Buyer's Guide",
+      "blurb": "The 2023-on and 2017-2022 trucks, gas or diesel, and the used-truck checklist with the recalls to check, in 4 chapters."
+    }
   },
   {
     "id": "ford-super-duty-5th-gen",
@@ -43828,11 +44025,29 @@ const CARS = [
       },
       {
         "name": "6.7 High Output",
-        "power": {"hp": 500, "note": "1,200 lb-ft — the strongest engine Ford has put in a pickup", "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"},
-        "weight": {"kg": 3900, "lb": 8598, "note": "Curb weight, crew cab 4x4, approximate"},
-        "zero60": {"sec": 6.4, "kind": "estimated", "note": "Instrumented tests ran in the low-to-mid 6s"},
-        "top": {"mph": 98, "kind": "estimated", "note": "Electronically limited; commonly reported"},
-        "mpg": {"na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"},
+        "power": {
+          "hp": 500,
+          "note": "1,200 lb-ft — the strongest engine Ford has put in a pickup",
+          "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
+        },
+        "weight": {
+          "kg": 3900,
+          "lb": 8598,
+          "note": "Curb weight, crew cab 4x4, approximate"
+        },
+        "zero60": {
+          "sec": 6.4,
+          "kind": "estimated",
+          "note": "Instrumented tests ran in the low-to-mid 6s"
+        },
+        "top": {
+          "mph": 98,
+          "kind": "estimated",
+          "note": "Electronically limited; commonly reported"
+        },
+        "mpg": {
+          "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
+        },
         "detail": "500 hp and 1,200 lb-ft — the strongest pickup engine Ford has ever sold"
       }
     ],
@@ -43865,7 +44080,12 @@ const CARS = [
       "Ford F-250",
       "Ford F-350",
       "Ford F-450"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-super-duty/",
+      "title": "The Ford Super Duty Buyer's Guide",
+      "blurb": "The 2023-on and 2017-2022 trucks, gas or diesel, and the used-truck checklist with the recalls to check, in 4 chapters."
+    }
   },
   {
     "id": "ford-f-650-750",
@@ -45014,11 +45234,33 @@ const CARS = [
       },
       {
         "name": "Explorer Sport, 3.5 EcoBoost",
-        "power": {"hp": 365, "note": "3.5 EcoBoost, 350 lb-ft", "src": "https://en.wikipedia.org/wiki/Ford_Explorer"},
-        "weight": {"kg": 2232, "lb": 4921, "note": "Typical as-tested weight"},
-        "zero60": {"sec": 5.7, "kind": "estimated", "note": "Instrumented tests ran 5.7–6.0 seconds"},
-        "top": {"mph": 115, "kind": "estimated", "note": "Speed-limited; commonly reported"},
-        "mpg": {"combined": 18, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/", "note": "EPA combined, 2013, AWD"},
+        "power": {
+          "hp": 365,
+          "note": "3.5 EcoBoost, 350 lb-ft",
+          "src": "https://en.wikipedia.org/wiki/Ford_Explorer"
+        },
+        "weight": {
+          "kg": 2232,
+          "lb": 4921,
+          "note": "Typical as-tested weight"
+        },
+        "zero60": {
+          "sec": 5.7,
+          "kind": "estimated",
+          "note": "Instrumented tests ran 5.7–6.0 seconds"
+        },
+        "top": {
+          "mph": 115,
+          "kind": "estimated",
+          "note": "Speed-limited; commonly reported"
+        },
+        "mpg": {
+          "combined": 18,
+          "unit": "mpg",
+          "kind": "epa",
+          "src": "https://www.fueleconomy.gov/",
+          "note": "EPA combined, 2013, AWD"
+        },
         "detail": "2013 on: 365 hp and blacked-out trim — the ST before the ST"
       }
     ],
@@ -45046,7 +45288,12 @@ const CARS = [
     },
     "match": [
       "Ford Explorer"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-explorer/",
+      "title": "The Ford Explorer Buyer's Guide",
+      "blurb": "The 2020-on and 2011-2019 Explorers, the ST, and the used checklist with the recalls to check, in 4 chapters."
+    }
   },
   {
     "id": "ford-explorer-6th-gen",
@@ -45211,11 +45458,36 @@ const CARS = [
       },
       {
         "name": "Explorer ST",
-        "power": {"hp": 400, "note": "3.0 EcoBoost V6, 415 lb-ft", "src": "https://en.wikipedia.org/wiki/Ford_Explorer"},
-        "weight": {"kg": 2132, "lb": 4701, "note": "Curb weight", "src": "https://www.autoblog.com/2020/02/12/2020-ford-explorer-st-drivers-notes/"},
-        "zero60": {"sec": 5.5, "kind": "claimed", "note": "Ford's figure; some instrumented tests have run quicker", "src": "https://www.autoblog.com/2020/02/12/2020-ford-explorer-st-drivers-notes/"},
-        "top": {"mph": 143, "kind": "claimed", "note": "Ford's figure for the ST", "src": "https://www.autoblog.com/2020/02/12/2020-ford-explorer-st-drivers-notes/"},
-        "mpg": {"combined": 20, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/", "note": "EPA combined, 2021, AWD"},
+        "power": {
+          "hp": 400,
+          "note": "3.0 EcoBoost V6, 415 lb-ft",
+          "src": "https://en.wikipedia.org/wiki/Ford_Explorer"
+        },
+        "weight": {
+          "kg": 2132,
+          "lb": 4701,
+          "note": "Curb weight",
+          "src": "https://www.autoblog.com/2020/02/12/2020-ford-explorer-st-drivers-notes/"
+        },
+        "zero60": {
+          "sec": 5.5,
+          "kind": "claimed",
+          "note": "Ford's figure; some instrumented tests have run quicker",
+          "src": "https://www.autoblog.com/2020/02/12/2020-ford-explorer-st-drivers-notes/"
+        },
+        "top": {
+          "mph": 143,
+          "kind": "claimed",
+          "note": "Ford's figure for the ST",
+          "src": "https://www.autoblog.com/2020/02/12/2020-ford-explorer-st-drivers-notes/"
+        },
+        "mpg": {
+          "combined": 20,
+          "unit": "mpg",
+          "kind": "epa",
+          "src": "https://www.fueleconomy.gov/",
+          "note": "EPA combined, 2021, AWD"
+        },
         "detail": "400 hp; the quickest Explorer ever sold"
       }
     ],
@@ -45240,7 +45512,12 @@ const CARS = [
     },
     "match": [
       "Ford Explorer"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-explorer/",
+      "title": "The Ford Explorer Buyer's Guide",
+      "blurb": "The 2020-on and 2011-2019 Explorers, the ST, and the used checklist with the recalls to check, in 4 chapters."
+    }
   },
   {
     "id": "ford-expedition-1st-gen",
@@ -45784,7 +46061,12 @@ const CARS = [
     },
     "match": [
       "Ford Expedition"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-expedition/",
+      "title": "The Ford Expedition Buyer's Guide",
+      "blurb": "The 2025-on, 2018-2024 and 2007-2017 Expeditions and the used-SUV checklist with the recalls to check, in 4 chapters."
+    }
   },
   {
     "id": "ford-expedition-4th-gen",
@@ -46014,7 +46296,12 @@ const CARS = [
     },
     "match": [
       "Ford Expedition"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-expedition/",
+      "title": "The Ford Expedition Buyer's Guide",
+      "blurb": "The 2025-on, 2018-2024 and 2007-2017 Expeditions and the used-SUV checklist with the recalls to check, in 4 chapters."
+    }
   },
   {
     "id": "ford-expedition-5th-gen",
@@ -46172,7 +46459,12 @@ const CARS = [
     },
     "match": [
       "Ford Expedition"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-expedition/",
+      "title": "The Ford Expedition Buyer's Guide",
+      "blurb": "The 2025-on, 2018-2024 and 2007-2017 Expeditions and the used-SUV checklist with the recalls to check, in 4 chapters."
+    }
   },
   {
     "id": "ford-escape-1st-gen",
@@ -46332,7 +46624,12 @@ const CARS = [
     },
     "match": [
       "Ford Escape"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-escape/",
+      "title": "The Ford Escape Buyer's Guide",
+      "blurb": "The 2020-on and 2013-2019 Escapes, the hybrid question, and the used checklist with the recalls to check, in 4 chapters."
+    }
   },
   {
     "id": "ford-escape-2nd-gen",
@@ -46491,7 +46788,12 @@ const CARS = [
     },
     "match": [
       "Ford Escape"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-escape/",
+      "title": "The Ford Escape Buyer's Guide",
+      "blurb": "The 2020-on and 2013-2019 Escapes, the hybrid question, and the used checklist with the recalls to check, in 4 chapters."
+    }
   },
   {
     "id": "ford-escape-3rd-gen",
@@ -46681,7 +46983,12 @@ const CARS = [
     },
     "match": [
       "Ford Escape"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-escape/",
+      "title": "The Ford Escape Buyer's Guide",
+      "blurb": "The 2020-on and 2013-2019 Escapes, the hybrid question, and the used checklist with the recalls to check, in 4 chapters."
+    }
   },
   {
     "id": "ford-escape-4th-gen",
@@ -46879,7 +47186,12 @@ const CARS = [
     },
     "match": [
       "Ford Escape"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-escape/",
+      "title": "The Ford Escape Buyer's Guide",
+      "blurb": "The 2020-on and 2013-2019 Escapes, the hybrid question, and the used checklist with the recalls to check, in 4 chapters."
+    }
   },
   {
     "id": "ford-fusion-1st-gen",
@@ -47096,7 +47408,12 @@ const CARS = [
     },
     "match": [
       "Ford Fusion"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-fusion/",
+      "title": "The Ford Fusion Buyer's Guide",
+      "blurb": "The 2013-2020 and 2006-2012 sedans, the hybrid, and the used checklist with the recalls to check, in 4 chapters."
+    }
   },
   {
     "id": "ford-fusion-2nd-gen",
@@ -47342,7 +47659,12 @@ const CARS = [
     },
     "match": [
       "Ford Fusion"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-fusion/",
+      "title": "The Ford Fusion Buyer's Guide",
+      "blurb": "The 2013-2020 and 2006-2012 sedans, the hybrid, and the used checklist with the recalls to check, in 4 chapters."
+    }
   },
   {
     "id": "ford-focus-1st-gen",
@@ -47528,7 +47850,12 @@ const CARS = [
     },
     "match": [
       "Ford Focus"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-focus/",
+      "title": "The Ford Focus Buyer's Guide",
+      "blurb": "The 2012-2018 and 2000-2011 cars, the ST and RS, and the used checklist with the recalls to check, in 4 chapters."
+    }
   },
   {
     "id": "ford-focus-2nd-gen",
@@ -47650,7 +47977,12 @@ const CARS = [
     },
     "match": [
       "Ford Focus"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-focus/",
+      "title": "The Ford Focus Buyer's Guide",
+      "blurb": "The 2012-2018 and 2000-2011 cars, the ST and RS, and the used checklist with the recalls to check, in 4 chapters."
+    }
   },
   {
     "id": "ford-focus-3rd-gen",
@@ -47840,7 +48172,12 @@ const CARS = [
     },
     "match": [
       "Ford Focus"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-focus/",
+      "title": "The Ford Focus Buyer's Guide",
+      "blurb": "The 2012-2018 and 2000-2011 cars, the ST and RS, and the used checklist with the recalls to check, in 4 chapters."
+    }
   },
   {
     "id": "ford-focus-rs",
@@ -47968,7 +48305,12 @@ const CARS = [
     "match": [
       "Ford Focus",
       "Ford Focus RS"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-focus/",
+      "title": "The Ford Focus Buyer's Guide",
+      "blurb": "The 2012-2018 and 2000-2011 cars, the ST and RS, and the used checklist with the recalls to check, in 4 chapters."
+    }
   },
   {
     "id": "ford-fiesta-mk1-us",
@@ -48080,7 +48422,12 @@ const CARS = [
     },
     "match": [
       "Ford Fiesta"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-fiesta/",
+      "title": "The Ford Fiesta Buyer's Guide",
+      "blurb": "The 2011-2019 Fiesta, the ST, and the 1978 original, in 3 chapters."
+    }
   },
   {
     "id": "ford-fiesta-mk6",
@@ -48270,7 +48617,12 @@ const CARS = [
     },
     "match": [
       "Ford Fiesta"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-fiesta/",
+      "title": "The Ford Fiesta Buyer's Guide",
+      "blurb": "The 2011-2019 Fiesta, the ST, and the 1978 original, in 3 chapters."
+    }
   },
   {
     "id": "ford-taurus-1st-gen",
@@ -48494,7 +48846,12 @@ const CARS = [
     },
     "match": [
       "Ford Taurus"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-taurus/",
+      "title": "The Ford Taurus Buyer's Guide",
+      "blurb": "The 1986-1995 original, the SHO, and the 1996-2019 long goodbye, in 4 chapters."
+    }
   },
   {
     "id": "ford-taurus-2nd-gen",
@@ -48648,7 +49005,12 @@ const CARS = [
     },
     "match": [
       "Ford Taurus"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-taurus/",
+      "title": "The Ford Taurus Buyer's Guide",
+      "blurb": "The 1986-1995 original, the SHO, and the 1996-2019 long goodbye, in 4 chapters."
+    }
   },
   {
     "id": "ford-taurus-3rd-gen",
@@ -48802,7 +49164,12 @@ const CARS = [
     },
     "match": [
       "Ford Taurus"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-taurus/",
+      "title": "The Ford Taurus Buyer's Guide",
+      "blurb": "The 1986-1995 original, the SHO, and the 1996-2019 long goodbye, in 4 chapters."
+    }
   },
   {
     "id": "ford-taurus-4th-gen",
@@ -48961,7 +49328,12 @@ const CARS = [
     },
     "match": [
       "Ford Taurus"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-taurus/",
+      "title": "The Ford Taurus Buyer's Guide",
+      "blurb": "The 1986-1995 original, the SHO, and the 1996-2019 long goodbye, in 4 chapters."
+    }
   },
   {
     "id": "ford-taurus-5th-gen",
@@ -49089,7 +49461,12 @@ const CARS = [
     },
     "match": [
       "Ford Taurus"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-taurus/",
+      "title": "The Ford Taurus Buyer's Guide",
+      "blurb": "The 1986-1995 original, the SHO, and the 1996-2019 long goodbye, in 4 chapters."
+    }
   },
   {
     "id": "ford-taurus-6th-gen",
@@ -49245,7 +49622,12 @@ const CARS = [
     },
     "match": [
       "Ford Taurus"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-taurus/",
+      "title": "The Ford Taurus Buyer's Guide",
+      "blurb": "The 1986-1995 original, the SHO, and the 1996-2019 long goodbye, in 4 chapters."
+    }
   },
   {
     "id": "ford-transit",
@@ -49460,7 +49842,12 @@ const CARS = [
     },
     "match": [
       "Ford Transit"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-transit/",
+      "title": "The Ford Transit Buyer's Guide",
+      "blurb": "Which Transit fits, the E-Transit, and the used-van checklist with the recalls to check, in 3 chapters."
+    }
   },
   {
     "id": "ford-e-transit",
@@ -49579,7 +49966,12 @@ const CARS = [
     "match": [
       "Ford Transit",
       "Ford E-Transit"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-transit/",
+      "title": "The Ford Transit Buyer's Guide",
+      "blurb": "Which Transit fits, the E-Transit, and the used-van checklist with the recalls to check, in 3 chapters."
+    }
   },
   {
     "id": "ford-transit-connect-1st-gen",
@@ -49706,7 +50098,12 @@ const CARS = [
     },
     "match": [
       "Ford Transit Connect"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-transit-connect/",
+      "title": "The Ford Transit Connect Buyer's Guide",
+      "blurb": "Both generations of the little van and the used checklist with the recalls to check, in 3 chapters."
+    }
   },
   {
     "id": "ford-transit-connect-2nd-gen",
@@ -49895,7 +50292,12 @@ const CARS = [
     },
     "match": [
       "Ford Transit Connect"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-transit-connect/",
+      "title": "The Ford Transit Connect Buyer's Guide",
+      "blurb": "Both generations of the little van and the used checklist with the recalls to check, in 3 chapters."
+    }
   },
   {
     "id": "ford-econoline-1st-gen",
@@ -50042,7 +50444,12 @@ const CARS = [
     "match": [
       "Ford Econoline",
       "Ford E-Series"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-econoline/",
+      "title": "The Ford Econoline Buyer's Guide",
+      "blurb": "Flat-nose to E-Series, the truck-frame era, and why the cutaway never dies, in 4 chapters."
+    }
   },
   {
     "id": "ford-econoline-2nd-gen",
@@ -50157,7 +50564,12 @@ const CARS = [
     "match": [
       "Ford Econoline",
       "Ford E-Series"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-econoline/",
+      "title": "The Ford Econoline Buyer's Guide",
+      "blurb": "Flat-nose to E-Series, the truck-frame era, and why the cutaway never dies, in 4 chapters."
+    }
   },
   {
     "id": "ford-econoline-3rd-gen",
@@ -50307,7 +50719,12 @@ const CARS = [
     "match": [
       "Ford Econoline",
       "Ford E-Series"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-econoline/",
+      "title": "The Ford Econoline Buyer's Guide",
+      "blurb": "Flat-nose to E-Series, the truck-frame era, and why the cutaway never dies, in 4 chapters."
+    }
   },
   {
     "id": "ford-e-series-4th-gen",
@@ -50520,7 +50937,12 @@ const CARS = [
     "match": [
       "Ford Econoline",
       "Ford E-Series"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-econoline/",
+      "title": "The Ford Econoline Buyer's Guide",
+      "blurb": "Flat-nose to E-Series, the truck-frame era, and why the cutaway never dies, in 4 chapters."
+    }
   },
   {
     "id": "ford-gt-2005",
@@ -50651,7 +51073,12 @@ const CARS = [
     },
     "match": [
       "Ford GT"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-gt/",
+      "title": "The Ford GT Buyer's Guide",
+      "blurb": "The 2005-2006 and 2017-2022 supercars and where the market has them, in 3 chapters."
+    }
   },
   {
     "id": "ford-gt-2017",
@@ -50807,7 +51234,12 @@ const CARS = [
     },
     "match": [
       "Ford GT"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-gt/",
+      "title": "The Ford GT Buyer's Guide",
+      "blurb": "The 2005-2006 and 2017-2022 supercars and where the market has them, in 3 chapters."
+    }
   },
   {
     "id": "ford-edge-1st-gen",
@@ -50965,7 +51397,12 @@ const CARS = [
     },
     "match": [
       "Ford Edge"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-edge/",
+      "title": "The Ford Edge Buyer's Guide",
+      "blurb": "The 2015-2024 and 2007-2014 Edges and the used checklist with the recalls to check, in 3 chapters."
+    }
   },
   {
     "id": "ford-edge-2nd-gen",
@@ -51152,7 +51589,12 @@ const CARS = [
     },
     "match": [
       "Ford Edge"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-edge/",
+      "title": "The Ford Edge Buyer's Guide",
+      "blurb": "The 2015-2024 and 2007-2014 Edges and the used checklist with the recalls to check, in 3 chapters."
+    }
   },
   {
     "id": "rambler-cross-country",
@@ -55943,7 +56385,12 @@ const CARS = [
     },
     "match": [
       "Ford Flex"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-flex/",
+      "title": "The Ford Flex Buyer's Guide",
+      "blurb": "The box that aged well — what to pay, what breaks, and the used checklist with the recalls to check, in 2 chapters."
+    }
   },
   {
     "id": "ford-ecosport",
@@ -56077,7 +56524,12 @@ const CARS = [
     "match": [
       "Ford EcoSport",
       "EcoSport"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-ecosport/",
+      "title": "The Ford EcoSport Buyer's Guide",
+      "blurb": "The imported one — what to pay, what breaks, and the used checklist with the recalls to check, in 2 chapters."
+    }
   },
   {
     "id": "ford-c-max",
@@ -56211,7 +56663,12 @@ const CARS = [
       "Ford C-Max",
       "C-Max",
       "C-MAX Energi"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/ford-c-max/",
+      "title": "The Ford C-Max Buyer's Guide",
+      "blurb": "The 47-mpg affair, what actually happened, and the used checklist with the recalls to check, in 2 chapters."
+    }
   },
   {
     "id": "gmc-sierra-gmt400",
@@ -58324,7 +58781,7 @@ const CARS = [
     "guide": {
       "url": "/fitdrive/guides/gmc-acadia/",
       "title": "The GMC Acadia Buyer's Guide",
-      "blurb": "The big 2024-on Acadia, the 2017-2023 value play, and the used-crossover checklist with the recalls to check, in 3 chapters."
+      "blurb": "Both generations, space and the third row, trims and towing, old against new, and the used checklist with the recalls to check, in 6 chapters."
     }
   },
   {
@@ -58494,7 +58951,7 @@ const CARS = [
     "guide": {
       "url": "/fitdrive/guides/gmc-acadia/",
       "title": "The GMC Acadia Buyer's Guide",
-      "blurb": "The big 2024-on Acadia, the 2017-2023 value play, and the used-crossover checklist with the recalls to check, in 3 chapters."
+      "blurb": "Both generations, space and the third row, trims and towing, old against new, and the used checklist with the recalls to check, in 6 chapters."
     }
   },
   {
@@ -58800,7 +59257,7 @@ const CARS = [
     "guide": {
       "url": "/fitdrive/guides/gmc-terrain/",
       "title": "The GMC Terrain Buyer's Guide",
-      "blurb": "The 2025-on and 2018-2024 Terrains and the used-SUV checklist with the recalls to check, in 3 chapters."
+      "blurb": "Both generations, the engine menu, space and towing compared, old against new, and the used checklist with the recalls to check, in 6 chapters."
     }
   },
   {
@@ -58953,7 +59410,7 @@ const CARS = [
     "guide": {
       "url": "/fitdrive/guides/gmc-terrain/",
       "title": "The GMC Terrain Buyer's Guide",
-      "blurb": "The 2025-on and 2018-2024 Terrains and the used-SUV checklist with the recalls to check, in 3 chapters."
+      "blurb": "Both generations, the engine menu, space and towing compared, old against new, and the used checklist with the recalls to check, in 6 chapters."
     }
   },
   {
@@ -59260,7 +59717,10 @@ const CARS = [
       "Used, the sorting is by engine and paperwork. The V6 is the default and durable, with the 8-speed (2017-on) wanting the same fluid-service bulletin as its full-size GM siblings. The Duramax is the long-haul favorite — owners report heroic economy — with the usual modern-diesel homework: DEF system health, emissions-service history, and a seller who understood both. The 2.5 is honest and slow. Rustproofing was better than the first generation's, interiors age well, and a Denali diesel crew cab remains the segment's unicorn spec."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {
+      "credit": "GMC",
+      "caption": "A 2015 Canyon SLT crew cab"
+    },
     "match": [
       "GMC Canyon 2016",
       "Canyon Duramax",
@@ -59270,7 +59730,7 @@ const CARS = [
     "guide": {
       "url": "/fitdrive/guides/gmc-canyon/",
       "title": "The GMC Canyon Buyer's Guide",
-      "blurb": "The 2023-on and 2015-2022 trucks and the used-truck checklist with the recalls to check, in 3 chapters."
+      "blurb": "Both generations, the bed and payload math, trims and towing, old against new, and the used checklist with the full recall file, in 6 chapters."
     }
   },
   {
@@ -59419,7 +59879,10 @@ const CARS = [
       "What vanished was the entry point: no V6 option, no diesel, no extended cab, and a base price $11,000 up on the old truck's. GMC's bet is that mid-size buyers now shop like full-size ones — on trim, tech and capability theater — and the segment's direction suggests the house wins. Early used examples are now surfacing off lease; the TurboMax has been solid in the Sierra since 2019, the 8-speed behind it unremarkable in the good sense, and the AT4X's dampers are the one line item worth a specialist's inspection before money changes hands."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {
+      "credit": "GMC",
+      "caption": "The 2023 Canyon AT4, AT4X and Denali"
+    },
     "match": [
       "GMC Canyon 2023",
       "Canyon AT4X",
@@ -59428,7 +59891,7 @@ const CARS = [
     "guide": {
       "url": "/fitdrive/guides/gmc-canyon/",
       "title": "The GMC Canyon Buyer's Guide",
-      "blurb": "The 2023-on and 2015-2022 trucks and the used-truck checklist with the recalls to check, in 3 chapters."
+      "blurb": "Both generations, the bed and payload math, trims and towing, old against new, and the used checklist with the full recall file, in 6 chapters."
     }
   },
   {
@@ -59692,7 +60155,10 @@ const CARS = [
       "The remarkable part is that the obituary was already written. In 2022 the industry reported the Savana would die after 2025, replaced by GM's BrightDrop electric van — and instead BrightDrop's production was suspended in May 2025 and then ended for good, while the Savana rolled into a 32nd model year for 2027. It persists because it is paid-for engineering that fleets understand: body-on-frame, pushrod engines, parts everywhere, nothing to relearn. The Ford Transit outsells it many times over, and the Savana itself is outsold 3 to 1 by its Chevrolet Express twin, yet GMC still moved 21,788 of them in the US in 2023 — buyers who want exactly this and nothing newer."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {
+      "credit": "GMC",
+      "caption": "A Savana 2500 cargo van"
+    },
     "match": [
       "GMC Savana 2026",
       "Savana 2500",

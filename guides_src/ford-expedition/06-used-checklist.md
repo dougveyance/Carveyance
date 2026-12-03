@@ -5,7 +5,7 @@ title: Before You Pay
 seo: Used Ford Expedition Inspection Checklist: 5.4 Spark Plugs, Cam Phaser Rattle, 10-Speed, Recalls
 kicker: Every generation · The inspection list
 dek: The 5 checks that sort a good Expedition from a money pit — spark plugs, phasers, gearboxes, suspension and the paper trail — plus the sales history that explains the used market.
-photo: ch4-hero
+photo: ch6-hero
 stats: 2005–08 = 2-piece spark plug era, 5.4 3-valve | 2018–21 = cam phaser rattle years, 3.5 EcoBoost | 9 seats = maximum, 1997–2002 | 233,125 = US sales at the 1999 peak
 ---
 Every Expedition era has one famous weakness, and each is checkable in a driveway. Work the list against the specific years in front of you, and make the seller's paperwork do half the inspection.
@@ -20,9 +20,21 @@ Every Expedition era has one famous weakness, and each is checkable in a drivewa
 
 **4. Suspension and tires.** The independent rear that made the 2003 truck famous has wear items — toe links and bushings — that announce themselves as clunks over speed bumps. Loaded trims with rear load-leveling should sit level overnight. And price the tires: a set for a 22-inch Platinum is a 4-figure line item, and uneven wear usually means neglected alignment, not bad luck.
 
-**5. The paper trail.** Recall completion by VIN — including the 2020 Kentucky Truck Plant campaign on 4th-generation trucks — plus fluid history on anything that tows. An Expedition that's towed its whole life with documentation beats a lighter-use truck with none.
+**5. The paper trail.** Recall completion by VIN — the full file is below — plus fluid history on anything that tows. An Expedition that's towed its whole life with documentation beats a lighter-use truck with none.
 
 [[chart:sales]]
+
+## The recall file, year by year
+
+Run every VIN at NHTSA.gov/recalls before money moves; here is what the search will likely surface, era by era.
+
+**2005–2008.** The 5.4 3-valve's spark plugs and phasers were service headaches, not recalls — so no campaign will appear, and the paper trail in check 1 is your only protection.
+
+**2018–2020.** A seat-belt pretensioner recall arrived in March 2025 — 7 years after the trucks were built — which is the reminder that recall checks on these trucks are never finished. A separate rear-view camera campaign from late 2024 swept up 2018–24 Expeditions along with half of Ford's lineup.
+
+**2021 — the big one.** Battery junction boxes in trucks built between July 2020 and August 2021 could suffer a high-current short and burn, parked and switched off included. Ford recalled 39,013 trucks in May 2022, told owners to park outside and away from structures, then expanded the campaign to 66,221 after the fire count reached 21. The remedy has existed for years, but on any 2021 truck the deal stops until the dealer printout shows it performed.
+
+**2024–2025.** A misaligned engine cup plug on some 3.5 EcoBoosts can cause a rapid oil leak — a small campaign, but an engine-killer if ignored. Early 5th-generation trucks add a passenger-airbag recall, a brake-software update and a trailer-brake-control campaign: 6 campaigns on the 2025 so far, standard first-year-Ford teething in the year Ford set an industry record with 138 recalls. All are free dealer work; all should be stamped done.
 
 ## Reading the market
 

@@ -82,11 +82,42 @@
     function hay(c) {
       return [c.name, (c.aka || []).join(" "), c.make, c.maker, c.years, c.body, c.engine, c.country].join(" ").toLowerCase();
     }
+    // Bounded edit distance, so "Sequia" finds Sequoia and "Yukin" finds Yukon.
+    function editDist(a, b, max) {
+      if (Math.abs(a.length - b.length) > max) return max + 1;
+      var prev = [], cur = [], i, j;
+      for (j = 0; j <= b.length; j++) prev[j] = j;
+      for (i = 1; i <= a.length; i++) {
+        cur[0] = i;
+        var best = i;
+        for (j = 1; j <= b.length; j++) {
+          cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a.charAt(i - 1) === b.charAt(j - 1) ? 0 : 1));
+          if (cur[j] < best) best = cur[j];
+        }
+        if (best > max) return max + 1;
+        var tmp = prev; prev = cur; cur = tmp;
+      }
+      return prev[b.length];
+    }
+    function wordHit(h, toks, w) {
+      if (h.indexOf(w) >= 0) return true;
+      if (w.length < 4) return false;
+      var max = w.length >= 7 ? 2 : 1;
+      for (var i = 0; i < toks.length; i++) {
+        var t = toks[i];
+        if (t.length >= 4 && editDist(t, w, max) <= max) return true;
+      }
+      return false;
+    }
     function filtered(ignoreMake) {
       var words = st.q.toLowerCase().split(/\s+/).filter(Boolean);
       return CARS.filter(function (c) {
         if (!ignoreMake && st.make && c.make !== st.make) return false;
-        if (words.length) { var h = hay(c); for (var i = 0; i < words.length; i++) if (h.indexOf(words[i]) < 0) return false; }
+        if (words.length) {
+          var h = c._hay || (c._hay = hay(c));
+          var toks = c._toks || (c._toks = h.split(/[^a-z0-9.]+/));
+          for (var i = 0; i < words.length; i++) if (!wordHit(h, toks, words[i])) return false;
+        }
         return true;
       });
     }
@@ -138,10 +169,20 @@
         '<div class="cfoot"><span>' + (scores ? (c._n ? "<b>" + I.num(c._n) + "</b> " + (c._n === 1 ? "rating" : "ratings") : "Be the first to rate") : esc(c.body || "")) + "</span>" +
         "<span><b>" + n + "</b> " + (n === 1 ? "story" : "stories") + "</span></div></div></a>";
     }
+    var lastList = [];
     function render() {
       renderMakes();
       var list = sorted(filtered(false));
-      el("count").innerHTML = "<b>" + list.length + "</b> " + (list.length === 1 ? "car" : "cars") + (st.make ? " from " + esc(st.make) : "") +
+      // A typed search is never trapped inside the make filter: when nothing
+      // in the selected make matches, show the matches from every make.
+      var widened = false;
+      if (!list.length && st.q && st.make) {
+        var all = sorted(filtered(true));
+        if (all.length) { list = all; widened = true; }
+      }
+      lastList = list;
+      el("count").innerHTML = "<b>" + list.length + "</b> " + (list.length === 1 ? "car" : "cars") +
+        (widened ? " from all makes (nothing from " + esc(st.make) + " matches)" : (st.make ? " from " + esc(st.make) : "")) +
         (st.q || st.make ? ' <button type="button" class="clear" id="clear">Clear</button>' : "");
       el("sort").value = sortKey();
       var g = el("grid");
@@ -155,6 +196,13 @@
     }
     var t = null;
     el("q").addEventListener("input", function () { clearTimeout(t); t = setTimeout(function () { st.q = el("q").value.trim(); st.limit = PAGE; render(); }, 120); });
+    el("q").addEventListener("keydown", function (e) {
+      if (e.key !== "Enter") return;
+      e.preventDefault();
+      clearTimeout(t);
+      st.q = el("q").value.trim(); st.limit = PAGE; render();
+      if (lastList.length === 1) location.href = "/cars/" + lastList[0].id + "/";
+    });
     ms.addEventListener("change", function () { st.make = ms.value; st.limit = PAGE; render(); });
     el("sort").addEventListener("change", function () { st.sort = el("sort").value; render(); });
     el("makes").addEventListener("click", function (e) {

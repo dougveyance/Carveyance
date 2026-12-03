@@ -21,9 +21,43 @@
 
   function norm(t) { return (t || '').toLowerCase().replace(/[–—]/g, '-'); }
 
+  // Bounded edit distance, so a near-miss spelling still finds the car.
+  function editDist(a, b, max) {
+    if (Math.abs(a.length - b.length) > max) return max + 1;
+    var prev = [], cur = [], i, j;
+    for (j = 0; j <= b.length; j++) prev[j] = j;
+    for (i = 1; i <= a.length; i++) {
+      cur[0] = i;
+      var best = i;
+      for (j = 1; j <= b.length; j++) {
+        cur[j] = Math.min(prev[j] + 1, cur[j - 1] + 1, prev[j - 1] + (a.charAt(i - 1) === b.charAt(j - 1) ? 0 : 1));
+        if (cur[j] < best) best = cur[j];
+      }
+      if (best > max) return max + 1;
+      var tmp = prev; prev = cur; cur = tmp;
+    }
+    return prev[b.length];
+  }
+  function fuzzyHit(hayToks, w) {
+    if (w.length < 4) return false;
+    var max = w.length >= 7 ? 2 : 1;
+    for (var i = 0; i < hayToks.length; i++) {
+      var t = hayToks[i];
+      if (t.length >= 4 && editDist(t, w, max) <= max) return true;
+    }
+    return false;
+  }
+
   function rank(c, q, toks) {
     var n = norm(c.n), a = norm(c.a), m = norm(c.m), hay = n + ' ' + a + ' ' + m + ' ' + norm(c.y);
-    for (var i = 0; i < toks.length; i++) if (hay.indexOf(toks[i]) === -1) return -1;
+    var fuzzy = false;
+    for (var i = 0; i < toks.length; i++) {
+      if (hay.indexOf(toks[i]) !== -1) continue;
+      var hayToks = c._tk || (c._tk = hay.split(/[^a-z0-9.]+/));
+      if (fuzzyHit(hayToks, toks[i])) { fuzzy = true; continue; }
+      return -1;
+    }
+    if (fuzzy) return 4;
     if (n.indexOf(q) === 0) return 0;
     if (n.indexOf(' ' + q) !== -1 || n.indexOf(q) !== -1) return 1;
     if (a.indexOf(q) !== -1) return 2;
@@ -66,7 +100,7 @@
     if (box.hidden) return;
     if (e.key === 'ArrowDown') { e.preventDefault(); active = Math.min(active + 1, rows.length - 1); mark(); }
     else if (e.key === 'ArrowUp') { e.preventDefault(); active = Math.max(active - 1, 0); mark(); }
-    else if (e.key === 'Enter' && active >= 0) { e.preventDefault(); location.href = rows[active].u || '/cars/' + rows[active].i + '/'; }
+    else if (e.key === 'Enter' && rows.length) { e.preventDefault(); var r = rows[active >= 0 ? active : 0]; location.href = r.u || '/cars/' + r.i + '/'; }
     else if (e.key === 'Escape') { render([]); input.blur(); }
   });
   document.addEventListener('click', function (e) {

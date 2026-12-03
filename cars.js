@@ -60165,5 +60165,961 @@ const CARS = [
       "Savana cutaway",
       "Savana L8T"
     ]
+  },
+  {
+    "id": "gmc-jimmy-k5",
+    "family": {
+      "id": "gmc-jimmy",
+      "name": "GMC Jimmy"
+    },
+    "name": "GMC Jimmy (1970)",
+    "aka": [
+      "K5 Jimmy",
+      "Jimmy K5"
+    ],
+    "make": "GMC",
+    "maker": "General Motors (Flint, Michigan)",
+    "country": "United States",
+    "years": "1970–1972",
+    "start": 1970,
+    "end": 1972,
+    "shop": null,
+    "body": "Full-size 2-door SUV, removable hardtop",
+    "engine": "250 or 292 I6; 307 or 350 V8",
+    "drive": "Rear- or 4-wheel drive",
+    "gearbox": "3-speed manual; 3-speed automatic",
+    "specsFor": "1972 Jimmy 4WD, 350 V8",
+    "power": {
+      "hp": 175,
+      "note": "SAE gross; the mid-tune 350 four-barrel — ratings of the era read higher than today's net figures"
+    },
+    "weight": {
+      "kg": 1950,
+      "lb": 4299,
+      "note": "4WD with the hardtop; the top lifted off whole"
+    },
+    "zero60": {
+      "na": "Nobody timed one when new — the fun was the open top, not the stopwatch"
+    },
+    "top": {
+      "na": "Not the point in 1970, not the point now"
+    },
+    "mpg": {
+      "na": "Pre-EPA-label era; owners report low teens"
+    },
+    "built": {
+      "na": "GM folded Jimmy output into C/K truck totals; the 2-year run makes it the rare one"
+    },
+    "versions": [
+      {
+        "name": "250 I6",
+        "power": {
+          "hp": 155,
+          "note": "SAE gross"
+        },
+        "detail": "The base six, mostly 2WD work trucks"
+      },
+      {
+        "name": "307 V8",
+        "power": {
+          "hp": 200,
+          "note": "SAE gross"
+        },
+        "detail": "The volume V8"
+      },
+      {
+        "name": "350 V8",
+        "power": {
+          "hp": 175,
+          "note": "SAE gross in 1972 trim"
+        },
+        "detail": "The one to have — and the one most survivors carry"
+      }
+    ],
+    "predecessor": {
+      "name": null,
+      "id": null
+    },
+    "successor": {
+      "name": "GMC Jimmy (1973–1991)",
+      "id": "gmc-jimmy-fullsize"
+    },
+    "alongside": [
+      {
+        "name": "Chevrolet K5 Blazer",
+        "id": null
+      },
+      {
+        "name": "Ford Bronco",
+        "id": null
+      }
+    ],
+    "quick": "GMC's answer to the Bronco — a short-wheelbase C/K truck with a lift-off top, built for just 3 model years.",
+    "story": [
+      "The Jimmy arrived in 1970 as GMC's twin to the Chevrolet K5 Blazer: a full-size pickup shortened to a 104-inch wheelbase, wearing a completely removable hardtop over a single family-sized cabin. The formula — truck toughness, convertible summers — answered the Ford Bronco and International Scout with more size and more V8, and buyers could spec anything from a 155-hp six with a 3-speed column shift to a 350 V8 with air conditioning.",
+      "The first-body Jimmy lasted only through 1972, which is exactly why collectors hunt it now: it is the shortest-lived and purest version, open-topped in a way no later Jimmy would be. Values chase its Blazer twin upward, originality beats modification at sale time, and the rust check — floors, rockers, tailgate — is the whole inspection. A 10-year-old guide has no business here; this is a collector purchase, bought on condition and documentation."
+    ],
+    "articles": [],
+    "match": [
+      "GMC Jimmy 1970",
+      "K5 Jimmy",
+      "Jimmy removable top"
+    ],
+    "photo": {
+      "caption": "A 1972 GMC Jimmy"
+    }
+  },
+  {
+    "id": "gmc-jimmy-fullsize",
+    "family": {
+      "id": "gmc-jimmy",
+      "name": "GMC Jimmy"
+    },
+    "name": "GMC Jimmy (1973–1991)",
+    "aka": [
+      "Jimmy V1500",
+      "V-Jimmy",
+      "Rounded Line Jimmy"
+    ],
+    "make": "GMC",
+    "maker": "General Motors (Flint and Janesville)",
+    "country": "United States",
+    "years": "1973–1991",
+    "start": 1973,
+    "end": 1991,
+    "shop": null,
+    "body": "Full-size 2-door SUV; removable, later fixed rear top",
+    "engine": "250/292 I6; 305/350/400 V8; 6.2 diesel V8",
+    "drive": "Rear- or 4-wheel drive",
+    "gearbox": "3- and 4-speed manuals; 3-speed and 4-speed automatics",
+    "specsFor": "1991 Jimmy V1500 4WD, 5.7 V8",
+    "power": {
+      "hp": 210,
+      "note": "The fuel-injected 5.7 of the final years; mid-1970s 350s dipped as low as 155 net"
+    },
+    "weight": {
+      "kg": 2223,
+      "lb": 4901,
+      "note": "A late 4WD with the full top"
+    },
+    "zero60": {
+      "na": "Period testers mostly measured wading depth instead; call it leisurely with any engine"
+    },
+    "top": {
+      "na": "Aerodynamics of a barn, by design"
+    },
+    "mpg": {
+      "na": "Pre- and early-label era; the 6.2 diesel was the only one that flirted with 20"
+    },
+    "built": {
+      "na": "Folded into C/K production totals across 19 years — the longest-lived Jimmy by far"
+    },
+    "versions": [
+      {
+        "name": "350 V8",
+        "power": {
+          "hp": 210,
+          "note": "5.7 TBI, 1987-on"
+        },
+        "detail": "The definitive engine; carbureted and far weaker mid-run"
+      },
+      {
+        "name": "305 V8",
+        "power": {
+          "hp": 160,
+          "note": "net"
+        },
+        "detail": "The economy V8 of the smog years"
+      },
+      {
+        "name": "6.2 diesel V8",
+        "power": {
+          "hp": 130,
+          "note": "net"
+        },
+        "detail": "Slow, durable, and the mileage champion of the family"
+      }
+    ],
+    "predecessor": {
+      "name": "GMC Jimmy (1970)",
+      "id": "gmc-jimmy-k5"
+    },
+    "successor": {
+      "name": "GMC Yukon",
+      "id": null
+    },
+    "alongside": [
+      {
+        "name": "Chevrolet K5 Blazer",
+        "id": null
+      },
+      {
+        "name": "GMC Suburban",
+        "id": null
+      }
+    ],
+    "quick": "19 years of one body — the square-shouldered full-size Jimmy that eventually became the Yukon.",
+    "story": [
+      "The 1973 'Rounded Line' redesign gave the Jimmy the body it would wear for 19 years, through 3 energy crises, a diesel experiment and the slow conversion of the open truck into a family wagon: the fully removable top gave way to a fixed cab with a lift-off rear section in 1976, and by the late 1980s a Jimmy was a carpeted, fuel-injected suburban cruiser. In 1992 the name moved aside and the same idea became the GMC Yukon.",
+      "Used, these are now 2 markets in one body: rough trucks priced as projects, and the clean late 5.7 TBI survivors — 1987–1991 — that start and run like appliances and have become the smart entry into square-body collecting. Frame and body rust decides everything; drivetrains are shared with millions of C/K pickups and cost accordingly little. Buy the most original one the budget allows and let the parts network handle the rest."
+    ],
+    "articles": [],
+    "match": [
+      "GMC Jimmy square body",
+      "Jimmy V1500",
+      "full-size Jimmy"
+    ],
+    "photo": {
+      "caption": "A late-1980s GMC Jimmy V1500"
+    }
+  },
+  {
+    "id": "gmc-s15-jimmy",
+    "family": {
+      "id": "gmc-jimmy",
+      "name": "GMC Jimmy"
+    },
+    "name": "GMC S-15 Jimmy",
+    "aka": [
+      "S15 Jimmy",
+      "Jimmy (compact, 1983–1994)"
+    ],
+    "make": "GMC",
+    "maker": "General Motors (Pontiac, Michigan)",
+    "country": "United States",
+    "years": "1983–1994",
+    "start": 1983,
+    "end": 1994,
+    "shop": null,
+    "body": "Compact 2-door, later 4-door SUV",
+    "engine": "1.9 and 2.5 I4; 2.8 and 4.3 V6",
+    "drive": "Rear- or 4-wheel drive",
+    "gearbox": "4- and 5-speed manuals; 3- and 4-speed automatics",
+    "specsFor": "1994 Jimmy SLE 4-door 4WD, 4.3 V6",
+    "power": {
+      "hp": 195,
+      "note": "The final High Output 4.3; the original 2.8 V6 made just 110"
+    },
+    "weight": {
+      "kg": 1769,
+      "lb": 3900,
+      "note": "4-door 4WD; early 2-doors ran closer to 1,500 kg (3,300 lb)"
+    },
+    "zero60": {
+      "na": "Period tests of the 4.3 ran low-10s; the 2.8 required a calendar"
+    },
+    "top": {
+      "na": "Nobody asked"
+    },
+    "mpg": {
+      "na": "High teens combined on the 4.3, by the EPA labels of the day"
+    },
+    "built": {
+      "na": "Pooled with the Chevrolet S-10 Blazer; the pair owned the compact-SUV class it invented"
+    },
+    "versions": [
+      {
+        "name": "2.8 V6",
+        "power": {
+          "hp": 110,
+          "note": "net"
+        },
+        "detail": "The launch engine — charming, slow"
+      },
+      {
+        "name": "4.3 V6",
+        "power": {
+          "hp": 195,
+          "note": "High Output, by the end"
+        },
+        "detail": "The engine that fixed the truck, from 1988"
+      },
+      {
+        "name": "4-door (1991-on)",
+        "power": {
+          "hp": 160,
+          "note": "4.3 TBI"
+        },
+        "detail": "The family body that previewed the SUV decade"
+      }
+    ],
+    "predecessor": {
+      "name": null,
+      "id": null
+    },
+    "successor": {
+      "name": "GMC Jimmy (1995–2001)",
+      "id": "gmc-jimmy-gmt330"
+    },
+    "alongside": [
+      {
+        "name": "Chevrolet S-10 Blazer",
+        "id": null
+      },
+      {
+        "name": "GMC Sonoma",
+        "id": "gmc-sonoma-1st-gen"
+      }
+    ],
+    "quick": "The compact Jimmy that helped invent the small SUV — and lent its body to the Typhoon.",
+    "story": [
+      "The 1983 S-15 Jimmy and its Chevrolet S-10 Blazer twin effectively created the compact SUV: a small pickup given a wagon body and a back seat, years before 'SUV' was a word families used. The 2.8 V6 launch engine was overwhelmed, the 4.3 Vortec of 1988 fixed it, a 4-door body arrived in 1991 to meet the Explorer, and in 1992 the S-15 prefix was dropped — it became simply Jimmy. Its strangest legacy is the 1992–1993 Typhoon, which turbocharged this ordinary body into a Ferrari-baiting missile.",
+      "Survivors are mostly late 4.3s, and the buying logic is square-body logic at compact scale: rust decides, drivetrains are cheap and everywhere, and clean 2-doors — the body style that died with the 1990s — are quietly appreciating while 4-doors stay cheap transportation. A tidy 4.3 2-door SLE is the collector call; everything else is a $5,000 truck that asks only for oil."
+    ],
+    "articles": [],
+    "match": [
+      "S-15 Jimmy",
+      "GMC S15 Jimmy",
+      "compact Jimmy"
+    ],
+    "photo": {
+      "credit": "GMC",
+      "caption": "The S-15 Jimmy pair in GMC's own 1980s brochure art"
+    }
+  },
+  {
+    "id": "gmc-jimmy-gmt330",
+    "family": {
+      "id": "gmc-jimmy",
+      "name": "GMC Jimmy"
+    },
+    "name": "GMC Jimmy (1995–2001)",
+    "aka": [
+      "Jimmy GMT330",
+      "Jimmy SLE",
+      "Jimmy Diamond Edition"
+    ],
+    "make": "GMC",
+    "maker": "General Motors (Linden and Moraine)",
+    "country": "United States",
+    "years": "1995–2001",
+    "start": 1995,
+    "end": 2001,
+    "shop": null,
+    "body": "Compact 2- and 4-door SUV",
+    "engine": "4.3 V6",
+    "drive": "Rear- or 4-wheel drive",
+    "gearbox": "5-speed manual; 4-speed automatic",
+    "specsFor": "1995 Jimmy SLE 4-door 4WD, 4.3 V6",
+    "power": {
+      "hp": 195,
+      "note": "Vortec 4300 High Output; 190 hp in later tune",
+      "src": "https://www.kbb.com/gmc/jimmy/1995/specs/"
+    },
+    "weight": {
+      "kg": 1905,
+      "lb": 4200,
+      "note": "4-door 4WD"
+    },
+    "zero60": {
+      "sec": 9.5,
+      "kind": "approx",
+      "note": "Period tests of the 4.3 4-door 4WD clustered in the mid-9s"
+    },
+    "top": {
+      "na": "Governed sensibility"
+    },
+    "mpg": {
+      "combined": 17,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA-era label for the 4.3 4WD automatic"
+    },
+    "built": {
+      "na": "Pooled with the Chevrolet Blazer, which outsold it several times over"
+    },
+    "versions": [
+      {
+        "name": "4.3 V6",
+        "power": {
+          "hp": 195,
+          "note": "one engine, every Jimmy"
+        },
+        "detail": "SL, SLS, SLE and SLT trims; 2-door dropped after 2000"
+      }
+    ],
+    "predecessor": {
+      "name": "GMC S-15 Jimmy",
+      "id": "gmc-s15-jimmy"
+    },
+    "successor": {
+      "name": "GMC Envoy (2002)",
+      "id": "gmc-envoy-gmt360"
+    },
+    "alongside": [
+      {
+        "name": "Chevrolet Blazer",
+        "id": null
+      },
+      {
+        "name": "GMC Sonoma",
+        "id": "gmc-sonoma-2nd-gen"
+      }
+    ],
+    "quick": "The last Jimmy — one 4.3 for everyone, a Blazer in a better suit, retired to make room for the Envoy.",
+    "story": [
+      "The 1995 redesign rounded the Jimmy into the SUV decade: one 4.3 Vortec V6 across the range, available leather and the class's first imitation of luxury, and from 1998 the Envoy name on a loaded sub-model with HID headlamps — the badge that would replace the whole truck in 2002. It was the Chevrolet Blazer's twin throughout, and GM sold the pair in enormous numbers to exactly the buyers who would move into Envoys, TrailBlazers and Acadias over the following decade.",
+      "Today it is honest cheap transportation with one honest list: the 4.3 runs forever when its intake-gasket and fuel-pump history is documented, 4WD actuators and ball joints are the walk-around checks, and rust does the rest of the sorting. Nothing here is expensive; nothing here is collectible except the odd Diamond Edition — which is precisely why a clean one is such good value against anything newer with the same badge math."
+    ],
+    "articles": [],
+    "match": [
+      "GMC Jimmy 1995",
+      "Jimmy SLT",
+      "Jimmy 4.3"
+    ],
+    "photo": {
+      "credit": "GMC",
+      "caption": "A 4-door GMC Jimmy SLE"
+    }
+  },
+  {
+    "id": "gmc-sonoma-1st-gen",
+    "family": {
+      "id": "gmc-sonoma",
+      "name": "GMC Sonoma"
+    },
+    "name": "GMC S-15 / Sonoma",
+    "aka": [
+      "S-15",
+      "S15 pickup",
+      "Sonoma (first generation)"
+    ],
+    "make": "GMC",
+    "maker": "General Motors (Shreveport, Louisiana)",
+    "country": "United States",
+    "years": "1982–1993",
+    "start": 1982,
+    "end": 1993,
+    "shop": null,
+    "body": "Compact pickup; regular and extended cab",
+    "engine": "1.9, 2.0 and 2.5 I4; 2.8 and 4.3 V6; 2.2 diesel",
+    "drive": "Rear- or 4-wheel drive",
+    "gearbox": "4- and 5-speed manuals; 3- and 4-speed automatics",
+    "specsFor": "1991 Sonoma SLE extended cab, 4.3 V6",
+    "power": {
+      "hp": 160,
+      "note": "4.3 TBI; the base fours ran 82–105 hp"
+    },
+    "weight": {
+      "kg": 1406,
+      "lb": 3100,
+      "note": "Extended-cab V6; base trucks under 1,270 kg (2,800 lb)"
+    },
+    "zero60": {
+      "na": "The 4.3 did it briskly for the class; the diesel measured acceleration in zip codes"
+    },
+    "top": {
+      "na": "A compact work truck's number, unrecorded"
+    },
+    "mpg": {
+      "na": "The fours were the economy story — mid-20s on period labels"
+    },
+    "built": {
+      "na": "Pooled with the Chevrolet S-10; together, one of the 1980s' best sellers"
+    },
+    "versions": [
+      {
+        "name": "2.5 I4",
+        "power": {
+          "hp": 92,
+          "note": "Iron Duke"
+        },
+        "detail": "The fleet special"
+      },
+      {
+        "name": "2.8 V6",
+        "power": {
+          "hp": 110,
+          "note": "net"
+        },
+        "detail": "The optional six of the early years"
+      },
+      {
+        "name": "4.3 V6",
+        "power": {
+          "hp": 160,
+          "note": "TBI"
+        },
+        "detail": "From 1988 — the engine the truck deserved"
+      },
+      {
+        "name": "Syclone (1991)",
+        "power": {
+          "hp": 280,
+          "note": "turbocharged 4.3"
+        },
+        "detail": "The missile built on this body — its own page"
+      }
+    ],
+    "predecessor": {
+      "name": null,
+      "id": null
+    },
+    "successor": {
+      "name": "GMC Sonoma (1994–2004)",
+      "id": "gmc-sonoma-2nd-gen"
+    },
+    "alongside": [
+      {
+        "name": "Chevrolet S-10",
+        "id": null
+      },
+      {
+        "name": "GMC S-15 Jimmy",
+        "id": "gmc-s15-jimmy"
+      }
+    ],
+    "quick": "GMC's first compact pickup — born S-15, renamed Sonoma, and the unlikely donor body of the Syclone.",
+    "story": [
+      "GM's answer to the small Japanese pickups arrived in 1982 as the S-15: a scaled-down truck with scaled-down engines that got steadily better as the decade went on, gaining an extended cab, 4WD, and finally the 160-hp 4.3 V6 that made it genuinely quick for the class. In 1991 GMC renamed it Sonoma — and the same year handed the body to the engineers who built the 280-hp Syclone out of it.",
+      "The buying picture is simple: these were used up. The survivors worth money are 4.3 trucks with straight beds and the rare options, and the 1991–1993 Sonoma GT and Syclone-adjacent specials are the collector tier. Everything else is a cheap, honest parts-counter truck — the kind of vehicle that made the compact-pickup class America's default second car for 20 years."
+    ],
+    "articles": [],
+    "match": [
+      "GMC S-15",
+      "S15 pickup",
+      "Sonoma 1991"
+    ],
+    "photo": {
+      "caption": "A 1991–1993 GMC Sonoma extended cab"
+    }
+  },
+  {
+    "id": "gmc-sonoma-2nd-gen",
+    "family": {
+      "id": "gmc-sonoma",
+      "name": "GMC Sonoma"
+    },
+    "name": "GMC Sonoma (1994–2004)",
+    "aka": [
+      "Sonoma SLS",
+      "Sonoma ZR2",
+      "Sonoma Highrider"
+    ],
+    "make": "GMC",
+    "maker": "General Motors (Shreveport and Linden)",
+    "country": "United States",
+    "years": "1994–2004",
+    "start": 1994,
+    "end": 2004,
+    "shop": null,
+    "body": "Compact pickup; regular, extended and crew cab",
+    "engine": "2.2 I4; 4.3 V6",
+    "drive": "Rear- or 4-wheel drive",
+    "gearbox": "5-speed manual; 4-speed automatic",
+    "specsFor": "1998 Sonoma SLS extended cab 4WD, 4.3 V6",
+    "power": {
+      "hp": 190,
+      "note": "Vortec 4300; the 2.2 four made 118–120 hp"
+    },
+    "weight": {
+      "kg": 1633,
+      "lb": 3600,
+      "note": "Extended-cab 4WD V6"
+    },
+    "zero60": {
+      "sec": 8.5,
+      "kind": "approx",
+      "note": "Period tests of 4.3 trucks ran mid-8s — hot-hatch pace in 1990s truck terms"
+    },
+    "top": {
+      "na": "Unrecorded, sensibly"
+    },
+    "mpg": {
+      "combined": 17,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "4.3 4WD automatic, by the labels of the day"
+    },
+    "built": {
+      "na": "Pooled with the Chevrolet S-10 through 2004, when the Canyon replaced both"
+    },
+    "versions": [
+      {
+        "name": "2.2 I4",
+        "power": {
+          "hp": 120,
+          "note": "net"
+        },
+        "detail": "The commuter-truck engine"
+      },
+      {
+        "name": "4.3 V6",
+        "power": {
+          "hp": 190,
+          "note": "Vortec 4300"
+        },
+        "detail": "The default — strong, simple, everywhere"
+      },
+      {
+        "name": "ZR2 (1996-on)",
+        "power": {
+          "hp": 190,
+          "note": "4.3, wide-track 4x4 package"
+        },
+        "detail": "Flared, lifted and the collectible one"
+      }
+    ],
+    "predecessor": {
+      "name": "GMC S-15 / Sonoma",
+      "id": "gmc-sonoma-1st-gen"
+    },
+    "successor": {
+      "name": "GMC Canyon (2004)",
+      "id": "gmc-canyon-1st-gen"
+    },
+    "alongside": [
+      {
+        "name": "Chevrolet S-10",
+        "id": null
+      },
+      {
+        "name": "GMC Jimmy (1995–2001)",
+        "id": "gmc-jimmy-gmt330"
+      }
+    ],
+    "quick": "The last small GMC pickup — a decade of honest 4.3 work trucks, crowned by the wide-track ZR2.",
+    "story": [
+      "The 1994 redesign smoothed the Sonoma into its final shape and simplified the menu: a 2.2 four for the commuters, the 190-hp Vortec 4.3 for everyone else, and from 1996 the ZR2 package — a wide-track, lifted 4x4 with flares that looked like a desert racer and sold like one to high schoolers of every age. A crew cab arrived near the end, and in 2004 the Canyon took over the franchise.",
+      "On the used market the Sonoma is the S-10 with slightly nicer trim and the same iron-simple service story: 4.3 intake gaskets and fuel pumps are the known items, frames rust where road salt lives, and everything costs parts-store money. The ZR2 is the one with a collector curve — clean, unmodified examples have a real following — while straight base trucks remain some of the cheapest honest utility on four wheels."
+    ],
+    "articles": [],
+    "match": [
+      "GMC Sonoma",
+      "Sonoma ZR2",
+      "Sonoma 4.3"
+    ],
+    "photo": {
+      "credit": "GMC",
+      "caption": "A 1994 GMC Sonoma SLS"
+    }
+  },
+  {
+    "id": "gmc-syclone",
+    "family": {
+      "id": "gmc-syclone",
+      "name": "GMC Syclone"
+    },
+    "name": "GMC Syclone",
+    "aka": [
+      "Syclone",
+      "Sy"
+    ],
+    "make": "GMC",
+    "maker": "GMC with Production Automotive Services (Troy, Michigan)",
+    "country": "United States",
+    "years": "1991",
+    "start": 1991,
+    "end": 1991,
+    "shop": null,
+    "body": "Compact performance pickup",
+    "engine": "4.3 turbocharged V6",
+    "drive": "All-wheel drive",
+    "gearbox": "4-speed automatic",
+    "specsFor": "1991 Syclone",
+    "power": {
+      "hp": 280,
+      "note": "And 350 lb-ft — a Mitsubishi turbo and water-to-air intercooler on the 4.3",
+      "src": "https://en.wikipedia.org/wiki/GMC_Syclone"
+    },
+    "weight": {
+      "kg": 1633,
+      "lb": 3599,
+      "note": "The lightness is half the trick"
+    },
+    "zero60": {
+      "sec": 4.3,
+      "kind": "tested",
+      "note": "Car and Driver — quicker than the Ferrari 348ts it famously raced",
+      "src": "https://en.wikipedia.org/wiki/GMC_Syclone"
+    },
+    "top": {
+      "na": "Speed-limited by gearing and bravery; the quarter-mile was the headline — 13.4 s stock"
+    },
+    "mpg": {
+      "na": "The EPA label was beside the point and owners treated it accordingly"
+    },
+    "built": {
+      "number": 2995,
+      "kind": "approx",
+      "note": "One year, black only, every one numbered in enthusiast memory",
+      "src": "https://en.wikipedia.org/wiki/GMC_Syclone"
+    },
+    "versions": [
+      {
+        "name": "Syclone",
+        "power": {
+          "hp": 280,
+          "note": "turbo 4.3, AWD"
+        },
+        "detail": "One spec, one color, one year"
+      },
+      {
+        "name": "Marlboro Syclone",
+        "power": {
+          "hp": 280,
+          "note": "promotional run"
+        },
+        "detail": "The 10 sweepstakes trucks — red, targa-style, unicorns"
+      }
+    ],
+    "predecessor": {
+      "name": null,
+      "id": null
+    },
+    "successor": {
+      "name": "GMC Typhoon",
+      "id": "gmc-typhoon"
+    },
+    "alongside": [
+      {
+        "name": "GMC Sonoma",
+        "id": "gmc-sonoma-1st-gen"
+      },
+      {
+        "name": "Chevrolet 454 SS",
+        "id": null
+      }
+    ],
+    "quick": "The 1991 truck that out-dragged a Ferrari — 280 turbocharged horsepower, AWD, black only, 2,995 built.",
+    "story": [
+      "In 1991 GMC took its compact Sonoma, added a Mitsubishi turbocharger, an intercooler, all-wheel drive from the firebreathing end of GM's parts bin and 4-wheel anti-lock brakes — a production-truck first — and created the fastest-accelerating vehicle America made that year. Car and Driver lined one up against a Ferrari 348ts and the $26,000 pickup — about $64,200 in 2026 dollars — won the sprint, 4.3 seconds to 60 against the Ferrari's 6.0. Roughly 2,995 were built, all black, all in one model year.",
+      "The fine print was always part of the legend: a 500-lb payload, a no-towing warning on the sun visor, and a lowered truck that could not leave pavement. As a collector piece the rules are originality and documentation — unmodified, numbers-matching trucks with low miles have climbed steadily, while modified examples trade at a deep discount. The checklist is a classic-car checklist: turbo and intercooler health, transfer-case service, and the completeness of all the black plastic nobody reproduced."
+    ],
+    "articles": [],
+    "match": [
+      "GMC Syclone",
+      "Syclone 1991",
+      "turbo Sonoma"
+    ],
+    "photo": {
+      "credit": "GMC",
+      "caption": "The 1991 GMC Syclone"
+    }
+  },
+  {
+    "id": "gmc-typhoon",
+    "family": {
+      "id": "gmc-typhoon",
+      "name": "GMC Typhoon"
+    },
+    "name": "GMC Typhoon",
+    "aka": [
+      "Typhoon",
+      "Ty"
+    ],
+    "make": "GMC",
+    "maker": "GMC with Production Automotive Services (Troy, Michigan)",
+    "country": "United States",
+    "years": "1992–1993",
+    "start": 1992,
+    "end": 1993,
+    "shop": null,
+    "body": "Compact performance SUV",
+    "engine": "4.3 turbocharged V6",
+    "drive": "All-wheel drive",
+    "gearbox": "4-speed automatic",
+    "specsFor": "1992 Typhoon",
+    "power": {
+      "hp": 280,
+      "note": "The Syclone's 350-lb-ft turbo 4.3 in the 2-door Jimmy body",
+      "src": "https://en.wikipedia.org/wiki/GMC_Typhoon"
+    },
+    "weight": {
+      "kg": 1734,
+      "lb": 3822,
+      "note": "The wagon body cost it half a second to the Syclone"
+    },
+    "zero60": {
+      "sec": 5.3,
+      "kind": "tested",
+      "note": "Car and Driver — still ahead of the Ferrari 348ts",
+      "src": "https://en.wikipedia.org/wiki/GMC_Typhoon"
+    },
+    "top": {
+      "na": "The 14.1-second quarter-mile at 95 mph was the number that mattered"
+    },
+    "mpg": {
+      "na": "Single digits were achievable and frequently achieved"
+    },
+    "built": {
+      "number": 4697,
+      "kind": "official",
+      "note": "1992–1993, in colors the Syclone never got",
+      "src": "https://en.wikipedia.org/wiki/GMC_Typhoon"
+    },
+    "versions": [
+      {
+        "name": "Typhoon (1992)",
+        "power": {
+          "hp": 280,
+          "note": "turbo 4.3, AWD"
+        },
+        "detail": "$29,530 new — about $70,800 in 2026 dollars"
+      },
+      {
+        "name": "Typhoon (1993)",
+        "power": {
+          "hp": 280,
+          "note": "unchanged"
+        },
+        "detail": "The final year, and the end of GM's turbo-truck experiment"
+      }
+    ],
+    "predecessor": {
+      "name": "GMC Syclone",
+      "id": "gmc-syclone"
+    },
+    "successor": {
+      "name": null,
+      "id": null
+    },
+    "alongside": [
+      {
+        "name": "GMC S-15 Jimmy",
+        "id": "gmc-s15-jimmy"
+      },
+      {
+        "name": "Ford Explorer",
+        "id": null
+      }
+    ],
+    "quick": "The first performance SUV — the Syclone's turbo heart in a 2-door Jimmy, 30 years before it was normal.",
+    "story": [
+      "A year after the Syclone, GMC put the same 280-hp turbocharged, all-wheel-drive hardware into the 2-door S-15 Jimmy body and invented a category nobody had a name for yet: the performance SUV. Car and Driver's test ran 0–60 in 5.3 seconds and the quarter in 14.1 — in 1992, in a truck with back seats and a tailgate — and the magazine noted it put its power down with barely a chirp. 4,697 were built across 1992–1993 at $29,530 to start, about $70,800 in 2026 dollars.",
+      "Every modern fast SUV — every Cayenne Turbo, every Trackhawk, every AMG G — is downstream of this truck, which is why clean Typhoons now trade as blue-chip modern classics. The market logic mirrors the Syclone's: stock, documented and low-mile wins; modified discounts hard. Mechanically it shares the Syclone's checklist — turbo health, transfer case, cooling — plus the hatch and trim pieces that only came on 4,697 vehicles, ever."
+    ],
+    "articles": [],
+    "match": [
+      "GMC Typhoon",
+      "Typhoon 1992",
+      "first performance SUV"
+    ],
+    "photo": {
+      "caption": "A 1992–1993 GMC Typhoon"
+    }
+  },
+  {
+    "id": "gmc-envoy-gmt360",
+    "family": {
+      "id": "gmc-envoy",
+      "name": "GMC Envoy"
+    },
+    "name": "GMC Envoy (GMT360)",
+    "aka": [
+      "Envoy",
+      "Envoy XL",
+      "Envoy XUV",
+      "Envoy Denali"
+    ],
+    "make": "GMC",
+    "maker": "General Motors (Moraine, Ohio)",
+    "country": "United States",
+    "years": "2002–2009",
+    "start": 2002,
+    "end": 2009,
+    "shop": null,
+    "body": "Mid-size body-on-frame SUV; XL 3-row and XUV open-bed variants",
+    "engine": "4.2 I6; 5.3 V8",
+    "drive": "Rear- or 4-wheel drive",
+    "gearbox": "4-speed automatic",
+    "specsFor": "2002 Envoy SLE 4WD, 4.2 I6",
+    "power": {
+      "hp": 270,
+      "note": "The all-aluminum Vortec 4200 — class-leading at launch; 291 hp by 2006, with a 300-hp 5.3 V8 on Denali",
+      "src": "https://www.edmunds.com/gmc/envoy/2002/suv/features-specs/"
+    },
+    "weight": {
+      "kg": 2101,
+      "lb": 4632,
+      "note": "4WD SLE; a 2WD weighed 4,417 lb",
+      "src": "https://www.motormatchup.com/catalog/GMC/Envoy/2002/SLT-4DR-4X2"
+    },
+    "zero60": {
+      "sec": 8.0,
+      "kind": "approx",
+      "note": "Period tests of the 4.2 ran around 8 seconds — quick for the class"
+    },
+    "top": {
+      "na": "Electronically irrelevant"
+    },
+    "mpg": {
+      "combined": 17,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2002 SLE 4WD — 15 city, 21 highway",
+      "src": "https://www.cars.com/research/gmc-envoy-2002/specs/7242/"
+    },
+    "built": {
+      "na": "Moraine built Envoys alongside the TrailBlazer until the plant closed with the 2009 model year"
+    },
+    "versions": [
+      {
+        "name": "4.2 I6",
+        "power": {
+          "hp": 270,
+          "note": "Vortec 4200, DOHC, 275 lb-ft"
+        },
+        "detail": "The star of the truck — an aluminum straight-6 in a V8 class"
+      },
+      {
+        "name": "5.3 V8 (Denali)",
+        "power": {
+          "hp": 300,
+          "note": "from 2005"
+        },
+        "detail": "The chrome-grille flagship years"
+      },
+      {
+        "name": "Envoy XL",
+        "power": {
+          "hp": 270,
+          "note": "4.2"
+        },
+        "detail": "The stretched 3-row, on a 129-inch wheelbase"
+      },
+      {
+        "name": "Envoy XUV (2004–05)",
+        "power": {
+          "hp": 270,
+          "note": "4.2"
+        },
+        "detail": "The retractable-roof SUV-truck — a famous flop, now a curiosity"
+      }
+    ],
+    "predecessor": {
+      "name": "GMC Jimmy (1995–2001)",
+      "id": "gmc-jimmy-gmt330"
+    },
+    "successor": {
+      "name": "GMC Acadia (2007)",
+      "id": "gmc-acadia-1st-gen"
+    },
+    "alongside": [
+      {
+        "name": "Chevrolet TrailBlazer",
+        "id": null
+      },
+      {
+        "name": "GMC Yukon (GMT800)",
+        "id": "gmc-yukon-gmt800"
+      }
+    ],
+    "quick": "The Jimmy's replacement, built around a 270-hp aluminum straight-6 — plus the strangest GMC of the decade, the XUV.",
+    "story": [
+      "The 2002 Envoy retired the Jimmy name and met the Explorer with real hardware: GM's new all-aluminum 4.2-liter Vortec 4200 straight-6, a 270-hp, DOHC answer to everyone else's pushrod V8s, in a stiff new frame with optional rear air springs. An SLE 4WD listed at $31,600 — about $59,100 in 2026 dollars — and the range grew a 3-row XL, a 300-hp 5.3 Denali, and the 2004–2005 XUV, whose power-retracting roof over an open cargo hold made it one of GM's most memorable commercial failures.",
+      "Used, the Envoy is now deep-value territory: the 4.2 is a sweet, durable engine whose known items — the cooling fan clutch and oil-consumption checks at high miles — are documented everywhere, and the 4-speed automatic is as known a quantity as GM ever built. Clean Denalis and the rare XUV carry mild collector interest; everything else is simply a lot of truck for very little money, which was always the GMC pitch."
+    ],
+    "articles": [],
+    "match": [
+      "GMC Envoy",
+      "Envoy XUV",
+      "Envoy Denali",
+      "Vortec 4200"
+    ],
+    "photo": {
+      "credit": "GMC",
+      "caption": "A GMC Envoy Denali"
+    }
   }
 ];

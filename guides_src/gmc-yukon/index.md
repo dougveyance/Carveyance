@@ -6,7 +6,7 @@ photo: hub-hero
 ---
 The Yukon is what happened when GMC realized the family hauler could be the flagship. The 2015–2020 K2XX trucks gave it sports-sedan pace — Car and Driver ran a 420-hp Denali to 60 mph in 5.5 seconds — and the 2021 T1XX redesign gave it the thing no spec sheet sells: an independent rear suspension that freed 10 inches of third-row legroom, dropped the load floor and taught 2,643 kg (5,827 lb) to ride like a limousine. Add a 3.0-liter Duramax diesel that returns 22 mpg combined where the 6.2 manages 16, and the lineup now runs from honest 8-seater to the $100,000-plus Denali Ultimate.
 
-The used market is the good news. Yukons depreciate like the big SUVs they are, which means the $95,800-in-2026-dollars Denali of 2015 is now a mid-$20,000s truck. The known issues — lifters, a shuddering 8-speed, condensers — are specific and checkable, and the checklist covers every one.
+This guide has 6 chapters — the 2 generations, the space-and-third-row math (including the XL question), the trim ladder and towing, the used checklist with the full recall file, and old-against-new. The used market is the good news. Yukons depreciate like the big SUVs they are, which means the $95,800-in-2026-dollars Denali of 2015 is now a mid-$20,000s truck. The known issues — lifters, a shuddering 8-speed, condensers — are specific and checkable, and the checklist covers every one.
 
 ## Quick picks
 
@@ -26,5 +26,24 @@ The used market is the good news. Yukons depreciate like the big SUVs they are, 
 | Rear suspension | Live axle | Independent |
 | Gearboxes | 6-, 8-, 10-speed | 10-speed |
 | EPA combined | 15–17 mpg | 15–22 mpg |
+| Cargo behind 3rd row | 15.3 cu ft (XL: 38.9) | 25.5 cu ft (XL: 41.5) |
+| Tows up to | 3,856 kg (8,500 lb) | 3,810 kg (8,400 lb) |
+| Standard driver aids | Optional on most trims | AEB standard, all trims |
+
+- **Think twice if** the space problem is occasional rather than chronic — an [Acadia](/fitdrive/guides/gmc-acadia/) does the 3-row job a size down — or if the spec sheet matters more than the badge, in which case price the Chevrolet Tahoe twin first.
 
 [[chart:sales]]
+
+To see the generations head to head on one screen, [compare them side by side](/cars/compare/?ids=gmc-yukon-k2xx,gmc-yukon-t1xx).
+
+## Sources
+
+- [Car and Driver's K2XX Yukon Denali testing (5.5 s to 60)](https://www.caranddriver.com/reviews/a15104028/2015-gmc-yukon-denali-62l-v-8-4wd-test-review/)
+- [Consumer Reports: the 2021 redesign's cargo gains (15.3 to 25.5 cu ft)](https://www.consumerreports.org/suvs/2021-gmc-yukon-yukon-xl-review)
+- [Cars.com: the 2015 Yukon and Yukon XL cargo measurements](https://www.cars.com/articles/2015-gmc-yukon-xl-real-world-cargo-space-1420662985373)
+- [CarGurus: the 2021 Yukon XL's 144.7 cu ft maximum](https://www.cargurus.com/Cars/2021-GMC-Yukon-XL-Pictures-c30071)
+- [GMC: current Yukon and Yukon XL dimensions](https://www.gmc.com/suvs/previous-year/yukon/denali/locate-vehicle-selector)
+- [IIHS: driver aids optional on the 2020 Yukon](https://www.iihs.org/ratings/vehicle/gmc/yukon-4-door-suv/2020)
+- [KBB: 2021 Yukon trims and standard driver aids](https://www.kbb.com/gmc/yukon/2021/sle/)
+- [KBB: 2021 Yukon XL pricing (SLE $57,695, Denali $75,395)](https://www.kbb.com/gmc/yukon-xl/2021)
+- [GMC Yukon recall campaigns — NHTSA data via Cars.com](https://www.cars.com/research/gmc-yukon/recalls/)

@@ -57849,7 +57849,7 @@ const CARS = [
     "guide": {
       "url": "/fitdrive/guides/gmc-yukon/",
       "title": "The GMC Yukon Buyer's Guide",
-      "blurb": "The 2021-on and 2015-2020 Yukons, which Yukon fits your family, and the used-SUV checklist with the recalls to check, in 4 chapters."
+      "blurb": "Both generations, space and the third row, the XL question, trims and towing, old against new, and the used checklist with the full recall file, in 6 chapters."
     }
   },
   {
@@ -58014,7 +58014,7 @@ const CARS = [
     "guide": {
       "url": "/fitdrive/guides/gmc-yukon/",
       "title": "The GMC Yukon Buyer's Guide",
-      "blurb": "The 2021-on and 2015-2020 Yukons, which Yukon fits your family, and the used-SUV checklist with the recalls to check, in 4 chapters."
+      "blurb": "Both generations, space and the third row, the XL question, trims and towing, old against new, and the used checklist with the full recall file, in 6 chapters."
     }
   },
   {

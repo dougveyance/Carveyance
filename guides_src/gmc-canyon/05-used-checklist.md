@@ -5,7 +5,7 @@ title: Buying the Mid-Size Right
 seo: Used GMC Canyon Buying Checklist: 8-Speed Shudder, Duramax DEF, AT4X Dampers, Rust
 kicker: The paper trail · The known issues · The walk-away signs
 dek: Canyon problems are engine-specific and well charted. The folder of receipts tells you which truck you are looking at long before the test drive does — here is how to read it.
-photo: ch3-hero
+photo: ch5-hero
 stats: 2017–2022 = the 8-speed bulletin years | DEF + emissions = the diesel's paper trail | Multimatic DSSV = the AT4X line item | frame + rockers = the first-gen sorter
 ---
 Start under the truck if it is a first-generation Canyon (2004–2012): these worked for a living, so frame rust and rocker rot set the price before anything mechanical does. Mechanically the old inline engines are simple and long-lived — early 3.5s had a known valve-seat weakness, so a healthy compression test is worth the hour — and the rare 5.3 V8 trucks mostly led easier lives and show it.

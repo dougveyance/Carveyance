@@ -42333,11 +42333,8 @@ const CARS = [
     ],
     "articles": [],
     "photo": {
-      "file": "2018 Ford F-150 XLT Crew Cab, front 11.10.19.jpg",
-      "credit": "Kevauto",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "pos": ""
+      "credit": "Ford",
+      "caption": "A 2020 F-150 King Ranch"
     },
     "match": [
       "Ford F-150",
@@ -42584,11 +42581,8 @@ const CARS = [
     ],
     "articles": [],
     "photo": {
-      "file": "2024 Ford F-150 Lariat front view.jpg",
-      "credit": "Deathpallie325",
-      "license": "CC BY 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-      "pos": ""
+      "credit": "Ford",
+      "caption": "A 2026 F-150 XLT"
     },
     "match": [
       "Ford F-150",
@@ -42807,11 +42801,8 @@ const CARS = [
     ],
     "articles": [],
     "photo": {
-      "file": "2021 Ford F-150 Raptor, front.jpg",
-      "credit": "Kevauto",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "pos": ""
+      "credit": "Ford",
+      "caption": "An F-150 Raptor at work"
     },
     "match": [
       "Ford F-150 Raptor",

@@ -7,7 +7,7 @@ photo: hub-hero
 ---
 No vehicle did more to put America in SUVs than the Explorer. It arrived in 1990, sold 282,837 copies its first calendar year, peaked at an all-time SUV record of 445,157 in 2000, nearly died in 2009 at 52,190, and reinvented itself twice to sell 222,706 in 2025. For a used shopper that long arc matters practically: the modern Explorer era starts in 2011, when the truck became a unibody crossover, and the current rear-drive generation starts in 2020.
 
-This guide covers both. The 2020–2026 trucks bring a 400-hp ST, a now-discontinued hybrid, and the 2025 refresh's simplified lineup; the 2011–2019 generation is the used-market volume play. The ST and its Sport ancestor get their own chapter, and the checklist closes with the specific things an Explorer must prove before you pay.
+This guide has 7 chapters — the 2 generations, space and the third row, trims and towing, the ST, the used checklist with the full recall file, and old-against-new. It covers both. The 2020–2026 trucks bring a 400-hp ST, a now-discontinued hybrid, and the 2025 refresh's simplified lineup; the 2011–2019 generation is the used-market volume play. The ST and its Sport ancestor get their own chapter, and the checklist closes with the specific things an Explorer must prove before you pay.
 
 ## Quick picks
 
@@ -26,6 +26,10 @@ This guide covers both. The 2020–2026 trucks bring a 400-hp ST, a now-disconti
 | 0–60 | low 7s | 5.7 sec, as tested | mid 6s | low 7s | 5.5 sec, Ford's figure |
 | Drive | FWD or AWD | AWD | RWD or AWD | RWD or AWD | AWD |
 | Tows up to | 2,268 kg (5,000 lb) | 2,268 kg (5,000 lb) | 2,404 kg (5,300 lb) | 2,268 kg (5,000 lb) | 2,404 kg (5,300 lb) |
+| Cargo behind 3rd row | 21.0 cu ft | 21.0 cu ft | 18.2 cu ft | 18.2 cu ft | 18.2 cu ft |
+| Standard driver aids | Optional packages | Optional packages | Co-Pilot 360 standard | Co-Pilot 360 standard | Co-Pilot 360 standard |
+
+To see the generations head to head on one screen, [compare them side by side](/cars/compare/?ids=ford-explorer-5th-gen,ford-explorer-6th-gen).
 
 ## Sources
 
@@ -33,3 +37,8 @@ This guide covers both. The 2020–2026 trucks bring a 400-hp ST, a now-disconti
 - [Cars.com: 2026 Explorer pricing by trim](https://www.cars.com/research/ford-explorer-2026)
 - [US EPA: Explorer fuel economy by year and engine](https://www.fueleconomy.gov/)
 - [Autoblog: 2020 Explorer ST specifications](https://www.autoblog.com/2020/02/12/2020-ford-explorer-st-drivers-notes/)
+- [TrueDelta: 2019 vs 2024 Explorer cargo and seat dimensions](https://www.truedelta.com/Ford-Explorer-vs-Ford-Explorer-specs-comparison,85-85,2019-2024)
+- [Autoblog: the Explorer luggage test against the class](https://www.autoblog.com/buy/2024-Ford-Explorer/review/)
+- [NPR: the 1.9-million-truck A-pillar trim recall](https://www.npr.org/2024/01/24/1226603923/ford-explorer-recall)
+- [Ford: the rear-axle-bolt recalls and re-recall (22S27/23S16)](https://www.ford.com/support/recalls-details/explorer/2020/)
+- [Ford Explorer recall campaigns — NHTSA data via Cars.com](https://www.cars.com/research/ford-explorer/recalls/)

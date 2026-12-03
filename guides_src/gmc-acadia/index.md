@@ -42,4 +42,4 @@ Which one is better depends on what your third row does for a living. This guide
 - [Motor1: the 2017 downsize's cargo figures against 2016](https://www.motor1.com/reviews/62713/first-drive-2017-gmc-acadia/)
 - [Cars.com: the 2017 Acadia's third row and Smart Slide](https://www.cars.com/articles/2017-gmc-acadia-first-drive-1420684603800)
 - [GM Authority: the shift-to-park complaints and class action](https://gmauthority.com/blog/2019/12/multiple-gmc-acadia-owners-report-shift-to-park-issue/)
-- [NHTSA: GMC Acadia recall campaigns](https://www.cars.com/research/gmc-acadia/recalls)
+- [GMC Acadia recall campaigns — NHTSA data via Cars.com](https://www.cars.com/research/gmc-acadia/recalls)

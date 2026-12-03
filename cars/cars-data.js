@@ -37663,7 +37663,11 @@ const CARS_INDEX = [
    "id": "gmc-canyon-3rd-gen",
    "name": "GMC Canyon (third generation)"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/gmc-canyon-2nd-gen.jpg?v=86573f60",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "gmc-canyon-3rd-gen",
@@ -37729,7 +37733,11 @@ const CARS_INDEX = [
    "name": "GMC Canyon (second generation)"
   },
   "next": null,
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/gmc-canyon-3rd-gen.jpg?v=b4bfe6a0",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "gmc-savana-gmt600",
@@ -37858,6 +37866,10 @@ const CARS_INDEX = [
    "name": "GMC Savana (GMT600)"
   },
   "next": null,
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/gmc-savana-facelift.jpg?v=71142937",
+   "pos": "",
+   "fit": ""
+  }
  }
 ];

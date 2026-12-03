@@ -205,26 +205,32 @@
  },
  "photos": {
   "hub-hero": {
-   "want": "A 2023–2026 Canyon AT4 or Denali, front three-quarter, outdoors"
+   "credit": "GMC",
+   "alt": "The 2023 GMC Canyon AT4, AT4X AEV and Denali parked on a desert overlook"
   },
   "ch1-hero": {
    "credit": "Carveyance",
    "alt": "A red 2026 GMC Canyon AT4 with its hood raised on the GMC stand at the 2026 LA Auto Show"
   },
   "ch2-hero": {
-   "want": "A 2015–2022 Canyon, ideally a Denali or Duramax crew cab"
+   "credit": "GMC",
+   "alt": "A red second-generation GMC Canyon crew cab driving through standing water"
   },
   "ch5-hero": {
-   "want": "A Canyon engine bay or interior detail"
+   "credit": "GMC",
+   "alt": "The GMC Canyon's 3.6-liter V6 engine"
   },
   "ch3-hero": {
-   "want": "A Canyon bed, tailgate down or loaded — either generation"
+   "credit": "GMC",
+   "alt": "A GMC Canyon with its tailgate open, showing the spray-in bedliner"
   },
   "ch4-hero": {
-   "want": "A 2023-2026 Canyon Denali or AT4, parked, three-quarter view"
+   "credit": "GMC",
+   "alt": "A GMC Canyon SLT crew cab with kayaks on a bed rack at a boat ramp"
   },
   "ch6-hero": {
-   "want": "A second-generation and third-generation Canyon together, or a clean profile of either"
+   "credit": "GMC",
+   "alt": "A 2022 GMC Canyon AT4 at sunset, the last year of the second generation"
   }
  },
  "find": {

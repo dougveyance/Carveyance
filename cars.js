@@ -59089,7 +59089,10 @@ const CARS = [
       "Today the first Canyon is honest used-truck currency. The 4s and 5s run forever on basic care, though the inline engines' valve-seat wear on early 3.5s is the known flag, and Shreveport-built interiors wear their miles openly. The V8 trucks are the ones to hunt — rare when new, rarer now, and still cheap for what they do. Rust is the real sorter: these trucks worked for a living, so the frame and rockers decide the price before the odometer does."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {
+      "credit": "GMC",
+      "caption": "A 2015 Canyon SLT crew cab"
+    },
     "match": [
       "GMC Canyon 2004",
       "Canyon inline-5",
@@ -59260,7 +59263,10 @@ const CARS = [
       "Used, the sorting is by engine and paperwork. The V6 is the default and durable, with the 8-speed (2017-on) wanting the same fluid-service bulletin as its full-size GM siblings. The Duramax is the long-haul favorite — owners report heroic economy — with the usual modern-diesel homework: DEF system health, emissions-service history, and a seller who understood both. The 2.5 is honest and slow. Rustproofing was better than the first generation's, interiors age well, and a Denali diesel crew cab remains the segment's unicorn spec."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {
+      "credit": "GMC",
+      "caption": "The 2023 Canyon AT4, AT4X and Denali"
+    },
     "match": [
       "GMC Canyon 2016",
       "Canyon Duramax",
@@ -59557,7 +59563,10 @@ const CARS = [
       "Nobody saved these vans, which is why clean ones are now hard to find: they were bought to work and worked until they stopped. The 5.7 Vortec shares parts with a decade of GMT400 pickups, so keeping one alive is cheap and easy, and the big-block 7.4s and period conversion vans have a following that surprises people. Rust and sheer use decide everything on the used market — the odometer is almost beside the point on a van that may have idled through 10,000 job sites."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {
+      "credit": "GMC",
+      "caption": "A Savana 2500 cargo van"
+    },
     "match": [
       "GMC Savana 1996",
       "Savana GMT600",

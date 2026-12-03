@@ -29014,7 +29014,7 @@ const CARS_INDEX = [
    "name": "Ford F-150 (fourteenth generation)"
   },
   "photo": {
-   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f0/2018_Ford_F-150_XLT_Crew_Cab,_front_11.10.19.jpg/960px-2018_Ford_F-150_XLT_Crew_Cab,_front_11.10.19.jpg",
+   "card": "/assets/images/cars/ford-f-series-13th-gen.jpg?v=1b925a1d",
    "pos": "",
    "fit": ""
   }
@@ -29104,7 +29104,7 @@ const CARS_INDEX = [
   },
   "next": null,
   "photo": {
-   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/48/2024_Ford_F-150_Lariat_front_view.jpg/960px-2024_Ford_F-150_Lariat_front_view.jpg",
+   "card": "/assets/images/cars/ford-f-series-14th-gen.jpg?v=40221cd9",
    "pos": "",
    "fit": ""
   }
@@ -29183,7 +29183,7 @@ const CARS_INDEX = [
   "prev": null,
   "next": null,
   "photo": {
-   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/e/ee/2021_Ford_F-150_Raptor,_front.jpg/960px-2021_Ford_F-150_Raptor,_front.jpg",
+   "card": "/assets/images/cars/ford-f-150-raptor.jpg?v=c13131a6",
    "pos": "",
    "fit": ""
   }

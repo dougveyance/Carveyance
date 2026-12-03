@@ -22,6 +22,12 @@ Here the new car runs away. Behind the third row it holds 23.0 cubic feet agains
 
 The used math favors the old car by a wide margin. A clean 2018–2021 V6 SLT or Denali runs in the low-to-mid $20,000s, while early 2024s off lease are only now dipping below $40,000 — a gap that buys a lot of gasoline, and fuel economy is nearly a wash anyway (about 19–21 mpg combined for the V6 against 21 for the turbo with AWD). The new car answers with its screen and its party trick: the 15-inch Google-built-in display on every trim, and available Super Cruise hands-free highway driving that no second-generation Acadia can have at any price. For a family that road-trips, that one feature is a legitimate tiebreaker.
 
+## Safety, old against new
+
+This is the widest gap on the page, and it is year-dependent on the old car. Through 2020, GMC sold advanced driver aids as options — Consumer Reports called the omission out at the 2020 refresh, and enhanced automatic emergency braking was exclusive to the Denali. Pro Safety Plus (automatic emergency braking, lane-keep assist, blind-spot monitoring, rear cross-traffic alert) went standard on SLT, AT4 and Denali for 2021 and on every trim for 2022 — so a 2022–2023 car is the second generation's safety sweet spot, and on anything earlier the window sticker decides what the car actually has. The 2024-on car standardizes the whole modern list — enhanced and intersection automatic emergency braking, rear pedestrian detection, blind-zone steering assist, adaptive cruise control — with Super Cruise the available step beyond. For a car that carries children by definition, that is a real argument for the new one, not a brochure point.
+
+To put any 2 head to head on one screen, use the side-by-side view: [compare the Acadia generations](/cars/compare/?ids=gmc-acadia-2nd-gen,gmc-acadia-3rd-gen).
+
 ## The verdict pattern
 
 Buy the 2017–2023 car if the third row is occasional, the budget is firm, and you'd quietly enjoy the quickest family crossover GMC ever built — with the oil records and the shift-to-park paperwork checked per [the checklist](../used-checklist/). Buy the 2024-on car if the third row and cargo hold work daily, if you tow near the old car's ceiling, or if Super Cruise would see weekly highway miles. And if the answer keeps coming up "both — more space *and* more pull," the honest next read is the [Yukon guide](/fitdrive/guides/gmc-yukon/), because that is the itch being described.

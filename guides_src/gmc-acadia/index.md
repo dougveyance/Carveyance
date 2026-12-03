@@ -29,8 +29,11 @@ Which one is better depends on what your third row does for a living. This guide
 | Cargo, behind 3rd / 2nd / 1st row | 12.8 / 41.7 / 79 cu ft | 23.0 / 57.3 / 97.5 cu ft |
 | Tows up to | 1,814 kg (4,000 lb) | 2,268 kg (5,000 lb) |
 | EPA combined | 18–23 mpg | 21–23 mpg |
+| Standard driver aids | Optional until 2021; full suite standard 2022 | Full suite standard; Super Cruise available |
 
 [[chart:weight]]
+
+To see the generations head to head on one screen, [compare them side by side](/cars/compare/?ids=gmc-acadia-1st-gen,gmc-acadia-2nd-gen,gmc-acadia-3rd-gen).
 
 ## Sources
 

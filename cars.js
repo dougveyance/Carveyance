@@ -59270,7 +59270,7 @@ const CARS = [
     "guide": {
       "url": "/fitdrive/guides/gmc-canyon/",
       "title": "The GMC Canyon Buyer's Guide",
-      "blurb": "The 2023-on and 2015-2022 trucks and the used-truck checklist with the recalls to check, in 3 chapters."
+      "blurb": "Both generations, the bed and payload math, trims and towing, old against new, and the used checklist with the full recall file, in 6 chapters."
     }
   },
   {
@@ -59428,7 +59428,7 @@ const CARS = [
     "guide": {
       "url": "/fitdrive/guides/gmc-canyon/",
       "title": "The GMC Canyon Buyer's Guide",
-      "blurb": "The 2023-on and 2015-2022 trucks and the used-truck checklist with the recalls to check, in 3 chapters."
+      "blurb": "Both generations, the bed and payload math, trims and towing, old against new, and the used checklist with the full recall file, in 6 chapters."
     }
   },
   {

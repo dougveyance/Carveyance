@@ -16,7 +16,10 @@
  "chapters": [
   "2023-2026",
   "2015-2022",
-  "used-checklist"
+  "bed-and-payload",
+  "trims-and-towing",
+  "used-checklist",
+  "one-engine-or-three"
  ],
  "series": {
   "p35": {
@@ -57,6 +60,14 @@
   },
   "m27": {
    "name": "2.7 TurboMax, AT4X",
+   "color": "#e05c2a"
+  },
+  "g2": {
+   "name": "Second gen (2015-22)",
+   "color": "#2E6E96"
+  },
+  "g3": {
+   "name": "Third gen (2023-)",
    "color": "#e05c2a"
   }
  },
@@ -134,6 +145,62 @@
      "23 mpg"
     ]
    ]
+  },
+  "beds": {
+   "n": 4,
+   "title": "The bed menu, then the bed",
+   "sub": "Bed lengths offered, inches — the redesign kept only the short box.",
+   "source": "GM specifications; Edmunds",
+   "bars": [
+    [
+     "g2",
+     74.0,
+     "74.0 in (long box)"
+    ],
+    [
+     "g2",
+     61.7,
+     "61.7 in (short box)"
+    ],
+    [
+     "g3",
+     61.7,
+     "61.7 in (only box)"
+    ]
+   ]
+  },
+  "payload": {
+   "n": 5,
+   "title": "Payload, trim by trim",
+   "sub": "Maximum payload, pounds — the off-road hardware eats into it.",
+   "source": "Edmunds; Kelley Blue Book, 2024 model year",
+   "bars": [
+    [
+     "g3",
+     1640,
+     "Elevation 2WD - 1,640 lb"
+    ],
+    [
+     "g3",
+     1550,
+     "AT4 - 1,550 lb"
+    ],
+    [
+     "g3",
+     1360,
+     "Denali - 1,360 lb"
+    ],
+    [
+     "g3",
+     1250,
+     "AT4X - 1,250 lb"
+    ],
+    [
+     "g2",
+     1450,
+     "2016 ext cab - 1,450 lb"
+    ]
+   ]
   }
  },
  "photos": {
@@ -147,8 +214,17 @@
   "ch2-hero": {
    "want": "A 2015–2022 Canyon, ideally a Denali or Duramax crew cab"
   },
-  "ch3-hero": {
+  "ch5-hero": {
    "want": "A Canyon engine bay or interior detail"
+  },
+  "ch3-hero": {
+   "want": "A Canyon bed, tailgate down or loaded — either generation"
+  },
+  "ch4-hero": {
+   "want": "A 2023-2026 Canyon Denali or AT4, parked, three-quarter view"
+  },
+  "ch6-hero": {
+   "want": "A second-generation and third-generation Canyon together, or a clean profile of either"
   }
  },
  "find": {
@@ -189,6 +265,23 @@
     "8-speed shudder",
     "DEF",
     "Duramax service"
+   ],
+   "bed-and-payload": [
+    "Canyon bed length",
+    "Canyon payload",
+    "5-foot bed",
+    "long box"
+   ],
+   "trims-and-towing": [
+    "Canyon AT4X vs Denali",
+    "Canyon towing",
+    "7,700 lb",
+    "Duramax towing"
+   ],
+   "one-engine-or-three": [
+    "old vs new Canyon",
+    "2022 vs 2023 Canyon",
+    "Canyon diesel vs TurboMax"
    ]
   }
  }

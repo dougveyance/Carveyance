@@ -5,7 +5,7 @@
  "years": "2011–2026",
  "byline": "Celia Marchetti",
  "published": "2026-11-19",
- "updated": "2026-11-19",
+ "updated": "2026-12-03",
  "cars": [
   "ford-explorer-5th-gen",
   "ford-explorer-6th-gen"
@@ -16,8 +16,11 @@
  "chapters": [
   "2020-2026",
   "2011-2019",
+  "space-and-third-row",
+  "trims-and-towing",
   "st",
-  "used-checklist"
+  "used-checklist",
+  "old-or-new"
  ],
  "series": {
   "ast": {
@@ -83,6 +86,14 @@
   "p26s": {
    "name": "2026 ST",
    "color": "#e05c2a"
+  },
+  "g5": {
+   "name": "5th gen (2011-19)",
+   "color": "#9aa5b1"
+  },
+  "g6": {
+   "name": "6th gen (2020-)",
+   "color": "#2E6E96"
   }
  },
  "charts": {
@@ -197,6 +208,52 @@
      "$54,905"
     ]
    ]
+  },
+  "cargo3": {
+   "n": 5,
+   "title": "The cargo flip",
+   "sub": "Cubic feet - the old truck wins behind the third row, the new one everywhere else.",
+   "source": "TrueDelta; Autoblog luggage test",
+   "bars": [
+    [
+     "g5",
+     21.0,
+     "2019, behind 3rd row - 21.0"
+    ],
+    [
+     "g6",
+     18.2,
+     "2024, behind 3rd row - 18.2"
+    ],
+    [
+     "g5",
+     43.9,
+     "2019, behind 2nd row - 43.9"
+    ],
+    [
+     "g6",
+     47.9,
+     "2024, behind 2nd row - 47.9"
+    ]
+   ]
+  },
+  "cargomax": {
+   "n": 6,
+   "title": "Everything folded",
+   "sub": "Maximum cargo, cubic feet.",
+   "source": "TrueDelta",
+   "bars": [
+    [
+     "g5",
+     81.7,
+     "2011-2019 - 81.7"
+    ],
+    [
+     "g6",
+     87.8,
+     "2020-2026 - 87.8"
+    ]
+   ]
   }
  },
  "photos": {
@@ -221,19 +278,40 @@
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "alt": "A silver 2016 Ford Explorer XLT, front three-quarter view"
   },
-  "ch3-hero": {
+  "ch5-hero": {
    "credit": "IFCAR",
    "page": "https://commons.wikimedia.org/wiki/File:2013_Ford_Explorer_Sport_--_2012_NYIAS.JPG",
    "license": "Public domain",
    "licenseUrl": "https://commons.wikimedia.org/wiki/File:2013_Ford_Explorer_Sport_--_2012_NYIAS.JPG",
    "alt": "A white 2013 Ford Explorer Sport at the New York auto show"
   },
-  "ch4-hero": {
+  "ch6-hero": {
    "credit": "IFCAR",
    "page": "https://commons.wikimedia.org/wiki/File:2008_Ford_Explorer_Ironman.jpg",
    "license": "Public domain",
    "licenseUrl": "https://commons.wikimedia.org/wiki/File:2008_Ford_Explorer_Ironman.jpg",
    "alt": "A black 2008 Ford Explorer"
+  },
+  "ch3-hero": {
+   "credit": "OWS Photography",
+   "page": "https://commons.wikimedia.org/wiki/File:Ford_Explorer_ST_(U625)_Washington_DC_Metro_Area,_USA.jpg",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "alt": "A Ford Explorer ST from above - the footprint the space rides in"
+  },
+  "ch4-hero": {
+   "credit": "CapCase",
+   "page": "https://commons.wikimedia.org/wiki/File:1998_Ford_Explorer_Eddie_Bauer_Edition_-_16310509024.jpg",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "alt": "A 1998 Ford Explorer Eddie Bauer - where the Explorer trim ladder began"
+  },
+  "ch7-hero": {
+   "credit": "MercurySable99",
+   "page": "https://commons.wikimedia.org/wiki/File:2016_Ford_Explorer_XLT_4WD.jpg",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "alt": "A 2016 Ford Explorer XLT, the fifth generation's refreshed face"
   }
  },
  "find": {
@@ -252,6 +330,11 @@
     "model": "Explorer ST / Sport",
     "years": "2013–2026",
     "ch": "st"
+   },
+   {
+    "model": "Explorer",
+    "years": "old or new?",
+    "ch": "old-or-new"
    }
   ],
   "terms": {
@@ -302,6 +385,24 @@
     "transmission",
     "rear main seal",
     "carbon monoxide"
+   ],
+   "space-and-third-row": [
+    "Explorer cargo space",
+    "Explorer third row",
+    "18.2 cubic feet",
+    "Explorer vs Telluride space"
+   ],
+   "trims-and-towing": [
+    "XLT vs Limited Explorer",
+    "Explorer towing",
+    "5,300 lb",
+    "Timberline",
+    "Active ST-Line"
+   ],
+   "old-or-new": [
+    "2019 vs 2020 Explorer",
+    "5th vs 6th gen Explorer",
+    "old vs new Explorer"
    ]
   }
  }

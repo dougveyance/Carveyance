@@ -45283,7 +45283,7 @@ const CARS = [
     "guide": {
       "url": "/fitdrive/guides/ford-explorer/",
       "title": "The Ford Explorer Buyer's Guide",
-      "blurb": "The 2020-on and 2011-2019 Explorers, the ST, and the used checklist with the recalls to check, in 4 chapters."
+      "blurb": "Both generations, space and the third row, trims and towing, the ST, old against new, and the used checklist with the full recall file, in 7 chapters."
     }
   },
   {
@@ -45507,7 +45507,7 @@ const CARS = [
     "guide": {
       "url": "/fitdrive/guides/ford-explorer/",
       "title": "The Ford Explorer Buyer's Guide",
-      "blurb": "The 2020-on and 2011-2019 Explorers, the ST, and the used checklist with the recalls to check, in 4 chapters."
+      "blurb": "Both generations, space and the third row, trims and towing, the ST, old against new, and the used checklist with the full recall file, in 7 chapters."
     }
   },
   {

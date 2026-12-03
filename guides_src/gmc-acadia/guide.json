@@ -16,7 +16,10 @@
  "chapters": [
   "2024-2026",
   "2017-2023",
-  "used-checklist"
+  "space",
+  "trims-and-towing",
+  "used-checklist",
+  "big-or-quick"
  ],
  "series": {
   "w1": {
@@ -152,6 +155,52 @@
      "49,177"
     ]
    ]
+  },
+  "cargo3": {
+   "n": 4,
+   "title": "Behind the third row",
+   "sub": "Cubic feet with every seat up — the 2017 cut and the 2024 recovery.",
+   "source": "GM specifications; Motor1; Cars.com",
+   "bars": [
+    [
+     "w1",
+     24.1,
+     "24.1 cu ft"
+    ],
+    [
+     "w2",
+     12.8,
+     "12.8 cu ft"
+    ],
+    [
+     "w3",
+     23.0,
+     "23.0 cu ft"
+    ]
+   ]
+  },
+  "cargomax": {
+   "n": 5,
+   "title": "Seats folded",
+   "sub": "Maximum cargo in cubic feet — the 2007 original is still the champion.",
+   "source": "GM specifications; Motor1",
+   "bars": [
+    [
+     "w1",
+     116.1,
+     "116.1 cu ft"
+    ],
+    [
+     "w2",
+     79,
+     "79 cu ft"
+    ],
+    [
+     "w3",
+     97.5,
+     "97.5 cu ft"
+    ]
+   ]
   }
  },
  "photos": {
@@ -170,9 +219,21 @@
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "alt": "A silver 2017 GMC Acadia SLT parked on a street in Queens, New York"
   },
-  "ch3-hero": {
+  "ch4-hero": {
    "credit": "GMC",
    "alt": "A driver using Super Cruise hands-free in a 2026 GMC Acadia Denali Ultimate"
+  },
+  "ch3-hero": {
+   "credit": "GMC",
+   "alt": "All 3 rows of the 2026 GMC Acadia Denali Ultimate under the panoramic roof, seen from the front seats"
+  },
+  "ch5-hero": {
+   "credit": "GMC",
+   "alt": "The front wheel and Denali fender badge of a 2026 GMC Acadia Denali Ultimate on gravel"
+  },
+  "ch6-hero": {
+   "credit": "GMC",
+   "alt": "A white 2026 GMC Acadia Denali Ultimate from behind on a gravel road in the hills"
   }
  },
  "find": {
@@ -214,6 +275,24 @@
     "timing chain",
     "9-speed update",
     "shift to park"
+   ],
+   "space": [
+    "Acadia cargo space",
+    "Acadia third row",
+    "97.5 cubic feet",
+    "8 seats"
+   ],
+   "trims-and-towing": [
+    "Acadia AT4 vs Denali",
+    "Acadia towing",
+    "5,000 lb",
+    "Trailering Package",
+    "Denali Ultimate"
+   ],
+   "big-or-quick": [
+    "old vs new Acadia",
+    "2023 vs 2024 Acadia",
+    "Acadia V6 vs turbo"
    ]
   }
  }

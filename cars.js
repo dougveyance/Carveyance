@@ -58781,7 +58781,7 @@ const CARS = [
     "guide": {
       "url": "/fitdrive/guides/gmc-acadia/",
       "title": "The GMC Acadia Buyer's Guide",
-      "blurb": "The big 2024-on Acadia, the 2017-2023 value play, and the used-crossover checklist with the recalls to check, in 3 chapters."
+      "blurb": "Both generations, space and the third row, trims and towing, old against new, and the used checklist with the recalls to check, in 6 chapters."
     }
   },
   {
@@ -58951,7 +58951,7 @@ const CARS = [
     "guide": {
       "url": "/fitdrive/guides/gmc-acadia/",
       "title": "The GMC Acadia Buyer's Guide",
-      "blurb": "The big 2024-on Acadia, the 2017-2023 value play, and the used-crossover checklist with the recalls to check, in 3 chapters."
+      "blurb": "Both generations, space and the third row, trims and towing, old against new, and the used checklist with the recalls to check, in 6 chapters."
     }
   },
   {

@@ -46629,7 +46629,7 @@ const CARS = [
     "guide": {
       "url": "/fitdrive/guides/ford-escape/",
       "title": "The Ford Escape Buyer's Guide",
-      "blurb": "The 2020-on and 2013-2019 Escapes, the hybrid question, and the used checklist with the recalls to check, in 4 chapters."
+      "blurb": "Every era from first to last, the hybrid story, space and the sliding seat, trims and towing, old against new, and the checklist with the full recall file, in 7 chapters."
     }
   },
   {
@@ -46793,7 +46793,7 @@ const CARS = [
     "guide": {
       "url": "/fitdrive/guides/ford-escape/",
       "title": "The Ford Escape Buyer's Guide",
-      "blurb": "The 2020-on and 2013-2019 Escapes, the hybrid question, and the used checklist with the recalls to check, in 4 chapters."
+      "blurb": "Every era from first to last, the hybrid story, space and the sliding seat, trims and towing, old against new, and the checklist with the full recall file, in 7 chapters."
     }
   },
   {
@@ -46988,7 +46988,7 @@ const CARS = [
     "guide": {
       "url": "/fitdrive/guides/ford-escape/",
       "title": "The Ford Escape Buyer's Guide",
-      "blurb": "The 2020-on and 2013-2019 Escapes, the hybrid question, and the used checklist with the recalls to check, in 4 chapters."
+      "blurb": "Every era from first to last, the hybrid story, space and the sliding seat, trims and towing, old against new, and the checklist with the full recall file, in 7 chapters."
     }
   },
   {
@@ -47179,11 +47179,8 @@ const CARS = [
     ],
     "articles": [],
     "photo": {
-      "file": "2023 Ford Escape front view.jpg",
-      "credit": "deathpallie325",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "pos": ""
+      "credit": "Ford",
+      "caption": "A 2026 Escape Platinum towing on an autumn road, in Ford's press photography"
     },
     "match": [
       "Ford Escape"
@@ -47191,7 +47188,7 @@ const CARS = [
     "guide": {
       "url": "/fitdrive/guides/ford-escape/",
       "title": "The Ford Escape Buyer's Guide",
-      "blurb": "The 2020-on and 2013-2019 Escapes, the hybrid question, and the used checklist with the recalls to check, in 4 chapters."
+      "blurb": "Every era from first to last, the hybrid story, space and the sliding seat, trims and towing, old against new, and the checklist with the full recall file, in 7 chapters."
     }
   },
   {

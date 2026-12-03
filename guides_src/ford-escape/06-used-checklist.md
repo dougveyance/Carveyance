@@ -5,7 +5,7 @@ title: Before You Pay
 seo: Used Ford Escape Inspection Checklist: 1.6 EcoBoost Recalls, Fuel Injectors, CD4E, Rust, Hybrid Battery
 kicker: Every generation · The inspection list
 dek: The 5 checks that sort a good Escape from a headache — recalls by VIN, the old V6's gearbox, rust, turbo oil history and hybrid pack health — plus the 25-year sales arc behind the used market.
-photo: ch4-hero
+photo: ch6-hero
 stats: 2013–16 = the 1.6 EcoBoost recall years | 2022 = 1.5 fuel-injector recall campaign | 4-speed CD4E = the first generation's weak point | 139,387 = US sales in 2025, the last full year
 ---
 5 million Escapes mean the used market has every condition and price imaginable. The checks below sort them fast, and most take a VIN report and a cold start rather than a lift.
@@ -23,6 +23,20 @@ stats: 2013–16 = the 1.6 EcoBoost recall years | 2022 = 1.5 fuel-injector reca
 **5. Hybrid pack health.** On 2005–2012 hybrids, watch the battery gauge behave through a full warm-up drive and confirm the cooling fan area behind the rear seat is clean and unblocked. The packs are taxi-proven, but age is age. 2020-onward hybrids: just confirm recalls and drive it — they have been the most trouble-free Escapes of all.
 
 [[chart:sales]]
+
+## The recall file, year by year
+
+Run every VIN at NHTSA.gov/recalls before money moves. Here is what the search will likely surface, era by era.
+
+**2013–2014 — the worst years.** More than a dozen campaigns each, led by repeated fire-risk recalls on the 1.6 EcoBoost (coolant could reach hot engine parts), plus fuel-line, shift-cable and side-curtain-airbag campaigns. A 2013–14 car with every campaign stamped done is buyable; one with open recalls is a pass at any price.
+
+**2015–2019.** A calmer stretch — wiring-harness and door-latch campaigns, mostly — which is part of why the 2017–19 cars are this guide's used pick.
+
+**2020–2023, the 1.5 injector saga.** Fuel injectors on the 3-cylinder can crack and leak onto hot surfaces. Ford has now run 4 campaigns for the same defect since November 2022 — the remedy is a drain tube plus warning software, not new injectors, and some early repairs had to be redone. Any 1.5 car needs the latest campaign number showing as completed, not just the first.
+
+**2020–2023 hybrids.** A separate 3-wave recall covers engine failures that can vent oil and fuel vapor toward hot parts and cause fires; the remedy includes inspection and, where a rod-bearing failure is found, a new engine long-block. A hybrid with this file stamped — or better, a replaced engine — is documented, not damaged goods.
+
+**Across 2020–2024.** A rear-view camera campaign swept up the Escape along with much of Ford's lineup; 30 seconds on the same VIN report clears it.
 
 ## Reading the market
 

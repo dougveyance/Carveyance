@@ -59717,7 +59717,10 @@ const CARS = [
       "Used, the sorting is by engine and paperwork. The V6 is the default and durable, with the 8-speed (2017-on) wanting the same fluid-service bulletin as its full-size GM siblings. The Duramax is the long-haul favorite — owners report heroic economy — with the usual modern-diesel homework: DEF system health, emissions-service history, and a seller who understood both. The 2.5 is honest and slow. Rustproofing was better than the first generation's, interiors age well, and a Denali diesel crew cab remains the segment's unicorn spec."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {
+      "credit": "GMC",
+      "caption": "A 2015 Canyon SLT crew cab"
+    },
     "match": [
       "GMC Canyon 2016",
       "Canyon Duramax",
@@ -59727,7 +59730,7 @@ const CARS = [
     "guide": {
       "url": "/fitdrive/guides/gmc-canyon/",
       "title": "The GMC Canyon Buyer's Guide",
-      "blurb": "The 2023-on and 2015-2022 trucks and the used-truck checklist with the recalls to check, in 3 chapters."
+      "blurb": "Both generations, the bed and payload math, trims and towing, old against new, and the used checklist with the full recall file, in 6 chapters."
     }
   },
   {
@@ -59876,7 +59879,10 @@ const CARS = [
       "What vanished was the entry point: no V6 option, no diesel, no extended cab, and a base price $11,000 up on the old truck's. GMC's bet is that mid-size buyers now shop like full-size ones — on trim, tech and capability theater — and the segment's direction suggests the house wins. Early used examples are now surfacing off lease; the TurboMax has been solid in the Sierra since 2019, the 8-speed behind it unremarkable in the good sense, and the AT4X's dampers are the one line item worth a specialist's inspection before money changes hands."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {
+      "credit": "GMC",
+      "caption": "The 2023 Canyon AT4, AT4X and Denali"
+    },
     "match": [
       "GMC Canyon 2023",
       "Canyon AT4X",
@@ -59885,7 +59891,7 @@ const CARS = [
     "guide": {
       "url": "/fitdrive/guides/gmc-canyon/",
       "title": "The GMC Canyon Buyer's Guide",
-      "blurb": "The 2023-on and 2015-2022 trucks and the used-truck checklist with the recalls to check, in 3 chapters."
+      "blurb": "Both generations, the bed and payload math, trims and towing, old against new, and the used checklist with the full recall file, in 6 chapters."
     }
   },
   {
@@ -60149,7 +60155,10 @@ const CARS = [
       "The remarkable part is that the obituary was already written. In 2022 the industry reported the Savana would die after 2025, replaced by GM's BrightDrop electric van — and instead BrightDrop's production was suspended in May 2025 and then ended for good, while the Savana rolled into a 32nd model year for 2027. It persists because it is paid-for engineering that fleets understand: body-on-frame, pushrod engines, parts everywhere, nothing to relearn. The Ford Transit outsells it many times over, and the Savana itself is outsold 3 to 1 by its Chevrolet Express twin, yet GMC still moved 21,788 of them in the US in 2023 — buyers who want exactly this and nothing newer."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {
+      "credit": "GMC",
+      "caption": "A Savana 2500 cargo van"
+    },
     "match": [
       "GMC Savana 2026",
       "Savana 2500",

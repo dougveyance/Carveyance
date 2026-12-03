@@ -42346,7 +42346,7 @@ const CARS = [
     "guide": {
       "url": "/fitdrive/guides/ford-f-150/",
       "title": "The Ford F-150 Buyer's Guide",
-      "blurb": "The 2021-on and 2015-2020 trucks, the Raptor, and the used-truck checklist with the recalls to check, in 4 chapters."
+      "blurb": "Both generations, beds and payload, trims and towing, the Raptor, old against new, and the used checklist with the full recall file, in 7 chapters."
     }
   },
   {
@@ -42597,7 +42597,7 @@ const CARS = [
     "guide": {
       "url": "/fitdrive/guides/ford-f-150/",
       "title": "The Ford F-150 Buyer's Guide",
-      "blurb": "The 2021-on and 2015-2020 trucks, the Raptor, and the used-truck checklist with the recalls to check, in 4 chapters."
+      "blurb": "Both generations, beds and payload, trims and towing, the Raptor, old against new, and the used checklist with the full recall file, in 7 chapters."
     }
   },
   {
@@ -42821,7 +42821,7 @@ const CARS = [
     "guide": {
       "url": "/fitdrive/guides/ford-f-150/",
       "title": "The Ford F-150 Buyer's Guide",
-      "blurb": "The 2021-on and 2015-2020 trucks, the Raptor, and the used-truck checklist with the recalls to check, in 4 chapters."
+      "blurb": "Both generations, beds and payload, trims and towing, the Raptor, old against new, and the used checklist with the full recall file, in 7 chapters."
     }
   },
   {

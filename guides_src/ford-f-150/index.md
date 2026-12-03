@@ -7,7 +7,7 @@ photo: hub-hero
 ---
 Nothing else in the American market carries the weight of the F-150. It has been the best-selling truck in the country since 1977 and the best-selling vehicle of any kind since 1981, and in 2025 Ford moved 828,832 F-Series trucks. For a shopper, that dominance is good news twice over: the used market is an ocean, and Ford spreads the lineup so wide, a $40,085 steel-wheeled XL to a $113,725 supercharged Raptor R, that there is an F-150 shaped like almost any job or budget.
 
-This guide covers the 2 generations you'll actually cross-shop: the aluminum-bodied 2015–2020 trucks, which made the used half-ton genuinely light and efficient, and the 2021–2026 trucks, which added the PowerBoost hybrid and its onboard generator. The Raptor gets its own chapter. Start with the generation you're shopping, or go straight to the checklist if you're about to look at one.
+This guide has 7 chapters: the 2 generations, beds and payload, the trim ladder and towing, the Raptor, the used checklist with the full recall file, and old-against-new. It covers the 2 generations you'll actually cross-shop: the aluminum-bodied 2015–2020 trucks, which made the used half-ton genuinely light and efficient, and the 2021–2026 trucks, which added the PowerBoost hybrid and its onboard generator. The Raptor gets its own chapter. Start with the generation you're shopping, or go straight to the checklist if you're about to look at one.
 
 ## Quick picks
 
@@ -28,6 +28,9 @@ This guide covers the 2 generations you'll actually cross-shop: the aluminum-bod
 | 0–60, as tested | 5.7 sec (3.5 EcoBoost) | mid-6s | 5.3 sec | 6.2 sec | 5.6 / 3.6 sec |
 | Tows up to | 5,897 kg (13,000 lb) | 4,536 kg (10,000 lb) | 5,126 kg (11,300 lb) | 5,897 kg (13,000 lb) | 3,946 kg (8,700 lb) |
 | Starting price, 2026 | used market | $40,085 | mid-trim option | XL option | $81,800 / $113,725 |
+| Standard driver aids | Optional until 2018; spreading 2018–20 | Standard | Standard | Standard | Standard |
+
+To see the generations head to head on one screen, [compare them side by side](/cars/compare/?ids=ford-f-series-13th-gen,ford-f-series-14th-gen).
 
 ## Sources
 
@@ -37,3 +40,6 @@ This guide covers the 2 generations you'll actually cross-shop: the aluminum-bod
 - [MotorTrend: 2021 F-150 PowerBoost instrumented test](https://www.motortrend.com/cars/ford/f-150/2021/2021-ford-f-150-hybrid-first-test-review/)
 - [Car and Driver: 2023 Raptor R test](https://www.caranddriver.com/reviews/a42512328/2023-ford-f-150-raptor-r-by-the-numbers/)
 - [MotorWeek: 2022 Raptor road test](https://motorweek.org/reviews/road_tests/2022-ford-f-150-raptor)
+- [Edmunds: 2024 F-150 beds and payload by configuration](https://www.edmunds.com/ford/f-150/2024/regular-cab/features-specs/)
+- [Road & Track: why the 2024 max payload fell to 2,455 lb](https://autos.yahoo.com/why-ford-f-150-lower-001500144.html)
+- [Ford F-150 recall campaigns — NHTSA data via Cars.com](https://www.cars.com/research/ford-f_150/recalls/)

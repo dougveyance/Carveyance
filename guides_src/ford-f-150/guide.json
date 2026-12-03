@@ -5,7 +5,7 @@
  "years": "2015–2026",
  "byline": "Rowan Ashby",
  "published": "2026-11-19",
- "updated": "2026-11-19",
+ "updated": "2026-12-03",
  "cars": [
   "ford-f-series-13th-gen",
   "ford-f-series-14th-gen",
@@ -17,8 +17,11 @@
  "chapters": [
   "2021-2026",
   "2015-2020",
+  "beds-and-payload",
+  "trims-and-towing",
   "raptor",
-  "used-checklist"
+  "used-checklist",
+  "old-or-new"
  ],
  "series": {
   "a21h": {
@@ -112,6 +115,14 @@
   "p26rr": {
    "name": "2026 Raptor R",
    "color": "#8a4fbf"
+  },
+  "pl1": {
+   "name": "13th gen (2015-20)",
+   "color": "#9aa5b1"
+  },
+  "pl2": {
+   "name": "14th gen (2021-)",
+   "color": "#2E6E96"
   }
  },
  "charts": {
@@ -269,6 +280,34 @@
      "$113,725"
     ]
    ]
+  },
+  "payload": {
+   "n": 6,
+   "title": "The payload that went down",
+   "sub": "Maximum payload, pounds - Ford retired the Heavy-Duty Payload Package for 2024.",
+   "source": "Ford; Road & Track",
+   "bars": [
+    [
+     "pl2",
+     3315,
+     "2023, HD Payload Pkg - 3,315 lb"
+    ],
+    [
+     "pl2",
+     2455,
+     "2024-on maximum - 2,455 lb"
+    ],
+    [
+     "pl1",
+     2080,
+     "2018 King Ranch crew - 2,080 lb"
+    ],
+    [
+     "pl2",
+     1755,
+     "PowerBoost hybrid best - 1,755 lb"
+    ]
+   ]
   }
  },
  "photos": {
@@ -293,19 +332,38 @@
    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
    "alt": "A 2018 Ford F-150 XLT Crew Cab, front view"
   },
-  "ch3-hero": {
+  "ch5-hero": {
    "credit": "HJUdall",
    "page": "https://commons.wikimedia.org/wiki/File:23_Ford_F-150_Raptor_R.jpg",
    "license": "CC0",
    "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0",
    "alt": "A silver 2023 Ford F-150 Raptor R, front three-quarter view"
   },
-  "ch4-hero": {
+  "ch3-hero": {
    "credit": "Deathpallie325",
    "page": "https://commons.wikimedia.org/wiki/File:2024_Ford_F-150_Lariat_rear_view.jpg",
    "license": "CC BY 4.0",
    "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
-   "alt": "The tailgate and bed of a 2024 Ford F-150 Lariat"
+   "alt": "The bed and tailgate of a 2024 Ford F-150 Lariat"
+  },
+  "ch4-hero": {
+   "credit": "Kevauto",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "alt": "A 2021 Ford F-150 Raptor, the top of the trim ladder"
+  },
+  "ch6-hero": {
+   "credit": "Deathpallie325",
+   "page": "https://commons.wikimedia.org/wiki/File:2024_Ford_F-150_King_Ranch_front_view.jpg",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "alt": "A 2024 Ford F-150 King Ranch on a dealer lot"
+  },
+  "ch7-hero": {
+   "credit": "Kevauto",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "alt": "A 2018 Ford F-150 XLT crew cab, the thirteenth generation"
   }
  },
  "find": {
@@ -324,6 +382,11 @@
     "model": "F-150 Raptor",
     "years": "2017–2026",
     "ch": "raptor"
+   },
+   {
+    "model": "F-150",
+    "years": "old or new?",
+    "ch": "old-or-new"
    }
   ],
   "terms": {
@@ -378,6 +441,23 @@
     "10-speed shudder",
     "aluminum repair",
     "towing"
+   ],
+   "beds-and-payload": [
+    "F-150 bed length",
+    "F-150 payload",
+    "Pro Access tailgate",
+    "5.5 or 6.5 bed"
+   ],
+   "trims-and-towing": [
+    "XLT vs Lariat",
+    "F-150 towing",
+    "Max Trailer Tow",
+    "302A package"
+   ],
+   "old-or-new": [
+    "2020 vs 2021 F-150",
+    "13th vs 14th gen",
+    "old vs new F-150"
    ]
   }
  }

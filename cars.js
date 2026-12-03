@@ -44410,11 +44410,33 @@ const CARS = [
       },
       {
         "name": "4.0 V6, 1993–94",
-        "power": {"hp": 160, "note": "4.0 Cologne V6", "src": "https://en.wikipedia.org/wiki/Ford_Explorer"},
-        "weight": {"kg": 1875, "lb": 4134, "note": "Curb weight, 5-door 4x4, approximate"},
-        "zero60": {"sec": 9.8, "kind": "estimated", "note": "Period tests ran roughly 9.5–10.5 seconds"},
-        "top": {"mph": 99, "kind": "estimated", "note": "Period reports"},
-        "mpg": {"combined": 16, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/", "note": "EPA combined, 1993, automatic, 4x4"},
+        "power": {
+          "hp": 160,
+          "note": "4.0 Cologne V6",
+          "src": "https://en.wikipedia.org/wiki/Ford_Explorer"
+        },
+        "weight": {
+          "kg": 1875,
+          "lb": 4134,
+          "note": "Curb weight, 5-door 4x4, approximate"
+        },
+        "zero60": {
+          "sec": 9.8,
+          "kind": "estimated",
+          "note": "Period tests ran roughly 9.5–10.5 seconds"
+        },
+        "top": {
+          "mph": 99,
+          "kind": "estimated",
+          "note": "Period reports"
+        },
+        "mpg": {
+          "combined": 16,
+          "unit": "mpg",
+          "kind": "epa",
+          "src": "https://www.fueleconomy.gov/",
+          "note": "EPA combined, 1993, automatic, 4x4"
+        },
         "detail": "160 hp after the update"
       },
       {
@@ -44462,11 +44484,8 @@ const CARS = [
     ],
     "articles": [],
     "photo": {
-      "file": "1992 Ford Explorer Eddie Bauer (6005113836).jpg",
-      "credit": "Spanish Coches",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-      "pos": ""
+      "credit": "Ford",
+      "caption": "The first-generation Explorer in Eddie Bauer two-tone, posed for Ford's launch-era cameras"
     },
     "match": [
       "Ford Explorer"
@@ -45495,11 +45514,8 @@ const CARS = [
     ],
     "articles": [],
     "photo": {
-      "file": "2020 Ford Explorer XLT in Oxford White, front left.jpg",
-      "credit": "Mr.choppers",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "pos": ""
+      "credit": "Ford",
+      "caption": "The 2026 Explorer Tremor, towing dirt bikes in Ford's press photography"
     },
     "match": [
       "Ford Explorer"
@@ -61364,5 +61380,207 @@ const CARS = [
       "title": "The GMC Hummer EV Buyer's Guide",
       "blurb": "Pickup and SUV, range and charging, the trim history, and the used checklist with the recalls to check, in 5 chapters."
     }
+  },
+  {
+    "id": "mazda-navajo",
+    "family": {
+      "id": "mazda-navajo",
+      "name": "Mazda Navajo"
+    },
+    "name": "Mazda Navajo",
+    "aka": [
+      "Navajo",
+      "Navajo LX",
+      "Navajo DX"
+    ],
+    "make": "Mazda",
+    "maker": "Ford Motor Company (Louisville Assembly, Kentucky)",
+    "country": "United States",
+    "years": "1991–1994",
+    "start": 1991,
+    "end": 1994,
+    "shop": {
+      "list": "collector"
+    },
+    "body": "3-door midsize SUV; a rebadged 2-door Ford Explorer with its own nose, lights and wheels",
+    "engine": "4.0 Cologne V6",
+    "drive": "Rear-wheel drive or 4-wheel drive",
+    "gearbox": "5-speed manual or 4-speed automatic",
+    "specsFor": "1991 Navajo LX, 4.0 V6, 4WD",
+    "power": {
+      "hp": 155,
+      "note": "4.0 Cologne V6; 160 hp from 1993",
+      "src": "https://en.wikipedia.org/wiki/Mazda_Navajo"
+    },
+    "weight": {
+      "kg": 1805,
+      "lb": 3979,
+      "note": "Curb weight, 4WD, approximate"
+    },
+    "zero60": {
+      "sec": 9.8,
+      "kind": "estimated",
+      "note": "Period tests of the two-door 4.0 Explorer it twins"
+    },
+    "top": {
+      "mph": 99,
+      "kind": "estimated",
+      "note": "Period figures"
+    },
+    "mpg": {
+      "combined": 15,
+      "unit": "mpg",
+      "kind": "epa",
+      "src": "https://www.fueleconomy.gov/",
+      "note": "EPA combined, 1991, 4WD automatic"
+    },
+    "built": {
+      "count": 40000,
+      "kind": "approximate",
+      "note": "About 40,000 across four model years",
+      "src": "https://www.autoblog.com/2022/12/26/junkyard-gem-1991-mazda-navajo/"
+    },
+    "versions": [
+      {
+        "name": "Navajo LX / DX",
+        "power": {
+          "hp": 155,
+          "note": "4.0 V6"
+        },
+        "detail": "4-wheel drive only at launch; rear-wheel drive and the cheaper DX trim followed"
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Ford Explorer (first generation)",
+        "id": "ford-explorer-1st-gen"
+      }
+    ],
+    "quick": "A two-door Ford Explorer in Mazda clothes, 1991–94: built in Kentucky, handed Motor Trend's 1991 Truck of the Year over its own Ford twin, and gone after about 40,000 sales.",
+    "story": [
+      "Ford owned a quarter of Mazda in 1990, and Mazda needed an SUV for American showrooms it did not have time to build. The answer came off Ford's own Louisville line: a 2-door Explorer wearing a different nose, lights and wheels, sold as the Navajo from $18,015 (about $44,500 in 2026 dollars). Then came the twist nobody in Dearborn saw coming — Motor Trend named the Mazda-badged version its 1991 Truck of the Year, an award the Explorer itself never collected.",
+      "The trophy could not fix the math. Ford refused to share the 4-door body that was doing all the selling, the 2-door SUV market was already evaporating, and after about 40,000 sales in four years Mazda quietly gave up. It would not try an American SUV again until the Escape-based Tribute in 2001. That short life is now the Navajo's charm: it is rarer than almost anything else wearing an oval or a Mazda badge from the era, a junkyard celebrity and a cheap, genuinely odd collector piece."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Mazda",
+      "caption": "The Navajo in Mazda's period publicity: an Explorer Sport in different clothes"
+    },
+    "match": [
+      "Mazda Navajo"
+    ]
+  },
+  {
+    "id": "mercury-mountaineer",
+    "family": {
+      "id": "mercury-mountaineer",
+      "name": "Mercury Mountaineer"
+    },
+    "name": "Mercury Mountaineer",
+    "aka": [
+      "Mountaineer",
+      "Mountaineer Premier"
+    ],
+    "make": "Mercury",
+    "maker": "Mercury (Louisville, Kentucky and St. Louis, Missouri)",
+    "country": "United States",
+    "years": "1997–2010",
+    "start": 1997,
+    "end": 2010,
+    "shop": {
+      "list": "collector"
+    },
+    "body": "5-door midsize SUV; the Ford Explorer in Mercury trim, across three generations",
+    "engine": "4.0 V6; 5.0 V8 to 2001, 4.6 V8 after",
+    "drive": "Rear-wheel drive or all-wheel drive",
+    "gearbox": "4-, 5- or 6-speed automatic",
+    "specsFor": "2006 Mountaineer Premier, 4.6 V8, AWD",
+    "power": {
+      "hp": 292,
+      "note": "4.6 3-valve V8, 2006–10; the 4.0 V6 made 210",
+      "src": "https://en.wikipedia.org/wiki/Mercury_Mountaineer"
+    },
+    "weight": {
+      "kg": 2155,
+      "lb": 4751,
+      "note": "Curb weight, V8 AWD, approximate"
+    },
+    "zero60": {
+      "sec": 7.8,
+      "kind": "estimated",
+      "note": "Period tests of the 4.6"
+    },
+    "top": {
+      "mph": 108,
+      "kind": "estimated",
+      "note": "Speed-limited; period reports"
+    },
+    "mpg": {
+      "combined": 15,
+      "unit": "mpg",
+      "kind": "epa",
+      "src": "https://www.fueleconomy.gov/",
+      "note": "EPA combined, 2006, 4.6 V8, AWD"
+    },
+    "built": {
+      "na": "Ford reported yearly sales rather than a cumulative total; the Mountaineer ran above 30,000 a year in its prime and under 6,000 by the end"
+    },
+    "versions": [
+      {
+        "name": "First generation, 1997–2001",
+        "power": {
+          "hp": 215,
+          "note": "5.0 Windsor V8; the only engine for 1997"
+        },
+        "detail": "Launched V8-only with all-wheel drive; the 205-hp 4.0 SOHC V6 arrived for 1998"
+      },
+      {
+        "name": "Second generation, 2002–05",
+        "power": {
+          "hp": 239,
+          "note": "4.6 2-valve V8; the V6 made 210"
+        },
+        "detail": "Independent rear suspension and a third row; the 4.6 replaced the 5.0"
+      },
+      {
+        "name": "Third generation, 2006–10",
+        "power": {
+          "hp": 292,
+          "note": "4.6 3-valve V8 with the 6-speed automatic"
+        },
+        "detail": "New frame under familiar clothes; the last one was built October 1, 2010"
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Ford Explorer (second generation)",
+        "id": "ford-explorer-2nd-gen"
+      },
+      {
+        "name": "Ford Explorer (third generation)",
+        "id": "ford-explorer-3rd-gen"
+      },
+      {
+        "name": "Ford Explorer (fourth generation)",
+        "id": "ford-explorer-4th-gen"
+      }
+    ],
+    "quick": "The Explorer in a blazer, 1997–2010: Mercury's twin launched V8-only with all-wheel drive, tracked the Ford through three generations, and died with the brand.",
+    "story": [
+      "Mercury waited until the Explorer owned America before asking for its own, and the 1997 Mountaineer arrived with a trick the Ford showroom could not match that year: every one carried the 215-hp 5.0 V8, with all-wheel drive on the menu. The quieter grille and monochrome trim pitched it between the Explorer XLT and Eddie Bauer, built on the same Louisville and St. Louis lines as the truck it shadowed. The 4.0 V6 followed for 1998, and from there the Mountaineer tracked the Explorer move for move — independent rear suspension and a third row for 2002, a new frame and the 292-hp 4.6 for 2006.",
+      "It never found more than a loyal sliver of the Explorer's audience, and when the market turned, it turned harder on Mercury: 32,491 sales in 2005 became 5,791 in 2010. The last Mountaineer was built on October 1, 2010, as Ford wound down the brand itself. Today it is the cheap seat into a V8 Explorer — same bones, better trim, fewer left — and clean first-generation V8 trucks are starting to draw the same crowd that quietly collects Marauders."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Mercury",
+      "caption": "The first-generation Mountaineer in Mercury's launch photography"
+    },
+    "match": [
+      "Mercury Mountaineer"
+    ]
   }
 ];

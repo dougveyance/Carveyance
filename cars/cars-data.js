@@ -29856,7 +29856,7 @@ const CARS_INDEX = [
    "name": "Ford Explorer (second generation)"
   },
   "photo": {
-   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/a/ab/1992_Ford_Explorer_Eddie_Bauer_(6005113836).jpg/960px-1992_Ford_Explorer_Eddie_Bauer_(6005113836).jpg",
+   "card": "/assets/images/cars/ford-explorer-1st-gen.jpg?v=b0c7dc45",
    "pos": "",
    "fit": ""
   }
@@ -30316,7 +30316,7 @@ const CARS_INDEX = [
   },
   "next": null,
   "photo": {
-   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/3/3e/2020_Ford_Explorer_XLT_in_Oxford_White,_front_left.jpg/960px-2020_Ford_Explorer_XLT_in_Oxford_White,_front_left.jpg",
+   "card": "/assets/images/cars/ford-explorer-6th-gen.jpg?v=866ca648",
    "pos": "",
    "fit": ""
   }
@@ -38685,6 +38685,145 @@ const CARS_INDEX = [
   "next": null,
   "photo": {
    "card": "/assets/images/cars/gmc-hummer-ev-suv.jpg?v=b5f3e912",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "mazda-navajo",
+  "name": "Mazda Navajo",
+  "aka": [
+   "Navajo",
+   "Navajo LX",
+   "Navajo DX"
+  ],
+  "make": "Mazda",
+  "maker": "Ford Motor Company (Louisville Assembly, Kentucky)",
+  "years": "1991–1994",
+  "start": 1991,
+  "body": "3-door midsize SUV; a rebadged 2-door Ford Explorer with its own nose, lights and wheels",
+  "engine": "4.0 Cologne V6",
+  "country": "United States",
+  "quick": "A two-door Ford Explorer in Mazda clothes, 1991–94: built in Kentucky, handed Motor Trend's 1991 Truck of the Year over its own Ford twin, and gone after about 40,000 sales.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or 4-wheel drive",
+  "gearbox": "5-speed manual or 4-speed automatic",
+  "specsFor": "1991 Navajo LX, 4.0 V6, 4WD",
+  "guide": null,
+  "shop": {
+   "list": "collector"
+  },
+  "hp": 155,
+  "kg": 1805,
+  "kgNote": "Curb weight, 4WD, approximate",
+  "lbs": 3979,
+  "z60": {
+   "sec": 9.8,
+   "kind": "estimated",
+   "note": "Period tests of the two-door 4.0 Explorer it twins"
+  },
+  "top": {
+   "mph": 99,
+   "kind": "estimated",
+   "note": "Period figures"
+  },
+  "mpg": {
+   "combined": 15,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 1991, 4WD automatic"
+  },
+  "built": {
+   "count": 40000,
+   "approx": null,
+   "note": "About 40,000 across four model years"
+  },
+  "alongside": [
+   {
+    "id": "ford-explorer-1st-gen",
+    "name": "Ford Explorer (first generation)"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/mazda-navajo.jpg?v=018ac4c4",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "mercury-mountaineer",
+  "name": "Mercury Mountaineer",
+  "aka": [
+   "Mountaineer",
+   "Mountaineer Premier"
+  ],
+  "make": "Mercury",
+  "maker": "Mercury (Louisville, Kentucky and St. Louis, Missouri)",
+  "years": "1997–2010",
+  "start": 1997,
+  "body": "5-door midsize SUV; the Ford Explorer in Mercury trim, across three generations",
+  "engine": "4.0 V6; 5.0 V8 to 2001, 4.6 V8 after",
+  "country": "United States",
+  "quick": "The Explorer in a blazer, 1997–2010: Mercury's twin launched V8-only with all-wheel drive, tracked the Ford through three generations, and died with the brand.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or all-wheel drive",
+  "gearbox": "4-, 5- or 6-speed automatic",
+  "specsFor": "2006 Mountaineer Premier, 4.6 V8, AWD",
+  "guide": null,
+  "shop": {
+   "list": "collector"
+  },
+  "hp": 292,
+  "kg": 2155,
+  "kgNote": "Curb weight, V8 AWD, approximate",
+  "lbs": 4751,
+  "z60": {
+   "sec": 7.8,
+   "kind": "estimated",
+   "note": "Period tests of the 4.6"
+  },
+  "top": {
+   "mph": 108,
+   "kind": "estimated",
+   "note": "Speed-limited; period reports"
+  },
+  "mpg": {
+   "combined": 15,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 2006, 4.6 V8, AWD"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "ford-explorer-2nd-gen",
+    "name": "Ford Explorer (second generation)"
+   },
+   {
+    "id": "ford-explorer-3rd-gen",
+    "name": "Ford Explorer (third generation)"
+   },
+   {
+    "id": "ford-explorer-4th-gen",
+    "name": "Ford Explorer (fourth generation)"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/mercury-mountaineer.jpg?v=72ab00d5",
    "pos": "",
    "fit": ""
   }

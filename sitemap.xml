@@ -5287,7 +5287,7 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://carveyance.com/cars/family-gmc-hummer-ev/</loc>
+    <loc>https://carveyance.com/cars/family-gmc-jimmy/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -5306,6 +5306,12 @@
   </url>
   <url>
     <loc>https://carveyance.com/cars/family-gmc-sierra/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://carveyance.com/cars/family-gmc-sonoma/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -6391,13 +6397,31 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://carveyance.com/cars/gmc-hummer-ev-pickup/</loc>
+    <loc>https://carveyance.com/cars/gmc-envoy-gmt360/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://carveyance.com/cars/gmc-hummer-ev-suv/</loc>
+    <loc>https://carveyance.com/cars/gmc-jimmy-fullsize/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://carveyance.com/cars/gmc-jimmy-gmt330/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://carveyance.com/cars/gmc-jimmy-k5/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://carveyance.com/cars/gmc-s15-jimmy/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -6463,6 +6487,24 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://carveyance.com/cars/gmc-sonoma-1st-gen/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://carveyance.com/cars/gmc-sonoma-2nd-gen/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://carveyance.com/cars/gmc-syclone/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://carveyance.com/cars/gmc-terrain-1st-gen/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
@@ -6476,6 +6518,12 @@
   </url>
   <url>
     <loc>https://carveyance.com/cars/gmc-terrain-3rd-gen/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://carveyance.com/cars/gmc-typhoon/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -9326,42 +9374,6 @@
   </url>
   <url>
     <loc>https://carveyance.com/fitdrive/guides/gmc-canyon/used-checklist/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://carveyance.com/fitdrive/guides/gmc-hummer-ev/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://carveyance.com/fitdrive/guides/gmc-hummer-ev/pickup/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://carveyance.com/fitdrive/guides/gmc-hummer-ev/range-and-charging/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://carveyance.com/fitdrive/guides/gmc-hummer-ev/suv/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://carveyance.com/fitdrive/guides/gmc-hummer-ev/trims-and-editions/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>monthly</changefreq>
-    <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://carveyance.com/fitdrive/guides/gmc-hummer-ev/used-checklist/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

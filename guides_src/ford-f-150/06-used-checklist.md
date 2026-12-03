@@ -5,7 +5,7 @@ title: Before You Hand Over the Money
 seo: Used Ford F-150 Checklist: Cam Phasers, 10-Speed Shudder, Recalls, Aluminum Repairs, Towing History
 kicker: The checklist · 2015–2026 trucks · One hour, in this order
 dek: The known issues, the recalls, and the questions that separate a good F-150 from a tired one. Bring this, a flashlight and a cold engine.
-photo: ch4-hero
+photo: ch6-hero
 stats: 2 = Minutes of cold-start listening | 741,000 = Trucks in the 2026 park-system recall | 100% = Recalls that should be closed | 1 = Flashlight required
 ---
 Ask the seller not to start the truck before you arrive. Most of what an F-150 will confess, it confesses cold.

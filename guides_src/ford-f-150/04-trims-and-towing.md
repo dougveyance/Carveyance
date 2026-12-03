@@ -6,7 +6,7 @@ seo: Ford F-150 Trims Compared: XL, STX, XLT, Lariat, Tremor, King Ranch, Platin
 kicker: 2015–2026 · Grades and the hitch
 dek: Ford builds the widest trim ladder in trucks, and the used market has a favorite rung it rarely says out loud. Here is what every badge buys — and the tow numbers that depend on the engine, not the chrome.
 photo: ch4-hero
-stats: $40,085 = the 2026 XL | 6,123 kg = max towing, 13,500 lb | 302A = the XLT package the used market hunts | 1 in no hurry = how Lariats depreciate
+stats: $40,085 = the 2026 XL | 6,123 kg = max towing (13,500 lb) | 8 = trims below the Raptors | 2 years = when a Lariat's price finally softens
 ---
 No truck spreads wider than the F-150: a steel-wheeled XL at $40,085, then STX, XLT, Lariat, Tremor, King Ranch and Platinum before the [Raptor chapter](../raptor/) takes over, with the Lobo street package the newest wrinkle. The 13th-generation ladder ran the same shape — XL, XLT, Lariat, King Ranch, Platinum, Limited — which means a decade of used inventory sorts by the same rules.
 

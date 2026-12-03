@@ -5,7 +5,7 @@ title: Buying the Family Flagship Right
 seo: Used GMC Yukon Buying Checklist: AFM Lifters, 8-Speed Shudder, Condenser, Magnetic Ride, Air Suspension
 kicker: The paper trail · The known issues · The walk-away signs
 dek: Yukon problems are well documented because Yukons are everywhere. Every one of them is checkable from the driver's seat or the service history — here is the list, in the order it costs money.
-photo: ch4-hero
+photo: ch5-hero
 stats: 2015–2019 = the 8-speed shudder years | 5.3 + 6.2 = both carry AFM/DFM lifters | $500+ = a condenser job, parts and labor | 2 min = idle test that reveals lifter misfires
 ---
 Start with the engine, because the small-blocks' one weakness is the one that strands trucks: Active Fuel Management (Dynamic Fuel Management from 2019 on the T1XX) cylinder-deactivation lifters. A failing one announces itself — a persistent tick, a misfire code, a dead cylinder under light throttle at idle. Let the truck idle 2 minutes cold, then hold 2,000 rpm and listen. An engine with clean oil-change history rarely gets there; an engine that lived on 10,000-mile intervals is a gamble. Budget thousands if it ticks, and walk unless the price already says so.

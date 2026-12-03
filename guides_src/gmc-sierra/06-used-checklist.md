@@ -5,7 +5,7 @@ title: Buying the Professional Grade Right
 seo: Used GMC Sierra Checklist: AFM Lifter Failure, 8-Speed Shudder, Duramax DEF, What to Pay
 kicker: The used case · 3 known issues, all with paper trails
 dek: Sierra problems are famous precisely because the trucks are everywhere. Every one of them is checkable from the driver's seat or the service history — here's the sequence.
-photo: ch4-hero
+photo: ch6-hero
 stats: 3 = issues that matter: lifters, shudder, DEF | 2016+ = CarPlay era begins | 6.7 sec = how quick a healthy 5.3 K2XX tested to 60 | 1 in 5 = Sierras sold as Denalis lately
 ---
 Start under the hood, because the small-block's one weakness is the one that strands trucks: AFM/DFM cylinder-deactivation lifters. On any 5.3 or 6.2 — K2XX or T1XX — listen cold for ticking, feel for a misfire under light throttle at 1,500–2,000 rpm, and treat a truck with a documented lifter job as worth more, not less. Aftermarket disabler history is common and benign; a check-engine light with cylinder-specific misfire codes is your cue to walk or negotiate hard. The 2.7 turbo and 3.0 Duramax skip this failure mode entirely — one more point for the diesel.

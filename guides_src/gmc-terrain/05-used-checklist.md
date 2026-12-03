@@ -5,7 +5,7 @@ title: Buying the Compact Right
 seo: Used GMC Terrain Buying Checklist: Oil Consumption, 9-Speed Updates, Stop-Start, Diesel Ownership
 kicker: The paper trail · The known issues · The walk-away signs
 dek: Terrain problems split cleanly by generation and engine. 5 minutes with the service history answers almost everything — here is what to look for, in the order it costs money.
-photo: ch3-hero
+photo: ch5-hero
 stats: 2010–2017 = the 2.4 oil-consumption era | 2018–2019 = diesel and 2.0T years, check the specialists | 9-speed = wants its updates | 1.5 = durable with honest oil history
 ---
 If the Terrain you are looking at is a first-generation car (2010–2017) with the 2.4, start and maybe end with oil consumption. The engine's piston rings were the subject of a class action, the symptom is a quart or more between changes, and the fix is documented: look for the updated-rings repair or a clean consumption test in the records. No paperwork and a low oil level on the dipstick is the walk-away sign at any price. The 301-hp 3.6 V6 sidesteps the issue entirely and is the first generation's keeper engine.

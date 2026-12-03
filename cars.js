@@ -60840,7 +60840,7 @@ const CARS = [
       "na": "The EPA label was beside the point and owners treated it accordingly"
     },
     "built": {
-      "number": 2995,
+      "count": 2995,
       "kind": "approx",
       "note": "One year, black only, every one numbered in enthusiast memory",
       "src": "https://en.wikipedia.org/wiki/GMC_Syclone"
@@ -60943,7 +60943,7 @@ const CARS = [
       "na": "Single digits were achievable and frequently achieved"
     },
     "built": {
-      "number": 4697,
+      "count": 4697,
       "kind": "official",
       "note": "1992–1993, in colors the Syclone never got",
       "src": "https://en.wikipedia.org/wiki/GMC_Typhoon"

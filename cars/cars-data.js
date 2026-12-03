@@ -38399,7 +38399,11 @@ const CARS_INDEX = [
   },
   "top": null,
   "mpg": null,
-  "built": null,
+  "built": {
+   "count": 2995,
+   "approx": null,
+   "note": "One year, black only, every one numbered in enthusiast memory"
+  },
   "alongside": [
    {
     "id": "gmc-sonoma-1st-gen",
@@ -38456,7 +38460,11 @@ const CARS_INDEX = [
   },
   "top": null,
   "mpg": null,
-  "built": null,
+  "built": {
+   "count": 4697,
+   "approx": null,
+   "note": "1992–1993, in colors the Syclone never got"
+  },
   "alongside": [
    {
     "id": "gmc-s15-jimmy",

@@ -1195,6 +1195,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://carveyance.com/events/annual-porsche-356-cruise-in-2026-12/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://carveyance.com/events/arizona-concours-d-elegance-2027-01/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
@@ -1211,12 +1217,6 @@
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
-  </url>
-  <url>
-    <loc>https://carveyance.com/events/arp-turkey-night-grand-prix-2026-11/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://carveyance.com/events/athens-cars-coffee-athens/</loc>
@@ -1387,6 +1387,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://carveyance.com/events/broad-arrow-amelia-concours-auction-2027-03/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://carveyance.com/events/buffalo-auto-show-2027-02/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
@@ -1454,6 +1460,12 @@
   </url>
   <url>
     <loc>https://carveyance.com/events/caffeine-octane-medina/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://carveyance.com/events/cal-state-la-car-show-community-celebration-2027-05/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -1634,12 +1646,6 @@
   </url>
   <url>
     <loc>https://carveyance.com/events/cars-and-coffee-wichita-wichita/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://carveyance.com/events/cars-bids-festival-at-the-petersen-2026-11/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -1862,12 +1868,6 @@
   </url>
   <url>
     <loc>https://carveyance.com/events/charleston-cars-coffee-mount-pleasant/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://carveyance.com/events/charlotte-auto-show-2026-11/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -2155,12 +2155,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://carveyance.com/events/daytona-turkey-run-53rd-fall-edition-2026-11/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://carveyance.com/events/december-dash-novice-rally-2026-12/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
@@ -2329,13 +2323,37 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://carveyance.com/events/formula-1-las-vegas-grand-prix-2026-11/</loc>
+    <loc>https://carveyance.com/events/formula-1-miami-grand-prix-2027-04/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://carveyance.com/events/formula-1-miami-grand-prix-2027-04/</loc>
+    <loc>https://carveyance.com/events/formula-drift-las-vegas-finals-2027-09/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://carveyance.com/events/formula-drift-long-beach-2027-04/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://carveyance.com/events/formula-drift-orlando-2027-05/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://carveyance.com/events/formula-drift-road-atlanta-2027-05/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://carveyance.com/events/formula-drift-stafford-2027-06/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -2474,12 +2492,6 @@
   </url>
   <url>
     <loc>https://carveyance.com/events/goodguys-speedway-motors-heartland-nationals-2027-07/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://carveyance.com/events/goodguys-speedway-motors-southwest-nationals-2026-11/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -2761,19 +2773,13 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://carveyance.com/events/la-auto-show-automobility-la-press-industry-day-nov-19-2026-11/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://carveyance.com/events/la-jolla-concours-d-elegance-2027-04/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://carveyance.com/events/land-o-lakes-thanksgiving-roadrallies-2026-11/</loc>
+    <loc>https://carveyance.com/events/ladera-ranch-rides-cars-and-coffee-ladera-ranch/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -2881,12 +2887,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://carveyance.com/events/magnolia-park-holiday-in-the-park-2026-11/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://carveyance.com/events/magnolia-region-pca-cars-and-coffee-ridgeland/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
@@ -2911,6 +2911,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://carveyance.com/events/march-meet-2027-03/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://carveyance.com/events/marin-cars-and-coffee-novato/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
@@ -2930,12 +2936,6 @@
   </url>
   <url>
     <loc>https://carveyance.com/events/mayer-may-not-be-slippy-roadrally-2027-02/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://carveyance.com/events/mccormick-s-palm-springs-collector-car-auction-81-2026-11/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -3011,6 +3011,12 @@
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://carveyance.com/events/mission-foods-racing-america-at-laguna-seca-2027-05/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
   </url>
   <url>
     <loc>https://carveyance.com/events/mississippi/</loc>
@@ -3109,12 +3115,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://carveyance.com/events/muscle-car-and-corvette-nationals-mcacn-2026-11/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://carveyance.com/events/mustang-week-charlotte-2027-09/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
@@ -3152,6 +3152,12 @@
   </url>
   <url>
     <loc>https://carveyance.com/events/net-cruze-inglewood/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://carveyance.com/events/net-cruze-toys-for-tots-toy-drive-2026-12/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -3337,6 +3343,12 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://carveyance.com/events/overland-expo-west-2027-05/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://carveyance.com/events/paddock-auto-oasis-2026-12/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
@@ -3385,12 +3397,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://carveyance.com/events/performance-plus-tire-thanksgiving-food-drive-car-show-2026-11/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://carveyance.com/events/performance-prestige-a-history-of-aston-martin-2025-10/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
@@ -3422,12 +3428,6 @@
   </url>
   <url>
     <loc>https://carveyance.com/events/pistons-brunch-car-truck-bike-show-2026-12/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://carveyance.com/events/pistons-brunch-car-truck-bike-show-toy-drive-2026-11/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -3553,12 +3553,6 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://carveyance.com/events/r-tromobile-new-york-2026-11/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
     <loc>https://carveyance.com/events/racing-with-the-presidents-soap-box-derby-2027-02/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
@@ -3619,6 +3613,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://carveyance.com/events/rusnak-morning-octane-pasadena/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://carveyance.com/events/sahlen-s-six-hours-of-the-glen-2027-06/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
@@ -3626,6 +3626,18 @@
   </url>
   <url>
     <loc>https://carveyance.com/events/salt-lake-city-autorama-2027-02/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://carveyance.com/events/san-diego-automotive-museum-cars-coffee-san-diego/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://carveyance.com/events/san-diego-excursion-2027-01/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -3655,13 +3667,13 @@
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://carveyance.com/events/santee-cars-and-coffee-santee/</loc>
+    <loc>https://carveyance.com/events/santa-toy-drive-car-show-2026-12/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://carveyance.com/events/sasha-s-children-s-book-run-rally-2026-11/</loc>
+    <loc>https://carveyance.com/events/santee-cars-and-coffee-santee/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -3692,12 +3704,6 @@
   </url>
   <url>
     <loc>https://carveyance.com/events/seal-cove-auto-museum-cars-coffee-seal-cove/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://carveyance.com/events/second-opportunity-gta-rally-2026-11/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -3884,12 +3890,6 @@
   </url>
   <url>
     <loc>https://carveyance.com/events/tacos-rides-at-cafe-bella-coffee-rio-rancho/</loc>
-    <lastmod>2026-12-03</lastmod>
-    <changefreq>weekly</changefreq>
-    <priority>0.6</priority>
-  </url>
-  <url>
-    <loc>https://carveyance.com/events/tejano-super-show-2026-11/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -4130,6 +4130,18 @@
   </url>
   <url>
     <loc>https://carveyance.com/events/world-class-100-years-of-mercedes-benz-2026-05/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://carveyance.com/events/world-of-wheels-birmingham-2027-02/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://carveyance.com/events/world-of-wheels-chattanooga-2027-01/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -5287,6 +5299,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://carveyance.com/cars/family-gmc-hummer-ev/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://carveyance.com/cars/family-gmc-jimmy/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
@@ -6398,6 +6416,18 @@
   </url>
   <url>
     <loc>https://carveyance.com/cars/gmc-envoy-gmt360/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://carveyance.com/cars/gmc-hummer-ev-pickup/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://carveyance.com/cars/gmc-hummer-ev-suv/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
@@ -9374,6 +9404,42 @@
   </url>
   <url>
     <loc>https://carveyance.com/fitdrive/guides/gmc-canyon/used-checklist/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://carveyance.com/fitdrive/guides/gmc-hummer-ev/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://carveyance.com/fitdrive/guides/gmc-hummer-ev/pickup/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://carveyance.com/fitdrive/guides/gmc-hummer-ev/range-and-charging/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://carveyance.com/fitdrive/guides/gmc-hummer-ev/suv/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://carveyance.com/fitdrive/guides/gmc-hummer-ev/trims-and-editions/</loc>
+    <lastmod>2026-12-03</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://carveyance.com/fitdrive/guides/gmc-hummer-ev/used-checklist/</loc>
     <lastmod>2026-12-03</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>

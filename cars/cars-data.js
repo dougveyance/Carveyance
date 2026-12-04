@@ -41188,5 +41188,432 @@ const CARS_INDEX = [
    "pos": "",
    "fit": ""
   }
+ },
+ {
+  "id": "ram-1500-dt",
+  "name": "Ram 1500 (DT)",
+  "aka": [
+   "Ram 1500 (fifth generation)",
+   "Ram 1500 RHO",
+   "Ram 1500 TRX",
+   "Ram 1500 Rebel"
+  ],
+  "make": "Ram",
+  "maker": "Stellantis (Sterling Heights, Michigan)",
+  "years": "2019–present",
+  "start": 2019,
+  "body": "2- and 4-door pickup",
+  "engine": "3.6-liter V6 mild hybrid, 3.0-liter twin-turbo inline-6 or 5.7-liter V8",
+  "country": "United States",
+  "quick": "The fifth-generation Ram 1500, launched for 2019. For 2025 it swapped its Hemi V8 for a twin-turbo inline-6 of up to 540 hp, and for 2026 the Hemi came back.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or four-wheel drive",
+  "gearbox": "8-speed automatic",
+  "specsFor": "2026 Ram 1500 Big Horn Crew Cab 4WD, 3.6 V6",
+  "guide": null,
+  "shop": null,
+  "hp": 305,
+  "kg": 2260,
+  "kgNote": "Curb, Big Horn Crew Cab 4WD",
+  "lbs": 4982,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 21,
+   "city": 19,
+   "hwy": 24,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Big Horn 4WD, 3.6 V6 (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "ram-heavy-duty-dj",
+    "name": "Ram Heavy Duty (2019–present)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Ram 1500 (DS)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/ram-1500-dt.jpg?v=19a08176",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "ram-heavy-duty-dj",
+  "name": "Ram Heavy Duty (2019–present)",
+  "aka": [
+   "Ram 2500",
+   "Ram 3500",
+   "Ram Power Wagon"
+  ],
+  "make": "Ram",
+  "maker": "Stellantis (Saltillo, Mexico)",
+  "years": "2019–present",
+  "start": 2019,
+  "body": "2- and 4-door heavy-duty pickup",
+  "engine": "6.4-liter V8 or 6.7-liter Cummins turbodiesel inline-6",
+  "country": "United States / Mexico",
+  "quick": "Ram's 2500 and 3500 pickups, built in Saltillo, Mexico, since 2019 with a 6.4-liter Hemi V8 or the 6.7-liter Cummins diesel.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or four-wheel drive",
+  "gearbox": "8-speed automatic",
+  "specsFor": "2026 Ram 2500 Big Horn Crew Cab 4WD, 6.4 V8",
+  "guide": null,
+  "shop": null,
+  "hp": 405,
+  "kg": 3058,
+  "kgNote": "Curb, Big Horn Crew Cab 4WD",
+  "lbs": 6742,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": "ram-1500-dt",
+    "name": "Ram 1500 (DT)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Ram Heavy Duty (2010–2018)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/ram-heavy-duty-dj.jpg?v=f5cb1dc6",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "dodge-charger-2024",
+  "name": "Dodge Charger (2024–present)",
+  "aka": [
+   "Charger Daytona",
+   "Charger Sixpack",
+   "Charger Scat Pack",
+   "Charger R/T"
+  ],
+  "make": "Dodge",
+  "maker": "Stellantis (Windsor, Ontario)",
+  "years": "2024–present",
+  "start": 2024,
+  "body": "2-door coupe and 4-door liftback sedan",
+  "engine": "3.0-liter twin-turbo inline-6, or 2 electric motors (Daytona)",
+  "country": "United States / Canada",
+  "quick": "Dodge replaced its Hemi muscle cars with an all-wheel-drive Charger, sold as a coupe or a 4-door liftback, first as the electric Daytona and then with a twin-turbo inline-6 of up to 550 hp.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive",
+  "gearbox": "8-speed automatic; single-speed (Daytona)",
+  "specsFor": "2026 Charger Scat Pack, 3.0 twin-turbo",
+  "guide": null,
+  "shop": null,
+  "hp": 550,
+  "kg": 2184,
+  "kgNote": "Curb, as listed by Edmunds",
+  "lbs": 4816,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 19,
+   "city": 16,
+   "hwy": 23,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 gas Charger (via Edmunds)"
+  },
+  "built": {
+   "count": 7421,
+   "approx": false,
+   "note": "US sales in 2025, the first full year"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Dodge Charger (LD)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/dodge-charger-2024.jpg?v=dc467d9a",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chrysler-pacifica-ru",
+  "name": "Chrysler Pacifica (RU)",
+  "aka": [
+   "Pacifica Hybrid",
+   "Chrysler Voyager (2020)",
+   "Pacifica minivan"
+  ],
+  "make": "Chrysler",
+  "maker": "Stellantis (Windsor, Ontario)",
+  "years": "2017–present",
+  "start": 2017,
+  "body": "4-door minivan",
+  "engine": "3.6-liter V6, or 3.6-liter V6 plug-in hybrid",
+  "country": "United States / Canada",
+  "quick": "Chrysler's minivan since 2016, the successor to the Town & Country, and the first plug-in hybrid minivan sold in the US. A second facelift arrived in 2026.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "9-speed automatic; eCVT (hybrid)",
+  "specsFor": "2026 Pacifica Select, 3.6 V6",
+  "guide": null,
+  "shop": null,
+  "hp": 287,
+  "kg": 2051,
+  "kgNote": "Curb, Select",
+  "lbs": 4521,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 22,
+   "city": 19,
+   "hwy": 28,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Select (via Edmunds)"
+  },
+  "built": {
+   "count": 365741,
+   "approx": true,
+   "note": "US sales of Pacifica and Voyager, 2023–2025"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Chrysler Town & Country"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chrysler-pacifica-ru.jpg?v=bd4c4754",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "fiat-topolino-2023",
+  "name": "Fiat Topolino (2023–present)",
+  "aka": [
+   "Fiat Topolino EV"
+  ],
+  "make": "Fiat",
+  "maker": "Stellantis (Kenitra, Morocco)",
+  "years": "2023–present",
+  "start": 2023,
+  "body": "2-seat electric quadricycle",
+  "engine": "Single electric motor",
+  "country": "Italy / Morocco",
+  "quick": "A tiny electric 2-seater that revives the Topolino name. It is a rebadged Citroën Ami, with an 8-hp motor, a 47-mile range and a 28-mph top speed, and Stellantis plans to sell it in the US.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "Single-speed",
+  "specsFor": "Topolino (same hardware as the Citroën Ami)",
+  "guide": null,
+  "shop": null,
+  "hp": 8,
+  "kg": 485,
+  "kgNote": "Including battery",
+  "lbs": 1069,
+  "z60": null,
+  "top": {
+   "mph": 28,
+   "kind": "claimed",
+   "note": "45 km/h, the limit for its class in Europe"
+  },
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": "fiat-500-topolino",
+   "name": "Fiat 500 Topolino"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/fiat-topolino-2023.jpg?v=1151b9e6",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "alfa-romeo-giulia-952",
+  "name": "Alfa Romeo Giulia (952)",
+  "aka": [
+   "Giulia Quadrifoglio",
+   "Giulia (2016)"
+  ],
+  "make": "Alfa Romeo",
+  "maker": "Stellantis (Cassino, Italy)",
+  "years": "2016–present",
+  "start": 2016,
+  "body": "4-door sedan",
+  "engine": "2.0-liter turbo inline-4; 2.9-liter twin-turbo V6 (Quadrifoglio)",
+  "country": "Italy",
+  "quick": "The sedan that brought Alfa Romeo back to rear-wheel drive and back to America, on a new platform built for it. The 505-hp Quadrifoglio set a Nürburgring record for 4-door sedans.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or all-wheel drive",
+  "gearbox": "8-speed automatic",
+  "specsFor": "2026 Giulia AWD, 2.0 turbo",
+  "guide": null,
+  "shop": null,
+  "hp": 280,
+  "kg": 1647,
+  "kgNote": "Curb",
+  "lbs": 3632,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 26,
+   "city": 23,
+   "hwy": 31,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Giulia (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "alfa-romeo-stelvio-949",
+    "name": "Alfa Romeo Stelvio (949)"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/alfa-romeo-giulia-952.jpg?v=0a59a16b",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "alfa-romeo-stelvio-949",
+  "name": "Alfa Romeo Stelvio (949)",
+  "aka": [
+   "Stelvio Quadrifoglio",
+   "Stelvio (2017)"
+  ],
+  "make": "Alfa Romeo",
+  "maker": "Stellantis (Cassino, Italy)",
+  "years": "2017–present",
+  "start": 2017,
+  "body": "4-door compact SUV",
+  "engine": "2.0-liter turbo inline-4; 2.9-liter twin-turbo V6 (Quadrifoglio)",
+  "country": "Italy",
+  "quick": "Alfa Romeo's first SUV, built on the Giulia's rear-drive-based platform and named after one of Europe's great mountain passes. The Quadrifoglio once held the Nürburgring record for production SUVs.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive",
+  "gearbox": "8-speed automatic",
+  "specsFor": "2026 Stelvio, 2.0 turbo",
+  "guide": null,
+  "shop": null,
+  "hp": 280,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 24,
+   "city": 22,
+   "hwy": 28,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Stelvio (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "alfa-romeo-giulia-952",
+    "name": "Alfa Romeo Giulia (952)"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/alfa-romeo-stelvio-949.jpg?v=abf8c466",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "alfa-romeo-tonale",
+  "name": "Alfa Romeo Tonale",
+  "aka": [
+   "Tonale Veloce",
+   "Tonale plug-in hybrid"
+  ],
+  "make": "Alfa Romeo",
+  "maker": "Stellantis (Pomigliano d'Arco, Italy)",
+  "years": "2022–present",
+  "start": 2022,
+  "body": "4-door compact crossover SUV",
+  "engine": "2.0-liter turbo inline-4; earlier plug-in hybrid",
+  "country": "Italy",
+  "quick": "Alfa Romeo's small SUV, built near Naples since 2022 and sold in America alongside its Dodge Hornet twin. Alfa withdrew it from North America after the 2026 model year.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive",
+  "gearbox": "9-speed automatic",
+  "specsFor": "2026 Tonale (US), 2.0 turbo",
+  "guide": null,
+  "shop": null,
+  "hp": 268,
+  "kg": 1685,
+  "kgNote": "Curb",
+  "lbs": 3715,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 24,
+   "city": 21,
+   "hwy": 29,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Tonale (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Dodge Hornet"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/alfa-romeo-tonale.jpg?v=85db0079",
+   "pos": "",
+   "fit": ""
+  }
  }
 ];

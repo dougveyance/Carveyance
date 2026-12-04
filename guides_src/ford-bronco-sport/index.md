@@ -15,7 +15,7 @@ Every Bronco Sport so far belongs to the same generation, refreshed for 2025 wit
 - **Best all-rounder:** a 2025 or later Big Bend or Outer Banks, for the 13.2-inch screen and SYNC 4.
 - **Best for trails:** a Badlands. Its 2.0-liter and twin-clutch rear drive unit make it a different vehicle underneath.
 - **Quickest:** also the Badlands. Car and Driver ran a 2021 Badlands to 60 mph in 5.9 seconds.
-- **Think twice if** you need a big back seat or plan to tow more than 1,225 kg (2,700 lb). A Bronco, an Explorer or a midsize truck will suit you better.
+- **Think twice if** you need a big back seat or plan to tow more than 2,700 lb (1,225 kg). A Bronco, an Explorer or a midsize truck will suit you better.
 
 ## At a glance
 
@@ -26,7 +26,7 @@ Every Bronco Sport so far belongs to the same generation, refreshed for 2025 wit
 | Power | 181 hp (2021–2024), 180 hp (2025–2026) | 245 hp (2021–2024), 250 hp (2025–2026) |
 | Torque | 190 lb-ft, then 200 lb-ft | 275 lb-ft, then 280 lb-ft |
 | EPA combined, 2026 | 27 mpg (24 with the Sasquatch Package) | 23 mpg |
-| Tows up to, 2025–2026 | 998 kg (2,200 lb), with the tow package | 1,225 kg (2,700 lb) |
+| Tows up to, 2025–2026 | 2,200 lb (998 kg), with the tow package | 2,700 lb (1,225 kg) |
 
 ## Sources
 

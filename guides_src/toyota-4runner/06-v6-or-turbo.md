@@ -21,7 +21,7 @@ The fifth generation asks whether a proven, simple drivetrain is worth old-fashi
 | Power | 270 hp | 278 hp | 326 hp |
 | Torque | 278 lb-ft | 317 lb-ft | 465 lb-ft |
 | EPA combined, 4WD | 17 mpg | 21 mpg | 23 mpg |
-| Tows up to | 2,268 kg (5,000 lb) | 2,722 kg (6,000 lb) | 2,722 kg (6,000 lb) |
+| Tows up to | 5,000 lb (2,268 kg) | 6,000 lb (2,722 kg) | 6,000 lb (2,722 kg) |
 | Third row | Some versions | Available | Not offered |
 
 The turbo's torque advantage matters far more in everyday driving than its 8 extra horsepower suggest, because it arrives so much lower in the rev range. The hybrid is a strong, specialized option, not an economy trim.

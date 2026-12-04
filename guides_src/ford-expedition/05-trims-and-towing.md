@@ -20,8 +20,8 @@ The 5th generation renamed everything. For 2025 it ran Active from $62,400 ($65,
 
 ## The hitch is the superpower
 
-Towing is where the Expedition beats its rivals on paper and in the driveway. Properly equipped with the Heavy-Duty Trailer Tow Package, a 2025–26 4x4 pulls 4,354 kg (9,600 lb); the 2018–24 truck is rated to 4,218 kg (9,300 lb). The Chevrolet Tahoe tops out at 3,810 kg (8,400 lb). That gap is a real-world boat.
+Towing is where the Expedition beats its rivals on paper and in the driveway. Properly equipped with the Heavy-Duty Trailer Tow Package, a 2025–26 4x4 pulls 9,600 lb (4,354 kg); the 2018–24 truck is rated to 9,300 lb (4,218 kg). The Chevrolet Tahoe tops out at 8,400 lb (3,810 kg). That gap is a real-world boat.
 
 [[chart:tow]]
 
-The fine print matters more here than anywhere else in the catalog. Rear-drive 2025 models are rated around 2,722–2,858 kg (6,000–6,300 lb), and the long Max 4x4 rates 4,082 kg (9,000 lb) — the stretch costs 600 pounds of trailer. And none of the headline numbers exist without the HD tow package, which is why this guide's one standing order for used shoppers: open the door jamb, verify the package on the window sticker or VIN report, and treat a tow-package XLT as worth more than a no-package Limited. A trailer brake controller, 4 cameras and Pro Trailer Backup Assist come along for the ride, and they are the difference between towing 9,000 pounds and enjoying it.
+The fine print matters more here than anywhere else in the catalog. Rear-drive 2025 models are rated around 2,722–2,858 kg (6,000–6,300 lb), and the long Max 4x4 rates 9,000 lb (4,082 kg) — the stretch costs 600 pounds of trailer. And none of the headline numbers exist without the HD tow package, which is why this guide's one standing order for used shoppers: open the door jamb, verify the package on the window sticker or VIN report, and treat a tow-package XLT as worth more than a no-package Limited. A trailer brake controller, 4 cameras and Pro Trailer Backup Assist come along for the ride, and they are the difference between towing 9,000 pounds and enjoying it.

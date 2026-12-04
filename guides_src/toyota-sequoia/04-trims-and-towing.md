@@ -6,7 +6,7 @@ seo: Toyota Sequoia Trims and Towing (2017–2026): SR5 to Capstone, TRD Pro, 17
 kicker: 2017–2026 · Grades and towing
 dek: A Sequoia can be a family shuttle, a tow vehicle, a luxury cruiser or a trail truck. The grade names tell you which, and the door label tells you what it can really tow.
 photo: ch4-hero
-stats: 6 = Grades, 2026 | 4,318 kg = Best tow rating, 2023–2026 (9,520 lb) | 4,073 kg = Lowest tow rating, 2023 (8,980 lb)
+stats: 6 = Grades, 2026 | 9,520 lb = Best tow rating, 2023–2026 (4,318 kg) | 8,980 lb = Lowest tow rating, 2023 (4,073 kg)
 ---
 Toyota sells the Sequoia with a long menu of names, and each one points it at a different job. None of them changes the basics: it's big, it seats 7 or 8 and it tows. Decide what the Sequoia has to do before you choose a badge, because the most expensive grades add weight, complexity and repair costs more than capability.
 
@@ -39,7 +39,7 @@ The top grades are about the cabin. On the 2023–2026 model, the Platinum adds 
 
 [[chart:tow]]
 
-The 2017–2022 Sequoia is rated at up to 3,357 kg (7,400 lb). The 2023–2026 is rated at up to 4,318 kg (9,520 lb), but only as a 2-wheel-drive SR5. At launch, Toyota's ratings ran down to 4,073 kg (8,980 lb) for a 4x4 Capstone, and the TRD Pro was rated at 4,091 kg (9,020 lb). Every extra feature, and the 4x4 system itself, takes something away.
+The 2017–2022 Sequoia is rated at up to 7,400 lb (3,357 kg). The 2023–2026 is rated at up to 9,520 lb (4,318 kg), but only as a 2-wheel-drive SR5. At launch, Toyota's ratings ran down to 8,980 lb (4,073 kg) for a 4x4 Capstone, and the TRD Pro was rated at 9,020 lb (4,091 kg). Every extra feature, and the 4x4 system itself, takes something away.
 
 Payload matters as much as the trailer number. Before you buy for towing:
 
@@ -52,7 +52,7 @@ A weight-distributing hitch improves stability. It doesn't raise the vehicle's r
 
 ## When the old one wins
 
-The 2017–2022 Sequoia gives up 961 kg (2,120 lb) of towing, but it's cheaper to buy and carries much more inside. If your trailer is light and your cargo area is full, a well-kept 2020–2022 Limited can be the better tool than a new TRD Pro. See [the space chapter](../space/).
+The 2017–2022 Sequoia gives up 2,120 lb (961 kg) of towing, but it's cheaper to buy and carries much more inside. If your trailer is light and your cargo area is full, a well-kept 2020–2022 Limited can be the better tool than a new TRD Pro. See [the space chapter](../space/).
 
 ## Our picks
 

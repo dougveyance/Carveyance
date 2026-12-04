@@ -6,13 +6,13 @@ seo: Used Toyota Prius c (2017–2019) and Prius v (2017) Review: Fuel Economy, 
 kicker: 2017–2019 · Prius c · Prius v
 dek: One is the cheapest way into a Prius badge, the other carries almost as much as a small SUV. Both are discontinued, and both have quirks to know.
 photo: ch4-hero
-stats: 46 mpg = Prius c, EPA combined | 67.3 cu ft = Prius v, cargo with rear seats folded | 99 hp = Prius c, combined output | 1,148 kg = Prius c curb weight (2,530 lb)
+stats: 46 mpg = Prius c, EPA combined | 67.3 cu ft = Prius v, cargo with rear seats folded | 99 hp = Prius c, combined output | 2,530 lb = Prius c curb weight (1,148 kg)
 ---
 For a few years, Prius was a family of cars rather than one car. Beside the regular hatchback, Toyota sold the subcompact Prius c and the wagon-shaped Prius v, both launched for 2012. Neither had a successor with the same name. The Prius v ended after 2017 and the Prius c after 2019, so the used cars in this guide are the last of each.
 
 ## Prius c: the small one
 
-The Prius c is a subcompact hatchback, about 16 inches shorter than the regular Prius, with a 1.5-liter hybrid system rated at 99 hp. The EPA rates it at 46 mpg combined (48 city, 43 highway), and it has 17.1 cubic feet of cargo space behind the rear seat. At 1,148 kg (2,530 lb), it's light and easy to park, which makes it a good city car. On the freeway it feels its age, and by 2019 Autoblog's reviewers found it outclassed by newer cars, including some of Toyota's own.
+The Prius c is a subcompact hatchback, about 16 inches shorter than the regular Prius, with a 1.5-liter hybrid system rated at 99 hp. The EPA rates it at 46 mpg combined (48 city, 43 highway), and it has 17.1 cubic feet of cargo space behind the rear seat. At 2,530 lb (1,148 kg), it's light and easy to park, which makes it a good city car. On the freeway it feels its age, and by 2019 Autoblog's reviewers found it outclassed by newer cars, including some of Toyota's own.
 
 For 2017, Toyota Safety Sense C became standard on every grade, with pre-collision braking, lane departure alert and automatic high beams. The 2017 grades ran from One to Four, at $20,150 to $24,965. For 2019, the last year, Toyota cut them to L and LE, priced at $21,530 ($28,300 in 2026 dollars) and $22,955, and in the US it was replaced by the Corolla Hybrid.
 

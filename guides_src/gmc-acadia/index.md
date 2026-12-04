@@ -4,7 +4,7 @@ seo: GMC Acadia Buyer's Guide (2017–2026): Second Gen vs Third Gen, Space, Tri
 dek: GMC shrank the Acadia in 2017, built the quickest one ever, and then grew it right back in 2024. Both halves of that story are good used buys — for different families. Here is how to pick.
 photo: hub-hero
 ---
-The Acadia is the crossover GMC keeps re-deciding. The 2017–2023 second generation cut about 318 kg (700 lb) and 7 inches from the original, and with the 310-hp 3.6 V6 it became the quickest Acadia yet — 6.1 seconds to 60 mph in Car and Driver's Denali test. Then 2024 reversed the whole experiment: 10.6 inches longer, Yukon styling, a single 328-hp 2.5 turbo for every trim, and a price ladder that now climbs from the mid-$40,000s to a $64,795 Denali Ultimate with Super Cruise.
+The Acadia is the crossover GMC keeps re-deciding. The 2017–2023 second generation cut about 700 lb (318 kg) and 7 inches from the original, and with the 310-hp 3.6 V6 it became the quickest Acadia yet — 6.1 seconds to 60 mph in Car and Driver's Denali test. Then 2024 reversed the whole experiment: 10.6 inches longer, Yukon styling, a single 328-hp 2.5 turbo for every trim, and a price ladder that now climbs from the mid-$40,000s to a $64,795 Denali Ultimate with Super Cruise.
 
 Which one is better depends on what your third row does for a living. This guide has 6 chapters. Start with the generation you're shopping, read the space chapter if every seat gets used, the trims chapter if you tow, or go straight to the checklist if you're about to look at one.
 
@@ -27,7 +27,7 @@ Which one is better depends on what your third row does for a living. This guide
 | Gearboxes | 6- and 9-speed | 8-speed |
 | 0–60 (tested) | 6.1 s (Denali V6) | 7.6 s |
 | Cargo, behind 3rd / 2nd / 1st row | 12.8 / 41.7 / 79 cu ft | 23.0 / 57.3 / 97.5 cu ft |
-| Tows up to | 1,814 kg (4,000 lb) | 2,268 kg (5,000 lb) |
+| Tows up to | 4,000 lb (1,814 kg) | 5,000 lb (2,268 kg) |
 | EPA combined | 18–23 mpg | 21–23 mpg |
 | Standard driver aids | Optional until 2021; full suite standard 2022 | Full suite standard; Super Cruise available |
 

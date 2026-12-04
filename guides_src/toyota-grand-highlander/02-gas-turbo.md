@@ -6,9 +6,9 @@ seo: Toyota Grand Highlander 2.4 Turbo Review (2024–2026): Power, MPG, Towing,
 kicker: 2024–2026 · Grand Highlander, 2.4-liter turbo
 dek: The gas Grand Highlander is the one most people buy. Here's how its turbo 4-cylinder performs, what it costs to run and which grade to choose.
 photo: ch2-hero
-stats: 265 hp = 2.4-liter turbo | 7.0 sec = 0–60 mph, XLE AWD (Car and Driver) | 2,268 kg = Towing (5,000 lb)
+stats: 265 hp = 2.4-liter turbo | 7.0 sec = 0–60 mph, XLE AWD (Car and Driver) | 5,000 lb = Towing (2,268 kg)
 ---
-Toyota expected the gas model to make up about 70% of Grand Highlander sales, and it's easy to see why. It's the cheapest way into the biggest Toyota crossover, it tows 2,268 kg (5,000 lb), and it's quick enough. It also uses the same engine as the 2023–2026 Highlander, so it's a well-known quantity.
+Toyota expected the gas model to make up about 70% of Grand Highlander sales, and it's easy to see why. It's the cheapest way into the biggest Toyota crossover, it tows 5,000 lb (2,268 kg), and it's quick enough. It also uses the same engine as the 2023–2026 Highlander, so it's a well-known quantity.
 
 ## What you get
 
@@ -22,7 +22,7 @@ It's offered in every grade, from the LE added for 2025 through the XLE and Limi
 
 [[chart:tow]]
 
-The EPA rates the front-drive gas model at 24 mpg combined. With all-wheel drive, the LE and XLE are rated at 23, and the heavier Limited and Platinum at 22. That's well behind the Hybrid's 34 to 36 mpg, and the gap in fuel costs adds up quickly, as chart 4 in the next chapter shows. But the gas model tows 2,268 kg (5,000 lb), against 1,588 kg (3,500 lb) for the Hybrid.
+The EPA rates the front-drive gas model at 24 mpg combined. With all-wheel drive, the LE and XLE are rated at 23, and the heavier Limited and Platinum at 22. That's well behind the Hybrid's 34 to 36 mpg, and the gap in fuel costs adds up quickly, as chart 4 in the next chapter shows. But the gas model tows 5,000 lb (2,268 kg), against 3,500 lb (1,588 kg) for the Hybrid.
 
 ## How it drives
 
@@ -42,7 +42,7 @@ The gas Grand Highlander shares its recalls with the hybrids, and they're listed
 
 ## The verdict
 
-The gas Grand Highlander is the practical choice: plenty of space, plenty of towing and the lowest price. If you tow more than 1,588 kg (3,500 lb), it's the obvious pick. If you don't, the Hybrid will save you a lot of fuel for a modest premium.
+The gas Grand Highlander is the practical choice: plenty of space, plenty of towing and the lowest price. If you tow more than 3,500 lb (1,588 kg), it's the obvious pick. If you don't, the Hybrid will save you a lot of fuel for a modest premium.
 
 ## Sources
 

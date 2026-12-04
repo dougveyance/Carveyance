@@ -4,7 +4,7 @@ seo: GMC Sierra Buyer's Guide (2014–2026): K2XX vs T1XX, Which Engine, HD and 
 dek: The professional-grade sales pitch finally came true. Between the clever-tailgate 2019 redesign, a 470-hp diesel HD and a 754-hp EV, the Sierra went from Silverado-with-chrome to GM's premium truck franchise — and 2025 was its best year ever.
 photo: hub-hero
 ---
-The Sierra used to be the easy joke: a Chevy Silverado that went to business school. The last 2 generations retired the joke. The 2014–2018 K2XX trucks brought the direct-injection EcoTec3 V8s and a $25,085 base sticker — about $35,600 in 2026 dollars; the 2019-on T1XX split from the Chevy on substance with the 6-way MultiPro tailgate, a carbon-fiber bed option, the AT4 off-road line and a 30-mpg-highway Duramax diesel. Then GMC stacked the deck upward: heavy-duty trucks towing up to 16,329 kg (36,000 lb), and an electric Sierra with 754 hp. The market voted — 353,347 Sierras in 2025, the nameplate's record.
+The Sierra used to be the easy joke: a Chevy Silverado that went to business school. The last 2 generations retired the joke. The 2014–2018 K2XX trucks brought the direct-injection EcoTec3 V8s and a $25,085 base sticker — about $35,600 in 2026 dollars; the 2019-on T1XX split from the Chevy on substance with the 6-way MultiPro tailgate, a carbon-fiber bed option, the AT4 off-road line and a 30-mpg-highway Duramax diesel. Then GMC stacked the deck upward: heavy-duty trucks towing up to 36,000 lb (16,329 kg), and an electric Sierra with 754 hp. The market voted — 353,347 Sierras in 2025, the nameplate's record.
 
 This guide has 7 chapters — the 2 generations of 1500, beds and payload, the trim ladder and towing, the HD and EV extremes, the used checklist with the full recall file, and old-against-new. Used, the spread is wide and mostly friendly: K2XX trucks are the value core, early T1XX trucks have hit real depreciation, and the engines mostly earn their reputations. The exceptions — lifters, a shuddering 8-speed, DEF systems — are known, specific, and covered in the checklist.
 
@@ -27,7 +27,7 @@ This guide has 7 chapters — the 2 generations of 1500, beds and payload, the t
 | Gearboxes | 6- and 8-speed | 8- and 10-speed |
 | EPA combined | 17–19 mpg | 17–26 mpg |
 | Beds | 69.9 / 79.4 / 97.8 in | 69.9 / 79.4 / 98.2 in |
-| Tows up to | 5,352 kg (11,800 lb) | 5,987 kg (13,200 lb) |
+| Tows up to | 11,800 lb (5,352 kg) | 13,200 lb (5,987 kg) |
 | Standard driver aids | Optional throughout | AEB standard from 2022 |
 
 - **Think twice if** the daily miles are urban and the bed stays empty — a [Yukon](/fitdrive/guides/gmc-yukon/) carries the family better, and a [Canyon](/fitdrive/guides/gmc-canyon/) does light truck duty in a garage-sized footprint.

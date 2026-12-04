@@ -25,7 +25,7 @@ For the best all-round car, look for a 2023–2026 hybrid, ideally an SE. For th
 
 ## Body and history
 
-Run a vehicle history report, but don't treat a clean one as proof. Look for uneven panel gaps, mismatched paint and overspray on rubber seals, and check under the cargo floor for water or rust. Small SUVs often live hard lives as family cars, so look at the rear seats, cargo area and bumpers for wear and damage. If the car has a tow hitch, ask what it pulled. The limit is 680 kg (1,500 lb).
+Run a vehicle history report, but don't treat a clean one as proof. Look for uneven panel gaps, mismatched paint and overspray on rubber seals, and check under the cargo floor for water or rust. Small SUVs often live hard lives as family cars, so look at the rear seats, cargo area and bumpers for wear and damage. If the car has a tow hitch, ask what it pulled. The limit is 1,500 lb (680 kg).
 
 ## Driving and drivetrain
 

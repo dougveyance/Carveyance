@@ -18,7 +18,7 @@ The hybrid is standard on the TRD Pro and the Capstone, the luxury flagship Toyo
 
 The electric motor fills the gap before the turbos build boost, so the hybrid pulls hard from a standstill and keeps pulling with a trailer behind it. Car and Driver ran a 2022 TRD Pro to 60 mph in 5.7 seconds, 0.4 second quicker than a gas Limited it tested. The engine shuts off at a stop and restarts as you pull away, which takes a little getting used to in a truck this size.
 
-The extra hardware adds weight. A 2022 TRD Pro weighs about 2,800 kg (6,172 lb), and the hybrid's grades are the heaviest Tundras in the range, so they usually carry lower payload and towing ratings than a lighter gas truck. A 2022 Capstone hybrid was rated to tow 4,690 kg (10,340 lb), against up to 5,443 kg (12,000 lb) for the best-equipped gas truck.
+The extra hardware adds weight. A 2022 TRD Pro weighs about 6,172 lb (2,800 kg), and the hybrid's grades are the heaviest Tundras in the range, so they usually carry lower payload and towing ratings than a lighter gas truck. A 2022 Capstone hybrid was rated to tow 10,340 lb (4,690 kg), against up to 12,000 lb (5,443 kg) for the best-equipped gas truck.
 
 ## The fuel math
 

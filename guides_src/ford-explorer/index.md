@@ -25,7 +25,7 @@ This guide has 7 chapters — the 2 generations, space and the third row, trims 
 | EPA combined, AWD | 19 mpg | 18 mpg | 23 mpg | 25 mpg | 20 mpg |
 | 0–60 | low 7s | 5.7 sec, as tested | mid 6s | low 7s | 5.5 sec, Ford's figure |
 | Drive | FWD or AWD | AWD | RWD or AWD | RWD or AWD | AWD |
-| Tows up to | 2,268 kg (5,000 lb) | 2,268 kg (5,000 lb) | 2,404 kg (5,300 lb) | 2,268 kg (5,000 lb) | 2,404 kg (5,300 lb) |
+| Tows up to | 5,000 lb (2,268 kg) | 5,000 lb (2,268 kg) | 5,300 lb (2,404 kg) | 5,000 lb (2,268 kg) | 5,300 lb (2,404 kg) |
 | Cargo behind 3rd row | 21.0 cu ft | 21.0 cu ft | 18.2 cu ft | 18.2 cu ft | 18.2 cu ft |
 | Standard driver aids | Optional packages | Optional packages | Co-Pilot 360 standard | Co-Pilot 360 standard | Co-Pilot 360 standard |
 

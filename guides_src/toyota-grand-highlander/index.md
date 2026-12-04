@@ -14,7 +14,7 @@ For a shopper, the choice is mostly about the engine. The gas Grand Highlander u
 - **Best value:** a gas XLE. It has the space and most of the features that make a Grand Highlander worth buying.
 - **Lowest running costs:** a Hybrid XLE, rated at 36 mpg combined with front-wheel drive.
 - **Quickest:** a Hybrid MAX Limited or Platinum. Car and Driver ran one from 0 to 60 mph in 5.6 seconds.
-- **Best for towing:** the gas model or the Hybrid MAX, both rated for 2,268 kg (5,000 lb).
+- **Best for towing:** the gas model or the Hybrid MAX, both rated for 5,000 lb (2,268 kg).
 - **Newest:** a 2027 with the new Woodland Edition, or a 2026 with every recall done.
 - **Think twice if** you park in a tight garage. At 201.4 inches long, it's bigger than many rivals.
 
@@ -27,7 +27,7 @@ For a shopper, the choice is mostly about the engine. The gas Grand Highlander u
 | Power | 265 hp, 310 lb-ft | 245 hp | 362 hp, 400 lb-ft |
 | Drive | Front or AWD | Front or AWD | AWD |
 | EPA combined | 24 mpg FWD, 23 AWD | 36 mpg FWD, 34 AWD | 27 mpg |
-| Towing | 2,268 kg (5,000 lb) | 1,588 kg (3,500 lb) | 2,268 kg (5,000 lb) |
+| Towing | 5,000 lb (2,268 kg) | 3,500 lb (1,588 kg) | 5,000 lb (2,268 kg) |
 | 0–60 mph (Toyota) | 7.5 sec (FWD) | 7.8 sec (AWD) | 6.3 sec |
 
 ## Sources

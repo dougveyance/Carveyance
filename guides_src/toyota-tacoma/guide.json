@@ -63,7 +63,7 @@
       "title": "How much it can tow",
       "sub": "Toyota's maximum towing ratings for each engine, in kilograms, with pounds in parentheses. Each applies only to specific cab, bed and drive combinations.",
       "source": "Toyota",
-      "bars": [["i4", 1588, "1,588 kg (3,500 lb)"], ["v6", 3084, "3,084 kg (6,800 lb)"], ["t24", 2948, "2,948 kg (6,500 lb)"], ["hyb", 2722, "2,722 kg (6,000 lb)"]]
+      "bars": [["i4", 1588, "3,500 lb (1,588 kg)"], ["v6", 3084, "6,800 lb (3,084 kg)"], ["t24", 2948, "6,500 lb (2,948 kg)"], ["hyb", 2722, "6,000 lb (2,722 kg)"]]
     }
   },
   "photos": {

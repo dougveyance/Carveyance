@@ -6,7 +6,7 @@ seo: Used Toyota Crown 2023–2026 Review: Hybrid or Hybrid MAX, Grades, Years a
 kicker: 2023–2026 · Toyota Crown · Hybrid or Hybrid MAX, AWD
 dek: Part sedan, part crossover, all hybrid. The 41-mpg XLE is the sensible choice; the 340-hp Platinum is the surprising one.
 photo: ch1-hero
-stats: 236 hp = XLE and Limited, combined output | 340 hp = Platinum Hybrid MAX | 41 mpg = XLE and Limited, EPA combined | 1,928 kg = Curb weight, XLE and Limited (4,250 lb)
+stats: 236 hp = XLE and Limited, combined output | 340 hp = Platinum Hybrid MAX | 41 mpg = XLE and Limited, EPA combined | 4,250 lb = Curb weight, XLE and Limited (1,928 kg)
 ---
 When the Avalon ended in 2022, Toyota didn't replace it with another long, low sedan. It brought back the Crown name and gave it a shape nobody else was making: a 4-door sedan with a proper trunk that rides about 4 inches higher than the Avalon did. J.D. Power found that the raised stance gives it some of a crossover's easy entry and exit, with the privacy of a sealed trunk; Capital One's reviewer found it no easier to get into than an ordinary sedan. Either way, it looks like nothing else in a parking lot, and every one is a hybrid with all-wheel drive.
 

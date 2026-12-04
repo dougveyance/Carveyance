@@ -15,7 +15,7 @@ Every 2021–2026 Bronco belongs to the same sixth generation, so choosing one i
 - **Best for driving it yourself:** a 2.3-liter with the 7-speed manual. Car and Driver ran a manual Black Diamond 2-door to 60 mph in 7.0 seconds.
 - **Best for trails:** a Badlands, with its front stabilizer-bar disconnect, or any version with the Sasquatch Package and 35-inch tires.
 - **Quickest:** the Bronco Raptor, with 418 hp. Car and Driver timed one at 5.6 seconds to 60 mph.
-- **Think twice if** you mostly drive on the freeway, tow more than 1,588 kg (3,500 lb) or want a quiet cabin. A Ford Explorer or a Toyota 4Runner will suit you better.
+- **Think twice if** you mostly drive on the freeway, tow more than 3,500 lb (1,588 kg) or want a quiet cabin. A Ford Explorer or a Toyota 4Runner will suit you better.
 
 ## At a glance
 
@@ -27,7 +27,7 @@ Every 2021–2026 Bronco belongs to the same sixth generation, so choosing one i
 | Torque | 325 lb-ft | 415 lb-ft | 440 lb-ft |
 | EPA combined, 2026 | 20 mpg automatic, 19 mpg manual | 17 to 20 mpg | 15 mpg |
 | Bodies | 2-door or 4-door | 2-door or 4-door | 4-door |
-| Tows up to | 1,588 kg (3,500 lb) | 1,588 kg (3,500 lb) | 2,041 kg (4,500 lb) |
+| Tows up to | 3,500 lb (1,588 kg) | 3,500 lb (1,588 kg) | 4,500 lb (2,041 kg) |
 
 Ford rates the power with premium fuel. For 2027, Ford's order guide drops the 2.7-liter V6 and offers a 380-hp version of the Raptor's 3.0-liter on some trims instead.
 

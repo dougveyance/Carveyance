@@ -12,11 +12,11 @@ A 2021 Acadia Denali and a 2024 Acadia Denali wear the same badge and do differe
 
 ## How they feel
 
-The 2017–2023 car is the driver's Acadia, and it is not close. Car and Driver's 310-hp V6 Denali ran 0–60 in 6.1 seconds at 1,995 kg (4,399 lb); the 2024-on car carries 2,168 kg (4,780 lb) and does the run in 7.6 with its 328-hp 2.5 turbo. The numbers understate the difference in character — the old V6 revs sweet and the body feels a size smaller than the badge suggests, while the new car trades that for the long-legged, heavy-flywheel calm of a junior Yukon. The turbo's low-end torque means the new one never feels slow around town; it just never feels eager either.
+The 2017–2023 car is the driver's Acadia, and it is not close. Car and Driver's 310-hp V6 Denali ran 0–60 in 6.1 seconds at 4,399 lb (1,995 kg); the 2024-on car carries 4,780 lb (2,168 kg) and does the run in 7.6 with its 328-hp 2.5 turbo. The numbers understate the difference in character — the old V6 revs sweet and the body feels a size smaller than the badge suggests, while the new car trades that for the long-legged, heavy-flywheel calm of a junior Yukon. The turbo's low-end torque means the new one never feels slow around town; it just never feels eager either.
 
 ## What they carry and pull
 
-Here the new car runs away. Behind the third row it holds 23.0 cubic feet against 12.8 — nearly double — and 97.5 against 79 with everything folded. Its third row takes adults; the old one takes children and apologies. It tows 2,268 kg (5,000 lb) against 1,814 kg (4,000 lb), and from 2025 the hardware is standard rather than optional. The 2025-on Elevation even seats 8, which no second-generation Acadia ever managed. The [space chapter](../space/) has the full measurements; the summary is that every practical column belongs to the new car.
+Here the new car runs away. Behind the third row it holds 23.0 cubic feet against 12.8 — nearly double — and 97.5 against 79 with everything folded. Its third row takes adults; the old one takes children and apologies. It tows 5,000 lb (2,268 kg) against 4,000 lb (1,814 kg), and from 2025 the hardware is standard rather than optional. The 2025-on Elevation even seats 8, which no second-generation Acadia ever managed. The [space chapter](../space/) has the full measurements; the summary is that every practical column belongs to the new car.
 
 ## Money and tech
 

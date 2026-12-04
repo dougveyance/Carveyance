@@ -26,7 +26,7 @@ This guide has 7 chapters: the 2 generations, beds and payload, the trim ladder 
 | Power | 282–450 hp | 325 hp | 430 hp | 400 hp | 450 / 720 hp |
 | EPA combined, 4x4 | 16–22 mpg | 20–21 mpg | 24 mpg | 19 mpg | 15–16 / 12 mpg |
 | 0–60, as tested | 5.7 sec (3.5 EcoBoost) | mid-6s | 5.3 sec | 6.2 sec | 5.6 / 3.6 sec |
-| Tows up to | 5,897 kg (13,000 lb) | 4,536 kg (10,000 lb) | 5,126 kg (11,300 lb) | 5,897 kg (13,000 lb) | 3,946 kg (8,700 lb) |
+| Tows up to | 13,000 lb (5,897 kg) | 10,000 lb (4,536 kg) | 11,300 lb (5,126 kg) | 13,000 lb (5,897 kg) | 8,700 lb (3,946 kg) |
 | Starting price, 2026 | used market | $40,085 | mid-trim option | XL option | $81,800 / $113,725 |
 | Standard driver aids | Optional until 2018; spreading 2018–20 | Standard | Standard | Standard | Standard |
 

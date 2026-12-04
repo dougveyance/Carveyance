@@ -28,7 +28,7 @@ This guide has 6 chapters — the 2 generations, the bed-and-payload math, the t
 | EPA combined | 20–23 mpg | 16–19 mpg |
 | Cabs and beds | Ext/crew · 61.7 or 74.0 in | Crew only · 61.7 in |
 | Tows up to | 3,175 kg / 7,000 lb (V6); 3,493 kg / 7,700 lb (diesel) | 3,493 kg / 7,700 lb |
-| Payload (best) | ~658 kg / 1,450 lb | 744 kg / 1,640 lb |
+| Payload (best) | ~1,450 lb / 658 kg | 1,640 lb / 744 kg |
 | Standard driver aids | Optional throughout | Pro Safety standard, all trims |
 
 - **Think twice if** the trailer starts at 7,000 lb or the loads outgrow a mid-size bed — that is [Sierra territory](/fitdrive/guides/gmc-sierra/), often for Denali-Canyon money.

@@ -6,7 +6,7 @@ seo: GMC Yukon Trims Compared: SLE vs SLT vs AT4 vs Denali vs Denali Ultimate, T
 kicker: 2015–2026 · Grades, badges and the hitch
 dek: Half of Yukon buyers now choose the Denali, which tells you where the money lives. Here is what every rung actually buys, both generations — and the tow ratings that barely move between any of them.
 photo: ch4-hero
-stats: $62,695 = 2021 SLT, about $77,800 in 2026 dollars | $68,895 = the 2025 Elevation base | 3,856 kg = K2XX max towing (8,500 lb) | 3,810 kg = T1XX max towing (8,400 lb)
+stats: $62,695 = 2021 SLT, about $77,800 in 2026 dollars | $68,895 = the 2025 Elevation base | 8,500 lb = K2XX max towing (3,856 kg) | 8,400 lb = T1XX max towing (3,810 kg)
 ---
 The Yukon ladder is really 2 ladders a few years apart. The 2015–2020 range ran SLE, SLT and Denali — work boots, Sunday shoes, and the chrome one. The 2021 truck kept those and added the AT4 (4WD standard, a 2-speed transfer case, all-terrain tires); 2023 stacked the Denali Ultimate on top with 16-way massaging seats and Super Cruise; and the 2025 refresh re-cut the whole range — SLE and SLT retired, Elevation installed as the $68,895 base, an AT4 Ultimate added above the AT4, and the 16.8-inch screen planted in every dash.
 
@@ -16,7 +16,7 @@ The SLT is the used market's sweet spot and always has been: leather, the tow pa
 
 ## Towing: big numbers, small spread
 
-Every modern Yukon tows seriously and none of them tows differently enough to pick a trim by it. The 2015–2020 trucks rated up to 3,856 kg (8,500 lb) properly equipped; the current generation up to 3,810 kg (8,400 lb), with the diesel close behind and the heavy-optioned Ultimates giving up a few hundred pounds to their own curb weight. All of it comes with the full trailering electronics — integrated brake controller, trailer-view cameras on 2021-on trucks, and sway control as standard. The practical read: a 7,500-lb boat or a 2-horse trailer is comfortably inside any V8 or diesel Yukon's envelope, and a trailer that regularly runs past 8,000 lb is [Sierra 2500HD](/fitdrive/guides/gmc-sierra/) territory, not a reason to trim-shop the Yukon harder.
+Every modern Yukon tows seriously and none of them tows differently enough to pick a trim by it. The 2015–2020 trucks rated up to 8,500 lb (3,856 kg) properly equipped; the current generation up to 8,400 lb (3,810 kg), with the diesel close behind and the heavy-optioned Ultimates giving up a few hundred pounds to their own curb weight. All of it comes with the full trailering electronics — integrated brake controller, trailer-view cameras on 2021-on trucks, and sway control as standard. The practical read: a 7,500-lb boat or a 2-horse trailer is comfortably inside any V8 or diesel Yukon's envelope, and a trailer that regularly runs past 8,000 lb is [Sierra 2500HD](/fitdrive/guides/gmc-sierra/) territory, not a reason to trim-shop the Yukon harder.
 
 ## Engine, the third lever
 

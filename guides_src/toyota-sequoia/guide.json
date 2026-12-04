@@ -58,7 +58,7 @@
       "title": "How much it can tow",
       "sub": "Toyota's maximum towing ratings, in kilograms, with pounds in parentheses. Both peaks are for 2-wheel-drive versions.",
       "source": "Toyota",
-      "bars": [["v8", 3357, "3,357 kg (7,400 lb)"], ["hyb", 4318, "4,318 kg (9,520 lb)"]]
+      "bars": [["v8", 3357, "7,400 lb (3,357 kg)"], ["hyb", 4318, "9,520 lb (4,318 kg)"]]
     },
     "mpg": {
       "n": 5,

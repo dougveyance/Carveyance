@@ -11,9 +11,9 @@ For a shopper, the story splits 3 ways. The 2017–2019 Highlander is the refres
 
 ## Quick picks
 
-- **Best value:** a documented 2020–2022 V6 LE or XLE. It's smooth, it tows 2,268 kg (5,000 lb) and it has Apple CarPlay and Android Auto.
+- **Best value:** a documented 2020–2022 V6 LE or XLE. It's smooth, it tows 5,000 lb (2,268 kg) and it has Apple CarPlay and Android Auto.
 - **Lowest running costs:** a 2020–2026 Highlander Hybrid, rated at up to 36 mpg combined.
-- **Best for towing:** any V6 or turbo model, rated for 2,268 kg (5,000 lb). The hybrids stop at 1,588 kg (3,500 lb).
+- **Best for towing:** any V6 or turbo model, rated for 5,000 lb (2,268 kg). The hybrids stop at 3,500 lb (1,588 kg).
 - **Newest:** a 2025–2026 Hybrid, now with all-wheel drive as standard, or a 2026 turbo.
 - **Think twice if** you need an adult-size third row or lots of cargo space with every seat up. Behind the third row there's only about 16 cu ft. The Grand Highlander is the better fit.
 
@@ -26,7 +26,7 @@ For a shopper, the story splits 3 ways. The 2017–2019 Highlander is the refres
 | Power | 185 hp, V6 295 hp | 306 hp | 295 hp | 265 hp | 243 hp |
 | Drive | Front or AWD | AWD | Front or AWD | Front or AWD (AWD standard for 2026) | Front or AWD (AWD standard from 2025) |
 | EPA combined, best version | 22 mpg, V6 23 | 29 mpg | 24 mpg | 25 mpg | 36 mpg |
-| Towing | V6 2,268 kg (5,000 lb) | 1,588 kg (3,500 lb) | 2,268 kg (5,000 lb) | 2,268 kg (5,000 lb) | 1,588 kg (3,500 lb) |
+| Towing | V6 5,000 lb (2,268 kg) | 3,500 lb (1,588 kg) | 5,000 lb (2,268 kg) | 5,000 lb (2,268 kg) | 3,500 lb (1,588 kg) |
 
 ## Sources
 

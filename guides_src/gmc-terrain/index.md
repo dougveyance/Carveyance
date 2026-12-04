@@ -27,7 +27,7 @@ Which one is better depends on what you were going to pay extra for anyway. This
 | EPA combined | 23–32 mpg | 25–27 mpg |
 | Trims | SLE, SLT, AT4, Denali | Elevation, AT4, Denali |
 | Cargo, behind seats / max | 29.6 / 63.3 cu ft | 29.8 / 63.5 cu ft |
-| Tows up to | 680 kg (1,500 lb); 1,588 kg (3,500 lb) with the 2.0T | 680 kg (1,500 lb) |
+| Tows up to | 1,500 lb (680 kg); 3,500 lb (1,588 kg) with the 2.0T | 1,500 lb (680 kg) |
 | Standard driver aids | Optional until 2020; Pro Safety standard 2020-on | Full suite standard, enhanced AEB from 2025 |
 
 - **Think twice if** you need a third row or real towing — that is [Acadia territory](/fitdrive/guides/gmc-acadia/), and the Terrain's Chevrolet Equinox twin is always worth a price check on the same equipment.

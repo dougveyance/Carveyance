@@ -25,6 +25,6 @@ Used, it is a case study in buying the right version of a mediocre car: the 2.0 
 | Power | 123 hp | 166 hp |
 | EPA combined | 28 mpg | 25 mpg |
 | 0–60 | ~11 sec | 10.0 sec (tested) |
-| Curb weight | 1,370 kg (3,020 lb) | 1,528 kg (3,369 lb) |
+| Curb weight | 3,020 lb (1,370 kg) | 3,369 lb (1,528 kg) |
 
 [[chart:sales]]

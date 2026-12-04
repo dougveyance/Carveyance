@@ -6,7 +6,7 @@ seo: Toyota Grand Highlander Hybrid Review (2024–2026): 36 MPG, Towing, Nights
 kicker: 2024–2026 · Grand Highlander Hybrid, 2.5-liter
 dek: A 3-row SUV with real third-row space that's rated at up to 36 mpg. Here's what the regular Hybrid does well, and where it falls short.
 photo: ch3-hero
-stats: 36 mpg = EPA combined (XLE FWD) | 245 hp = Combined system output | 1,588 kg = Towing (3,500 lb)
+stats: 36 mpg = EPA combined (XLE FWD) | 245 hp = Combined system output | 3,500 lb = Towing (1,588 kg)
 ---
 The Grand Highlander Hybrid is the efficiency pick of the range, and in its class it's a remarkable one. A vehicle this size, with room for 7 or 8 and their luggage, usually returns low-20s mpg. The Hybrid is rated at up to 36. For a family that drives a lot and doesn't tow anything heavy, it's the Grand Highlander to buy.
 
@@ -20,7 +20,7 @@ The Hybrid launched for 2024 in XLE, Limited and Platinum grades. For 2025, Toyo
 
 [[chart:fuelcost]]
 
-The EPA rates the Hybrid XLE at 36 mpg combined with front-wheel drive and 34 with all-wheel drive, and the heavier Limited with all-wheel drive at 33. Over 12,000 miles a year at $4 a gallon, a front-drive Hybrid uses about $670 less fuel than a front-drive gas model, which pays back the 2026 price gap in about 5 years. The catch is towing. The Hybrid is rated for 1,588 kg (3,500 lb), against 2,268 kg (5,000 lb) for the gas model and the Hybrid MAX.
+The EPA rates the Hybrid XLE at 36 mpg combined with front-wheel drive and 34 with all-wheel drive, and the heavier Limited with all-wheel drive at 33. Over 12,000 miles a year at $4 a gallon, a front-drive Hybrid uses about $670 less fuel than a front-drive gas model, which pays back the 2026 price gap in about 5 years. The catch is towing. The Hybrid is rated for 3,500 lb (1,588 kg), against 5,000 lb (2,268 kg) for the gas model and the Hybrid MAX.
 
 ## How it drives
 
@@ -40,7 +40,7 @@ Run the VIN on [NHTSA's recall lookup](https://www.nhtsa.gov/recalls) before you
 - **Hybrid XLE AWD:** the all-weather family pick, at 34 mpg.
 - **Hybrid Nightshade (2025–2026):** the darker look, with the same economy.
 - **Hybrid Limited or Platinum:** more comfort, at a cost of about 1 mpg.
-- **Skip it if:** you tow more than 1,588 kg (3,500 lb). Choose the gas model or the Hybrid MAX instead.
+- **Skip it if:** you tow more than 3,500 lb (1,588 kg). Choose the gas model or the Hybrid MAX instead.
 
 ## The verdict
 

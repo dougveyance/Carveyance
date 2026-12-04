@@ -34,7 +34,7 @@ Prices are before the $1,450 delivery fee. The XLE FWD Plus is the one to look f
 
 ## The bZ Woodland
 
-The Woodland is nearly 6 inches longer than the bZ and a little taller at the back. It comes only with all-wheel drive, makes 375 hp and, by Toyota's estimate, reaches 60 mph in 4.4 seconds. It holds 74.3 cubic feet behind the front seats, against the bZ's 67.1, has 8.4 inches of ground clearance and can tow up to 1,588 kg (3,500 lb). X-MODE, with Grip Control for low-speed traction, is standard. There are 2 grades, the Woodland and the Woodland Premium, which adds JBL audio, ventilated front seats and a panoramic moonroof. Toyota expected it at dealers in March 2026, starting at $45,300.
+The Woodland is nearly 6 inches longer than the bZ and a little taller at the back. It comes only with all-wheel drive, makes 375 hp and, by Toyota's estimate, reaches 60 mph in 4.4 seconds. It holds 74.3 cubic feet behind the front seats, against the bZ's 67.1, has 8.4 inches of ground clearance and can tow up to 3,500 lb (1,588 kg). X-MODE, with Grip Control for low-speed traction, is standard. There are 2 grades, the Woodland and the Woodland Premium, which adds JBL audio, ventilated front seats and a panoramic moonroof. Toyota expected it at dealers in March 2026, starting at $45,300.
 
 Its own range figures make a useful point. The EPA rates the Woodland at up to 281 miles, but only 260 with the optional all-terrain tires. That 21-mile difference is a reminder that tires, roof racks and trailers all cost range, and that a tow rating tells you what the car can pull, not how far. If you plan to tow, map the chargers on your route and check whether you can reach the stalls without unhooking the trailer.
 

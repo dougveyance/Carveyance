@@ -20,7 +20,7 @@ The 2023 facelift rebuilt the ladder in Europe's image: Base, Active, then an ST
 
 ## The hitch, decoded
 
-Three numbers cover every modern Escape, and the chart below is the whole story. The 1.5 EcoBoost tows 907 kg (2,000 lb). The 2.0 EcoBoost tows 1,588 kg (3,500 lb) — but only with the Class II Trailer Tow Package, front- or all-wheel drive alike. The hybrid and plug-in are both pegged at 680 kg (1,500 lb), enough for a pair of jet-skis or a small utility trailer and no more.
+Three numbers cover every modern Escape, and the chart below is the whole story. The 1.5 EcoBoost tows 2,000 lb (907 kg). The 2.0 EcoBoost tows 3,500 lb (1,588 kg) — but only with the Class II Trailer Tow Package, front- or all-wheel drive alike. The hybrid and plug-in are both pegged at 1,500 lb (680 kg), enough for a pair of jet-skis or a small utility trailer and no more.
 
 [[chart:tow]]
 

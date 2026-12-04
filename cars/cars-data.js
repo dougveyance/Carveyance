@@ -42179,5 +42179,381 @@ const CARS_INDEX = [
    "pos": "",
    "fit": ""
   }
+ },
+ {
+  "id": "kia-telluride-2nd-gen",
+  "name": "Kia Telluride (second generation)",
+  "aka": [
+   "Telluride Hybrid",
+   "Telluride X-Pro",
+   "Telluride X-Line"
+  ],
+  "make": "Kia",
+  "maker": "Kia Corporation (West Point, Georgia)",
+  "years": "2026–present",
+  "start": 2026,
+  "body": "4-door 3-row SUV",
+  "engine": "2.5-liter turbo inline-4, gas or hybrid",
+  "country": "South Korea / United States",
+  "quick": "The second-generation Telluride, Kia's American-built 3-row SUV, revealed at the 2025 Los Angeles Auto Show with a turbo 4-cylinder in place of the V6 and its first hybrid.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "8-speed automatic",
+  "specsFor": "2027 Telluride X-Line EX AWD",
+  "guide": null,
+  "shop": null,
+  "hp": 274,
+  "kg": 2152,
+  "kgNote": "Curb, X-Line EX AWD",
+  "lbs": 4744,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 20,
+   "city": 18,
+   "hwy": 24,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2027 X-Line EX AWD (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "hyundai-palisade-lx3",
+    "name": "Hyundai Palisade (LX3)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Kia Telluride (first generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/kia-telluride-2nd-gen.jpg?v=65451b9b",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "kia-ev9",
+  "name": "Kia EV9",
+  "aka": [
+   "EV9 GT",
+   "EV9 GT-Line"
+  ],
+  "make": "Kia",
+  "maker": "Kia Corporation (Gwangmyeong, South Korea; West Point, Georgia)",
+  "years": "2023–present",
+  "start": 2023,
+  "body": "4-door 3-row electric SUV",
+  "engine": "1 or 2 electric motors",
+  "country": "South Korea / United States",
+  "quick": "Kia's 3-row electric SUV, shown as a concept at the 2021 Los Angeles Auto Show, built in Georgia since 2024 and named World Car of the Year for 2024.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or all-wheel drive",
+  "gearbox": "Single-speed",
+  "specsFor": "2026 EV9 GT-Line AWD, 99.8-kWh battery",
+  "guide": null,
+  "shop": null,
+  "hp": 379,
+  "kg": 2636,
+  "kgNote": "Curb, GT-Line AWD",
+  "lbs": 5811,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 82,
+   "city": 92,
+   "hwy": 72,
+   "unit": "MPGe",
+   "kind": "epa",
+   "note": "EPA, 2026 GT-Line, with 280 miles of range (via Edmunds)"
+  },
+  "built": {
+   "count": 38186,
+   "approx": false,
+   "note": "US sales, 2023–2025"
+  },
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/kia-ev9.jpg?v=fccd33ca",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "kia-ev6",
+  "name": "Kia EV6",
+  "aka": [
+   "EV6 GT",
+   "EV6 GT-Line"
+  ],
+  "make": "Kia",
+  "maker": "Kia Corporation (Hwaseong, South Korea; West Point, Georgia)",
+  "years": "2021–present",
+  "start": 2021,
+  "body": "4-door electric crossover",
+  "engine": "1 or 2 electric motors",
+  "country": "South Korea / United States",
+  "quick": "Kia's first car on the E-GMP electric platform it shares with the Hyundai Ioniq 5, a low, sleek crossover that won European Car of the Year for 2022 and spawned a 577-hp GT.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or all-wheel drive",
+  "gearbox": "Single-speed",
+  "specsFor": "2026 EV6 Light Long Range RWD, 84.0-kWh battery",
+  "guide": null,
+  "shop": null,
+  "hp": 225,
+  "kg": 2050,
+  "kgNote": "Curb, Light Long Range",
+  "lbs": 4520,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 114,
+   "city": 128,
+   "hwy": 101,
+   "unit": "MPGe",
+   "kind": "epa",
+   "note": "EPA, 2026 Light Long Range, with 319 miles of range (via Edmunds)"
+  },
+  "built": {
+   "count": 74025,
+   "approx": false,
+   "note": "US sales, 2022–2025"
+  },
+  "alongside": [
+   {
+    "id": "hyundai-ioniq-5",
+    "name": "Hyundai Ioniq 5"
+   },
+   {
+    "id": "genesis-gv60",
+    "name": "Genesis GV60"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/kia-ev6.jpg?v=e17c6478",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "kia-ev3",
+  "name": "Kia EV3",
+  "aka": [
+   "EV3 GT",
+   "EV3 GT-Line"
+  ],
+  "make": "Kia",
+  "maker": "Kia Corporation (Gwangmyeong, South Korea; Monterrey, Mexico)",
+  "years": "2024–present",
+  "start": 2024,
+  "body": "4-door small electric SUV",
+  "engine": "1 or 2 electric motors",
+  "country": "South Korea / Mexico",
+  "quick": "Kia's most affordable electric vehicle in the US, a small SUV that was World Car of the Year for 2025 and reached American showrooms as a 2027 model from $31,385.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "Single-speed",
+  "specsFor": "2027 EV3 Wind FWD, 81.4-kWh battery, US figures",
+  "guide": null,
+  "shop": null,
+  "hp": 201,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": {
+   "count": 118335,
+   "approx": false,
+   "note": "Global sales, 2024–2025"
+  },
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/kia-ev3.jpg?v=fdf77cb5",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "kia-k4",
+  "name": "Kia K4",
+  "aka": [
+   "K4 Hatchback",
+   "K4 GT-Line"
+  ],
+  "make": "Kia",
+  "maker": "Kia Corporation (Monterrey, Mexico)",
+  "years": "2024–present",
+  "start": 2024,
+  "body": "4-door compact sedan or 5-door hatchback",
+  "engine": "2.0-liter inline-4 or 1.6-liter turbo inline-4",
+  "country": "South Korea / Mexico",
+  "quick": "Kia's compact sedan since 2024, the replacement for the Forte, built in Mexico and joined by a hatchback for 2026.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "CVT; 8-speed automatic with the turbo",
+  "specsFor": "2026 K4 LXS sedan, 2.0",
+  "guide": null,
+  "shop": null,
+  "hp": 147,
+  "kg": 1341,
+  "kgNote": "Curb, LXS sedan",
+  "lbs": 2956,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 33,
+   "city": 29,
+   "hwy": 39,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 LXS sedan (via Edmunds)"
+  },
+  "built": {
+   "count": 280292,
+   "approx": false,
+   "note": "US sales, 2024–2025"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Kia Forte"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/kia-k4.jpg?v=bc6c2990",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "kia-carnival-ka4",
+  "name": "Kia Carnival (KA4)",
+  "aka": [
+   "Kia Carnival MPV",
+   "Carnival Hybrid"
+  ],
+  "make": "Kia",
+  "maker": "Kia Corporation (Gwangmyeong, South Korea)",
+  "years": "2020–present",
+  "start": 2020,
+  "body": "4-door minivan",
+  "engine": "3.5-liter V6 or 1.6-liter turbo inline-4 hybrid",
+  "country": "South Korea",
+  "quick": "Kia's fourth-generation minivan, which Kia calls an MPV, sold in the US since 2021 under the Carnival name in place of the Sedona and offered as a hybrid since 2025.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "8-speed automatic; 6-speed in the hybrid",
+  "specsFor": "2027 Carnival EX, 3.5 V6",
+  "guide": null,
+  "shop": null,
+  "hp": 287,
+  "kg": 2143,
+  "kgNote": "Curb, EX",
+  "lbs": 4725,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 21,
+   "city": 18,
+   "hwy": 26,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2027 EX, V6 (via Edmunds)"
+  },
+  "built": {
+   "count": 210191,
+   "approx": false,
+   "note": "US sales, 2021–2025"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Kia Sedona"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/kia-carnival-ka4.jpg?v=a5b524a1",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "kia-seltos-sp3",
+  "name": "Kia Seltos (second generation)",
+  "aka": [
+   "Seltos X-Line",
+   "Seltos Hybrid"
+  ],
+  "make": "Kia",
+  "maker": "Kia Corporation",
+  "years": "2026–present",
+  "start": 2026,
+  "body": "4-door small SUV",
+  "engine": "2.0-liter inline-4, 1.6-liter turbo inline-4 or 1.6-liter hybrid",
+  "country": "South Korea",
+  "quick": "The second-generation Seltos, Kia's small SUV, unveiled in December 2025 and sold in the US as a 2027 model, with a hybrid on the way.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "CVT; 8-speed automatic with the turbo",
+  "specsFor": "2027 Seltos X-Line S AWD, 2.0",
+  "guide": null,
+  "shop": null,
+  "hp": 147,
+  "kg": 1625,
+  "kgNote": "Curb, X-Line S AWD",
+  "lbs": 3583,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 28,
+   "city": 26,
+   "hwy": 30,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2027 X-Line S AWD (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Kia Seltos (first generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/kia-seltos-sp3.jpg?v=5bac4689",
+   "pos": "",
+   "fit": ""
+  }
  }
 ];

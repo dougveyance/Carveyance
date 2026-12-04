@@ -8573,10 +8573,7 @@ const CARS = [
       "A turbocharged version arrived for 1987, Toyota's first distributorless engine in the US, with 230 hp, and Car and Driver ran a 1987 Turbo to 60 in 6.4 seconds. Output rose to 232 hp in 1989. The A70's twin-cam inline-6 remained Toyota's flagship engine until the next Supra arrived."
     ],
     "articles": [],
-    "photo": {
-      "credit": "Carveyance",
-      "caption": "An A80 at the 2026 Los Angeles Auto Show"
-    },
+    "photo": null,
     "match": [
       "Toyota Supra"
     ]
@@ -8693,7 +8690,10 @@ const CARS = [
       "The twin-turbo version, its turbochargers working in sequence rather than in parallel, made 320 hp in the US and came with a new 6-speed Getrag gearbox; Car and Driver ran a 1993 Turbo to 60 in 4.6 seconds. Sports-coupe sales faded in the late 1990s and a stronger yen raised prices, so the Supra left Canada in 1996 and the US after 1998. Production continued in Japan until August 2002, when emissions rules ended it."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "An A80 at the 2026 Los Angeles Auto Show"
+    },
     "match": [
       "Toyota Supra"
     ]

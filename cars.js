@@ -9046,7 +9046,8 @@ const CARS = [
     "successor": null,
     "alongside": [
       {
-        "name": "Subaru BRZ (second generation)"
+        "name": "Subaru BRZ (second generation)",
+        "id": "subaru-brz-zd8"
       }
     ],
     "quick": "The second-generation 86, with a 2.4-liter boxer that finally gives it midrange pull. Still light, still rear-drive, still available with a manual, and still one of the purest new sports cars you can buy for the money.",
@@ -67226,6 +67227,662 @@ const CARS = [
     "photo": {
       "credit": "Carveyance",
       "caption": "A white Seltos at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "subaru-forester-sl",
+    "family": null,
+    "name": "Subaru Forester (SL)",
+    "aka": [
+      "Forester Hybrid",
+      "Forester Wilderness"
+    ],
+    "make": "Subaru",
+    "maker": "Subaru Corporation (Gunma, Japan; Lafayette, Indiana)",
+    "country": "Japan / United States",
+    "years": "2024–present",
+    "start": 2024,
+    "end": null,
+    "shop": null,
+    "body": "4-door compact SUV",
+    "engine": "2.5-liter flat-4, gas or hybrid",
+    "drive": "All-wheel drive",
+    "gearbox": "CVT",
+    "specsFor": "2026 Forester Premium, 2.5",
+    "power": {
+      "hp": 180,
+      "note": "With 178 lb-ft",
+      "src": "https://www.edmunds.com/subaru/forester/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1619,
+      "lb": 3569,
+      "note": "Curb, Premium",
+      "src": "https://www.edmunds.com/subaru/forester/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Subaru hasn't published one"
+    },
+    "mpg": {
+      "combined": 29,
+      "city": 26,
+      "hwy": 33,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Premium (via Edmunds)",
+      "src": "https://www.edmunds.com/subaru/forester/2026/features-specs/"
+    },
+    "built": {
+      "count": 350591,
+      "approx": true,
+      "note": "US sales, 2024–2025; the first months include the last fifth-generation cars",
+      "src": "https://en.wikipedia.org/wiki/Subaru_Forester"
+    },
+    "versions": [
+      {
+        "name": "2.5",
+        "detail": "From $29,995"
+      },
+      {
+        "name": "Hybrid",
+        "detail": "On sale from February 2025; a Hybrid Wilderness follows for 2027"
+      },
+      {
+        "name": "Wilderness",
+        "detail": "Gets 9.3 inches of ground clearance, all-terrain tires and a 3,500-lb tow rating"
+      }
+    ],
+    "predecessor": {
+      "name": "Subaru Forester (SK)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The sixth-generation Forester, revealed at the 2023 Los Angeles Auto Show, offered as a hybrid from 2025 and, since the 2026 model year, built in Indiana for the US.",
+    "story": [
+      "Subaru revealed the sixth-generation Forester at the Los Angeles Auto Show on November 16, 2023. It stays on the Subaru Global Platform, made 10% stiffer, and US models use a 180-hp, 2.5-liter flat-4 with a CVT and all-wheel drive. A hybrid with the same 2.5-liter engine went on sale in February 2025, and a Wilderness version, with 9.3 inches of ground clearance and all-terrain tires, followed as a 2026 model.",
+      "From the 2026 model year, Foresters for the US are built at Subaru of Indiana Automotive in Lafayette, Indiana, rather than in Japan. A Forester Hybrid Wilderness was unveiled at the New York auto show on April 1, 2026, for the 2027 model year. US sales were 175,521 in 2024 and 175,070 in 2025, and a 2026 Forester starts at $29,995. The green Forester in the photo sat on Subaru's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A green Forester at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "subaru-crosstrek-3rd-gen",
+    "family": null,
+    "name": "Subaru Crosstrek (third generation)",
+    "aka": [
+      "Crosstrek Hybrid",
+      "Crosstrek Wilderness"
+    ],
+    "make": "Subaru",
+    "maker": "Subaru Corporation (Gunma, Japan; Lafayette, Indiana)",
+    "country": "Japan / United States",
+    "years": "2022–present",
+    "start": 2022,
+    "end": null,
+    "shop": null,
+    "body": "5-door small SUV",
+    "engine": "2.0- or 2.5-liter flat-4, or 2.5-liter hybrid",
+    "drive": "All-wheel drive",
+    "gearbox": "CVT",
+    "specsFor": "2026 Crosstrek Premium, 2.5",
+    "power": {
+      "hp": 180,
+      "note": "With 178 lb-ft",
+      "src": "https://www.edmunds.com/subaru/crosstrek/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1499,
+      "lb": 3304,
+      "note": "Curb, Premium",
+      "src": "https://www.edmunds.com/subaru/crosstrek/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Subaru hasn't published one"
+    },
+    "mpg": {
+      "combined": 29,
+      "city": 26,
+      "hwy": 33,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Premium (via Edmunds)",
+      "src": "https://www.edmunds.com/subaru/crosstrek/2026/features-specs/"
+    },
+    "built": {
+      "count": 532728,
+      "approx": false,
+      "note": "US sales, 2023–2025",
+      "src": "https://en.wikipedia.org/wiki/Subaru_Crosstrek"
+    },
+    "versions": [
+      {
+        "name": "2.5",
+        "detail": "Rated at 182 hp through 2025 and 180 hp from 2026"
+      },
+      {
+        "name": "Hybrid",
+        "detail": "New for 2026, built in Japan",
+        "power": {
+          "hp": 194,
+          "note": "Combined",
+          "src": "https://en.wikipedia.org/wiki/Subaru_Crosstrek"
+        }
+      },
+      {
+        "name": "Wilderness",
+        "detail": "Gets 9.3 inches of ground clearance and a 3,500-lb tow rating"
+      }
+    ],
+    "predecessor": {
+      "name": "Subaru Crosstrek (second generation)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The third-generation Crosstrek, Subaru's small all-wheel-drive SUV, offered as a rugged Wilderness and, from 2026, as a 194-hp hybrid.",
+    "story": [
+      "Subaru revealed the third-generation Crosstrek in Japan on September 15, 2022, and the North American version at the Chicago Auto Show on February 9, 2023. A Wilderness version, shown in New York that April, adds 9.3 inches of ground clearance, a 700-lb roof-rack rating and a 3,500-lb tow rating. Subaru of Indiana Automotive in Lafayette, Indiana, began building 2.5-liter Crosstreks on May 17, 2023, and for 2026 every non-hybrid US Crosstrek comes from there.",
+      "The Crosstrek Hybrid, new for 2026 and built in Japan, pairs an Atkinson-cycle 2.5-liter with an electric motor for 194 hp. US sales rose from 159,193 in 2023 to 191,724 in 2025, ahead of the Forester's 175,070. A 2026 Crosstrek starts at $26,995. The tan Crosstrek in the photo, with a roof box and yellow fog lights, sat on Subaru's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A tan Crosstrek at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "subaru-outback-7th-gen",
+    "family": null,
+    "name": "Subaru Outback (seventh generation)",
+    "aka": [
+      "Outback Wilderness",
+      "Outback XT"
+    ],
+    "make": "Subaru",
+    "maker": "Subaru Corporation",
+    "country": "Japan / United States",
+    "years": "2025–present",
+    "start": 2025,
+    "end": null,
+    "shop": null,
+    "body": "5-door crossover SUV",
+    "engine": "2.5-liter flat-4 or 2.4-liter turbo flat-4",
+    "drive": "All-wheel drive",
+    "gearbox": "CVT",
+    "specsFor": "2026 Outback Premium, 2.5",
+    "power": {
+      "hp": 180,
+      "note": "With 178 lb-ft",
+      "src": "https://www.edmunds.com/subaru/outback/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1697,
+      "lb": 3741,
+      "note": "Curb, Premium",
+      "src": "https://www.edmunds.com/subaru/outback/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Subaru hasn't published one"
+    },
+    "mpg": {
+      "combined": 27,
+      "city": 25,
+      "hwy": 31,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Premium (via Edmunds)",
+      "src": "https://www.edmunds.com/subaru/outback/2026/features-specs/"
+    },
+    "built": {
+      "na": "On sale since late 2025; no generation total yet"
+    },
+    "versions": [
+      {
+        "name": "2.5",
+        "detail": "From $34,995"
+      },
+      {
+        "name": "2.4 turbo",
+        "detail": "XT and Wilderness models",
+        "power": {
+          "hp": 260,
+          "note": "With 277 lb-ft",
+          "src": "https://media.subaru.com/pressrelease/2309/1/subaru-debuts-all-new-2026-outback-bold-new"
+        }
+      },
+      {
+        "name": "Wilderness",
+        "detail": "Turbo only, with all-terrain tires and a 3,500-lb tow rating"
+      }
+    ],
+    "predecessor": {
+      "name": "Subaru Outback (sixth generation)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The seventh-generation Outback, revealed in 2025 for the nameplate's 30th anniversary, which trades the raised-wagon look for a boxier, taller SUV shape.",
+    "story": [
+      "Subaru revealed the seventh-generation Outback at the New York auto show on April 16, 2025, 30 years after the first one went on sale; more than 3 million have been sold in the US. The raised wagon became a boxier crossover SUV with a taller roof, and it no longer shares a platform with a sedan, since the Legacy was dropped in 2025.",
+      "It keeps a familiar pair of engines: a 180-hp, 2.5-liter flat-4, or a 260-hp, 2.4-liter turbo for the XT and Wilderness models, both with a CVT and all-wheel drive. Inside, a 12.1-inch touchscreen sits beside a 12.3-inch digital gauge cluster. The new Outback went on sale in late 2025, and a 2026 Outback starts at $34,995. The black Outback in the photo sat on Subaru's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A black Outback at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "subaru-trailseeker",
+    "family": null,
+    "name": "Subaru Trailseeker",
+    "aka": [
+      "Subaru E-Outback"
+    ],
+    "make": "Subaru",
+    "maker": "Subaru Corporation, with Toyota",
+    "country": "Japan",
+    "years": "2026–present",
+    "start": 2026,
+    "end": null,
+    "shop": null,
+    "body": "5-door electric crossover",
+    "engine": "2 electric motors",
+    "drive": "All-wheel drive",
+    "gearbox": "Single-speed",
+    "specsFor": "2026 Trailseeker Premium",
+    "power": {
+      "hp": 375,
+      "note": "Dual motors",
+      "src": "https://www.edmunds.com/subaru/trailseeker/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2025,
+      "lb": 4465,
+      "note": "Curb, Premium",
+      "src": "https://www.edmunds.com/subaru/trailseeker/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Subaru hasn't published one"
+    },
+    "mpg": {
+      "combined": 117,
+      "city": 126,
+      "hwy": 107,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "EPA, 2026 Premium, with 281 miles of range (via Edmunds)",
+      "src": "https://www.edmunds.com/subaru/trailseeker/2026/features-specs/"
+    },
+    "built": {
+      "na": "Just launched; Subaru hasn't published totals"
+    },
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Toyota bZ Woodland",
+        "id": "toyota-bz-woodland"
+      },
+      {
+        "name": "Subaru Solterra",
+        "id": "subaru-solterra"
+      }
+    ],
+    "quick": "A longer, all-wheel-drive electric wagon built on the Solterra, introduced in 2025 and sold in Europe as the E-Outback; its Toyota twin is the bZ Woodland.",
+    "story": [
+      "Subaru introduced the Trailseeker on April 16, 2025, as a longer version of its electric Solterra, built on the platform Subaru and Toyota developed together. It is 4,845 mm (190.7 in) long, comes only with all-wheel drive, and can tow 3,500 lb. Toyota sells the same car as the bZ Woodland, and in Europe Subaru calls it the E-Outback.",
+      "In the US, a 2026 Trailseeker Premium has 2 motors with 375 hp, a 74.7-kWh battery and an EPA range of 281 miles, and starts at $39,995. Japanese pre-orders opened on April 9, 2026. The gray Trailseeker in the photo, with gear on its roof rack, sat on Subaru's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A gray Trailseeker at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "subaru-uncharted",
+    "family": null,
+    "name": "Subaru Uncharted",
+    "aka": [
+      "Uncharted EV"
+    ],
+    "make": "Subaru",
+    "maker": "Subaru Corporation, with Toyota (Japan)",
+    "country": "Japan",
+    "years": "2026–present",
+    "start": 2026,
+    "end": null,
+    "shop": null,
+    "body": "5-door small electric crossover",
+    "engine": "1 or 2 electric motors",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "Single-speed",
+    "specsFor": "2026 Uncharted Premium FWD",
+    "power": {
+      "hp": 221,
+      "note": "Single motor",
+      "src": "https://www.edmunds.com/subaru/uncharted/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1880,
+      "lb": 4145,
+      "note": "Curb, Premium FWD",
+      "src": "https://www.edmunds.com/subaru/uncharted/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced figure for this version"
+    },
+    "top": {
+      "na": "Subaru hasn't published one"
+    },
+    "mpg": {
+      "combined": 129,
+      "city": 140,
+      "hwy": 118,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "EPA, 2026 Premium FWD, with 308 miles of range (via Edmunds)",
+      "src": "https://www.edmunds.com/subaru/uncharted/2026/features-specs/"
+    },
+    "built": {
+      "na": "On sale since early 2026; Subaru hasn't published totals"
+    },
+    "versions": [
+      {
+        "name": "Premium FWD",
+        "detail": "Single motor; from $34,995"
+      },
+      {
+        "name": "Sport and GT",
+        "detail": "Dual motors and all-wheel drive; under 5 seconds to 60 mph, per Subaru; from $39,795",
+        "power": {
+          "hp": 338,
+          "note": "",
+          "src": "https://media.subaru.com/pressrelease/2403/1/all-new-2026-subaru-uncharted-ev-arrives-more"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Toyota C-HR (electric)",
+        "id": "toyota-c-hr-ev"
+      }
+    ],
+    "quick": "Subaru's smallest electric crossover, revealed in 2025 and sold from early 2026, nearly 7 inches shorter than the Solterra and offered with front- or all-wheel drive.",
+    "story": [
+      "Subaru unveiled the Uncharted in New York on July 17, 2025, as its first compact electric crossover. It shares its basic design with Toyota's electric C-HR and is assembled in Japan. Every version has a 74.7-kWh battery; the front-drive Premium makes 221 hp and the dual-motor Sport and GT make 338 hp, with 0 to 60 mph in under 5 seconds, according to Subaru.",
+      "It is nearly 7 inches shorter than the Solterra but still has 8.2 inches of ground clearance and more than 25 cubic feet of cargo space behind the rear seats. Prices announced in December 2025 start at $34,995, plus $1,450 for delivery, and the front-drive Premium is EPA-rated at 308 miles. The orange Uncharted in the photo sat on Subaru's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "An orange Uncharted at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "subaru-solterra",
+    "family": null,
+    "name": "Subaru Solterra",
+    "aka": [
+      "Solterra XT"
+    ],
+    "make": "Subaru",
+    "maker": "Subaru Corporation, with Toyota",
+    "country": "Japan",
+    "years": "2022–present",
+    "start": 2022,
+    "end": null,
+    "shop": null,
+    "body": "5-door electric crossover",
+    "engine": "2 electric motors",
+    "drive": "All-wheel drive",
+    "gearbox": "Single-speed",
+    "specsFor": "2026 Solterra Premium",
+    "power": {
+      "hp": 233,
+      "note": "Dual motors",
+      "src": "https://www.edmunds.com/subaru/solterra/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1994,
+      "lb": 4395,
+      "note": "Curb, Premium",
+      "src": "https://www.edmunds.com/subaru/solterra/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Subaru hasn't published one"
+    },
+    "mpg": {
+      "combined": 120,
+      "city": 131,
+      "hwy": 109,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "EPA, 2026 Premium, with 288 miles of range (via Edmunds)",
+      "src": "https://www.edmunds.com/subaru/solterra/2026/features-specs/"
+    },
+    "built": {
+      "na": "No sourced total"
+    },
+    "versions": [
+      {
+        "name": "Premium",
+        "detail": "From $38,495"
+      },
+      {
+        "name": "XT",
+        "detail": "Stronger motors, new for the 2026 facelift",
+        "power": {
+          "hp": 338,
+          "note": "",
+          "src": "https://en.wikipedia.org/wiki/Subaru_Solterra"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Toyota bZ4X",
+        "id": "toyota-bz4x"
+      }
+    ],
+    "quick": "Subaru's first electric car, co-developed with Toyota and sold since 2022 alongside the bZ4X, with a 2026 facelift that added power, battery and range.",
+    "story": [
+      "Subaru announced the Solterra name on May 11, 2021, and the car went on sale in mid-2022 as its first electric model. It is a twin of the Toyota bZ4X, built on the e-TNGA platform the 2 companies developed together, with Subaru contributing the all-wheel-drive system and work on crash safety.",
+      "A facelift for 2026, shown at the New York auto show in April 2025, brought a new front end, stronger motors with 233 hp, a 74.7-kWh battery and about 25% more range, plus a dual-motor XT with 338 hp. A 2026 Solterra Premium is EPA-rated at 288 miles and starts at $38,495. The black Solterra in the photo sat on Subaru's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A black Solterra at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "subaru-brz-zd8",
+    "family": null,
+    "name": "Subaru BRZ (ZD8)",
+    "aka": [
+      "BRZ tS"
+    ],
+    "make": "Subaru",
+    "maker": "Subaru Corporation (Ōta, Gunma, Japan)",
+    "country": "Japan",
+    "years": "2021–present",
+    "start": 2021,
+    "end": null,
+    "shop": null,
+    "body": "2-door sports coupe",
+    "engine": "2.4-liter flat-4",
+    "drive": "Rear-wheel drive",
+    "gearbox": "6-speed manual or 6-speed automatic",
+    "specsFor": "2026 BRZ tS, 6-speed manual",
+    "power": {
+      "hp": 228,
+      "note": "With 184 lb-ft",
+      "src": "https://www.edmunds.com/subaru/brz/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1293,
+      "lb": 2851,
+      "note": "Curb, tS",
+      "src": "https://www.edmunds.com/subaru/brz/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Subaru hasn't published one"
+    },
+    "mpg": {
+      "combined": 22,
+      "city": 20,
+      "hwy": 27,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 tS, manual (via Edmunds)",
+      "src": "https://www.edmunds.com/subaru/brz/2026/features-specs/"
+    },
+    "built": {
+      "count": 13760,
+      "approx": false,
+      "note": "US sales, 2022–2025",
+      "src": "https://en.wikipedia.org/wiki/Subaru_BRZ"
+    },
+    "versions": [
+      {
+        "name": "tS",
+        "detail": "Manual only; added for 2024"
+      },
+      {
+        "name": "Limited",
+        "detail": "From $35,860 with the manual"
+      }
+    ],
+    "predecessor": {
+      "name": "Subaru BRZ (first generation)",
+      "id": null
+    },
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Toyota GR86",
+        "id": "toyota-gr86-zn8"
+      }
+    ],
+    "quick": "The second-generation BRZ, Subaru's rear-drive sports coupe built alongside its Toyota twin, the GR86, with a 228-hp, 2.4-liter flat-4.",
+    "story": [
+      "The second-generation BRZ debuted on November 18, 2020, and went on sale in the US in late 2021; its Toyota twin, the GR86, followed on April 5, 2021. The 2 share a structure that borrows from the Subaru Global Platform and a 2.4-liter flat-4 that makes 228 hp at 7,000 rpm and 184 lb-ft, driving the rear wheels through a 6-speed manual or automatic.",
+      "The manual-only BRZ tS arrived for 2024. The BRZ has always sold in small numbers next to its twin: 2,882 in the US in 2025, against 9,940 GR86s. A 2026 BRZ Limited with the manual starts at $35,860. The white BRZ in the photo sat on Subaru's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A white BRZ at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "subaru-wrx-vb",
+    "family": null,
+    "name": "Subaru WRX (VB)",
+    "aka": [
+      "WRX tS"
+    ],
+    "make": "Subaru",
+    "maker": "Subaru Corporation (Ōta, Gunma, Japan)",
+    "country": "Japan",
+    "years": "2021–present",
+    "start": 2021,
+    "end": null,
+    "shop": null,
+    "body": "4-door sports sedan",
+    "engine": "2.4-liter turbo flat-4",
+    "drive": "All-wheel drive",
+    "gearbox": "6-speed manual or CVT (Subaru Performance Transmission)",
+    "specsFor": "2026 WRX Premium, 6-speed manual",
+    "power": {
+      "hp": 271,
+      "note": "With 258 lb-ft",
+      "src": "https://www.edmunds.com/subaru/wrx/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1520,
+      "lb": 3351,
+      "note": "Curb, Premium",
+      "src": "https://www.edmunds.com/subaru/wrx/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Subaru hasn't published one"
+    },
+    "mpg": {
+      "combined": 22,
+      "city": 19,
+      "hwy": 26,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Premium, manual (via Edmunds)",
+      "src": "https://www.edmunds.com/subaru/wrx/2026/features-specs/"
+    },
+    "built": {
+      "count": 72860,
+      "approx": false,
+      "note": "US sales, 2022–2025",
+      "src": "https://en.wikipedia.org/wiki/Subaru_WRX"
+    },
+    "versions": [
+      {
+        "name": "Premium",
+        "detail": "With the 6-speed manual"
+      },
+      {
+        "name": "tS",
+        "detail": "Tuned by STI, with Brembo brakes; replaced the TR for 2025; $44,995"
+      }
+    ],
+    "predecessor": {
+      "name": "Subaru WRX (VA)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The fifth-generation WRX, Subaru's turbocharged all-wheel-drive sports sedan, with a 271-hp, 2.4-liter flat-4 and a manual still on offer.",
+    "story": [
+      "The WRX began in 1992 as a version of the Impreza built for the World Rally Championship, and Subaru says the name stands for World Rally eXperimental. The fifth generation was revealed on September 10, 2021, after the New York auto show where it was meant to debut was canceled. It is built in Ōta, Gunma, Japan, and uses a 2.4-liter turbo flat-4 with 271 hp and 258 lb-ft, driving all 4 wheels through a 6-speed manual or a CVT that Subaru calls the Subaru Performance Transmission.",
+      "For 2025 the tS, tuned by STI and fitted with Brembo brakes, replaced the TR. US sales of this generation peaked at 24,681 in 2023 and fell to 10,930 in 2025. A 2026 WRX starts at $32,495. The blue WRX in the photo sat on Subaru's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A blue WRX at the 2026 Los Angeles Auto Show"
     },
     "match": []
   }

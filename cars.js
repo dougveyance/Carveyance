@@ -988,11 +988,8 @@ const CARS = [
       "the-shape-children-draw"
     ],
     "photo": {
-      "file": "1999 Lotus Esprit V8 type 918.jpg",
-      "credit": "Mr.choppers",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "pos": ""
+      "credit": "Carveyance",
+      "caption": "A silver Esprit V8 at the 2026 Los Angeles Auto Show"
     },
     "match": [
       "Lotus Esprit V8",
@@ -4983,11 +4980,8 @@ const CARS = [
       "daily-double"
     ],
     "photo": {
-      "file": "Chevrolet Corvette Grand Sport Coupé (C8, 2026) (55208173086).jpg",
-      "credit": "Charles from Port Chester, New York",
-      "license": "CC0",
-      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "pos": ""
+      "credit": "Carveyance",
+      "caption": "A gray Grand Sport convertible at the 2026 Los Angeles Auto Show"
     },
     "match": [
       "Chevrolet Corvette Grand Sport"
@@ -5720,11 +5714,8 @@ const CARS = [
       "the-three-row-hot-rod"
     ],
     "photo": {
-      "file": "Dodge Durango SRT Hellcat MYLE Festival 2025 DSC 9644.jpg",
-      "credit": "Alexander Migl",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "pos": ""
+      "credit": "Carveyance",
+      "caption": "A Durango SRT at the 2026 Los Angeles Auto Show"
     },
     "match": []
   },
@@ -5801,11 +5792,8 @@ const CARS = [
       "herringbone"
     ],
     "photo": {
-      "file": "Citroen DS Classic-Days 2022 IMG 7189.jpg",
-      "credit": "Alexander Migl",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "pos": ""
+      "credit": "Carveyance",
+      "caption": "A gold DS with directional headlights at the 2026 Los Angeles Auto Show"
     },
     "match": [
       "Citroën DS"
@@ -6120,11 +6108,8 @@ const CARS = [
       "ghost-run"
     ],
     "photo": {
-      "file": "1992 Lancia Delta Integrale Evoluzione in Black Mica, front right.jpg",
-      "credit": "Mr.choppers",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "pos": ""
+      "credit": "Carveyance",
+      "caption": "A red Integrale Evoluzione at the 2026 Los Angeles Auto Show"
     },
     "match": [
       "Lancia Delta HF Integrale",
@@ -36428,7 +36413,7 @@ const CARS = [
     },
     "successor": {
       "name": "Ford Model B and Model 18 V8",
-      "id": null
+      "id": "ford-model-18-1932"
     },
     "quick": "The car that followed the unfollowable: Ford shut down the Model T, retooled for 6 months, and sold 4.86 million Model As in 4 years at $385 to $570. Millions of Americans learned to drive a clutch in one.",
     "story": [
@@ -40538,7 +40523,7 @@ const CARS = [
     "predecessor": null,
     "successor": {
       "name": "Fiat Nuova 500",
-      "id": null
+      "id": "fiat-500-nuova"
     },
     "quick": "The smallest mass-produced car in the world when it appeared in 1936: a real car in miniature — water-cooled 4, hydraulic brakes, independent front suspension — that put Italy on wheels. Italians named it the little mouse.",
     "story": [
@@ -53615,7 +53600,7 @@ const CARS = [
     ],
     "predecessor": {
       "name": "Ford Model 18 and Model B (1932)",
-      "id": null
+      "id": "ford-model-18-1932"
     },
     "successor": {
       "name": "Ford Model 48 (1935)",
@@ -61695,5 +61680,1599 @@ const CARS = [
     "match": [
       "Lincoln Navigator"
     ]
+  },
+  {
+    "id": "acura-integra-type-r-dc2",
+    "family": null,
+    "name": "Acura Integra Type R (DC2)",
+    "aka": [
+      "Honda Integra Type R",
+      "Integra Type R"
+    ],
+    "make": "Acura",
+    "maker": "Honda (Suzuka, Japan)",
+    "country": "Japan",
+    "years": "1997–2001",
+    "start": 1997,
+    "end": 2001,
+    "shop": null,
+    "body": "3-door hatchback coupe",
+    "engine": "1.8-liter DOHC VTEC inline-4",
+    "drive": "Front-wheel drive",
+    "gearbox": "5-speed manual, limited-slip differential",
+    "specsFor": "2001 Integra Type R (US)",
+    "power": {
+      "hp": 195,
+      "note": "At 8,000 rpm, Acura's figure",
+      "src": "https://acuranews.com/en-US/releases/release-038578562975f17ab17410004c34c8a5-2001-acura-integra-type-r-specifications"
+    },
+    "weight": {
+      "kg": 1197,
+      "lb": 2639,
+      "note": "Curb, Acura's figure",
+      "src": "https://acuranews.com/en-US/releases/release-038578562975f17ab17410004c34c8a5-2001-acura-integra-type-r-specifications"
+    },
+    "zero60": {
+      "sec": 7.0,
+      "kind": "tested",
+      "note": "The Auto Channel road test, 1997",
+      "src": "https://www.theautochannel.com/vehicles/new/reviews/1997/russ091997.html"
+    },
+    "top": {
+      "na": "Acura published no top speed"
+    },
+    "mpg": {
+      "combined": 24,
+      "city": 22,
+      "hwy": 28,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2001 1.8 VTEC manual (listed with the GS-R)",
+      "src": "https://www.fueleconomy.gov/feg/noframes/16490.shtml"
+    },
+    "built": {
+      "count": 10409,
+      "approx": false,
+      "note": "US sales: 1997, 1998, 2000 and 2001",
+      "src": "https://www.hagerty.com/media/?p=185725"
+    },
+    "versions": [
+      {
+        "name": "2000–2001",
+        "detail": "Phoenix Yellow and black pearl join the range; there was no 1999 car"
+      },
+      {
+        "name": "1997–1998",
+        "detail": "Championship White only"
+      }
+    ],
+    "predecessor": null,
+    "successor": {
+      "name": "Acura RSX Type-S",
+      "id": null
+    },
+    "quick": "Honda's Type R treatment applied to the Integra: a 195-hp, 8,400-rpm 1.8-liter in a stripped, stiffened front-drive coupe. Acura sold barely 10,000 in the US, and it is still the front-drive car the others get measured against.",
+    "story": [
+      "On paper the Type R barely looked different from the Integra GS-R it was based on. The difference was in how it was built. Honda polished the intake ports by hand and fitted higher-lift cams, lighter intake valves, high-compression pistons and a forged crankshaft, then added a lighter flywheel, closer gear ratios, a limited-slip differential, a stiffer body and bigger brakes, and took comfort features out. The engine made its 195 hp at 8,000 rpm and kept pulling to an 8,400-rpm redline, with just 130 lb-ft of torque, peaking at 7,500 rpm. Below the top third of the tachometer it felt like a nice Integra. Above it, it felt like a race car, and the front end turned in and held on in a way front-drive cars weren't supposed to.",
+      "Acura priced the first cars at $23,100 in 1997, about $47,500 in 2026 dollars, and sold only 10,409 across 4 model years, with no 1999 car at all. The 1997 and 1998 cars came only in Championship White, and Phoenix Yellow arrived for 2000. Owners raced them and modified them, which is why clean, original examples are scarce, and Hagerty's value for a first-year car in excellent condition rose about 60 percent between 2018 and 2023. The Phoenix Yellow car in the photo sat on Acura's stand at the 2026 Los Angeles Auto Show, where it shared the floor with the 2027 Integra Type S Heritage Edition, painted to match it for the Type R's 30th US anniversary."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A Phoenix Yellow Type R at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "ferrari-f355",
+    "family": null,
+    "name": "Ferrari F355",
+    "aka": [
+      "F355 Berlinetta",
+      "F355 GTS",
+      "F355 Spider",
+      "F355 F1",
+      "355"
+    ],
+    "make": "Ferrari",
+    "maker": "Ferrari (Maranello)",
+    "country": "Italy",
+    "years": "1994–1999",
+    "start": 1994,
+    "end": 1999,
+    "shop": {
+      "list": "collector"
+    },
+    "body": "2-door coupe, targa (GTS), convertible (Spider)",
+    "engine": "3.5-liter V8, 5 valves per cylinder",
+    "drive": "Rear-wheel drive",
+    "gearbox": "6-speed manual; 6-speed F1 automated manual (1997 on)",
+    "specsFor": "F355 Berlinetta, 6-speed manual",
+    "power": {
+      "hp": 375,
+      "note": "380 PS at 8,250 rpm, Ferrari's figure",
+      "src": "https://en.wikipedia.org/wiki/Ferrari_F355"
+    },
+    "weight": {
+      "kg": 1483,
+      "lb": 3270,
+      "note": "Curb, lightest version",
+      "src": "https://en.wikipedia.org/wiki/Ferrari_F355"
+    },
+    "zero60": {
+      "sec": 4.5,
+      "kind": "tested",
+      "note": "Car and Driver test",
+      "src": "https://en.wikipedia.org/wiki/Ferrari_F355"
+    },
+    "top": {
+      "mph": 179,
+      "kind": "tested",
+      "note": "Car and Driver test, at the rev limiter",
+      "src": "https://en.wikipedia.org/wiki/Ferrari_F355"
+    },
+    "mpg": {
+      "combined": 11,
+      "city": 9,
+      "hwy": 14,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 1997 F355, 6-speed manual",
+      "src": "https://www.fueleconomy.gov/feg/noframes/13259.shtml"
+    },
+    "built": {
+      "count": 11273,
+      "approx": false,
+      "note": "All bodies, 1994–1999",
+      "src": "https://en.wikipedia.org/wiki/Ferrari_F355"
+    },
+    "versions": [
+      {
+        "name": "Berlinetta",
+        "detail": "Fixed-roof coupe, 4,871 built"
+      },
+      {
+        "name": "GTS",
+        "detail": "Removable targa roof panel, 2,577 built"
+      },
+      {
+        "name": "Spider",
+        "detail": "Convertible, 3,717 built"
+      },
+      {
+        "name": "F1 (1997)",
+        "detail": "Automated manual with paddles behind the wheel"
+      }
+    ],
+    "predecessor": {
+      "name": "Ferrari 348",
+      "id": null
+    },
+    "successor": {
+      "name": "Ferrari 360 Modena",
+      "id": null
+    },
+    "quick": "The F355 replaced the 348 in 1994 with a 375-hp, 3.5-liter V8 carrying 5 valves per cylinder and a body shaped in the wind tunnel. From 1997 it could be ordered with paddle shifters, and it became the most-produced Ferrari up to that time.",
+    "story": [
+      "The F355 arrived in May 1994 with a bigger V8 and a new cylinder head carrying 5 valves per cylinder. Ferrari fitted titanium connecting rods and dry-sump oiling and tuned it to make its peak 375 hp at 8,250 rpm, so the best part of every gear happens close to the top. Maurizio Corbi drew the body at Pininfarina, and it spent more than 1,300 hours in the wind tunnel, which shows in how clean it is: no tall wing, no tacked-on scoops. Car and Driver ran one to 60 mph in 4.5 seconds and to 179 mph, where it simply ran out of revs.",
+      "In 1997 Ferrari added the F1 option, an automated manual worked by paddles behind the steering wheel, borrowed in spirit from its Formula 1 cars. Most buyers still chose the open-gated 6-speed manual: of 11,273 cars built across Berlinetta, GTS targa and Spider bodies, roughly 8,500 were manuals. That total made the F355 Ferrari's most-produced model up to that point, and for many people it is still the car they picture when they think of a 1990s Ferrari. The red F355 in the photo sat in the collector hall at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A red F355 at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "ferrari-308-gtb-gts",
+    "family": null,
+    "name": "Ferrari 308 GTB/GTS",
+    "aka": [
+      "Ferrari 308",
+      "308 GTB",
+      "308 GTS",
+      "308 GTBi",
+      "308 GTSi",
+      "308 Quattrovalvole"
+    ],
+    "make": "Ferrari",
+    "maker": "Ferrari (Maranello)",
+    "country": "Italy",
+    "years": "1975–1985",
+    "start": 1975,
+    "end": 1985,
+    "shop": null,
+    "body": "2-door coupe (GTB), targa (GTS)",
+    "engine": "2.9-liter V8",
+    "drive": "Rear-wheel drive",
+    "gearbox": "5-speed manual",
+    "specsFor": "308 GTB/GTS Quattrovalvole (Europe)",
+    "power": {
+      "hp": 240,
+      "note": "At 7,000 rpm, Ferrari's figure; US cars 235",
+      "src": "https://www.ferrari.com/en-BR/auto/308-gts-quattrovalvole"
+    },
+    "weight": {
+      "na": "Ferrari lists no weight for the Quattrovalvole"
+    },
+    "zero60": {
+      "sec": 6.1,
+      "kind": "tested",
+      "note": "Motor Sport test, March 1983",
+      "src": "https://www.motorsportmagazine.com/archive/article/march-1983/53/putting-punch-prancing-horse/"
+    },
+    "top": {
+      "mph": 150,
+      "kind": "claimed",
+      "note": "\"Fractionally over 150 mph,\" per Motor Sport",
+      "src": "https://www.motorsportmagazine.com/archive/article/march-1983/53/putting-punch-prancing-horse/"
+    },
+    "mpg": {
+      "combined": 11,
+      "city": 9,
+      "hwy": 15,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 1985 308 (US), 5-speed manual",
+      "src": "https://www.fueleconomy.gov/feg/noframes/11.shtml"
+    },
+    "built": {
+      "count": 12143,
+      "approx": false,
+      "note": "All 308 GTB and GTS, 1975–1985",
+      "src": "https://en.wikipedia.org/wiki/Ferrari_308_GTB/GTS"
+    },
+    "versions": [
+      {
+        "name": "Quattrovalvole (1982)",
+        "detail": "4 valves per cylinder; power back up to 240 hp"
+      },
+      {
+        "name": "GTB (1975)",
+        "detail": "Carburetors; the first 808 had fiberglass bodies"
+      },
+      {
+        "name": "GTS (1977)",
+        "detail": "Removable targa roof panel"
+      },
+      {
+        "name": "GTBi / GTSi (1980)",
+        "detail": "Bosch fuel injection, less power"
+      }
+    ],
+    "predecessor": {
+      "name": "Dino 246 GT",
+      "id": null
+    },
+    "successor": {
+      "name": "Ferrari 328",
+      "id": null
+    },
+    "quick": "Leonardo Fioravanti's 308 GTB and GTS set the template for the mid-engine Ferrari V8 from 1975 to 1985. The 2.9-liter engine went from carburetors to fuel injection to 4 valves per cylinder, and a GTS spent 8 seasons on television in Magnum, P.I.",
+    "story": [
+      "The first 308 GTBs had bodies of glass-reinforced plastic, an unusual move for Ferrari, and 808 were built that way before steel took over in 1977 and added about 150 kg (331 lb). The targa-topped GTS followed that year and outsold the coupe from then on. In 1980 Bosch fuel injection replaced the 4 Weber carburetors, and the GTBi and GTSi lost a lot of their punch, with US cars rated at just over 200 hp. The fix came in 1982 with the Quattrovalvole, whose 4-valve heads brought European cars back to 240 hp and made the 308 feel like itself again.",
+      "Motor Sport's test car in 1983 reached 60 mph in 6.1 seconds, was credited with just over 150 mph, and impressed the magazine with how much better it was finished than the early cars. In Britain it cost £23,172, about $35,100 at the time and about $116,000 in 2026 dollars. On American television, Tom Selleck's Thomas Magnum drove a 308 GTS around Oahu from 1980 to 1988, which did more for the car's fame than any road test. About 12,100 GTBs and GTSs were built in all. The white 308 in the photo sat in the collector hall at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A white 308 at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "alfa-romeo-giulia-gt-105",
+    "family": null,
+    "name": "Alfa Romeo Giulia GT coupe (105 Series)",
+    "aka": [
+      "Giulia Sprint GT",
+      "Alfa Romeo GTV",
+      "GT 1300 Junior",
+      "Giulia GTA",
+      "1750 GTV",
+      "2000 GTV",
+      "Bertone coupe"
+    ],
+    "make": "Alfa Romeo",
+    "maker": "Alfa Romeo (Arese, Milan)",
+    "country": "Italy",
+    "years": "1963–1977",
+    "start": 1963,
+    "end": 1977,
+    "shop": null,
+    "body": "2-door coupe (also GTC convertible)",
+    "engine": "1.3- to 2.0-liter twin-cam inline-4",
+    "drive": "Rear-wheel drive",
+    "gearbox": "5-speed manual",
+    "specsFor": "Giulia Sprint GT, 1,570 cc (1963–1966)",
+    "power": {
+      "hp": 105,
+      "note": "106 PS DIN; 122 hp SAE gross",
+      "src": "https://en.wikipedia.org/wiki/Alfa_Romeo_105/115_Series_Coupés"
+    },
+    "weight": {
+      "na": "No sourced figure for the Sprint GT"
+    },
+    "zero60": {
+      "na": "No period 0–60 test found for the Sprint GT"
+    },
+    "top": {
+      "mph": 113,
+      "kind": "tested",
+      "note": "181.9 km/h, Quattroruote test, December 1964",
+      "src": "https://en.wikipedia.org/wiki/Alfa_Romeo_105/115_Series_Coupés"
+    },
+    "mpg": {
+      "na": "Sold before the EPA's current ratings began"
+    },
+    "built": {
+      "count": 224004,
+      "approx": true,
+      "note": "Main road versions; GTA and Zagato cars extra",
+      "src": "https://en.wikipedia.org/wiki/Alfa_Romeo_105/115_Series_Coupés"
+    },
+    "versions": [
+      {
+        "name": "Giulia Sprint GT (1963)",
+        "detail": "The original 1.6-liter step-front coupe"
+      },
+      {
+        "name": "GTA (1965)",
+        "detail": "Aluminum outer panels and a twin-plug head, built for racing"
+      },
+      {
+        "name": "GT 1300 Junior (1966)",
+        "detail": "Smaller engine, the best seller"
+      },
+      {
+        "name": "1750 GTV (1967)",
+        "detail": "1,779 cc, 120 hp"
+      },
+      {
+        "name": "2000 GTV (1971)",
+        "detail": "1,962 cc; SPICA injection in the US"
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "quick": "Giorgetto Giugiaro drew this coupe at Bertone, and Alfa Romeo built it from 1963 to 1977 with twin-cam engines from 1.3 to 2.0 liters. Sprint GT, GTV, GT Junior and GTA are all the same basic car, and together they ran to more than 220,000 copies.",
+    "story": [
+      "The early cars are known by their step front: the leading edge of the hood sits about 1 cm (0.4 in) above the nose, a small detail that makes the face instantly recognizable. Underneath was the running gear of the Giulia sedan, including its twin-cam 4-cylinder and a 5-speed gearbox. The 1,570-cc Sprint GT made 105 hp by the DIN rating, which was modest even then, but the car was light, precise and eager to rev, and Italy's Quattroruote clocked one at 181.9 km/h (113 mph) in 1964, just past the 180 km/h Alfa had promised.",
+      "The GTA of 1965 swapped the steel outer panels for aluminum, which is what Alleggerita, \"lightened,\" means, and added a twin-plug head; it was built to race and looks nearly identical to the road car. The GT 1300 Junior of 1966 became the biggest seller, with more than 91,000 built, and later 1750 and 2000 GTVs grew the engine, with US-market 2000 GTVs using SPICA mechanical fuel injection. Decades later these coupes remain among the most loved Alfas of all. The red step-front coupe in the photo, a four-leaf clover on its flank, sat in the collector hall at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A red step-front coupe at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "maserati-ghibli-am115",
+    "family": null,
+    "name": "Maserati Ghibli (AM115)",
+    "aka": [
+      "Maserati Ghibli (1967)",
+      "Ghibli Spyder",
+      "Ghibli SS"
+    ],
+    "make": "Maserati",
+    "maker": "Maserati (Modena)",
+    "country": "Italy",
+    "years": "1967–1973",
+    "start": 1967,
+    "end": 1973,
+    "shop": null,
+    "body": "2-door coupe, convertible (Spyder)",
+    "engine": "4.7- and 4.9-liter V8",
+    "drive": "Rear-wheel drive",
+    "gearbox": "5-speed manual",
+    "specsFor": "Ghibli 4.7 coupe",
+    "power": {
+      "hp": 330,
+      "note": "At 5,000 rpm",
+      "src": "https://www.ultimatecarpage.com/spec/5068/Maserati-Ghibli.html"
+    },
+    "weight": {
+      "kg": 1650,
+      "lb": 3638,
+      "note": "As listed by Ultimatecarpage",
+      "src": "https://www.ultimatecarpage.com/spec/5068/Maserati-Ghibli.html"
+    },
+    "zero60": {
+      "na": "No sourced period test"
+    },
+    "top": {
+      "mph": 165,
+      "kind": "claimed",
+      "note": "265 km/h",
+      "src": "https://www.ultimatecarpage.com/spec/5068/Maserati-Ghibli.html"
+    },
+    "mpg": {
+      "na": "Sold before the EPA's current ratings began"
+    },
+    "built": {
+      "count": 1170,
+      "approx": true,
+      "note": "Coupes, including the SS",
+      "src": "https://www.ultimatecarpage.com/spec/5068/Maserati-Ghibli.html"
+    },
+    "predecessor": null,
+    "successor": {
+      "name": "Maserati Khamsin",
+      "id": null
+    },
+    "quick": "Giorgetto Giugiaro drew the Ghibli at Ghia, and Maserati gave it a 4.7-liter, 330-hp V8 and a claimed 265 km/h (165 mph). It is one of the great front-engine GT shapes of the 1960s, and only about 1,170 coupes were made.",
+    "story": [
+      "Named for a hot desert wind, the Ghibli went on sale in 1967 and was long and very low for its day, with a nose that stretches far ahead of the windshield and headlights that pop up out of it. The V8 made 330 hp at 5,000 rpm with 393 Nm (290 lb-ft) of torque, through a 5-speed manual. At about 1,650 kg (3,638 lb) it was a car for covering big distances quickly rather than for tight mountain roads, and Maserati claimed 265 km/h (165 mph), which put it among the fastest cars a person could buy.",
+      "A convertible Spyder joined the coupe, and the later Ghibli SS used a 4.9-liter version of the V8. Production ran to about 1,170 coupes, including the SS, which makes the Ghibli rarer than most of its rivals and gives it a quieter reputation than it deserves. Maserati later reused the name for a 1990s coupe and a 2010s sedan, neither of which has much to do with this car. The blue coupe in the photo sat in the collector hall at the 2026 Los Angeles Auto Show, shot from the rear quarter so its long, sloping tail takes the spotlight."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A blue Ghibli coupe at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "bmw-m5-e28",
+    "family": null,
+    "name": "BMW M5 (E28)",
+    "aka": [
+      "E28 M5",
+      "BMW M5 (first generation)"
+    ],
+    "make": "BMW",
+    "maker": "BMW Motorsport (Munich and Garching)",
+    "country": "Germany",
+    "years": "1985–1988",
+    "start": 1985,
+    "end": 1988,
+    "shop": null,
+    "body": "4-door sedan",
+    "engine": "3.5-liter DOHC 24-valve inline-6",
+    "drive": "Rear-wheel drive",
+    "gearbox": "5-speed manual",
+    "specsFor": "1988 M5 (North America)",
+    "power": {
+      "hp": 256,
+      "note": "S38 with catalytic converter; Europe 282 hp",
+      "src": "https://en.wikipedia.org/wiki/BMW_M5"
+    },
+    "weight": {
+      "na": "No sourced curb weight"
+    },
+    "zero60": {
+      "sec": 6.7,
+      "kind": "estimated",
+      "note": "About 6.7 seconds, North American cars",
+      "src": "https://wiki.mye28.com/index.php?title=M5"
+    },
+    "top": {
+      "mph": 152,
+      "kind": "claimed",
+      "note": "About 152 mph (245 km/h)",
+      "src": "https://wiki.mye28.com/index.php?title=M5"
+    },
+    "mpg": {
+      "combined": 12,
+      "city": 9,
+      "hwy": 17,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 1988 5 Series 3.5 manual (the M5)",
+      "src": "https://www.fueleconomy.gov/feg/noframes/4370.shtml"
+    },
+    "built": {
+      "count": 2241,
+      "approx": false,
+      "note": "All E28 M5s; 1,340 for North America",
+      "src": "https://en.wikipedia.org/wiki/BMW_M5"
+    },
+    "predecessor": null,
+    "successor": {
+      "name": "BMW M5 (E34)",
+      "id": null
+    },
+    "quick": "The first M5 put the 24-valve straight-6 developed for BMW's M1 supercar into a plain-looking 5 Series sedan, assembled by hand by BMW Motorsport. Only 2,241 were made, 1,340 of them for North America.",
+    "story": [
+      "BMW Motorsport built the E28 M5 by hand, first at its Preussenstrasse works in Munich and then at Garching, and the recipe was simple: take the 3.5-liter, 24-valve straight-6 developed for the M1 and fit it to the mid-size 5 Series. European cars made 282 hp. North American cars, built for a single year from late 1986 with a catalytic converter, were rated at 256 hp. At launch it was billed as the fastest production sedan in the world, and it looked like nothing of the kind, with little to set it apart from an ordinary 5 Series beyond its wheels, spoilers and small badges. That restraint was the whole appeal.",
+      "The US car cost $46,500 in 1988, about $130,000 in 2026 dollars, which bought a sedan that would run to 60 mph in about 6.7 seconds and top out around 150 mph while carrying 4 adults and their luggage. It set the template every M5 since has followed, though the later cars became far more powerful and far less subtle. Of 2,241 built, 1,340 went to North America, which makes the E28 one of the rarer M cars here. The black M5 in the photo sat in the collector hall at the 2026 Los Angeles Auto Show, beside an art-painted BMW race car."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A black E28 M5 at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "bmw-2002",
+    "family": null,
+    "name": "BMW 2002",
+    "aka": [
+      "2002ti",
+      "2002tii",
+      "2002 Turbo",
+      "BMW 02 Series",
+      "BMW 2002 Touring"
+    ],
+    "make": "BMW",
+    "maker": "BMW (Munich)",
+    "country": "Germany",
+    "years": "1968–1976",
+    "start": 1968,
+    "end": 1976,
+    "shop": null,
+    "body": "2-door sedan; also Touring hatchback and convertible",
+    "engine": "2.0-liter inline-4",
+    "drive": "Rear-wheel drive",
+    "gearbox": "4-speed manual; 3-speed automatic (1969 on)",
+    "specsFor": "1968 2002, single carburetor",
+    "power": {
+      "hp": 100,
+      "note": "Motor Sport's figure for the 1968 car",
+      "src": "https://www.motorsportmagazine.com/archive/article/september-1968/42/road-impressions-of-the-bmw-2002/"
+    },
+    "weight": {
+      "na": "No sourced curb weight"
+    },
+    "zero60": {
+      "sec": 9.2,
+      "kind": "tested",
+      "note": "Motor Sport test, September 1968",
+      "src": "https://www.motorsportmagazine.com/archive/article/september-1968/42/road-impressions-of-the-bmw-2002/"
+    },
+    "top": {
+      "mph": 110,
+      "kind": "tested",
+      "note": "Motor Sport test, September 1968",
+      "src": "https://www.motorsportmagazine.com/archive/article/september-1968/42/road-impressions-of-the-bmw-2002/"
+    },
+    "mpg": {
+      "na": "Sold before the EPA's current ratings began"
+    },
+    "built": {
+      "count": 339092,
+      "approx": false,
+      "note": "Standard 2002 sedans; tii, Turbo and Touring counted separately",
+      "src": "https://en.wikipedia.org/wiki/BMW_02_Series"
+    },
+    "versions": [
+      {
+        "name": "2002 (1968)",
+        "detail": "Single carburetor, 100 hp"
+      },
+      {
+        "name": "2002ti",
+        "detail": "Twin carburetors, 120 PS"
+      },
+      {
+        "name": "2002tii (1971)",
+        "detail": "Mechanical fuel injection, 130 PS; 38,703 built"
+      },
+      {
+        "name": "2002 Turbo (1973)",
+        "detail": "170 PS; 1,672 built"
+      }
+    ],
+    "predecessor": {
+      "name": "BMW 1600-2",
+      "id": null
+    },
+    "successor": {
+      "name": "BMW 3 Series (E21)",
+      "id": null
+    },
+    "quick": "A pair of BMW engineers each fitted a 2.0-liter engine to their own 1600-2, and the production car that followed in 1968 became the one that made BMW's name in America. Light, quick and practical, the 2002 is the ancestor of every 3 Series.",
+    "story": [
+      "The 2002 started as a private experiment. Helmut Werner Bönsch, BMW's head of product planning, and Alex von Falkenhausen, who designed the engine, each fitted the 2.0-liter 4-cylinder from BMW's bigger sedans to their own 2-door 1600-2, found they had done the same thing, and took the idea to the board together. At the same time BMW's US importer, Max Hoffman, was asking for something sportier to sell in America. The result, launched in 1968, put 100 hp into a small, light sedan, and Motor Sport's road test that year recorded 0 to 60 mph in 9.2 seconds and 110 mph flat out.",
+      "In America, Car and Driver's David E. Davis wrote the review that made it famous, and at $2,850 in 1968, about $27,000 in 2026 dollars, it was a lot of car for the money. BMW built 339,092 standard 2002s, plus the fuel-injected tii, the Touring hatchback and the 2002 Turbo. The 3 Series took over in 1975, and nearly every small sports sedan since owes it something. The green 2002 in the photo, with round taillights and yellow driving lamps, sat in the collector hall at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "seeAlso": [
+      "homage-by-accident"
+    ],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A green 2002 with yellow driving lamps at the 2026 Los Angeles Auto Show"
+    },
+    "match": [
+      "BMW 2002"
+    ]
+  },
+  {
+    "id": "land-rover-defender-1983",
+    "family": null,
+    "name": "Land Rover Defender (1983–2016)",
+    "aka": [
+      "Land Rover Ninety",
+      "Land Rover One Ten",
+      "Defender 90",
+      "Defender 110",
+      "Defender 130",
+      "NAS Defender 90"
+    ],
+    "make": "Land Rover",
+    "maker": "Land Rover (Solihull, England)",
+    "country": "United Kingdom",
+    "years": "1983–2016",
+    "start": 1983,
+    "end": 2016,
+    "shop": null,
+    "body": "2- and 4-door SUV, soft top, pickup",
+    "engine": "Gasoline and diesel 4-, 5- and 8-cylinder",
+    "drive": "Four-wheel drive",
+    "gearbox": "5-speed manual; 4-speed automatic (US, 1997)",
+    "specsFor": "1994 Defender 90 (North America), 3.9 V8",
+    "power": {
+      "hp": 182,
+      "note": "At 4,750 rpm",
+      "src": "https://www.edmunds.com/land-rover/defender/1994/st-4572/features-specs"
+    },
+    "weight": {
+      "kg": 1615,
+      "lb": 3560,
+      "note": "Curb",
+      "src": "https://www.edmunds.com/land-rover/defender/1994/st-4572/features-specs"
+    },
+    "zero60": {
+      "na": "No sourced test of the North American car"
+    },
+    "top": {
+      "na": "No sourced figure for the North American car"
+    },
+    "mpg": {
+      "combined": 13,
+      "city": 12,
+      "hwy": 15,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 1994 Defender 90, 5-speed manual",
+      "src": "https://www.fueleconomy.gov/feg/noframes/11545.shtml"
+    },
+    "built": {
+      "count": 2016933,
+      "approx": false,
+      "note": "Series and Defender models together, 1948–2016",
+      "src": "https://en.wikipedia.org/wiki/Land_Rover_Defender"
+    },
+    "predecessor": {
+      "name": "Land Rover Series III",
+      "id": null
+    },
+    "successor": {
+      "name": "Land Rover Defender (L663)",
+      "id": null
+    },
+    "quick": "The coil-sprung descendant of the 1948 Land Rover, sold as the Ninety and One Ten until 1990 and as the Defender until production ended in January 2016. North America got it only from 1993 to 1997, mostly as the V8 Defender 90.",
+    "story": [
+      "The Defender kept the basic idea of the original Land Rover, a tough separate chassis, slab-sided bodywork and serious low-range gearing, and added coil springs, which made it more comfortable on the road and better off it. It was built at Solihull in one form or another for 67 years, and when the last soft-top 90 rolled off the line on January 29, 2016, it was the 2,016,933rd of the Series and Defender line. It was never fast, never quiet and never especially comfortable, and its owners loved it anyway, because there was almost nowhere it couldn't go.",
+      "North America got it late and briefly. After a batch of 500 Defender 110s in 1993, Land Rover sold the short-wheelbase Defender 90 for the 1994 to 1997 model years with the 3.9-liter V8 from the Range Rover, rated at 182 hp, and a 5-speed manual, with a 4.0-liter V8 and an automatic arriving for 1997. Imports stopped after that, which is a big part of why clean North American trucks are prized today. The light blue 90 in the photo, with an exterior roll cage and a white roof, sat in the collector hall at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A light blue Defender 90 at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "mercedes-benz-g-class-w460-w463",
+    "family": null,
+    "name": "Mercedes-Benz G-Class (first generation)",
+    "aka": [
+      "G-Wagen",
+      "Geländewagen",
+      "Mercedes-Benz W460",
+      "Mercedes-Benz W463",
+      "Puch G",
+      "Mercedes-Benz G500",
+      "Mercedes-Benz G55 AMG"
+    ],
+    "make": "Mercedes-Benz",
+    "maker": "Mercedes-Benz and Steyr-Daimler-Puch (Graz, Austria)",
+    "country": "Germany / Austria",
+    "years": "1979–2018",
+    "start": 1979,
+    "end": 2018,
+    "shop": null,
+    "body": "2-door SUV and convertible; 4-door SUV",
+    "engine": "Gasoline and diesel 4- to 12-cylinder",
+    "drive": "Four-wheel drive",
+    "gearbox": "4- and 5-speed manual; 4- to 7-speed automatic",
+    "specsFor": "2002 G500 (US)",
+    "power": {
+      "hp": 292,
+      "note": "5.0-liter V8",
+      "src": "https://en.wikipedia.org/wiki/Mercedes-Benz_G-Class"
+    },
+    "weight": {
+      "na": "No sourced curb weight"
+    },
+    "zero60": {
+      "sec": 9.7,
+      "kind": "claimed",
+      "note": "0–62 mph (100 km/h), Mercedes' figure",
+      "src": "https://en.wikipedia.org/wiki/Mercedes-Benz_G-Class"
+    },
+    "top": {
+      "mph": 118,
+      "kind": "claimed",
+      "note": "190 km/h, Mercedes' figure",
+      "src": "https://en.wikipedia.org/wiki/Mercedes-Benz_G-Class"
+    },
+    "mpg": {
+      "combined": 12,
+      "city": 11,
+      "hwy": 13,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2002 G500",
+      "src": "https://www.fueleconomy.gov/feg/noframes/18214.shtml"
+    },
+    "built": {
+      "na": "Mercedes gives totals only for all generations combined"
+    },
+    "predecessor": null,
+    "successor": {
+      "name": "Mercedes-Benz G-Class (W465)",
+      "id": null
+    },
+    "quick": "Developed with Steyr-Daimler-Puch and built in Graz, Austria, from 1979, the G-Class started as a military and utility vehicle and turned into a luxury icon without ever losing its square shape. The first generation lasted until 2018.",
+    "story": [
+      "Daimler-Benz and Steyr-Daimler-Puch began work on the G in 1972, with design and testing in Stuttgart and production planning in Graz, and the Shah of Iran's interest in a military vehicle helped get it started. Civilian sales began in 1979 with short- and long-wheelbase wagons and a short-wheelbase cabriolet, and the basic body barely changed for almost 40 years. Mercedes didn't sell it officially in the US until the 2002 model year, so for years Americans who wanted one bought gray-market imports.",
+      "The first official US G500 used a 5.0-liter V8 with 292 hp, reached 100 km/h (62 mph) in about 10 seconds and was limited to 190 km/h (118 mph), and the EPA rated it at 12 mpg combined. The AMG G55 that followed made 349 hp, and later versions went much further, which is how a utility vehicle became a status symbol. The cabriolet bowed out with the Final Edition 200 of 2013, and all 200 sold before it was even shown. The silver cabriolet in the photo, soft top up, sat beside a Defender in the collector hall at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A silver G-Class cabriolet at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "international-scout-ii",
+    "family": null,
+    "name": "International Harvester Scout II",
+    "aka": [
+      "Scout II",
+      "International Scout II",
+      "Scout Traveler",
+      "Scout Terra",
+      "Super Scout II"
+    ],
+    "make": "International",
+    "maker": "International Harvester (Fort Wayne, Indiana)",
+    "country": "United States",
+    "years": "1971–1980",
+    "start": 1971,
+    "end": 1980,
+    "shop": null,
+    "body": "2-door SUV; Traveler wagon and Terra pickup (1976 on)",
+    "engine": "3.2-liter inline-4 to 5.7-liter V8; Nissan diesel 6",
+    "drive": "Rear- or four-wheel drive",
+    "gearbox": "3- and 4-speed manual; 3-speed automatic",
+    "specsFor": "Scout II, 345 V8",
+    "power": {
+      "na": "IH's ratings changed year to year; no sourced figure"
+    },
+    "weight": {
+      "na": "No sourced curb weight"
+    },
+    "zero60": {
+      "na": "No sourced period test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "na": "Built before the EPA's current ratings began"
+    },
+    "built": {
+      "count": 532674,
+      "approx": false,
+      "note": "All Scouts, 1960–1980",
+      "src": "https://en.wikipedia.org/wiki/International_Harvester_Scout"
+    },
+    "predecessor": {
+      "name": "International Scout 800",
+      "id": null
+    },
+    "successor": {
+      "name": "Scout Traveler (2028)",
+      "id": null
+    },
+    "quick": "International Harvester's second Scout was built in Fort Wayne, Indiana, from 1971 to October 1980, a tough, simple rival to the Ford Bronco and Jeep CJ. It offered everything from a 4-cylinder to a 345-cubic-inch V8 and even a Nissan diesel.",
+    "story": [
+      "International Harvester built farm machinery and trucks, and the Scout II felt like it: square, upright and built on a 100-inch wheelbase, with a removable top and engines that ran from IH's own 196-cubic-inch 4-cylinder through AMC 6-cylinders to 304 and 345 V8s. From 1976 the long-wheelbase Traveler and Terra stretched it to 118 inches, and IH, which had no small diesel of its own, offered a Nissan 6-cylinder diesel, turbocharged for 1979 and 1980. It was tough, too; a 1977 Super Scout II finished first among production 4x4s in the Baja 1000.",
+      "What it lacked was a healthy parent. International Harvester struggled through the 1970s, and the last Scout came off the line on October 21, 1980, ending a run of 532,674 Scouts since 1960. The name sat idle for more than 40 years until Volkswagen revived it as Scout Motors, whose new Traveler and Terra are due as 2028 models. The pale green Scout II in the photo, with a roof rack, sat in the collector hall at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A pale green Scout II at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "toyota-chaser-x100",
+    "family": null,
+    "name": "Toyota Chaser (X100)",
+    "aka": [
+      "JZX100",
+      "Chaser Tourer V",
+      "Toyota Chaser JZX100"
+    ],
+    "make": "Toyota",
+    "maker": "Toyota (Kanto Auto Works and Toyota Motor Kyushu)",
+    "country": "Japan",
+    "years": "1996–2001",
+    "start": 1996,
+    "end": 2001,
+    "shop": {
+      "list": "collector"
+    },
+    "body": "4-door pillared hardtop sedan",
+    "engine": "2.0- to 3.0-liter inline-6; 2.4-liter turbodiesel",
+    "drive": "Rear-wheel drive",
+    "gearbox": "4-speed automatic; 5-speed manual",
+    "specsFor": "Tourer V, 2.5 turbo, 5-speed manual",
+    "power": {
+      "hp": 276,
+      "note": "280 PS, Toyota's figure",
+      "src": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60011062/index.html"
+    },
+    "weight": {
+      "kg": 1450,
+      "lb": 3197,
+      "note": "Curb, Tourer V manual",
+      "src": "https://www.auto-data.net/en/toyota-chaser-zx-100-2.5i-24v-twin-turbo-280hp-3241"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Toyota published no top speed"
+    },
+    "mpg": {
+      "na": "Never sold in the US"
+    },
+    "built": {
+      "na": "Toyota gives no production total"
+    },
+    "predecessor": {
+      "name": "Toyota Chaser (X90)",
+      "id": null
+    },
+    "successor": {
+      "name": "Toyota Verossa",
+      "id": null
+    },
+    "alongside": [
+      {
+        "name": "Toyota Mark II (X100)",
+        "id": null
+      },
+      {
+        "name": "Toyota Cresta (X100)",
+        "id": null
+      }
+    ],
+    "quick": "The last Chaser, a 4-door hardtop sedan built for Japan from 1996 to 2001. The Tourer V, with a turbocharged 2.5-liter straight-6, rear-wheel drive and an available 5-speed manual, has made it a favorite of drifters and import fans.",
+    "story": [
+      "The Chaser was a sibling of the Mark II and Cresta, and Toyota sold the X100 as a dynamic sports sedan even though, strictly speaking, it was a pillared hardtop. The version that matters is the Tourer V. Its turbocharged 2.5-liter straight-6 swapped the earlier car's twin turbos for a single turbocharger and kept the same 280 PS (276 hp), and it could be ordered with a 5-speed manual driving the rear wheels. In a 1,450-kg (3,197-lb) sedan that made a quiet, comfortable family car that could also cover ground very quickly.",
+      "Toyota won the 1998 Japanese Touring Car Championship with a race-prepared X100, and the road car's strong engine, rear-drive layout and manual gearbox later made it a drifting favorite. The Verossa replaced it in 2001, and the Chaser name has not returned. Because it was never sold in the US, cars arrive here only under the 25-year import rule, usually already lowered and modified. The white Chaser in the photo, slammed on wide polished-lip wheels and still wearing Japanese plates, sat at a JDM display at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A white JZX100 Chaser at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "pontiac-firebird-2nd-gen",
+    "family": null,
+    "name": "Pontiac Firebird (second generation)",
+    "aka": [
+      "Pontiac Trans Am (1970–1981)",
+      "Firebird Trans Am",
+      "Firebird Formula",
+      "Firebird Esprit"
+    ],
+    "make": "Pontiac",
+    "maker": "Pontiac (General Motors)",
+    "country": "United States",
+    "years": "1970–1981",
+    "start": 1970,
+    "end": 1981,
+    "shop": null,
+    "body": "2-door coupe",
+    "engine": "3.8-liter V6 to 7.5-liter V8",
+    "drive": "Rear-wheel drive",
+    "gearbox": "3- and 4-speed manual; 3-speed automatic",
+    "specsFor": "1977 Trans Am, 6.6-liter (400) V8, W72",
+    "power": {
+      "hp": 200,
+      "note": "W72 400; the standard engine made 180",
+      "src": "https://en.wikipedia.org/wiki/Pontiac_Firebird_(second_generation)"
+    },
+    "weight": {
+      "na": "No sourced 1977 curb weight"
+    },
+    "zero60": {
+      "na": "Car and Driver's 1977 test gave no 0–60 time"
+    },
+    "top": {
+      "mph": 110,
+      "kind": "tested",
+      "note": "Car and Driver, April 1977, limited by gearing",
+      "src": "https://autos.yahoo.com/1977-chevrolet-camaro-z-28-120000576.html"
+    },
+    "mpg": {
+      "na": "Built before the EPA's current ratings began"
+    },
+    "built": {
+      "count": 1179416,
+      "approx": false,
+      "note": "All second-generation Firebirds, 1970–1981",
+      "src": "https://en.wikipedia.org/wiki/Pontiac_Firebird_(second_generation)"
+    },
+    "predecessor": {
+      "name": "Pontiac Firebird (first generation)",
+      "id": null
+    },
+    "successor": {
+      "name": "Pontiac Firebird (third generation)",
+      "id": null
+    },
+    "alongside": [
+      {
+        "name": "Chevrolet Camaro (second generation)",
+        "id": null
+      }
+    ],
+    "quick": "Pontiac's second Firebird ran from 1970 to 1981 and grew from a slow seller into a phenomenon, helped by the Trans Am's hood bird and a starring role in Smokey and the Bandit. More than 1.1 million were built.",
+    "story": [
+      "The second-generation Firebird arrived for 1970 sharing its body with the Camaro, but Pontiac gave it its own nose, its own engines and, in Trans Am form, its own attitude. Sales were thin early on, under 30,000 in 1972, then climbed every year through the late 1970s. The 1977 facelift brought 4 square headlights, and the Trans Am's 6.6-liter V8 made 180 hp, or 200 hp in W72 form. Car and Driver's test car that April ran the quarter mile in 16.9 seconds and pulled 0.80 g on the skidpad, and the magazine found it grippier and more neutral than the Camaro Z/28 it was up against.",
+      "Smokey and the Bandit made the 1977 Trans Am Special Edition one of the most famous cars of the decade, and Trans Am sales rose about 70 percent in the next 2 years, to 117,108 in 1979. The Firebird had a long television career too: Jim Rockford's car in The Rockford Files changed with each model year and wore Esprit badges on what was really a Formula. In 1977 a Trans Am started at $5,427, about $29,600 in 2026 dollars. The gold Firebird in the photo sat at a Rockford Files display at the 2026 Los Angeles Auto Show, promoting a revival of the series."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A gold second-generation Firebird at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "chevrolet-bel-air-1955",
+    "family": null,
+    "name": "Chevrolet Bel Air (1955–1957)",
+    "aka": [
+      "Tri-Five Chevrolet",
+      "1955 Chevrolet",
+      "1957 Chevrolet Bel Air",
+      "Chevrolet Nomad (1955–1957)"
+    ],
+    "make": "Chevrolet",
+    "maker": "Chevrolet (General Motors)",
+    "country": "United States",
+    "years": "1955–1957",
+    "start": 1955,
+    "end": 1957,
+    "shop": null,
+    "body": "2- and 4-door sedan and hardtop, convertible, wagon (Nomad)",
+    "engine": "3.9-liter inline-6; 4.3- and 4.6-liter V8",
+    "drive": "Rear-wheel drive",
+    "gearbox": "3-speed manual; 2-speed Powerglide automatic",
+    "specsFor": "1955 Bel Air, 265 V8, Powerglide",
+    "power": {
+      "hp": 162,
+      "note": "2-barrel 265 V8; 180 with the Power Pack",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Bel_Air"
+    },
+    "weight": {
+      "kg": 1568,
+      "lb": 3456,
+      "note": "1955",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Bel_Air"
+    },
+    "zero60": {
+      "sec": 12.9,
+      "kind": "tested",
+      "note": "Popular Mechanics, March 1955",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Bel_Air"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "na": "Built before the EPA's current ratings began"
+    },
+    "built": {
+      "na": "Sources don't agree on Bel Air-only totals"
+    },
+    "versions": [
+      {
+        "name": "1955",
+        "detail": "Egg-crate grille; the 265 V8 debuts"
+      },
+      {
+        "name": "1956",
+        "detail": "Wider grille, two-tone side trim"
+      },
+      {
+        "name": "1957",
+        "detail": "Tail fins; 283 V8 with optional fuel injection"
+      },
+      {
+        "name": "Nomad",
+        "detail": "2-door wagon with its own roofline and trim"
+      }
+    ],
+    "predecessor": {
+      "name": "Chevrolet Bel Air (1953–1954)",
+      "id": null
+    },
+    "successor": {
+      "name": "Chevrolet Bel Air (1958)",
+      "id": null
+    },
+    "quick": "The 1955, 1956 and 1957 Chevrolets, the Tri-Five cars, introduced the small-block V8 and became the defining American car of the 1950s. The Bel Air was the top of the range, and the 2-door Nomad wagon was its rarest member.",
+    "story": [
+      "For 1955 Chevrolet threw out its stodgy image along with its old engine. The new 265-cubic-inch V8 was a compact, short-stroke overhead-valve design that made 162 hp, or 180 with the Power Pack's 4-barrel carburetor, and Chevrolet would keep developing the idea for decades. The styling was new too, with an egg-crate grille often called Ferrari-inspired, and GM's advertising called the car \"The Hot One.\" Popular Mechanics timed a V8 with the Powerglide automatic to 60 mph in 12.9 seconds, brisk for a family car in 1955.",
+      "The 1956 facelift brought a wider, more conventional grille and two-tone side trim, and a 2-door Bel Air sedan cost $2,025, about $24,600 in 2026 dollars. For 1957 came modest tail fins and an optional 283-cubic-inch V8 with Rochester mechanical fuel injection, rated at 283 hp, 1 hp per cubic inch. Hot rodders and restorers have kept these cars on the road ever since; the 1956 Nomad alone found 7,886 buyers. The red 1955 Bel Air in the photo, all chrome bumper and egg-crate grille, sat in the classics hall at the 2026 Los Angeles Auto Show, near a blue '56 and a yellow-and-white '56 wagon."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A red 1955 Bel Air at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "chevrolet-corvette-c3",
+    "family": {
+      "id": "chevrolet-corvette",
+      "name": "Chevrolet Corvette"
+    },
+    "name": "Chevrolet Corvette (C3)",
+    "aka": [
+      "Corvette Stingray (1969–1976)",
+      "Mako Shark Corvette",
+      "Chevrolet Corvette C3"
+    ],
+    "make": "Chevrolet",
+    "maker": "Chevrolet (General Motors)",
+    "country": "United States",
+    "years": "1968–1982",
+    "start": 1968,
+    "end": 1982,
+    "shop": null,
+    "body": "2-door coupe with T-tops; convertible (to 1975)",
+    "engine": "5.0- to 7.4-liter V8",
+    "drive": "Rear-wheel drive",
+    "gearbox": "4-speed manual; 3-speed automatic",
+    "specsFor": "1974 Corvette, L48 350 V8",
+    "power": {
+      "hp": 195,
+      "note": "SAE net",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C3)"
+    },
+    "weight": {
+      "kg": 1597,
+      "lb": 3520,
+      "note": "Curb, as listed for the C3",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C3)"
+    },
+    "zero60": {
+      "sec": 6.8,
+      "kind": "tested",
+      "note": "High Performance Cars, September 1973",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C3)"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "na": "Built before the EPA's current ratings began"
+    },
+    "built": {
+      "count": 542741,
+      "approx": false,
+      "note": "All C3s, 1968–1982",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C3)"
+    },
+    "versions": [
+      {
+        "name": "1974 L48",
+        "detail": "The base 350 in the year of the new rear bumper"
+      },
+      {
+        "name": "1968",
+        "detail": "Mako Shark styling, T-tops, 427 big-blocks"
+      },
+      {
+        "name": "1970 LT-1",
+        "detail": "High-revving 350 small-block, 370 hp gross"
+      }
+    ],
+    "predecessor": {
+      "name": "Chevrolet Corvette (C2) Sting Ray",
+      "id": null
+    },
+    "successor": {
+      "name": "Chevrolet Corvette (C4)",
+      "id": null
+    },
+    "quick": "The longest-running Corvette, built from 1968 to 1982 with Mako Shark II styling, T-tops and engines that went from 430-hp big-blocks to a 165-hp low point in 1975. More than 540,000 were made.",
+    "story": [
+      "Larry Shinoda's Mako Shark II show car, done under Bill Mitchell, became the 1968 Corvette almost intact: pinched waist, long pointed nose and front fenders that rise over the wheels like waves. It brought removable T-top roof panels and, from 1969, the Stingray name on its front fenders. Early cars could be ordered with 427-cubic-inch big-blocks, and the race-ready L88 and ZL1 were rated at 430 hp, a figure many believe was understated, while the high-revving 1970 LT-1 small-block made 370 hp.",
+      "Then the 1970s caught up with it. Federal 5-mph bumpers changed the nose in 1973 and the tail in 1974, emissions rules squeezed the engines, and by 1975 the base car made just 165 hp. It kept selling anyway, because buyers wanted the shape more than the numbers, and a 1974 L48 still ran to 60 mph in 6.8 seconds. Prices climbed from $4,663 in 1968, about $44,200 in 2026 dollars, to $18,290 by 1982, about $62,500. The white chrome-bumper Stingray in the photo sat in the classics hall at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A white chrome-bumper Stingray at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "chevrolet-chevy-ii-nova-1966",
+    "family": null,
+    "name": "Chevrolet Chevy II / Nova (1966–1967)",
+    "aka": [
+      "Chevy II Nova SS",
+      "Nova SS (1966–1967)",
+      "1966 Chevy II"
+    ],
+    "make": "Chevrolet",
+    "maker": "Chevrolet (General Motors)",
+    "country": "United States",
+    "years": "1966–1967",
+    "start": 1966,
+    "end": 1967,
+    "shop": null,
+    "body": "2-door hardtop and sedan, 4-door sedan, wagon",
+    "engine": "2.5-liter inline-4 to 5.4-liter V8",
+    "drive": "Rear-wheel drive",
+    "gearbox": "3- and 4-speed manual; 2-speed Powerglide automatic",
+    "specsFor": "1966 Chevy II Nova SS, L79 327 V8, 4-speed",
+    "power": {
+      "hp": 350,
+      "note": "SAE gross, at 5,800 rpm",
+      "src": "https://macsmotorcitygarage.com/chevys-giant-killer-the-1966-chevy-ii-l79/"
+    },
+    "weight": {
+      "kg": 1601,
+      "lb": 3530,
+      "note": "Car Life test weight, with air conditioning",
+      "src": "https://macsmotorcitygarage.com/chevys-giant-killer-the-1966-chevy-ii-l79/"
+    },
+    "zero60": {
+      "na": "Car Life's L79 test gave a quarter-mile time, not 0–60"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "na": "Built before the EPA's current ratings began"
+    },
+    "built": {
+      "na": "Production records for these years conflict; about 106,500 for 1967 alone"
+    },
+    "predecessor": {
+      "name": "Chevrolet Chevy II (1962–1965)",
+      "id": null
+    },
+    "successor": {
+      "name": "Chevrolet Nova (1968–1974)",
+      "id": null
+    },
+    "quick": "Chevrolet's compact got a crisp, squared-off restyle for 1966, and with the optional 350-hp L79 327 it became a giant killer that could run with big-block muscle cars.",
+    "story": [
+      "The 1966 Chevy II took its cues from the Super Nova concept car: a bold grille, humped fenders, a semi-fastback roof and vertical taillights on a small, light body. Engines ran from a 90-hp 4-cylinder to a 275-hp 327, and for 1966 Chevrolet offered the L79 327, rated at 350 hp, in the Chevy II. In a car this size that was serious. Car Life's L79 Nova SS hardtop ran the quarter mile in 15.1 seconds at 93 mph even with air conditioning, and on the drag strip Bill \"Grumpy\" Jenkins's Nova ran with Chrysler's 426 Hemi cars.",
+      "The Nova SS package added bucket seats, special trim and badges. The 1967 car was a light update with new safety equipment, including an energy-absorbing steering column and a dual brake master cylinder, but sales fell by more than a third, to about 106,500, in the same year Chevrolet launched the Camaro. A new, larger Nova replaced it for 1968. The blue hardtop in the photo, hood up to show off its engine, sat in the classics hall at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A blue 1966–67 Chevy II at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "mercury-eight-1949",
+    "family": null,
+    "name": "Mercury Eight (1949–1951)",
+    "aka": [
+      "1949 Mercury",
+      "Mercury Monterey (1950–1951)",
+      "Mercury lead sled"
+    ],
+    "make": "Mercury",
+    "maker": "Mercury (Ford Motor Company)",
+    "country": "United States",
+    "years": "1949–1951",
+    "start": 1949,
+    "end": 1951,
+    "shop": null,
+    "body": "2- and 4-door sedan, coupe, convertible, wagon",
+    "engine": "4.2-liter flathead V8",
+    "drive": "Rear-wheel drive",
+    "gearbox": "3-speed manual with overdrive; Merc-O-Matic automatic (1951)",
+    "specsFor": "1949 Mercury Eight",
+    "power": {
+      "hp": 110,
+      "note": "255 flathead V8; 112 hp from 1951",
+      "src": "https://www.collectorcarmarket.com/profiles/mercury/profile-1949-51-mercury-eight.html"
+    },
+    "weight": {
+      "na": "No sourced curb weight"
+    },
+    "zero60": {
+      "na": "No sourced period test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "na": "Built before the EPA's current ratings began"
+    },
+    "built": {
+      "count": 905347,
+      "approx": false,
+      "note": "1949: 301,302; 1950: 293,658; 1951: 310,387",
+      "src": "https://www.collectorcarmarket.com/profiles/mercury/profile-1949-51-mercury-eight.html"
+    },
+    "predecessor": {
+      "name": "Mercury Eight (1946–1948)",
+      "id": null
+    },
+    "successor": {
+      "name": "Mercury Custom and Monterey (1952)",
+      "id": null
+    },
+    "quick": "The 1949 Mercury traded the prewar look for a smooth, slab-sided body shared with Lincoln, and customizers chopped and lowered it into the original lead sleds. James Dean drove one in Rebel Without a Cause.",
+    "story": [
+      "Ford's postwar Mercury was a big step forward. The 1949 car dropped running boards and separate fenders for a smooth envelope body, got independent front suspension in place of Ford's old transverse leaf, and used a 255-cubic-inch flathead V8 rated at 110 hp, with an overdrive worked by a handle under the dash. Buyers liked it: Mercury built 301,302 cars for 1949 and became the sixth best-selling make in the country. A 2-door sedan cost $1,979, about $27,400 in 2026 dollars, and an automatic, the Merc-O-Matic, arrived for 1951.",
+      "Its real fame came later. In 1949 Sam Barris built the first lead sled from a new Mercury, chopping the roof and smoothing the body with lead filler, and in 1953 Sam and George Barris built the Hirohata Merc, often called the most famous custom car ever. James Dean's '49 Mercury in Rebel Without a Cause fixed the picture of the brooding young man and his low, dark car. The blue Mercury in the photo, riding low on whitewalls, sat in the classics hall at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A blue Mercury on whitewalls at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "ford-model-18-1932",
+    "family": null,
+    "name": "Ford Model 18 and Model B (1932)",
+    "aka": [
+      "1932 Ford",
+      "Deuce",
+      "Ford Model 18",
+      "Ford Model B (1932)"
+    ],
+    "make": "Ford",
+    "maker": "Ford Motor Company (Dearborn, Michigan)",
+    "country": "United States",
+    "years": "1932",
+    "start": 1932,
+    "end": 1932,
+    "shop": null,
+    "body": "Roadster, coupe, sedan, convertible, phaeton",
+    "engine": "3.3-liter inline-4 (Model B); 3.6-liter flathead V8 (Model 18)",
+    "drive": "Rear-wheel drive",
+    "gearbox": "3-speed manual",
+    "specsFor": "Model 18 V8",
+    "power": {
+      "hp": 65,
+      "note": "221-cubic-inch flathead V8",
+      "src": "https://en.wikipedia.org/wiki/Ford_Model_B_(1932)"
+    },
+    "weight": {
+      "na": "No sourced curb weight"
+    },
+    "zero60": {
+      "na": "No period test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "na": "Built before the EPA's current ratings began"
+    },
+    "built": {
+      "count": 432186,
+      "approx": false,
+      "note": "1932 sales: 298,647 V8s and 133,539 Model Bs",
+      "src": "https://en.wikipedia.org/wiki/Ford_Model_B_(1932)"
+    },
+    "versions": [
+      {
+        "name": "Model 18",
+        "detail": "The flathead V8, 65 hp"
+      },
+      {
+        "name": "Model B",
+        "detail": "The 4-cylinder, 50 hp"
+      }
+    ],
+    "predecessor": {
+      "name": "Ford Model A",
+      "id": "ford-model-a"
+    },
+    "successor": {
+      "name": "Ford Model 40",
+      "id": "ford-model-40"
+    },
+    "quick": "The 1932 Ford brought the flathead V8 to the low-priced market, at just $10 more than the 4-cylinder Model B. Hot rodders made the Deuce the most important car in their world, and it still is.",
+    "story": [
+      "Henry Ford's 1932 cars came in 2 forms: the Model B, with an improved 50-hp 4-cylinder, and the Model 18, with an all-new 221-cubic-inch flathead V8 making 65 hp. The V8 was the headline. It was the first V8 offered in a low-priced, mass-market car, and Ford charged only $10 more for it; a roadster cost $495, about $11,900 in 2026 dollars. Buyers took the hint, and in the depths of the Depression Ford sold 298,647 V8 cars that year against 133,539 Model Bs.",
+      "The '32 earned a second life after World War II, when young hot rodders found it light, simple, cheap and easy to strip, lower and fit with more engine. The roadster and coupe became the most sought-after bodies, the Beach Boys sang about a \"Little Deuce Coupe\" in 1963, and a '32 coupe was one of the stars of American Graffiti a decade later. Ford replaced it with the Model 40 for 1933. The blue roadster in the photo, a hot rod with its hood panels off and chrome headlights, sat in the classics hall at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A blue '32 roadster hot rod at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "plymouth-p15",
+    "family": null,
+    "name": "Plymouth Deluxe and Special Deluxe (P15)",
+    "aka": [
+      "Plymouth P15",
+      "1946 Plymouth",
+      "Plymouth Special Deluxe (1946–1949)"
+    ],
+    "make": "Plymouth",
+    "maker": "Plymouth (Chrysler Corporation)",
+    "country": "United States",
+    "years": "1946–1949",
+    "start": 1946,
+    "end": 1949,
+    "shop": null,
+    "body": "2- and 4-door sedan, coupe, convertible, wagon",
+    "engine": "3.6-liter flathead inline-6",
+    "drive": "Rear-wheel drive",
+    "gearbox": "3-speed manual",
+    "specsFor": "1946 Special Deluxe 4-door sedan",
+    "power": {
+      "hp": 95,
+      "note": "217.8-cubic-inch flathead 6",
+      "src": "https://metroparts.com/classic-car-guides-ratings-features/plymouth/1946-plymouth-p15-special-deluxe-catalog/"
+    },
+    "weight": {
+      "kg": 1409,
+      "lb": 3107,
+      "note": "1946 Special Deluxe 4-door sedan",
+      "src": "https://p15-d24.com/p15d24/reference/p15_reference.html"
+    },
+    "zero60": {
+      "na": "No period test"
+    },
+    "top": {
+      "na": "No reliable figure"
+    },
+    "mpg": {
+      "na": "Built before the EPA's current ratings began"
+    },
+    "built": {
+      "count": 1059489,
+      "approx": false,
+      "note": "All P15s, 1946–1949",
+      "src": "https://p15-d24.com/p15d24/reference/p15_reference.html"
+    },
+    "versions": [
+      {
+        "name": "Special Deluxe",
+        "detail": "The better-trimmed line, with the convertible and wagon"
+      },
+      {
+        "name": "Deluxe",
+        "detail": "The plainer line"
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "quick": "Plymouth's first postwar car, built from 1946 into early 1949 as a facelift of its prewar design. More than a million were made, and survivors now turn up as everything from originals to hot rods.",
+    "story": [
+      "When civilian car production restarted after World War II, Plymouth went back to its prewar design with a new face. The P15 got a wider grille of stacked chrome bars, new bumpers and trim, and came in 2 lines, the plain Deluxe and the better-trimmed Special Deluxe, in body styles from a business coupe to a convertible and a station wagon. Under the hood was a 217.8-cubic-inch flathead 6 making 95 hp. It was built to be durable and cheap to run rather than exciting, and in a country hungry for new cars, that was exactly right.",
+      "Plymouth built 1,059,489 P15s, most of them Special Deluxe 4-door sedans, at prices that started at $1,099 for a 1946 Deluxe business coupe, about $18,600 in 2026 dollars, and it also built more than 53,000 right-hand-drive cars for export. Because the P15 is plentiful, sturdy and still cheap to buy, plenty have been turned into hot rods and customs. The black-and-yellow Plymouth in the photo, with flames on its fenders and its hood propped open, is one of them; it sat in the classics hall at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A flamed Plymouth hot rod at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "fiat-500-nuova",
+    "family": null,
+    "name": "Fiat 500 (1957–1975)",
+    "aka": [
+      "Fiat Nuova 500",
+      "Nuova 500",
+      "Fiat Bambina",
+      "Fiat 500 D",
+      "Fiat 500 F",
+      "Fiat 500 L",
+      "Cinquecento"
+    ],
+    "make": "Fiat",
+    "maker": "Fiat (Turin)",
+    "country": "Italy",
+    "years": "1957–1975",
+    "start": 1957,
+    "end": 1975,
+    "shop": null,
+    "body": "2-door sedan with fabric roof; Giardiniera wagon",
+    "engine": "0.5-liter air-cooled 2-cylinder (rear)",
+    "drive": "Rear-wheel drive",
+    "gearbox": "4-speed manual (non-synchronized)",
+    "specsFor": "1957 Nuova 500, 479 cc",
+    "power": {
+      "hp": 13,
+      "note": "479-cc twin",
+      "src": "https://en.wikipedia.org/wiki/Fiat_500"
+    },
+    "weight": {
+      "kg": 499,
+      "lb": 1100,
+      "note": "Curb",
+      "src": "https://en.wikipedia.org/wiki/Fiat_500"
+    },
+    "zero60": {
+      "na": "No period test"
+    },
+    "top": {
+      "na": "No sourced figure for the 479-cc car"
+    },
+    "mpg": {
+      "na": "Built before the EPA's current ratings began"
+    },
+    "built": {
+      "count": 3893294,
+      "approx": false,
+      "note": "All 500 variants, 1957–1975",
+      "src": "https://en.wikipedia.org/wiki/Fiat_500"
+    },
+    "predecessor": {
+      "name": "Fiat 500 Topolino",
+      "id": "fiat-500-topolino"
+    },
+    "successor": {
+      "name": "Fiat 126",
+      "id": null
+    },
+    "quick": "Dante Giacosa's Nuova 500 put Italy on wheels: a 2.97-meter (9.7-ft), rear-engine car with an air-cooled 2-cylinder engine and a fabric roof. Nearly 3.9 million were built from 1957 to 1975.",
+    "story": [
+      "Fiat launched the Nuova 500 in July 1957, and Dante Giacosa made it about as small and simple as a real car could be. The 479-cc air-cooled twin sat in the tail, made 13 hp and drove the rear wheels through a 4-speed gearbox without synchromesh, and the whole car weighed 499 kg (1,100 lb). Early cars had rear-hinged doors and a roll-back fabric roof, and it was surprisingly slippery for its shape. In 1959 the design won Italy's Compasso d'Oro, the first time that prize went to a carmaker.",
+      "The 500 grew up gently through the D, F and L versions and the Giardiniera wagon, and tuners such as Abarth turned it into small, loud race cars. It was sold in North America only briefly and in tiny numbers, about 300 cars from 1958 to 1960. Production ended in 1975, by which time 3,893,294 had been built and the Fiat 126 had taken over. The light blue 500 in the photo sat on Fiat's stand at the 2026 Los Angeles Auto Show, not far from the electric Topolino."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A light blue Fiat 500 at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "tesla-cybercab",
+    "family": null,
+    "name": "Tesla Cybercab",
+    "aka": [
+      "Cybercab",
+      "Tesla Robotaxi"
+    ],
+    "make": "Tesla",
+    "maker": "Tesla (Gigafactory Texas, Austin)",
+    "country": "United States",
+    "years": "2026–present",
+    "start": 2026,
+    "end": null,
+    "shop": null,
+    "body": "2-door, 2-seat robotaxi",
+    "engine": "Single electric motor",
+    "drive": "Front-wheel drive",
+    "gearbox": "Single-speed",
+    "specsFor": "2026 Cybercab, from EPA documents",
+    "power": {
+      "hp": 219,
+      "note": "163 kW, from EPA documents",
+      "src": "https://en.wikipedia.org/wiki/Tesla_Cybercab"
+    },
+    "weight": {
+      "kg": 1412,
+      "lb": 3113,
+      "note": "Curb, from EPA documents",
+      "src": "https://en.wikipedia.org/wiki/Tesla_Cybercab"
+    },
+    "zero60": {
+      "na": "Tesla hasn't published one"
+    },
+    "top": {
+      "na": "Tesla hasn't published one"
+    },
+    "mpg": {
+      "na": "EPA documents give a preliminary range, not an MPGe rating"
+    },
+    "built": {
+      "na": "Production began in February 2026; Tesla hasn't published totals"
+    },
+    "predecessor": null,
+    "successor": null,
+    "quick": "Tesla's 2-seat robotaxi has no steering wheel or pedals and is built to drive itself in Tesla's ride-hailing service. Production began at Gigafactory Texas in February 2026.",
+    "story": [
+      "Tesla unveiled the Cybercab at its We, Robot event at Warner Bros. Studios in Burbank in October 2024, where about 20 prototypes drove themselves around the studio lot giving rides. The production car is a 2-seat coupe with no steering wheel or pedals, meant only for autonomous operation, and its doors lift upward to let passengers in. EPA documents filed in June 2026 show a single 219-hp motor driving the front wheels, a 48-kWh battery and a curb weight of 1,412 kg (3,113 lb). Tesla's 2024 plan had called for at least 35 kWh and 200 miles of range, and the preliminary EPA range figures came in well past that.",
+      "The first production Cybercab rolled off the line at Gigafactory Texas in February 2026, with testing on public roads in Austin and Silicon Valley and crash testing following in the spring. What happens next depends less on the car itself than on Tesla's self-driving software and on how quickly the Robotaxi service it was built for can grow. Carveyance has covered how ride-hailing replaced the taxi meter and where robotaxis go next. The gold Cybercab in the photo, doors raised, sat on Tesla's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "seeAlso": [
+      "the-meter-the-app-and-the-machine",
+      "the-robotaxi-becomes-a-production-car",
+      "the-three-company-robotaxi"
+    ],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A gold Cybercab, doors raised, at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "acura-nexera-vision",
+    "family": null,
+    "name": "Acura NEXERA Vision (concept)",
+    "aka": [],
+    "make": "Acura",
+    "maker": "Acura (Acura Design studio, Los Angeles)",
+    "country": "United States / Japan",
+    "years": "2026",
+    "start": 2026,
+    "end": 2026,
+    "shop": null,
+    "body": "2-door coupe (concept)",
+    "engine": "Not announced",
+    "drive": "",
+    "gearbox": "",
+    "specsFor": "NEXERA Vision show car",
+    "power": {
+      "na": "A design concept; Acura released no figures"
+    },
+    "weight": {
+      "na": "A design concept; Acura released no figures"
+    },
+    "zero60": {
+      "na": "A design concept; Acura released no figures"
+    },
+    "top": {
+      "na": "A design concept; Acura released no figures"
+    },
+    "mpg": {
+      "na": "A concept car, never rated"
+    },
+    "built": {
+      "na": "A show car"
+    },
+    "predecessor": null,
+    "successor": null,
+    "quick": "Acura's 2026 design study, a low, matte-titanium coupe with butterfly doors that previews the brand's next look. Its A-shaped lighting is due on production cars first, starting with the next RDX Hybrid.",
+    "story": [
+      "Acura first showed the NEXERA Vision in August 2026, at The Quail and on the concept lawn at the Pebble Beach Concours d'Elegance during Monterey Car Week, and then brought it to Los Angeles. It was designed at Acura's studio in Los Angeles, and its job is to set the look of Acura's next models rather than to go on sale itself. Its headlights and taillights are thin strips inspired by the brand's A badge, and the phantom lighting behind them stays hidden in the bodywork until the lamps switch on, so the body looks unbroken when the car is off.",
+      "Beyond the lights, it is pure show car: dual-hinge butterfly doors in forged carbon fiber, an active rear spoiler and diffuser, carbon-ceramic Brembo brakes and 22-inch center-lock wheels, with a black-and-white cabin trimmed in Alcantara and recycled aluminum. Acura has released no powertrain details, and the doors are unlikely to reach a showroom, but the lighting is coming first on the next RDX Hybrid, which Acura's display at the show said would arrive in 2028. The matte titanium NEXERA in the photo, doors raised, sat on Acura's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "The NEXERA Vision, doors raised, at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
   }
 ];

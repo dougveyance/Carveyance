@@ -68442,5 +68442,390 @@ const CARS = [
       "caption": "A green Z with a black roof at the 2026 Los Angeles Auto Show"
     },
     "match": []
+  },
+  {
+    "id": "volkswagen-jetta-mk7",
+    "family": null,
+    "name": "Volkswagen Jetta (Mk7)",
+    "aka": [
+      "Jetta GLI"
+    ],
+    "make": "Volkswagen",
+    "maker": "Volkswagen (Puebla, Mexico)",
+    "country": "Germany / Mexico",
+    "years": "2018–present",
+    "start": 2018,
+    "end": null,
+    "shop": null,
+    "body": "4-door compact sedan",
+    "engine": "1.5-liter turbo inline-4; 2.0-liter turbo inline-4 in the GLI",
+    "drive": "Front-wheel drive",
+    "gearbox": "8-speed automatic (Jetta SE)",
+    "specsFor": "2026 Jetta SE",
+    "power": {
+      "hp": 158,
+      "note": "With 184 lb-ft",
+      "src": "https://www.edmunds.com/volkswagen/jetta/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1387,
+      "lb": 3058,
+      "note": "Curb, SE",
+      "src": "https://www.edmunds.com/volkswagen/jetta/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 33,
+      "city": 29,
+      "hwy": 40,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 SE (via Edmunds)",
+      "src": "https://www.edmunds.com/volkswagen/jetta/2026/features-specs/"
+    },
+    "built": {
+      "count": 211787,
+      "approx": false,
+      "note": "US sales, 2022–2025",
+      "src": "https://en.wikipedia.org/wiki/Volkswagen_Jetta"
+    },
+    "versions": [
+      {
+        "name": "SE",
+        "detail": "The most popular trim"
+      },
+      {
+        "name": "GLI",
+        "detail": "The sporty version, with a 2.0-liter turbo"
+      }
+    ],
+    "predecessor": {
+      "name": "Volkswagen Jetta (Mk6)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The seventh-generation Jetta, Volkswagen's compact sedan for the US since the 2019 model year, built in Mexico, with a 158-hp 1.5 turbo and a sporty GLI.",
+    "story": [
+      "The Jetta made its debut at the Frankfurt show in 1979, and the first ones were built in Wolfsburg. The seventh generation was revealed at the Detroit auto show on January 14, 2018, and sold in the US as a 2019 model, built in Puebla, Mexico. A 2022 facelift, revealed in Chicago, replaced the 1.4-liter turbo with a 1.5, while the GLI kept its 2.0-liter turbo.",
+      "A 2026 Jetta SE makes 158 hp and 184 lb-ft through an 8-speed automatic and is rated at 33 mpg combined; the range starts at $23,995. US sales were 71,829 in 2024 and 54,291 in 2025. The light-gray Jetta GLI in the photo, with red trim around its lower grille, sat on Volkswagen's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A light-gray Jetta GLI at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "volkswagen-id-buzz",
+    "family": null,
+    "name": "Volkswagen ID. Buzz",
+    "aka": [
+      "ID. Buzz 1st Edition"
+    ],
+    "make": "Volkswagen",
+    "maker": "Volkswagen (Hanover, Germany)",
+    "country": "Germany",
+    "years": "2022–present",
+    "start": 2022,
+    "end": null,
+    "shop": null,
+    "body": "Electric van",
+    "engine": "1 or 2 electric motors",
+    "drive": "Rear-wheel drive or all-wheel drive",
+    "gearbox": "Single-speed",
+    "specsFor": "2025 ID. Buzz 1st Edition AWD, 91-kWh battery",
+    "power": {
+      "hp": 335,
+      "note": "With 512 lb-ft",
+      "src": "https://www.edmunds.com/volkswagen/id-buzz/2025/features-specs/"
+    },
+    "weight": {
+      "kg": 2811,
+      "lb": 6197,
+      "note": "Curb, 1st Edition AWD",
+      "src": "https://www.edmunds.com/volkswagen/id-buzz/2025/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 80,
+      "city": 87,
+      "hwy": 74,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "EPA, 2025 1st Edition AWD, with 231 miles of range (via Edmunds)",
+      "src": "https://www.edmunds.com/volkswagen/id-buzz/2025/features-specs/"
+    },
+    "built": {
+      "count": 76185,
+      "approx": false,
+      "note": "Global production, 2022–2024",
+      "src": "https://en.wikipedia.org/wiki/Volkswagen_ID._Buzz"
+    },
+    "versions": [
+      {
+        "name": "AWD",
+        "detail": "Dual motors; the 1st Edition started at $69,995"
+      },
+      {
+        "name": "RWD",
+        "detail": "Single motor; from $59,995 for the Pro S"
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "quick": "Volkswagen's electric take on its classic bus, shown as a concept in 2017, built in Germany since 2022 and sold in the US in long-wheelbase form from 2024.",
+    "story": [
+      "Volkswagen showed the ID. Buzz as a concept at the Detroit auto show in January 2017, styled after its original Type 2 bus, and revealed the production van on March 9, 2022. It is built in Hanover, Germany, where production began that June. A longer North American version, with a 91-kWh battery, was revealed in Huntington Beach, California, on June 2, 2023, and went on sale in June 2024 as a 2025 model.",
+      "With 2 motors, a 2025 ID. Buzz makes 335 hp and 512 lb-ft, weighs 2,811 kg (6,197 lb) and is EPA-rated at 231 miles; prices started at $59,995. In December 2025, Volkswagen said it would skip the 2026 model year in the US and return with a 2027 model. The green-and-white ID. Buzz in the photo sat on Volkswagen's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A green-and-white ID. Buzz at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "volkswagen-tiguan-mk3",
+    "family": null,
+    "name": "Volkswagen Tiguan (third generation)",
+    "aka": [
+      "Tiguan R-Line"
+    ],
+    "make": "Volkswagen",
+    "maker": "Volkswagen",
+    "country": "Germany",
+    "years": "2024–present",
+    "start": 2024,
+    "end": null,
+    "shop": null,
+    "body": "4-door compact SUV",
+    "engine": "2.0-liter turbo inline-4 (US)",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "8-speed automatic",
+    "specsFor": "2026 Tiguan SEL R-Line Turbo AWD",
+    "power": {
+      "hp": 268,
+      "note": "With 258 lb-ft",
+      "src": "https://www.edmunds.com/volkswagen/tiguan/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1819,
+      "lb": 4010,
+      "note": "Curb, SEL R-Line Turbo AWD",
+      "src": "https://www.edmunds.com/volkswagen/tiguan/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 25,
+      "city": 22,
+      "hwy": 29,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 SEL R-Line Turbo AWD (via Edmunds)",
+      "src": "https://www.edmunds.com/volkswagen/tiguan/2026/features-specs/"
+    },
+    "built": {
+      "na": "Volkswagen doesn't split Tiguan sales by generation"
+    },
+    "versions": [
+      {
+        "name": "SEL R-Line Turbo",
+        "detail": "The most powerful US version"
+      },
+      {
+        "name": "S",
+        "detail": "The base version; from $30,805"
+      }
+    ],
+    "predecessor": {
+      "name": "Volkswagen Tiguan (second generation)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The third-generation Tiguan, Volkswagen's compact SUV on the MQB Evo platform, sold in the US since the 2025 model year with up to 268 hp.",
+    "story": [
+      "Volkswagen showed a prototype of the third-generation Tiguan on June 14, 2023, presented the production SUV on September 19, 2023, and launched it in 2024. It rides on the MQB Evo platform, which in North America it shares with the larger Tayron.",
+      "In the US, a 2.0-liter turbo 4-cylinder drives through an 8-speed automatic, with 268 hp and 258 lb-ft in the SEL R-Line Turbo, which is rated at 25 mpg combined with all-wheel drive. US Tiguan sales were 94,372 in 2024 and 78,621 in 2025, and a 2026 Tiguan S starts at $30,805. The gray Tiguan in the photo sat on Volkswagen's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A gray Tiguan at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "volkswagen-atlas-2nd-gen",
+    "family": null,
+    "name": "Volkswagen Atlas (second generation)",
+    "aka": [
+      "Atlas Cross Sport"
+    ],
+    "make": "Volkswagen",
+    "maker": "Volkswagen (Chattanooga, Tennessee)",
+    "country": "Germany / United States",
+    "years": "2026–present",
+    "start": 2026,
+    "end": null,
+    "shop": null,
+    "body": "4-door 3-row SUV; also a 2-row Cross Sport",
+    "engine": "2.0-liter turbo inline-4",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "8-speed automatic",
+    "specsFor": "2027 Atlas, Volkswagen's figures",
+    "power": {
+      "hp": 282,
+      "note": "Up from 269 hp",
+      "src": "https://www.kbb.com/car-news/volkswagen-debuts-all-new-2027-atlas"
+    },
+    "weight": {
+      "na": "No published curb weight yet"
+    },
+    "zero60": {
+      "na": "No road test yet"
+    },
+    "top": {
+      "na": "Volkswagen hasn't published one"
+    },
+    "mpg": {
+      "na": "No EPA rating yet"
+    },
+    "built": {
+      "na": "On sale since fall 2026; no totals yet"
+    },
+    "versions": [
+      {
+        "name": "Atlas",
+        "detail": "Seats up to 7; tows 5,000 lb; from $43,135 with delivery"
+      },
+      {
+        "name": "Atlas Cross Sport",
+        "detail": "The 2-row version, 5.4 inches shorter; on sale in early 2027",
+        "power": {
+          "hp": 282,
+          "note": "With 258 lb-ft",
+          "src": "https://www.motor1.com/news/804369/2027-volkswagen-atlas-cross-sport-debut-details/"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Volkswagen Atlas (first generation)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The second-generation Atlas, Volkswagen's American-built 3-row SUV, revealed in March 2026 with a 282-hp turbo 4-cylinder, and its 2-row sibling, the new Atlas Cross Sport.",
+    "story": [
+      "The first Atlas was introduced at the Los Angeles Auto Show on November 17, 2016, and went on sale in May 2017 as a 2018 model, built in Chattanooga, Tennessee, for the US. It started with a 2.0-liter turbo 4-cylinder and a 3.6-liter VR6; from 2024, a 269-hp turbo 4-cylinder was the only engine. US sales were 71,044 in 2025, plus 31,564 of the 2-row Atlas Cross Sport.",
+      "The second generation was revealed on March 31, 2026, ahead of the New York auto show, and is still built in Chattanooga. It moves to the MQB Evo platform and is about an inch longer, and its turbo 4-cylinder now makes 282 hp, with front-wheel drive as standard, all-wheel drive optional and a 5,000-lb tow rating. All but the base model get a 15-inch touchscreen. Prices run from $43,135 to $58,135 with delivery. The 2-row Atlas Cross Sport followed on August 10, 2026, with the same 282-hp engine, 258 lb-ft and an 8-speed automatic; it is 5.4 inches shorter, is built alongside the Atlas in Chattanooga and goes on sale in early 2027. The green car in the photo is the new Cross Sport, on Volkswagen's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A green 2027 Atlas Cross Sport at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "volkswagen-golf-r-mk8",
+    "family": null,
+    "name": "Volkswagen Golf R (Mk8)",
+    "aka": [
+      "Golf R Mk8.5"
+    ],
+    "make": "Volkswagen",
+    "maker": "Volkswagen",
+    "country": "Germany",
+    "years": "2020–present",
+    "start": 2020,
+    "end": null,
+    "shop": null,
+    "body": "5-door hot hatchback",
+    "engine": "2.0-liter turbo inline-4",
+    "drive": "All-wheel drive",
+    "gearbox": "7-speed dual-clutch; 6-speed manual until 2024",
+    "specsFor": "2026 Golf R",
+    "power": {
+      "hp": 328,
+      "note": "With 295 lb-ft",
+      "src": "https://www.edmunds.com/volkswagen/golf-r/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1570,
+      "lb": 3461,
+      "note": "Curb",
+      "src": "https://www.edmunds.com/volkswagen/golf-r/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced 0-60 mph figure"
+    },
+    "top": {
+      "mph": 155,
+      "kind": "claimed",
+      "note": "250 km/h, limited",
+      "src": "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk8"
+    },
+    "mpg": {
+      "combined": 25,
+      "city": 22,
+      "hwy": 31,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Golf R (via Edmunds)",
+      "src": "https://www.edmunds.com/volkswagen/golf-r/2026/features-specs/"
+    },
+    "built": {
+      "na": "Volkswagen doesn't publish a Golf R total"
+    },
+    "versions": [
+      {
+        "name": "Mk8.5",
+        "detail": "Facelifted in the second half of 2024; automatic only"
+      },
+      {
+        "name": "Mk8",
+        "detail": "The original, with a 6-speed manual offered in North America",
+        "power": {
+          "hp": 315,
+          "note": "",
+          "src": "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk8"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Volkswagen Golf GTI (Mk8)",
+        "id": "volkswagen-golf-gti-mk8"
+      }
+    ],
+    "quick": "The eighth-generation Golf R, Volkswagen's all-wheel-drive super hatchback, with 328 hp since its 2024 facelift and, from 2025, a dual-clutch automatic only.",
+    "story": [
+      "Volkswagen revealed the Mk8 Golf R in November 2020. Its turbocharged 2.0-liter 4-cylinder made 315 hp, driving all 4 wheels through a 7-speed dual-clutch automatic, and North American buyers could also order a 6-speed manual. Top speed is limited to 155 mph (250 km/h).",
+      "The R got the Mk8.5 facelift in the second half of 2024, and Volkswagen dropped manual Golfs worldwide for the 2025 model year. In the US, a 2026 Golf R makes 328 hp and 295 lb-ft, weighs 1,570 kg (3,461 lb), is rated at 25 mpg combined and starts at $49,455. The blue Golf R in the photo sat on Volkswagen's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A blue Golf R at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
   }
 ];

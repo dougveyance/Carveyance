@@ -43357,5 +43357,263 @@ const CARS_INDEX = [
    "pos": "",
    "fit": ""
   }
+ },
+ {
+  "id": "volkswagen-jetta-mk7",
+  "name": "Volkswagen Jetta (Mk7)",
+  "aka": [
+   "Jetta GLI"
+  ],
+  "make": "Volkswagen",
+  "maker": "Volkswagen (Puebla, Mexico)",
+  "years": "2018–present",
+  "start": 2018,
+  "body": "4-door compact sedan",
+  "engine": "1.5-liter turbo inline-4; 2.0-liter turbo inline-4 in the GLI",
+  "country": "Germany / Mexico",
+  "quick": "The seventh-generation Jetta, Volkswagen's compact sedan for the US since the 2019 model year, built in Mexico, with a 158-hp 1.5 turbo and a sporty GLI.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "8-speed automatic (Jetta SE)",
+  "specsFor": "2026 Jetta SE",
+  "guide": null,
+  "shop": null,
+  "hp": 158,
+  "kg": 1387,
+  "kgNote": "Curb, SE",
+  "lbs": 3058,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 33,
+   "city": 29,
+   "hwy": 40,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 SE (via Edmunds)"
+  },
+  "built": {
+   "count": 211787,
+   "approx": false,
+   "note": "US sales, 2022–2025"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Volkswagen Jetta (Mk6)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/volkswagen-jetta-mk7.jpg?v=325d90be",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "volkswagen-id-buzz",
+  "name": "Volkswagen ID. Buzz",
+  "aka": [
+   "ID. Buzz 1st Edition"
+  ],
+  "make": "Volkswagen",
+  "maker": "Volkswagen (Hanover, Germany)",
+  "years": "2022–present",
+  "start": 2022,
+  "body": "Electric van",
+  "engine": "1 or 2 electric motors",
+  "country": "Germany",
+  "quick": "Volkswagen's electric take on its classic bus, shown as a concept in 2017, built in Germany since 2022 and sold in the US in long-wheelbase form from 2024.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or all-wheel drive",
+  "gearbox": "Single-speed",
+  "specsFor": "2025 ID. Buzz 1st Edition AWD, 91-kWh battery",
+  "guide": null,
+  "shop": null,
+  "hp": 335,
+  "kg": 2811,
+  "kgNote": "Curb, 1st Edition AWD",
+  "lbs": 6197,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 80,
+   "city": 87,
+   "hwy": 74,
+   "unit": "MPGe",
+   "kind": "epa",
+   "note": "EPA, 2025 1st Edition AWD, with 231 miles of range (via Edmunds)"
+  },
+  "built": {
+   "count": 76185,
+   "approx": false,
+   "note": "Global production, 2022–2024"
+  },
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/volkswagen-id-buzz.jpg?v=19fe2856",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "volkswagen-tiguan-mk3",
+  "name": "Volkswagen Tiguan (third generation)",
+  "aka": [
+   "Tiguan R-Line"
+  ],
+  "make": "Volkswagen",
+  "maker": "Volkswagen",
+  "years": "2024–present",
+  "start": 2024,
+  "body": "4-door compact SUV",
+  "engine": "2.0-liter turbo inline-4 (US)",
+  "country": "Germany",
+  "quick": "The third-generation Tiguan, Volkswagen's compact SUV on the MQB Evo platform, sold in the US since the 2025 model year with up to 268 hp.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "8-speed automatic",
+  "specsFor": "2026 Tiguan SEL R-Line Turbo AWD",
+  "guide": null,
+  "shop": null,
+  "hp": 268,
+  "kg": 1819,
+  "kgNote": "Curb, SEL R-Line Turbo AWD",
+  "lbs": 4010,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 25,
+   "city": 22,
+   "hwy": 29,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 SEL R-Line Turbo AWD (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Volkswagen Tiguan (second generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/volkswagen-tiguan-mk3.jpg?v=01848bcd",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "volkswagen-atlas-2nd-gen",
+  "name": "Volkswagen Atlas (second generation)",
+  "aka": [
+   "Atlas Cross Sport"
+  ],
+  "make": "Volkswagen",
+  "maker": "Volkswagen (Chattanooga, Tennessee)",
+  "years": "2026–present",
+  "start": 2026,
+  "body": "4-door 3-row SUV; also a 2-row Cross Sport",
+  "engine": "2.0-liter turbo inline-4",
+  "country": "Germany / United States",
+  "quick": "The second-generation Atlas, Volkswagen's American-built 3-row SUV, revealed in March 2026 with a 282-hp turbo 4-cylinder, and its 2-row sibling, the new Atlas Cross Sport.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "8-speed automatic",
+  "specsFor": "2027 Atlas, Volkswagen's figures",
+  "guide": null,
+  "shop": null,
+  "hp": 282,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Volkswagen Atlas (first generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/volkswagen-atlas-2nd-gen.jpg?v=95d96272",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "volkswagen-golf-r-mk8",
+  "name": "Volkswagen Golf R (Mk8)",
+  "aka": [
+   "Golf R Mk8.5"
+  ],
+  "make": "Volkswagen",
+  "maker": "Volkswagen",
+  "years": "2020–present",
+  "start": 2020,
+  "body": "5-door hot hatchback",
+  "engine": "2.0-liter turbo inline-4",
+  "country": "Germany",
+  "quick": "The eighth-generation Golf R, Volkswagen's all-wheel-drive super hatchback, with 328 hp since its 2024 facelift and, from 2025, a dual-clutch automatic only.",
+  "articles": [
+   "the-one-and-only"
+  ],
+  "latest": "2026-09-08",
+  "ownDates": [],
+  "dates": [
+   "2026-09-08"
+  ],
+  "drive": "All-wheel drive",
+  "gearbox": "7-speed dual-clutch; 6-speed manual until 2024",
+  "specsFor": "2026 Golf R",
+  "guide": null,
+  "shop": null,
+  "hp": 328,
+  "kg": 1570,
+  "kgNote": "Curb",
+  "lbs": 3461,
+  "z60": null,
+  "top": {
+   "mph": 155,
+   "kind": "claimed",
+   "note": "250 km/h, limited"
+  },
+  "mpg": {
+   "combined": 25,
+   "city": 22,
+   "hwy": 31,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Golf R (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "volkswagen-golf-gti-mk8",
+    "name": "Volkswagen Golf GTI (Mk8)"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/volkswagen-golf-r-mk8.jpg?v=1ee3469a",
+   "pos": "",
+   "fit": ""
+  }
  }
 ];

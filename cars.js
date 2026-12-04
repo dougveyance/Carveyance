@@ -62118,7 +62118,7 @@ const CARS = [
   },
   {
     "id": "bmw-m5-e28",
-    "family": null,
+    "family": {"id": "bmw-m5", "name": "BMW M5"},
     "name": "BMW M5 (E28)",
     "aka": [
       "E28 M5",
@@ -69072,6 +69072,705 @@ const CARS = [
     "photo": {
       "credit": "Carveyance",
       "caption": "A gray ADX at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "porsche-macan-electric",
+    "family": null,
+    "name": "Porsche Macan Electric",
+    "aka": [
+      "Macan 4 Electric",
+      "Macan 4S Electric",
+      "Macan Turbo Electric"
+    ],
+    "make": "Porsche",
+    "maker": "Porsche AG (Leipzig, Germany)",
+    "country": "Germany",
+    "years": "2024–present",
+    "start": 2024,
+    "end": null,
+    "shop": null,
+    "body": "5-door electric compact SUV",
+    "engine": "1 or 2 electric motors",
+    "drive": "Rear-wheel drive or all-wheel drive",
+    "gearbox": "Single-speed",
+    "specsFor": "2026 Macan Electric, the base rear-drive version",
+    "power": {
+      "hp": 335,
+      "note": "Single rear motor",
+      "src": "https://www.kbb.com/porsche/macan-electric/2026/"
+    },
+    "weight": {
+      "kg": 2330,
+      "lb": 5137,
+      "note": "Porsche's European figure",
+      "src": "https://en.wikipedia.org/wiki/Porsche_Macan"
+    },
+    "zero60": {
+      "sec": 5.4,
+      "kind": "claimed",
+      "note": "Porsche's figure (via KBB)",
+      "src": "https://www.kbb.com/porsche/macan-electric/2026/"
+    },
+    "top": {
+      "mph": 136,
+      "kind": "claimed",
+      "note": "219 km/h",
+      "src": "https://en.wikipedia.org/wiki/Porsche_Macan"
+    },
+    "mpg": {
+      "combined": 105,
+      "city": 114,
+      "hwy": 96,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "EPA, 2026 Macan Electric (via KBB); range runs from 290 to 332 miles by version",
+      "src": "https://www.kbb.com/porsche/macan-electric/2026/"
+    },
+    "built": {
+      "na": "Porsche doesn't split Macan sales between electric and gas"
+    },
+    "versions": [
+      {
+        "name": "Macan Electric",
+        "detail": "From $82,650"
+      },
+      {
+        "name": "Macan 4S Electric",
+        "detail": "Dual motors; from $92,250",
+        "power": {
+          "hp": 442,
+          "note": "",
+          "src": "https://www.kbb.com/porsche/macan-electric/2026/"
+        },
+        "zero60": {
+          "sec": 3.9,
+          "kind": "claimed",
+          "note": "Porsche's figure (via KBB)",
+          "src": "https://www.kbb.com/porsche/macan-electric/2026/"
+        }
+      },
+      {
+        "name": "Macan Turbo Electric",
+        "detail": "From $115,050",
+        "power": {
+          "hp": 576,
+          "note": "",
+          "src": "https://www.kbb.com/porsche/macan-electric/2026/"
+        },
+        "zero60": {
+          "sec": 3.1,
+          "kind": "claimed",
+          "note": "Porsche's figure (via KBB)",
+          "src": "https://www.kbb.com/porsche/macan-electric/2026/"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Porsche Cayenne Electric",
+        "id": "porsche-cayenne-electric"
+      }
+    ],
+    "quick": "Porsche's second-generation Macan, all-electric and built on the PPE platform it shares with Audi, sold since 2024 alongside the gas Macan.",
+    "story": [
+      "Porsche revealed the electric Macan on January 25, 2024, as the second generation of its compact SUV. It is built on the Premium Platform Electric, or PPE, which Porsche shares with the Audi Q6 e-tron, and production started in Leipzig, Germany, in May 2024, on the same line as the gas Macan, which carries on alongside it.",
+      "In the US, the range runs from the 335-hp, rear-drive Macan Electric at $82,650 to the 576-hp Macan Turbo Electric at $115,050, which Porsche says reaches 60 mph in 3.1 seconds. EPA ranges run from 290 to 332 miles depending on the version. The green Macan in the photo, on gold wheels, sat on Porsche's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A green Macan Electric at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "porsche-cayenne-electric",
+    "family": null,
+    "name": "Porsche Cayenne Electric",
+    "aka": [
+      "Cayenne S Electric",
+      "Cayenne Turbo Electric",
+      "Cayenne Coupe Electric"
+    ],
+    "make": "Porsche",
+    "maker": "Porsche AG (Bratislava, Slovakia)",
+    "country": "Germany / Slovakia",
+    "years": "2026–present",
+    "start": 2026,
+    "end": null,
+    "shop": null,
+    "body": "5-door electric SUV, also as a coupe",
+    "engine": "2 electric motors",
+    "drive": "All-wheel drive",
+    "gearbox": "Single-speed",
+    "specsFor": "Cayenne Electric, the base version",
+    "power": {
+      "hp": 436,
+      "note": "With launch control",
+      "src": "https://en.wikipedia.org/wiki/Porsche_Cayenne"
+    },
+    "weight": {
+      "kg": 2542,
+      "lb": 5604,
+      "note": "Curb, as listed by KBB",
+      "src": "https://www.kbb.com/porsche/cayenne-electric/2027/"
+    },
+    "zero60": {
+      "sec": 4.5,
+      "kind": "claimed",
+      "note": "Porsche's figure (via KBB)",
+      "src": "https://www.kbb.com/porsche/cayenne-electric/2027/"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 90,
+      "city": 96,
+      "hwy": 84,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "EPA (via KBB); range is 303 to 325 miles depending on version",
+      "src": "https://www.kbb.com/porsche/cayenne-electric/2027/"
+    },
+    "built": {
+      "na": "Production began in February 2026; Porsche hasn't published totals"
+    },
+    "versions": [
+      {
+        "name": "Cayenne Electric",
+        "detail": "From $111,350"
+      },
+      {
+        "name": "Cayenne S Electric",
+        "detail": "From $128,650",
+        "power": {
+          "hp": 657,
+          "note": "",
+          "src": "https://en.wikipedia.org/wiki/Porsche_Cayenne"
+        }
+      },
+      {
+        "name": "Cayenne Turbo Electric",
+        "detail": "The most powerful Porsche road car yet; from $165,350",
+        "power": {
+          "hp": 1139,
+          "note": "With launch control",
+          "src": "https://www.kbb.com/porsche/cayenne-electric/2027/"
+        },
+        "zero60": {
+          "sec": 2.4,
+          "kind": "claimed",
+          "note": "Porsche's figure (via KBB)",
+          "src": "https://www.kbb.com/porsche/cayenne-electric/2027/"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Porsche Macan Electric",
+        "id": "porsche-macan-electric"
+      }
+    ],
+    "quick": "The all-electric Cayenne, unveiled in November 2025 and built in Slovakia; its Turbo, with up to 1,139 hp, is the most powerful Porsche road car ever.",
+    "story": [
+      "Porsche unveiled the Cayenne Electric on November 19, 2025, on the same PPE platform as the electric Macan, and series production began in Bratislava, Slovakia, in February 2026. Its battery holds 113 kWh, or 108 kWh usable, and charges at up to 400 kW, from 10% to 80% in as little as 16 minutes; an 11-kW inductive charging pad is offered for home.",
+      "The base car makes 436 hp with launch control, the S 657 hp, and the Turbo up to 1,139 hp with launch control, the most of any Porsche road car so far; Porsche quotes 2.4 seconds to 60 mph for the Turbo. US prices run from $111,350 to $165,350, and EPA ranges from 303 to 325 miles. The green Cayenne Electric in the photo sat on Porsche's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A green Cayenne Electric at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "porsche-taycan",
+    "family": null,
+    "name": "Porsche Taycan",
+    "aka": [
+      "Taycan Turbo GT",
+      "Taycan Cross Turismo",
+      "Taycan Turbo S"
+    ],
+    "make": "Porsche",
+    "maker": "Porsche AG (Stuttgart, Germany)",
+    "country": "Germany",
+    "years": "2019–present",
+    "start": 2019,
+    "end": null,
+    "shop": null,
+    "body": "4-door electric sports sedan; also a wagon",
+    "engine": "1 or 2 electric motors",
+    "drive": "Rear-wheel drive or all-wheel drive",
+    "gearbox": "2-speed (rear axle)",
+    "specsFor": "2026 Taycan, the base rear-drive sedan",
+    "power": {
+      "hp": 402,
+      "note": "With 302 lb-ft",
+      "src": "https://www.edmunds.com/porsche/taycan/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2100,
+      "lb": 4630,
+      "note": "Curb, base sedan",
+      "src": "https://www.edmunds.com/porsche/taycan/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced figure for this version"
+    },
+    "top": {
+      "na": "No sourced figure for this version"
+    },
+    "mpg": {
+      "combined": 91,
+      "city": 94,
+      "hwy": 88,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "EPA, 2026 base Taycan, with 274 miles of range (via Edmunds)",
+      "src": "https://www.edmunds.com/porsche/taycan/2026/features-specs/"
+    },
+    "built": {
+      "count": 173916,
+      "approx": false,
+      "note": "Global sales, 2020–2025",
+      "src": "https://en.wikipedia.org/wiki/Porsche_Taycan"
+    },
+    "versions": [
+      {
+        "name": "Taycan",
+        "detail": "From $105,800"
+      },
+      {
+        "name": "Turbo GT",
+        "detail": "Makes 780 hp normally; $243,700",
+        "power": {
+          "hp": 1020,
+          "note": "With launch control",
+          "src": "https://en.wikipedia.org/wiki/Porsche_Taycan"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "quick": "Porsche's first electric car, shown as the Mission E concept in 2015 and launched in 2019 with an 800-volt system; a 2024 facelift brought bigger batteries and the 1,020-hp Turbo GT.",
+    "story": [
+      "Porsche previewed its first electric car as the Mission E concept at the 2015 Frankfurt show and revealed the production Taycan at the same show in 2019. It is built in Stuttgart and uses an 800-volt system for fast charging. Sales peaked at 41,296 worldwide in 2021.",
+      "A facelift unveiled in February 2024 raised battery capacity to 89 kWh and 105 kWh, increased DC charging from 270 kW to 320 kW and borrowed its rear motor from the electric Macan. The Turbo GT that followed in March makes 1,020 hp with launch control. A 2026 Taycan starts at $105,800, and a Turbo GT at $243,700. The light-blue Taycan in the photo sat on Porsche's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A light-blue Taycan at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "cadillac-optiq",
+    "family": null,
+    "name": "Cadillac Optiq",
+    "aka": [
+      "Optiq-V"
+    ],
+    "make": "Cadillac",
+    "maker": "General Motors (Ramos Arizpe, Mexico)",
+    "country": "United States / Mexico",
+    "years": "2024–present",
+    "start": 2024,
+    "end": null,
+    "shop": null,
+    "body": "4-door electric compact luxury SUV",
+    "engine": "Electric",
+    "drive": "All-wheel drive at launch",
+    "gearbox": "Single-speed",
+    "specsFor": "2026 Optiq Sport",
+    "power": {
+      "hp": 315,
+      "note": "With 332 lb-ft",
+      "src": "https://www.edmunds.com/cadillac/optiq/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2355,
+      "lb": 5192,
+      "note": "Curb, Sport",
+      "src": "https://www.edmunds.com/cadillac/optiq/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Cadillac hasn't published one"
+    },
+    "mpg": {
+      "combined": 105,
+      "city": 117,
+      "hwy": 93,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "EPA, 2026 Sport, with 317 miles of range (via Edmunds)",
+      "src": "https://www.edmunds.com/cadillac/optiq/2026/features-specs/"
+    },
+    "built": {
+      "count": 12187,
+      "approx": false,
+      "note": "US sales in 2025, the first full year",
+      "src": "https://en.wikipedia.org/wiki/Cadillac_Optiq"
+    },
+    "versions": [
+      {
+        "name": "Sport",
+        "detail": "From $50,600"
+      },
+      {
+        "name": "Optiq-V",
+        "detail": "The performance version; $67,300"
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "quick": "Cadillac's smallest electric SUV, revealed in 2024 and built in Mexico on GM's BEV3 platform, with an 85-kWh battery and about 317 miles of range.",
+    "story": [
+      "Cadillac revealed the North American Optiq in Paris on May 29, 2024, as its entry-level electric SUV. It is built on GM's BEV3 platform at Ramos Arizpe, Mexico, with an 85-kWh Ultium battery, and North American sales began in early 2025 with 2 motors and 300 hp.",
+      "For 2026, Edmunds lists the Optiq Sport at 315 hp and 332 lb-ft, with an EPA range of 317 miles; an Optiq-V performance version sits at the top at $67,300. US sales were 12,187 in 2025, and a 2026 Optiq starts at $49,995. The white Optiq in the photo sat on Cadillac's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A white Optiq at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "cadillac-escalade-5th-gen",
+    "family": null,
+    "name": "Cadillac Escalade (fifth generation)",
+    "aka": [
+      "Escalade ESV",
+      "Escalade-V"
+    ],
+    "make": "Cadillac",
+    "maker": "General Motors (Arlington, Texas)",
+    "country": "United States",
+    "years": "2020–present",
+    "start": 2020,
+    "end": null,
+    "shop": null,
+    "body": "4-door full-size luxury SUV",
+    "engine": "6.2-liter V8; supercharged 6.2 V8 in the Escalade-V",
+    "drive": "Rear-wheel drive or four-wheel drive",
+    "gearbox": "10-speed automatic",
+    "specsFor": "2026 Escalade Platinum Sport 4WD, 6.2 V8",
+    "power": {
+      "hp": 420,
+      "note": "With 460 lb-ft",
+      "src": "https://www.edmunds.com/cadillac/escalade/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2752,
+      "lb": 6067,
+      "note": "Curb, Platinum Sport 4WD",
+      "src": "https://www.edmunds.com/cadillac/escalade/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced figure for this version"
+    },
+    "top": {
+      "na": "Cadillac hasn't published one"
+    },
+    "mpg": {
+      "combined": 16,
+      "city": 14,
+      "hwy": 18,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Platinum Sport 4WD (via Edmunds)",
+      "src": "https://www.edmunds.com/cadillac/escalade/2026/features-specs/"
+    },
+    "built": {
+      "count": 212808,
+      "approx": false,
+      "note": "US sales, 2021–2025, including the ESV",
+      "src": "https://en.wikipedia.org/wiki/Cadillac_Escalade"
+    },
+    "versions": [
+      {
+        "name": "6.2 V8",
+        "detail": "From $91,100"
+      },
+      {
+        "name": "Escalade-V",
+        "detail": "Supercharged V8; $168,000 for 2026",
+        "power": {
+          "hp": 682,
+          "note": "With 653 lb-ft",
+          "src": "https://en.wikipedia.org/wiki/Cadillac_Escalade"
+        },
+        "zero60": {
+          "sec": 4.4,
+          "kind": "claimed",
+          "note": "Cadillac's figure",
+          "src": "https://en.wikipedia.org/wiki/Cadillac_Escalade"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Chevrolet Tahoe (T1XX)",
+        "id": "chevrolet-tahoe-t1xx"
+      },
+      {
+        "name": "GMC Yukon (T1XX)",
+        "id": "gmc-yukon-t1xx"
+      }
+    ],
+    "quick": "The fifth-generation Escalade, revealed in Beverly Hills in 2020, the first with independent rear suspension, refreshed for 2025 with a 55-inch dashboard display.",
+    "story": [
+      "Cadillac revealed the fifth-generation Escalade in Beverly Hills on February 4, 2020, and it went on sale that fall, built in Arlington, Texas, on the same GMT T1XX platform as the Chevrolet Tahoe and GMC Yukon. It was the first Escalade with independent rear suspension and introduced a 38-inch curved OLED display. The supercharged Escalade-V added 682 hp and 653 lb-ft.",
+      "A facelift released on July 17, 2024, for the 2025 model year brought a new front end, a 55-inch display and 3 years of Super Cruise as standard, while the diesel was dropped. US sales rose to 49,366 in 2025, and a 2026 Escalade starts at $91,100. The black Escalade in the photo sat on Cadillac's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A black Escalade at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "buick-enclave-3rd-gen",
+    "family": null,
+    "name": "Buick Enclave (third generation)",
+    "aka": [
+      "Enclave Avenir",
+      "Enclave Sport Touring"
+    ],
+    "make": "Buick",
+    "maker": "General Motors",
+    "country": "United States",
+    "years": "2024–present",
+    "start": 2024,
+    "end": null,
+    "shop": null,
+    "body": "4-door 3-row SUV",
+    "engine": "2.5-liter turbo inline-4",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "8-speed automatic",
+    "specsFor": "2026 Enclave Preferred",
+    "power": {
+      "hp": 328,
+      "note": "With 326 lb-ft",
+      "src": "https://www.edmunds.com/buick/enclave/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2058,
+      "lb": 4537,
+      "note": "Curb, Preferred",
+      "src": "https://www.edmunds.com/buick/enclave/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Buick hasn't published one"
+    },
+    "mpg": {
+      "combined": 22,
+      "city": 20,
+      "hwy": 25,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Preferred (via Edmunds)",
+      "src": "https://www.edmunds.com/buick/enclave/2026/features-specs/"
+    },
+    "built": {
+      "na": "Buick doesn't split Enclave sales by generation"
+    },
+    "versions": [
+      {
+        "name": "Preferred",
+        "detail": "From $46,400"
+      },
+      {
+        "name": "Avenir",
+        "detail": "The top version; $60,000"
+      }
+    ],
+    "predecessor": {
+      "name": "Buick Enclave (second generation)",
+      "id": null
+    },
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Chevrolet Traverse (third generation)",
+        "id": "chevrolet-traverse-3rd-gen"
+      },
+      {
+        "name": "GMC Acadia (third generation)",
+        "id": "gmc-acadia-3rd-gen"
+      }
+    ],
+    "quick": "The third-generation Enclave, Buick's 3-row SUV, unveiled in April 2024 with a 328-hp turbo 4-cylinder in place of the old V6.",
+    "story": [
+      "The Enclave went into production on April 11, 2007, as a 2008 model, priced from $32,790, and sold 44,706 in the US in its first calendar year. The third generation was unveiled on April 9, 2024, sharing its basics with the Chevrolet Traverse and GMC Acadia.",
+      "Every version now uses a turbocharged 2.5-liter 4-cylinder with 328 hp and 326 lb-ft and an 8-speed automatic, in Preferred, Sport Touring and Avenir trims. US sales rebounded to 39,754 in 2025, and a 2026 Enclave starts at $46,400. The black Enclave in the photo sat on Buick's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A black Enclave at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "bmw-m5-g90",
+    "family": {
+      "id": "bmw-m5",
+      "name": "BMW M5"
+    },
+    "name": "BMW M5 (G90)",
+    "aka": [
+      "M5 Touring (G99)"
+    ],
+    "make": "BMW",
+    "maker": "BMW (Dingolfing, Germany)",
+    "country": "Germany",
+    "years": "2024–present",
+    "start": 2024,
+    "end": null,
+    "shop": null,
+    "body": "4-door sports sedan and 5-door wagon",
+    "engine": "4.4-liter twin-turbo V8 plug-in hybrid",
+    "drive": "All-wheel drive",
+    "gearbox": "8-speed automatic",
+    "specsFor": "2026 M5 sedan",
+    "power": {
+      "hp": 717,
+      "note": "Combined, with 738 lb-ft",
+      "src": "https://www.edmunds.com/bmw/m5/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2445,
+      "lb": 5390,
+      "note": "Curb, North American sedan",
+      "src": "https://www.edmunds.com/bmw/m5/2026/features-specs/"
+    },
+    "zero60": {
+      "sec": 3.4,
+      "kind": "claimed",
+      "note": "BMW's figure (via Edmunds)",
+      "src": "https://www.edmunds.com/bmw/m5/2026/features-specs/"
+    },
+    "top": {
+      "mph": 190,
+      "kind": "claimed",
+      "note": "With the M Driver's Package; 160 mph otherwise",
+      "src": "https://en.wikipedia.org/wiki/BMW_M5"
+    },
+    "mpg": {
+      "combined": 14,
+      "city": 12,
+      "hwy": 19,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, sedan, on gas; 47 MPGe and 29 miles on electricity (via Edmunds)",
+      "src": "https://www.edmunds.com/bmw/m5/2026/features-specs/"
+    },
+    "built": {
+      "na": "BMW hasn't published a total for this generation"
+    },
+    "versions": [
+      {
+        "name": "Sedan",
+        "detail": "From $123,300"
+      },
+      {
+        "name": "M5 Touring",
+        "detail": "The first M5 wagon sold in North America; from $125,300"
+      }
+    ],
+    "predecessor": {
+      "name": "BMW M5 (F90)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The seventh-generation M5, the first plug-in hybrid M5, with 717 hp and 738 lb-ft, and the first M5 wagon BMW has sold in North America.",
+    "story": [
+      "The first M5, built on the E28 5 Series, debuted in 1985 as the fastest production sedan in the world. The seventh generation made its debut at the Goodwood Festival of Speed in July 2024 and is built in Dingolfing, Germany. It pairs a 4.4-liter twin-turbo V8 with an electric motor inside its 8-speed automatic for 717 hp and 738 lb-ft, with an 18.6-kWh battery for short electric-only trips.",
+      "The North American sedan weighs 2,445 kg (5,390 lb), and BMW quotes 3.4 seconds to 60 mph. The Touring wagon, on sale from the 2025 model year, is the first M5 Touring offered in North America and the first M5 wagon since the E61. A 2026 M5 sedan starts at $123,300 and the Touring at $125,300. The M5 Touring in the photo, in BMW Performance Driving School colors, sat at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "An M5 Touring in BMW Performance Driving School colors at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "ferrari-purosangue",
+    "family": null,
+    "name": "Ferrari Purosangue",
+    "aka": [],
+    "make": "Ferrari",
+    "maker": "Ferrari (Maranello, Italy)",
+    "country": "Italy",
+    "years": "2022–present",
+    "start": 2022,
+    "end": null,
+    "shop": null,
+    "body": "4-door high-riding sports car",
+    "engine": "6.5-liter V12",
+    "drive": "All-wheel drive",
+    "gearbox": "8-speed dual-clutch",
+    "specsFor": "Purosangue, Ferrari's figures",
+    "power": {
+      "hp": 715,
+      "note": "At 7,750 rpm, with 528 lb-ft",
+      "src": "https://en.wikipedia.org/wiki/Ferrari_Purosangue"
+    },
+    "weight": {
+      "kg": 2170,
+      "lb": 4784,
+      "note": "Curb, Ferrari's figure",
+      "src": "https://en.wikipedia.org/wiki/Ferrari_Purosangue"
+    },
+    "zero60": {
+      "sec": 3.3,
+      "kind": "claimed",
+      "note": "0 to 62 mph (100 km/h), Ferrari's figure",
+      "src": "https://en.wikipedia.org/wiki/Ferrari_Purosangue"
+    },
+    "top": {
+      "mph": 193,
+      "kind": "claimed",
+      "note": "Over 310 km/h",
+      "src": "https://en.wikipedia.org/wiki/Ferrari_Purosangue"
+    },
+    "mpg": {
+      "na": "No sourced EPA figure"
+    },
+    "built": {
+      "na": "Ferrari doesn't publish model totals"
+    },
+    "predecessor": null,
+    "successor": null,
+    "quick": "Ferrari's first 4-door, a high-riding V12 grand tourer revealed in 2022 with 715 hp and rear doors hinged at the back.",
+    "story": [
+      "Ferrari revealed the Purosangue on September 13, 2022, as a 2023 model and its first 4-door car. It is built in Maranello with a naturally aspirated 6.5-liter V12 making 715 hp at 7,750 rpm and 528 lb-ft, driving through an 8-speed dual-clutch gearbox. Ferrari quotes 3.3 seconds to 62 mph (100 km/h) and more than 193 mph (310 km/h).",
+      "Its rear doors are hinged at the back, coach-style, and close against a fixed central pillar, which makes the back seats easier to reach. It weighs 2,170 kg (4,784 lb). The black Purosangue in the photo wore Beverly Hills Police livery on the show floor at the 2026 Los Angeles Auto Show. It isn't the first Ferrari dressed that way: in 2012, a California rental company put a Ferrari FF in black-and-white Beverly Hills Police colors as a publicity car."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A Purosangue in Beverly Hills Police livery at the 2026 Los Angeles Auto Show"
     },
     "match": []
   }

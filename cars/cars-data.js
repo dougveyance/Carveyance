@@ -43774,5 +43774,454 @@ const CARS_INDEX = [
    "pos": "",
    "fit": ""
   }
+ },
+ {
+  "id": "porsche-macan-electric",
+  "name": "Porsche Macan Electric",
+  "aka": [
+   "Macan 4 Electric",
+   "Macan 4S Electric",
+   "Macan Turbo Electric"
+  ],
+  "make": "Porsche",
+  "maker": "Porsche AG (Leipzig, Germany)",
+  "years": "2024–present",
+  "start": 2024,
+  "body": "5-door electric compact SUV",
+  "engine": "1 or 2 electric motors",
+  "country": "Germany",
+  "quick": "Porsche's second-generation Macan, all-electric and built on the PPE platform it shares with Audi, sold since 2024 alongside the gas Macan.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or all-wheel drive",
+  "gearbox": "Single-speed",
+  "specsFor": "2026 Macan Electric, the base rear-drive version",
+  "guide": null,
+  "shop": null,
+  "hp": 335,
+  "kg": 2330,
+  "kgNote": "Porsche's European figure",
+  "lbs": 5137,
+  "z60": {
+   "sec": 5.4,
+   "kind": "claimed",
+   "note": "Porsche's figure (via KBB)"
+  },
+  "top": {
+   "mph": 136,
+   "kind": "claimed",
+   "note": "219 km/h"
+  },
+  "mpg": {
+   "combined": 105,
+   "city": 114,
+   "hwy": 96,
+   "unit": "MPGe",
+   "kind": "epa",
+   "note": "EPA, 2026 Macan Electric (via KBB); range runs from 290 to 332 miles by version"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "porsche-cayenne-electric",
+    "name": "Porsche Cayenne Electric"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/porsche-macan-electric.jpg?v=b3a40212",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "porsche-cayenne-electric",
+  "name": "Porsche Cayenne Electric",
+  "aka": [
+   "Cayenne S Electric",
+   "Cayenne Turbo Electric",
+   "Cayenne Coupe Electric"
+  ],
+  "make": "Porsche",
+  "maker": "Porsche AG (Bratislava, Slovakia)",
+  "years": "2026–present",
+  "start": 2026,
+  "body": "5-door electric SUV, also as a coupe",
+  "engine": "2 electric motors",
+  "country": "Germany / Slovakia",
+  "quick": "The all-electric Cayenne, unveiled in November 2025 and built in Slovakia; its Turbo, with up to 1,139 hp, is the most powerful Porsche road car ever.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive",
+  "gearbox": "Single-speed",
+  "specsFor": "Cayenne Electric, the base version",
+  "guide": null,
+  "shop": null,
+  "hp": 436,
+  "kg": 2542,
+  "kgNote": "Curb, as listed by KBB",
+  "lbs": 5604,
+  "z60": {
+   "sec": 4.5,
+   "kind": "claimed",
+   "note": "Porsche's figure (via KBB)"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 90,
+   "city": 96,
+   "hwy": 84,
+   "unit": "MPGe",
+   "kind": "epa",
+   "note": "EPA (via KBB); range is 303 to 325 miles depending on version"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "porsche-macan-electric",
+    "name": "Porsche Macan Electric"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/porsche-cayenne-electric.jpg?v=084ee443",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "porsche-taycan",
+  "name": "Porsche Taycan",
+  "aka": [
+   "Taycan Turbo GT",
+   "Taycan Cross Turismo",
+   "Taycan Turbo S"
+  ],
+  "make": "Porsche",
+  "maker": "Porsche AG (Stuttgart, Germany)",
+  "years": "2019–present",
+  "start": 2019,
+  "body": "4-door electric sports sedan; also a wagon",
+  "engine": "1 or 2 electric motors",
+  "country": "Germany",
+  "quick": "Porsche's first electric car, shown as the Mission E concept in 2015 and launched in 2019 with an 800-volt system; a 2024 facelift brought bigger batteries and the 1,020-hp Turbo GT.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or all-wheel drive",
+  "gearbox": "2-speed (rear axle)",
+  "specsFor": "2026 Taycan, the base rear-drive sedan",
+  "guide": null,
+  "shop": null,
+  "hp": 402,
+  "kg": 2100,
+  "kgNote": "Curb, base sedan",
+  "lbs": 4630,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 91,
+   "city": 94,
+   "hwy": 88,
+   "unit": "MPGe",
+   "kind": "epa",
+   "note": "EPA, 2026 base Taycan, with 274 miles of range (via Edmunds)"
+  },
+  "built": {
+   "count": 173916,
+   "approx": false,
+   "note": "Global sales, 2020–2025"
+  },
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/porsche-taycan.jpg?v=8ebda099",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "cadillac-optiq",
+  "name": "Cadillac Optiq",
+  "aka": [
+   "Optiq-V"
+  ],
+  "make": "Cadillac",
+  "maker": "General Motors (Ramos Arizpe, Mexico)",
+  "years": "2024–present",
+  "start": 2024,
+  "body": "4-door electric compact luxury SUV",
+  "engine": "Electric",
+  "country": "United States / Mexico",
+  "quick": "Cadillac's smallest electric SUV, revealed in 2024 and built in Mexico on GM's BEV3 platform, with an 85-kWh battery and about 317 miles of range.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive at launch",
+  "gearbox": "Single-speed",
+  "specsFor": "2026 Optiq Sport",
+  "guide": null,
+  "shop": null,
+  "hp": 315,
+  "kg": 2355,
+  "kgNote": "Curb, Sport",
+  "lbs": 5192,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 105,
+   "city": 117,
+   "hwy": 93,
+   "unit": "MPGe",
+   "kind": "epa",
+   "note": "EPA, 2026 Sport, with 317 miles of range (via Edmunds)"
+  },
+  "built": {
+   "count": 12187,
+   "approx": false,
+   "note": "US sales in 2025, the first full year"
+  },
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/cadillac-optiq.jpg?v=35482180",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "cadillac-escalade-5th-gen",
+  "name": "Cadillac Escalade (fifth generation)",
+  "aka": [
+   "Escalade ESV",
+   "Escalade-V"
+  ],
+  "make": "Cadillac",
+  "maker": "General Motors (Arlington, Texas)",
+  "years": "2020–present",
+  "start": 2020,
+  "body": "4-door full-size luxury SUV",
+  "engine": "6.2-liter V8; supercharged 6.2 V8 in the Escalade-V",
+  "country": "United States",
+  "quick": "The fifth-generation Escalade, revealed in Beverly Hills in 2020, the first with independent rear suspension, refreshed for 2025 with a 55-inch dashboard display.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or four-wheel drive",
+  "gearbox": "10-speed automatic",
+  "specsFor": "2026 Escalade Platinum Sport 4WD, 6.2 V8",
+  "guide": null,
+  "shop": null,
+  "hp": 420,
+  "kg": 2752,
+  "kgNote": "Curb, Platinum Sport 4WD",
+  "lbs": 6067,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 16,
+   "city": 14,
+   "hwy": 18,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Platinum Sport 4WD (via Edmunds)"
+  },
+  "built": {
+   "count": 212808,
+   "approx": false,
+   "note": "US sales, 2021–2025, including the ESV"
+  },
+  "alongside": [
+   {
+    "id": "chevrolet-tahoe-t1xx",
+    "name": "Chevrolet Tahoe (T1XX)"
+   },
+   {
+    "id": "gmc-yukon-t1xx",
+    "name": "GMC Yukon (T1XX)"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/cadillac-escalade-5th-gen.jpg?v=eea123bd",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "buick-enclave-3rd-gen",
+  "name": "Buick Enclave (third generation)",
+  "aka": [
+   "Enclave Avenir",
+   "Enclave Sport Touring"
+  ],
+  "make": "Buick",
+  "maker": "General Motors",
+  "years": "2024–present",
+  "start": 2024,
+  "body": "4-door 3-row SUV",
+  "engine": "2.5-liter turbo inline-4",
+  "country": "United States",
+  "quick": "The third-generation Enclave, Buick's 3-row SUV, unveiled in April 2024 with a 328-hp turbo 4-cylinder in place of the old V6.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "8-speed automatic",
+  "specsFor": "2026 Enclave Preferred",
+  "guide": null,
+  "shop": null,
+  "hp": 328,
+  "kg": 2058,
+  "kgNote": "Curb, Preferred",
+  "lbs": 4537,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 22,
+   "city": 20,
+   "hwy": 25,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Preferred (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "chevrolet-traverse-3rd-gen",
+    "name": "Chevrolet Traverse (third generation)"
+   },
+   {
+    "id": "gmc-acadia-3rd-gen",
+    "name": "GMC Acadia (third generation)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Buick Enclave (second generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/buick-enclave-3rd-gen.jpg?v=2cc0f8d5",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "bmw-m5-g90",
+  "name": "BMW M5 (G90)",
+  "aka": [
+   "M5 Touring (G99)"
+  ],
+  "make": "BMW",
+  "maker": "BMW (Dingolfing, Germany)",
+  "years": "2024–present",
+  "start": 2024,
+  "body": "4-door sports sedan and 5-door wagon",
+  "engine": "4.4-liter twin-turbo V8 plug-in hybrid",
+  "country": "Germany",
+  "quick": "The seventh-generation M5, the first plug-in hybrid M5, with 717 hp and 738 lb-ft, and the first M5 wagon BMW has sold in North America.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive",
+  "gearbox": "8-speed automatic",
+  "specsFor": "2026 M5 sedan",
+  "guide": null,
+  "shop": null,
+  "hp": 717,
+  "kg": 2445,
+  "kgNote": "Curb, North American sedan",
+  "lbs": 5390,
+  "z60": {
+   "sec": 3.4,
+   "kind": "claimed",
+   "note": "BMW's figure (via Edmunds)"
+  },
+  "top": {
+   "mph": 190,
+   "kind": "claimed",
+   "note": "With the M Driver's Package; 160 mph otherwise"
+  },
+  "mpg": {
+   "combined": 14,
+   "city": 12,
+   "hwy": 19,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, sedan, on gas; 47 MPGe and 29 miles on electricity (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "BMW M5 (F90)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/bmw-m5-g90.jpg?v=a5f6b578",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "ferrari-purosangue",
+  "name": "Ferrari Purosangue",
+  "aka": [],
+  "make": "Ferrari",
+  "maker": "Ferrari (Maranello, Italy)",
+  "years": "2022–present",
+  "start": 2022,
+  "body": "4-door high-riding sports car",
+  "engine": "6.5-liter V12",
+  "country": "Italy",
+  "quick": "Ferrari's first 4-door, a high-riding V12 grand tourer revealed in 2022 with 715 hp and rear doors hinged at the back.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive",
+  "gearbox": "8-speed dual-clutch",
+  "specsFor": "Purosangue, Ferrari's figures",
+  "guide": null,
+  "shop": null,
+  "hp": 715,
+  "kg": 2170,
+  "kgNote": "Curb, Ferrari's figure",
+  "lbs": 4784,
+  "z60": {
+   "sec": 3.3,
+   "kind": "claimed",
+   "note": "0 to 62 mph (100 km/h), Ferrari's figure"
+  },
+  "top": {
+   "mph": 193,
+   "kind": "claimed",
+   "note": "Over 310 km/h"
+  },
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/ferrari-purosangue.jpg?v=50888f68",
+   "pos": "",
+   "fit": ""
+  }
  }
 ];

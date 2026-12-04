@@ -61684,7 +61684,7 @@ const CARS = [
   },
   {
     "id": "acura-integra-type-r-dc2",
-    "family": null,
+    "family": {"id": "acura-integra", "name": "Acura Integra"},
     "name": "Acura Integra Type R (DC2)",
     "aka": [
       "Honda Integra Type R",
@@ -68825,6 +68825,253 @@ const CARS = [
     "photo": {
       "credit": "Carveyance",
       "caption": "A blue Golf R at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "acura-integra-de",
+    "family": {
+      "id": "acura-integra",
+      "name": "Acura Integra"
+    },
+    "name": "Acura Integra (fifth generation)",
+    "aka": [
+      "Integra Type S",
+      "Integra A-Spec"
+    ],
+    "make": "Acura",
+    "maker": "Honda (Marysville, Ohio)",
+    "country": "Japan / United States",
+    "years": "2022–present",
+    "start": 2022,
+    "end": null,
+    "shop": null,
+    "body": "5-door liftback",
+    "engine": "1.5-liter turbo inline-4; 2.0-liter turbo inline-4 in the Type S",
+    "drive": "Front-wheel drive",
+    "gearbox": "CVT or 6-speed manual",
+    "specsFor": "2026 Integra with A-Spec and Technology packages, CVT",
+    "power": {
+      "hp": 200,
+      "note": "With 192 lb-ft",
+      "src": "https://www.edmunds.com/acura/integra/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1429,
+      "lb": 3150,
+      "note": "Curb, A-Spec with Technology, CVT",
+      "src": "https://www.edmunds.com/acura/integra/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Acura hasn't published one"
+    },
+    "mpg": {
+      "combined": 32,
+      "city": 29,
+      "hwy": 37,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 A-Spec with Technology, CVT (via Edmunds)",
+      "src": "https://www.edmunds.com/acura/integra/2026/features-specs/"
+    },
+    "built": {
+      "count": 89693,
+      "approx": false,
+      "note": "US sales, 2022–2025",
+      "src": "https://en.wikipedia.org/wiki/Acura_Integra"
+    },
+    "versions": [
+      {
+        "name": "1.5 turbo",
+        "detail": "From $33,400"
+      },
+      {
+        "name": "Type S",
+        "detail": "Rev-matching 6-speed manual only, a body 2.8 inches wider and $53,900",
+        "power": {
+          "hp": 320,
+          "note": "With 310 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/release-13f25e90cfe47cd58453f1f7100e339f-2024-integra-type-s-press-kit"
+        },
+        "weight": {
+          "kg": 1460,
+          "lb": 3219,
+          "note": "Curb",
+          "src": "https://acuranews.com/en-US/releases/release-13f25e90cfe47cd58453f1f7100e339f-2024-integra-type-s-press-kit"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "quick": "The Integra revived in 2022 after more than 2 decades away from Acura's US lineup: a Civic-based, Ohio-built 5-door liftback with a 200-hp turbo, and a 320-hp Type S with a manual.",
+    "story": [
+      "Acura launched the Integra in the US in 1986, alongside the Legend, and dropped the name after 2001, when the next generation became the RSX. The name came back with a prototype shown in Monterey in August 2021, and the production car went on sale on June 2, 2022, as a 5-door liftback that replaced the ILX sedan. It shares its platform with the 11th-generation Civic, is built in Marysville, Ohio, and uses a 200-hp, 1.5-liter turbo 4-cylinder with a CVT or a 6-speed manual.",
+      "The Type S followed in 2023 with a 2.0-liter turbo making 320 hp and 310 lb-ft, a rev-matching 6-speed manual and a body 2.8 inches wider than the regular car. US Integra sales peaked at 32,090 in 2023 and were 20,178 in 2025. A 2026 Integra starts at $33,400 and a Type S at $53,900. The yellow Integra Type S in the photo sat on Acura's stand at the 2026 Los Angeles Auto Show, near a yellow Integra Type R from the DC2 generation."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A yellow Integra Type S at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "acura-mdx-4th-gen",
+    "family": null,
+    "name": "Acura MDX (fourth generation)",
+    "aka": [
+      "MDX Type S",
+      "MDX A-Spec"
+    ],
+    "make": "Acura",
+    "maker": "Honda (East Liberty, Ohio)",
+    "country": "Japan / United States",
+    "years": "2021–present",
+    "start": 2021,
+    "end": null,
+    "shop": null,
+    "body": "4-door 3-row luxury SUV",
+    "engine": "3.5-liter V6 or 3.0-liter turbo V6 (Type S)",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "10-speed automatic",
+    "specsFor": "2026 MDX AWD with Advance Package, 3.5 V6",
+    "power": {
+      "hp": 290,
+      "note": "With 267 lb-ft",
+      "src": "https://www.edmunds.com/acura/mdx/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2061,
+      "lb": 4544,
+      "note": "Curb, AWD with Advance Package",
+      "src": "https://www.edmunds.com/acura/mdx/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Acura hasn't published one"
+    },
+    "mpg": {
+      "combined": 21,
+      "city": 19,
+      "hwy": 25,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 AWD with Advance Package (via Edmunds)",
+      "src": "https://www.edmunds.com/acura/mdx/2026/features-specs/"
+    },
+    "built": {
+      "count": 255653,
+      "approx": false,
+      "note": "US sales, 2021–2025",
+      "src": "https://en.wikipedia.org/wiki/Acura_MDX"
+    },
+    "versions": [
+      {
+        "name": "3.5 V6",
+        "detail": "From $51,800"
+      },
+      {
+        "name": "Type S",
+        "detail": "A 3.0-liter turbo V6, Brembo front brakes and all-wheel drive; $75,850 with the Advance Package"
+      }
+    ],
+    "predecessor": {
+      "name": "Acura MDX (third generation)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The fourth-generation MDX, Acura's Ohio-built 3-row SUV since 2021, with a 290-hp V6 and a 10-speed automatic, or a turbo V6 in the Type S.",
+    "story": [
+      "The MDX arrived on October 5, 2000, as a 2001 model, replacing the SLX. The fourth generation was previewed by a prototype on October 14, 2020, and went on sale on February 2, 2021, built in East Liberty, Ohio. It has a 290-hp, 3.5-liter V6 with a 10-speed automatic, and the Type S adds a 3.0-liter turbo V6, Brembo front brakes and standard all-wheel drive.",
+      "A facelift was revealed on April 9, 2024, for the 2025 model year, with the powertrains unchanged. US sales were 41,460 in 2025. A 2026 MDX starts at $51,800, and a Type S with the Advance Package at $75,850. The silver MDX in the photo sat on Acura's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A silver MDX at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "acura-adx",
+    "family": null,
+    "name": "Acura ADX",
+    "aka": [
+      "ADX A-Spec"
+    ],
+    "make": "Acura",
+    "maker": "Honda (Celaya, Mexico)",
+    "country": "Japan / Mexico",
+    "years": "2025–present",
+    "start": 2025,
+    "end": null,
+    "shop": null,
+    "body": "4-door small luxury SUV",
+    "engine": "1.5-liter turbo inline-4",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "CVT",
+    "specsFor": "2026 ADX AWD with A-Spec and Advance packages",
+    "power": {
+      "hp": 190,
+      "note": "With 179 lb-ft",
+      "src": "https://www.edmunds.com/acura/adx/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1638,
+      "lb": 3611,
+      "note": "Curb, AWD with A-Spec and Advance packages",
+      "src": "https://www.edmunds.com/acura/adx/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Acura hasn't published one"
+    },
+    "mpg": {
+      "combined": 27,
+      "city": 25,
+      "hwy": 30,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 AWD with A-Spec and Advance packages (via Edmunds)",
+      "src": "https://www.edmunds.com/acura/adx/2026/features-specs/"
+    },
+    "built": {
+      "na": "Acura hasn't published a total"
+    },
+    "versions": [
+      {
+        "name": "AWD A-Spec Advance",
+        "detail": "The most popular version; $44,000"
+      },
+      {
+        "name": "FWD",
+        "detail": "From $35,000"
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Acura Integra (fifth generation)",
+        "id": "acura-integra-de"
+      }
+    ],
+    "quick": "Acura's smallest SUV, unveiled in November 2024 and built in Mexico on the same architecture as the Honda HR-V, with a version of the Integra's 1.5-liter turbo.",
+    "story": [
+      "Acura unveiled the ADX on November 14, 2024, and it went on sale in early 2025 as the smallest SUV in the lineup. It shares its architecture with the Honda HR-V and ZR-V and is built at Honda's plant in Celaya, Mexico, alongside the HR-V.",
+      "Its engine is a version of the Integra's turbocharged 1.5-liter 4-cylinder, making 190 hp and 179 lb-ft through a CVT, with front- or all-wheel drive. A 2026 ADX starts at $35,000. The gray ADX in the photo sat on Acura's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A gray ADX at the 2026 Los Angeles Auto Show"
     },
     "match": []
   }

@@ -103,18 +103,18 @@
     "weight": {
       "n": 3,
       "title": "Curb weight",
-      "sub": "Toyota's figures for the 2021 cars. The 2.0 is about 100 kg (219 lb) lighter, spread through the car.",
+      "sub": "Toyota's figures for the 2021 cars. The 2.0 is about 219 lb (100 kg) lighter, spread through the car.",
       "source": "Toyota",
       "bars": [
         [
           "s20",
           1443,
-          "1,443 kg (3,181 lb)"
+          "3,181 lb (1,443 kg)"
         ],
         [
           "s30",
           1542,
-          "1,542 kg (3,400 lb)"
+          "3,400 lb (1,542 kg)"
         ]
       ]
     },

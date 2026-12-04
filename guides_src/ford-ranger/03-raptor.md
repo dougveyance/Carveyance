@@ -6,7 +6,7 @@ seo: Ford Ranger Raptor Review (2024–2026): 405 hp, FOX Shocks, 0–60, Towing
 kicker: 2024–2026 · Ranger Raptor · 3.0-liter twin-turbo V6
 dek: The first Ranger Raptor sold in America is built to cross rough ground fast. What it adds, what it gives up and who should buy one.
 photo: ch3-hero
-stats: 405 hp = Power | 5.3 sec = 0–60 mph, 2024, Car and Driver | 2,499 kg = Tows up to (5,510 lb) | 17 mpg = EPA combined
+stats: 405 hp = Power | 5.3 sec = 0–60 mph, 2024, Car and Driver | 5,510 lb = Tows up to (2,499 kg) | 17 mpg = EPA combined
 ---
 Ford had sold a Ranger Raptor in other countries for years. The 2024 redesign finally brought one to America, built alongside the other Rangers in Wayne, Michigan. It isn't a Ranger with bigger tires. Its suspension, engine, ride height and off-road hardware are designed to absorb rough terrain quickly and with control, and the trade-offs are real.
 
@@ -20,7 +20,7 @@ Car and Driver ran a 2024 Ranger Raptor to 60 mph in 5.3 seconds and a 2026 in 5
 
 ## What it gives up
 
-The Raptor tows less than the regular truck: 2,499 kg (5,510 lb), against 3,402 kg (7,500 lb) for a properly equipped 2.3-liter or 2.7-liter Ranger, and it has less payload. Buy it for the experience it was built to deliver. If your main pastime is hauling a loaded trailer or stacking building supplies, the plainer truck is objectively better.
+The Raptor tows less than the regular truck: 5,510 lb (2,499 kg), against 7,500 lb (3,402 kg) for a properly equipped 2.3-liter or 2.7-liter Ranger, and it has less payload. Buy it for the experience it was built to deliver. If your main pastime is hauling a loaded trailer or stacking building supplies, the plainer truck is objectively better.
 
 ## What it cost
 

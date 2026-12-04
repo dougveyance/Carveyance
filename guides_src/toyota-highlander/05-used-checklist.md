@@ -60,7 +60,7 @@ Buying from a private seller, or keeping the car past its factory warranty? Serv
 
 - **Best all-rounder:** a documented 2020–2022 V6 XLE.
 - **Lowest running costs:** a 2020–2026 Hybrid, with the cable campaign done.
-- **Best for towing:** a 2020–2022 V6 or a 2023–2026 turbo, both rated for 2,268 kg (5,000 lb).
+- **Best for towing:** a 2020–2022 V6 or a 2023–2026 turbo, both rated for 5,000 lb (2,268 kg).
 - **Budget pick:** a 2017–2019 V6 LE Plus or XLE with records.
 - **Newest:** a 2026 Hybrid XLE or Limited, the last of its kind.
 

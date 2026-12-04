@@ -6,7 +6,7 @@ seo: Ford F-150 2015-2020 vs 2021-2026: 13th vs 14th Generation Compared — Eng
 kicker: 2015–2026 · Old against new
 dek: The 13th-generation truck took the risk — aluminum — and the 14th spent the dividend on hybrid power and outlets. The $20,000 between them buys specific things. Here is exactly what.
 photo: ch7-hero
-stats: 340 kg = what aluminum saved (750 lb) | 430 hp = what the hybrid added | 2018 / 2021 = the safety lines that matter | mid-$20,000s = where clean 13th-gen XLTs live
+stats: 750 lb = what aluminum saved (340 kg) | 430 hp = what the hybrid added | 2018 / 2021 = the safety lines that matter | mid-$20,000s = where clean 13th-gen XLTs live
 ---
 Park a 2019 against a 2022 and the sheet metal barely moves — same aluminum body, same steel frame, same cab shapes. The generations differ in what runs through them: the 14th generation added the PowerBoost hybrid, turned the bed into a power station, moved the cabin to big screens and over-the-air updates, and made the modern safety suite standard. The old truck answers with the thing it always answers with — price — and with mechanicals the aftermarket has fully mapped.
 

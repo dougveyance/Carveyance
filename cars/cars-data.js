@@ -5582,7 +5582,7 @@ const CARS_INDEX = [
   "body": "Three-door hatchback",
   "engine": "1.6-liter fuel-injected inline-4",
   "country": "Germany",
-  "quick": "The car that made the fast family hatchback a category of its own, plotted as an unofficial side project by a handful of Volkswagen staff. With 108 hp and only about 840 kg (1,850 lb) to carry, it could embarrass costlier sports cars and still handle the weekly shopping, and a planned run of 5,000 grew to 461,690.",
+  "quick": "The car that made the fast family hatchback a category of its own, plotted as an unofficial side project by a handful of Volkswagen staff. With 108 hp and only about 1,850 lb (840 kg) to carry, it could embarrass costlier sports cars and still handle the weekly shopping, and a planned run of 5,000 grew to 461,690.",
   "articles": [
    "the-one-and-only"
   ],
@@ -6316,7 +6316,7 @@ const CARS_INDEX = [
   "body": "Five-door, seven-seat body-on-frame SUV",
   "engine": "3.0-liter turbodiesel V6",
   "country": "Australia",
-  "quick": "A 7-seat, body-on-frame family SUV built on Ranger underpinnings, with coil springs, a rear locking differential and a 3,500 kg (7,716 lb) towing rating. It is a best seller in Australia and Southeast Asia, a Wheels Car of the Year winner, and has never been sold in the United States.",
+  "quick": "A 7-seat, body-on-frame family SUV built on Ranger underpinnings, with coil springs, a rear locking differential and a 7,716 lb (3,500 kg) towing rating. It is a best seller in Australia and Southeast Asia, a Wheels Car of the Year winner, and has never been sold in the United States.",
   "articles": [
    "the-ford-america-will-not-sell-you",
    "the-segment-america-never-got"
@@ -10451,7 +10451,7 @@ const CARS_INDEX = [
   "body": "Midsize pickup truck (Access Cab or Double Cab)",
   "engine": "3.5-liter V6 or 2.7-liter 4-cylinder",
   "country": "Mexico and United States",
-  "quick": "The third-generation Tacoma, with a 278-hp 3.5-liter V6 or a 159-hp 4-cylinder, leaf springs at the back and a reputation that keeps used prices high. With the V6 and the Tow Package, it's rated to tow 3,084 kg (6,800 lb).",
+  "quick": "The third-generation Tacoma, with a 278-hp 3.5-liter V6 or a 159-hp 4-cylinder, leaf springs at the back and a reputation that keeps used prices high. With the V6 and the Tow Package, it's rated to tow 6,800 lb (3,084 kg).",
   "articles": [
    "everything-is-two-cars"
   ],
@@ -10664,7 +10664,7 @@ const CARS_INDEX = [
   "body": "Full-size pickup truck (Regular Cab, Double Cab or CrewMax)",
   "engine": "5.7-liter V8 or 4.6-liter V8",
   "country": "United States",
-  "quick": "The long-running V8 Tundra, built in San Antonio, Texas, with a 381-hp 5.7-liter V8, a 6-speed automatic and leaf springs at the back. Properly equipped, a 2017 was rated to tow 4,763 kg (10,500 lb).",
+  "quick": "The long-running V8 Tundra, built in San Antonio, Texas, with a 381-hp 5.7-liter V8, a 6-speed automatic and leaf springs at the back. Properly equipped, a 2017 was rated to tow 10,500 lb (4,763 kg).",
   "articles": [
    "industry-brief-2026-11-30",
    "the-camry-goes-home"
@@ -10743,7 +10743,7 @@ const CARS_INDEX = [
   "body": "Full-size pickup truck (Double Cab or CrewMax)",
   "engine": "3.4-liter twin-turbo V6, or the same engine with an electric motor (i-FORCE MAX hybrid)",
   "country": "United States",
-  "quick": "The all-new Tundra on the TNGA-F frame, with a twin-turbo V6 in place of the V8, a 10-speed automatic, coil springs at the back and a 437-hp, 583-lb-ft i-FORCE MAX hybrid. It tows up to 5,443 kg (12,000 lb).",
+  "quick": "The all-new Tundra on the TNGA-F frame, with a twin-turbo V6 in place of the V8, a 10-speed automatic, coil springs at the back and a 437-hp, 583-lb-ft i-FORCE MAX hybrid. It tows up to 12,000 lb (5,443 kg).",
   "articles": [
    "industry-brief-2026-11-30",
    "the-camry-goes-home"
@@ -11296,7 +11296,7 @@ const CARS_INDEX = [
   "z60": {
    "sec": 16.0,
    "kind": "estimated",
-   "note": "Estimated. No FJ55 test on record; Motor Trend timed a 1975 FJ40 with the same 4.2-liter 2F six at 14.0 seconds, and the wagon is about 330 kg (728 lb) heavier"
+   "note": "Estimated. No FJ55 test on record; Motor Trend timed a 1975 FJ40 with the same 4.2-liter 2F six at 14.0 seconds, and the wagon is about 728 lb (330 kg) heavier"
   },
   "top": null,
   "mpg": {
@@ -13957,7 +13957,7 @@ const CARS_INDEX = [
   "z60": {
    "sec": 9.2,
    "kind": "estimated",
-   "note": "Estimated. Car and Driver timed the 1983 Cressida, which used the same 2.8-liter twin-cam 5M-GE six, at 8.7 seconds; the Crown is about 75 kg (165 lb) heavier"
+   "note": "Estimated. Car and Driver timed the 1983 Cressida, which used the same 2.8-liter twin-cam 5M-GE six, at 8.7 seconds; the Crown is about 165 lb (75 kg) heavier"
   },
   "top": null,
   "mpg": {
@@ -26263,7 +26263,7 @@ const CARS_INDEX = [
   },
   "hp": 175,
   "kg": 1615,
-  "kgNote": "Curb; the gullwing doors alone weighed about 41 kg (90 lb) each",
+  "kgNote": "Curb; the gullwing doors alone weighed about 90 lb (41 kg) each",
   "lbs": 3560,
   "z60": {
    "sec": 8.3,
@@ -26477,7 +26477,7 @@ const CARS_INDEX = [
   "body": "2-door coupe on Tercel bones",
   "engine": "1.5-liter 5E-FE 4",
   "country": "Japan",
-  "quick": "A Tercel in a cocktail dress: 100 hp, 939 kg (2,070 lb), 27 mpg and nothing to prove. The sporty-looking small coupe for people who wanted the look without the insurance bill, built with Toyota's full seriousness.",
+  "quick": "A Tercel in a cocktail dress: 100 hp, 2,070 lb (939 kg), 27 mpg and nothing to prove. The sporty-looking small coupe for people who wanted the look without the insurance bill, built with Toyota's full seriousness.",
   "articles": [],
   "latest": "",
   "ownDates": [],
@@ -26802,7 +26802,7 @@ const CARS_INDEX = [
   },
   "hp": 116,
   "kg": 1002,
-  "kgNote": "Curb, as tested; Mazda quoted as little as 940 kg (2,070 lb)",
+  "kgNote": "Curb, as tested; Mazda quoted as little as 2,070 lb (940 kg)",
   "lbs": 2210,
   "z60": {
    "sec": 9.2,
@@ -31490,7 +31490,7 @@ const CARS_INDEX = [
   "body": "3-door subcompact hatchback — the first front-wheel-drive Ford sold in America",
   "engine": "1.6 Kent crossflow, federalized with a catalyst and air pump",
   "country": "Germany",
-  "quick": "Ford's first front-drive car in America lasted 3 years, weighed 832 kg (1,835 lb), out-accelerated some V8s — and was killed by the fuel-economy rules it existed to serve.",
+  "quick": "Ford's first front-drive car in America lasted 3 years, weighed 1,835 lb (832 kg), out-accelerated some V8s — and was killed by the fuel-economy rules it existed to serve.",
   "articles": [],
   "latest": "",
   "ownDates": [],
@@ -36070,7 +36070,7 @@ const CARS_INDEX = [
   "body": "3-door hatchback",
   "engine": "1.3-liter DOHC 16-valve inline-4 (G13B)",
   "country": "Japan",
-  "quick": "Suzuki's second-generation Swift GT was a 3-door subcompact with a 100-hp twin-cam 16-valve 1.3-liter, 4-wheel disc brakes and a curb weight around 771 kg (1,700 lb). It shared its body with the Geo Metro and carried the GTi name for 1 model year before Volkswagen objected.",
+  "quick": "Suzuki's second-generation Swift GT was a 3-door subcompact with a 100-hp twin-cam 16-valve 1.3-liter, 4-wheel disc brakes and a curb weight around 1,700 lb (771 kg). It shared its body with the Geo Metro and carried the GTi name for 1 model year before Volkswagen objected.",
   "articles": [],
   "latest": "",
   "ownDates": [],
@@ -36232,7 +36232,7 @@ const CARS_INDEX = [
   },
   "hp": 166,
   "kg": 1528,
-  "kgNote": "Curb weight, 2.0 AWD; the 1.0 FWD ran about 1,370 kg (3,020 lb)",
+  "kgNote": "Curb weight, 2.0 AWD; the 1.0 FWD ran about 3,020 lb (1,370 kg)",
   "lbs": 3369,
   "z60": {
    "sec": 10.0,
@@ -37906,7 +37906,7 @@ const CARS_INDEX = [
   "shop": null,
   "hp": 245,
   "kg": 2105,
-  "kgNote": "1500 Cargo; a 2500 Passenger weighed 2,628 kg (5,793 lb)",
+  "kgNote": "1500 Cargo; a 2500 Passenger weighed 5,793 lb (2,628 kg)",
   "lbs": 4641,
   "z60": {
    "sec": 10.2,
@@ -38147,7 +38147,7 @@ const CARS_INDEX = [
   "shop": null,
   "hp": 195,
   "kg": 1769,
-  "kgNote": "4-door 4WD; early 2-doors ran closer to 1,500 kg (3,300 lb)",
+  "kgNote": "4-door 4WD; early 2-doors ran closer to 3,300 lb (1,500 kg)",
   "lbs": 3900,
   "z60": null,
   "top": null,
@@ -38269,7 +38269,7 @@ const CARS_INDEX = [
   "shop": null,
   "hp": 160,
   "kg": 1406,
-  "kgNote": "Extended-cab V6; base trucks under 1,270 kg (2,800 lb)",
+  "kgNote": "Extended-cab V6; base trucks under 2,800 lb (1,270 kg)",
   "lbs": 3100,
   "z60": null,
   "top": null,

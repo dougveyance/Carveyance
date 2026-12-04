@@ -11,7 +11,7 @@ A used Grand Highlander is at most 3 years old, so many are still under Toyota's
 
 ## Pick the job first
 
-If you need to tow more than 1,588 kg (3,500 lb), choose the gas model or the Hybrid MAX. If you don't, the Hybrid saves the most fuel. If you want speed, the Hybrid MAX is the only answer. For the lowest price, a 2024 XLE with the airbag recall done is the cheapest way in, and for the newest car with the most choice, look at a 2025 or 2026.
+If you need to tow more than 3,500 lb (1,588 kg), choose the gas model or the Hybrid MAX. If you don't, the Hybrid saves the most fuel. If you want speed, the Hybrid MAX is the only answer. For the lowest price, a 2024 XLE with the airbag recall done is the cheapest way in, and for the newest car with the most choice, look at a 2025 or 2026.
 
 ## The years at a glance
 
@@ -48,7 +48,7 @@ Buying from a private seller, or keeping the car past its factory warranty? Serv
 - **Best value:** a 2024–2025 gas XLE with the airbag recall done.
 - **Lowest running costs:** a 2025–2026 Hybrid XLE with front-wheel drive.
 - **Quickest:** a Hybrid MAX Limited, the cheaper way into 362 hp.
-- **Best for towing with hybrid economy:** a Hybrid MAX, rated for 2,268 kg (5,000 lb).
+- **Best for towing with hybrid economy:** a Hybrid MAX, rated for 5,000 lb (2,268 kg).
 - **Newest:** a 2026, with the axle and knuckle recalls checked by VIN.
 
 ## Sources

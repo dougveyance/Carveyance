@@ -111,7 +111,7 @@ const CARS = [
     },
     "quick": "The Evora's North American farewell: a supercharged, mid-engined 2+2 with 416 hp, a clutch pedal and hydraulic steering, sold for just 2 model years before the Emira took over. It tied a Porsche 911 GT3 to 60 mph in testing, but its real case rests on how it feels on a good road.",
     "story": [
-      "By 2020 the Evora had spent more than a decade being refined, and the GT was the version Lotus sent to America to close out its run. The core recipe never wavered: a bonded-aluminum tub, a 3.5-liter Toyota V6 mounted behind the seats and fed by a supercharger, and a steering rack that kept hydraulic assistance long after rivals had switched to electric. Car and Driver weighed a test car fitted with lightweight options at 1,412 kg (3,112 lb) and timed it to 60 mph in 4.0 seconds, matching a 996 GT3 built 16 years earlier.",
+      "By 2020 the Evora had spent more than a decade being refined, and the GT was the version Lotus sent to America to close out its run. The core recipe never wavered: a bonded-aluminum tub, a 3.5-liter Toyota V6 mounted behind the seats and fed by a supercharger, and a steering rack that kept hydraulic assistance long after rivals had switched to electric. Car and Driver weighed a test car fitted with lightweight options at 3,112 lb (1,412 kg) and timed it to 60 mph in 4.0 seconds, matching a 996 GT3 built 16 years earlier.",
       "The stopwatch undersells it. What sticks with drivers is the running dialogue between the wheel, the front tires and the road, plus a chassis that settles into mild understeer mid-corner and rotates a little on exit once the tires are warm. Add air conditioning, a usable cabin and a ride that never batters its occupants, and it becomes a sports car that asks for effort without demanding suffering. It was also a goodbye. The Emira that followed is more polished, but the GT remains one of the last modern cars built around a manual gearbox and genuine steering feel."
     ],
     "articles": [
@@ -191,7 +191,7 @@ const CARS = [
     },
     "quick": "The first GT3 Porsche sold in America and the blueprint for every GT3 since: a naturally aspirated flat-6 that revs to 8,200 rpm, a 6-speed manual and an engine hung out behind the rear axle. More than 20 years later, it still runs with sports cars a generation younger.",
     "story": [
-      "Porsche built the original 996 GT3 in 1999 for Europe only, a lighter, sharper 911 for drivers who cared more about the racing department than the options list. America had to wait for the revised 996.2 version of 2004, with 380 hp from a naturally aspirated 3.6-liter flat-6 and a redline of 8,200 rpm. There was no automatic, no all-wheel drive and no turbocharger to soften the edges. Car and Driver weighed one at 1,460 kg (3,219 lb), ran it to 60 mph in 4.0 seconds and covered the quarter-mile in 12.3 seconds.",
+      "Porsche built the original 996 GT3 in 1999 for Europe only, a lighter, sharper 911 for drivers who cared more about the racing department than the options list. America had to wait for the revised 996.2 version of 2004, with 380 hp from a naturally aspirated 3.6-liter flat-6 and a redline of 8,200 rpm. There was no automatic, no all-wheel drive and no turbocharger to soften the edges. Car and Driver weighed one at 3,219 lb (1,460 kg), ran it to 60 mph in 4.0 seconds and covered the quarter-mile in 12.3 seconds.",
       "Its personality comes from where the engine lives. With that mass slung behind the rear wheels, the GT3 wants a patient entry to every corner and a gentle right foot on the way out, and it rewards drivers who take the time to understand why. That learning curve is the point. Familiar roads get better as the inputs get cleaner, and the engine makes a persuasive case for staying in each gear far longer than necessary. Later GT3s grew faster, wider and much more complicated, but this one set the terms, and it remains the reference point for the breed."
     ],
     "articles": [
@@ -277,7 +277,7 @@ const CARS = [
     },
     "quick": "Audi's first mid-engined supercar and the last production sports car sold with a true open-gated manual. A 420-hp V8 behind the seats, quattro all-wheel drive and a polished metal shift gate turned even a short errand into a small ceremony.",
     "story": [
-      "When the R8 arrived in 2007, it rewrote what people believed Audi could build. The body was low and wide, the 4.2-liter V8 sat in the middle of the car, and power went to all 4 wheels. The manual version carried an exposed metal gate, so every shift clicked through a slot in the manner of classic Italian exotics. Road & Track timed one to 60 mph in 4.0 seconds and praised how easy it was to live with, despite a test weight of 1,624 kg (3,580 lb).",
+      "When the R8 arrived in 2007, it rewrote what people believed Audi could build. The body was low and wide, the 4.2-liter V8 sat in the middle of the car, and power went to all 4 wheels. The manual version carried an exposed metal gate, so every shift clicked through a slot in the manner of classic Italian exotics. Road & Track timed one to 60 mph in 4.0 seconds and praised how easy it was to live with, despite a test weight of 3,580 lb (1,624 kg).",
       "That blend of pace and good manners is the R8's real gift. The clutch is light, the shift is easy, and the car is as content in city traffic as it is on an empty back road, with room for a passenger who never signed up for a race car. History has handed it a second role. When the second-generation R8 arrived in 2015, the gated manual stayed behind, and no production sports car has offered a mechanical one since. Ferrari's recent gated revival links its lever to a dual-clutch transmission by wire; the Audi's lever is physically tied to the gearbox."
     ],
     "articles": [
@@ -363,7 +363,7 @@ const CARS = [
     "quick": "The Evora with a supercharger. For 2010 Lotus took the Toyota V6 from 276 hp to 345 hp and gave the S revised suspension, larger brakes and a rear spoiler of its own, and it was the quick Evora until the 400 replaced it in 2015.",
     "story": [
       "The original Evora was praised for its steering and its ride. The S was about speed. Lotus kept the same 3.5-liter Toyota V6, added a supercharger and got 345 hp (350 PS) and 400 Nm (295 lb-ft), and it quoted 4.6 seconds to 60 mph and 172 mph. The S came in both road and track editions.",
-      "The changes went beyond the engine. The S got revised suspension, larger brakes and its own rear spoiler, and Lotus put its weight at 1,437 kg (3,168 lb). In 2015 the Evora 400 replaced both the S and the naturally aspirated car."
+      "The changes went beyond the engine. The S got revised suspension, larger brakes and its own rear spoiler, and Lotus put its weight at 3,168 lb (1,437 kg). In 2015 the Evora 400 replaced both the S and the naturally aspirated car."
     ],
     "match": [
       "Lotus Evora S"
@@ -433,7 +433,7 @@ const CARS = [
     },
     "quick": "The Evora reworked into something harder and faster. Lotus said more than two-thirds of it was new, the supercharged V6 rose to 400 hp, a limited-slip differential came standard with the manual, and it was the most powerful production Lotus yet when it arrived in 2015.",
     "story": [
-      "Lotus revealed the Evora 400 at the 2015 Geneva show, and the name was the headline. The supercharged 3.5-liter Toyota V6 went from the Evora S's 345 hp to 400 hp (406 PS), with torque up to 410 Nm (302 lb-ft), making it the most powerful production Lotus to that point. Lotus said more than two-thirds of the car was new, and the weight fell by 22 kg to 1,415 kg (3,120 lb) unladen. The claims were 4.1 seconds to 60 mph and 186 mph flat out.",
+      "Lotus revealed the Evora 400 at the 2015 Geneva show, and the name was the headline. The supercharged 3.5-liter Toyota V6 went from the Evora S's 345 hp to 400 hp (406 PS), with torque up to 410 Nm (302 lb-ft), making it the most powerful production Lotus to that point. Lotus said more than two-thirds of the car was new, and the weight fell by 22 kg to 3,120 lb (1,415 kg) unladen. The claims were 4.1 seconds to 60 mph and 186 mph flat out.",
       "The changes that mattered most were harder to fit in a brochure. A limited-slip differential came standard with the manual gearbox, and Lotus said the 400 lapped its Hethel test track 6 seconds faster than the car it replaced. It was also the Evora that reopened the American market, and it set the pattern that the Sport 410, the GT430 and finally the US-market Evora GT would keep sharpening until the Emira took over."
     ],
     "articles": [
@@ -513,8 +513,8 @@ const CARS = [
     },
     "quick": "The lighter, sharper Evora. Unveiled at Geneva in 2016 with carbon-fiber body parts and 410 hp, it became the GT410 Sport for Lotus's 70th anniversary and later the softer GT410, the forms in which the 410 hp Evora ran to the end.",
     "story": [
-      "Lotus unveiled the Sport 410 at the 2016 Geneva show as the 400 with the fat trimmed off. Carbon-fiber body parts helped bring the weight to 1,325 kg (2,921 lb) by Lotus's figure, and the supercharged V6 rose to 410 hp (416 PS) with 420 Nm (310 lb-ft). The claims were 3.9 seconds to 60 mph and 190 mph with the manual gearbox, or 174 mph with the automatic.",
-      "For Lotus's 70th anniversary it became the GT410 Sport, lighter again at 1,297 kg (2,859 lb), and the GT410 followed as the softer, more road-focused version, offered with 2 seats or 4. Both kept the 410 hp V6 until the Evora's run ended in 2021."
+      "Lotus unveiled the Sport 410 at the 2016 Geneva show as the 400 with the fat trimmed off. Carbon-fiber body parts helped bring the weight to 2,921 lb (1,325 kg) by Lotus's figure, and the supercharged V6 rose to 410 hp (416 PS) with 420 Nm (310 lb-ft). The claims were 3.9 seconds to 60 mph and 190 mph with the manual gearbox, or 174 mph with the automatic.",
+      "For Lotus's 70th anniversary it became the GT410 Sport, lighter again at 2,859 lb (1,297 kg), and the GT410 followed as the softer, more road-focused version, offered with 2 seats or 4. Both kept the 410 hp V6 until the Evora's run ended in 2021."
     ],
     "match": [
       "Lotus Evora Sport 410",
@@ -588,7 +588,7 @@ const CARS = [
     },
     "quick": "The most extreme Evora. Lotus planned just 60, gave them 430 hp, a dry weight of 1,258 kg and bodywork that could make up to 250 kg of downforce, and called it the most powerful road car it had built to that point.",
     "story": [
-      "Revealed in 2017, the GT430 took what Lotus had learned with the Sport 410 and pushed further. The supercharged V6 made 430 hp (436 PS) and 441 Nm (325 lb-ft) with the manual, the dry weight fell to 1,258 kg (2,773 lb), and the bodywork, wing included, could make up to 250 kg of downforce at top speed. Lotus quoted 3.7 seconds to 60 mph and 190 mph.",
+      "Revealed in 2017, the GT430 took what Lotus had learned with the Sport 410 and pushed further. The supercharged V6 made 430 hp (436 PS) and 441 Nm (325 lb-ft) with the manual, the dry weight fell to 2,773 lb (1,258 kg), and the bodywork, wing included, could make up to 250 kg of downforce at top speed. Lotus quoted 3.7 seconds to 60 mph and 190 mph.",
       "Only 60 were planned. Later in 2017 Lotus added the GT430 Sport, which dropped the big rear wing for less drag and a claimed 196 mph, and Lotus called it the fastest production Lotus yet. In America, the Evora story ended with the GT."
     ],
     "match": [
@@ -657,7 +657,7 @@ const CARS = [
     },
     "quick": "The GT430 without the wing. Lotus took off the big rear wing to cut drag, kept the 430 hp V6, quoted a dry weight of 1,248 kg and 196 mph, and called it the fastest production Lotus yet.",
     "story": [
-      "Later in 2017 Lotus added a second GT430. The Sport kept the same 430 hp (436 PS) supercharged V6 but dropped the tall rear wing, giving up some downforce for less drag. Lotus put its dry weight at 1,248 kg (2,751 lb), about 345 hp per metric ton by its own count, and quoted 196 mph with the manual gearbox, or 174 mph with the automatic.",
+      "Later in 2017 Lotus added a second GT430. The Sport kept the same 430 hp (436 PS) supercharged V6 but dropped the tall rear wing, giving up some downforce for less drag. Lotus put its dry weight at 2,751 lb (1,248 kg), about 345 hp per metric ton by its own count, and quoted 196 mph with the manual gearbox, or 174 mph with the automatic.",
       "That made it, by Lotus's own reckoning, the fastest production Lotus built to that point. Where the wing on the standard GT430 was about lap times, the Sport was about long, fast roads."
     ],
     "articles": [
@@ -729,7 +729,7 @@ const CARS = [
     },
     "quick": "Lotus's bid to build a grown-up car that still felt like a Lotus: a mid-engined 2+2 grand tourer with room for luggage, real comfort and a Toyota V6, and the first of a line Lotus built at Hethel until 2021. The line survived its maker's near-collapse, improved almost every year, and earned a reputation for some of the finest steering and ride quality of its era.",
     "story": [
-      "Lotus had always excelled at leaving things out, so a refined, practical 2+2 was an awkward assignment. Project Eagle went from clean sheet to show stand in about 27 months and kept the company's essentials intact: a bonded-aluminum tub, double wishbones at every corner and hydraulic power steering at a time when the industry was abandoning it. The engine came from Toyota, a 3.5-liter V6 better known for moving Camrys, which Lotus retuned thoroughly. The original naturally aspirated car made 276 hp and weighed about 1,350 kg (2,976 lb).",
+      "Lotus had always excelled at leaving things out, so a refined, practical 2+2 was an awkward assignment. Project Eagle went from clean sheet to show stand in about 27 months and kept the company's essentials intact: a bonded-aluminum tub, double wishbones at every corner and hydraulic power steering at a time when the industry was abandoning it. The engine came from Toyota, a 3.5-liter V6 better known for moving Camrys, which Lotus retuned thoroughly. The original naturally aspirated car made 276 hp and weighed about 2,976 lb (1,350 kg).",
       "When Lotus nearly collapsed around it after its lavish expansion plans of 2010 fell apart, the Evora carried the brand through while being sharpened: a supercharged S, the 400 that reopened the American market, the lighter Sport 410, the brutal GT430 and finally the US-market GT. Only 6,117 were built, and buyers mostly walked past it toward Porsche showrooms. Those who drove one came away talking about steering that seems to transmit the texture of every surface, a ride that smothers bad pavement and a chassis that signals its limits well before reaching them. The Emira that replaced it is more polished. Plenty of enthusiasts still prefer the Evora."
     ],
     "articles": [
@@ -811,7 +811,7 @@ const CARS = [
     },
     "quick": "A road-registered descendant of Lotus's American race cars, with 302 hp from a turbocharged 2.2-liter 4-cylinder, bolted-on arches over a wider rear track and huge 315-section rear tires. Only about 64 were built, and it is the late Esprit collectors want most.",
     "story": [
-      "The Sport 300 was born on American racetracks. Lotus's X180R Esprits won races in SCCA World Challenge and IMSA's supercar series, and this car carried that hardware onto the road: a stiffened chassis, a rear track widened by 50 mm with arches to cover it, AP Racing brakes, staggered 16- and 17-inch wheels and a limited-slip differential the cheaper S4S never received. Thinner composite panels and a stripped cabin cut the weight to 1,243 kg (2,738 lb), and a hybrid turbocharger pulled 302 hp from just 2.2 liters, a remarkable output per liter for 1993.",
+      "The Sport 300 was born on American racetracks. Lotus's X180R Esprits won races in SCCA World Challenge and IMSA's supercar series, and this car carried that hardware onto the road: a stiffened chassis, a rear track widened by 50 mm with arches to cover it, AP Racing brakes, staggered 16- and 17-inch wheels and a limited-slip differential the cheaper S4S never received. Thinner composite panels and a stripped cabin cut the weight to 2,738 lb (1,243 kg), and a hybrid turbocharger pulled 302 hp from just 2.2 liters, a remarkable output per liter for 1993.",
       "It is not an easy car. Boost arrives in earnest only near 5,000 rpm, so the wrong gear leaves it sluggish and the right one makes it ferocious; Autocar's in-gear times swung from lazy to Viper-quick purely on the driver's choice of ratio. The shift is heavy, the visibility poor and the cabin bare. But the steering, still cited decades later as one of the finest power-assisted systems ever fitted to a road car, and a nose that bites the instant the wheel moves explain why this is the Esprit enthusiasts dream about. Surprisingly, it rides well, too."
     ],
     "articles": [
@@ -898,7 +898,7 @@ const CARS = [
     },
     "quick": "The Sport 300's engine and bodywork over the regular S4's suspension and cabin, for considerably less money. It was heavier and lacked the limited-slip differential, yet its broader torque made it quicker to 60 mph in period magazine tests and far easier to live with on real roads.",
     "story": [
-      "Launched in late 1994, the S4S was Lotus reading the market well. It took the turbocharged 2.2-liter 4-cylinder from the Sport 300, wrapped it in the same wide-arched body, then added the softer suspension, leather and walnut of the standard S4. On paper it should have been the lesser car: 1,460 kg (3,219 lb), or 217 kg (478 lb) more than the Sport 300, with 2 fewer horsepower and no limited-slip differential. Yet its 290 lb-ft peaked at 3,600 rpm, 800 rpm lower, and Motor Sport recorded 0-60 mph in 4.6 seconds.",
+      "Launched in late 1994, the S4S was Lotus reading the market well. It took the turbocharged 2.2-liter 4-cylinder from the Sport 300, wrapped it in the same wide-arched body, then added the softer suspension, leather and walnut of the standard S4. On paper it should have been the lesser car: 3,219 lb (1,460 kg), or 478 lb (217 kg) more than the Sport 300, with 2 fewer horsepower and no limited-slip differential. Yet its 290 lb-ft peaked at 3,600 rpm, 800 rpm lower, and Motor Sport recorded 0-60 mph in 4.6 seconds.",
       "That flexible engine and compliant chassis make it the Esprit best suited to everyday roads. It was not flawless: the cabin is loud, the pedals awkwardly offset, the Renault-derived gearbox slow and imprecise, and testers disagreed sharply about the brakes. In the wet, though, it found traction that seemed impossible for a mid-engined car with this much power, and when it finally slid, it could be caught. Motor Sport's tester, fully expecting ridicule, rated it the most well-rounded British sports car then on sale. With 367 built against roughly 64 Sport 300s, it is also the one an enthusiast might actually find."
     ],
     "articles": [
@@ -1055,7 +1055,7 @@ const CARS = [
     "successor": null,
     "quick": "A Vauxhall family sedan rebuilt by Lotus with a 377-hp twin-turbo straight-6 and a Corvette ZR-1 gearbox, claimed to reach 176 mph. It set off a national uproar in Britain, was faster than any police car in the country, and ended at 950 cars when a recession emptied the order book.",
     "story": [
-      "In 1990 there was no less likely supercar than a Vauxhall Carlton. Lotus took the executive sedan, enlarged its straight-6 to 3.6 liters and added 2 Garrett turbochargers, a 6-speed manual from the Corvette ZR-1, an Australian limited-slip differential, big AP brakes, fiberglass arch extensions and a rear wing. The result weighed about 1,655 kg (3,650 lb), reached 60 mph in 5.1 seconds and, Vauxhall said, 176 mph. Police chiefs, safety campaigners, a national newspaper and 2 Members of Parliament condemned it, and ram-raiders chose one because nothing in a police fleet could keep up.",
+      "In 1990 there was no less likely supercar than a Vauxhall Carlton. Lotus took the executive sedan, enlarged its straight-6 to 3.6 liters and added 2 Garrett turbochargers, a 6-speed manual from the Corvette ZR-1, an Australian limited-slip differential, big AP brakes, fiberglass arch extensions and a rear wing. The result weighed about 3,650 lb (1,655 kg), reached 60 mph in 5.1 seconds and, Vauxhall said, 176 mph. Police chiefs, safety campaigners, a national newspaper and 2 Members of Parliament condemned it, and ram-raiders chose one because nothing in a police fleet could keep up.",
       "The people who actually drove it told a quieter story. The engine was muted, the clutch brutally heavy and the gearshift slow, and the car produced its enormous speed with so little fuss that period testers found it oddly unexciting. Its brakes were judged the best yet fitted to a road car, it covered 20,000 miles in a long-term test without a fault, and its trunk still swallowed a family's luggage. Time has been kind. Beside modern, software-filtered cars, its unhurried manner now reads as a virtue. Only 950 were built, 320 Carltons and 630 Opel Omegas, every one painted Imperial Green."
     ],
     "articles": [
@@ -1173,7 +1173,7 @@ const CARS = [
     },
     "quick": "The wedge that started it all. Light, simple and powered by a tiny rotary, the first RX-7 went racing straight away and won, taking the top 2 places in its class at Daytona in 1979 and the Spa 24 Hours outright in 1981.",
     "story": [
-      "Mazda launched the RX-7 in 1978 as a light, simple sports car built around a 1.1-liter two-rotor 12A rotary. North American cars were rated at 100 hp, the car weighed about 1,098 kg (2,420 lb), and period figures put 0-60 mph at about 9.2 seconds. Mazda designer Yasuji Oda later described its body as rough-hewn, like a child that had not grown up yet, and yet completely distinctive.",
+      "Mazda launched the RX-7 in 1978 as a light, simple sports car built around a 1.1-liter two-rotor 12A rotary. North American cars were rated at 100 hp, the car weighed about 2,420 lb (1,098 kg), and period figures put 0-60 mph at about 9.2 seconds. Mazda designer Yasuji Oda later described its body as rough-hewn, like a child that had not grown up yet, and yet completely distinctive.",
       "It went racing at once. In its first IMSA GTU season in 1979, RX-7s finished first and second in class at the 24 Hours of Daytona and took the championship, and in 1981 a Tom Walkinshaw Racing car won the Spa 24 Hours outright. Mazda built 471,018 of them, and the last, the 1984-85 GSL-SE, used a fuel-injected 1.3-liter 13B with 135 hp."
     ],
     "articles": [],
@@ -1243,7 +1243,7 @@ const CARS = [
     },
     "quick": "Mazda's third RX-7 traded comfort for focus: a twin-turbo rotary, a body stripped of every spare kilogram, and a shape that still looks freshly drawn more than 30 years on. It is the purest expression of Mazda's horse-and-rider ideal, and the one hero of Japan's 1990s sports-car boom that never seems to age.",
     "story": [
-      "The FD began when Mazda asked its engineers to work out what a sports car owes its driver, and the answer turned out to be less. The tiny 13B-REW was tucked low and aft of the front wheels, which let the designers drop the hood and pull the mass inside the wheelbase, and anything that could be lightened was, from the aluminum hood to the suspension arms. The result was a 1,265 kg (2,789 lb) coupe with 255 hp in US trim and a pair of sequential turbos, the second arriving around 4,500 rpm like a door kicked open.",
+      "The FD began when Mazda asked its engineers to work out what a sports car owes its driver, and the answer turned out to be less. The tiny 13B-REW was tucked low and aft of the front wheels, which let the designers drop the hood and pull the mass inside the wheelbase, and anything that could be lightened was, from the aluminum hood to the suspension arms. The result was a 2,789 lb (1,265 kg) coupe with 255 hp in US trim and a pair of sequential turbos, the second arriving around 4,500 rpm like a door kicked open.",
       "Its shape, sketched in Mazda's California studio and refined in Hiroshima, is why most people know it, yet the drive is why owners keep them. Brakes, steering and shifter flow together, and smooth hands are rewarded with a rare sense of wearing the car. It was never easy company: the cabin is snug, the rotary is thirsty, and the plumbing under the hood punishes neglect. Exchange rates and a cooling economy cut its American career short, which only makes the survivors more precious. The RX-8 came next, but nothing truly replaced it."
     ],
     "articles": [
@@ -1520,7 +1520,7 @@ const CARS = [
     },
     "quick": "Mazda's first rotary car and the world's first production car with a twin-rotor engine, built by hand in a run of just 343. Light, fast-revving and unlike anything else from Japan in 1967, it proved the Wankel could be made to last.",
     "story": [
-      "The Cosmo Sport existed to settle an argument. Mazda licensed the Wankel engine in 1961, then spent 6 years with a team of 47 engineers under Kenichi Yamamoto fighting the chatter marks that scarred rotor housings, until new apex seals finally beat them. The car built around the result looked ready for orbit, low and long with a tiny glasshouse, and its 982 cc twin-rotor made 110 PS (108 hp) while spinning eagerly toward 9,000 rpm. At about 940 kg (2,075 lb), it felt light and alert in a way few Japanese cars of the day could match.",
+      "The Cosmo Sport existed to settle an argument. Mazda licensed the Wankel engine in 1961, then spent 6 years with a team of 47 engineers under Kenichi Yamamoto fighting the chatter marks that scarred rotor housings, until new apex seals finally beat them. The car built around the result looked ready for orbit, low and long with a tiny glasshouse, and its 982 cc twin-rotor made 110 PS (108 hp) while spinning eagerly toward 9,000 rpm. At about 2,075 lb (940 kg), it felt light and alert in a way few Japanese cars of the day could match.",
       "Mazda never meant the Series I to sell in volume. It built about 30 a month, studied how owners used them, and fed the lessons into a longer, stronger Series II just over a year after launch. The short wheelbase and unassisted brakes ask for respect at speed, but on a winding road the smooth, wailing engine and light nose make it a delight. In 1968 a pair of Cosmos ran an 84-hour race at the Nürburgring, and one finished fourth overall. Every RX-7, the RX-8 and the Le Mans-winning 787B descend from these 343 cars."
     ],
     "articles": [
@@ -1586,7 +1586,7 @@ const CARS = [
     "quick": "A real, rideable three-wheeler that folds into a hard-shell suitcase, built by a handful of Mazda engineers for an in-house ideas contest in 1991. Too heavy for the overhead bin and far too much fun to care, it is the most lighthearted thing Mazda has ever made.",
     "story": [
       "In 1991, riding high on the Miata and a Le Mans win, Mazda invited its staff to dream up new forms of mobility in a company competition called Fantasyard. A team of 7 engineers from the manual-transmission department answered with a motorized suitcase. They found an oversized Samsonite hard case, loaded it with the bones of a small 3-wheeled motorbike, and arranged things so the front wheel, rear wheels and seat could be deployed in under a minute. A 34 cc two-stroke made 1.7 hp, good for about 22 mph.",
-      "As luggage it made no sense. At 32 kg (70 lb) it belonged in the hold, and no security line would wave through a tank of gasoline. That was never the point. The contraption became a media darling, earning extra copies for Europe and the United States, and at a 1991 exhibition it reportedly drew bigger crowds than the Le Mans-winning 787B beside it. The original was later wrecked and the European car has vanished, leaving the US example as the lone survivor of the most cheerful idea Mazda ever let its engineers build."
+      "As luggage it made no sense. At 70 lb (32 kg) it belonged in the hold, and no security line would wave through a tank of gasoline. That was never the point. The contraption became a media darling, earning extra copies for Europe and the United States, and at a 1991 exhibition it reportedly drew bigger crowds than the Le Mans-winning 787B beside it. The original was later wrecked and the European car has vanished, leaving the US example as the lone survivor of the most cheerful idea Mazda ever let its engineers build."
     ],
     "articles": [
       "now-boarding"
@@ -1655,7 +1655,7 @@ const CARS = [
     },
     "quick": "A modest Mazda subcompact with a party trick: a fabric roof that slides back over almost the entire cabin. Light, cheap and roomy for its size, it handed the open sky to people shopping for an economy car.",
     "story": [
-      "The 121 Canvas Top took an ordinary 3-door hatchback and swapped most of its roof for a reinforced fabric panel running on rails. Because the pillars and roof rails stayed put, the body kept its stiffness, the hatch kept working and the rear seats kept their room, yet one pull on the canvas turned the cabin into something close to a convertible. Mazda kept going: the rear bench slid and reclined, so the 190-liter cargo bay could stretch to 420 liters, all in a car about 3.48 m long that weighed only 775 kg (1,708 lb).",
+      "The 121 Canvas Top took an ordinary 3-door hatchback and swapped most of its roof for a reinforced fabric panel running on rails. Because the pillars and roof rails stayed put, the body kept its stiffness, the hatch kept working and the rear seats kept their room, yet one pull on the canvas turned the cabin into something close to a convertible. Mazda kept going: the rear bench slid and reclined, so the 190-liter cargo bay could stretch to 420 liters, all in a car about 3.48 m long that weighed only 1,708 lb (775 kg).",
       "With 67 hp from a 1.3-liter four it was never quick, but its lightness made it lively, and the 5-speed manual let it make the most of every horse. The real reward came on a warm day with the roof back, when low speeds felt like an occasion rather than a compromise. Owners in Europe, Australia and Hong Kong grew fiercely attached, and the simple drivetrain has a name for going the distance; the canvas is what needs watching, since old roofs stretch, crack and leak. The 4-door 121 that followed kept a canvas top but lost much of the original's cheer."
     ],
     "articles": [
@@ -1801,7 +1801,7 @@ const CARS = [
     "quick": "A compact minivan with 6 seats, 2 sliding doors, a Mazda3-based chassis and, for a few years in America, a manual gearbox. Too small and too sensible for its moment, it now looks like the clever, cheap adventure wagon buyers spent the next decade wishing for.",
     "story": [
       "The Mazda5 squeezed 3 rows and 6 seats into a body about 180 inches long, roughly the size the very first American minivans had been before the breed ballooned. Its seats ran 2+2+2, so nobody rode in a cramped middle spot, and the doors on both sides slid back to open wide in parking spaces where a hinged door would scrape the neighbor. Underneath lay Mazda3 hardware, multilink rear suspension included, so it turned in like a tall hatchback, and Car and Driver hustled a 2012 6-speed manual to 60 mph in 8.3 seconds.",
-      "Power was the weak spot. Its 157 hp works hard in a 1,570 kg (3,457 lb) van with 6 people aboard, and highway passing takes planning. Timing was the bigger problem: it reached American showrooms just as buyers fell for crossovers, Mazda barely advertised it, and the CX-5 soon outsold it in the same dealerships. Mazda dropped it in the US after 2015, while the Premacy lived on in Japan, where it had also been offered with four-wheel drive and even a hydrogen-burning rotary. Used ones now cost little, which makes them superb small campers and family haulers."
+      "Power was the weak spot. Its 157 hp works hard in a 3,457 lb (1,570 kg) van with 6 people aboard, and highway passing takes planning. Timing was the bigger problem: it reached American showrooms just as buyers fell for crossovers, Mazda barely advertised it, and the CX-5 soon outsold it in the same dealerships. Mazda dropped it in the US after 2015, while the Premacy lived on in Japan, where it had also been offered with four-wheel drive and even a hydrogen-burning rotary. Used ones now cost little, which makes them superb small campers and family haulers."
     ],
     "articles": [
       "sliding-doors"
@@ -2106,7 +2106,7 @@ const CARS = [
     "successor": null,
     "quick": "Mitsubishi's early-1990s technology flagship, a twin-turbo grand tourer that arrived with all-wheel drive, four-wheel steering, moving aerodynamics and a switchable exhaust when no rival offered even half that list. Heavy, complicated and ferocious off the line, it was the Japanese GT that tried to do everything at once, and for a few years it even folded its own hard roof into the trunk.",
     "story": [
-      "Every great Japanese sports car of its era chose a specialty: lightness, balance, a mid-mounted engine. The 3000GT refused to choose. Under its long, low body lived a 3.0-liter V6 with a turbocharger for each bank, rear-biased all-wheel drive, rear wheels that steered up to 1.5 degrees at speed, and a front air dam and rear wing that moved on their own above 50 mph. Floor it and there is no wheelspin and no tail to catch, just a crouch, a turbo whistle and a horizon arriving early. Ask it to dart through a slalom, though, and all 1,695 kg (3,737 lb) make themselves known.",
+      "Every great Japanese sports car of its era chose a specialty: lightness, balance, a mid-mounted engine. The 3000GT refused to choose. Under its long, low body lived a 3.0-liter V6 with a turbocharger for each bank, rear-biased all-wheel drive, rear wheels that steered up to 1.5 degrees at speed, and a front air dam and rear wing that moved on their own above 50 mph. Floor it and there is no wheelspin and no tail to catch, just a crouch, a turbo whistle and a horizon arriving early. Ask it to dart through a slalom, though, and all 3,737 lb (1,695 kg) make themselves known.",
       "That mass defines it. It was built to devour interstates rather than dissect hairpins, and does so magnificently. Its Dodge Stealth twin wore a Chrysler-drawn face, and the 1995 Spyder became the first car sold in America since Ford's 1950s Skyliner with a solid roof that stowed itself at the press of a switch. As a strong yen and the SUV boom squeezed the class, Mitsubishi peeled away gadgets to hold the price, yet the 3000GT outlasted the Supra, RX-7 and 300ZX in American showrooms. The shape has only improved with age. Values have barely noticed."
     ],
     "articles": [
@@ -2192,7 +2192,7 @@ const CARS = [
     "quick": "Subaru's Giugiaro-styled luxury coupe, a slippery all-wheel-drive grand tourer with a 230 hp flat-6 and glass that curves up into the roof. Superbly built and lovely on a long trip, it was undone by an automatic-only gearbox, split side windows and a price far above anything Subaru had sold before.",
     "story": [
       "The SVX was conceived in Japan's bubble years and born into the hangover. Ital Design drew a long, smooth wedge with a 0.29 drag coefficient and a glass canopy flowing from the doors into the roof, and Subaru put it into production almost exactly as the 1989 show car looked. Underneath sat a new 3.3-liter flat-6 and standard all-wheel drive, plus thoughtful little touches such as wipers that sped up with the car. The famous windows were the compromise: the curved panes could not drop into such shallow doors, so only an inset section rolls down, leaving a permanent ledge of glass and rubber across the opening.",
-      "On the road it is a 1,639 kg (3,614 lb) long-distance express, hushed at 80 mph, unbothered by weather and far happier cruising than attacking. The 4-speed automatic, the only gearbox offered, dulled its pace, and it was priced alongside quicker, more prestigious coupes. Subaru hoped to sell 10,000 a year in America and managed 14,257 in total. Yet an SVX won the 1991 Alcan Winter Rally, a regularity event that rewards steady, precise pace over hundreds of frozen miles, and it still turns heads at any gathering."
+      "On the road it is a 3,614 lb (1,639 kg) long-distance express, hushed at 80 mph, unbothered by weather and far happier cruising than attacking. The 4-speed automatic, the only gearbox offered, dulled its pace, and it was priced alongside quicker, more prestigious coupes. Subaru hoped to sell 10,000 a year in America and managed 14,257 in total. Yet an SVX won the 1991 Alcan Winter Rally, a regularity event that rewards steady, precise pace over hundreds of frozen miles, and it still turns heads at any gathering."
     ],
     "articles": [
       "the-brightest-star"
@@ -2268,7 +2268,7 @@ const CARS = [
     "quick": "A Ford-styled, Mazda-engineered front-drive coupe with a 2.5-liter V6 and a chassis good enough to beat the Prelude, Eclipse, Corrado and its own Mazda MX-6 cousin in a 1993 Car and Driver comparison. Born from a plan to replace the Mustang, it became a quiet cult favorite for drivers who prize balance over brute force.",
     "story": [
       "The Probe began as Ford's idea for a modern, front-drive Mustang, until Mustang loyalists made their feelings known and the pony car kept driving its rear wheels. The coupe carried on under a name borrowed from a series of Ford aerodynamic concepts, built beside the Mazda MX-6 and 626 at Flat Rock, Michigan. The second generation, launched for 1993, swapped the first car's sharp edges for smooth, sculpted curves and hidden door handles, and the GT carried Mazda's eager 2.5-liter, 24-valve V6 with 164 hp.",
-      "What made it special was the way it drove. With independent suspension at every corner, 16-inch wheels and steering that talked back, it turned in cleanly and stayed composed at a pace that rewarded a skilled driver without scaring anyone else. At roughly 1,315 kg (2,900 lb) it never needed huge power to be fun, though a little more would have been welcome. The name invited snickers, the cheaper Escort GT crowded it from below, Mazda hardware kept costs high and the SUV boom drained the coupe market. Production ended in 1997, and the people who owned one still miss it."
+      "What made it special was the way it drove. With independent suspension at every corner, 16-inch wheels and steering that talked back, it turned in cleanly and stayed composed at a pace that rewarded a skilled driver without scaring anyone else. At roughly 2,900 lb (1,315 kg) it never needed huge power to be fun, though a little more would have been welcome. The name invited snickers, the cheaper Escort GT crowded it from below, Mazda hardware kept costs high and the SUV boom drained the coupe market. Production ended in 1997, and the people who owned one still miss it."
     ],
     "articles": [
       "a-golden-relic"
@@ -2412,7 +2412,7 @@ const CARS = [
     },
     "quick": "Infiniti's FX45 put a 315 hp V8 and sports-car proportions on a rear-drive-based crossover, years before coupe-roofed performance SUVs became a category. Quick, sharp-handling and startling to look at, it was also stiff-riding, thirsty and hard to see out of, and its cheaper V6 sibling won most of its buyers.",
     "story": [
-      "In a parking lot full of upright boxes, the FX looked ready to pounce. Nissan's designers grafted the hefty lower body of an SUV to the low roof and raked glass of a sports GT, then filled the arches with 20-inch wheels when a BMW X5 rode on 17s. Underneath sat the rear-drive FM platform shared with the 350Z and G35, and the FX45 added the Q45 flagship's 4.5-liter V8, rear-biased all-wheel drive and a 54:46 weight split. Car and Driver timed it at 6.3 seconds to 60 mph, quicker than the X5 4.6is and the ML55 AMG, and recorded 0.87 g of grip from a 1,950 kg (4,299 lb) crossover.",
+      "In a parking lot full of upright boxes, the FX looked ready to pounce. Nissan's designers grafted the hefty lower body of an SUV to the low roof and raked glass of a sports GT, then filled the arches with 20-inch wheels when a BMW X5 rode on 17s. Underneath sat the rear-drive FM platform shared with the 350Z and G35, and the FX45 added the Q45 flagship's 4.5-liter V8, rear-biased all-wheel drive and a 54:46 weight split. Car and Driver timed it at 6.3 seconds to 60 mph, quicker than the X5 4.6is and the ML55 AMG, and recorded 0.87 g of grip from a 4,299 lb (1,950 kg) crossover.",
       "On a road that twists and dips it stays improbably flat, though the heavy steering says little and a jumpy throttle makes traffic a chore. The low-profile tires pound over broken pavement, the rear window is a mail slot and the fuel bills never stop. The cheaper, softer FX35, a full second slower, became the one people bought. The FX45 gave way to the stronger FX50 in 2008, and nearly every coupe-roofed performance crossover since has followed the trail it blazed."
     ],
     "articles": [
@@ -2557,7 +2557,7 @@ const CARS = [
     "quick": "The second-generation Pajero, sold as the Montero in America and the Shogun in Britain, turned Mitsubishi's Dakar-winning 4x4 into a global icon, with clever Super Select four-wheel drive and a dashboard pod reading pitch, roll, altitude and heading. Square, tough and built to cross deserts, it is one of the defining off-roaders of the 1990s.",
     "story": [
       "Mitsubishi built the Pajero's reputation in public, winning its class on its Dakar debut in 1983 and eventually taking 12 outright victories. The second generation, launched in 1991, carried that pedigree into a wider, roomier family 4x4 in short- and long-wheelbase forms, with a separate frame, torsion-bar front suspension and a coil-sprung live rear axle. Its party piece was Super Select: a single lever offering rear drive, full-time four-wheel drive that is happy on dry pavement, and locked high and low ranges, with 2H-to-4H shifts allowed at up to 62 mph. Up on the dash, 3 gauges reported tilt, altitude and heading.",
-      "On pavement it is tall and slow; Car and Driver's 1992 Montero SR weighed 1,995 kg (4,399 lb), made 151 hp and needed 12.2 seconds to reach 60 mph. Off pavement the story flips. The low range is short, the view out superb, and the side-hinged rear door with its built-in tool kit makes loading on a slope easy. It became a fixture at Japanese ski resorts, spawned the wild Pajero Evolution, and handed the name to successors that ran until 2021."
+      "On pavement it is tall and slow; Car and Driver's 1992 Montero SR weighed 4,399 lb (1,995 kg), made 151 hp and needed 12.2 seconds to reach 60 mph. Off pavement the story flips. The low range is short, the view out superb, and the side-hinged rear door with its built-in tool kit makes loading on a slope easy. It became a fixture at Japanese ski resorts, spawned the wild Pajero Evolution, and handed the name to successors that ran until 2021."
     ],
     "articles": [
       "three-dials-and-a-swing-gate"
@@ -2638,7 +2638,7 @@ const CARS = [
     "quick": "Isuzu's second-generation Trooper was a tall, square, body-on-frame 4x4 that beat the Jeep Grand Cherokee and Ford Explorer to win Car and Driver's 1992 sport-utility comparison. Vast inside, stiff and tough, it was respected enough to be rebadged by Honda, Acura, Opel, Vauxhall, Holden and others, yet it never escaped its plain looks or a disputed 1996 Consumer Reports safety rating.",
     "story": [
       "The Trooper was older than the Pajero, 4Runner and Pathfinder, and by its 1992 redesign it had grown into something remarkably complete. A separate ladder frame carried double-wishbone torsion-bar front suspension and a coil-sprung live rear axle on multiple links, a big step up in ride over the old leaf springs. The 3.2-liter V6 made up to 190 hp, later 215 from a 3.5, and from 1998 BorgWarner's Torque On Demand fed the front axle automatically whenever the rear wheels slipped. Behind a 2-piece side-hinged rear door waited 117.8 cubic feet of cargo space.",
-      "Car and Driver judged its structure so stiff that everything else worked better, and on the road it steered and gripped more convincingly than its height suggested. The magazine's 1992 Trooper LS, at 1,940 kg (4,280 lb), still beat a Montero to 60 mph by nearly 2 seconds. What it lacked was a legend: no desert wins, no heritage, just plain looks. When Consumer Reports rated it Not Acceptable in 1996 after its avoidance-maneuver test, a long legal fight followed and American sales never recovered. The Trooper left the US after 2002, and owners still run them past 300,000 miles."
+      "Car and Driver judged its structure so stiff that everything else worked better, and on the road it steered and gripped more convincingly than its height suggested. The magazine's 1992 Trooper LS, at 4,280 lb (1,940 kg), still beat a Montero to 60 mph by nearly 2 seconds. What it lacked was a legend: no desert wins, no heritage, just plain looks. When Consumer Reports rated it Not Acceptable in 1996 after its avoidance-maneuver test, a long legal fight followed and American sales never recovered. The Trooper left the US after 2002, and owners still run them past 300,000 miles."
     ],
     "articles": [
       "three-dials-and-a-swing-gate"
@@ -2717,7 +2717,7 @@ const CARS = [
     "quick": "Subaru's BRAT was a small, car-based four-wheel-drive pickup with a flat-4, a cheeky acronym and, in North America, 2 rear-facing seats bolted into its bed. Cheap, tough and endlessly likable, it became a cult classic and the spiritual ancestor of the Baja.",
     "story": [
       "Built on the Leone wagon's underpinnings, the BRAT, short for Bi-drive Recreational All-terrain Transporter, reached America in 1978 as a light, simple pickup with selectable four-wheel drive and a boxer engine of 1.6 liters, later 1.8. Its most famous feature was a matter of paperwork. Imported light trucks faced a 25 percent tariff, so Subaru carpeted the bed and welded in 2 rear-facing plastic jump seats, and the BRAT entered as a passenger car instead. Riders sat backward in the open air, which was every bit as much fun as it sounds.",
-      "With 73 hp in later form and roughly 1,000 kg (2,200 lb) to carry, it was never quick, but it went almost anywhere and refused to quit, which won it a loyal following and at least one famous owner: Ronald Reagan kept a 1978 BRAT at his Santa Barbara ranch for years. Tamiya even turned it into a radio-control kit. The jump seats disappeared after 1985, North American sales ended in 1987, and production for other markets carried on until 1994. Values are climbing now, and a clean one draws a crowd wherever it parks."
+      "With 73 hp in later form and roughly 2,200 lb (1,000 kg) to carry, it was never quick, but it went almost anywhere and refused to quit, which won it a loyal following and at least one famous owner: Ronald Reagan kept a 1978 BRAT at his Santa Barbara ranch for years. Tamiya even turned it into a radio-control kit. The jump seats disappeared after 1985, North American sales ended in 1987, and production for other markets carried on until 1994. Values are climbing now, and a clean one draws a crowd wherever it parks."
     ],
     "articles": [
       "girls-know-best"
@@ -3435,7 +3435,7 @@ const CARS = [
     },
     "quick": "The first water-cooled 911, and for years the one purists loved to mock for its Boxster parts and teardrop headlights. It was also the car that rebuilt the 911 for the modern era and set the template every later generation has followed.",
     "story": [
-      "Porsche did not give up air cooling on a whim. By the early 1990s the company was fighting for its independence, and the old engine could no longer meet emissions and power targets, so the 996 was engineered from scratch alongside the Boxster, sharing its front structure, much of its cabin and its headlamps to split the cost. It was longer, roomier, safer and far stiffer than the 993, yet around 50 kg (110 lb) lighter, and its new 3.4-liter flat-six made 300 PS, as much as the old 911 Turbo 3.3.",
+      "Porsche did not give up air cooling on a whim. By the early 1990s the company was fighting for its independence, and the old engine could no longer meet emissions and power targets, so the 996 was engineered from scratch alongside the Boxster, sharing its front structure, much of its cabin and its headlamps to split the cost. It was longer, roomier, safer and far stiffer than the 993, yet around 110 lb (50 kg) lighter, and its new 3.4-liter flat-six made 300 PS, as much as the old 911 Turbo 3.3.",
       "Purists hated the look and the shared parts, and the Carrera's M96 engine picked up a lasting reputation for intermediate-shaft bearing failures. Behind the wheel, though, it is plainly a 911: hydraulic steering rich in detail, a rear-mounted six that helps the car rotate and then hook up, and far more forgiveness at the limit than any earlier generation. It also gave birth to the first GT3 and a Mezger-engined Turbo. Porsche built 175,262 of them, and time is slowly turning the least loved modern 911 into a respected one."
     ],
     "articles": [
@@ -3526,7 +3526,7 @@ const CARS = [
     ],
     "quick": "The 3.0-liter air-cooled 911 that carried Porsche through years when its own leadership expected the line to end. Light, unassisted and honest, it is the classic 911 that still asks to be driven rather than displayed, and a rented, privately entered 3.0-liter 911 won the 1978 Monte Carlo Rally.",
     "story": [
-      "The SC replaced both the 2.7-liter 911 and the Carrera 3.0 with one simplified, durable 3.0-liter flat-six, at a moment when Porsche's management saw the 911 as yesterday's car. In European form it made 180 PS without the catalytic converters and power losses that dulled American models, and a European Targa weighs only about 1,210 kg (2,670 lb). There is no power steering and no ABS, nothing between driver and road but a slim wheel, a long-throw 915 gearbox and a lot of honest feedback.",
+      "The SC replaced both the 2.7-liter 911 and the Carrera 3.0 with one simplified, durable 3.0-liter flat-six, at a moment when Porsche's management saw the 911 as yesterday's car. In European form it made 180 PS without the catalytic converters and power losses that dulled American models, and a European Targa weighs only about 2,670 lb (1,210 kg). There is no power steering and no ABS, nothing between driver and road but a slim wheel, a long-throw 915 gearbox and a lot of honest feedback.",
       "It clatters awake, pulls cleanly from low revs and turns hard and vocal toward 5,500 rpm, while the unassisted steering reports every change in grip. Keep the throttle steady through a bend and the weight over the rear wheels works in the driver's favor; lift suddenly and the car makes clear where the engine lives. Its toughness was proved in January 1978, when Jean-Pierre Nicolas took a rented, Group 4 3.0-liter 911 through the snow to win the Monte Carlo Rally. Long ignored, the SC is now prized as the air-cooled 911 that can actually be used."
     ],
     "articles": [
@@ -3604,7 +3604,7 @@ const CARS = [
     },
     "quick": "A lighter, lowered, stripped-out 968 for drivers who wanted the drive and nothing else, with a 3.0-liter four, a rear transaxle and near-perfect balance. Walter Röhrl is widely quoted calling it the best-handling Porsche he ever drove, and not one was sold new in America.",
     "story": [
-      "By the early 1990s the 968 was being written off as a facelifted 944 with a bigger price, even though it was more than 80 percent new and carried the largest four-cylinder engine in any production car. Porsche answered with the Club Sport for 1993. The rear seats, power windows and mirrors, most of the sound deadening and the airbag wheel all went; fixed-back Recaro buckets, 17-inch Cup wheels and a 20 mm lower ride height arrived. Weight dropped to 1,320 kg (2,910 lb), and Porsche quietly understated the performance to avoid paying for fresh type approval.",
+      "By the early 1990s the 968 was being written off as a facelifted 944 with a bigger price, even though it was more than 80 percent new and carried the largest four-cylinder engine in any production car. Porsche answered with the Club Sport for 1993. The rear seats, power windows and mirrors, most of the sound deadening and the airbag wheel all went; fixed-back Recaro buckets, 17-inch Cup wheels and a 20 mm lower ride height arrived. Weight dropped to 2,910 lb (1,320 kg), and Porsche quietly understated the performance to avoid paying for fresh type approval.",
       "Its speed lives in the chassis rather than the engine. With the engine up front and the gearbox at the back, the mass sits almost exactly midway, the steering builds weight progressively, and the car commits to a line early and stays faithful to it. Britain's Performance Car named it Performance Car of the Year for 1993. Production counts are disputed, from about 1,400 to just over 1,900, and none were sold new in the US. When it ended in 1995, the front-engined, four-cylinder Porsche ended with it."
     ],
     "articles": [
@@ -4075,7 +4075,7 @@ const CARS = [
     },
     "quick": "The X350 XJR looked like a gentle update of the car it replaced, but under the familiar shape sat an all-aluminum body, a 390-hp supercharged V8 and adaptive air suspension. Bigger than the old XJR yet lighter, it is one of the great sleepers of the 2000s.",
     "story": [
-      "Jaguar's 2003 XJ was a radical car in a conservative suit. Its monocoque was aluminum throughout, bonded and riveted using methods borrowed from aerospace, and the shell was about 40 percent lighter and 50 percent stiffer than the steel one before it. The XJR added a supercharged 4.2-liter V8 with 390 hp, a 6-speed ZF automatic and air springs at every corner. It was longer, taller and roomier than the X308 and still weighed less, at 1,791 kg (3,948 lb). Car and Driver timed one at 4.8 seconds to 60 mph, then drove it 40,000 miles and found it slightly quicker at the end.",
+      "Jaguar's 2003 XJ was a radical car in a conservative suit. Its monocoque was aluminum throughout, bonded and riveted using methods borrowed from aerospace, and the shell was about 40 percent lighter and 50 percent stiffer than the steel one before it. The XJR added a supercharged 4.2-liter V8 with 390 hp, a 6-speed ZF automatic and air springs at every corner. It was longer, taller and roomier than the X308 and still weighed less, at 3,948 lb (1,791 kg). Car and Driver timed one at 4.8 seconds to 60 mph, then drove it 40,000 miles and found it slightly quicker at the end.",
       "Hardly anyone noticed. The styling stayed close to tradition, partly because Ford, which owned Jaguar, feared upsetting loyal buyers, and the 2007 facelift with its fake fender vents won few converts. The result is a car that conceals its ability almost completely. It rides with remarkable calm, steers like something smaller and asks only for a healthy air suspension in return. For a driver who wants pace without announcement, few sedans of its era do the job better."
     ],
     "articles": [
@@ -4232,7 +4232,7 @@ const CARS = [
     "quick": "Mercedes-Benz's 1989 SL turned a luxury roadster into an engineering showcase, with a pop-up roll bar, seat-mounted belts, a power top and, in the SL500, a quad-cam 5.0-liter V8. Heavy, quiet and almost impossible to ruffle at speed, it has aged into one of the most admired open cars of its decade.",
     "story": [
       "The R129 replaced the long-running R107 in 1989, and it arrived as a showcase of what Mercedes-Benz could do when it treated safety as seriously as speed. A roll bar hid behind the seats and sprang up in a fraction of a second if sensors detected a rollover, the belts were built into the seat frames, and the soft top stowed itself on hydraulics. The 500 SL, later renamed SL500, used a 5.0-liter V8 of about 315 hp, good for roughly 6.3 seconds to 60 mph and a limited 155 mph. In 1991 Princess Diana swapped a Jaguar for a red one, and the outcry in Britain sent it back to Germany within a year.",
-      "At about 1,890 kg (4,165 lb), it never pretends to be nimble. The recirculating-ball steering filters more than it tells, and on a tight, wet lane the car feels large. Give it an open highway, though, and it settles into a calm that few open cars of any era can match. Age brings costs, chiefly crumbling wiring insulation on mid-1990s cars and leaking top hydraulics. For years it was simply too common to feel special. Clean examples are now being bought as classics."
+      "At about 4,165 lb (1,890 kg), it never pretends to be nimble. The recirculating-ball steering filters more than it tells, and on a tight, wet lane the car feels large. Give it an open highway, though, and it settles into a calm that few open cars of any era can match. Age brings costs, chiefly crumbling wiring insulation on mid-1990s cars and leaking top hydraulics. For years it was simply too common to feel special. Clean examples are now being bought as classics."
     ],
     "articles": [
       "tuxedo-and-smoking-jacket"
@@ -4914,7 +4914,7 @@ const CARS = [
     "successor": null,
     "quick": "The assassin, here for one thing and you're it. Slashes and vents that did real work, a 406 bhp Speed Six, a built-in roll cage and only 211 made before the Blackpool factory closed. The best way a company could have gone out.",
     "story": [
-      "The Sagaris took the T350 coupe and went to war with it. Its slashed fenders and hood vents were not theater, and its integral FIA roll cage came standard. TVR's 4.0-liter Speed Six made 406 bhp, and the company claimed 0-60 mph in 3.7 seconds and more than 185 mph from a car weighing 1,078 kg (2,377 lb).",
+      "The Sagaris took the T350 coupe and went to war with it. Its slashed fenders and hood vents were not theater, and its integral FIA roll cage came standard. TVR's 4.0-liter Speed Six made 406 bhp, and the company claimed 0-60 mph in 3.7 seconds and more than 185 mph from a car weighing 2,377 lb (1,078 kg).",
       "In July 2004 TVR was sold to Nikolai Smolenski, and the Blackpool factory closed in 2006. Only 211 Sagaris were built. It was the ultimate expression of Blackpool's rebellion, and it arrived just in time to say goodbye."
     ],
     "articles": [
@@ -4977,7 +4977,7 @@ const CARS = [
     "quick": "Chevrolet brings back its most storied badge on the mid-engine Corvette, pairing a naturally aspirated 6.7-liter V8 and 535 hp with the wide-body look. It is built for the driver who wants one car for back roads, long weekends and the occasional track day, and it makes a strong case that anything more would be excess.",
     "story": [
       "Behind the seats of this thoroughly modern car sits a deliberately old-school heart: a 6.7-liter V8 with no turbochargers and no hybrid help, making 535 hp and 520 lb-ft and sending it all to the rear wheels through an 8-speed dual-clutch gearbox. This is the rear-drive Grand Sport, without the electric front axle of the Grand Sport X, and wearing Z52 track hardware and semi-slick tires it has reached 60 mph in 2.7 seconds in Car and Driver's hands. On ordinary road rubber it is still savagely quick.",
-      "The early reviews split in a revealing way. Some testers praised how completely it involves the driver and how calmly its adaptive dampers deal with bumps, while Edmunds found it barely quicker than the cheaper Stingray and wished the steering said more. That tension is the whole debate. What the Grand Sport really sells is the wider body, the bigger tires and a sense of occasion every time the V8 fires, all in a car that tipped Edmunds' scales at 1,714 kg (3,778 lb). For most drivers, most of the time, it leaves very little to wish for."
+      "The early reviews split in a revealing way. Some testers praised how completely it involves the driver and how calmly its adaptive dampers deal with bumps, while Edmunds found it barely quicker than the cheaper Stingray and wished the steering said more. That tension is the whole debate. What the Grand Sport really sells is the wider body, the bigger tires and a sense of occasion every time the V8 fires, all in a car that tipped Edmunds' scales at 3,778 lb (1,714 kg). For most drivers, most of the time, it leaves very little to wish for."
     ],
     "articles": [
       "daily-double"
@@ -5127,7 +5127,7 @@ const CARS = [
     },
     "quick": "The American Club Racer package took Dodge's 8.0-liter V10 coupe and gave it race-car springs, forged wheels, 5-point harnesses and a little extra power. It is the Viper at its most uncompromising: savage out of corners, demanding under braking and entirely uninterested in making friends.",
     "story": [
-      "A second-generation Viper GTS was never a gentle thing, and the ACR package made sure nobody mistook it for one. Dodge added freer-breathing intake filtration, monotube dampers, springs borrowed from the GTS-R racer at more than twice the standard rates, 18-inch forged BBS wheels that trimmed unsprung weight and a set of 5-point harnesses. The result made 460 hp and 500 lb-ft from its 8.0-liter V10, carried roughly 1,540 kg (3,400 lb), and drove its huge rear tires with a ferocity few road cars of the day could approach.",
+      "A second-generation Viper GTS was never a gentle thing, and the ACR package made sure nobody mistook it for one. Dodge added freer-breathing intake filtration, monotube dampers, springs borrowed from the GTS-R racer at more than twice the standard rates, 18-inch forged BBS wheels that trimmed unsprung weight and a set of 5-point harnesses. The result made 460 hp and 500 lb-ft from its 8.0-liter V10, carried roughly 3,400 lb (1,540 kg), and drove its huge rear tires with a ferocity few road cars of the day could approach.",
       "Driving one quickly is an exercise in commitment. The long hood hides the car's extremities, the brakes want total conviction, and the V10's torque arrives in a great rolling surge that rewards precision and punishes hesitation, although a surprisingly progressive throttle helps. Lined up against a Corvette Z06 and a Mustang Cobra R, it is the one with the most raw speed and the slimmest margin for error. That is the ACR's appeal in a sentence: it never meets the driver halfway, and the drivers who love it would not want it to."
     ],
     "articles": [
@@ -5206,7 +5206,7 @@ const CARS = [
     "quick": "Ford's Special Vehicle Team built just 300 of these stripped, winged, side-piped Mustangs around a hand-assembled 5.4-liter DOHC V8. Loud, heavy and proudly unsubtle, it is a homologation special that would always rather shout than whisper.",
     "story": [
       "The 2000 Cobra R is a Mustang with everything nonessential thrown out and everything aggressive bolted on. There is no radio, no air conditioning and no back seat. Instead there is a towering rear wing, a chin splitter, side-exit exhausts that flood the cabin with noise, big Brembo front brakes and a 5.4-liter DOHC V8 strengthened with tougher connecting rods, larger valves and a racing oil pan. Ford rated it at 385 hp and 385 lb-ft, figures plenty of owners suspected were on the modest side, and sent the lot through a 6-speed manual.",
-      "On a road course it shows a split personality. Under braking it is stable and honest, and in slow, tight corners it lets a driver lean on it without fear of a nasty surprise. In fast sweepers the 1,630 kg (3,590 lb) on an aging platform makes itself felt, the steering feels slow and heavily assisted, and the independent rear can hop when the power lands. None of that dims the attraction. Only 300 were built, and each one is proof that Ford's engineers badly wanted to go racing, flaws and all."
+      "On a road course it shows a split personality. Under braking it is stable and honest, and in slow, tight corners it lets a driver lean on it without fear of a nasty surprise. In fast sweepers the 3,590 lb (1,630 kg) on an aging platform makes itself felt, the steering feels slow and heavily assisted, and the independent rear can hop when the power lands. None of that dims the attraction. Only 300 were built, and each one is proof that Ford's engineers badly wanted to go racing, flaws and all."
     ],
     "articles": [
       "all-for-one"
@@ -5275,7 +5275,7 @@ const CARS = [
     },
     "quick": "The C5 Z06 was the lightest, sharpest Corvette of its generation, and for 2002 its LS6 V8 climbed to 405 hp. Balanced, talkative and easy to drive at the limit, it showed that a Corvette could win with finesse rather than brute force.",
     "story": [
-      "For 2002 Chevrolet sent the Z06's LS6 back to the engineers and got 20 more horsepower in return, for 405 hp and 400 lb-ft from 5.7 liters. A more aggressive camshaft did half the work, helped by hollow-stem valves, a smoother intake tract and the removal of 2 small catalytic converters that were no longer needed. The chassis was sharpened in step, with a thicker front anti-roll bar, retuned rear dampers and lighter wheels that brought the car down to 1,415 kg (3,118 lb).",
+      "For 2002 Chevrolet sent the Z06's LS6 back to the engineers and got 20 more horsepower in return, for 405 hp and 400 lb-ft from 5.7 liters. A more aggressive camshaft did half the work, helped by hollow-stem valves, a smoother intake tract and the removal of 2 small catalytic converters that were no longer needed. The chassis was sharpened in step, with a thicker front anti-roll bar, retuned rear dampers and lighter wheels that brought the car down to 3,118 lb (1,415 kg).",
       "What makes the Z06 special is how little it demands of the person behind the wheel. With the transmission mounted at the rear axle, its weight is spread evenly, so it turns in eagerly, stays settled when trail-braked deep into a corner and reports clearly through the steering. Switch the electronics off and the tail grows lively, a fair price for all that agility. The seats are flat and the fuel-saving first-to-fourth skip-shift is a nuisance, yet as a car to drive to work all week and take to a track on the weekend, it set the template every later Z06 has followed."
     ],
     "articles": [
@@ -5486,7 +5486,7 @@ const CARS = [
     },
     "quick": "Cadillac gave its mid-size sedan the Corvette Z06's supercharged V8 at 640 hp and took the fight to BMW and Mercedes on their own ground. Lighter than its German rivals and fast enough on a racetrack to embarrass 2-seat sports cars, it remains the most menacing sedan Cadillac has built.",
     "story": [
-      "The third-generation CTS-V took the supercharged 6.2-liter LT4 straight from the Corvette Z06, internals and all, and was allowed 640 hp to the Corvette's 650 for reasons that owed more to the corporate pecking order than to engineering. With huge brakes lifted from the Camaro Z/28 and a chassis that hides its bulk remarkably well, it reached 60 mph in 3.6 seconds in Car and Driver's test and lapped Virginia International Raceway quicker than a Dodge Viper SRT10 once had. At 1,873 kg (4,129 lb), it even undercut the weight of its German rivals.",
+      "The third-generation CTS-V took the supercharged 6.2-liter LT4 straight from the Corvette Z06, internals and all, and was allowed 640 hp to the Corvette's 650 for reasons that owed more to the corporate pecking order than to engineering. With huge brakes lifted from the Camaro Z/28 and a chassis that hides its bulk remarkably well, it reached 60 mph in 3.6 seconds in Car and Driver's test and lapped Virginia International Raceway quicker than a Dodge Viper SRT10 once had. At 4,129 lb (1,873 kg), it even undercut the weight of its German rivals.",
       "Off the line it loses to all-wheel-drive rivals, because 2 rear tires can only do so much with 630 lb-ft. Once the road bends, the balance tips its way. It feels big and broad-shouldered at a cruise yet changes direction with real agility, the steering asks for genuine effort, and the whole car carries an edge of threat the polished Germans never quite manage. It followed a 400-hp first generation and a 556-hp second, then handed over to the CT5-V Blackwing, a better car that looks far less dangerous."
     ],
     "articles": [
@@ -5555,7 +5555,7 @@ const CARS = [
     "quick": "Pontiac's 2-seat roadster brought concept-car looks to the showroom at an everyday price, and in turbocharged GXP form it was genuinely quick. It arrived as the brand was fading, outsold the Miata in America in 2006 and became one of Pontiac's last great cars.",
     "story": [
       "The Solstice began as Bob Lutz's first request after joining GM: a sketch by a young Franz von Holzhausen, rushed into a running show car for the 2002 Detroit auto show and put into production in Delaware in 2005 with remarkably little lost along the way. Underneath is GM's own steel Kappa platform, front-engined and rear-drive, not the Lotus Elise lineage that rumor still hands it. The base 2.4-liter engine is merely adequate. The GXP's turbocharged, direct-injected 2.0-liter, with 260 hp and all 260 lb-ft on tap from 2,500 rpm, transforms it.",
-      "From the driver's seat it feels low, wide and snug, with high sills, a short, positive shifter and front fenders swelling up on either side of a long hood. The stiff structure lets the suspension do its work, and when grip runs out the car lets go gently from the rear. The flaws are real: the folded top eats nearly all the trunk, and stowing it means climbing out. Yet at 1,350 kg (2,976 lb) in GXP form it hauls less weight per horsepower than a Miata of its day, and it still turns heads at every light."
+      "From the driver's seat it feels low, wide and snug, with high sills, a short, positive shifter and front fenders swelling up on either side of a long hood. The stiff structure lets the suspension do its work, and when grip runs out the car lets go gently from the rear. The flaws are real: the folded top eats nearly all the trunk, and stowing it means climbing out. Yet at 2,976 lb (1,350 kg) in GXP form it hauls less weight per horsepower than a Miata of its day, and it still turns heads at every light."
     ],
     "articles": [
       "last-light"
@@ -5713,7 +5713,7 @@ const CARS = [
     "successor": null,
     "quick": "Dodge's 3-row SUV moved onto Grand Cherokee-based unibody bones for 2011 and then simply refused to go away, piling on ever-bigger V8s up to a 710-hp supercharged Hellcat. More than 15 years on, it is selling better than ever and carrying most of the Dodge brand on its back.",
     "story": [
-      "The third-generation Durango dropped the truck frame of its predecessors and borrowed much of its underbody from the Jeep Grand Cherokee, keeping rear-drive proportions, V8 power and serious towing while finally gaining a civilized ride and a cabin worth sitting in. Then Dodge kept turning the dial. An 8-speed automatic arrived in 2014, the SRT with its 6.4-liter HEMI in 2018, and in 2021 the supercharged 6.2-liter Hellcat, with 710 hp, a claimed 0-60 mph time of about 3.5 seconds and the same 3,946 kg (8,700 lb) tow rating.",
+      "The third-generation Durango dropped the truck frame of its predecessors and borrowed much of its underbody from the Jeep Grand Cherokee, keeping rear-drive proportions, V8 power and serious towing while finally gaining a civilized ride and a cabin worth sitting in. Then Dodge kept turning the dial. An 8-speed automatic arrived in 2014, the SRT with its 6.4-liter HEMI in 2018, and in 2021 the supercharged 6.2-liter Hellcat, with 710 hp, a claimed 0-60 mph time of about 3.5 seconds and the same 8,700 lb (3,946 kg) tow rating.",
       "Its age has turned into an advantage. Rivals have downsized to turbo sixes, fours and hybrids, leaving the Durango almost alone as an attainable V8 family hauler, and it still offers 4 engines running from sensible V6 to gloriously unhinged. It keeps proper buttons, it drinks heavily, and owners adore it anyway. In 2025, its best year since 2005, it accounted for roughly 80 percent of everything Dodge sold in America. A successor is planned, and it inherits a very hard act to follow."
     ],
     "articles": [
@@ -6033,7 +6033,7 @@ const CARS = [
     "successor": null,
     "quick": "Postwar France needed a car for people who had never owned one, and Citroën answered with the simplest machine it could build: a tiny air-cooled twin, a canvas roof and suspension with seemingly endless travel. It stayed in production for 41 years and about 5.1 million cars and vans.",
     "story": [
-      "The 2CV proves a car can be adored for doing very little. The original made 9 hp from a 375 cc flat-twin, weighed about 495 kg (1,091 lb) and topped out at 40 mph, and none of that was the point. Its soft, long-travel suspension let it lean hard through bends without losing its footing and float across rutted farm tracks, the roof rolled back for tall loads, the seats lifted out, and the engine asked for little beyond fuel and the occasional glance. Flaminio Bertoni, who also shaped the Traction Avant and the DS, gave it a face nobody could dislike.",
+      "The 2CV proves a car can be adored for doing very little. The original made 9 hp from a 375 cc flat-twin, weighed about 1,091 lb (495 kg) and topped out at 40 mph, and none of that was the point. Its soft, long-travel suspension let it lean hard through bends without losing its footing and float across rutted farm tracks, the roof rolled back for tall loads, the seats lifted out, and the engine asked for little beyond fuel and the occasional glance. Flaminio Bertoni, who also shaped the Traction Avant and the DS, gave it a face nobody could dislike.",
       "Over 41 years it became far more than transport: the car of farmers, students, artists and anyone who found pretension tiresome, proof that austerity could have a sense of humor. Later 2CV6 models stretched to 602 cc, 29 hp and a giddy 71 mph without changing the character at all. Production ended in 1990. In 2026 Citroën revealed an electric 2CV concept, shorter than the original and built around the same lightness and cheap-to-own simplicity, with a European-built production version promised by 2028."
     ],
     "articles": [
@@ -6262,7 +6262,7 @@ const CARS = [
       "name": "Volkswagen Golf GTI (Mk2)",
       "id": "volkswagen-golf-gti-mk2"
     },
-    "quick": "The car that made the fast family hatchback a category of its own, plotted as an unofficial side project by a handful of Volkswagen staff. With 108 hp and only about 840 kg (1,850 lb) to carry, it could embarrass costlier sports cars and still handle the weekly shopping, and a planned run of 5,000 grew to 461,690.",
+    "quick": "The car that made the fast family hatchback a category of its own, plotted as an unofficial side project by a handful of Volkswagen staff. With 108 hp and only about 1,850 lb (840 kg) to carry, it could embarrass costlier sports cars and still handle the weekly shopping, and a planned run of 5,000 grew to 461,690.",
     "story": [
       "The first GTI was never supposed to matter. A small group of Volkswagen engineers and marketers worked on a sporty Golf without official approval, rejected a stiff, roaring prototype as too crude, and settled on a car that was fast without being tiring to own. The board signed off 5,000 units to recover the costs. What arrived in 1976 was a 1.6-liter fuel-injected 4-cylinder with 108 hp, a red stripe around the grille, black arch extensions, plaid seats and a golf-ball shift knob, a uniform that every GTI since has worn in some form.",
       "On the road the Mk1 is all nerve endings. The unassisted steering reports every ripple, the car changes direction almost before the thought is complete, and lifting off the throttle mid-corner swings the tail around in a way that taught a generation how to drive a front-driver. It is not fast by any modern yardstick, topping out at 113 mph with brakes that wilt on a track. It never needed to be. It was the template, and nearly every hot hatch built since has been a reply to it."
@@ -7193,7 +7193,7 @@ const CARS = [
     "successor": null,
     "quick": "Polestar's first car and still its most extraordinary: a carbon-bodied 2+2 coupe pairing a supercharged and turbocharged 4-cylinder with 2 electric rear motors for 619 hp and 52 miles of electric range. Only 1,500 were built, and the high-performance plug-in formula it bet on in 2019 has since spread from BMW to Ferrari.",
     "story": [
-      "The Polestar 1 began as the Volvo Concept Coupe of 2013 and reached production almost untouched: long hood, short deck, wide stance and a single crisp line running from the door handle to the tail. Every outer panel is carbon fiber, yet it still weighs 2,345 kg (5,170 lb), because it carries a 2.0-liter 4-cylinder for the front wheels, a large battery through its middle and a pair of electric motors for the rear, each with its own gearset for genuine torque vectoring. On battery alone it is rear-wheel drive. With the battery empty it becomes front-wheel drive.",
+      "The Polestar 1 began as the Volvo Concept Coupe of 2013 and reached production almost untouched: long hood, short deck, wide stance and a single crisp line running from the door handle to the tail. Every outer panel is carbon fiber, yet it still weighs 5,170 lb (2,345 kg), because it carries a 2.0-liter 4-cylinder for the front wheels, a large battery through its middle and a pair of electric motors for the rear, each with its own gearset for genuine torque vectoring. On battery alone it is rear-wheel drive. With the battery empty it becomes front-wheel drive.",
       "Driven as intended, it is a remarkable all-rounder: about 52 silent miles for daily errands, then all 619 hp for the open road, with Car and Driver timing 0 to 60 mph in 3.7 seconds. The flaws are honest ones. The engine sounds coarse, the cabin borrows heavily from Volvo, the rear seats suit only small children and the trunk is tiny. But hand-adjusted Öhlins dampers, Akebono brakes and a design that has not aged a day make it the rarest and most quietly ambitious grand tourer of its moment."
     ],
     "articles": [
@@ -7258,7 +7258,7 @@ const CARS = [
       "id": null
     },
     "successor": null,
-    "quick": "A 7-seat, body-on-frame family SUV built on Ranger underpinnings, with coil springs, a rear locking differential and a 3,500 kg (7,716 lb) towing rating. It is a best seller in Australia and Southeast Asia, a Wheels Car of the Year winner, and has never been sold in the United States.",
+    "quick": "A 7-seat, body-on-frame family SUV built on Ranger underpinnings, with coil springs, a rear locking differential and a 7,716 lb (3,500 kg) towing rating. It is a best seller in Australia and Southeast Asia, a Wheels Car of the Year winner, and has never been sold in the United States.",
     "story": [
       "The Everest is a mid-size pickup that traded its bed for a 3-row wagon body, and it fixes the part that usually spoils that recipe: the rear leaf springs give way to coils on a live axle located by a Watt's link. The coils let it cover long highway miles with the calm of a big touring wagon instead of the jiggle of a work truck. The best versions pair a 3.0-liter turbodiesel V6, making 247 hp and 443 lb-ft, with a 10-speed automatic and a transfer case that can shuffle torque automatically on a slick road or lock both axles together for mud and low-range crawling.",
       "Developed in Australia and built in Thailand, the current generation arrived in 2022 and quickly became the benchmark of its class, with the only V6 among 4-cylinder rivals and underbody protection, a rear locker and recovery hooks on every version. It is not flawless: the interior is beginning to date, and Toyota still owns the reputation for running forever. In the United States, where Ford sells the Bronco and Explorer instead, it is known mostly from photographs and the odd test vehicle spotted around Detroit."
@@ -7341,7 +7341,7 @@ const CARS = [
     },
     "quick": "The driver's Diablo: Lamborghini removed the all-wheel-drive hardware, turned up the V12 and sold it as the cheapest Diablo on the price list. Rear-wheel drive, 335-section rear tires and no traction control or, on earlier cars, ABS made it a car that demanded respect and rewarded drivers who brought it.",
     "story": [
-      "The SV arrived at Geneva in 1995 with extra brake ducts in the nose, an adjustable rear wing, its name painted along the flanks in enormous script and a clear message about who it was for. Lamborghini pulled the Diablo VT's viscous coupling, front driveshafts and electronically adjustable dampers, raised the 5.7-liter V12 to 510 metric hp and charged less for it than for any other Diablo. It was no lighter than the standard car, at 1,576 kg (3,474 lb) dry, and it did not need to be.",
+      "The SV arrived at Geneva in 1995 with extra brake ducts in the nose, an adjustable rear wing, its name painted along the flanks in enormous script and a clear message about who it was for. Lamborghini pulled the Diablo VT's viscous coupling, front driveshafts and electronically adjustable dampers, raised the 5.7-liter V12 to 510 metric hp and charged less for it than for any other Diablo. It was no lighter than the standard car, at 3,474 lb (1,576 kg) dry, and it did not need to be.",
       "Inside, it is loud at idle, heavy in the clutch and nearly blind to the rear, and the dog-leg gearbox demands deliberate hands. Yet the power steering is sharp, the ride surprisingly supple, and Motor Trend's figures put 60 mph 3.6 to 3.8 seconds away. Short gearing traded top speed for acceleration, and period testers warned that braking hard in a bend could bring the tail around. Built in Lamborghini's leanest years, it is the last SV to send its power to the rear wheels alone, and for many the most rewarding Diablo of all."
     ],
     "articles": [
@@ -7412,7 +7412,7 @@ const CARS = [
     "quick": "A Mini-sized Swiss hatchback with 2 Kawasaki motorcycle sixes behind the seats, each one turning its own rear wheel through its own gearbox, and no differential to referee. It reached 62 mph in 5.0 seconds in 1982 and was, by its creator's own admission, a brute to tame. Only one was built.",
     "story": [
       "Franco Sbarro looked at the great automotive fantasies of the early 1980s, the 12-cylinder exotic and the hot hatch, and decided they belonged in the same body. His answer was a fiberglass shell about 3.1 meters long on a tube frame, with a pair of 1,286 cc inline-sixes from the Kawasaki Z1300 mounted crosswise behind the cabin and tied to each other by nothing sterner than V-belts. One lever worked both 5-speed gearboxes. The left engine pushed the left wheel, the right engine pushed the right, and inside there were 2 of every gauge except the speedometer.",
-      "On paper it was a triumph: 240 hp in a car of 800 kg (1,764 lb), a better power-to-weight ratio than a Countach, and a sprint to 62 mph that left a Ferrari 308 GTB behind. On the road it was another animal. The torque came late and thin, the gearing ran dry near 125 mph, and any mismatch between the 2 halves turned into a sudden urge to change direction. Sbarro himself conceded it was hard to tame. His backer, Bernd Grohe, paid for a calmer Ferrari-engined sequel, the Super Eight, which makes the Twelve the wild first draft."
+      "On paper it was a triumph: 240 hp in a car of 1,764 lb (800 kg), a better power-to-weight ratio than a Countach, and a sprint to 62 mph that left a Ferrari 308 GTB behind. On the road it was another animal. The torque came late and thin, the gearing ran dry near 125 mph, and any mismatch between the 2 halves turned into a sudden urge to change direction. Sbarro himself conceded it was hard to tame. His backer, Bernd Grohe, paid for a calmer Ferrari-engined sequel, the Super Eight, which makes the Twelve the wild first draft."
     ],
     "articles": [
       "twelve-angry-cylinders"
@@ -7470,7 +7470,7 @@ const CARS = [
     "quick": "Franco Sbarro's fix for the Super Twelve: the Super Twelve's look, wrapped this time around a shortened Ferrari 308 GTB with its 32-valve V8, gearbox, suspension and brakes left exactly as Ferrari built them. It had the same 240 hp and the same 800 kg as the twin-Kawasaki car, but 1 engine and 1 differential, which made it a car you could actually drive. Only one was built.",
     "story": [
       "The Super Twelve proved that 240 hp in a 3-meter hatchback was the easy part; getting it to the road was not. So for Geneva in March 1984, with Bernd Grohe paying, Franco Sbarro started from a whole Ferrari 308 GTB. He shortened the frame and kept the rest: the double wishbones, coil-overs and anti-roll bars at both ends, the ventilated discs, the transverse 2,927 cc V8 with 4 valves per cylinder and Bosch injection, and the 5-speed dogleg transaxle. Over it went a new fiberglass body in the Twelve's language, with the louvered nose panel, the chin spoiler and the slatted flanks, plus staggered gold-centered BBS wheels and, because the parts bin was handy, taillights from an Opel Ascona.",
-      "On paper almost nothing changed: the same 240 hp, the same 800 kg (1,764 lb) and only 14 lb-ft more torque. On the road everything did, because 1 engine feeding 1 differential behaves the same way every time. It was built to be used, with power windows and a Clarion cassette stereo, and its owners have covered something like 19,000 to 20,000 miles in it. Nobody ever published performance figures. It went from Grohe to the Sbarro Museum and on through private owners and dealers, and its Dutch registration identifies it by its Ferrari engine number rather than a chassis number of its own."
+      "On paper almost nothing changed: the same 240 hp, the same 1,764 lb (800 kg) and only 14 lb-ft more torque. On the road everything did, because 1 engine feeding 1 differential behaves the same way every time. It was built to be used, with power windows and a Clarion cassette stereo, and its owners have covered something like 19,000 to 20,000 miles in it. Nobody ever published performance figures. It went from Grohe to the Sbarro Museum and on through private owners and dealers, and its Dutch registration identifies it by its Ferrari engine number rather than a chassis number of its own."
     ],
     "articles": [
       "twelve-angry-cylinders"
@@ -7585,7 +7585,7 @@ const CARS = [
     "successor": null,
     "quick": "A doorless Swiss off-roader 2.3 meters (7.5 feet) tall, built in 1987 on Range Rover underpinnings, rolling on wheels salvaged from a crashed Boeing 727 and pushed along by a 350-hp Mercedes V8. 8 exhaust pipes poke up through the hood, and a folding mini-bike rides in the back for when the fuel runs out. It is Franco Sbarro at his most gleefully excessive.",
     "story": [
-      "The request sounded almost reasonable: a young German client, Thomas Gehrig, wanted something to explore his family's 150-acre property in. Franco Sbarro heard that and went shopping for aircraft parts. The wheels came off the landing gear of a Boeing 727 that had crashed at Geneva airport, each weighing 200 kg (441 lb) until Goodyear helped slim them down and developed tires to suit. The chassis was a heavily reworked Range Rover, the body was Kevlar rather than the polyester Sbarro usually worked in, and the engine was a big Mercedes V8 rated at 350 hp, good for a claimed 130 mph.",
+      "The request sounded almost reasonable: a young German client, Thomas Gehrig, wanted something to explore his family's 150-acre property in. Franco Sbarro heard that and went shopping for aircraft parts. The wheels came off the landing gear of a Boeing 727 that had crashed at Geneva airport, each weighing 441 lb (200 kg) until Goodyear helped slim them down and developed tires to suit. The chassis was a heavily reworked Range Rover, the body was Kevlar rather than the polyester Sbarro usually worked in, and the engine was a big Mercedes V8 rated at 350 hp, good for a claimed 130 mph.",
       "Everything about it is a cartoon made solid. There are no doors and no roof, 8 exhausts sprout through the hood, Recaro racing seats sit inside a roll cage, and the cargo bay carries a generator and a folding mini-motorcycle, a sensible precaution in a machine this thirsty. What it never did was reach the man who ordered it. The final bill outran Gehrig's means, and the Monster G was sold to a collector in Japan along with 4 other Sbarros before later going on display in Europe. It remains a single, unrepeatable joke told at full volume."
     ],
     "articles": [
@@ -8003,7 +8003,7 @@ const CARS = [
     "quick": "The third 4Runner, 1996–2002: a clean-sheet redesign on the Land Cruiser Prado's chassis, with coil springs all around and a 183-hp V6.",
     "story": [
       "Developed from 1990 under chief engineer Masaaki Ishiko, the third 4Runner arrived in late 1995 as a 1996 model, sharing its engine and transmission with the new Tacoma and its chassis with the Land Cruiser Prado. It had a longer wheelbase, a wider track, more room inside, dual airbags, anti-lock brakes, a lift-up tailgate, coil springs at all 4 corners and rack-and-pinion steering.",
-      "A 150-hp 2.7-liter 4-cylinder or a 183-hp 3.4-liter V6 powered it, towing rose to 2,268 kg (5,000 lb) with the V6, and a factory locking rear differential was a 4Runner first. Car and Driver timed a 1996 SR5 V6 with 4-wheel drive to 60 mph in 9.5 seconds. US sales peaked at about 128,000 in 1997, about 750,000 in all."
+      "A 150-hp 2.7-liter 4-cylinder or a 183-hp 3.4-liter V6 powered it, towing rose to 5,000 lb (2,268 kg) with the V6, and a factory locking rear differential was a 4Runner first. Car and Driver timed a 1996 SR5 V6 with 4-wheel drive to 60 mph in 9.5 seconds. US sales peaked at about 128,000 in 1997, about 750,000 in all."
     ],
     "articles": [],
     "photo": null,
@@ -8192,7 +8192,7 @@ const CARS = [
     },
     "quick": "Toyota's old-school 4Runner: a 4.0-liter V6, a 5-speed automatic and a ladder frame, sold for 15 model years with barely a change. Slow and thirsty by modern standards, and hugely popular anyway, because it goes almost anywhere and keeps going.",
     "story": [
-      "The fifth-generation 4Runner arrived for 2010 and stayed on sale through 2024, 15 model years with remarkably little change. Underneath sat a separate ladder frame, a 4.0-liter V6 with 270 hp and 278 lb-ft and a 5-speed automatic, with part-time four-wheel drive on most 4x4 grades and full-time four-wheel drive on the Limited. Every one was built at Toyota's Tahara plant in Japan, and it towed 2,268 kg (5,000 lb).",
+      "The fifth-generation 4Runner arrived for 2010 and stayed on sale through 2024, 15 model years with remarkably little change. Underneath sat a separate ladder frame, a 4.0-liter V6 with 270 hp and 278 lb-ft and a 5-speed automatic, with part-time four-wheel drive on most 4x4 grades and full-time four-wheel drive on the Limited. Every one was built at Toyota's Tahara plant in Japan, and it towed 5,000 lb (2,268 kg).",
       "A 2014 facelift sharpened the nose, the TRD Pro arrived for 2015 with Fox shocks and a paint color of its own each year, and 2020 finally brought an 8-inch touchscreen with Apple CarPlay and Android Auto, plus Toyota Safety Sense P on every grade. By the end it was one of the last body-on-frame family SUVs on the market, slow and thirsty by modern standards and loved for exactly the qualities that made it old."
     ],
     "articles": [],
@@ -8302,7 +8302,7 @@ const CARS = [
     "successor": null,
     "quick": "The 4Runner reinvented for 2025: the same body-on-frame toughness and roll-down rear window, but a turbocharged 4-cylinder or a 465 lb-ft hybrid in place of the old V6, 8 gears and a cabin from this decade.",
     "story": [
-      "The sixth-generation 4Runner arrived for 2025 on TNGA-F, the body-on-frame platform it shares with the Land Cruiser and the Lexus GX, and it's still built at Tahara in Japan. The V6 is gone. In its place is a turbocharged 2.4-liter 4-cylinder with 278 hp and 317 lb-ft through an 8-speed automatic, or the i-FORCE MAX hybrid, which adds an electric motor inside the transmission for 326 hp and 465 lb-ft. Towing rose to as much as 2,722 kg (6,000 lb).",
+      "The sixth-generation 4Runner arrived for 2025 on TNGA-F, the body-on-frame platform it shares with the Land Cruiser and the Lexus GX, and it's still built at Tahara in Japan. The V6 is gone. In its place is a turbocharged 2.4-liter 4-cylinder with 278 hp and 317 lb-ft through an 8-speed automatic, or the i-FORCE MAX hybrid, which adds an electric motor inside the transmission for 326 hp and 465 lb-ft. Towing rose to as much as 6,000 lb (2,722 kg).",
       "Toyota offers 9 grades, from the SR5 to the luxury Platinum and the overlanding Trailhunter, with the hybrid standard on the Platinum, TRD Pro and Trailhunter. The cabin finally caught up, with up to a 14-inch touchscreen and Toyota Safety Sense 3.0 as standard. And after a debate inside Toyota about its weight, the power rear window survived. A 4Runner's back glass has rolled down since the first one in 1984."
     ],
     "articles": [],
@@ -8689,7 +8689,7 @@ const CARS = [
     },
     "quick": "The fourth Supra, 1993–2002: a sequential twin-turbo inline-6 with 320 hp and a Getrag 6-speed, and a 4.6-second run to 60 in Car and Driver's hands.",
     "story": [
-      "Development began in February 1989 under Isao Tsuzuki, using subframes, suspension and drivetrain parts from the Soarer, sold in America as the Lexus SC, and the fourth Supra was introduced in May 1993. Toyota worked hard on weight, and a base manual car weighed 1,456 kg (3,210 lb). The naturally aspirated 3.0-liter made 220 hp with a 5-speed manual, and Car and Driver timed a 1994 car to 60 mph in 6.2 seconds.",
+      "Development began in February 1989 under Isao Tsuzuki, using subframes, suspension and drivetrain parts from the Soarer, sold in America as the Lexus SC, and the fourth Supra was introduced in May 1993. Toyota worked hard on weight, and a base manual car weighed 3,210 lb (1,456 kg). The naturally aspirated 3.0-liter made 220 hp with a 5-speed manual, and Car and Driver timed a 1994 car to 60 mph in 6.2 seconds.",
       "The twin-turbo version, its turbochargers working in sequence rather than in parallel, made 320 hp in the US and came with a new 6-speed Getrag gearbox; Car and Driver ran a 1993 Turbo to 60 in 4.6 seconds. Sports-coupe sales faded in the late 1990s and a stronger yen raised prices, so the Supra left Canada in 1996 and the US after 1998. Production continued in Japan until August 2002, when emissions rules ended it."
     ],
     "articles": [],
@@ -12731,7 +12731,7 @@ const CARS = [
     },
     "quick": "The second Highlander, 2008–2013: bigger and heavier, with a 270-hp V6 that ran to 60 in 7 seconds, and built in Indiana from late 2009.",
     "story": [
-      "Revealed at the 2007 Chicago Auto Show, the second Highlander went on sale in the US in July 2007, with hybrids following in late September; it was never sold in Japan. It grew in every direction and gained about 225 kg (500 lb), but its 270-hp 3.5-liter V6 had 55 hp more than before and still used slightly less fuel, and Car and Driver timed a 2008 Limited to 60 mph in 7.0 seconds.",
+      "Revealed at the 2007 Chicago Auto Show, the second Highlander went on sale in the US in July 2007, with hybrids following in late September; it was never sold in Japan. It grew in every direction and gained about 500 lb (225 kg), but its 270-hp 3.5-liter V6 had 55 hp more than before and still used slightly less fuel, and Car and Driver timed a 2008 Limited to 60 mph in 7.0 seconds.",
       "A 187-hp 2.7-liter 4-cylinder with a 6-speed automatic returned for 2009, electric power steering arrived, and the 2011 update brought a new front end and more standard equipment. Gasoline models moved from Japan to Toyota's plant in Princeton, Indiana, in October 2009. US sales came to about 630,000."
     ],
     "articles": [],
@@ -13452,7 +13452,7 @@ const CARS = [
       "name": "Toyota Tacoma (N400)",
       "id": "toyota-tacoma-n400"
     },
-    "quick": "The third-generation Tacoma, with a 278-hp 3.5-liter V6 or a 159-hp 4-cylinder, leaf springs at the back and a reputation that keeps used prices high. With the V6 and the Tow Package, it's rated to tow 3,084 kg (6,800 lb).",
+    "quick": "The third-generation Tacoma, with a 278-hp 3.5-liter V6 or a 159-hp 4-cylinder, leaf springs at the back and a reputation that keeps used prices high. With the V6 and the Tow Package, it's rated to tow 6,800 lb (3,084 kg).",
     "story": [
       "Launched for 2016, the third-generation Tacoma kept a separate ladder frame and leaf-spring rear axle. The 3.5-liter V6 makes 278 hp and 265 lb-ft with a 6-speed automatic or a 6-speed manual, and the 2.7-liter 4-cylinder makes 159 hp. Car and Driver ran a 2017 TRD Pro from 0 to 60 mph in 7.7 seconds. The TRD Off-Road and TRD Pro add a locking rear differential, and the automatic versions get Crawl Control.",
       "Toyota Safety Sense P became standard for 2018, and Apple CarPlay and Android Auto arrived for 2020. US-market trucks were built in Mexico and, until 2021, in San Antonio, Texas. Certain 2017–2020 trucks are part of the fuel pump recall 20V-012/20V-682, and certain 2022–2023 trucks were recalled because rear axle nuts can loosen (24V-152)."
@@ -13771,7 +13771,7 @@ const CARS = [
       "name": "Toyota Tundra (XK70)",
       "id": "toyota-tundra-xk70"
     },
-    "quick": "The long-running V8 Tundra, built in San Antonio, Texas, with a 381-hp 5.7-liter V8, a 6-speed automatic and leaf springs at the back. Properly equipped, a 2017 was rated to tow 4,763 kg (10,500 lb).",
+    "quick": "The long-running V8 Tundra, built in San Antonio, Texas, with a 381-hp 5.7-liter V8, a 6-speed automatic and leaf springs at the back. Properly equipped, a 2017 was rated to tow 10,500 lb (4,763 kg).",
     "story": [
       "The second-generation Tundra went on sale for 2007 and lasted through 2021. By 2017, it offered a 310-hp 4.6-liter V8 and a 381-hp 5.7-liter V8 with 401 lb-ft, and from 2020 the 5.7 was the only engine. Car and Driver ran a 2017 CrewMax 4x4 and a 2020 TRD Pro from 0 to 60 mph in 6.4 seconds. The EPA rated a 5.7 4x4 at 14 mpg combined.",
       "Toyota Safety Sense P was standard on every grade by 2019, and Apple CarPlay and Android Auto arrived for 2020. Certain 2018–2020 trucks are part of the fuel pump recall 20V-012/20V-682, and certain 2007–2021 trucks were recalled because the power steering gear can leak."
@@ -13890,7 +13890,7 @@ const CARS = [
       "id": "toyota-tundra-xk50"
     },
     "successor": null,
-    "quick": "The all-new Tundra on the TNGA-F frame, with a twin-turbo V6 in place of the V8, a 10-speed automatic, coil springs at the back and a 437-hp, 583-lb-ft i-FORCE MAX hybrid. It tows up to 5,443 kg (12,000 lb).",
+    "quick": "The all-new Tundra on the TNGA-F frame, with a twin-turbo V6 in place of the V8, a 10-speed automatic, coil springs at the back and a 437-hp, 583-lb-ft i-FORCE MAX hybrid. It tows up to 12,000 lb (5,443 kg).",
     "story": [
       "The third-generation Tundra arrived for 2022 with a twin-turbo V6 that Toyota calls a 3.5-liter but that displaces 3,445 cc. It makes 389 hp and 479 lb-ft in most grades, and 437 hp and 583 lb-ft as the i-FORCE MAX hybrid. Car and Driver ran a gas Limited from 0 to 60 mph in 6.1 seconds and a hybrid TRD Pro in 5.7. The bed is a composite with aluminum reinforcement, and the flagship Capstone is hybrid only.",
       "Toyota has recalled certain 2022–2024 gas Tundras 3 times because machining debris can damage the engine's main bearings (24V-381, 25V-767 and 26V-320). A power tailgate became standard for 2025, and for 2026 the TRD Pro can have the Tacoma's IsoDynamic seats."
@@ -14048,7 +14048,7 @@ const CARS = [
     },
     "quick": "Toyota's V8 family hauler, built in Princeton, Indiana, with 4-wheel independent suspension and 120.1 cu ft of cargo space behind the front seats, about 38% more than the hybrid that replaced it.",
     "story": [
-      "The second-generation Sequoia was sold from 2008 to 2022, built on Tundra mechanicals but with independent suspension at all 4 corners, which leaves room for a low, flat cargo floor. In its later years, every one had a 381-hp 5.7-liter V8 and a 6-speed automatic, and it was rated to tow up to 3,357 kg (7,400 lb). MotorWeek ran a 2020 TRD Pro from 0 to 60 mph in 7.0 seconds.",
+      "The second-generation Sequoia was sold from 2008 to 2022, built on Tundra mechanicals but with independent suspension at all 4 corners, which leaves room for a low, flat cargo floor. In its later years, every one had a 381-hp 5.7-liter V8 and a 6-speed automatic, and it was rated to tow up to 7,400 lb (3,357 kg). MotorWeek ran a 2020 TRD Pro from 0 to 60 mph in 7.0 seconds.",
       "A 2018 update brought new styling and standard Toyota Safety Sense P, and a TRD Sport grade. Apple CarPlay, Android Auto and the off-road TRD Pro arrived for 2020, and a Nightshade Edition for 2021. Certain 2008–2022 Sequoias were recalled because the power steering gear can leak (21V-920)."
     ],
     "articles": [],
@@ -14454,7 +14454,7 @@ const CARS = [
     "zero60": {
       "sec": 16.0,
       "kind": "estimated",
-      "note": "Estimated. No FJ55 test on record; Motor Trend timed a 1975 FJ40 with the same 4.2-liter 2F six at 14.0 seconds, and the wagon is about 330 kg (728 lb) heavier",
+      "note": "Estimated. No FJ55 test on record; Motor Trend timed a 1975 FJ40 with the same 4.2-liter 2F six at 14.0 seconds, and the wagon is about 728 lb (330 kg) heavier",
       "src": "https://www.0-60specs.com/toyota/land-cruiser-0-60-times"
     },
     "top": {
@@ -14950,7 +14950,7 @@ const CARS = [
     "successor": null,
     "quick": "The 300 Series Land Cruiser, 2021 to today: the global flagship that replaced the 200, with twin-turbo V6 engines and about 200 kg less weight, sold almost everywhere but the US and Canada.",
     "story": [
-      "Unveiled on June 9, 2021, the 300 Series rides on the body-on-frame GA-F platform, with a redesigned frame that's lighter and stiffer; the whole vehicle weighs about 200 kg (441 lb) less than the 200 Series. Toyota also claims a lower center of gravity, better weight distribution and an improved suspension.",
+      "Unveiled on June 9, 2021, the 300 Series rides on the body-on-frame GA-F platform, with a redesigned frame that's lighter and stiffer; the whole vehicle weighs about 441 lb (200 kg) less than the 200 Series. Toyota also claims a lower center of gravity, better weight distribution and an improved suspension.",
       "Its 3.5-liter twin-turbo V6 gasoline engine makes 409 hp, and a 3.3-liter twin-turbo V6 diesel makes 304 hp. It went on sale in Japan on August 2, 2021, and in the Middle East, Australia, South Africa and Asia that year, but Toyota didn't bring it to the United States or Canada, citing slow sales of the 200 Series."
     ],
     "articles": [],
@@ -15025,7 +15025,7 @@ const CARS = [
     "successor": null,
     "quick": "The Land Cruiser's US comeback: a boxy 5-seat hybrid 4x4 with full-time 4WD, center and rear lockers and 23 mpg combined, starting at $55,950 for 2024, about $60,000 in 2026 dollars, against about $106,300 for the last V8.",
     "story": [
-      "Sold elsewhere as the Land Cruiser Prado, the 250 Series brought the name back to the US for 2024 after a 2-year gap. Every one has a 2.4-liter turbo 4-cylinder hybrid with 326 hp and 465 lb-ft, an 8-speed automatic and full-time 4WD with locking center and rear differentials, and the Land Cruiser grade adds a front anti-roll bar that disconnects. It's rated to tow 2,722 kg (6,000 lb). Car and Driver ran a 2024 First Edition from 0 to 60 mph in 7.7 seconds.",
+      "Sold elsewhere as the Land Cruiser Prado, the 250 Series brought the name back to the US for 2024 after a 2-year gap. Every one has a 2.4-liter turbo 4-cylinder hybrid with 326 hp and 465 lb-ft, an 8-speed automatic and full-time 4WD with locking center and rear differentials, and the Land Cruiser grade adds a front anti-roll bar that disconnects. It's rated to tow 6,000 lb (2,722 kg). Car and Driver ran a 2024 First Edition from 0 to 60 mph in 7.7 seconds.",
       "The 1958 grade has round headlights and the Land Cruiser grade rectangular ones, and the First Edition was sold for 2024 only. In October 2026, Toyota recalled about 106,000 2024–2027 models because a fuel tube connection near the tank can come apart and leak (26V-673)."
     ],
     "articles": [],
@@ -15365,7 +15365,7 @@ const CARS = [
     "successor": null,
     "quick": "A longer, more rugged sibling of the 2026 bZ, with 375 hp, all-wheel drive, 8.4 inches of ground clearance and up to 74.3 cubic feet of cargo space. The EPA range is up to 281 miles, or 260 with the optional all-terrain tires.",
     "story": [
-      "Introduced for 2026, the bZ Woodland is nearly 6 inches longer than the bZ and comes only with dual-motor all-wheel drive. It has a 74.7 kWh battery, a NACS port, X-MODE with Grip Control and a tow rating of 1,588 kg (3,500 lb). Toyota estimates 0 to 60 mph in 4.4 seconds.",
+      "Introduced for 2026, the bZ Woodland is nearly 6 inches longer than the bZ and comes only with dual-motor all-wheel drive. It has a 74.7 kWh battery, a NACS port, X-MODE with Grip Control and a tow rating of 3,500 lb (1,588 kg). Toyota estimates 0 to 60 mph in 4.4 seconds.",
       "There are 2 grades, the Woodland and the Woodland Premium, which adds JBL audio, ventilated front seats and a panoramic moonroof. Toyota priced it from $45,300 and expected it at US dealers in March 2026. In Japan, Toyota sells it as the bZ4X Touring."
     ],
     "articles": [],
@@ -17815,7 +17815,7 @@ const CARS = [
     "zero60": {
       "sec": 9.2,
       "kind": "estimated",
-      "note": "Estimated. Car and Driver timed the 1983 Cressida, which used the same 2.8-liter twin-cam 5M-GE six, at 8.7 seconds; the Crown is about 75 kg (165 lb) heavier",
+      "note": "Estimated. Car and Driver timed the 1983 Cressida, which used the same 2.8-liter twin-cam 5M-GE six, at 8.7 seconds; the Crown is about 165 lb (75 kg) heavier",
       "src": "https://www.0-60specs.com/toyota/cressida-0-60-times"
     },
     "top": {
@@ -18609,7 +18609,7 @@ const CARS = [
     "successor": null,
     "quick": "The Crown as a long, low hybrid SUV: 240 hp, all-wheel drive, 38 mpg combined and up to 68.8 cubic feet of cargo space. It replaced the Venza for 2025 and is sold in Japan as the Crown Estate.",
     "story": [
-      "Toyota revealed the Crown Signia in late 2023 and put it on sale in the summer of 2024 as a 2025 model, dropping the Venza to make room. Its 2.5-liter hybrid, with a motor at each axle, makes 240 hp, and the EPA rates it at 38 mpg combined. The XLE has 25.8 cubic feet of cargo space behind the rear seat and 68.8 with it folded, and it's rated to tow up to 1,225 kg (2,700 lb).",
+      "Toyota revealed the Crown Signia in late 2023 and put it on sale in the summer of 2024 as a 2025 model, dropping the Venza to make room. Its 2.5-liter hybrid, with a motor at each axle, makes 240 hp, and the EPA rates it at 38 mpg combined. The XLE has 25.8 cubic feet of cargo space behind the rear seat and 68.8 with it folded, and it's rated to tow up to 2,700 lb (1,225 kg).",
       "It came in XLE and Limited grades, priced from $43,590 and $47,990. In Japan, it's the Crown Estate, one of 4 current Crown body styles, and it's also offered there as a plug-in hybrid. Recalls on 2025 models include the blank instrument display (25V-595) and the rear camera software (25V-744)."
     ],
     "articles": [],
@@ -20188,7 +20188,7 @@ const CARS = [
     },
     "quick": "The first Civic, 1973–1979: a small front-wheel-drive hatchback that reached America just before the 1973 oil crisis and became Honda's first real success as a carmaker.",
     "story": [
-      "Honda started building the Civic in July 1972, and it was the company's first genuine hit on 4 wheels. It was bigger than the tiny N600 before it, with a water-cooled 1.2-liter 4-cylinder mounted sideways to drive the front wheels, about 50 hp, front disc brakes and independent suspension at all 4 corners. It weighed about 680 kg (1,500 lb), and Car and Driver timed one to 60 mph in 12.9 seconds. When the 1973 oil crisis sent Americans looking for small, thrifty cars, the Civic was already in showrooms.",
+      "Honda started building the Civic in July 1972, and it was the company's first genuine hit on 4 wheels. It was bigger than the tiny N600 before it, with a water-cooled 1.2-liter 4-cylinder mounted sideways to drive the front wheels, about 50 hp, front disc brakes and independent suspension at all 4 corners. It weighed about 1,500 lb (680 kg), and Car and Driver timed one to 60 mph in 12.9 seconds. When the 1973 oil crisis sent Americans looking for small, thrifty cars, the Civic was already in showrooms.",
       "For 1975 Honda added the CVCC engine, a 1.5-liter whose cylinder head burned fuel cleanly enough to pass US emissions rules without a catalytic converter; in California it was the only Civic engine on sale. A 5-speed manual and a wagon widened the range, and US sales passed 100,000 that year on the way to about 768,000 by 1979. The early cars rusted quickly where roads were salted, and Honda later agreed with the Federal Trade Commission to replace or pay for rusted fenders on 1975–1979 Civics."
     ],
     "articles": [],
@@ -22074,7 +22074,7 @@ const CARS = [
     "quick": "The third Civic Type R, 2007–2011: 2 different cars, a high-revving sedan for Japan and a heavier hatchback for Europe.",
     "story": [
       "For the eighth-generation Civic, Honda split the Type R in 2. Japan got the FD2, on sale from March 30, 2007: the first Type R sedan, larger and wider than before, with a 225-PS (222-hp) 2.0-liter that peaked at 8,000 rpm, a helical limited-slip differential, Brembo brakes and independent rear suspension. It lapped the Tsukuba circuit about a second quicker than the Integra Type R. Honda built 14,062 before tighter emissions rules ended production in August 2010.",
-      "Europe got the FN2, a 3-door hatchback built in Swindon with a 201-PS (198-hp) engine, a torsion-beam rear axle and a curb weight of 1,320 kg (2,910 lb). Top Gear magazine named it Hot Hatch of 2007, though the TV show later said it felt slower and less composed than the car it replaced. Honda built 29,039, including 3,510 sold in Japan as the Type R Euro."
+      "Europe got the FN2, a 3-door hatchback built in Swindon with a 201-PS (198-hp) engine, a torsion-beam rear axle and a curb weight of 2,910 lb (1,320 kg). Top Gear magazine named it Hot Hatch of 2007, though the TV show later said it felt slower and less composed than the car it replaced. Honda built 29,039, including 3,510 sold in Japan as the Type R Euro."
     ],
     "articles": [],
     "photo": null,
@@ -25051,7 +25051,7 @@ const CARS = [
     },
     "quick": "The third Passport, 2019–2025: a 2-row Pilot with a 280-hp V6, a huge cargo area and, from 2022, a TrailSport.",
     "story": [
-      "Honda revived the name at the 2018 Los Angeles Auto Show, and the new Passport went on sale on February 4, 2019, built in Lincoln, Alabama, on the Pilot's platform but shorter and with 2 rows of seats instead of 3. It had a 280-hp V6, a 9-speed automatic and front-wheel drive or torque-vectoring all-wheel drive, with up to 2,268 kg (5,000 lb) of towing and 77.9 cubic feet of cargo space with the rear seat folded. Car and Driver ran a 2019 Elite to 60 mph in 5.8 seconds.",
+      "Honda revived the name at the 2018 Los Angeles Auto Show, and the new Passport went on sale on February 4, 2019, built in Lincoln, Alabama, on the Pilot's platform but shorter and with 2 rows of seats instead of 3. It had a 280-hp V6, a 9-speed automatic and front-wheel drive or torque-vectoring all-wheel drive, with up to 5,000 lb (2,268 kg) of towing and 77.9 cubic feet of cargo space with the rear seat folded. Car and Driver ran a 2019 Elite to 60 mph in 5.8 seconds.",
       "A 2022 restyle brought a new nose and the first TrailSport, all-wheel drive became standard for 2023, and for 2024 the TrailSport got all-terrain tires and an off-road suspension tune. The last were built in March 2025. Its recalls include a rear subframe that can corrode on 2019–2023 cars from salt-belt states (26V365)."
     ],
     "articles": [],
@@ -25421,7 +25421,7 @@ const CARS = [
     },
     "quick": "The third Pilot, 2016–2022: sleeker, lighter and much quicker, with a 280-hp V6, torque-vectoring all-wheel drive and, at the top, a 9-speed automatic.",
     "story": [
-      "It debuted at the 2015 Chicago show and went on sale that June as a 2016 model, rounder than the boxy car before it and nearly 136 kg (300 lb) lighter in its upper trims. The direct-injected V6 made 280 hp. The LX, EX and EX-L used a 6-speed automatic, the Touring and new Elite a 9-speed, and all-wheel-drive models got i-VTM4, which can send more torque to the outside rear wheel in a turn. Car and Driver ran a 2017 Elite to 60 mph in 6 seconds.",
+      "It debuted at the 2015 Chicago show and went on sale that June as a 2016 model, rounder than the boxy car before it and nearly 300 lb (136 kg) lighter in its upper trims. The direct-injected V6 made 280 hp. The LX, EX and EX-L used a 6-speed automatic, the Touring and new Elite a 9-speed, and all-wheel-drive models got i-VTM4, which can send more torque to the outside rear wheel in a turn. Car and Driver ran a 2017 Elite to 60 mph in 6 seconds.",
       "The 2019 refresh made Honda Sensing standard and added CabinTalk; the 9-speed went into every Pilot for 2021, and a TrailSport appeared for 2022. Early 9-speeds got software updates for rough shifts, and recalls include the hood latch striker (21V932), connecting rod bearings on some 2016 and 2018–2019 engines (23V751) and rear subframe corrosion in salt-belt states (26V365)."
     ],
     "articles": [],
@@ -26283,7 +26283,7 @@ const CARS = [
     "quick": "The first Ridgeline, 2006–2014: a unibody pickup with a V6, 4-wheel drive, a lockable trunk under the bed and a tailgate that also swings open like a door.",
     "story": [
       "Honda began work in 2001 with a stretched Acura MDX carrying another maker's pickup bed, and the Ridgeline went on sale in March 2005 as a 2006 model, Unlike every other pickup in America, it had a unibody, a transverse 255-hp V6 and independent suspension at all 4 corners. Its bed hid an 8.5-cubic-foot lockable trunk with a drain plug, and the tailgate either folded down or swung open from the side.",
-      "It could tow 2,268 kg (5,000 lb), carried about 703 kg (1,550 lb), and won North American Truck of the Year and Motor Trend's Truck of the Year for 2006. Car and Driver ran an RTS to 60 mph in 7.9 seconds. Sales faded after 2008, a 2009 refresh raised output to 250 hp, and the last ones were built in early 2015."
+      "It could tow 5,000 lb (2,268 kg), carried about 1,550 lb (703 kg), and won North American Truck of the Year and Motor Trend's Truck of the Year for 2006. Car and Driver ran an RTS to 60 mph in 7.9 seconds. Sales faded after 2008, a 2009 refresh raised output to 250 hp, and the last ones were built in early 2015."
     ],
     "articles": [],
     "photo": {
@@ -26402,7 +26402,7 @@ const CARS = [
     "successor": null,
     "quick": "The second Ridgeline, 2017 on: a pickup on the Pilot's platform, with a 280-hp V6, a bigger bed, the in-bed trunk, the 2-way tailgate and the first truck-bed audio system.",
     "story": [
-      "After a year's gap, the second Ridgeline went on sale in June 2016, built in Lincoln, Alabama, on the same light-truck platform as the Pilot, with 73% of its parts shared. The bed grew to 64 inches long and about 5 feet wide, the lockable trunk beneath it holds 7.3 cubic feet, and payload rose to 718 kg (1,584 lb), with 2,268 kg (5,000 lb) of towing on all-wheel-drive trucks. It was North American Truck of the Year for 2017.",
+      "After a year's gap, the second Ridgeline went on sale in June 2016, built in Lincoln, Alabama, on the same light-truck platform as the Pilot, with 73% of its parts shared. The bed grew to 64 inches long and about 5 feet wide, the lockable trunk beneath it holds 7.3 cubic feet, and payload rose to 1,584 lb (718 kg), with 5,000 lb (2,268 kg) of towing on all-wheel-drive trucks. It was North American Truck of the Year for 2017.",
       "Car and Driver ran a 2017 RTL-E to 60 mph in 6.4 seconds. A 9-speed automatic replaced the 6-speed for 2020, and the 2021 restyle made all-wheel drive standard. A TrailSport arrived for 2024. In July 2026 Honda confirmed a third generation within 2 years and said production of this one would pause."
     ],
     "articles": [],
@@ -27171,7 +27171,7 @@ const CARS = [
     ],
     "quick": "The desert Bronco, 2022 on: 418 hp, FOX shocks, 37-inch tires and 85.7 inches of width, and the quickest Bronco Car and Driver has tested.",
     "story": [
-      "Ford Performance developed the Bronco Raptor for high-speed desert running as well as rock crawling, and revealed it in January 2022 as a 4-door only. It has a 3.0-liter twin-turbo V6 with 418 hp, a stronger frame, heavier-duty axles and drive shafts, F-150 Raptor brakes, FOX shocks and 37-inch tires, with 13.1 inches of ground clearance. At 85.7 inches wide, it carries the extra marker lights required on wide vehicles, and it can tow 2,041 kg (4,500 lb), 454 kg (1,000 lb) more than other Broncos.",
+      "Ford Performance developed the Bronco Raptor for high-speed desert running as well as rock crawling, and revealed it in January 2022 as a 4-door only. It has a 3.0-liter twin-turbo V6 with 418 hp, a stronger frame, heavier-duty axles and drive shafts, F-150 Raptor brakes, FOX shocks and 37-inch tires, with 13.1 inches of ground clearance. At 85.7 inches wide, it carries the extra marker lights required on wide vehicles, and it can tow 4,500 lb (2,041 kg), 1,000 lb (454 kg) more than other Broncos.",
       "It started at $68,500 for 2022, or $78,700 in 2026 dollars; for 2025 Ford cut the price by more than $10,000, to $79,995. Car and Driver ran a 2022 to 60 mph in 5.6 seconds. 2022 Raptors are covered by recall 24V635, for 3.0-liter intake valves, and 23V155, for the steering gear."
     ],
     "articles": [],
@@ -27528,7 +27528,7 @@ const CARS = [
     ],
     "quick": "The Maverick pickup, 2022 on: a compact hybrid truck that started at $19,995, became America's most affordable pickup and set a sales record in 2025.",
     "story": [
-      "Ford unveiled the Maverick on June 8, 2021, as its smallest truck, built in Hermosillo, Mexico, on the same unibody platform as the Escape and the Bronco Sport. It has 4 doors and a 4.5-foot bed, and at launch a 191-hp hybrid with front-wheel drive was standard, at $19,995, or $23,000 in 2026 dollars; a 250-hp 2.0-liter EcoBoost with front- or all-wheel drive was optional, and with all-wheel drive and the 4K Tow Package it can tow 1,814 kg (4,000 lb). For 2024 the EcoBoost became standard and the hybrid a $1,500 option.",
+      "Ford unveiled the Maverick on June 8, 2021, as its smallest truck, built in Hermosillo, Mexico, on the same unibody platform as the Escape and the Bronco Sport. It has 4 doors and a 4.5-foot bed, and at launch a 191-hp hybrid with front-wheel drive was standard, at $19,995, or $23,000 in 2026 dollars; a 250-hp 2.0-liter EcoBoost with front- or all-wheel drive was optional, and with all-wheel drive and the 4K Tow Package it can tow 4,000 lb (1,814 kg). For 2024 the EcoBoost became standard and the hybrid a $1,500 option.",
       "The 2025 update, unveiled on July 31, 2024, brought a new face, a 13.2-inch screen and hybrid all-wheel drive, and added the Lobo and a separate Tremor model. Car and Driver ran a 2022 hybrid to 60 mph in 7.7 seconds and a 2025 hybrid with all-wheel drive in 6.7. Ford sold a record 155,051 in 2025. Its many recalls include 23V380, for hybrid engine failures that can cause fires on 2022–2023 trucks."
     ],
     "articles": [],
@@ -28254,7 +28254,7 @@ const CARS = [
     },
     "quick": "The Ranger's return, 2019–2023: the global midsize Ranger, built in Michigan, with a 270-hp turbo 4, a 10-speed and a 3,402-kg (7,500-lb) tow rating.",
     "story": [
-      "After 7 years without one, Ford brought the Ranger back for 2019 with the midsize truck it had been selling around the world, adapted for the US and built at the Michigan Assembly Plant in Wayne. Every one has a 2.3-liter turbo 4-cylinder with 270 hp and a 10-speed automatic, rear-wheel drive or part-time 4-wheel drive, and either a SuperCab with a 6-foot bed or a SuperCrew with a 5-foot bed. Properly equipped, it tows 3,402 kg (7,500 lb). It started at $24,300 for an XL SuperCab, or $32,000 in 2026 dollars.",
+      "After 7 years without one, Ford brought the Ranger back for 2019 with the midsize truck it had been selling around the world, adapted for the US and built at the Michigan Assembly Plant in Wayne. Every one has a 2.3-liter turbo 4-cylinder with 270 hp and a 10-speed automatic, rear-wheel drive or part-time 4-wheel drive, and either a SuperCab with a 6-foot bed or a SuperCrew with a 5-foot bed. Properly equipped, it tows 7,500 lb (3,402 kg). It started at $24,300 for an XL SuperCab, or $32,000 in 2026 dollars.",
       "Car and Driver ran a rear-drive XL SuperCab to 60 mph in 6.0 seconds and an FX4 SuperCrew 4x4 in 6.5. A Tremor off-road package arrived for 2021. US sales peaked at 101,486 in 2020, and this was the last Ranger sold in America with an extended cab."
     ],
     "articles": [],
@@ -28384,7 +28384,7 @@ const CARS = [
     ],
     "quick": "The redesigned Ranger, 2024 on: a wider truck with a modern cabin, an optional 315-hp V6 and, in America, a SuperCrew only.",
     "story": [
-      "Ford revealed the US version of the redesigned Ranger in 2023 and began building it in Wayne, Michigan, as a 2024 model. It's wider, with a cabin from a newer era, and in America it comes only as a 4-door SuperCrew with a bed just under 5 feet. The 2.3-liter turbo 4-cylinder carried over, and a 2.7-liter twin-turbo V6 with 315 hp became available; both tow up to 3,402 kg (7,500 lb). It started at $32,565 for an XL, or $34,900 in 2026 dollars.",
+      "Ford revealed the US version of the redesigned Ranger in 2023 and began building it in Wayne, Michigan, as a 2024 model. It's wider, with a cabin from a newer era, and in America it comes only as a 4-door SuperCrew with a bed just under 5 feet. The 2.3-liter turbo 4-cylinder carried over, and a 2.7-liter twin-turbo V6 with 315 hp became available; both tow up to 7,500 lb (3,402 kg). It started at $32,565 for an XL, or $34,900 in 2026 dollars.",
       "Car and Driver ran a 2.3-liter Lariat 4x4 to 60 mph in 6.2 seconds and a 2.7-liter XLT FX4 in 5.6. Its recalls include 25V541, side curtain air bags on 2024–2026 trucks. For 2027, Ford Authority reports that the 3.0-liter V6 replaces the 2.7 on the XLT and Lariat."
     ],
     "articles": [],
@@ -28465,7 +28465,7 @@ const CARS = [
     "quick": "The first Ranger Raptor sold in America, 2024 on: 405 hp, FOX Live Valve shocks and a reinforced frame, built in Michigan.",
     "story": [
       "Ford had sold a Ranger Raptor in other countries for years before the 2024 redesign brought one to America, built in Wayne, Michigan. It has a 3.0-liter twin-turbo V6 with 405 hp and 430 lb-ft, the 10-speed automatic, 2.5-inch FOX Live Valve internal-bypass shocks, reinforced frame rails, shock towers and suspension mounts, its own body with a FORD grille, and Trail Control as standard. It started at $55,365, or $59,400 in 2026 dollars.",
-      "Car and Driver ran a 2024 to 60 mph in 5.3 seconds and a 2026 in 5.2, the quickest Rangers on record. It tows less than a regular Ranger, 2,499 kg (5,510 lb), and the EPA rates it at 17 mpg combined."
+      "Car and Driver ran a 2024 to 60 mph in 5.3 seconds and a 2026 in 5.2, the quickest Rangers on record. It tows less than a regular Ranger, 5,510 lb (2,499 kg), and the EPA rates it at 17 mpg combined."
     ],
     "articles": [],
     "photo": {
@@ -31606,7 +31606,7 @@ const CARS = [
     },
     "quick": "The little silver Spyder that took Porsche from class wins to overall wins: third at Le Mans in 1958, winner of the Targa Florio in 1959 and 1960, and first and second at Sebring in 1960.",
     "story": [
-      "The 718 replaced the 550 in 1957 and kept its recipe: a small open body, a four-cam flat-4 behind the driver and as little weight as Porsche could manage, about 570 kg (1,257 lb). Jean Behra and Hans Herrmann took an RSK to third overall at Le Mans in 1958, behind cars with far bigger engines, and in 1959 Edgar Barth and Wolfgang Seidel won the Targa Florio outright.",
+      "The 718 replaced the 550 in 1957 and kept its recipe: a small open body, a four-cam flat-4 behind the driver and as little weight as Porsche could manage, about 1,257 lb (570 kg). Jean Behra and Hans Herrmann took an RSK to third overall at Le Mans in 1958, behind cars with far bigger engines, and in 1959 Edgar Barth and Wolfgang Seidel won the Targa Florio outright.",
       "For 1960 the rules asked for a full-width windshield and a bigger cockpit, so Porsche redrew the car as the RS 60, with a new double-wishbone rear suspension and an optional 1.6-liter engine of 160 hp. It finished first and second at the 1960 Sebring 12 Hours, won the Targa Florio again and gave Porsche its third European Hill Climb Championship in a row. The RS 61 of 1961 was almost the same car and won the hill-climb title too. It is the car that taught Porsche to win outright."
     ],
     "articles": [],
@@ -32642,7 +32642,7 @@ const CARS = [
     "quick": "The car that gave Porsche its first overall win at Le Mans, in 1970, and its second in 1971. A flat-12, a short tail and, in its last Can-Am form, about 1,100 hp.",
     "story": [
       "When the rules opened a class for 5-liter sports cars, Porsche built 25 of them at once to qualify, each with an air-cooled flat-12 behind the driver. The first long-tailed 917s were frightening at speed, so in 1969 Porsche and John Wyer's team tested at the Österreichring and came back with a short, upswept tail. That car, the 917 K, made its debut at Daytona in January 1970, and the Gulf-blue cars Wyer ran became the most famous livery in endurance racing.",
-      "In June 1970 Hans Herrmann and Richard Attwood won Le Mans in a red and white 917 K, Porsche's first overall win there, and a 917 with a magnesium frame won again in 1971. By then the 5.0-liter engine made about 630 bhp in a car that weighed about 820 kg (1,808 lb). When the rules changed, the 917 went to the Can-Am in North America, and the turbocharged 917/30 of 1973 made about 1,100 bhp. It is the car Steve McQueen drove in the film Le Mans, and it is still the shape most people picture when they think of a Porsche race car."
+      "In June 1970 Hans Herrmann and Richard Attwood won Le Mans in a red and white 917 K, Porsche's first overall win there, and a 917 with a magnesium frame won again in 1971. By then the 5.0-liter engine made about 630 bhp in a car that weighed about 1,808 lb (820 kg). When the rules changed, the 917 went to the Can-Am in North America, and the turbocharged 917/30 of 1973 made about 1,100 bhp. It is the car Steve McQueen drove in the film Le Mans, and it is still the shape most people picture when they think of a Porsche race car."
     ],
     "articles": [],
     "photo": {
@@ -32940,7 +32940,7 @@ const CARS = [
     "successor": null,
     "quick": "A GT3 RS with no wing, no roll cage and a 6-speed manual: the 911 Porsche built for people who wanted to change gear themselves. It cost $184,900, and 991 were made.",
     "story": [
-      "Porsche had just made the GT3 automatic only, and some of its best customers were unhappy. The 911 R was the answer, shown in Geneva in March 2016: the 500-hp 4.0-liter engine from the GT3 RS, a 6-speed manual and nothing else, with no fixed wing, no roll cage and about 50 kg (110 lb) less than the RS. It was named after the light 911 R race car of 1967, came with stripes and houndstooth seats that recall the first 911s, and cost $184,900, or $259,100 in 2026 dollars.",
+      "Porsche had just made the GT3 automatic only, and some of its best customers were unhappy. The 911 R was the answer, shown in Geneva in March 2016: the 500-hp 4.0-liter engine from the GT3 RS, a 6-speed manual and nothing else, with no fixed wing, no roll cage and about 110 lb (50 kg) less than the RS. It was named after the light 911 R race car of 1967, came with stripes and houndstooth seats that recall the first 911s, and cost $184,900, or $259,100 in 2026 dollars.",
       "Car and Driver timed it at 3.4 seconds to 60 mph, and Porsche quoted a top speed of 200 mph, higher than the RS's because it has less drag. It sold out at once, and one owner soon listed his for $1.25 million. Prices have fallen back since, but the point had been made. Porsche added a manual to the GT3 again and built cars like the GT3 Touring and the S/T for the same kind of buyer."
     ],
     "articles": [],
@@ -33326,7 +33326,7 @@ const CARS = [
     "successor": null,
     "quick": "The most powerful Boxster Porsche built: the Cayman GT4 RS's 9,000-rpm flat-6 in an open car, 30 years after the Boxster concept.",
     "story": [
-      "Porsche launched the Spyder RS 30 years after it showed the first Boxster concept, and gave it the drivetrain of the 718 Cayman GT4 RS: a 4.0-liter flat-6 that revs to 9,000 rpm and makes 493 hp. It comes only with the 7-speed PDK, and it weighs 27 kg (59 lb) less than a 718 Spyder with that gearbox.",
+      "Porsche launched the Spyder RS 30 years after it showed the first Boxster concept, and gave it the drivetrain of the 718 Cayman GT4 RS: a 4.0-liter flat-6 that revs to 9,000 rpm and makes 493 hp. It comes only with the 7-speed PDK, and it weighs 59 lb (27 kg) less than a 718 Spyder with that gearbox.",
       "It is a sound you hear more than a number you read, but the numbers are good too: Car and Driver timed it at 2.8 seconds to 60 mph. It cost $160,700, or $172,300 in 2026 dollars, Porsche built it for the 2024 and 2025 model years only, and it stands at the end of the gasoline Boxster line."
     ],
     "articles": [],
@@ -33464,7 +33464,7 @@ const CARS = [
     },
     "quick": "A Renault 5 with its engine moved to where the back seats were, its rear fenders pumped out like a cartoon, built to win rallies. It won Monte Carlo on its first try.",
     "story": [
-      "Lancia was winning rallies with the mid-engined Stratos, and Renault's answer was to turn its small family hatchback inside out. The 5 Turbo kept the 5's shape and windows but put a turbocharged 1.4-liter 4-cylinder engine behind the front seats, driving the rear wheels, and covered the back with enormous fenders and air intakes drawn by Marc Deschamps at Bertone, with an interior by Marcello Gandini. Alpine built it in Dieppe, and the first cars made 160 PS (158 hp) in a car of about 970 kg (2,138 lb).",
+      "Lancia was winning rallies with the mid-engined Stratos, and Renault's answer was to turn its small family hatchback inside out. The 5 Turbo kept the 5's shape and windows but put a turbocharged 1.4-liter 4-cylinder engine behind the front seats, driving the rear wheels, and covered the back with enormous fenders and air intakes drawn by Marc Deschamps at Bertone, with an interior by Marcello Gandini. Alpine built it in Dieppe, and the first cars made 160 PS (158 hp) in a car of about 2,138 lb (970 kg).",
       "Jean Ragnotti won the 1981 Monte Carlo Rally with one on its first World Rally Championship start, and he won the Tour de Corse with it in 1982. Renault needed only enough road cars to qualify it for racing, but people wanted them, and 4,987 were built: 1,820 of the original Turbo 1 and 3,167 of the cheaper Turbo 2, which Renault said reached 62 mph in 6.9 seconds. The rally Maxi Turbo grew to about 350 PS. It never came to the US new, which makes the blue one at a Porsche event in California, an owner's import, a rare sight."
     ],
     "articles": [],
@@ -33623,7 +33623,7 @@ const CARS = [
     },
     "quick": "The Silver Arrow built for the 3-liter Grand Prix formula of 1938. It won 3 of 4 championship races that year, made Rudolf Caracciola European Champion, and the Petersen's chassis won the German Grand Prix.",
     "story": [
-      "When the rules capped supercharged engines at 3.0 liters for 1938, Mercedes-Benz answered with a jewel: a 2,962 cc V12 with 2 Roots superchargers, set in a low oval-tube frame under bodywork so slim the driver sat between the frame rails. Rudolf Uhlenhaut and his team gave it between 425 and 474 hp in 1938, and the 2-stage M163 engine of 1939 reached 483 hp at 7,800 rpm in a car of 910 kg (2,006 lb). The W 154 won 3 of its 4 championship races in 1938 and made Rudolf Caracciola European Champion, the last before the war.",
+      "When the rules capped supercharged engines at 3.0 liters for 1938, Mercedes-Benz answered with a jewel: a 2,962 cc V12 with 2 Roots superchargers, set in a low oval-tube frame under bodywork so slim the driver sat between the frame rails. Rudolf Uhlenhaut and his team gave it between 425 and 474 hp in 1938, and the 2-stage M163 engine of 1939 reached 483 hp at 7,800 rpm in a car of 2,006 lb (910 kg). The W 154 won 3 of its 4 championship races in 1938 and made Rudolf Caracciola European Champion, the last before the war.",
       "The Petersen's car, known as Wagen 7, has one of the best stories of the 16 built: it was constructed for Caracciola's planned entry in the 1938 Indianapolis 500, which never happened, so it went racing at home instead and won its debut, the 1938 German Grand Prix at the Nürburgring, driven by the Englishman Dick Seaman. The W 154s raced on after the war too: 3 of them ran the 1951 Formula Libre races in Argentina, where their drivers included Hermann Lang, Karl Kling and a rising Juan Manuel Fangio."
     ],
     "articles": [],
@@ -34190,7 +34190,7 @@ const CARS = [
       "src": "https://www.autoblog.com/buy/2003-Mercedes_Benz-SL_Class/review/"
     },
     "weight": {
-      "na": "Varies by version; the SL 55 AMG weighed about 1,905 kg (4,200 lb)"
+      "na": "Varies by version; the SL 55 AMG weighed about 4,200 lb (1,905 kg)"
     },
     "zero60": {
       "sec": 6.1,
@@ -35451,7 +35451,7 @@ const CARS = [
     "versions": [
       {
         "name": "NSX (NA1)",
-        "detail": "1991–1996; 3.0-liter, 270 hp manual or 252 hp automatic; 1,365 kg (3,010 lb); 5.2 s to 60; 162 mph; EPA 18 city/24 highway as first rated"
+        "detail": "1991–1996; 3.0-liter, 270 hp manual or 252 hp automatic; 3,010 lb (1,365 kg); 5.2 s to 60; 162 mph; EPA 18 city/24 highway as first rated"
       },
       {
         "name": "NSX-R (NA1)",
@@ -35462,7 +35462,7 @@ const CARS = [
         "top": {"mph": 168, "kind": "estimated", "note": "Published estimate"},
         "mpg": {"combined": 21.6, "unit": "mpg", "kind": "estimated", "note": "US gallons, from Japan's 10–15-mode test"},
         "specsFor": "NSX-R, Japanese market",
-        "detail": "1992–1995; 483 built, Japan only; 276 hp; 1,230 kg (2,712 lb); about 4.9 s and 168 mph, published estimates; 21.6 mpg US from Japan's 10–15-mode test"
+        "detail": "1992–1995; 483 built, Japan only; 276 hp; 2,712 lb (1,230 kg); about 4.9 s and 168 mph, published estimates; 21.6 mpg US from Japan's 10–15-mode test"
       },
       {
         "name": "NSX-T",
@@ -35471,7 +35471,7 @@ const CARS = [
         "zero60": {"sec": 5.2, "kind": "tested", "note": "Period US tests"},
         "top": {"mph": 168, "kind": "estimated", "note": "Published estimate"},
         "specsFor": "1995 NSX-T, US market",
-        "detail": "1995 on; removable targa roof; 270 hp; 1,425 kg (3,142 lb); 5.2 s to 60"
+        "detail": "1995 on; removable targa roof; 270 hp; 3,142 lb (1,425 kg); 5.2 s to 60"
       },
       {
         "name": "NSX / NSX-T 3.2",
@@ -35480,7 +35480,7 @@ const CARS = [
         "zero60": {"sec": 5.0, "kind": "tested", "note": "Car and Driver"},
         "top": {"mph": 168, "kind": "estimated", "note": "Published estimate"},
         "specsFor": "1997 NSX-T 3.2, manual",
-        "detail": "1997–2005; 290 hp 6-speed manual, 1,435 kg (3,164 lb), 5.0 s to 60 by Car and Driver, 168 mph; the automatic kept the 3.0 and 252 hp throughout"
+        "detail": "1997–2005; 290 hp 6-speed manual, 3,164 lb (1,435 kg), 5.0 s to 60 by Car and Driver, 168 mph; the automatic kept the 3.0 and 252 hp throughout"
       },
       {
         "name": "NSX-R (NA2)",
@@ -35490,7 +35490,7 @@ const CARS = [
         "top": {"mph": 174, "kind": "estimated", "note": "Published estimate"},
         "mpg": {"combined": 20.2, "unit": "mpg", "kind": "estimated", "note": "US gallons, from Japan's 10–15-mode test"},
         "specsFor": "NSX-R (NA2), Japanese market",
-        "detail": "2002–2005; 3.2-liter, officially still 276 hp (280 PS); 1,270 kg (2,800 lb); about 4.9 s and 174 mph, published estimates; 20.2 mpg US from the 10–15-mode test"
+        "detail": "2002–2005; 3.2-liter, officially still 276 hp (280 PS); 2,800 lb (1,270 kg); about 4.9 s and 174 mph, published estimates; 20.2 mpg US from the 10–15-mode test"
       }
     ],
     "predecessor": null,
@@ -35839,7 +35839,7 @@ const CARS = [
     "successor": null,
     "quick": "The Seven company's first new idea in decades: a light, simple electric coupe designed by Anthony Jannarelly, targeting 1,430 kg when most EVs weigh 2 tons. The Petersen has the white prototype.",
     "story": [
-      "Caterham has built one car, the Lotus-derived Seven, since 1973, so Project V is the biggest step in the company's history: a clean-sheet electric coupe, first shown in 2023 and styled by Anthony Jannarelly. The pitch is that Caterham's values survive electrification if the weight does not come along; the targets are 1,430 kg (3,153 lb), a 200-kW (268-hp) rear motor, under 5.0 seconds to 62 mph and 143 mph flat out, modest numbers on paper and exactly the point, because a light car needs fewer of them.",
+      "Caterham has built one car, the Lotus-derived Seven, since 1973, so Project V is the biggest step in the company's history: a clean-sheet electric coupe, first shown in 2023 and styled by Anthony Jannarelly. The pitch is that Caterham's values survive electrification if the weight does not come along; the targets are 3,153 lb (1,430 kg), a 200-kW (268-hp) rear motor, under 5.0 seconds to 62 mph and 143 mph flat out, modest numbers on paper and exactly the point, because a light car needs fewer of them.",
       "The white car at the Petersen is the development prototype, wearing its Caterham lettering and riding on the low, simple proportions the renderings promised. Production has not started, and Caterham's own page still lists every figure as a target, which is how this page treats them. If it reaches the road as drawn, it will be the closest thing yet to a Seven philosophy in a closed car with a battery, and one of very few EVs designed by subtraction."
     ],
     "articles": [],
@@ -36474,7 +36474,7 @@ const CARS = [
       "src": "https://www.edmunds.com/mercury/capri/1991/mpg/"
     },
     "weight": {
-      "na": "About 1,090 kg (2,400 lb) by published figures, varying with equipment"
+      "na": "About 2,400 lb (1,090 kg) by published figures, varying with equipment"
     },
     "zero60": {
       "sec": 8.1,
@@ -36575,7 +36575,7 @@ const CARS = [
       "src": "https://healeyclub.org/content.aspx?club_id=215328&module_id=241633"
     },
     "weight": {
-      "na": "About 1,250 kg (2,750 lb) by period figures"
+      "na": "About 2,750 lb (1,250 kg) by period figures"
     },
     "zero60": {
       "sec": 11.5,
@@ -36658,7 +36658,7 @@ const CARS = [
       "src": "https://www.edmunds.com/mercury/tracer/1992/st-2492/features-specs/"
     },
     "weight": {
-      "na": "About 1,130 kg (2,500 lb) published"
+      "na": "About 2,500 lb (1,130 kg) published"
     },
     "zero60": {
       "na": "The buff books never timed one; low 9s was the Escort GT's number with the same running gear"
@@ -37080,7 +37080,7 @@ const CARS = [
     "successor": null,
     "quick": "A Suzuki Sidekick in Geo clothes, built by a GM-Suzuki joint venture in Ontario: 80 hp, a folding top, real low-range 4WD, and more charm per pound than anything else of its decade.",
     "story": [
-      "The Tracker was the Suzuki Sidekick built at CAMI, the GM-Suzuki joint-venture plant in Ingersoll, Ontario, and sold through GM's import-fighting Geo brand. The recipe was honest: a ladder frame, a 1.6-liter four with 80 hp, a transfer case with real low range, and a top that folded, all at 1,085 kg (2,392 lb) and an EPA 23 combined. Zero to 60 took a modeled 13.1 seconds, which overstates the hurry anyone was ever in.",
+      "The Tracker was the Suzuki Sidekick built at CAMI, the GM-Suzuki joint-venture plant in Ingersoll, Ontario, and sold through GM's import-fighting Geo brand. The recipe was honest: a ladder frame, a 1.6-liter four with 80 hp, a transfer case with real low range, and a top that folded, all at 2,392 lb (1,085 kg) and an EPA 23 combined. Zero to 60 took a modeled 13.1 seconds, which overstates the hurry anyone was ever in.",
       "It was the cheapest way in America to own a convertible and a 4x4 at once, and that double act made it the unofficial vehicle of beach towns, ski resorts and college parking lots for a decade. The formula, a tiny, boxy, cheerful off-roader with the roof off, has since become the most collectible idea in trucks, and early Trackers are following the same path as their Sidekick twins and the Jimny cousins: bought for nothing, kept forever. The teal convertible in the photo is the entire 1990s in one image."
     ],
     "articles": [],
@@ -37312,7 +37312,7 @@ const CARS = [
       "src": "https://soec.org/?p=14016"
     },
     "weight": {
-      "na": "Around 1,565 kg (3,450 lb) depending on body"
+      "na": "Around 3,450 lb (1,565 kg) depending on body"
     },
     "zero60": {
       "sec": 4.6,
@@ -37414,7 +37414,7 @@ const CARS = [
     "weight": {
       "kg": 1615,
       "lb": 3560,
-      "note": "Curb; the gullwing doors alone weighed about 41 kg (90 lb) each",
+      "note": "Curb; the gullwing doors alone weighed about 90 lb (41 kg) each",
       "src": "https://www.classicandsportscar.com/en-nz/features/de-lorean-dmc-12-vs-bricklin-sv-1-fibreglass-heroes"
     },
     "zero60": {
@@ -37794,9 +37794,9 @@ const CARS = [
       "id": null
     },
     "successor": null,
-    "quick": "A Tercel in a cocktail dress: 100 hp, 939 kg (2,070 lb), 27 mpg and nothing to prove. The sporty-looking small coupe for people who wanted the look without the insurance bill, built with Toyota's full seriousness.",
+    "quick": "A Tercel in a cocktail dress: 100 hp, 2,070 lb (939 kg), 27 mpg and nothing to prove. The sporty-looking small coupe for people who wanted the look without the insurance bill, built with Toyota's full seriousness.",
     "story": [
-      "The Paseo was what the industry used to call a secretary's car, a label that says more about the industry than the car. Underneath sat Tercel mechanicals, a 100-hp 1.5-liter twin-cam and a curb weight of just 939 kg (2,070 lb), which meant it was actually reasonably eager with the 5-speed: 60 in 9.8 seconds, a claimed 118 mph flat out, and an EPA 27 combined that made the whole proposition nearly free to run. In Japan it was the Cynos; here it slotted under the Celica as the sporty shape without the sporty price.",
+      "The Paseo was what the industry used to call a secretary's car, a label that says more about the industry than the car. Underneath sat Tercel mechanicals, a 100-hp 1.5-liter twin-cam and a curb weight of just 2,070 lb (939 kg), which meant it was actually reasonably eager with the 5-speed: 60 in 9.8 seconds, a claimed 118 mph flat out, and an EPA 27 combined that made the whole proposition nearly free to run. In Japan it was the Cynos; here it slotted under the Celica as the sporty shape without the sporty price.",
       "The honest way to see it is as the spiritual floor of the coupe market, and a reminder that the floor used to be pretty good: rear-drive-look proportions, a low cowl, windows you could see out of, and Toyota assembly quality applied without irony to the cheapest body style in the lineup. The segment itself, the small cheap coupe, is extinct now, killed by crossovers and insurance math, which has quietly turned clean Paseos into the kind of car people smile at in parking lots. Nobody saved them, which is why nobody can find one."
     ],
     "articles": [],
@@ -38248,7 +38248,7 @@ const CARS = [
     "weight": {
       "kg": 1002,
       "lb": 2210,
-      "note": "Curb, as tested; Mazda quoted as little as 940 kg (2,070 lb)",
+      "note": "Curb, as tested; Mazda quoted as little as 2,070 lb (940 kg)",
       "src": "https://www.caranddriver.com/features/a38015568/buy-1990-mazda-mx-5-miata/"
     },
     "zero60": {
@@ -38314,7 +38314,7 @@ const CARS = [
     },
     "quick": "The car that revived the roadster single-handed: 431,506 built, $13,800 at launch, and a formula — jinba ittai, horse and rider as one — nothing has improved on since. The V8 Monster Miata is the unhinged footnote.",
     "story": [
-      "By 1989 the affordable roadster was extinct; the British had died of their own electrics and nobody had replaced them. Mazda's team, prodded by journalist Bob Hall and guided by the credo jinba ittai, horse and rider as one, built the Lotus Elan's idea with Hiroshima reliability: a 116-hp 1.6 twin-cam, 50/50 balance, a top you could drop one-handed at a stoplight, and 998 kg (2,210 lb) as Car and Driver tested it. At the Chicago show the sticker read $13,800, or $37,400 in 2026 dollars, and the waiting lists formed before the applause stopped.",
+      "By 1989 the affordable roadster was extinct; the British had died of their own electrics and nobody had replaced them. Mazda's team, prodded by journalist Bob Hall and guided by the credo jinba ittai, horse and rider as one, built the Lotus Elan's idea with Hiroshima reliability: a 116-hp 1.6 twin-cam, 50/50 balance, a top you could drop one-handed at a stoplight, and 2,210 lb (998 kg) as Car and Driver tested it. At the Chicago show the sticker read $13,800, or $37,400 in 2026 dollars, and the waiting lists formed before the applause stopped.",
       "The numbers were never the point, 9.2 seconds to 60 and 116 mph flat out, and the sales proved it: 431,506 NAs in 8 years, 228,961 of them American, the fastest any roadster has ever sold. The strangest tribute came from San Diego, where Monster Motorsports began dropping Ford 5.0 V8s into them as the Monster Miata, a bolt-in conversion kit that made national magazines and turned jinba ittai into a rodeo. The MX-5 line has since passed a million and never once needed rescuing, which is the whole legacy: Mazda made the simple sports car permanent."
     ],
     "articles": [],
@@ -38670,7 +38670,7 @@ const CARS = [
     "successor": null,
     "quick": "GM's 1992 moonshot: a 635-kg (1,400 lb) carbon-fiber 4-seater, body built by Burt Rutan's Scaled Composites, returning a researched 62 mpg at a time when carbon was for fighter jets. One exists.",
     "story": [
-      "In 1992 General Motors built, essentially, an airplane for the road: the Ultralite's entire structure was a carbon-fiber monocoque laid up by Scaled Composites, Burt Rutan's Mojave aircraft shop, bringing the whole 4-seat car in at 635 kg (1,400 lb), half a contemporary sedan. A 111-hp 3-cylinder two-stroke lived in a removable rear pod, the drag coefficient was a then-absurd 0.19, and the research math worked out to a composite 62 mpg with 135 mph available, numbers that put it a generation ahead of anything in production.",
+      "In 1992 General Motors built, essentially, an airplane for the road: the Ultralite's entire structure was a carbon-fiber monocoque laid up by Scaled Composites, Burt Rutan's Mojave aircraft shop, bringing the whole 4-seat car in at 1,400 lb (635 kg), half a contemporary sedan. A 111-hp 3-cylinder two-stroke lived in a removable rear pod, the drag coefficient was a then-absurd 0.19, and the research math worked out to a composite 62 mpg with 135 mph available, numbers that put it a generation ahead of anything in production.",
       "It was never going to be built, carbon cost then being what it was, and GM said so; the Ultralite was an argument, not a product. But the argument landed inside the company: the obsession with mass, drag and efficiency-first packaging flows straight from this car into the EV1 4 years later, and the industry's entire lightweighting conversation since owes it a citation, which is literally how it appears in NASA technical papers. One was built. It survives in GM's Heritage Collection, and no Commons photographer has caught it yet."
     ],
     "articles": [],
@@ -39618,7 +39618,7 @@ const CARS = [
       "src": "https://grundymgtc.com/tc-history"
     },
     "weight": {
-      "na": "About 800 kg (1,760 lb)"
+      "na": "About 1,760 lb (800 kg)"
     },
     "zero60": {
       "sec": 22.7,
@@ -39720,7 +39720,7 @@ const CARS = [
     "successor": null,
     "quick": "The prewar sports car answer key: 80 hp beating 200-hp monsters on balance and lightness, a Mille Miglia outright win in 1940, and a direct bloodline to the postwar Bristols and the 507.",
     "story": [
-      "While the supercharged giants of the 1930s added cylinders, the 328 subtracted weight: a tubular frame, 830 kg (1,830 lb), and a 2.0-liter six whose clever cross-pushrod hemispherical head made 80 hp feel like twice that. It won its class at the Nürburgring on debut in 1936 and then simply kept winning, because on real roads balance beat brute force, a lesson every sports car since has been built on. The capstone came in April 1940, days before the war closed in: a streamlined 328 coupe won the Mille Miglia outright at record average speed.",
+      "While the supercharged giants of the 1930s added cylinders, the 328 subtracted weight: a tubular frame, 1,830 lb (830 kg), and a 2.0-liter six whose clever cross-pushrod hemispherical head made 80 hp feel like twice that. It won its class at the Nürburgring on debut in 1936 and then simply kept winning, because on real roads balance beat brute force, a lesson every sports car since has been built on. The capstone came in April 1940, days before the war closed in: a streamlined 328 coupe won the Mille Miglia outright at record average speed.",
       "Only 464 were built, and the design outlived its circumstances remarkably: the engine and know-how went to Britain as war reparations, powering the Bristol 400 series and half of 1950s British racing, while at home the 328's spirit resurfaced in the 507 and, BMW itself will tell you, in every M car's obsession with balance. The white roadster in the photo, kidney grilles laid almost flat, is one of the few shapes of the 1930s that still reads as modern."
     ],
     "articles": [],
@@ -39762,7 +39762,7 @@ const CARS = [
       "src": "https://www.sunbeamalpineowners.club/seriesV"
     },
     "weight": {
-      "na": "About 1,000 kg (2,200 lb)"
+      "na": "About 2,200 lb (1,000 kg)"
     },
     "zero60": {
       "sec": 13.6,
@@ -39860,7 +39860,7 @@ const CARS = [
       "src": "https://www.bmwgroup-classic.com/en/models/bmw-isetta.html"
     },
     "weight": {
-      "na": "About 360 kg (790 lb)"
+      "na": "About 790 lb (360 kg)"
     },
     "zero60": {
       "na": "53 mph is the whole story"
@@ -40040,7 +40040,7 @@ const CARS = [
       "src": "https://www.classicandsportscar.com/features/bentley-blower"
     },
     "weight": {
-      "na": "Around 1,900 kg (4,200 lb) with touring body"
+      "na": "Around 4,200 lb (1,900 kg) with touring body"
     },
     "zero60": {
       "na": "Not a measure of 1930"
@@ -40261,7 +40261,7 @@ const CARS = [
       "src": "https://www.dieselworldmag.com/diesel-trucks/volkswagen-rabbit-pickup/"
     },
     "weight": {
-      "na": "About 1,050 kg (2,300 lb)"
+      "na": "About 2,300 lb (1,050 kg)"
     },
     "zero60": {
       "sec": 15.5,
@@ -40409,7 +40409,7 @@ const CARS = [
       "src": "https://www.hagerty.co.uk/articles/buying-guides/fiat-x1-9-buying-guide/"
     },
     "weight": {
-      "na": "About 920 kg (2,030 lb)"
+      "na": "About 2,030 lb (920 kg)"
     },
     "zero60": {
       "sec": 10.4,
@@ -40515,7 +40515,7 @@ const CARS = [
       "src": "https://microcarfan.com/fiat-500-topolino/"
     },
     "weight": {
-      "na": "About 535 kg (1,180 lb)"
+      "na": "About 1,180 lb (535 kg)"
     },
     "zero60": {
       "na": "53 mph was the ceiling; 60 never arrived"
@@ -42328,7 +42328,7 @@ const CARS = [
     ],
     "quick": "Ford bet the best-selling vehicle in America on aluminum, cut up to 750 pounds, and won: the 2018 trucks nearly broke the all-time sales record.",
     "story": [
-      "No company had ever risked what Ford risked in 2015: converting the body of America's best-selling vehicle to aluminum. Rivals ran attack ads about beer cans while Ford quietly banked the result, as much as 340 kg (750 lb) gone, with a high-strength steel frame underneath. Every number improved, towing, payload, economy, acceleration, and the warranty claims the skeptics promised never materialized. The 2017 trucks added the 10-speed automatic co-developed with GM, and Car and Driver ran a 3.5 EcoBoost 4x4 to 60 mph in 5.7 seconds, sports-sedan pace from a crew-cab pickup.",
+      "No company had ever risked what Ford risked in 2015: converting the body of America's best-selling vehicle to aluminum. Rivals ran attack ads about beer cans while Ford quietly banked the result, as much as 750 lb (340 kg) gone, with a high-strength steel frame underneath. Every number improved, towing, payload, economy, acceleration, and the warranty claims the skeptics promised never materialized. The 2017 trucks added the 10-speed automatic co-developed with GM, and Car and Driver ran a 3.5 EcoBoost 4x4 to 60 mph in 5.7 seconds, sports-sedan pace from a crew-cab pickup.",
       "The 2018 refresh widened the net further: a 3.3 base V6, a 395-hp 5.0, more torque for the 2.7 EcoBoost, and the first diesel F-150, the 250-hp 3.0 Power Stroke, rated up to 25 mpg combined. America answered with 909,330 F-Series sales in calendar 2018, the best year since 2004. The aluminum gamble is why the modern truck wars are fought in materials labs and software teams as much as engine bays, and the second-generation Raptor of 2017, covered on its own page, gave the generation its icon."
     ],
     "articles": [],
@@ -43858,7 +43858,7 @@ const CARS = [
     "quick": "The aluminum body reaches the heavy trucks, the 7.3 “Godzilla” revives the big gas V8, and the 6.7 crosses 1,000 lb-ft: the 2017–22 Super Duty.",
     "story": [
       "2 years after the F-150 went aluminum, the Super Duty followed, finally sharing a cab with the half-ton again for the first time since 1997 and shedding up to 350 pounds, which Ford spent straight back into frame, axles and towing. By 2020 the numbers had gone vertical: the 6.7 Power Stroke hit 475 hp and 1,050 lb-ft through a new 10-speed, and the gas side welcomed the 7.3-liter “Godzilla,” a pushrod V8 of gloriously old-school construction making 430 hp, an instant crate-engine cult hero. The Tremor package brought 35-inch tires and real off-road hardware to the 3-quarter-ton class.",
-      "This is the generation where heavy-duty towing numbers stopped sounding like trucks and started sounding like freight: properly equipped F-450s rated to pull 16,783 kg (37,000 lb) by gooseneck, with cameras and trailer tech that made it almost civilized. For used buyers the 2020–22 trucks are the prize — the 10-speed, the stronger 6.7, Godzilla as the no-DEF alternative — and they are priced accordingly. The quiet story is reliability: the 6.7 and 7.3 both aged well, and the Super Duty's grip on the segment tightened into the next generation."
+      "This is the generation where heavy-duty towing numbers stopped sounding like trucks and started sounding like freight: properly equipped F-450s rated to pull 37,000 lb (16,783 kg) by gooseneck, with cameras and trailer tech that made it almost civilized. For used buyers the 2020–22 trucks are the prize — the 10-speed, the stronger 6.7, Godzilla as the no-DEF alternative — and they are priced accordingly. The quiet story is reliability: the 6.7 and 7.3 both aged well, and the Super Duty's grip on the segment tightened into the next generation."
     ],
     "articles": [],
     "photo": {
@@ -44055,7 +44055,7 @@ const CARS = [
     ],
     "quick": "The current heavy: 500 hp and 1,200 lb-ft from the High Output 6.7, 4 V8s and nothing smaller, and towing ratings that read like freight class.",
     "story": [
-      "The 2023 redesign kept the Super Duty formula — steel frame, aluminum body, V8s only — and pushed every number past parody. The High Output 6.7 Power Stroke makes 500 hp and 1,200 lb-ft, enough for a properly equipped F-450 to tow 18,144 kg (40,000 lb) by gooseneck, and even the “small” engine is a 6.8-liter, 405-hp V8. Onboard scales, Pro Power generators and trailer-reversing software migrated over from the F-150, civilizing a truck whose diesel crew-cab versions weigh as much as 2 Miatas with a Monster Miata on top.",
+      "The 2023 redesign kept the Super Duty formula — steel frame, aluminum body, V8s only — and pushed every number past parody. The High Output 6.7 Power Stroke makes 500 hp and 1,200 lb-ft, enough for a properly equipped F-450 to tow 40,000 lb (18,144 kg) by gooseneck, and even the “small” engine is a 6.8-liter, 405-hp V8. Onboard scales, Pro Power generators and trailer-reversing software migrated over from the F-150, civilizing a truck whose diesel crew-cab versions weigh as much as 2 Miatas with a Monster Miata on top.",
       "For 2026 the lineup runs 5 trims, XL to Platinum, with the F-250 XL SuperCrew opening at $48,890 and loaded High Output Platinums listing near $100,000 — money that would have bought a house when the first Super Duty shipped. The buyers keep coming because nothing else tows like it and because the work never stopped: the Super Duty is the quiet majority of those 800,000-plus F-Series sales every year, the truck under America's horse trailers, boat ramps and utility fleets. The half-ton gets the headlines; this is the one doing the lifting."
     ],
     "articles": [],
@@ -44298,7 +44298,7 @@ const CARS = [
     "quick": "The F-Series you rent, follow and get towed by: Class 6–7 chassis cabs, 2000 on, wearing box bodies, wreckers and water tanks — the line's commercial summit.",
     "story": [
       "Above the Super Duty pickups sits the F-Series almost nobody owns and almost everybody uses: the F-650 and F-750, Class 6–7 chassis cabs launched for 2000 and built, until 2015, by Blue Diamond, a Ford–Navistar joint venture in General Escobedo, Mexico. Buyers specified them like industrial equipment, with diesels from 3 suppliers over the years — Ford's own Power Strokes, Caterpillar's 3126 and C7 until Cat quit the on-highway business after 2009, and Cummins ISB sixes through 2015 — under bodies that became movers' boxes, wreckers, dump trucks, buses and fire apparatus. The strangest branch was the Super Truck craze: F-650s converted into gigantic luxury pickups for athletes with monster-truck taste.",
-      "In 2016, Ford brought the line home in every sense: assembly moved to Avon Lake, Ohio, and the outside engines gave way to Ford's own 6.7 Power Stroke, rated up to 330 hp for medium-duty work, with the gas V10 soldiering on until the 7.3-liter “Godzilla” V8 replaced it in 2021. Nothing about an F-650 is fast — they are speed-limited, 5-ton-plus bare, and rated by GVWR up to 16,783 kg (37,000 lb) — and that is the point. The F-Series' 49-year sales streak is usually told through pickups; these are the trucks quietly carrying the other end of the ledger, one rental move and roadside tow at a time."
+      "In 2016, Ford brought the line home in every sense: assembly moved to Avon Lake, Ohio, and the outside engines gave way to Ford's own 6.7 Power Stroke, rated up to 330 hp for medium-duty work, with the gas V10 soldiering on until the 7.3-liter “Godzilla” V8 replaced it in 2021. Nothing about an F-650 is fast — they are speed-limited, 5-ton-plus bare, and rated by GVWR up to 37,000 lb (16,783 kg) — and that is the point. The F-Series' 49-year sales streak is usually told through pickups; these are the trucks quietly carrying the other end of the ledger, one rental move and roadside tow at a time."
     ],
     "articles": [],
     "photo": {
@@ -45702,7 +45702,7 @@ const CARS = [
     "quick": "Ford retired the Bronco, stretched an F-150 into 4 doors and 3 rows, and the Expedition invented the modern full-size family SUV — 1.27 million sold in 6 years.",
     "story": [
       "By the mid-1990s the 2-door Bronco was a dead end: families wanted 4 doors, and the Explorer had proven how big that market was. Ford spent about $1.3 billion — roughly $2.8 billion in 2026 dollars — developing the UN93 program, and on October 2, 1996 the Expedition replaced the Bronco outright. It was an F-150 underneath, with the same new Triton V8s, a 4-speed automatic, and ControlTrac 4-wheel drive that could stay engaged on dry pavement. Up to 9 people could ride in it, and it could tow what a half-ton pickup could.",
-      "The timing was perfect. Gas was cheap, the F-150 chassis was fresh, and the Expedition landed 2 years before GM could answer with the redesigned Tahoe's 4-door momentum. The 4.6 made 215 hp at launch and the optional 5.4 made 230, climbing to 260 by 1999 — enough to move 2,424 kg (5,345 lb) to 60 mph in the mid-9s. Buyers took 1.27 million of them in 6 years, and the Eddie Bauer trim — leather, 2-tone paint — became shorthand for the whole late-90s suburban moment."
+      "The timing was perfect. Gas was cheap, the F-150 chassis was fresh, and the Expedition landed 2 years before GM could answer with the redesigned Tahoe's 4-door momentum. The 4.6 made 215 hp at launch and the optional 5.4 made 230, climbing to 260 by 1999 — enough to move 5,345 lb (2,424 kg) to 60 mph in the mid-9s. Buyers took 1.27 million of them in 6 years, and the Eddie Bauer trim — leather, 2-tone paint — became shorthand for the whole late-90s suburban moment."
     ],
     "articles": [],
     "photo": {
@@ -45857,7 +45857,7 @@ const CARS = [
     "quick": "A hydroformed frame and the first independent rear suspension in a full-size SUV — the 2003 Expedition rode like no truck before it, and the 3rd row finally folded flat into the floor.",
     "story": [
       "The U222 Expedition, unveiled at the Detroit show in January 2002, kept the formula but rebuilt the hardware. The frame was hydroformed and boxed, and at the back Ford did something no full-size SUV had done: it threw out the live axle for fully independent suspension. The payoff wasn't just ride quality — with no axle hopping under the floor, the 3rd-row seat could power-fold flat into it, a trick the Tahoe wouldn't match for years. Critics called it the best-driving big SUV of its day.",
-      "The engines lagged the chassis at first — the carried-over 260-hp 5.4 had 2,579 kg (5,686 lb) to move — until the 24-valve 5.4 arrived for 2005 with 300 hp. But the segment itself was cresting: gas prices climbed, and Expedition sales fell every year of the run, from the 2003 peak to about half that pace by 2006. Ford still moved 542,733 of them in 4 years, and the King Ranch trim joined Eddie Bauer at the top of the range."
+      "The engines lagged the chassis at first — the carried-over 260-hp 5.4 had 5,686 lb (2,579 kg) to move — until the 24-valve 5.4 arrived for 2005 with 300 hp. But the segment itself was cresting: gas prices climbed, and Expedition sales fell every year of the run, from the 2003 peak to about half that pace by 2006. Ford still moved 542,733 of them in 4 years, and the King Ranch trim joined Eddie Bauer at the top of the range."
     ],
     "articles": [],
     "photo": {
@@ -46450,7 +46450,7 @@ const CARS = [
     ],
     "quick": "Split Gate tailgate, a 440-hp option, a Tremor on 33s — and a tested 4.9 to 60: the 2025 Expedition is the quickest, strangest-tailgated one yet.",
     "story": [
-      "Revealed October 3, 2024, the 5th-generation Expedition leads with a party trick: the Split Gate, a 2-piece tailgate whose lower section folds down like a pickup's, with an available tailgating package of cushions and cupholders aimed straight at stadium parking lots. The trim walk changed too — XL, XLT and Limited are gone, replaced by Active at $62,700 for 2026, then King Ranch, Platinum at $74,250, the new off-road Tremor at $81,700, and King Ranch topping out at $84,360. Towing peaks at 4,354 kg (9,600 lb) with the heavy-duty package.",
+      "Revealed October 3, 2024, the 5th-generation Expedition leads with a party trick: the Split Gate, a 2-piece tailgate whose lower section folds down like a pickup's, with an available tailgating package of cushions and cupholders aimed straight at stadium parking lots. The trim walk changed too — XL, XLT and Limited are gone, replaced by Active at $62,700 for 2026, then King Ranch, Platinum at $74,250, the new off-road Tremor at $81,700, and King Ranch topping out at $84,360. Towing peaks at 9,600 lb (4,354 kg) with the heavy-duty package.",
       "Under the new skin the formula holds — body-on-frame, 10-speed, 3.5 EcoBoost — but the high-output engine's 440 hp is now a box to tick on the Platinum and standard on the Tremor, which rides on 33-inch all-terrains behind a steel bumper. Car and Driver ran a Max Platinum with the 440 to 60 in 4.9 seconds, making this the quickest Expedition ever tested, and Edmunds' pick of the range is the Platinum. Ford sold 85,921 in 2025 with the changeover in full swing."
     ],
     "articles": [],
@@ -46971,7 +46971,7 @@ const CARS = [
     ],
     "quick": "One Ford made the Escape and Europe's Kuga the same car — and America bought more than 300,000 a year, 4 years running. Over 2 million sold makes this the biggest Escape of all.",
     "story": [
-      "For 2013 the boxy Escape gave way to a swoopy global crossover — the same vehicle Europe knew as the Kuga, built in Louisville under the One Ford strategy. The hybrid and the V6 were gone; in their place came EcoBoost turbos, a 173-hp 1.6 and a 237-hp 2.0, over a 168-hp 2.5 base engine. A 2013 S started at $23,295, about $33,600 in 2026 dollars. The 2.0 was the sleeper: around 7 seconds to 60 and 1,588 kg (3,500 lb) of towing in a compact crossover.",
+      "For 2013 the boxy Escape gave way to a swoopy global crossover — the same vehicle Europe knew as the Kuga, built in Louisville under the One Ford strategy. The hybrid and the V6 were gone; in their place came EcoBoost turbos, a 173-hp 1.6 and a 237-hp 2.0, over a 168-hp 2.5 base engine. A 2013 S started at $23,295, about $33,600 in 2026 dollars. The 2.0 was the sleeper: around 7 seconds to 60 and 3,500 lb (1,588 kg) of towing in a compact crossover.",
       "The market's answer was overwhelming — 295,993 sales in year 1, then 4 consecutive years above 300,000, peaking at 308,296 in 2017. The generation's blemishes were real, though: the 1.6 EcoBoost drew recalls for engine-fire risk, 2014 models for door latches, and Ford retired the 1.6 for a new 1.5 in the 2017 refresh, which also brought Sync 3 and an Edge-style face. More than 2 million third-generation Escapes found US driveways — the high-water mark the nameplate never saw again."
     ],
     "articles": [],
@@ -48368,7 +48368,7 @@ const CARS = [
     "versions": [
       {
         "name": "Fiesta S",
-        "detail": "The sporty trim — at 832 kg (1,835 lb), lighter than almost anything else on American roads"
+        "detail": "The sporty trim — at 1,835 lb (832 kg), lighter than almost anything else on American roads"
       },
       {
         "name": "Ghia",
@@ -48405,9 +48405,9 @@ const CARS = [
       "id": null
     },
     "alongside": [],
-    "quick": "Ford's first front-drive car in America lasted 3 years, weighed 832 kg (1,835 lb), out-accelerated some V8s — and was killed by the fuel-economy rules it existed to serve.",
+    "quick": "Ford's first front-drive car in America lasted 3 years, weighed 1,835 lb (832 kg), out-accelerated some V8s — and was killed by the fuel-economy rules it existed to serve.",
     "story": [
-      "The Fiesta was the biggest gamble in Ford's postwar history — an all-new front-wheel-drive supermini, developed as Project Bobcat and built in Germany and Spain — and from 1978 America got a taste. The federalized car carried a 1.6 Kent crossflow half-buried under emissions gear, round sealed-beam headlamps and park-bench bumpers, in Base, Decor, Sport and Ghia trims. At 832 kg (1,835 lb) it barely weighed anything, which made 66 hp feel like plenty: under 11 seconds to 60, nearly 100 mph, and corners taken like a toy.",
+      "The Fiesta was the biggest gamble in Ford's postwar history — an all-new front-wheel-drive supermini, developed as Project Bobcat and built in Germany and Spain — and from 1978 America got a taste. The federalized car carried a 1.6 Kent crossflow half-buried under emissions gear, round sealed-beam headlamps and park-bench bumpers, in Base, Decor, Sport and Ghia trims. At 1,835 lb (832 kg) it barely weighed anything, which made 66 hp feel like plenty: under 11 seconds to 60, nearly 100 mph, and corners taken like a toy.",
       "The irony killed it. Because the Fiesta was imported, CAFE rules let Ford count only about 75,000 a year toward its fleet economy average — and from 1980, none at all. Ford needed a domestic small car it could count, so the US-built Escort replaced both the Fiesta and the Pinto for 1981, and the little German Ford vanished from America for 30 years. Survivors are rare, cheap and adored — the Fiesta that explains why the 2011 one mattered."
     ],
     "articles": [],
@@ -53154,7 +53154,7 @@ const CARS = [
     "quick": "Bentley's turbocharged flagship sedan from 1985 to 1997, a stiffened Mulsanne Turbo with a 6.75-liter V8. It gave Bentley a sporting identity separate from Rolls-Royce and pointed the brand toward the performance cars it builds today.",
     "story": [
       "By the late 1970s a Bentley was mostly a Rolls-Royce with a different grille, and the Turbo R is the car that gave the brand its personality back. The Mulsanne Turbo of 1982 had already bolted a Garrett turbocharger to Crewe's 6.75-liter V8, reviving the forced-induction bravado of the 1929 Blower, a car W.O. Bentley himself never liked, but it wallowed through corners. The Turbo R of 1985 was the fix, and the R stood for roadholding. Engineers raised roll stiffness by 50%, doubled the front anti-roll bar rate, added a Panhard rod at the rear, firmed the damping and fitted wider tires on alloy wheels, a first for Bentley. Crewe never published horsepower, so a period estimate of about 296 hp will have to do.",
-      "Fuel injection and anti-lock brakes arrived for 1987, a 4-speed automatic replaced the old 3-speed around 1992, and a 1995 update brought new engine management. The result moved like nothing weighing about 2,450 kg (5,400 lb) had any right to, cocooned in leather and walnut, and drank accordingly: the EPA rated the 1989 car at 10 mpg combined. Motor Sport, testing a 1993 long-wheelbase car, praised its “startling straightline pace” while grumbling that it shuddered over broken concrete. Crewe built 7,230 Turbo Rs across both wheelbases, and the Continental R coupe that grew out of it carried the idea further. Today a used one costs a fraction of its new price, but keeping it running remains an expensive hobby."
+      "Fuel injection and anti-lock brakes arrived for 1987, a 4-speed automatic replaced the old 3-speed around 1992, and a 1995 update brought new engine management. The result moved like nothing weighing about 5,400 lb (2,450 kg) had any right to, cocooned in leather and walnut, and drank accordingly: the EPA rated the 1989 car at 10 mpg combined. Motor Sport, testing a 1993 long-wheelbase car, praised its “startling straightline pace” while grumbling that it shuddered over broken concrete. Crewe built 7,230 Turbo Rs across both wheelbases, and the Continental R coupe that grew out of it carried the idea further. Today a used one costs a fraction of its new price, but keeping it running remains an expensive hobby."
     ],
     "articles": [],
     "photo": {
@@ -53447,7 +53447,7 @@ const CARS = [
     ],
     "quick": "Vittorio Jano's small twin-cam six, supercharged in its Gran Sport form, won the Mille Miglia in 1929 and 1930 and most of what else it entered. Sold as a bare chassis, it also wore some of the loveliest bodies of its time, including Touring's white 1931 Flying Star.",
     "story": [
-      "Vittorio Jano's 6C began as a 1.5-liter car, and in 1929 he stretched it to 1,752 cc and made the small Alfa that won nearly everything. The sporting versions had twin overhead camshafts, and the Gran Sport added a Roots supercharger for 85 hp in a car of about 920 kg (2,028 lb), which was plenty on the mountain roads of Italy. Giuseppe Campari and Giulio Ramponi won the 1929 Mille Miglia, and in 1930 Tazio Nuvolari and Battista Guidotti won it at a record average of 100.43 km/h, leading home an Alfa 1-2-3-4. Guidotti later said they hunted down Achille Varzi before dawn with their headlights switched off, so Varzi would not see them coming. Nuvolari never denied it, though the rising daylight may have done more for them than the darkness.",
+      "Vittorio Jano's 6C began as a 1.5-liter car, and in 1929 he stretched it to 1,752 cc and made the small Alfa that won nearly everything. The sporting versions had twin overhead camshafts, and the Gran Sport added a Roots supercharger for 85 hp in a car of about 2,028 lb (920 kg), which was plenty on the mountain roads of Italy. Giuseppe Campari and Giulio Ramponi won the 1929 Mille Miglia, and in 1930 Tazio Nuvolari and Battista Guidotti won it at a record average of 100.43 km/h, leading home an Alfa 1-2-3-4. Guidotti later said they hunted down Achille Varzi before dawn with their headlights switched off, so Varzi would not see them coming. Nuvolari never denied it, though the rising daylight may have done more for them than the darkness.",
       "Most 6C 1750s left Portello as bare chassis, and the coachbuilders made the most of them: Zagato built featherweight spiders for racing, while Touring, Castagna and others dressed the car for the boulevard. The most famous is Touring's Flying Star, a one-off spider in off-white built for the 1931 Concorso d'Eleganza at Villa d'Este, its fenders sweeping down into split running boards. Entered by the model Josette Pozzo, it won the Coppa d'Oro that September, then dropped out of sight for decades before resurfacing in the United States around 2000; in 2007 it went back to Villa d'Este and won its class. Alfa built about 2,600 of the 6C 1750 across 6 series, and in 1933 the line gave way to the 6C 1900 and the bigger 8-cylinder 8C 2300."
     ],
     "articles": [],
@@ -53718,7 +53718,7 @@ const CARS = [
     ],
     "quick": "The first Porsche designed from the start as a race car: a tiny aluminum spyder with a 4-cam flat-4 behind the driver, which won its class at Le Mans in its first year and gave Porsche its first major overall win at the 1956 Targa Florio. It is also the car in which James Dean died.",
     "story": [
-      "The 550 was the first Porsche designed from the start as a race car. It shared the 356's 2,100 mm wheelbase but put Ernst Fuhrmann's Type 547 engine in front of the rear axle: a 1,498 cc air-cooled flat-4 with 2 overhead camshafts on each bank and twin-plug ignition, making 110 PS at 6,200 rpm in a car of about 550 kg (1,213 lb). The first cars ran in 1953 as coupes with removable hardtops, won their debut at the Nürburgring that May and finished first and second in their class at Le Mans. At the 1954 Carrera Panamericana a 550 won its class and finished third overall against far bigger cars, and on the Mille Miglia Hans Herrmann and his co-driver famously slipped under a lowering railroad barrier and kept going.",
+      "The 550 was the first Porsche designed from the start as a race car. It shared the 356's 2,100 mm wheelbase but put Ernst Fuhrmann's Type 547 engine in front of the rear axle: a 1,498 cc air-cooled flat-4 with 2 overhead camshafts on each bank and twin-plug ignition, making 110 PS at 6,200 rpm in a car of about 1,213 lb (550 kg). The first cars ran in 1953 as coupes with removable hardtops, won their debut at the Nürburgring that May and finished first and second in their class at Le Mans. At the 1954 Carrera Panamericana a 550 won its class and finished third overall against far bigger cars, and on the Mille Miglia Hans Herrmann and his co-driver famously slipped under a lowering railroad barrier and kept going.",
       "Customer Spyders cost $6,800, about $85,000 in 2026 dollars, and Sports Car Market later called them \"demanding little jellybean buggies\" that paid back only the drivers who took the trouble to learn them. James Dean took delivery of chassis 550-0055, the car known as \"Little Bastard,\" on September 21, 1955. On September 30, driving to a race at Salinas, he died in a collision at Cholame, California; his mechanic, Rolf Wütherich, survived. The 550A of 1956 brought a spaceframe chassis, a 5-speed gearbox and about 135 hp, and it gave Porsche its first overall win in a major sports car race, the 1956 Targa Florio. Porsche built 90 of the original 550s, prototypes included, and about 40 550As before the 718 RSK took over in 1957."
     ],
     "articles": [],
@@ -54477,7 +54477,7 @@ const CARS = [
     "quick": "The big S-Class coupe of the 1990s, sold as the 500 SEC and 600 SEC, then the S-Class Coupe and finally the first CL. It rode on a shortened W140 platform with no B-pillar and a V8 or V12, and the 600 SEC was the most expensive series-production car built in Germany when it arrived.",
     "story": [
       "Mercedes-Benz chose Detroit, not Geneva, for the coupe's world premiere in January 1992; Europe saw it 2 months later. It rode on a shortened version of the W140 sedan's platform, kept the pillarless side glass of the SEC line and carried over the sedan's showpieces: double-paned windows, soft-closing doors, motorized arms that handed the front seat belts forward, and small rods that rose from the rear fenders to mark the corners when parking. Buyers chose a 5.0-liter V8 of 315 hp or a 6.0-liter V12 of 389 hp. At DM 220,020 in February 1992, about $135,000 then and $325,000 in 2026 dollars, the 600 SEC was the most expensive series-production car built in Germany at the time.",
-      "It is a heavy car, 2,240 kg (4,938 lb) with the V12, and it uses that mass to feel unhurried rather than slow: Mercedes quoted 6.6 seconds to 62 mph and a governed 155 mph, with 570 Nm (420 lb-ft) doing the work quietly. The coupe also served as the company's showcase. In 1995 the S 600 Coupe became the first Mercedes with the ESP stability system and the first with GPS navigation, and a 5-speed automatic replaced the 4-speed. The names changed twice, to S 500 and S 600 Coupe in June 1993 and to CL in 1996, and a 4.2-liter V8 joined in 1994. The same complexity that impressed in 1992 makes a neglected one costly to put right today. Sindelfingen built 26,022 before the second-generation CL took over."
+      "It is a heavy car, 4,938 lb (2,240 kg) with the V12, and it uses that mass to feel unhurried rather than slow: Mercedes quoted 6.6 seconds to 62 mph and a governed 155 mph, with 570 Nm (420 lb-ft) doing the work quietly. The coupe also served as the company's showcase. In 1995 the S 600 Coupe became the first Mercedes with the ESP stability system and the first with GPS navigation, and a 5-speed automatic replaced the 4-speed. The names changed twice, to S 500 and S 600 Coupe in June 1993 and to CL in 1996, and a 4.2-liter V8 joined in 1994. The same complexity that impressed in 1992 makes a neglected one costly to put right today. Sindelfingen built 26,022 before the second-generation CL took over."
     ],
     "articles": [],
     "photo": {
@@ -54555,7 +54555,7 @@ const CARS = [
     ],
     "quick": "Dan Gurney's All American Racers built it for Toyota, and it won 21 of the 27 IMSA races it entered between 1991 and 1993. A 2.1-liter turbocharged 4-cylinder gave it about 750 hp, and it was still winning when the GTP class closed at the end of 1993.",
     "story": [
-      "Next to the Porsche 962s and Jaguars it raced, the MkIII's engine looked almost modest: a production-based Toyota 4-cylinder of 2.1 liters with a single Garrett turbocharger, developed in California by Toyota Racing Development's Drino Miller. In endurance trim it was rated at about 750 hp, and P.J. Jones has recalled something close to 1,000 for qualifying. John Ward designed the carbon-fiber tub, the first All American Racers made in-house, and Hiro Fujimori shaped the body, giving it a separate front diffuser and, a few races in, a 2-element rear wing that lifted downforce toward 4,500 kg (10,000 lb). Only 6 chassis were built. The car first raced at Laguna Seca in July 1991 and was a winner before that season was over.",
+      "Next to the Porsche 962s and Jaguars it raced, the MkIII's engine looked almost modest: a production-based Toyota 4-cylinder of 2.1 liters with a single Garrett turbocharger, developed in California by Toyota Racing Development's Drino Miller. In endurance trim it was rated at about 750 hp, and P.J. Jones has recalled something close to 1,000 for qualifying. John Ward designed the carbon-fiber tub, the first All American Racers made in-house, and Hiro Fujimori shaped the body, giving it a separate front diffuser and, a few races in, a 2-element rear wing that lifted downforce toward 10,000 lb (4,500 kg). Only 6 chassis were built. The car first raced at Laguna Seca in July 1991 and was a winner before that season was over.",
       "What came next was close to a clean sweep. Juan Manuel Fangio II, nephew of the 5-time Formula 1 champion, took the GTP drivers' title in 1992 and 1993 in the No. 99, and the Eagles won 14 races in a row across those 2 seasons, an IMSA record. For 1993 the rules added weight, tightened the intake restrictor and replaced carbon brakes with steel, and the car still won every race it entered. At Daytona, Jones, Rocky Moran and Mark Dismore drove the No. 98 to AAR's only Daytona 24 win, and Jones's pole lap of 1:33.875 stood for about 26 years; Fangio and Andy Wallace won Sebring. The 1993 field was thin, since Nissan and Jaguar had pulled their factory teams after 1992, and when Toyota withdrew too, GTP ended with the season."
     ],
     "articles": [],
@@ -54740,7 +54740,7 @@ const CARS = [
     ],
     "quick": "A 1993 Ford concept sedan built to show what aluminum could do: its bonded aluminum body structure weighed 46 percent less than the same structure in steel. About the size of a Taurus and roughly 30 percent lighter, it also hinted at the shape of the 1996 Taurus.",
     "story": [
-      "Ford spent the early 1990s testing aluminum seriously, down to a small batch of aluminum-bodied Mercury Sables driven on public roads, and the Synthesis 2010 was the showpiece of that work. Its unit body was built from aluminum panels joined with structural adhesive and cured in an oven, a process Ford called weld bonding, and the company said the structure weighed 46 percent less than an equivalent steel one. The finished car came in at about 1,020 kg (2,250 lb), against roughly 1,450 kg (3,200 lb) for a production Taurus of similar size, and Ford put its recyclability at more than 98 percent. Aluminum also went into the brakes, the suspension arms and the drivetrain. It was meant to appear at Detroit in January 1993, was pulled from that show, and made its debut at Frankfurt in September.",
+      "Ford spent the early 1990s testing aluminum seriously, down to a small batch of aluminum-bodied Mercury Sables driven on public roads, and the Synthesis 2010 was the showpiece of that work. Its unit body was built from aluminum panels joined with structural adhesive and cured in an oven, a process Ford called weld bonding, and the company said the structure weighed 46 percent less than an equivalent steel one. The finished car came in at about 2,250 lb (1,020 kg), against roughly 3,200 lb (1,450 kg) for a production Taurus of similar size, and Ford put its recyclability at more than 98 percent. Aluminum also went into the brakes, the suspension arms and the drivetrain. It was meant to appear at Detroit in January 1993, was pulled from that show, and made its debut at Frankfurt in September.",
       "The engine was as experimental as the body. Ford designed the car around a 1.2-liter 3-cylinder 2-stroke of about 80 hp, a type it said weighed around 40 percent less than a 4-stroke of equal output, and later installed a 1.8-liter Escort 4-cylinder. The details were just as inventive. High-intensity discharge headlamps sat behind covers matched to the body, the tail lamps used neon, and solar cells in the top of the windshield ran a system that purged hot air from the cabin while the car was parked. The paint, called Ceramic Blue, was a tinted coat over polished aluminum that could read as almost bare silver. There was no grille, only a thin slot in the bumper, and the rounded shape fed into early design work for the 1996 Taurus."
     ],
     "articles": [],
@@ -55554,7 +55554,7 @@ const CARS = [
     "quick": "A small 2-door off-roader with a canvas top over the back seats, built on Isuzu pickup hardware and aimed at the beach. It was the short, open-backed sibling of the Rodeo and was sold in Europe and Japan under several other names.",
     "story": [
       "The late 1980s were crowded with small, cheap 4x4s for people who mostly wanted to look like they went off-road, from Suzuki's Samurai and Sidekick to the Geo Tracker. Isuzu's entry arrived in spring 1989 and took a tougher route. The Amigo rode on the frame and running gear of Isuzu's pickup, kept a hard roof over the front seats, put a button-down canvas top over the rear, and hung a full-size spare on a side-opening tailgate. A 96-hp 2.3-liter 4-cylinder powered the base 2-wheel-drive S, and a 120-hp 2.6 went into everything else, including the part-time 4-wheel-drive versions, whose front hubs had to be locked by hand.",
-      "None of this made it quick or frugal. A 4WD Amigo weighed about 1,480 kg (3,265 lb), the EPA rated it at 16 mpg combined, and Consumer Guide found it neither the fastest nor the thriftiest small sport utility around. The Amigo's real job was image. Isuzu sold it as a California beach toy, ran an ad that rewrote the Slinky jingle to show it walking down a staircase, and left serious family duty to the 4-door Rodeo built on the same basic platform from 1991. Overseas the short-wheelbase body became the Isuzu MU in Japan and the Frontera Sport for Opel, Vauxhall and Holden. The US version bowed out after 1994, and the name returned in 1998 on the second generation."
+      "None of this made it quick or frugal. A 4WD Amigo weighed about 3,265 lb (1,480 kg), the EPA rated it at 16 mpg combined, and Consumer Guide found it neither the fastest nor the thriftiest small sport utility around. The Amigo's real job was image. Isuzu sold it as a California beach toy, ran an ad that rewrote the Slinky jingle to show it walking down a staircase, and left serious family duty to the 4-door Rodeo built on the same basic platform from 1991. Overseas the short-wheelbase body became the Isuzu MU in Japan and the Frontera Sport for Opel, Vauxhall and Holden. The US version bowed out after 1994, and the name returned in 1998 on the second generation."
     ],
     "articles": [],
     "photo": {
@@ -55957,7 +55957,7 @@ const CARS = [
     "quick": "Honda's second CRX was a 2-seat hatchback sold as a fuel miser (the HF) or a small sports car (the Si) on the same body. It made Car and Driver's 10Best for 1988 and gave way to the del Sol after 1991.",
     "story": [
       "The first CRX proved that a tiny Civic-based 2-seater could sell on thrift and on fun at the same time, and the second one sharpened both. Honda made it lower and wider, stretched the wheelbase by almost 4 inches, and set a clear glass panel into the vertical tail so the driver could see what was behind. The bigger change was underneath, where the old torsion bars and rear beam gave way to what Honda called double wishbones at all 4 corners, as on the new Civic. Americans got 3 versions. The HF used an 8-valve 1.5-liter with 62 hp and was tuned for economy, the base car had a 92-hp 16-valve engine, and the Si had a 1.6-liter that made 105 hp at launch and 108 from 1989.",
-      "The Si was the one the magazines wanted. It weighed 915 kg (2,017 lb) in 1988 form and cost $10,195, about $29,000 in 2026 dollars. That year the CRX made Car and Driver's 10Best, and the Si was named Motor Trend's Import Car of the Year and one of Road & Track's 10 Best Cars. It had flaws. The steering needed 4.2 turns from lock to lock, early cars locked their brakes too easily, and the cabin was loud. Japan got the better car from late 1989, the SiR with Honda's 160-PS (158-hp) VTEC 1.6, which America never saw. A rising yen kept pushing US prices up, and after 1991 Honda replaced the CRX with the targa-roofed del Sol, a different kind of car. Honda's US totals for this generation came to 171,393."
+      "The Si was the one the magazines wanted. It weighed 2,017 lb (915 kg) in 1988 form and cost $10,195, about $29,000 in 2026 dollars. That year the CRX made Car and Driver's 10Best, and the Si was named Motor Trend's Import Car of the Year and one of Road & Track's 10 Best Cars. It had flaws. The steering needed 4.2 turns from lock to lock, early cars locked their brakes too easily, and the cabin was loud. Japan got the better car from late 1989, the SiR with Honda's 160-PS (158-hp) VTEC 1.6, which America never saw. A rising yen kept pushing US prices up, and after 1991 Honda replaced the CRX with the targa-roofed del Sol, a different kind of car. Honda's US totals for this generation came to 171,393."
     ],
     "articles": [],
     "photo": {
@@ -56239,9 +56239,9 @@ const CARS = [
         "id": null
       }
     ],
-    "quick": "Suzuki's second-generation Swift GT was a 3-door subcompact with a 100-hp twin-cam 16-valve 1.3-liter, 4-wheel disc brakes and a curb weight around 771 kg (1,700 lb). It shared its body with the Geo Metro and carried the GTi name for 1 model year before Volkswagen objected.",
+    "quick": "Suzuki's second-generation Swift GT was a 3-door subcompact with a 100-hp twin-cam 16-valve 1.3-liter, 4-wheel disc brakes and a curb weight around 1,700 lb (771 kg). It shared its body with the Geo Metro and carried the GTi name for 1 model year before Volkswagen objected.",
     "story": [
-      "In America this shape was better known as the Geo Metro, the 3-cylinder economy car Chevrolet sold from the same Suzuki design. The Swift GTi was the same small hatchback with a very different heart. Suzuki fitted its G13B, a 1.3-liter with twin overhead camshafts, 16 valves and multipoint fuel injection, rated at 100 hp at 6,450 rpm and willing to rev to 7,500. In a car weighing about 771 kg (1,700 lb), that was plenty. Disc brakes at all 4 wheels, independent suspension all around and firmer springs finished the job. At $8,995 in 1989, about $24,400 in 2026 dollars, it undercut a CRX Si, and the Chicago Tribune put its 0-to-60 time at 8.18 seconds.",
+      "In America this shape was better known as the Geo Metro, the 3-cylinder economy car Chevrolet sold from the same Suzuki design. The Swift GTi was the same small hatchback with a very different heart. Suzuki fitted its G13B, a 1.3-liter with twin overhead camshafts, 16 valves and multipoint fuel injection, rated at 100 hp at 6,450 rpm and willing to rev to 7,500. In a car weighing about 1,700 lb (771 kg), that was plenty. Disc brakes at all 4 wheels, independent suspension all around and firmer springs finished the job. At $8,995 in 1989, about $24,400 in 2026 dollars, it undercut a CRX Si, and the Chicago Tribune put its 0-to-60 time at 8.18 seconds.",
       "The lowercase i was meant to keep Volkswagen's lawyers away. It did not, and after a settlement the car became the Swift GT for 1990, keeping the same engine through 1994, the last year the hatchback came from Japan for the US market. Reviewers split along predictable lines. Consumer Guide liked its agility and marked it down hard for ride comfort, noise and rear legroom, which is roughly the contract every small, fast hatchback offers. Rally drivers and club racers ran them anyway, and Grassroots Motorsports notes that a turbocharged G13B can make 200 hp or more. The EPA rates the 1989 GTi at 28 mpg combined under today's method, so the fun came cheap, too."
     ],
     "articles": [],
@@ -56425,7 +56425,7 @@ const CARS = [
     "weight": {
       "kg": 1528,
       "lb": 3369,
-      "note": "Curb weight, 2.0 AWD; the 1.0 FWD ran about 1,370 kg (3,020 lb)",
+      "note": "Curb weight, 2.0 AWD; the 1.0 FWD ran about 3,020 lb (1,370 kg)",
       "src": "https://www.060specs.com/ford/ecosport"
     },
     "zero60": {
@@ -58154,7 +58154,7 @@ const CARS = [
     ],
     "quick": "The generation that survived $4 gas and the financial crisis — and gave the Denali a 403-hp Corvette-adjacent 6.2 while it was at it.",
     "story": [
-      "The GMT900 Yukon landed for 2007 with the best timing in the world and the worst. The truck itself was excellent — stiffer, quieter, handsomer, with a Denali that now packed a 380-hp 6.2 (403 from 2009) and ran to 60 in 6.2 seconds in Car and Driver's hands, embarrassing the previous Escalade. Then gas hit $4 and the economy fell over. Yukon sales dropped from 63,428 in 2007 to 29,411 in 2009, and GM's answer was the strangest Yukon ever: a two-mode hybrid co-developed with Chrysler and BMW that returned 20 mpg in the city, a 65% improvement, in a truck that could still tow 2,722 kg (6,000 lb).",
+      "The GMT900 Yukon landed for 2007 with the best timing in the world and the worst. The truck itself was excellent — stiffer, quieter, handsomer, with a Denali that now packed a 380-hp 6.2 (403 from 2009) and ran to 60 in 6.2 seconds in Car and Driver's hands, embarrassing the previous Escalade. Then gas hit $4 and the economy fell over. Yukon sales dropped from 63,428 in 2007 to 29,411 in 2009, and GM's answer was the strangest Yukon ever: a two-mode hybrid co-developed with Chrysler and BMW that returned 20 mpg in the city, a 65% improvement, in a truck that could still tow 6,000 lb (2,722 kg).",
       "A 2007 Denali stickered at $47,115 — about $76,400 in 2026 dollars — and today the same truck is a $12,000-to-$18,000 proposition, which makes it one of the cheapest ways into 403 hp and 8 seats that exists. The things to check are the things that age: Active Fuel Management lifters on the 5.3, dash cracks, and the hybrid's battery, which is a fascinating conversation piece until you price a replacement."
     ],
     "articles": [],
@@ -58241,7 +58241,7 @@ const CARS = [
       },
       {
         "name": "Yukon XL Denali",
-        "detail": "The 224-inch flagship; Car and Driver ran 0–60 in 5.8 seconds at 2,733 kg (6,025 lb)",
+        "detail": "The 224-inch flagship; Car and Driver ran 0–60 in 5.8 seconds at 6,025 lb (2,733 kg)",
         "power": {
           "hp": 420,
           "note": "6.2 V8, like the regular Denali",
@@ -58285,7 +58285,7 @@ const CARS = [
     ],
     "quick": "The Yukon that made 420 hp a family-hauler number — and quietly became one of the best used-SUV values GM ever built.",
     "story": [
-      "The 2015 redesign gave the Yukon the K2XX treatment that was working so well on the Sierra: a stiffer frame, direct-injected EcoTec3 V8s, and a cabin that finally matched the price. The Denali's 420-hp 6.2 shoved 2,606 kg (5,746 lb) to 60 mph in 5.5 seconds in Car and Driver's testing — sports-sedan pace from a truck with 3 rows and a trailer hitch. Buyers noticed; family sales climbed from about 74,000 in 2015 to over 90,000 in 2016, and the Denali mix kept rising the whole run.",
+      "The 2015 redesign gave the Yukon the K2XX treatment that was working so well on the Sierra: a stiffer frame, direct-injected EcoTec3 V8s, and a cabin that finally matched the price. The Denali's 420-hp 6.2 shoved 5,746 lb (2,606 kg) to 60 mph in 5.5 seconds in Car and Driver's testing — sports-sedan pace from a truck with 3 rows and a trailer hitch. Buyers noticed; family sales climbed from about 74,000 in 2015 to over 90,000 in 2016, and the Denali mix kept rising the whole run.",
       "An SLE opened at $47,740 in 2015 ($67,700 in 2026 dollars) and a Denali 4WD at $67,520 ($95,800), which is exactly why the used math works now: the depreciation already happened to somebody else. The homework is the same as any GM truck of this era — Active Fuel Management lifters on both engines, the 8-speed's torque-converter shudder on 2015–2019 Denalis (the Mobil 1 LV ATF HP flush bulletin applies here too), and the condensers and magnetic dampers that cost real money when they let go."
     ],
     "articles": [],
@@ -58453,7 +58453,7 @@ const CARS = [
     ],
     "quick": "The first Yukon with an independent rear end — which sounds like a spec-sheet footnote and is actually the whole story: more room, better ride, and a third row adults use voluntarily.",
     "story": [
-      "The 2021 Yukon's headline was hidden under the floor: an independent rear suspension, the first in the model's history, which dropped the cargo deck, freed up 10 inches of third-row legroom and taught 2,643 kg (5,827 lb) of SUV to ride like something expensive. Car and Driver's 6.2 Denali hit 60 in 6.0 seconds, but the smarter engine is the 3.0-liter Duramax diesel — 22 mpg combined against the big V8's 16, with identical torque. The 2025 refresh leaned in, pushing the diesel to 305 hp and 495 lb-ft and offering it in every trim including the new AT4 Ultimate.",
+      "The 2021 Yukon's headline was hidden under the floor: an independent rear suspension, the first in the model's history, which dropped the cargo deck, freed up 10 inches of third-row legroom and taught 5,827 lb (2,643 kg) of SUV to ride like something expensive. Car and Driver's 6.2 Denali hit 60 in 6.0 seconds, but the smarter engine is the 3.0-liter Duramax diesel — 22 mpg combined against the big V8's 16, with identical torque. The 2025 refresh leaned in, pushing the diesel to 305 hp and 495 lb-ft and offering it in every trim including the new AT4 Ultimate.",
       "Pricing tells you what the Yukon has become. A 2021 SLE opened at $50,700 ($62,900 in 2026 dollars); the 2025 refresh deleted the SLE and SLT entirely, made Elevation the base trim at $68,895, and sent the Denali Ultimate past $100,000. GMC sold 87,402 Yukons in 2024 — the nameplate's best year since the GMT900 era — which suggests nobody is blinking at the invoice."
     ],
     "articles": [],
@@ -58596,7 +58596,7 @@ const CARS = [
     ],
     "quick": "GMC's first unibody anything — a 3-row crossover the size of a Yukon that drove like a big car, and promptly outsold most of the lineup.",
     "story": [
-      "The 2007 Acadia was GMC's first unibody vehicle in a century of body-on-frame trucks, and the company hedged by making it enormous: 200.7 inches long, 2,142 kg (4,722 lb), room for 8, and a cargo hold that swallowed 116.9 cubic feet. The 275-hp 3.6 V6 (288 hp with direct injection from 2009) and 6-speed automatic moved it smoothly if never urgently. An SLE opened at $29,255 — about $47,500 in 2026 dollars — and America's families signed up at a rate of 72,765 in the first full year.",
+      "The 2007 Acadia was GMC's first unibody vehicle in a century of body-on-frame trucks, and the company hedged by making it enormous: 200.7 inches long, 4,722 lb (2,142 kg), room for 8, and a cargo hold that swallowed 116.9 cubic feet. The 275-hp 3.6 V6 (288 hp with direct injection from 2009) and 6-speed automatic moved it smoothly if never urgently. An SLE opened at $29,255 — about $47,500 in 2026 dollars — and America's families signed up at a rate of 72,765 in the first full year.",
       "The gamble became a franchise. A Denali trim arrived for 2011 and a heavy facelift for 2013, and when the all-new, smaller Acadia launched in 2017, dealers kept selling the old big one as the Acadia Limited for a year because customers kept asking for it. Used, the things to know are the era's GM habits: the 3.6's timing chains stretch when oil changes were skipped, and the transmission's wave plate is the known weak point on high-mile examples."
     ],
     "articles": [],
@@ -58759,7 +58759,7 @@ const CARS = [
     ],
     "quick": "GM put the Acadia on a diet — 700 lb lighter, 7 inches shorter — and built the quickest Acadia yet. Buyers mostly wanted the big one back.",
     "story": [
-      "The 2017 redesign shrank the Acadia by 7 inches and roughly 318 kg (700 lb), moving it to the C1XX architecture and turning a lumbering 8-seater into something that drove like a tall car. The payoff showed up at the test track: Car and Driver ran a 310-hp Denali AWD to 60 mph in 6.1 seconds at just 1,995 kg (4,399 lb) — quicker than the old one by 2 seconds. A base SL opened at $29,995 ($41,200 in 2026 dollars), the Denali topped out past $47,070 ($64,600), and a 2020 refresh swapped the base 2.5 for a 228-hp 2.0 turbo with a 9-speed.",
+      "The 2017 redesign shrank the Acadia by 7 inches and roughly 700 lb (318 kg), moving it to the C1XX architecture and turning a lumbering 8-seater into something that drove like a tall car. The payoff showed up at the test track: Car and Driver ran a 310-hp Denali AWD to 60 mph in 6.1 seconds at just 4,399 lb (1,995 kg) — quicker than the old one by 2 seconds. A base SL opened at $29,995 ($41,200 in 2026 dollars), the Denali topped out past $47,070 ($64,600), and a 2020 refresh swapped the base 2.5 for a 228-hp 2.0 turbo with a 9-speed.",
       "The market's verdict was more complicated. Families who had loved the Acadia precisely for its size drifted to the Chevy Traverse, which kept the big footprint, and Acadia sales settled around 50,000 a year — solid, not spectacular. That ambivalence is the used buyer's gain: a 2018–2021 V6 Acadia is one of the cheapest ways into a 310-hp, 6-second 3-row, and the known checks are short — the 3.6's oil-change history, the 9-speed's software updates, and the usual GM infotainment gremlins."
     ],
     "articles": [],
@@ -58933,7 +58933,7 @@ const CARS = [
     ],
     "quick": "The Acadia grew back. Ten inches longer, a 328-hp turbo 4 in place of the V6, and a Denali Ultimate crown — GMC admitting the 2017 diet was a mistake.",
     "story": [
-      "For 2024 GMC reversed course: the third-generation Acadia stretched back out to 204 inches — nearly its original size — and gained weight doing it, with Consumer Reports' Elevation AWD scaling 2,168 kg (4,780 lb), 174 kg (384 lb) more than the old Denali they'd tested. The V6 is gone; every Acadia now runs a 328-hp 2.5-liter turbo 4 through an 8-speed, good for 60 mph in 7.6 seconds in CR's hands and 21 mpg combined. An Elevation AWD listed at $44,600 ($47,800 in 2026 dollars), and the trim ladder now reads like a Sierra's: Elevation, the off-road AT4, Denali, and — new for 2026 — a $64,795 Denali Ultimate with massaging seats and Super Cruise.",
+      "For 2024 GMC reversed course: the third-generation Acadia stretched back out to 204 inches — nearly its original size — and gained weight doing it, with Consumer Reports' Elevation AWD scaling 4,780 lb (2,168 kg), 384 lb (174 kg) more than the old Denali they'd tested. The V6 is gone; every Acadia now runs a 328-hp 2.5-liter turbo 4 through an 8-speed, good for 60 mph in 7.6 seconds in CR's hands and 21 mpg combined. An Elevation AWD listed at $44,600 ($47,800 in 2026 dollars), and the trim ladder now reads like a Sierra's: Elevation, the off-road AT4, Denali, and — new for 2026 — a $64,795 Denali Ultimate with massaging seats and Super Cruise.",
       "The bet is that families want Yukon presence at crossover money, and the early numbers say it is working well enough: 49,177 sold in 2024, steady against the old model despite the price climb. New-buyer advice is simple — the AT4's standard AWD makes it the value sweet spot — and used examples are just now reaching second owners, with the turbo 4's long-term record still being written."
     ],
     "articles": [],
@@ -59236,7 +59236,7 @@ const CARS = [
     ],
     "quick": "Smaller, lighter, turbo-everything — including GMC's only diesel crossover, a 39-mpg-highway curiosity that lasted exactly 2 model years.",
     "story": [
-      "The 2018 redesign shrank the Terrain by 3 inches and roughly 159 kg (350 lb) and went all-turbo: a 170-hp 1.5 for the many, a 252-hp 2.0 with a 9-speed for the Denali crowd, and — briefly — a 137-hp 1.6-liter turbodiesel rated at 39 mpg highway. Car and Driver averaged 34 mpg over 1,200 miles in the diesel while timing its 0–60 saunter at 9.7 seconds; buyers mostly declined, and both the diesel and the 2.0 were gone after 2019, leaving the 1.5 to carry the line. An SLE opened at $24,995, about $33,500 in 2026 dollars; a Denali listed at $37,995 ($50,900).",
+      "The 2018 redesign shrank the Terrain by 3 inches and roughly 350 lb (159 kg) and went all-turbo: a 170-hp 1.5 for the many, a 252-hp 2.0 with a 9-speed for the Denali crowd, and — briefly — a 137-hp 1.6-liter turbodiesel rated at 39 mpg highway. Car and Driver averaged 34 mpg over 1,200 miles in the diesel while timing its 0–60 saunter at 9.7 seconds; buyers mostly declined, and both the diesel and the 2.0 were gone after 2019, leaving the 1.5 to carry the line. An SLE opened at $24,995, about $33,500 in 2026 dollars; a Denali listed at $37,995 ($50,900).",
       "Sales told a stranger story: a 114,311 peak in 2018, a collapse to 47,488 in the chip-starved 2021, and a recovery to the 70,000s. For used buyers the sorting is by engine. The 2018–2019 2.0T Denali is the quick, well-equipped sleeper; the 1.5 is slow but has proven durable with oil-change discipline; the diesel is a frugal oddity best bought from a specialist's driveway. The 9-speed wants its software updates, the stop-start system its clean battery, and the push-button shifter a patient first week."
     ],
     "articles": [],
@@ -59393,7 +59393,7 @@ const CARS = [
     ],
     "quick": "A bold new suit over a carried-over 175-hp heart — the Terrain bets that a 15-inch screen and Denali chrome matter more than pace. The sales charts may prove it right.",
     "story": [
-      "The 2025 Terrain is a redesign of everything the eye lands on and almost nothing underneath: new squared-off bodywork, a cabin built around a 15-inch portrait touchscreen, and the same 175-hp 1.5-liter turbo, now through an 8-speed. Consumer Reports bought an Elevation AWD for $37,540, weighed it at 1,632 kg (3,598 lb), and clocked 0–60 in a leisurely 9.1 seconds — among the slowest in the class, in a package among the best-looking. EPA figures run 25 combined with AWD, 27 with front drive.",
+      "The 2025 Terrain is a redesign of everything the eye lands on and almost nothing underneath: new squared-off bodywork, a cabin built around a 15-inch portrait touchscreen, and the same 175-hp 1.5-liter turbo, now through an 8-speed. Consumer Reports bought an Elevation AWD for $37,540, weighed it at 3,598 lb (1,632 kg), and clocked 0–60 in a leisurely 9.1 seconds — among the slowest in the class, in a package among the best-looking. EPA figures run 25 combined with AWD, 27 with front drive.",
       "GMC launched with a single Elevation trim at $31,395, then widened the range for 2026 with the AT4 at $39,995 and the first-ever Terrain Denali at $42,395, both with standard AWD. It is a familiar bet — style, screens and badge-craft over outright pace — and it is the same one the slow-but-handsome second generation won with for 7 years. Early buyers should shop the 2026 trims; the 2025-only Elevation will be the depreciation value pick in 3 years' time."
     ],
     "articles": [],
@@ -59875,7 +59875,7 @@ const CARS = [
     ],
     "quick": "One engine, one cab, aimed straight uphill — the Canyon stopped being a small work truck and became a scaled-down Sierra with a $64,845 flagship.",
     "story": [
-      "The 2023 redesign made the Canyon's ambitions explicit: crew cab only, a wider track, a 3/4-scale Sierra face, and a single engine — the 310-hp, 430-lb-ft 2.7-liter TurboMax — for every trim from the $38,890 Elevation (about $42,900 in 2026 dollars) to the AT4X Edition 1 at $64,845 ($71,600). Consumer Reports clocked 60 mph in 6.9 seconds, quick for the class, and the AT4X added Multimatic spool-valve dampers, twin lockers and a Baja mode that made it the Colorado ZR2's better-dressed twin at 2,254 kg (4,970 lb).",
+      "The 2023 redesign made the Canyon's ambitions explicit: crew cab only, a wider track, a 3/4-scale Sierra face, and a single engine — the 310-hp, 430-lb-ft 2.7-liter TurboMax — for every trim from the $38,890 Elevation (about $42,900 in 2026 dollars) to the AT4X Edition 1 at $64,845 ($71,600). Consumer Reports clocked 60 mph in 6.9 seconds, quick for the class, and the AT4X added Multimatic spool-valve dampers, twin lockers and a Baja mode that made it the Colorado ZR2's better-dressed twin at 4,970 lb (2,254 kg).",
       "What vanished was the entry point: no V6 option, no diesel, no extended cab, and a base price $11,000 up on the old truck's. GMC's bet is that mid-size buyers now shop like full-size ones — on trim, tech and capability theater — and the segment's direction suggests the house wins. Early used examples are now surfacing off lease; the TurboMax has been solid in the Sierra since 2019, the 8-speed behind it unremarkable in the good sense, and the AT4X's dampers are the one line item worth a specialist's inspection before money changes hands."
     ],
     "articles": [],
@@ -59927,7 +59927,7 @@ const CARS = [
     "weight": {
       "kg": 2105,
       "lb": 4641,
-      "note": "1500 Cargo; a 2500 Passenger weighed 2,628 kg (5,793 lb)",
+      "note": "1500 Cargo; a 2500 Passenger weighed 5,793 lb (2,628 kg)",
       "src": "https://www.kbb.com/gmc/savana/1996/specs"
     },
     "zero60": {
@@ -60016,7 +60016,7 @@ const CARS = [
     ],
     "quick": "GM's last all-new full-size van — GMT400 truck bones under a box that turned out to be a 30-year design.",
     "story": [
-      "In January 1996 the Savana replaced the Vandura, a van GM had been building since 1970, and it did so with the company's best truck hardware of the day: the GMT600 platform borrowed its chassis thinking from the GMT400 Sierra, built at Wentzville, Missouri. The lineup ran 1500, 2500 and 3500, cargo and passenger, short and long wheelbase, with engines from a 200-hp 4.3 V6 through the 245-hp 5.7 Vortec volume engine to a 290-hp 7.4 big-block and a 6.5 turbodiesel. A 15-passenger 3500 could seat a church group; a 1500 Cargo weighed 2,105 kg (4,641 lb) and hauled a plumber's life.",
+      "In January 1996 the Savana replaced the Vandura, a van GM had been building since 1970, and it did so with the company's best truck hardware of the day: the GMT600 platform borrowed its chassis thinking from the GMT400 Sierra, built at Wentzville, Missouri. The lineup ran 1500, 2500 and 3500, cargo and passenger, short and long wheelbase, with engines from a 200-hp 4.3 V6 through the 245-hp 5.7 Vortec volume engine to a 290-hp 7.4 big-block and a 6.5 turbodiesel. A 15-passenger 3500 could seat a church group; a 1500 Cargo weighed 4,641 lb (2,105 kg) and hauled a plumber's life.",
       "Nobody saved these vans, which is why clean ones are now hard to find: they were bought to work and worked until they stopped. The 5.7 Vortec shares parts with a decade of GMT400 pickups, so keeping one alive is cheap and easy, and the big-block 7.4s and period conversion vans have a following that surprises people. Rust and sheer use decide everything on the used market — the odometer is almost beside the point on a van that may have idled through 10,000 job sites."
     ],
     "articles": [],
@@ -60151,7 +60151,7 @@ const CARS = [
     ],
     "quick": "The work van that outlived its own electric replacement — 1 facelift in 3 decades and still rolling off the Wentzville line.",
     "story": [
-      "The 2003 revision gave the Savana a new face, 4-wheel disc brakes, a driver-side rear passenger door and — unique in the class — optional all-wheel drive on the 1500. From there the formula barely moved while the engines paraded through: 4.8, 5.3 and 6.0 V8s, a 340-hp 8.1 big-block, 6.6 Duramax diesels, a little 2.8 Duramax 4-cylinder, and since 2021 the 401-hp 6.6 L8T that tows 4,536 kg (10,000 lb). The half-ton 1500 died in 2014; the 2500 and 3500, cargo, 12-to-15-passenger and cutaway, carried on. A 2014 Savana started at $36,030 — about $51,200 in 2026 dollars — while the 2026 van runs $44,595 to $52,445.",
+      "The 2003 revision gave the Savana a new face, 4-wheel disc brakes, a driver-side rear passenger door and — unique in the class — optional all-wheel drive on the 1500. From there the formula barely moved while the engines paraded through: 4.8, 5.3 and 6.0 V8s, a 340-hp 8.1 big-block, 6.6 Duramax diesels, a little 2.8 Duramax 4-cylinder, and since 2021 the 401-hp 6.6 L8T that tows 10,000 lb (4,536 kg). The half-ton 1500 died in 2014; the 2500 and 3500, cargo, 12-to-15-passenger and cutaway, carried on. A 2014 Savana started at $36,030 — about $51,200 in 2026 dollars — while the 2026 van runs $44,595 to $52,445.",
       "The remarkable part is that the obituary was already written. In 2022 the industry reported the Savana would die after 2025, replaced by GM's BrightDrop electric van — and instead BrightDrop's production was suspended in May 2025 and then ended for good, while the Savana rolled into a 32nd model year for 2027. It persists because it is paid-for engineering that fleets understand: body-on-frame, pushrod engines, parts everywhere, nothing to relearn. The Ford Transit outsells it many times over, and the Savana itself is outsold 3 to 1 by its Chevrolet Express twin, yet GMC still moved 21,788 of them in the US in 2023 — buyers who want exactly this and nothing newer."
     ],
     "articles": [],
@@ -60403,7 +60403,7 @@ const CARS = [
     "weight": {
       "kg": 1769,
       "lb": 3900,
-      "note": "4-door 4WD; early 2-doors ran closer to 1,500 kg (3,300 lb)"
+      "note": "4-door 4WD; early 2-doors ran closer to 3,300 lb (1,500 kg)"
     },
     "zero60": {
       "na": "Period tests of the 4.3 ran low-10s; the 2.8 required a calendar"
@@ -60603,7 +60603,7 @@ const CARS = [
     "weight": {
       "kg": 1406,
       "lb": 3100,
-      "note": "Extended-cab V6; base trucks under 1,270 kg (2,800 lb)"
+      "note": "Extended-cab V6; base trucks under 2,800 lb (1,270 kg)"
     },
     "zero60": {
       "na": "The 4.3 did it briskly for the class; the diesel measured acceleration in zip codes"
@@ -61231,7 +61231,7 @@ const CARS = [
     ],
     "quick": "1,000 hp, 4-wheel steering and a removable roof on a 199-kWh battery — GM's moonshot truck, reborn electric.",
     "story": [
-      "GM revived Hummer in 2022 as an electric supertruck and refused to do it by halves: the Edition 1 launched with 1,000 hp from 3 motors, a 199.1-kWh Ultium pack — still among the largest batteries ever put in a production vehicle — 4-wheel steering with the sideways CrabWalk party trick, removable Infinity Roof panels, and a launch mode named Watts to Freedom that lowers the truck and conditions the battery before delivering a 0–60 run in the low 3s. It weighs around 4,355 kg (9,600 lb) and apologizes for none of it.",
+      "GM revived Hummer in 2022 as an electric supertruck and refused to do it by halves: the Edition 1 launched with 1,000 hp from 3 motors, a 199.1-kWh Ultium pack — still among the largest batteries ever put in a production vehicle — 4-wheel steering with the sideways CrabWalk party trick, removable Infinity Roof panels, and a launch mode named Watts to Freedom that lowers the truck and conditions the battery before delivering a 0–60 run in the low 3s. It weighs around 9,600 lb (4,355 kg) and apologizes for none of it.",
       "The range settled into the dual-motor 2X and tri-motor 3X, with 2026 bringing the Carbon Fiber Edition and prices of $99,095 and $107,195 — which is the used buyer's opportunity, because early trucks depreciated hard from 6 figures. The 8-year, 100,000-mile battery warranty travels with the truck, the recall file is short and software-flavored, and the checklist in the buyer's guide covers the water-sealing and 12-volt gremlins worth knowing about. As a used performance purchase per dollar, almost nothing on sale touches it."
     ],
     "articles": [],

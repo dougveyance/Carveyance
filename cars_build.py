@@ -200,8 +200,8 @@ def _stat_blocks(c):
     p = c.get("power") or {}
     out.append(("Power", (num(int(round(p["hp"]))), "hp") if p.get("hp") else None, p.get("note", "")))
     w = c.get("weight") or {}
-    out.append(("Weight", (num(int(round(w["kg"]))), "kg") if w.get("kg") else None,
-                (f"{num(w.get('lb') or lb(w['kg']))} lb" + (" &middot; " + esc(w["note"]) if w.get("note") else "")) if w.get("kg") else ""))
+    out.append(("Weight", (num(int(round(w.get("lb") or lb(w["kg"])))), "lb") if w.get("kg") else None,
+                (f"{num(int(round(w['kg'])))} kg" + (" &middot; " + esc(w["note"]) if w.get("note") else "")) if w.get("kg") else ""))
     z = c.get("zero60") or {}
     zs = ""
     if z.get("sec"):
@@ -263,7 +263,7 @@ def version_row(v, vc):
     dash = '<span class="dim">&mdash;</span>'
     cells = [f'<b>{esc(v["name"])}</b>' + (f'<span>{esc(v["detail"])}</span>' if v.get("detail") else ""),
              f'{num(int(round(p["hp"])))} hp' if p.get("hp") else dash,
-             f'{num(int(round(w["kg"])))} kg ({num(w.get("lb") or lb(w["kg"]))} lb)' if w.get("kg") else dash,
+             f'{num(w.get("lb") or lb(w["kg"]))} lb ({num(int(round(w["kg"])))} kg)' if w.get("kg") else dash,
              f'{float(z["sec"]):.1f} sec' if z.get("sec") else dash,
              f'{num(int(round(t["mph"])))} mph' if t.get("mph") else dash,
              f'{m["combined"]:g} {esc(m.get("unit") or "mpg")}' if m.get("combined") else dash]

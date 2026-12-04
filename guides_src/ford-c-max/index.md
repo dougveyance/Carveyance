@@ -25,6 +25,6 @@ Then the sticker fell apart. The famous 47/47/47 rating had been borrowed, legal
 | EPA combined (final) | 40 mpg | 38 mpg + 88 MPGe |
 | EV range | — | 19 miles |
 | 0–60 (tested) | 8.1 sec | 7.9 sec |
-| Curb weight | 1,651 kg (3,640 lb) | 1,769 kg (3,899 lb) |
+| Curb weight | 3,640 lb (1,651 kg) | 3,899 lb (1,769 kg) |
 
 [[chart:saga]]

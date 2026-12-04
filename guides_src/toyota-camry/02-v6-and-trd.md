@@ -22,7 +22,7 @@ The V6 came in the XLE, the comfort-focused grade, and the XSE, the sporty one w
 
 ## The TRD: real work beneath the wing
 
-The Camry TRD arrived for 2020 and ran through 2024. It's easy to dismiss as a body kit, and that would be a mistake. Toyota Racing Development lowered it 15 mm (0.6 in) on its own springs, shocks and thicker anti-roll bars, added underbody braces to stiffen the structure, and fitted larger front brakes: 2-piston calipers on bigger rotors, up from 12.0 inches to 12.9. Then it added the aero kit and the wing, so nobody could miss it.
+The Camry TRD arrived for 2020 and ran through 2024. It's easy to dismiss as a body kit, and that would be a mistake. Toyota Racing Development lowered it 0.6 in (15 mm) on its own springs, shocks and thicker anti-roll bars, added underbody braces to stiffen the structure, and fitted larger front brakes: 2-piston calipers on bigger rotors, up from 12.0 inches to 12.9. Then it added the aero kit and the wing, so nobody could miss it.
 
 What it didn't change is the engine. The TRD has the same 301-hp V6 as an XLE or XSE, rated at 25 mpg combined. It also launched at $31,170 (about $40,600 in 2026 money), less than an XSE V6, because Toyota built it on the simpler SE and left out some comfort features.
 

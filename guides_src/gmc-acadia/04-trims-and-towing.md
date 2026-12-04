@@ -6,7 +6,7 @@ seo: GMC Acadia Trims Compared: Elevation vs AT4 vs Denali vs Denali Ultimate, T
 kicker: 2024–2026 · Grades and towing
 dek: Three trims, one engine, and a towing number that quietly embarrasses the old car. The grade names tell you the mission — here is what each actually buys, and what the smart used money picks.
 photo: ch4-hero
-stats: $44,295 = 2025 Elevation with destination | AWD only = the AT4, with all-terrain tires | $64,795 = the 2026 Denali Ultimate | 2,268 kg = every trim's max tow (5,000 lb)
+stats: $44,295 = 2025 Elevation with destination | AWD only = the AT4, with all-terrain tires | $64,795 = the 2026 Denali Ultimate | 5,000 lb = every trim's max tow (2,268 kg)
 ---
 GMC pared the 2024 lineup to 3 trims that read like a Sierra's, and because every one carries the same 328-hp 2.5 turbo and the same 15-inch screen, the ladder is about equipment and intent, not capability. That makes the choice simpler than most rivals': nobody is buying engine upgrades here, only missions.
 
@@ -22,7 +22,7 @@ GMC pared the 2024 lineup to 3 trims that read like a Sierra's, and because ever
 
 ## Towing, and why the number matters
 
-Every properly equipped third-generation Acadia tows 2,268 kg (5,000 lb) — up from the 1,814-kg (4,000-lb) maximum of the 2017–2023 car — and from 2025 the Trailering Package is standard on all trims, so "properly equipped" stopped being a checkbox to hunt for. Payload runs about 758–770 kg (1,671–1,698 lb) depending on trim. In practice 5,000 lb covers the real family dock: 2 jet-skis, a pop-up camper, a small boat, a utility trailer with a lawn tractor. It will not cover a mid-size travel trailer with its tanks full, and buyers towing at the ceiling every weekend should be reading the [Yukon guide](/fitdrive/guides/gmc-yukon/) instead.
+Every properly equipped third-generation Acadia tows 5,000 lb (2,268 kg) — up from the 1,814-kg (4,000-lb) maximum of the 2017–2023 car — and from 2025 the Trailering Package is standard on all trims, so "properly equipped" stopped being a checkbox to hunt for. Payload runs about 758–770 kg (1,671–1,698 lb) depending on trim. In practice 5,000 lb covers the real family dock: 2 jet-skis, a pop-up camper, a small boat, a utility trailer with a lawn tractor. It will not cover a mid-size travel trailer with its tanks full, and buyers towing at the ceiling every weekend should be reading the [Yukon guide](/fitdrive/guides/gmc-yukon/) instead.
 
 ## The smart money
 

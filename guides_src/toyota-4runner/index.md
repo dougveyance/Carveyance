@@ -26,4 +26,4 @@ This guide has 6 chapters. Start with the generation you're shopping, or go stra
 | Power | 270 hp | 278 hp | 326 hp |
 | Torque | 278 lb-ft | 317 lb-ft | 465 lb-ft |
 | EPA combined, 4WD | 17 mpg | 21 mpg | 23 mpg |
-| Tows up to | 2,268 kg (5,000 lb) | 2,722 kg (6,000 lb) | 2,722 kg (6,000 lb) |
+| Tows up to | 5,000 lb (2,268 kg) | 6,000 lb (2,722 kg) | 6,000 lb (2,722 kg) |

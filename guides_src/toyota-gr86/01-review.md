@@ -6,7 +6,7 @@ seo: Toyota 86 and GR86 Review (2017–2026): The Affordable Rear-Drive Sports C
 kicker: 2017–2026 · Toyota 86 and GR86
 dek: A lightweight rear-drive coupe built around feedback, not bragging rights, and a used buy that rewards close attention to maintenance and modifications.
 photo: ch1-hero
-stats: 228 hp = GR86 power | 3,700 rpm = GR86 peak torque (6,400 rpm on the 86) | 1,275 kg = GR86 curb weight (manual, 2,811 lb)
+stats: 228 hp = GR86 power | 3,700 rpm = GR86 peak torque (6,400 rpm on the 86) | 2,811 lb = GR86 curb weight, manual (1,275 kg)
 ---
 The Toyota 86 exists because somebody at Toyota remembered that a sports car doesn't need enough horsepower to rearrange the weather. The recipe was almost stubbornly traditional when it arrived: engine in front, drive at the back, a low seat, a manual gearbox and an approachable price. It's still refreshingly clear in a market that treats acceleration as the whole of driving pleasure.
 

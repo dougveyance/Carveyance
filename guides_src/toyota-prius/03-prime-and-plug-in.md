@@ -6,7 +6,7 @@ seo: Used Toyota Prius Prime and Prius Plug-in Hybrid Review (2017–2026): Elec
 kicker: 2017–2026 · Prius Prime · Prius Plug-in Hybrid
 dek: Charge it at home and many commutes need no gas at all. Then it's still a Prius when the battery runs out. Which plug-in to buy, and whether it pays.
 photo: ch3-hero
-stats: 44 miles = Electric range, 2023 and later SE (EPA) | 220 hp = 2023 and later combined output | 52 mpg = 2023 and later SE, hybrid mode | 1,570 kg = Curb weight, lightest 2023 version (3,461 lb)
+stats: 44 miles = Electric range, 2023 and later SE (EPA) | 220 hp = 2023 and later combined output | 52 mpg = 2023 and later SE, hybrid mode | 3,461 lb = Curb weight, lightest 2023 version (1,570 kg)
 ---
 The plug-in Prius gives you 2 cars in one. On a full charge it drives on electricity alone, and when the battery runs down it carries on as a regular Prius, with no range anxiety and no need to plan your trip around chargers. Toyota called it the Prius Prime from 2017 to 2024 and renamed it the Prius Plug-in Hybrid for 2025. There are 2 very different generations, and the newer one is much better.
 

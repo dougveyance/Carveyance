@@ -27,7 +27,7 @@ This guide has 4 chapters. Start with the generation you're shopping, or go stra
 | Torque | 310 lb-ft | 310 lb-ft | 400 lb-ft | 430 lb-ft |
 | Cabs | SuperCab or SuperCrew | SuperCrew | SuperCrew | SuperCrew |
 | EPA combined, 4x4 | 22 mpg | 21 or 22 mpg | 20 mpg | 17 mpg |
-| Tows up to | 3,402 kg (7,500 lb) | 3,402 kg (7,500 lb) | 3,402 kg (7,500 lb) | 2,499 kg (5,510 lb) |
+| Tows up to | 7,500 lb (3,402 kg) | 7,500 lb (3,402 kg) | 7,500 lb (3,402 kg) | 5,510 lb (2,499 kg) |
 
 ## Sources
 

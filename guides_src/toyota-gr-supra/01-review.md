@@ -6,7 +6,7 @@ seo: Toyota GR Supra Review (2020–2026): The BMW-Built Supra, Driven and Judge
 kicker: 2020–2026 · Fifth generation · 3.0-liter and 2.0-liter turbo
 dek: Then it learned to speak Toyota. A fast, occasionally frustrating sports car whose best version depends less on the badge than on how you drive.
 photo: ch1-hero
-stats: 382 hp = 3.0 power (2021–2026) | 3.9 sec = 0–60 mph (3.0 automatic, Toyota) | 1,542 kg = Curb weight (3.0, 3,400 lb)
+stats: 382 hp = 3.0 power (2021–2026) | 3.9 sec = 0–60 mph (3.0 automatic, Toyota) | 3,400 lb = Curb weight, 3.0 (1,542 kg)
 ---
 Few cars came back carrying more expectations than the Supra. By the time Toyota revived the name for 2020, enthusiasts had turned the fourth-generation car into a monument to tuning culture. The new one arrived with a turbocharged straight-six, rear-wheel drive, 2 seats and BMW fingerprints on nearly every important mechanical part. For some people, that was enough to dismiss it before they ever turned the key. For everyone else, it was a chance to judge the actual car instead of the internet's idea of what it should have been.
 

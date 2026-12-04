@@ -8,7 +8,7 @@ dek: One decision defines a used Lightning: which battery. What each pack really
 photo: ch2-hero
 stats: 320 mi = EPA range, extended, XLT and Lariat | 240 mi = EPA range, standard | 9.6 kW = Pro Power Onboard, max | 41 min = 15–80% on a 150-kW charger
 ---
-Every other choice on a Lightning is trim. The battery is destiny. The standard-range pack holds 98 kWh and rates 240 miles; the extended-range pack holds 131 kWh and rates 320 miles in XLT and Lariat trim, 300 in the heavier, 22-inch-wheeled Platinum. The bigger battery also unlocks the bigger numbers everywhere else: 580 hp against 452, 4,536 kg (10,000 lb) of towing against 3,493 kg (7,700 lb), and the 9.6-kW version of Pro Power Onboard. On the used market the extended-range truck holds value better for exactly these reasons, and it is worth the stretch.
+Every other choice on a Lightning is trim. The battery is destiny. The standard-range pack holds 98 kWh and rates 240 miles; the extended-range pack holds 131 kWh and rates 320 miles in XLT and Lariat trim, 300 in the heavier, 22-inch-wheeled Platinum. The bigger battery also unlocks the bigger numbers everywhere else: 580 hp against 452, 10,000 lb (4,536 kg) of towing against 7,700 lb (3,493 kg), and the 9.6-kW version of Pro Power Onboard. On the used market the extended-range truck holds value better for exactly these reasons, and it is worth the stretch.
 
 [[chart:range]]
 

@@ -6,7 +6,7 @@ seo: Used Toyota C-HR EV Review (2026): Range, Charging, Performance, Grades and
 kicker: 2026 · Second-generation C-HR · Battery-electric, AWD
 dek: 338 hp, all-wheel drive, a NACS port and up to 287 miles of range. The new C-HR is quick and well equipped, with one software recall to confirm.
 photo: ch2-hero
-stats: 338 hp = Combined output, 2 motors | 287 miles = EPA range, SE on 18-inch wheels | 4.9 sec = 0–60 mph (Edmunds test) | 2,071 kg = Weight, Edmunds test car (4,565 lb)
+stats: 338 hp = Combined output, 2 motors | 287 miles = EPA range, SE on 18-inch wheels | 4.9 sec = 0–60 mph (Edmunds test) | 4,565 lb = Weight, Edmunds test car (2,071 kg)
 ---
 The gas C-HR left the US after 2022, and for 2026 Toyota brought the name back on an electric crossover. The 2026 C-HR shares its platform and its 74.7 kWh battery with the bZ and bZ Woodland, but it's Toyota's smallest electric car, and every one has 2 motors and all-wheel drive. It went on sale in March 2026.
 

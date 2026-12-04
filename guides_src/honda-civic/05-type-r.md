@@ -6,7 +6,7 @@ seo: Used Honda Civic Type R Review: FK8 (2017–2021) and FL5 (2023–2026), Li
 kicker: 2017–2021 and 2023–2026 · Civic Type R · FK8 and FL5
 dek: A 306-hp, then 315-hp, front-drive hatchback with a manual gearbox, that runs to 60 mph in 4.9 seconds. How to find one that hasn't been abused.
 photo: ch5-hero
-stats: 315 hp = FL5, 2023–2026, 310 lb-ft | 306 hp = FK8, 2017–2021, 295 lb-ft | 4.9 sec = 0–60 mph, both generations (Car and Driver tests) | 1,446 kg = Curb weight, 2023 Type R (3,188 lb)
+stats: 315 hp = FL5, 2023–2026, 310 lb-ft | 306 hp = FK8, 2017–2021, 295 lb-ft | 4.9 sec = 0–60 mph, both generations (Car and Driver tests) | 3,188 lb = Curb weight, 2023 Type R (1,446 kg)
 ---
 Honda had built Civic Type Rs since 1997, but Americans couldn't buy one new until 2017. When it finally arrived, it was worth the wait: a turbocharged, manual-only hatchback that Car and Driver called the quickest front-drive car it had ever tested. Both generations sold here, the FK8 and the FL5, are serious performance cars that also happen to have 5 doors and a big trunk.
 

@@ -6,7 +6,7 @@ seo: Used Honda CR-V Hybrid Review (2020–2026): Both Generations, AWD or FWD, 
 kicker: 2020–2026 · CR-V Hybrid · Fifth and sixth generations
 dek: Smoother and quicker than the turbo, and rated at up to 40 mpg. The trade-offs are a smaller cargo area and no spare tire.
 photo: ch3-hero
-stats: 212 hp = 2020–2022 Hybrid | 204 hp = 2023–2026 Hybrid, 247 lb-ft | 40 mpg = 2023–2026 FWD, EPA combined | 1,655 kg = Curb weight, 2020 Hybrid LX (3,649 lb)
+stats: 212 hp = 2020–2022 Hybrid | 204 hp = 2023–2026 Hybrid, 247 lb-ft | 40 mpg = 2023–2026 FWD, EPA combined | 3,649 lb = Curb weight, 2020 Hybrid LX (1,655 kg)
 ---
 The CR-V Hybrid's best trick isn't its fuel economy. It's the way it moves a family SUV away from a stop on electric power, smoothly and quietly, before the engine joins in. Honda has sold it in the US since 2020, across 2 generations, and it uses the same 2-motor system as the Accord Hybrid: most of the time the engine runs a generator and an electric motor drives the wheels.
 

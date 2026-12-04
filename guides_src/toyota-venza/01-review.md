@@ -16,7 +16,7 @@ Every Venza uses a 2.5-liter 4-cylinder and 3 electric motors, one of which driv
 
 The payoff is fuel. The EPA rates every Venza at 40 mpg city, 37 highway and 39 combined, and there's nothing to plug in. At 12,000 miles a year and $4 a gallon, 39 mpg works out to about 308 gallons, or roughly $1,230 a year.
 
-The ride is comfortable and the handling is secure, but nobody buys a Venza for the corners. Car and Driver's test car reached only 0.79 g on the skidpad on its all-season tires, and it needed 179 feet to stop from 70 mph, which is long for the class. It weighs 1,745 to 1,775 kg (3,847 to 3,913 lb) depending on the grade, about 215 kg (475 lb) more than a base 2021 RAV4.
+The ride is comfortable and the handling is secure, but nobody buys a Venza for the corners. Car and Driver's test car reached only 0.79 g on the skidpad on its all-season tires, and it needed 179 feet to stop from 70 mph, which is long for the class. It weighs 1,745 to 1,775 kg (3,847 to 3,913 lb) depending on the grade, about 475 lb (215 kg) more than a base 2021 RAV4.
 
 ## Living with it
 

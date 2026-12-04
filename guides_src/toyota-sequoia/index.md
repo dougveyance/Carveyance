@@ -13,7 +13,7 @@ Which one is better depends on what you carry. This guide has 6 chapters. Start 
 
 - **Most space:** a 2019–2022 V8 SR5 or Limited. With the seats folded, it holds about 38% more than the new one.
 - **Best all-rounder:** a 2024–2026 hybrid SR5 or Limited, with its recalls done.
-- **Best for towing:** any 2023–2026 hybrid, rated for up to 4,318 kg (9,520 lb).
+- **Best for towing:** any 2023–2026 hybrid, rated for up to 9,520 lb (4,318 kg).
 - **Lowest running costs:** the hybrid, at 20 to 22 mpg combined against the V8's 14 or 15.
 - **Think twice if** you rarely tow and mostly drive in town. A [Grand Highlander](/fitdrive/guides/toyota-grand-highlander/) has an adult-size third row, nearly as much space behind it and uses far less fuel.
 
@@ -28,7 +28,7 @@ Which one is better depends on what you carry. This guide has 6 chapters. Start 
 | Rear suspension | Independent | Solid axle on coil springs, air springs available |
 | Cargo, behind 3rd / 2nd / 1st row | 18.9 / 66.6 / 120.1 cu ft | 11.5–22.3 / 49.0 / 86.9 cu ft |
 | EPA combined, 4x4 | 14 mpg | 20 mpg |
-| Tows up to | 3,357 kg (7,400 lb) | 4,318 kg (9,520 lb) |
+| Tows up to | 7,400 lb (3,357 kg) | 9,520 lb (4,318 kg) |
 
 ## Sources
 

@@ -74,7 +74,7 @@
       "title": "How much it can tow",
       "sub": "Toyota's maximum towing ratings, in kilograms, with pounds in parentheses. Each applies only to specific cab, bed and drive combinations.",
       "source": "Toyota",
-      "bars": [["t17", 4763, "4,763 kg (10,500 lb)"], ["t20", 4627, "4,627 kg (10,200 lb)"], ["tt", 5443, "5,443 kg (12,000 lb)"]]
+      "bars": [["t17", 4763, "10,500 lb (4,763 kg)"], ["t20", 4627, "10,200 lb (4,627 kg)"], ["tt", 5443, "12,000 lb (5,443 kg)"]]
     }
   },
   "photos": {

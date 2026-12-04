@@ -26,7 +26,7 @@ The used market is where the Lightning story gets good. Early buyers paid pandem
 | EPA range | 240 miles | 320 miles | 300 miles |
 | EPA combined | 68 MPGe | 70 MPGe | 66 MPGe |
 | 0–60, as tested | mid-4s | 4.0 sec | 4.0 sec |
-| Tows up to | 3,493 kg (7,700 lb) | 4,536 kg (10,000 lb) | 3,856 kg (8,500 lb) |
+| Tows up to | 7,700 lb (3,493 kg) | 10,000 lb (4,536 kg) | 8,500 lb (3,856 kg) |
 
 ## Sources
 

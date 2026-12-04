@@ -5,7 +5,7 @@ kicker: FitDrive Buyer's Guide · Ford · 1978–2019
 dek: America got the Fiesta twice — 3 years in the Carter era, 9 more in the 2010s — and both times it was the best-driving small car on the lot. The one rule, the one legend, and the little classic.
 photo: hub-hero
 ---
-The Fiesta's American story is 2 short visits separated by 30 years. The German-built original of 1978–1980 weighed 832 kg (1,835 lb), handled like a toy and was killed by fuel-economy accounting rules. The Mexican-built Mk6 of 2011–2019 brought the badge back as the best-driving subcompact in America, peaked at 71,073 sales in 2013, gave the world the beloved Fiesta ST — and left when Ford quit cars entirely.
+The Fiesta's American story is 2 short visits separated by 30 years. The German-built original of 1978–1980 weighed 1,835 lb (832 kg), handled like a toy and was killed by fuel-economy accounting rules. The Mexican-built Mk6 of 2011–2019 brought the badge back as the best-driving subcompact in America, peaked at 71,073 sales in 2013, gave the world the beloved Fiesta ST — and left when Ford quit cars entirely.
 
 For a buyer the market splits 3 ways: ordinary Mk6 Fiestas are some of the cheapest running cars in the country, with one transmission rule deciding which to touch; the Fiesta ST is a modern classic you can still use daily; and the Mk1 is a genuine collectible for almost no money, if you can find one.
 
@@ -24,7 +24,7 @@ For a buyer the market splits 3 ways: ordinary Mk6 Fiestas are some of the cheap
 | Power | 66 hp | 120 hp | 123 hp | 197 hp on overboost |
 | EPA combined | pre-records | 30–32 mpg | 35 mpg | 29 mpg |
 | 0–60 | about 11 sec | mid 9s | about 9 | 6.9 sec |
-| Weight | 832 kg (1,835 lb) | 1,151 kg (2,537 lb) | 1,125 kg (2,480 lb) | 1,244 kg (2,743 lb) |
+| Weight | 1,835 lb (832 kg) | 2,537 lb (1,151 kg) | 2,480 lb (1,125 kg) | 2,743 lb (1,244 kg) |
 | Gearbox to want | 4-speed manual | MANUAL | manual only | manual only |
 
 ## Sources

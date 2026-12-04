@@ -6,7 +6,7 @@ seo: Toyota Corolla Cross Review (2022–2026): Space, Performance, Fuel Economy
 kicker: 2022–2026 · First-generation Corolla Cross
 dek: The Corolla Cross does almost everything a small SUV should, quietly and cheaply. The question is whether you can live with its weak spots.
 photo: ch1-hero
-stats: 169 hp = Gas (hybrid 196) | 42 mpg = EPA combined, hybrid | 680 kg = Towing (1,500 lb)
+stats: 169 hp = Gas (hybrid 196) | 42 mpg = EPA combined, hybrid | 1,500 lb = Towing (680 kg)
 ---
 The Corolla Cross is what happens when Toyota takes its most sensible car and gives it more ground clearance, a taller seat and a hatch. The result isn't exciting, but it is useful, efficient and easy to own, which is exactly why people buy it.
 
@@ -26,7 +26,7 @@ The hybrid changes the character. Car and Driver got a 2023 Hybrid XSE to 60 mph
 
 Up front, there's plenty of room. The back seat is the weak spot: rear legroom is 32.0 inches, which is tight for tall adults. Cargo space behind the rear seat is 24.0 cubic feet in front-wheel-drive gas models and 21.5 in all-wheel-drive gas models and hybrids, because the rear drive hardware takes up some of the floor. With the rear seat folded, a hybrid holds 61.8 cubic feet.
 
-Every version can tow up to 680 kg (1,500 lb), enough for a small utility trailer, and has about 8 inches of ground clearance, which helps on gravel roads and in snow.
+Every version can tow up to 1,500 lb (680 kg), enough for a small utility trailer, and has about 8 inches of ground clearance, which helps on gravel roads and in snow.
 
 ## Fuel economy
 

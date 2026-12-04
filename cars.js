@@ -64427,5 +64427,520 @@ const CARS = [
       "caption": "A green Traverse Z71 at the 2026 Los Angeles Auto Show"
     },
     "match": []
+  },
+  {
+    "id": "jeep-cherokee-km",
+    "family": null,
+    "name": "Jeep Cherokee (KM)",
+    "aka": [
+      "2026 Jeep Cherokee",
+      "Cherokee Hybrid"
+    ],
+    "make": "Jeep",
+    "maker": "Stellantis (Toluca, Mexico)",
+    "country": "United States / Mexico",
+    "years": "2026–present",
+    "start": 2026,
+    "end": null,
+    "shop": null,
+    "body": "4-door compact SUV",
+    "engine": "1.6-liter turbo inline-4 hybrid",
+    "drive": "All-wheel drive",
+    "gearbox": "Electric CVT",
+    "specsFor": "2026 Cherokee Limited",
+    "power": {
+      "hp": 210,
+      "note": "Combined hybrid output",
+      "src": "https://en.wikipedia.org/wiki/Jeep_Cherokee_(KM)"
+    },
+    "weight": {
+      "kg": 1948,
+      "lb": 4295,
+      "note": "Curb, Limited",
+      "src": "https://www.edmunds.com/jeep/cherokee/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 37,
+      "city": 39,
+      "hwy": 35,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Limited (via Edmunds)",
+      "src": "https://www.edmunds.com/jeep/cherokee/2026/features-specs/"
+    },
+    "built": {
+      "na": "Just launched; Jeep hasn't published totals"
+    },
+    "predecessor": {
+      "name": "Jeep Cherokee (KL)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The Cherokee name came back for 2026 after a 2-year break, on a boxier compact SUV that is hybrid-only at launch and rated at 37 mpg combined.",
+    "story": [
+      "Jeep let the Cherokee name lapse after the KL generation and brought it back after a 2-year gap, teasing the new one in May 2025 and unveiling it on August 21, 2025. The shape is a deliberate throwback, boxy and upright with the 7-slot grille, while the hardware is new: a 1.6-liter turbocharged 4-cylinder working with 2 electric motors and a small battery for a combined 210 hp, driving all 4 wheels through an electric CVT.",
+      "The EPA rates the Limited at 37 mpg combined. The first cars are built in Toluca, Mexico, and Stellantis has said it will reopen its Belvidere, Illinois, plant to build the Cherokee and Compass from 2027. A 2026 Cherokee starts at $35,000. The blue Cherokee in the photo sat on Jeep's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A blue 2026 Cherokee at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "jeep-wagoneer-ws",
+    "family": null,
+    "name": "Jeep Wagoneer and Grand Wagoneer (WS)",
+    "aka": [
+      "Wagoneer (2022)",
+      "Grand Wagoneer (2022)",
+      "Wagoneer L",
+      "Grand Wagoneer L",
+      "Grand Wagoneer REV"
+    ],
+    "make": "Jeep",
+    "maker": "Stellantis (Warren, Michigan)",
+    "country": "United States",
+    "years": "2022–present",
+    "start": 2022,
+    "end": null,
+    "shop": null,
+    "body": "4-door full-size SUV, standard and long wheelbase",
+    "engine": "3.0-liter twin-turbo inline-6 (earlier 5.7 V8); range-extended EV",
+    "drive": "Rear-wheel drive or four-wheel drive",
+    "gearbox": "8-speed automatic",
+    "specsFor": "2025 Wagoneer, 3.0 twin-turbo, RWD",
+    "power": {
+      "hp": 420,
+      "note": "Standard-output 3.0 twin-turbo",
+      "src": "https://www.edmunds.com/jeep/wagoneer/2025/features-specs/"
+    },
+    "weight": {
+      "kg": 2703,
+      "lb": 5960,
+      "note": "Curb",
+      "src": "https://www.edmunds.com/jeep/wagoneer/2025/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 20,
+      "city": 17,
+      "hwy": 24,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2025 Wagoneer (via Edmunds)",
+      "src": "https://www.edmunds.com/jeep/wagoneer/2025/features-specs/"
+    },
+    "built": {
+      "na": "Jeep hasn't published sales for these models"
+    },
+    "versions": [
+      {
+        "name": "Wagoneer (3.0)",
+        "detail": "The mainstream model, sold until the 2026 rename"
+      },
+      {
+        "name": "Grand Wagoneer (3.0 high output)",
+        "detail": "The luxury model: 510 hp, then 540 for 2025",
+        "power": {
+          "hp": 540,
+          "note": "2025 high-output engine",
+          "src": "https://en.wikipedia.org/wiki/Jeep_Wagoneer_(WS)"
+        }
+      },
+      {
+        "name": "Grand Wagoneer REV",
+        "detail": "Range-extended EV with a 3.6 V6 generator and 92-kWh battery",
+        "power": {
+          "hp": 647,
+          "note": "Jeep's estimate; its 2026 LA show display quoted 670",
+          "src": "https://www.cars.com/articles/refreshed-2026-jeep-grand-wagoneers-base-price-plummets-to-64740-517266"
+        },
+        "zero60": {
+          "sec": 5.0,
+          "kind": "claimed",
+          "note": "Jeep's estimate",
+          "src": "https://www.cars.com/articles/refreshed-2026-jeep-grand-wagoneers-base-price-plummets-to-64740-517266"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Jeep Grand Wagoneer (SJ)",
+      "id": "jeep-grand-wagoneer-sj"
+    },
+    "successor": null,
+    "quick": "Jeep's revival of the Wagoneer name, launched for 2022 as a big, luxurious rival to the Tahoe and Escalade. For 2026 every version became a Grand Wagoneer, with a new face and a range-extended electric option.",
+    "story": [
+      "Production versions of the new Wagoneer and Grand Wagoneer were revealed on March 11, 2021, and built at Warren, Michigan, as body-on-frame SUVs in 2 lengths. At first they wore no Jeep badge at all, sold as \"Wagoneer by Jeep\" in a bid for a premium sub-brand. The early 5.7-liter V8 gave way to a 3.0-liter twin-turbo straight-6: 420 hp in the Wagoneer, and 510 hp, later 540, in the Grand Wagoneer.",
+      "Jeep reset the line for 2026. Every model is now a Grand Wagoneer with a Jeep badge, a new face replaces the chrome with a light bar and a backlit 7-slot grille, and the base price dropped to $64,740, more than $20,000 below the 2025 car. Then came the REV, a range-extended EV in which a 3.6-liter V6 only charges a 92-kWh battery for 2 electric motors; Jeep estimated 647 hp and 0 to 60 mph in 5.0 seconds. The blue Grand Wagoneer in the photo, wearing the new light bar, sat on Jeep's stand at the 2026 Los Angeles Auto Show, where Jeep's display quoted 670 hp for the 2027 REV."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A blue Grand Wagoneer at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "jeep-grand-cherokee-wl",
+    "family": null,
+    "name": "Jeep Grand Cherokee (WL)",
+    "aka": [
+      "Grand Cherokee (fifth generation)",
+      "Grand Cherokee L",
+      "Grand Cherokee 4xe",
+      "Grand Cherokee Trailhawk"
+    ],
+    "make": "Jeep",
+    "maker": "Stellantis (Detroit, Michigan)",
+    "country": "United States",
+    "years": "2021–present",
+    "start": 2021,
+    "end": null,
+    "shop": null,
+    "body": "4-door midsize SUV; 3-row L version",
+    "engine": "2.0-liter turbo inline-4, 3.6-liter V6, 5.7-liter V8 or 4xe plug-in hybrid",
+    "drive": "Rear-wheel drive or four-wheel drive",
+    "gearbox": "8-speed automatic",
+    "specsFor": "2026 Grand Cherokee Limited 4WD, 2.0 turbo",
+    "power": {
+      "hp": 324,
+      "note": "2.0 turbo 4-cylinder, with 332 lb-ft",
+      "src": "https://www.edmunds.com/jeep/grand-cherokee/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1935,
+      "lb": 4266,
+      "note": "Curb, Limited 4WD",
+      "src": "https://www.edmunds.com/jeep/grand-cherokee/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 22,
+      "city": 20,
+      "hwy": 25,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Limited 4WD (via Edmunds)",
+      "src": "https://www.edmunds.com/jeep/grand-cherokee/2026/features-specs/"
+    },
+    "built": {
+      "count": 894169,
+      "approx": true,
+      "note": "US Grand Cherokee sales, 2022–2025",
+      "src": "https://en.wikipedia.org/wiki/Jeep_Grand_Cherokee_(WL)"
+    },
+    "versions": [
+      {
+        "name": "2.0 turbo",
+        "detail": "The step-up engine for 2026"
+      },
+      {
+        "name": "3.6 V6",
+        "detail": "The base engine on Laredo trims",
+        "power": {
+          "hp": 290,
+          "note": "Pentastar V6",
+          "src": "https://en.wikipedia.org/wiki/Jeep_Grand_Cherokee_(WL)"
+        }
+      },
+      {
+        "name": "4xe",
+        "detail": "Plug-in hybrid",
+        "power": {
+          "hp": 375,
+          "note": "Combined",
+          "src": "https://en.wikipedia.org/wiki/Jeep_Grand_Cherokee_(WL)"
+        }
+      },
+      {
+        "name": "Grand Cherokee L",
+        "detail": "The longer 3-row version, revealed first"
+      }
+    ],
+    "predecessor": {
+      "name": "Jeep Grand Cherokee (WK2)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The fifth Grand Cherokee arrived in 2021, first as the 3-row Grand Cherokee L and then as the familiar 2-row SUV, with a plug-in 4xe hybrid among its engines. It is one of Jeep's best sellers.",
+    "story": [
+      "Jeep did things in an unusual order with this generation, revealing the 3-row Grand Cherokee L on January 7, 2021, and the regular 2-row model on September 30. Both are built in Detroit, the L at the new Mack Avenue plant and the 2-row at Jefferson North. Engines started with a 290-hp, 3.6-liter V6 and an optional 5.7 V8, and the 4xe plug-in hybrid pairs a turbocharged 2.0-liter 4-cylinder with electric assist for 375 hp. For 2026 a 324-hp turbo 4-cylinder became the step-up engine.",
+      "It is a big business for Jeep. Grand Cherokee sales in the US were 210,082 in 2025, and more than 210,000 every year since 2021. A 2026 Laredo starts at $38,920, and Jeep showed an updated 2027 Trailhawk in Los Angeles. The white Grand Cherokee Trailhawk in the photo, with a black hood and red tow hooks, sat on Jeep's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A white Grand Cherokee Trailhawk at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "jeep-recon",
+    "family": null,
+    "name": "Jeep Recon",
+    "aka": [
+      "Recon Moab",
+      "2026 Jeep Recon"
+    ],
+    "make": "Jeep",
+    "maker": "Stellantis (Toluca, Mexico)",
+    "country": "United States / Mexico",
+    "years": "2026–present",
+    "start": 2026,
+    "end": null,
+    "shop": null,
+    "body": "4-door electric SUV with removable doors",
+    "engine": "2 electric motors",
+    "drive": "All-wheel drive",
+    "gearbox": "Single-speed",
+    "specsFor": "2026 Recon Moab",
+    "power": {
+      "hp": 650,
+      "note": "With 620 lb-ft",
+      "src": "https://www.edmunds.com/jeep/recon/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2772,
+      "lb": 6112,
+      "note": "Curb, as listed by Edmunds",
+      "src": "https://www.edmunds.com/jeep/recon/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced figure"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 71,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "EPA, Moab; 222-mile range (via Edmunds)",
+      "src": "https://www.edmunds.com/jeep/recon/2026/features-specs/"
+    },
+    "built": {
+      "na": "Just launched"
+    },
+    "predecessor": null,
+    "successor": null,
+    "quick": "Jeep's electric answer to the Wrangler: a 650-hp, dual-motor SUV with removable doors and a locking rear differential on the Moab. It reached dealers in June 2026.",
+    "story": [
+      "Jeep first showed the Recon in a set of images in 2022 and introduced the production 2026 model in November 2025. It rides on Stellantis' STLA Large platform with independent suspension and a unibody, and it is built in Toluca, Mexico. Like a Wrangler, it is meant to come apart: removable doors are standard, and a big power-opening roof lets the sky in. Its 2 motors make 650 hp and 620 lb-ft, and the Moab trim adds a switchable locking rear differential, a Rock mode and a 15:1 final drive.",
+      "The price for all that is weight and range. Edmunds lists a Moab at 2,772 kg (6,112 lb), with an EPA range of 222 miles. Recon reached dealers on June 26, 2026, with the Moab starting at $65,000. The olive Recon in the photo, doors off, sat on Jeep's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "An olive Recon, doors off, at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "jeep-wrangler-jl",
+    "family": null,
+    "name": "Jeep Wrangler (JL)",
+    "aka": [
+      "Wrangler Unlimited (JL)",
+      "Wrangler 4xe",
+      "Wrangler Rubicon 392",
+      "Wrangler Rubicon"
+    ],
+    "make": "Jeep",
+    "maker": "Stellantis (Toledo, Ohio)",
+    "country": "United States",
+    "years": "2018–present",
+    "start": 2018,
+    "end": null,
+    "shop": null,
+    "body": "2- and 4-door SUV with removable top and doors",
+    "engine": "3.6-liter V6, 2.0-liter turbo inline-4, 6.4-liter V8; earlier 4xe and diesel",
+    "drive": "Four-wheel drive",
+    "gearbox": "6-speed manual or 8-speed automatic",
+    "specsFor": "2026 Wrangler Sport S 4-door, 3.6 V6",
+    "power": {
+      "hp": 285,
+      "note": "Pentastar V6, with 260 lb-ft",
+      "src": "https://www.edmunds.com/jeep/wrangler/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1944,
+      "lb": 4285,
+      "note": "Curb, Sport S 4-door",
+      "src": "https://www.edmunds.com/jeep/wrangler/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 19,
+      "city": 16,
+      "hwy": 22,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Sport S 4-door (via Edmunds)",
+      "src": "https://www.edmunds.com/jeep/wrangler/2026/features-specs/"
+    },
+    "built": {
+      "na": "No sourced sales total"
+    },
+    "versions": [
+      {
+        "name": "3.6 V6",
+        "detail": "The standard engine; a manual is still offered"
+      },
+      {
+        "name": "4xe (2021)",
+        "detail": "Plug-in hybrid; dropped in the US in 2025",
+        "power": {
+          "hp": 375,
+          "note": "Combined",
+          "src": "https://en.wikipedia.org/wiki/Jeep_Wrangler_(JL)"
+        }
+      },
+      {
+        "name": "Rubicon 392 (2021)",
+        "detail": "6.4 Hemi V8",
+        "power": {
+          "hp": 470,
+          "note": "With 470 lb-ft",
+          "src": "https://en.wikipedia.org/wiki/Jeep_Wrangler_(JL)"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Jeep Wrangler (JK)",
+      "id": null
+    },
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Jeep Gladiator (JT)",
+        "id": "jeep-gladiator-jt"
+      }
+    ],
+    "quick": "The fourth Wrangler, launched in 2017, kept the removable doors, fold-down windshield and solid axles, and added a turbo 4-cylinder, a plug-in hybrid and a 470-hp V8.",
+    "story": [
+      "Jeep unveiled the JL at the Los Angeles Auto Show on November 29, 2017, and builds it in Toledo, Ohio. It looks a lot like the JK it replaced, by design, and it still has solid axles, removable doors and a windshield that folds. The 285-hp, 3.6-liter V6 is standard and can still be paired with a 6-speed manual, a rarity now. Around it Jeep added a 270-hp turbo 4-cylinder, a 3.0 diesel, the 375-hp 4xe plug-in hybrid and, for 2021, the Rubicon 392 with a 470-hp, 6.4-liter Hemi V8.",
+      "The 2024 update brought a new grille, a 12-inch touchscreen and a Rubicon X, and dropped the diesel. Stellantis then ended the 4xe in the US in 2025, citing poor sales and the loss of federal tax credits. A 2026 2-door Sport starts at $36,035, and a 392 tops $79,000. The purple Wrangler Rubicon in the photo, with a winch on its bumper, sat on Jeep's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A purple Wrangler Rubicon at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "jeep-gladiator-jt",
+    "family": null,
+    "name": "Jeep Gladiator (JT)",
+    "aka": [
+      "Gladiator Rubicon",
+      "Gladiator Mojave",
+      "2020 Gladiator"
+    ],
+    "make": "Jeep",
+    "maker": "Stellantis (Toledo, Ohio)",
+    "country": "United States",
+    "years": "2020–present",
+    "start": 2020,
+    "end": null,
+    "shop": null,
+    "body": "4-door crew cab pickup with removable top and doors",
+    "engine": "3.6-liter V6; earlier 3.0 diesel V6",
+    "drive": "Four-wheel drive",
+    "gearbox": "8-speed automatic",
+    "specsFor": "2026 Gladiator Sport S",
+    "power": {
+      "hp": 285,
+      "note": "Pentastar V6",
+      "src": "https://www.edmunds.com/jeep/gladiator/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2130,
+      "lb": 4695,
+      "note": "Curb, Sport S",
+      "src": "https://www.edmunds.com/jeep/gladiator/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 19,
+      "city": 17,
+      "hwy": 22,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Sport S (via Edmunds)",
+      "src": "https://www.edmunds.com/jeep/gladiator/2026/features-specs/"
+    },
+    "built": {
+      "count": 439247,
+      "approx": true,
+      "note": "US sales, 2019–2025",
+      "src": "https://en.wikipedia.org/wiki/Jeep_Gladiator_(JT)"
+    },
+    "versions": [
+      {
+        "name": "Rubicon",
+        "detail": "Lockers and the disconnecting sway bar"
+      },
+      {
+        "name": "Mojave",
+        "detail": "The first Desert-Rated Jeep, with FOX shocks"
+      },
+      {
+        "name": "3.0 EcoDiesel",
+        "detail": "Offered 2021–2023",
+        "power": {
+          "hp": 260,
+          "note": "With 442 lb-ft",
+          "src": "https://en.wikipedia.org/wiki/Jeep_Gladiator_(JT)"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Jeep Wrangler (JL)",
+        "id": "jeep-wrangler-jl"
+      }
+    ],
+    "quick": "A Wrangler with a pickup bed. It keeps the removable top and doors and the fold-down windshield, and adds a 5-foot bed.",
+    "story": [
+      "Jeep revealed the Gladiator at the 2018 Los Angeles Auto Show and put it on sale in the spring of 2019 as a 2020 model, built in Toledo alongside the Wrangler. It is essentially a 4-door Wrangler stretched to carry a 5-foot bed, with the same 285-hp, 3.6-liter V6 and, until 2023, a 3.0 diesel. In 2020 Jeep added the Mojave, its first Desert-Rated model, with FOX shocks and 33-inch tires built for speed over sand rather than crawling over rocks.",
+      "Sales peaked at 89,712 in the US in 2021, then settled, with 56,790 in 2025 and more than 439,000 since launch. A 2026 Sport starts at $39,820, and a top Mojave X runs past $61,000. The yellow Gladiator Rubicon in the photo sat on Jeep's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A yellow Gladiator Rubicon at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
   }
 ];

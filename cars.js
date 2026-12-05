@@ -70948,7 +70948,7 @@ const CARS = [
       "M12 FAV"
     ],
     "make": "Halo",
-    "maker": "Built as a drivable franchise prop; shown at the Petersen's Hollywood Dream Machines exhibit with Microsoft and 343 Industries",
+    "maker": "the Halo franchise's prop builders, for Microsoft and 343 Industries",
     "country": "United States",
     "years": "2019",
     "start": 2019,

@@ -37,7 +37,7 @@ While you're at the back, roll the rear window all the way down and back up. It'
 
 ## Modifications and towing
 
-Big tires and roof racks aren't proof of careful ownership. Inspect the lift installation, tire rub, wheel bearings, brakes, suspension bushings, added wiring, the hitch mounting and any trailer brake controller. Ask whether the axle gearing was changed. Ask what it towed, and how often. A headline rating of 2,722 kg (6,000 lb) on the newer trucks, or 2,268 kg (5,000 lb) on the older ones, doesn't apply to every combination of options and cargo, so read the payload and towing labels on the truck itself.
+Big tires and roof racks aren't proof of careful ownership. Inspect the lift installation, tire rub, wheel bearings, brakes, suspension bushings, added wiring, the hitch mounting and any trailer brake controller. Ask whether the axle gearing was changed. Ask what it towed, and how often. A headline rating of 6,000 lb (2,722 kg) on the newer trucks, or 5,000 lb (2,268 kg) on the older ones, doesn't apply to every combination of options and cargo, so read the payload and towing labels on the truck itself.
 
 ## Engine and electronics
 

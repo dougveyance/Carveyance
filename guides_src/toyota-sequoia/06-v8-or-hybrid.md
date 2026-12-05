@@ -30,7 +30,7 @@ This is where the result flips. With both rear rows folded, the V8 has 120.1 cu 
 
 ## Towing
 
-The hybrid is rated at up to 4,318 kg (9,520 lb), against 3,357 kg (7,400 lb) for the V8. If your trailer is between those numbers, the choice is made for you. If it's lighter, both will do, and payload, not the trailer rating, is usually the limit. Check the door-jamb label of the vehicle you're buying, not the brochure.
+The hybrid is rated at up to 9,520 lb (4,318 kg), against 7,400 lb (3,357 kg) for the V8. If your trailer is between those numbers, the choice is made for you. If it's lighter, both will do, and payload, not the trailer rating, is usually the limit. Check the door-jamb label of the vehicle you're buying, not the brochure.
 
 ## Running it
 
@@ -42,7 +42,7 @@ An old V8 needs attention to rust, coolant leaks, suspension wear and any mainte
 |---|---|
 | The most cargo space with every seat used | 2017–2022 V8 |
 | A third row for adults | 2017–2022 V8, or test both |
-| To tow more than 3,357 kg (7,400 lb) | 2023–2026 hybrid |
+| To tow more than 7,400 lb (3,357 kg) | 2023–2026 hybrid |
 | Lower fuel bills | 2023–2026 hybrid |
 | Modern safety equipment and screens | 2023–2026 hybrid |
 | The lowest price | 2017–2019 V8 |

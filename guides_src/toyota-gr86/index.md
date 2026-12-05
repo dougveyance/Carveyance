@@ -25,7 +25,7 @@ Both are light, rear-drive, 4-seat coupes with a manual or an automatic, and bot
 | Torque | 156 lb-ft at 6,400 rpm (manual) | 184 lb-ft at 3,700 rpm |
 | Transmission | 6-speed manual or 6-speed automatic | 6-speed manual or 6-speed automatic |
 | 0–60 mph (Toyota) | 7.0 sec manual, 8.0 automatic | 6.1 sec manual, 6.6 automatic |
-| Curb weight, manual | 1,251 kg (2,758 lb) | 1,275 kg (2,811 lb) |
+| Curb weight, manual | 2,758 lb (1,251 kg) | 2,811 lb (1,275 kg) |
 | EPA combined | 24 mpg manual, 27 automatic | 22 mpg manual, 25 automatic (2022) |
 
 ## Sources

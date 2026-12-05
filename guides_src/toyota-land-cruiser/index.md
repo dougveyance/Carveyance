@@ -11,7 +11,7 @@ They aren't consecutive versions of the same truck, so the first question isn't 
 
 ## Quick picks
 
-- **Most space and towing:** a documented 2019–2021 200 Series. It seats 8 and tows 3,674 kg (8,100 lb).
+- **Most space and towing:** a documented 2019–2021 200 Series. It seats 8 and tows 8,100 lb (3,674 kg).
 - **Best value:** a 2024–2026 Land Cruiser 1958 with its recalls done.
 - **Best all-rounder:** a 2024–2026 Land Cruiser grade, which adds the disconnecting front anti-roll bar and a much nicer cabin.
 - **Lowest running costs:** any 250 Series, at 23 mpg combined against the V8's 14 or 15.
@@ -28,7 +28,7 @@ They aren't consecutive versions of the same truck, so the first question isn't 
 | 4WD | Full time, low range, locking center differential | Full time, low range, locking center and rear differentials |
 | Seats | Up to 8 | 5 |
 | EPA combined | 14–15 mpg | 23 mpg |
-| Tows up to | 3,674 kg (8,100 lb) | 2,722 kg (6,000 lb) |
+| Tows up to | 8,100 lb (3,674 kg) | 6,000 lb (2,722 kg) |
 | Starting price when new | $84,775 (2017), about $116,300 in 2026 dollars | $55,950 (2024), about $60,000 in 2026 dollars |
 
 ## Sources

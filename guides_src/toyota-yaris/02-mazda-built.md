@@ -6,13 +6,13 @@ seo: Used Toyota Yaris iA, Yaris Sedan and 2020 Yaris Hatchback Review (2017–2
 kicker: 2017–2020 · Mazda-built · Sedan or 5-door hatchback
 dek: A cheap Toyota that drives like a Mazda, because it is one. The best of the late Yarises, with a few quirks to know.
 photo: ch2-hero
-stats: 106 hp = Power | 40 mpg = EPA highway, automatic | 8.7 sec = 0–60 mph, iA manual (Car and Driver test) | 1,082 kg = Curb weight, iA manual (2,385 lb)
+stats: 106 hp = Power | 40 mpg = EPA highway, automatic | 8.7 sec = 0–60 mph, iA manual (Car and Driver test) | 2,385 lb = Curb weight, iA manual (1,082 kg)
 ---
 The Yaris iA looked like a tiny economy sedan and wore a Toyota badge, but Mazda designed it and built it in Salamanca, Mexico, as a version of the Mazda2. It started life as the Scion iA for 2016, became the Toyota Yaris iA when Scion closed, and was renamed the Yaris Sedan for 2019. For 2020, Toyota added a Mazda-built 5-door Yaris Hatchback to replace its own. Same badge, same engine size, but a different car from the French-built hatchback in [the previous chapter](../2017-2018-hatchback/).
 
 ## How it drives
 
-Every one has a 1.5-liter 4-cylinder with 106 hp and 103 lb-ft. The sedan comes with a 6-speed manual or a 6-speed automatic; the 2020 hatchback is automatic only. Light weight helps: a manual iA weighs just 1,082 kg (2,385 lb), and Car and Driver ran one from 0 to 60 mph in 8.7 seconds. That's no rocket, but it's well ahead of the 10.2 seconds Car and Driver recorded for a 4-speed Toyota-built hatchback.
+Every one has a 1.5-liter 4-cylinder with 106 hp and 103 lb-ft. The sedan comes with a 6-speed manual or a 6-speed automatic; the 2020 hatchback is automatic only. Light weight helps: a manual iA weighs just 2,385 lb (1,082 kg), and Car and Driver ran one from 0 to 60 mph in 8.7 seconds. That's no rocket, but it's well ahead of the 10.2 seconds Car and Driver recorded for a 4-speed Toyota-built hatchback.
 
 What sets it apart is the way it drives. The steering is precise, the body is well controlled and the manual shifts cleanly, so an ordinary drive to work feels more engaging than the numbers suggest. The compromises are the usual ones for a car this small: road noise on the freeway, a tight back seat and a 13.5-cubic-foot trunk in the sedan.
 

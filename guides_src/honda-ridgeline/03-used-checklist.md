@@ -34,7 +34,7 @@ Open the Dual-Action Tailgate both ways, several times, and check that it latche
 
 ## Towing and hauling checks
 
-On a truck with a hitch, ask what it towed and how often. Check the hitch and wiring, and look for records of transmission fluid changes; towing works the gearbox hard. On a front-drive 2017–2020 truck, remember the rating is 1,588 kg (3,500 lb), not 2,268 kg (5,000 lb). Check the rear tires and suspension for signs of overloading.
+On a truck with a hitch, ask what it towed and how often. Check the hitch and wiring, and look for records of transmission fluid changes; towing works the gearbox hard. On a front-drive 2017–2020 truck, remember the rating is 3,500 lb (1,588 kg), not 5,000 lb (2,268 kg). Check the rear tires and suspension for signs of overloading.
 
 ## Engine checks
 

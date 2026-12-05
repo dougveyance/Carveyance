@@ -6,7 +6,7 @@ seo: Ford Bronco Raptor Review (2022–2026): 418 hp, 37-Inch Tires, Price, Towi
 kicker: 2022–2026 · Bronco Raptor · 3.0-liter twin-turbo V6
 dek: Wider, taller and much faster off-road than any other Bronco. What the Raptor adds, what it costs and who should buy one.
 photo: ch2-hero
-stats: 418 hp = Power | 5.6 sec = 0–60 mph, Car and Driver | 2,041 kg = Tows up to (4,500 lb) | 15 mpg = EPA combined
+stats: 418 hp = Power | 5.6 sec = 0–60 mph, Car and Driver | 4,500 lb = Tows up to (2,041 kg) | 15 mpg = EPA combined
 ---
 The Bronco Raptor isn't just a Bronco with bigger tires. Ford Performance built it for high-speed desert running as much as slow rock crawling, and almost everything that touches the ground is different. That makes it spectacularly capable. It also makes it wider, thirstier and much harder to justify as a commuter.
 
@@ -18,13 +18,13 @@ It's also 85.7 inches wide, so it carries the extra marker lights that the law r
 
 ## Performance
 
-Car and Driver ran a 2022 Bronco Raptor, at 2,600 kg (5,733 lb), to 60 mph in 5.6 seconds, the quickest of the Bronco tests on record. The EPA rates it at 15 mpg combined, every year from 2022 to 2026.
+Car and Driver ran a 2022 Bronco Raptor, at 5,733 lb (2,600 kg), to 60 mph in 5.6 seconds, the quickest of the Bronco tests on record. The EPA rates it at 15 mpg combined, every year from 2022 to 2026.
 
 ## Towing
 
 [[chart:tow]]
 
-A rear brace raises the Raptor's towing rating to 2,041 kg (4,500 lb), 454 kg (1,000 lb) more than any other Bronco, and the drive-mode selector adds a tow/haul mode. If towing is the main job, though, a pickup will do it better for less.
+A rear brace raises the Raptor's towing rating to 4,500 lb (2,041 kg), 1,000 lb (454 kg) more than any other Bronco, and the drive-mode selector adds a tow/haul mode. If towing is the main job, though, a pickup will do it better for less.
 
 ## What it cost
 

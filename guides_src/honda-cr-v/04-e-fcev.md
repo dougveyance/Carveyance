@@ -6,7 +6,7 @@ seo: Honda CR-V e:FCEV Review (2025–2026): Plug-in Hydrogen Fuel Cell, Range, 
 kicker: 2025–2026 · CR-V e:FCEV · California lease only
 dek: A plug-in hybrid where the engine is a hydrogen fuel cell. Clever, quiet and practical, as long as there's a working hydrogen station on your route.
 photo: ch4-hero
-stats: 270 miles = Total range, EPA | 29 miles = Range on the battery alone | 174 hp = Electric motor, 229 lb-ft | 2,023 kg = Curb weight (4,460 lb)
+stats: 270 miles = Total range, EPA | 29 miles = Range on the battery alone | 174 hp = Electric motor, 229 lb-ft | 4,460 lb = Curb weight (2,023 kg)
 ---
 Somewhere in California, there's a CR-V that charges in your garage overnight and fills up with hydrogen when the battery runs low. The CR-V e:FCEV is Honda's attempt to fix the biggest problem with fuel cell cars: needing a hydrogen station for every mile. It's the first production plug-in fuel cell vehicle sold in America, and the first car to use the fuel cell module Honda developed with General Motors.
 

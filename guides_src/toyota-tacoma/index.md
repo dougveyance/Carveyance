@@ -14,7 +14,7 @@ This guide has 6 chapters. Start with the generation you're shopping, or go stra
 - **Best value:** a stock, documented 2020–2023 SR5 V6 or TRD Off-Road. The 2020 update brought Apple CarPlay and Android Auto to the proven V6 truck.
 - **Best all-rounder:** a 2024–2026 SR5 or TRD Off-Road with the 278-hp turbo. It's quicker than the old V6, uses a little less fuel and rides better on the coil-spring versions.
 - **Strongest:** the i-FORCE MAX hybrid, with 465 lb-ft. It's standard on the TRD Pro and Trailhunter.
-- **Best for towing:** a 2017–2023 V6 with the Tow Package, rated for up to 3,084 kg (6,800 lb).
+- **Best for towing:** a 2017–2023 V6 with the Tow Package, rated for up to 6,800 lb (3,084 kg).
 - **Think twice if** the back seat has to carry adults every day. The Double Cab's rear seat is tight in both generations, and a Tundra or a 3-row SUV may suit you better.
 
 ## At a glance
@@ -26,7 +26,7 @@ This guide has 6 chapters. Start with the generation you're shopping, or go stra
 | Power | 159 hp | 278 hp | 228 hp (SR), 270 hp (manual), 278 hp | 326 hp |
 | Torque | 180 lb-ft | 265 lb-ft | 243 to 317 lb-ft | 465 lb-ft |
 | EPA combined, best 4x4 automatic | 20 mpg | 20 mpg | 21 mpg | 23 mpg |
-| Tows up to | 1,588 kg (3,500 lb) | 3,084 kg (6,800 lb) | 2,948 kg (6,500 lb) | 2,722 kg (6,000 lb) |
+| Tows up to | 3,500 lb (1,588 kg) | 6,800 lb (3,084 kg) | 6,500 lb (2,948 kg) | 6,000 lb (2,722 kg) |
 
 ## Sources
 

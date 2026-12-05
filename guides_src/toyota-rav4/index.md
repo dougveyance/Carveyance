@@ -16,7 +16,7 @@ Between 2017 and 2026 the story splits 3 ways. The 2017–2018 RAV4 is the last 
 - **Fastest and thriftiest:** a 2021–2025 RAV4 Prime or Plug-in Hybrid, if you can charge at home. It runs up to 42 miles on electricity before the engine starts.
 - **Light off-roading:** a 2020–2025 TRD Off-Road or a 2023–2025 Hybrid Woodland Edition.
 - **Newest:** a 2026 Hybrid LE or XLE Premium. It's rated at up to 43 mpg combined with front-wheel drive.
-- **Think twice if** you tow anything heavy. Most RAV4s are rated to tow 794 kg (1,750 lb) or less, and even the strongest versions stop at 1,588 kg (3,500 lb).
+- **Think twice if** you tow anything heavy. Most RAV4s are rated to tow 1,750 lb (794 kg) or less, and even the strongest versions stop at 3,500 lb (1,588 kg).
 
 ## At a glance
 

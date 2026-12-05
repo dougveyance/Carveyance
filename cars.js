@@ -111,7 +111,7 @@ const CARS = [
     },
     "quick": "The Evora's North American farewell: a supercharged, mid-engined 2+2 with 416 hp, a clutch pedal and hydraulic steering, sold for just 2 model years before the Emira took over. It tied a Porsche 911 GT3 to 60 mph in testing, but its real case rests on how it feels on a good road.",
     "story": [
-      "By 2020 the Evora had spent more than a decade being refined, and the GT was the version Lotus sent to America to close out its run. The core recipe never wavered: a bonded-aluminum tub, a 3.5-liter Toyota V6 mounted behind the seats and fed by a supercharger, and a steering rack that kept hydraulic assistance long after rivals had switched to electric. Car and Driver weighed a test car fitted with lightweight options at 1,412 kg (3,112 lb) and timed it to 60 mph in 4.0 seconds, matching a 996 GT3 built 16 years earlier.",
+      "By 2020 the Evora had spent more than a decade being refined, and the GT was the version Lotus sent to America to close out its run. The core recipe never wavered: a bonded-aluminum tub, a 3.5-liter Toyota V6 mounted behind the seats and fed by a supercharger, and a steering rack that kept hydraulic assistance long after rivals had switched to electric. Car and Driver weighed a test car fitted with lightweight options at 3,112 lb (1,412 kg) and timed it to 60 mph in 4.0 seconds, matching a 996 GT3 built 16 years earlier.",
       "The stopwatch undersells it. What sticks with drivers is the running dialogue between the wheel, the front tires and the road, plus a chassis that settles into mild understeer mid-corner and rotates a little on exit once the tires are warm. Add air conditioning, a usable cabin and a ride that never batters its occupants, and it becomes a sports car that asks for effort without demanding suffering. It was also a goodbye. The Emira that followed is more polished, but the GT remains one of the last modern cars built around a manual gearbox and genuine steering feel."
     ],
     "articles": [
@@ -191,7 +191,7 @@ const CARS = [
     },
     "quick": "The first GT3 Porsche sold in America and the blueprint for every GT3 since: a naturally aspirated flat-6 that revs to 8,200 rpm, a 6-speed manual and an engine hung out behind the rear axle. More than 20 years later, it still runs with sports cars a generation younger.",
     "story": [
-      "Porsche built the original 996 GT3 in 1999 for Europe only, a lighter, sharper 911 for drivers who cared more about the racing department than the options list. America had to wait for the revised 996.2 version of 2004, with 380 hp from a naturally aspirated 3.6-liter flat-6 and a redline of 8,200 rpm. There was no automatic, no all-wheel drive and no turbocharger to soften the edges. Car and Driver weighed one at 1,460 kg (3,219 lb), ran it to 60 mph in 4.0 seconds and covered the quarter-mile in 12.3 seconds.",
+      "Porsche built the original 996 GT3 in 1999 for Europe only, a lighter, sharper 911 for drivers who cared more about the racing department than the options list. America had to wait for the revised 996.2 version of 2004, with 380 hp from a naturally aspirated 3.6-liter flat-6 and a redline of 8,200 rpm. There was no automatic, no all-wheel drive and no turbocharger to soften the edges. Car and Driver weighed one at 3,219 lb (1,460 kg), ran it to 60 mph in 4.0 seconds and covered the quarter-mile in 12.3 seconds.",
       "Its personality comes from where the engine lives. With that mass slung behind the rear wheels, the GT3 wants a patient entry to every corner and a gentle right foot on the way out, and it rewards drivers who take the time to understand why. That learning curve is the point. Familiar roads get better as the inputs get cleaner, and the engine makes a persuasive case for staying in each gear far longer than necessary. Later GT3s grew faster, wider and much more complicated, but this one set the terms, and it remains the reference point for the breed."
     ],
     "articles": [
@@ -277,7 +277,7 @@ const CARS = [
     },
     "quick": "Audi's first mid-engined supercar and the last production sports car sold with a true open-gated manual. A 420-hp V8 behind the seats, quattro all-wheel drive and a polished metal shift gate turned even a short errand into a small ceremony.",
     "story": [
-      "When the R8 arrived in 2007, it rewrote what people believed Audi could build. The body was low and wide, the 4.2-liter V8 sat in the middle of the car, and power went to all 4 wheels. The manual version carried an exposed metal gate, so every shift clicked through a slot in the manner of classic Italian exotics. Road & Track timed one to 60 mph in 4.0 seconds and praised how easy it was to live with, despite a test weight of 1,624 kg (3,580 lb).",
+      "When the R8 arrived in 2007, it rewrote what people believed Audi could build. The body was low and wide, the 4.2-liter V8 sat in the middle of the car, and power went to all 4 wheels. The manual version carried an exposed metal gate, so every shift clicked through a slot in the manner of classic Italian exotics. Road & Track timed one to 60 mph in 4.0 seconds and praised how easy it was to live with, despite a test weight of 3,580 lb (1,624 kg).",
       "That blend of pace and good manners is the R8's real gift. The clutch is light, the shift is easy, and the car is as content in city traffic as it is on an empty back road, with room for a passenger who never signed up for a race car. History has handed it a second role. When the second-generation R8 arrived in 2015, the gated manual stayed behind, and no production sports car has offered a mechanical one since. Ferrari's recent gated revival links its lever to a dual-clutch transmission by wire; the Audi's lever is physically tied to the gearbox."
     ],
     "articles": [
@@ -363,7 +363,7 @@ const CARS = [
     "quick": "The Evora with a supercharger. For 2010 Lotus took the Toyota V6 from 276 hp to 345 hp and gave the S revised suspension, larger brakes and a rear spoiler of its own, and it was the quick Evora until the 400 replaced it in 2015.",
     "story": [
       "The original Evora was praised for its steering and its ride. The S was about speed. Lotus kept the same 3.5-liter Toyota V6, added a supercharger and got 345 hp (350 PS) and 400 Nm (295 lb-ft), and it quoted 4.6 seconds to 60 mph and 172 mph. The S came in both road and track editions.",
-      "The changes went beyond the engine. The S got revised suspension, larger brakes and its own rear spoiler, and Lotus put its weight at 1,437 kg (3,168 lb). In 2015 the Evora 400 replaced both the S and the naturally aspirated car."
+      "The changes went beyond the engine. The S got revised suspension, larger brakes and its own rear spoiler, and Lotus put its weight at 3,168 lb (1,437 kg). In 2015 the Evora 400 replaced both the S and the naturally aspirated car."
     ],
     "match": [
       "Lotus Evora S"
@@ -433,7 +433,7 @@ const CARS = [
     },
     "quick": "The Evora reworked into something harder and faster. Lotus said more than two-thirds of it was new, the supercharged V6 rose to 400 hp, a limited-slip differential came standard with the manual, and it was the most powerful production Lotus yet when it arrived in 2015.",
     "story": [
-      "Lotus revealed the Evora 400 at the 2015 Geneva show, and the name was the headline. The supercharged 3.5-liter Toyota V6 went from the Evora S's 345 hp to 400 hp (406 PS), with torque up to 410 Nm (302 lb-ft), making it the most powerful production Lotus to that point. Lotus said more than two-thirds of the car was new, and the weight fell by 22 kg to 1,415 kg (3,120 lb) unladen. The claims were 4.1 seconds to 60 mph and 186 mph flat out.",
+      "Lotus revealed the Evora 400 at the 2015 Geneva show, and the name was the headline. The supercharged 3.5-liter Toyota V6 went from the Evora S's 345 hp to 400 hp (406 PS), with torque up to 410 Nm (302 lb-ft), making it the most powerful production Lotus to that point. Lotus said more than two-thirds of the car was new, and the weight fell by 22 kg to 3,120 lb (1,415 kg) unladen. The claims were 4.1 seconds to 60 mph and 186 mph flat out.",
       "The changes that mattered most were harder to fit in a brochure. A limited-slip differential came standard with the manual gearbox, and Lotus said the 400 lapped its Hethel test track 6 seconds faster than the car it replaced. It was also the Evora that reopened the American market, and it set the pattern that the Sport 410, the GT430 and finally the US-market Evora GT would keep sharpening until the Emira took over."
     ],
     "articles": [
@@ -513,8 +513,8 @@ const CARS = [
     },
     "quick": "The lighter, sharper Evora. Unveiled at Geneva in 2016 with carbon-fiber body parts and 410 hp, it became the GT410 Sport for Lotus's 70th anniversary and later the softer GT410, the forms in which the 410 hp Evora ran to the end.",
     "story": [
-      "Lotus unveiled the Sport 410 at the 2016 Geneva show as the 400 with the fat trimmed off. Carbon-fiber body parts helped bring the weight to 1,325 kg (2,921 lb) by Lotus's figure, and the supercharged V6 rose to 410 hp (416 PS) with 420 Nm (310 lb-ft). The claims were 3.9 seconds to 60 mph and 190 mph with the manual gearbox, or 174 mph with the automatic.",
-      "For Lotus's 70th anniversary it became the GT410 Sport, lighter again at 1,297 kg (2,859 lb), and the GT410 followed as the softer, more road-focused version, offered with 2 seats or 4. Both kept the 410 hp V6 until the Evora's run ended in 2021."
+      "Lotus unveiled the Sport 410 at the 2016 Geneva show as the 400 with the fat trimmed off. Carbon-fiber body parts helped bring the weight to 2,921 lb (1,325 kg) by Lotus's figure, and the supercharged V6 rose to 410 hp (416 PS) with 420 Nm (310 lb-ft). The claims were 3.9 seconds to 60 mph and 190 mph with the manual gearbox, or 174 mph with the automatic.",
+      "For Lotus's 70th anniversary it became the GT410 Sport, lighter again at 2,859 lb (1,297 kg), and the GT410 followed as the softer, more road-focused version, offered with 2 seats or 4. Both kept the 410 hp V6 until the Evora's run ended in 2021."
     ],
     "match": [
       "Lotus Evora Sport 410",
@@ -588,7 +588,7 @@ const CARS = [
     },
     "quick": "The most extreme Evora. Lotus planned just 60, gave them 430 hp, a dry weight of 1,258 kg and bodywork that could make up to 250 kg of downforce, and called it the most powerful road car it had built to that point.",
     "story": [
-      "Revealed in 2017, the GT430 took what Lotus had learned with the Sport 410 and pushed further. The supercharged V6 made 430 hp (436 PS) and 441 Nm (325 lb-ft) with the manual, the dry weight fell to 1,258 kg (2,773 lb), and the bodywork, wing included, could make up to 250 kg of downforce at top speed. Lotus quoted 3.7 seconds to 60 mph and 190 mph.",
+      "Revealed in 2017, the GT430 took what Lotus had learned with the Sport 410 and pushed further. The supercharged V6 made 430 hp (436 PS) and 441 Nm (325 lb-ft) with the manual, the dry weight fell to 2,773 lb (1,258 kg), and the bodywork, wing included, could make up to 250 kg of downforce at top speed. Lotus quoted 3.7 seconds to 60 mph and 190 mph.",
       "Only 60 were planned. Later in 2017 Lotus added the GT430 Sport, which dropped the big rear wing for less drag and a claimed 196 mph, and Lotus called it the fastest production Lotus yet. In America, the Evora story ended with the GT."
     ],
     "match": [
@@ -657,7 +657,7 @@ const CARS = [
     },
     "quick": "The GT430 without the wing. Lotus took off the big rear wing to cut drag, kept the 430 hp V6, quoted a dry weight of 1,248 kg and 196 mph, and called it the fastest production Lotus yet.",
     "story": [
-      "Later in 2017 Lotus added a second GT430. The Sport kept the same 430 hp (436 PS) supercharged V6 but dropped the tall rear wing, giving up some downforce for less drag. Lotus put its dry weight at 1,248 kg (2,751 lb), about 345 hp per metric ton by its own count, and quoted 196 mph with the manual gearbox, or 174 mph with the automatic.",
+      "Later in 2017 Lotus added a second GT430. The Sport kept the same 430 hp (436 PS) supercharged V6 but dropped the tall rear wing, giving up some downforce for less drag. Lotus put its dry weight at 2,751 lb (1,248 kg), about 345 hp per metric ton by its own count, and quoted 196 mph with the manual gearbox, or 174 mph with the automatic.",
       "That made it, by Lotus's own reckoning, the fastest production Lotus built to that point. Where the wing on the standard GT430 was about lap times, the Sport was about long, fast roads."
     ],
     "articles": [
@@ -729,7 +729,7 @@ const CARS = [
     },
     "quick": "Lotus's bid to build a grown-up car that still felt like a Lotus: a mid-engined 2+2 grand tourer with room for luggage, real comfort and a Toyota V6, and the first of a line Lotus built at Hethel until 2021. The line survived its maker's near-collapse, improved almost every year, and earned a reputation for some of the finest steering and ride quality of its era.",
     "story": [
-      "Lotus had always excelled at leaving things out, so a refined, practical 2+2 was an awkward assignment. Project Eagle went from clean sheet to show stand in about 27 months and kept the company's essentials intact: a bonded-aluminum tub, double wishbones at every corner and hydraulic power steering at a time when the industry was abandoning it. The engine came from Toyota, a 3.5-liter V6 better known for moving Camrys, which Lotus retuned thoroughly. The original naturally aspirated car made 276 hp and weighed about 1,350 kg (2,976 lb).",
+      "Lotus had always excelled at leaving things out, so a refined, practical 2+2 was an awkward assignment. Project Eagle went from clean sheet to show stand in about 27 months and kept the company's essentials intact: a bonded-aluminum tub, double wishbones at every corner and hydraulic power steering at a time when the industry was abandoning it. The engine came from Toyota, a 3.5-liter V6 better known for moving Camrys, which Lotus retuned thoroughly. The original naturally aspirated car made 276 hp and weighed about 2,976 lb (1,350 kg).",
       "When Lotus nearly collapsed around it after its lavish expansion plans of 2010 fell apart, the Evora carried the brand through while being sharpened: a supercharged S, the 400 that reopened the American market, the lighter Sport 410, the brutal GT430 and finally the US-market GT. Only 6,117 were built, and buyers mostly walked past it toward Porsche showrooms. Those who drove one came away talking about steering that seems to transmit the texture of every surface, a ride that smothers bad pavement and a chassis that signals its limits well before reaching them. The Emira that replaced it is more polished. Plenty of enthusiasts still prefer the Evora."
     ],
     "articles": [
@@ -811,7 +811,7 @@ const CARS = [
     },
     "quick": "A road-registered descendant of Lotus's American race cars, with 302 hp from a turbocharged 2.2-liter 4-cylinder, bolted-on arches over a wider rear track and huge 315-section rear tires. Only about 64 were built, and it is the late Esprit collectors want most.",
     "story": [
-      "The Sport 300 was born on American racetracks. Lotus's X180R Esprits won races in SCCA World Challenge and IMSA's supercar series, and this car carried that hardware onto the road: a stiffened chassis, a rear track widened by 50 mm with arches to cover it, AP Racing brakes, staggered 16- and 17-inch wheels and a limited-slip differential the cheaper S4S never received. Thinner composite panels and a stripped cabin cut the weight to 1,243 kg (2,738 lb), and a hybrid turbocharger pulled 302 hp from just 2.2 liters, a remarkable output per liter for 1993.",
+      "The Sport 300 was born on American racetracks. Lotus's X180R Esprits won races in SCCA World Challenge and IMSA's supercar series, and this car carried that hardware onto the road: a stiffened chassis, a rear track widened by 50 mm with arches to cover it, AP Racing brakes, staggered 16- and 17-inch wheels and a limited-slip differential the cheaper S4S never received. Thinner composite panels and a stripped cabin cut the weight to 2,738 lb (1,243 kg), and a hybrid turbocharger pulled 302 hp from just 2.2 liters, a remarkable output per liter for 1993.",
       "It is not an easy car. Boost arrives in earnest only near 5,000 rpm, so the wrong gear leaves it sluggish and the right one makes it ferocious; Autocar's in-gear times swung from lazy to Viper-quick purely on the driver's choice of ratio. The shift is heavy, the visibility poor and the cabin bare. But the steering, still cited decades later as one of the finest power-assisted systems ever fitted to a road car, and a nose that bites the instant the wheel moves explain why this is the Esprit enthusiasts dream about. Surprisingly, it rides well, too."
     ],
     "articles": [
@@ -898,7 +898,7 @@ const CARS = [
     },
     "quick": "The Sport 300's engine and bodywork over the regular S4's suspension and cabin, for considerably less money. It was heavier and lacked the limited-slip differential, yet its broader torque made it quicker to 60 mph in period magazine tests and far easier to live with on real roads.",
     "story": [
-      "Launched in late 1994, the S4S was Lotus reading the market well. It took the turbocharged 2.2-liter 4-cylinder from the Sport 300, wrapped it in the same wide-arched body, then added the softer suspension, leather and walnut of the standard S4. On paper it should have been the lesser car: 1,460 kg (3,219 lb), or 217 kg (478 lb) more than the Sport 300, with 2 fewer horsepower and no limited-slip differential. Yet its 290 lb-ft peaked at 3,600 rpm, 800 rpm lower, and Motor Sport recorded 0-60 mph in 4.6 seconds.",
+      "Launched in late 1994, the S4S was Lotus reading the market well. It took the turbocharged 2.2-liter 4-cylinder from the Sport 300, wrapped it in the same wide-arched body, then added the softer suspension, leather and walnut of the standard S4. On paper it should have been the lesser car: 3,219 lb (1,460 kg), or 478 lb (217 kg) more than the Sport 300, with 2 fewer horsepower and no limited-slip differential. Yet its 290 lb-ft peaked at 3,600 rpm, 800 rpm lower, and Motor Sport recorded 0-60 mph in 4.6 seconds.",
       "That flexible engine and compliant chassis make it the Esprit best suited to everyday roads. It was not flawless: the cabin is loud, the pedals awkwardly offset, the Renault-derived gearbox slow and imprecise, and testers disagreed sharply about the brakes. In the wet, though, it found traction that seemed impossible for a mid-engined car with this much power, and when it finally slid, it could be caught. Motor Sport's tester, fully expecting ridicule, rated it the most well-rounded British sports car then on sale. With 367 built against roughly 64 Sport 300s, it is also the one an enthusiast might actually find."
     ],
     "articles": [
@@ -988,11 +988,8 @@ const CARS = [
       "the-shape-children-draw"
     ],
     "photo": {
-      "file": "1999 Lotus Esprit V8 type 918.jpg",
-      "credit": "Mr.choppers",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "pos": ""
+      "credit": "Carveyance",
+      "caption": "A silver Esprit V8 at the 2026 Los Angeles Auto Show"
     },
     "match": [
       "Lotus Esprit V8",
@@ -1055,7 +1052,7 @@ const CARS = [
     "successor": null,
     "quick": "A Vauxhall family sedan rebuilt by Lotus with a 377-hp twin-turbo straight-6 and a Corvette ZR-1 gearbox, claimed to reach 176 mph. It set off a national uproar in Britain, was faster than any police car in the country, and ended at 950 cars when a recession emptied the order book.",
     "story": [
-      "In 1990 there was no less likely supercar than a Vauxhall Carlton. Lotus took the executive sedan, enlarged its straight-6 to 3.6 liters and added 2 Garrett turbochargers, a 6-speed manual from the Corvette ZR-1, an Australian limited-slip differential, big AP brakes, fiberglass arch extensions and a rear wing. The result weighed about 1,655 kg (3,650 lb), reached 60 mph in 5.1 seconds and, Vauxhall said, 176 mph. Police chiefs, safety campaigners, a national newspaper and 2 Members of Parliament condemned it, and ram-raiders chose one because nothing in a police fleet could keep up.",
+      "In 1990 there was no less likely supercar than a Vauxhall Carlton. Lotus took the executive sedan, enlarged its straight-6 to 3.6 liters and added 2 Garrett turbochargers, a 6-speed manual from the Corvette ZR-1, an Australian limited-slip differential, big AP brakes, fiberglass arch extensions and a rear wing. The result weighed about 3,650 lb (1,655 kg), reached 60 mph in 5.1 seconds and, Vauxhall said, 176 mph. Police chiefs, safety campaigners, a national newspaper and 2 Members of Parliament condemned it, and ram-raiders chose one because nothing in a police fleet could keep up.",
       "The people who actually drove it told a quieter story. The engine was muted, the clutch brutally heavy and the gearshift slow, and the car produced its enormous speed with so little fuss that period testers found it oddly unexciting. Its brakes were judged the best yet fitted to a road car, it covered 20,000 miles in a long-term test without a fault, and its trunk still swallowed a family's luggage. Time has been kind. Beside modern, software-filtered cars, its unhurried manner now reads as a virtue. Only 950 were built, 320 Carltons and 630 Opel Omegas, every one painted Imperial Green."
     ],
     "articles": [
@@ -1173,7 +1170,7 @@ const CARS = [
     },
     "quick": "The wedge that started it all. Light, simple and powered by a tiny rotary, the first RX-7 went racing straight away and won, taking the top 2 places in its class at Daytona in 1979 and the Spa 24 Hours outright in 1981.",
     "story": [
-      "Mazda launched the RX-7 in 1978 as a light, simple sports car built around a 1.1-liter two-rotor 12A rotary. North American cars were rated at 100 hp, the car weighed about 1,098 kg (2,420 lb), and period figures put 0-60 mph at about 9.2 seconds. Mazda designer Yasuji Oda later described its body as rough-hewn, like a child that had not grown up yet, and yet completely distinctive.",
+      "Mazda launched the RX-7 in 1978 as a light, simple sports car built around a 1.1-liter two-rotor 12A rotary. North American cars were rated at 100 hp, the car weighed about 2,420 lb (1,098 kg), and period figures put 0-60 mph at about 9.2 seconds. Mazda designer Yasuji Oda later described its body as rough-hewn, like a child that had not grown up yet, and yet completely distinctive.",
       "It went racing at once. In its first IMSA GTU season in 1979, RX-7s finished first and second in class at the 24 Hours of Daytona and took the championship, and in 1981 a Tom Walkinshaw Racing car won the Spa 24 Hours outright. Mazda built 471,018 of them, and the last, the 1984-85 GSL-SE, used a fuel-injected 1.3-liter 13B with 135 hp."
     ],
     "articles": [],
@@ -1243,7 +1240,7 @@ const CARS = [
     },
     "quick": "Mazda's third RX-7 traded comfort for focus: a twin-turbo rotary, a body stripped of every spare kilogram, and a shape that still looks freshly drawn more than 30 years on. It is the purest expression of Mazda's horse-and-rider ideal, and the one hero of Japan's 1990s sports-car boom that never seems to age.",
     "story": [
-      "The FD began when Mazda asked its engineers to work out what a sports car owes its driver, and the answer turned out to be less. The tiny 13B-REW was tucked low and aft of the front wheels, which let the designers drop the hood and pull the mass inside the wheelbase, and anything that could be lightened was, from the aluminum hood to the suspension arms. The result was a 1,265 kg (2,789 lb) coupe with 255 hp in US trim and a pair of sequential turbos, the second arriving around 4,500 rpm like a door kicked open.",
+      "The FD began when Mazda asked its engineers to work out what a sports car owes its driver, and the answer turned out to be less. The tiny 13B-REW was tucked low and aft of the front wheels, which let the designers drop the hood and pull the mass inside the wheelbase, and anything that could be lightened was, from the aluminum hood to the suspension arms. The result was a 2,789 lb (1,265 kg) coupe with 255 hp in US trim and a pair of sequential turbos, the second arriving around 4,500 rpm like a door kicked open.",
       "Its shape, sketched in Mazda's California studio and refined in Hiroshima, is why most people know it, yet the drive is why owners keep them. Brakes, steering and shifter flow together, and smooth hands are rewarded with a rare sense of wearing the car. It was never easy company: the cabin is snug, the rotary is thirsty, and the plumbing under the hood punishes neglect. Exchange rates and a cooling economy cut its American career short, which only makes the survivors more precious. The RX-8 came next, but nothing truly replaced it."
     ],
     "articles": [
@@ -1520,7 +1517,7 @@ const CARS = [
     },
     "quick": "Mazda's first rotary car and the world's first production car with a twin-rotor engine, built by hand in a run of just 343. Light, fast-revving and unlike anything else from Japan in 1967, it proved the Wankel could be made to last.",
     "story": [
-      "The Cosmo Sport existed to settle an argument. Mazda licensed the Wankel engine in 1961, then spent 6 years with a team of 47 engineers under Kenichi Yamamoto fighting the chatter marks that scarred rotor housings, until new apex seals finally beat them. The car built around the result looked ready for orbit, low and long with a tiny glasshouse, and its 982 cc twin-rotor made 110 PS (108 hp) while spinning eagerly toward 9,000 rpm. At about 940 kg (2,075 lb), it felt light and alert in a way few Japanese cars of the day could match.",
+      "The Cosmo Sport existed to settle an argument. Mazda licensed the Wankel engine in 1961, then spent 6 years with a team of 47 engineers under Kenichi Yamamoto fighting the chatter marks that scarred rotor housings, until new apex seals finally beat them. The car built around the result looked ready for orbit, low and long with a tiny glasshouse, and its 982 cc twin-rotor made 110 PS (108 hp) while spinning eagerly toward 9,000 rpm. At about 2,075 lb (940 kg), it felt light and alert in a way few Japanese cars of the day could match.",
       "Mazda never meant the Series I to sell in volume. It built about 30 a month, studied how owners used them, and fed the lessons into a longer, stronger Series II just over a year after launch. The short wheelbase and unassisted brakes ask for respect at speed, but on a winding road the smooth, wailing engine and light nose make it a delight. In 1968 a pair of Cosmos ran an 84-hour race at the Nürburgring, and one finished fourth overall. Every RX-7, the RX-8 and the Le Mans-winning 787B descend from these 343 cars."
     ],
     "articles": [
@@ -1586,7 +1583,7 @@ const CARS = [
     "quick": "A real, rideable three-wheeler that folds into a hard-shell suitcase, built by a handful of Mazda engineers for an in-house ideas contest in 1991. Too heavy for the overhead bin and far too much fun to care, it is the most lighthearted thing Mazda has ever made.",
     "story": [
       "In 1991, riding high on the Miata and a Le Mans win, Mazda invited its staff to dream up new forms of mobility in a company competition called Fantasyard. A team of 7 engineers from the manual-transmission department answered with a motorized suitcase. They found an oversized Samsonite hard case, loaded it with the bones of a small 3-wheeled motorbike, and arranged things so the front wheel, rear wheels and seat could be deployed in under a minute. A 34 cc two-stroke made 1.7 hp, good for about 22 mph.",
-      "As luggage it made no sense. At 32 kg (70 lb) it belonged in the hold, and no security line would wave through a tank of gasoline. That was never the point. The contraption became a media darling, earning extra copies for Europe and the United States, and at a 1991 exhibition it reportedly drew bigger crowds than the Le Mans-winning 787B beside it. The original was later wrecked and the European car has vanished, leaving the US example as the lone survivor of the most cheerful idea Mazda ever let its engineers build."
+      "As luggage it made no sense. At 70 lb (32 kg) it belonged in the hold, and no security line would wave through a tank of gasoline. That was never the point. The contraption became a media darling, earning extra copies for Europe and the United States, and at a 1991 exhibition it reportedly drew bigger crowds than the Le Mans-winning 787B beside it. The original was later wrecked and the European car has vanished, leaving the US example as the lone survivor of the most cheerful idea Mazda ever let its engineers build."
     ],
     "articles": [
       "now-boarding"
@@ -1655,7 +1652,7 @@ const CARS = [
     },
     "quick": "A modest Mazda subcompact with a party trick: a fabric roof that slides back over almost the entire cabin. Light, cheap and roomy for its size, it handed the open sky to people shopping for an economy car.",
     "story": [
-      "The 121 Canvas Top took an ordinary 3-door hatchback and swapped most of its roof for a reinforced fabric panel running on rails. Because the pillars and roof rails stayed put, the body kept its stiffness, the hatch kept working and the rear seats kept their room, yet one pull on the canvas turned the cabin into something close to a convertible. Mazda kept going: the rear bench slid and reclined, so the 190-liter cargo bay could stretch to 420 liters, all in a car about 3.48 m long that weighed only 775 kg (1,708 lb).",
+      "The 121 Canvas Top took an ordinary 3-door hatchback and swapped most of its roof for a reinforced fabric panel running on rails. Because the pillars and roof rails stayed put, the body kept its stiffness, the hatch kept working and the rear seats kept their room, yet one pull on the canvas turned the cabin into something close to a convertible. Mazda kept going: the rear bench slid and reclined, so the 190-liter cargo bay could stretch to 420 liters, all in a car about 3.48 m long that weighed only 1,708 lb (775 kg).",
       "With 67 hp from a 1.3-liter four it was never quick, but its lightness made it lively, and the 5-speed manual let it make the most of every horse. The real reward came on a warm day with the roof back, when low speeds felt like an occasion rather than a compromise. Owners in Europe, Australia and Hong Kong grew fiercely attached, and the simple drivetrain has a name for going the distance; the canvas is what needs watching, since old roofs stretch, crack and leak. The 4-door 121 that followed kept a canvas top but lost much of the original's cheer."
     ],
     "articles": [
@@ -1801,7 +1798,7 @@ const CARS = [
     "quick": "A compact minivan with 6 seats, 2 sliding doors, a Mazda3-based chassis and, for a few years in America, a manual gearbox. Too small and too sensible for its moment, it now looks like the clever, cheap adventure wagon buyers spent the next decade wishing for.",
     "story": [
       "The Mazda5 squeezed 3 rows and 6 seats into a body about 180 inches long, roughly the size the very first American minivans had been before the breed ballooned. Its seats ran 2+2+2, so nobody rode in a cramped middle spot, and the doors on both sides slid back to open wide in parking spaces where a hinged door would scrape the neighbor. Underneath lay Mazda3 hardware, multilink rear suspension included, so it turned in like a tall hatchback, and Car and Driver hustled a 2012 6-speed manual to 60 mph in 8.3 seconds.",
-      "Power was the weak spot. Its 157 hp works hard in a 1,570 kg (3,457 lb) van with 6 people aboard, and highway passing takes planning. Timing was the bigger problem: it reached American showrooms just as buyers fell for crossovers, Mazda barely advertised it, and the CX-5 soon outsold it in the same dealerships. Mazda dropped it in the US after 2015, while the Premacy lived on in Japan, where it had also been offered with four-wheel drive and even a hydrogen-burning rotary. Used ones now cost little, which makes them superb small campers and family haulers."
+      "Power was the weak spot. Its 157 hp works hard in a 3,457 lb (1,570 kg) van with 6 people aboard, and highway passing takes planning. Timing was the bigger problem: it reached American showrooms just as buyers fell for crossovers, Mazda barely advertised it, and the CX-5 soon outsold it in the same dealerships. Mazda dropped it in the US after 2015, while the Premacy lived on in Japan, where it had also been offered with four-wheel drive and even a hydrogen-burning rotary. Used ones now cost little, which makes them superb small campers and family haulers."
     ],
     "articles": [
       "sliding-doors"
@@ -2106,7 +2103,7 @@ const CARS = [
     "successor": null,
     "quick": "Mitsubishi's early-1990s technology flagship, a twin-turbo grand tourer that arrived with all-wheel drive, four-wheel steering, moving aerodynamics and a switchable exhaust when no rival offered even half that list. Heavy, complicated and ferocious off the line, it was the Japanese GT that tried to do everything at once, and for a few years it even folded its own hard roof into the trunk.",
     "story": [
-      "Every great Japanese sports car of its era chose a specialty: lightness, balance, a mid-mounted engine. The 3000GT refused to choose. Under its long, low body lived a 3.0-liter V6 with a turbocharger for each bank, rear-biased all-wheel drive, rear wheels that steered up to 1.5 degrees at speed, and a front air dam and rear wing that moved on their own above 50 mph. Floor it and there is no wheelspin and no tail to catch, just a crouch, a turbo whistle and a horizon arriving early. Ask it to dart through a slalom, though, and all 1,695 kg (3,737 lb) make themselves known.",
+      "Every great Japanese sports car of its era chose a specialty: lightness, balance, a mid-mounted engine. The 3000GT refused to choose. Under its long, low body lived a 3.0-liter V6 with a turbocharger for each bank, rear-biased all-wheel drive, rear wheels that steered up to 1.5 degrees at speed, and a front air dam and rear wing that moved on their own above 50 mph. Floor it and there is no wheelspin and no tail to catch, just a crouch, a turbo whistle and a horizon arriving early. Ask it to dart through a slalom, though, and all 3,737 lb (1,695 kg) make themselves known.",
       "That mass defines it. It was built to devour interstates rather than dissect hairpins, and does so magnificently. Its Dodge Stealth twin wore a Chrysler-drawn face, and the 1995 Spyder became the first car sold in America since Ford's 1950s Skyliner with a solid roof that stowed itself at the press of a switch. As a strong yen and the SUV boom squeezed the class, Mitsubishi peeled away gadgets to hold the price, yet the 3000GT outlasted the Supra, RX-7 and 300ZX in American showrooms. The shape has only improved with age. Values have barely noticed."
     ],
     "articles": [
@@ -2192,7 +2189,7 @@ const CARS = [
     "quick": "Subaru's Giugiaro-styled luxury coupe, a slippery all-wheel-drive grand tourer with a 230 hp flat-6 and glass that curves up into the roof. Superbly built and lovely on a long trip, it was undone by an automatic-only gearbox, split side windows and a price far above anything Subaru had sold before.",
     "story": [
       "The SVX was conceived in Japan's bubble years and born into the hangover. Ital Design drew a long, smooth wedge with a 0.29 drag coefficient and a glass canopy flowing from the doors into the roof, and Subaru put it into production almost exactly as the 1989 show car looked. Underneath sat a new 3.3-liter flat-6 and standard all-wheel drive, plus thoughtful little touches such as wipers that sped up with the car. The famous windows were the compromise: the curved panes could not drop into such shallow doors, so only an inset section rolls down, leaving a permanent ledge of glass and rubber across the opening.",
-      "On the road it is a 1,639 kg (3,614 lb) long-distance express, hushed at 80 mph, unbothered by weather and far happier cruising than attacking. The 4-speed automatic, the only gearbox offered, dulled its pace, and it was priced alongside quicker, more prestigious coupes. Subaru hoped to sell 10,000 a year in America and managed 14,257 in total. Yet an SVX won the 1991 Alcan Winter Rally, a regularity event that rewards steady, precise pace over hundreds of frozen miles, and it still turns heads at any gathering."
+      "On the road it is a 3,614 lb (1,639 kg) long-distance express, hushed at 80 mph, unbothered by weather and far happier cruising than attacking. The 4-speed automatic, the only gearbox offered, dulled its pace, and it was priced alongside quicker, more prestigious coupes. Subaru hoped to sell 10,000 a year in America and managed 14,257 in total. Yet an SVX won the 1991 Alcan Winter Rally, a regularity event that rewards steady, precise pace over hundreds of frozen miles, and it still turns heads at any gathering."
     ],
     "articles": [
       "the-brightest-star"
@@ -2268,7 +2265,7 @@ const CARS = [
     "quick": "A Ford-styled, Mazda-engineered front-drive coupe with a 2.5-liter V6 and a chassis good enough to beat the Prelude, Eclipse, Corrado and its own Mazda MX-6 cousin in a 1993 Car and Driver comparison. Born from a plan to replace the Mustang, it became a quiet cult favorite for drivers who prize balance over brute force.",
     "story": [
       "The Probe began as Ford's idea for a modern, front-drive Mustang, until Mustang loyalists made their feelings known and the pony car kept driving its rear wheels. The coupe carried on under a name borrowed from a series of Ford aerodynamic concepts, built beside the Mazda MX-6 and 626 at Flat Rock, Michigan. The second generation, launched for 1993, swapped the first car's sharp edges for smooth, sculpted curves and hidden door handles, and the GT carried Mazda's eager 2.5-liter, 24-valve V6 with 164 hp.",
-      "What made it special was the way it drove. With independent suspension at every corner, 16-inch wheels and steering that talked back, it turned in cleanly and stayed composed at a pace that rewarded a skilled driver without scaring anyone else. At roughly 1,315 kg (2,900 lb) it never needed huge power to be fun, though a little more would have been welcome. The name invited snickers, the cheaper Escort GT crowded it from below, Mazda hardware kept costs high and the SUV boom drained the coupe market. Production ended in 1997, and the people who owned one still miss it."
+      "What made it special was the way it drove. With independent suspension at every corner, 16-inch wheels and steering that talked back, it turned in cleanly and stayed composed at a pace that rewarded a skilled driver without scaring anyone else. At roughly 2,900 lb (1,315 kg) it never needed huge power to be fun, though a little more would have been welcome. The name invited snickers, the cheaper Escort GT crowded it from below, Mazda hardware kept costs high and the SUV boom drained the coupe market. Production ended in 1997, and the people who owned one still miss it."
     ],
     "articles": [
       "a-golden-relic"
@@ -2412,7 +2409,7 @@ const CARS = [
     },
     "quick": "Infiniti's FX45 put a 315 hp V8 and sports-car proportions on a rear-drive-based crossover, years before coupe-roofed performance SUVs became a category. Quick, sharp-handling and startling to look at, it was also stiff-riding, thirsty and hard to see out of, and its cheaper V6 sibling won most of its buyers.",
     "story": [
-      "In a parking lot full of upright boxes, the FX looked ready to pounce. Nissan's designers grafted the hefty lower body of an SUV to the low roof and raked glass of a sports GT, then filled the arches with 20-inch wheels when a BMW X5 rode on 17s. Underneath sat the rear-drive FM platform shared with the 350Z and G35, and the FX45 added the Q45 flagship's 4.5-liter V8, rear-biased all-wheel drive and a 54:46 weight split. Car and Driver timed it at 6.3 seconds to 60 mph, quicker than the X5 4.6is and the ML55 AMG, and recorded 0.87 g of grip from a 1,950 kg (4,299 lb) crossover.",
+      "In a parking lot full of upright boxes, the FX looked ready to pounce. Nissan's designers grafted the hefty lower body of an SUV to the low roof and raked glass of a sports GT, then filled the arches with 20-inch wheels when a BMW X5 rode on 17s. Underneath sat the rear-drive FM platform shared with the 350Z and G35, and the FX45 added the Q45 flagship's 4.5-liter V8, rear-biased all-wheel drive and a 54:46 weight split. Car and Driver timed it at 6.3 seconds to 60 mph, quicker than the X5 4.6is and the ML55 AMG, and recorded 0.87 g of grip from a 4,299 lb (1,950 kg) crossover.",
       "On a road that twists and dips it stays improbably flat, though the heavy steering says little and a jumpy throttle makes traffic a chore. The low-profile tires pound over broken pavement, the rear window is a mail slot and the fuel bills never stop. The cheaper, softer FX35, a full second slower, became the one people bought. The FX45 gave way to the stronger FX50 in 2008, and nearly every coupe-roofed performance crossover since has followed the trail it blazed."
     ],
     "articles": [
@@ -2557,7 +2554,7 @@ const CARS = [
     "quick": "The second-generation Pajero, sold as the Montero in America and the Shogun in Britain, turned Mitsubishi's Dakar-winning 4x4 into a global icon, with clever Super Select four-wheel drive and a dashboard pod reading pitch, roll, altitude and heading. Square, tough and built to cross deserts, it is one of the defining off-roaders of the 1990s.",
     "story": [
       "Mitsubishi built the Pajero's reputation in public, winning its class on its Dakar debut in 1983 and eventually taking 12 outright victories. The second generation, launched in 1991, carried that pedigree into a wider, roomier family 4x4 in short- and long-wheelbase forms, with a separate frame, torsion-bar front suspension and a coil-sprung live rear axle. Its party piece was Super Select: a single lever offering rear drive, full-time four-wheel drive that is happy on dry pavement, and locked high and low ranges, with 2H-to-4H shifts allowed at up to 62 mph. Up on the dash, 3 gauges reported tilt, altitude and heading.",
-      "On pavement it is tall and slow; Car and Driver's 1992 Montero SR weighed 1,995 kg (4,399 lb), made 151 hp and needed 12.2 seconds to reach 60 mph. Off pavement the story flips. The low range is short, the view out superb, and the side-hinged rear door with its built-in tool kit makes loading on a slope easy. It became a fixture at Japanese ski resorts, spawned the wild Pajero Evolution, and handed the name to successors that ran until 2021."
+      "On pavement it is tall and slow; Car and Driver's 1992 Montero SR weighed 4,399 lb (1,995 kg), made 151 hp and needed 12.2 seconds to reach 60 mph. Off pavement the story flips. The low range is short, the view out superb, and the side-hinged rear door with its built-in tool kit makes loading on a slope easy. It became a fixture at Japanese ski resorts, spawned the wild Pajero Evolution, and handed the name to successors that ran until 2021."
     ],
     "articles": [
       "three-dials-and-a-swing-gate"
@@ -2638,7 +2635,7 @@ const CARS = [
     "quick": "Isuzu's second-generation Trooper was a tall, square, body-on-frame 4x4 that beat the Jeep Grand Cherokee and Ford Explorer to win Car and Driver's 1992 sport-utility comparison. Vast inside, stiff and tough, it was respected enough to be rebadged by Honda, Acura, Opel, Vauxhall, Holden and others, yet it never escaped its plain looks or a disputed 1996 Consumer Reports safety rating.",
     "story": [
       "The Trooper was older than the Pajero, 4Runner and Pathfinder, and by its 1992 redesign it had grown into something remarkably complete. A separate ladder frame carried double-wishbone torsion-bar front suspension and a coil-sprung live rear axle on multiple links, a big step up in ride over the old leaf springs. The 3.2-liter V6 made up to 190 hp, later 215 from a 3.5, and from 1998 BorgWarner's Torque On Demand fed the front axle automatically whenever the rear wheels slipped. Behind a 2-piece side-hinged rear door waited 117.8 cubic feet of cargo space.",
-      "Car and Driver judged its structure so stiff that everything else worked better, and on the road it steered and gripped more convincingly than its height suggested. The magazine's 1992 Trooper LS, at 1,940 kg (4,280 lb), still beat a Montero to 60 mph by nearly 2 seconds. What it lacked was a legend: no desert wins, no heritage, just plain looks. When Consumer Reports rated it Not Acceptable in 1996 after its avoidance-maneuver test, a long legal fight followed and American sales never recovered. The Trooper left the US after 2002, and owners still run them past 300,000 miles."
+      "Car and Driver judged its structure so stiff that everything else worked better, and on the road it steered and gripped more convincingly than its height suggested. The magazine's 1992 Trooper LS, at 4,280 lb (1,940 kg), still beat a Montero to 60 mph by nearly 2 seconds. What it lacked was a legend: no desert wins, no heritage, just plain looks. When Consumer Reports rated it Not Acceptable in 1996 after its avoidance-maneuver test, a long legal fight followed and American sales never recovered. The Trooper left the US after 2002, and owners still run them past 300,000 miles."
     ],
     "articles": [
       "three-dials-and-a-swing-gate"
@@ -2717,7 +2714,7 @@ const CARS = [
     "quick": "Subaru's BRAT was a small, car-based four-wheel-drive pickup with a flat-4, a cheeky acronym and, in North America, 2 rear-facing seats bolted into its bed. Cheap, tough and endlessly likable, it became a cult classic and the spiritual ancestor of the Baja.",
     "story": [
       "Built on the Leone wagon's underpinnings, the BRAT, short for Bi-drive Recreational All-terrain Transporter, reached America in 1978 as a light, simple pickup with selectable four-wheel drive and a boxer engine of 1.6 liters, later 1.8. Its most famous feature was a matter of paperwork. Imported light trucks faced a 25 percent tariff, so Subaru carpeted the bed and welded in 2 rear-facing plastic jump seats, and the BRAT entered as a passenger car instead. Riders sat backward in the open air, which was every bit as much fun as it sounds.",
-      "With 73 hp in later form and roughly 1,000 kg (2,200 lb) to carry, it was never quick, but it went almost anywhere and refused to quit, which won it a loyal following and at least one famous owner: Ronald Reagan kept a 1978 BRAT at his Santa Barbara ranch for years. Tamiya even turned it into a radio-control kit. The jump seats disappeared after 1985, North American sales ended in 1987, and production for other markets carried on until 1994. Values are climbing now, and a clean one draws a crowd wherever it parks."
+      "With 73 hp in later form and roughly 2,200 lb (1,000 kg) to carry, it was never quick, but it went almost anywhere and refused to quit, which won it a loyal following and at least one famous owner: Ronald Reagan kept a 1978 BRAT at his Santa Barbara ranch for years. Tamiya even turned it into a radio-control kit. The jump seats disappeared after 1985, North American sales ended in 1987, and production for other markets carried on until 1994. Values are climbing now, and a clean one draws a crowd wherever it parks."
     ],
     "articles": [
       "girls-know-best"
@@ -3435,7 +3432,7 @@ const CARS = [
     },
     "quick": "The first water-cooled 911, and for years the one purists loved to mock for its Boxster parts and teardrop headlights. It was also the car that rebuilt the 911 for the modern era and set the template every later generation has followed.",
     "story": [
-      "Porsche did not give up air cooling on a whim. By the early 1990s the company was fighting for its independence, and the old engine could no longer meet emissions and power targets, so the 996 was engineered from scratch alongside the Boxster, sharing its front structure, much of its cabin and its headlamps to split the cost. It was longer, roomier, safer and far stiffer than the 993, yet around 50 kg (110 lb) lighter, and its new 3.4-liter flat-six made 300 PS, as much as the old 911 Turbo 3.3.",
+      "Porsche did not give up air cooling on a whim. By the early 1990s the company was fighting for its independence, and the old engine could no longer meet emissions and power targets, so the 996 was engineered from scratch alongside the Boxster, sharing its front structure, much of its cabin and its headlamps to split the cost. It was longer, roomier, safer and far stiffer than the 993, yet around 110 lb (50 kg) lighter, and its new 3.4-liter flat-six made 300 PS, as much as the old 911 Turbo 3.3.",
       "Purists hated the look and the shared parts, and the Carrera's M96 engine picked up a lasting reputation for intermediate-shaft bearing failures. Behind the wheel, though, it is plainly a 911: hydraulic steering rich in detail, a rear-mounted six that helps the car rotate and then hook up, and far more forgiveness at the limit than any earlier generation. It also gave birth to the first GT3 and a Mezger-engined Turbo. Porsche built 175,262 of them, and time is slowly turning the least loved modern 911 into a respected one."
     ],
     "articles": [
@@ -3526,7 +3523,7 @@ const CARS = [
     ],
     "quick": "The 3.0-liter air-cooled 911 that carried Porsche through years when its own leadership expected the line to end. Light, unassisted and honest, it is the classic 911 that still asks to be driven rather than displayed, and a rented, privately entered 3.0-liter 911 won the 1978 Monte Carlo Rally.",
     "story": [
-      "The SC replaced both the 2.7-liter 911 and the Carrera 3.0 with one simplified, durable 3.0-liter flat-six, at a moment when Porsche's management saw the 911 as yesterday's car. In European form it made 180 PS without the catalytic converters and power losses that dulled American models, and a European Targa weighs only about 1,210 kg (2,670 lb). There is no power steering and no ABS, nothing between driver and road but a slim wheel, a long-throw 915 gearbox and a lot of honest feedback.",
+      "The SC replaced both the 2.7-liter 911 and the Carrera 3.0 with one simplified, durable 3.0-liter flat-six, at a moment when Porsche's management saw the 911 as yesterday's car. In European form it made 180 PS without the catalytic converters and power losses that dulled American models, and a European Targa weighs only about 2,670 lb (1,210 kg). There is no power steering and no ABS, nothing between driver and road but a slim wheel, a long-throw 915 gearbox and a lot of honest feedback.",
       "It clatters awake, pulls cleanly from low revs and turns hard and vocal toward 5,500 rpm, while the unassisted steering reports every change in grip. Keep the throttle steady through a bend and the weight over the rear wheels works in the driver's favor; lift suddenly and the car makes clear where the engine lives. Its toughness was proved in January 1978, when Jean-Pierre Nicolas took a rented, Group 4 3.0-liter 911 through the snow to win the Monte Carlo Rally. Long ignored, the SC is now prized as the air-cooled 911 that can actually be used."
     ],
     "articles": [
@@ -3604,7 +3601,7 @@ const CARS = [
     },
     "quick": "A lighter, lowered, stripped-out 968 for drivers who wanted the drive and nothing else, with a 3.0-liter four, a rear transaxle and near-perfect balance. Walter Röhrl is widely quoted calling it the best-handling Porsche he ever drove, and not one was sold new in America.",
     "story": [
-      "By the early 1990s the 968 was being written off as a facelifted 944 with a bigger price, even though it was more than 80 percent new and carried the largest four-cylinder engine in any production car. Porsche answered with the Club Sport for 1993. The rear seats, power windows and mirrors, most of the sound deadening and the airbag wheel all went; fixed-back Recaro buckets, 17-inch Cup wheels and a 20 mm lower ride height arrived. Weight dropped to 1,320 kg (2,910 lb), and Porsche quietly understated the performance to avoid paying for fresh type approval.",
+      "By the early 1990s the 968 was being written off as a facelifted 944 with a bigger price, even though it was more than 80 percent new and carried the largest four-cylinder engine in any production car. Porsche answered with the Club Sport for 1993. The rear seats, power windows and mirrors, most of the sound deadening and the airbag wheel all went; fixed-back Recaro buckets, 17-inch Cup wheels and a 20 mm lower ride height arrived. Weight dropped to 2,910 lb (1,320 kg), and Porsche quietly understated the performance to avoid paying for fresh type approval.",
       "Its speed lives in the chassis rather than the engine. With the engine up front and the gearbox at the back, the mass sits almost exactly midway, the steering builds weight progressively, and the car commits to a line early and stays faithful to it. Britain's Performance Car named it Performance Car of the Year for 1993. Production counts are disputed, from about 1,400 to just over 1,900, and none were sold new in the US. When it ended in 1995, the front-engined, four-cylinder Porsche ended with it."
     ],
     "articles": [
@@ -4075,7 +4072,7 @@ const CARS = [
     },
     "quick": "The X350 XJR looked like a gentle update of the car it replaced, but under the familiar shape sat an all-aluminum body, a 390-hp supercharged V8 and adaptive air suspension. Bigger than the old XJR yet lighter, it is one of the great sleepers of the 2000s.",
     "story": [
-      "Jaguar's 2003 XJ was a radical car in a conservative suit. Its monocoque was aluminum throughout, bonded and riveted using methods borrowed from aerospace, and the shell was about 40 percent lighter and 50 percent stiffer than the steel one before it. The XJR added a supercharged 4.2-liter V8 with 390 hp, a 6-speed ZF automatic and air springs at every corner. It was longer, taller and roomier than the X308 and still weighed less, at 1,791 kg (3,948 lb). Car and Driver timed one at 4.8 seconds to 60 mph, then drove it 40,000 miles and found it slightly quicker at the end.",
+      "Jaguar's 2003 XJ was a radical car in a conservative suit. Its monocoque was aluminum throughout, bonded and riveted using methods borrowed from aerospace, and the shell was about 40 percent lighter and 50 percent stiffer than the steel one before it. The XJR added a supercharged 4.2-liter V8 with 390 hp, a 6-speed ZF automatic and air springs at every corner. It was longer, taller and roomier than the X308 and still weighed less, at 3,948 lb (1,791 kg). Car and Driver timed one at 4.8 seconds to 60 mph, then drove it 40,000 miles and found it slightly quicker at the end.",
       "Hardly anyone noticed. The styling stayed close to tradition, partly because Ford, which owned Jaguar, feared upsetting loyal buyers, and the 2007 facelift with its fake fender vents won few converts. The result is a car that conceals its ability almost completely. It rides with remarkable calm, steers like something smaller and asks only for a healthy air suspension in return. For a driver who wants pace without announcement, few sedans of its era do the job better."
     ],
     "articles": [
@@ -4232,7 +4229,7 @@ const CARS = [
     "quick": "Mercedes-Benz's 1989 SL turned a luxury roadster into an engineering showcase, with a pop-up roll bar, seat-mounted belts, a power top and, in the SL500, a quad-cam 5.0-liter V8. Heavy, quiet and almost impossible to ruffle at speed, it has aged into one of the most admired open cars of its decade.",
     "story": [
       "The R129 replaced the long-running R107 in 1989, and it arrived as a showcase of what Mercedes-Benz could do when it treated safety as seriously as speed. A roll bar hid behind the seats and sprang up in a fraction of a second if sensors detected a rollover, the belts were built into the seat frames, and the soft top stowed itself on hydraulics. The 500 SL, later renamed SL500, used a 5.0-liter V8 of about 315 hp, good for roughly 6.3 seconds to 60 mph and a limited 155 mph. In 1991 Princess Diana swapped a Jaguar for a red one, and the outcry in Britain sent it back to Germany within a year.",
-      "At about 1,890 kg (4,165 lb), it never pretends to be nimble. The recirculating-ball steering filters more than it tells, and on a tight, wet lane the car feels large. Give it an open highway, though, and it settles into a calm that few open cars of any era can match. Age brings costs, chiefly crumbling wiring insulation on mid-1990s cars and leaking top hydraulics. For years it was simply too common to feel special. Clean examples are now being bought as classics."
+      "At about 4,165 lb (1,890 kg), it never pretends to be nimble. The recirculating-ball steering filters more than it tells, and on a tight, wet lane the car feels large. Give it an open highway, though, and it settles into a calm that few open cars of any era can match. Age brings costs, chiefly crumbling wiring insulation on mid-1990s cars and leaking top hydraulics. For years it was simply too common to feel special. Clean examples are now being bought as classics."
     ],
     "articles": [
       "tuxedo-and-smoking-jacket"
@@ -4914,7 +4911,7 @@ const CARS = [
     "successor": null,
     "quick": "The assassin, here for one thing and you're it. Slashes and vents that did real work, a 406 bhp Speed Six, a built-in roll cage and only 211 made before the Blackpool factory closed. The best way a company could have gone out.",
     "story": [
-      "The Sagaris took the T350 coupe and went to war with it. Its slashed fenders and hood vents were not theater, and its integral FIA roll cage came standard. TVR's 4.0-liter Speed Six made 406 bhp, and the company claimed 0-60 mph in 3.7 seconds and more than 185 mph from a car weighing 1,078 kg (2,377 lb).",
+      "The Sagaris took the T350 coupe and went to war with it. Its slashed fenders and hood vents were not theater, and its integral FIA roll cage came standard. TVR's 4.0-liter Speed Six made 406 bhp, and the company claimed 0-60 mph in 3.7 seconds and more than 185 mph from a car weighing 2,377 lb (1,078 kg).",
       "In July 2004 TVR was sold to Nikolai Smolenski, and the Blackpool factory closed in 2006. Only 211 Sagaris were built. It was the ultimate expression of Blackpool's rebellion, and it arrived just in time to say goodbye."
     ],
     "articles": [
@@ -4977,17 +4974,14 @@ const CARS = [
     "quick": "Chevrolet brings back its most storied badge on the mid-engine Corvette, pairing a naturally aspirated 6.7-liter V8 and 535 hp with the wide-body look. It is built for the driver who wants one car for back roads, long weekends and the occasional track day, and it makes a strong case that anything more would be excess.",
     "story": [
       "Behind the seats of this thoroughly modern car sits a deliberately old-school heart: a 6.7-liter V8 with no turbochargers and no hybrid help, making 535 hp and 520 lb-ft and sending it all to the rear wheels through an 8-speed dual-clutch gearbox. This is the rear-drive Grand Sport, without the electric front axle of the Grand Sport X, and wearing Z52 track hardware and semi-slick tires it has reached 60 mph in 2.7 seconds in Car and Driver's hands. On ordinary road rubber it is still savagely quick.",
-      "The early reviews split in a revealing way. Some testers praised how completely it involves the driver and how calmly its adaptive dampers deal with bumps, while Edmunds found it barely quicker than the cheaper Stingray and wished the steering said more. That tension is the whole debate. What the Grand Sport really sells is the wider body, the bigger tires and a sense of occasion every time the V8 fires, all in a car that tipped Edmunds' scales at 1,714 kg (3,778 lb). For most drivers, most of the time, it leaves very little to wish for."
+      "The early reviews split in a revealing way. Some testers praised how completely it involves the driver and how calmly its adaptive dampers deal with bumps, while Edmunds found it barely quicker than the cheaper Stingray and wished the steering said more. That tension is the whole debate. What the Grand Sport really sells is the wider body, the bigger tires and a sense of occasion every time the V8 fires, all in a car that tipped Edmunds' scales at 3,778 lb (1,714 kg). For most drivers, most of the time, it leaves very little to wish for."
     ],
     "articles": [
       "daily-double"
     ],
     "photo": {
-      "file": "Chevrolet Corvette Grand Sport Coupé (C8, 2026) (55208173086).jpg",
-      "credit": "Charles from Port Chester, New York",
-      "license": "CC0",
-      "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
-      "pos": ""
+      "credit": "Carveyance",
+      "caption": "A gray Grand Sport convertible at the 2026 Los Angeles Auto Show"
     },
     "match": [
       "Chevrolet Corvette Grand Sport"
@@ -5127,7 +5121,7 @@ const CARS = [
     },
     "quick": "The American Club Racer package took Dodge's 8.0-liter V10 coupe and gave it race-car springs, forged wheels, 5-point harnesses and a little extra power. It is the Viper at its most uncompromising: savage out of corners, demanding under braking and entirely uninterested in making friends.",
     "story": [
-      "A second-generation Viper GTS was never a gentle thing, and the ACR package made sure nobody mistook it for one. Dodge added freer-breathing intake filtration, monotube dampers, springs borrowed from the GTS-R racer at more than twice the standard rates, 18-inch forged BBS wheels that trimmed unsprung weight and a set of 5-point harnesses. The result made 460 hp and 500 lb-ft from its 8.0-liter V10, carried roughly 1,540 kg (3,400 lb), and drove its huge rear tires with a ferocity few road cars of the day could approach.",
+      "A second-generation Viper GTS was never a gentle thing, and the ACR package made sure nobody mistook it for one. Dodge added freer-breathing intake filtration, monotube dampers, springs borrowed from the GTS-R racer at more than twice the standard rates, 18-inch forged BBS wheels that trimmed unsprung weight and a set of 5-point harnesses. The result made 460 hp and 500 lb-ft from its 8.0-liter V10, carried roughly 3,400 lb (1,540 kg), and drove its huge rear tires with a ferocity few road cars of the day could approach.",
       "Driving one quickly is an exercise in commitment. The long hood hides the car's extremities, the brakes want total conviction, and the V10's torque arrives in a great rolling surge that rewards precision and punishes hesitation, although a surprisingly progressive throttle helps. Lined up against a Corvette Z06 and a Mustang Cobra R, it is the one with the most raw speed and the slimmest margin for error. That is the ACR's appeal in a sentence: it never meets the driver halfway, and the drivers who love it would not want it to."
     ],
     "articles": [
@@ -5206,7 +5200,7 @@ const CARS = [
     "quick": "Ford's Special Vehicle Team built just 300 of these stripped, winged, side-piped Mustangs around a hand-assembled 5.4-liter DOHC V8. Loud, heavy and proudly unsubtle, it is a homologation special that would always rather shout than whisper.",
     "story": [
       "The 2000 Cobra R is a Mustang with everything nonessential thrown out and everything aggressive bolted on. There is no radio, no air conditioning and no back seat. Instead there is a towering rear wing, a chin splitter, side-exit exhausts that flood the cabin with noise, big Brembo front brakes and a 5.4-liter DOHC V8 strengthened with tougher connecting rods, larger valves and a racing oil pan. Ford rated it at 385 hp and 385 lb-ft, figures plenty of owners suspected were on the modest side, and sent the lot through a 6-speed manual.",
-      "On a road course it shows a split personality. Under braking it is stable and honest, and in slow, tight corners it lets a driver lean on it without fear of a nasty surprise. In fast sweepers the 1,630 kg (3,590 lb) on an aging platform makes itself felt, the steering feels slow and heavily assisted, and the independent rear can hop when the power lands. None of that dims the attraction. Only 300 were built, and each one is proof that Ford's engineers badly wanted to go racing, flaws and all."
+      "On a road course it shows a split personality. Under braking it is stable and honest, and in slow, tight corners it lets a driver lean on it without fear of a nasty surprise. In fast sweepers the 3,590 lb (1,630 kg) on an aging platform makes itself felt, the steering feels slow and heavily assisted, and the independent rear can hop when the power lands. None of that dims the attraction. Only 300 were built, and each one is proof that Ford's engineers badly wanted to go racing, flaws and all."
     ],
     "articles": [
       "all-for-one"
@@ -5275,7 +5269,7 @@ const CARS = [
     },
     "quick": "The C5 Z06 was the lightest, sharpest Corvette of its generation, and for 2002 its LS6 V8 climbed to 405 hp. Balanced, talkative and easy to drive at the limit, it showed that a Corvette could win with finesse rather than brute force.",
     "story": [
-      "For 2002 Chevrolet sent the Z06's LS6 back to the engineers and got 20 more horsepower in return, for 405 hp and 400 lb-ft from 5.7 liters. A more aggressive camshaft did half the work, helped by hollow-stem valves, a smoother intake tract and the removal of 2 small catalytic converters that were no longer needed. The chassis was sharpened in step, with a thicker front anti-roll bar, retuned rear dampers and lighter wheels that brought the car down to 1,415 kg (3,118 lb).",
+      "For 2002 Chevrolet sent the Z06's LS6 back to the engineers and got 20 more horsepower in return, for 405 hp and 400 lb-ft from 5.7 liters. A more aggressive camshaft did half the work, helped by hollow-stem valves, a smoother intake tract and the removal of 2 small catalytic converters that were no longer needed. The chassis was sharpened in step, with a thicker front anti-roll bar, retuned rear dampers and lighter wheels that brought the car down to 3,118 lb (1,415 kg).",
       "What makes the Z06 special is how little it demands of the person behind the wheel. With the transmission mounted at the rear axle, its weight is spread evenly, so it turns in eagerly, stays settled when trail-braked deep into a corner and reports clearly through the steering. Switch the electronics off and the tail grows lively, a fair price for all that agility. The seats are flat and the fuel-saving first-to-fourth skip-shift is a nuisance, yet as a car to drive to work all week and take to a track on the weekend, it set the template every later Z06 has followed."
     ],
     "articles": [
@@ -5486,7 +5480,7 @@ const CARS = [
     },
     "quick": "Cadillac gave its mid-size sedan the Corvette Z06's supercharged V8 at 640 hp and took the fight to BMW and Mercedes on their own ground. Lighter than its German rivals and fast enough on a racetrack to embarrass 2-seat sports cars, it remains the most menacing sedan Cadillac has built.",
     "story": [
-      "The third-generation CTS-V took the supercharged 6.2-liter LT4 straight from the Corvette Z06, internals and all, and was allowed 640 hp to the Corvette's 650 for reasons that owed more to the corporate pecking order than to engineering. With huge brakes lifted from the Camaro Z/28 and a chassis that hides its bulk remarkably well, it reached 60 mph in 3.6 seconds in Car and Driver's test and lapped Virginia International Raceway quicker than a Dodge Viper SRT10 once had. At 1,873 kg (4,129 lb), it even undercut the weight of its German rivals.",
+      "The third-generation CTS-V took the supercharged 6.2-liter LT4 straight from the Corvette Z06, internals and all, and was allowed 640 hp to the Corvette's 650 for reasons that owed more to the corporate pecking order than to engineering. With huge brakes lifted from the Camaro Z/28 and a chassis that hides its bulk remarkably well, it reached 60 mph in 3.6 seconds in Car and Driver's test and lapped Virginia International Raceway quicker than a Dodge Viper SRT10 once had. At 4,129 lb (1,873 kg), it even undercut the weight of its German rivals.",
       "Off the line it loses to all-wheel-drive rivals, because 2 rear tires can only do so much with 630 lb-ft. Once the road bends, the balance tips its way. It feels big and broad-shouldered at a cruise yet changes direction with real agility, the steering asks for genuine effort, and the whole car carries an edge of threat the polished Germans never quite manage. It followed a 400-hp first generation and a 556-hp second, then handed over to the CT5-V Blackwing, a better car that looks far less dangerous."
     ],
     "articles": [
@@ -5555,7 +5549,7 @@ const CARS = [
     "quick": "Pontiac's 2-seat roadster brought concept-car looks to the showroom at an everyday price, and in turbocharged GXP form it was genuinely quick. It arrived as the brand was fading, outsold the Miata in America in 2006 and became one of Pontiac's last great cars.",
     "story": [
       "The Solstice began as Bob Lutz's first request after joining GM: a sketch by a young Franz von Holzhausen, rushed into a running show car for the 2002 Detroit auto show and put into production in Delaware in 2005 with remarkably little lost along the way. Underneath is GM's own steel Kappa platform, front-engined and rear-drive, not the Lotus Elise lineage that rumor still hands it. The base 2.4-liter engine is merely adequate. The GXP's turbocharged, direct-injected 2.0-liter, with 260 hp and all 260 lb-ft on tap from 2,500 rpm, transforms it.",
-      "From the driver's seat it feels low, wide and snug, with high sills, a short, positive shifter and front fenders swelling up on either side of a long hood. The stiff structure lets the suspension do its work, and when grip runs out the car lets go gently from the rear. The flaws are real: the folded top eats nearly all the trunk, and stowing it means climbing out. Yet at 1,350 kg (2,976 lb) in GXP form it hauls less weight per horsepower than a Miata of its day, and it still turns heads at every light."
+      "From the driver's seat it feels low, wide and snug, with high sills, a short, positive shifter and front fenders swelling up on either side of a long hood. The stiff structure lets the suspension do its work, and when grip runs out the car lets go gently from the rear. The flaws are real: the folded top eats nearly all the trunk, and stowing it means climbing out. Yet at 2,976 lb (1,350 kg) in GXP form it hauls less weight per horsepower than a Miata of its day, and it still turns heads at every light."
     ],
     "articles": [
       "last-light"
@@ -5713,18 +5707,15 @@ const CARS = [
     "successor": null,
     "quick": "Dodge's 3-row SUV moved onto Grand Cherokee-based unibody bones for 2011 and then simply refused to go away, piling on ever-bigger V8s up to a 710-hp supercharged Hellcat. More than 15 years on, it is selling better than ever and carrying most of the Dodge brand on its back.",
     "story": [
-      "The third-generation Durango dropped the truck frame of its predecessors and borrowed much of its underbody from the Jeep Grand Cherokee, keeping rear-drive proportions, V8 power and serious towing while finally gaining a civilized ride and a cabin worth sitting in. Then Dodge kept turning the dial. An 8-speed automatic arrived in 2014, the SRT with its 6.4-liter HEMI in 2018, and in 2021 the supercharged 6.2-liter Hellcat, with 710 hp, a claimed 0-60 mph time of about 3.5 seconds and the same 3,946 kg (8,700 lb) tow rating.",
+      "The third-generation Durango dropped the truck frame of its predecessors and borrowed much of its underbody from the Jeep Grand Cherokee, keeping rear-drive proportions, V8 power and serious towing while finally gaining a civilized ride and a cabin worth sitting in. Then Dodge kept turning the dial. An 8-speed automatic arrived in 2014, the SRT with its 6.4-liter HEMI in 2018, and in 2021 the supercharged 6.2-liter Hellcat, with 710 hp, a claimed 0-60 mph time of about 3.5 seconds and the same 8,700 lb (3,946 kg) tow rating.",
       "Its age has turned into an advantage. Rivals have downsized to turbo sixes, fours and hybrids, leaving the Durango almost alone as an attainable V8 family hauler, and it still offers 4 engines running from sensible V6 to gloriously unhinged. It keeps proper buttons, it drinks heavily, and owners adore it anyway. In 2025, its best year since 2005, it accounted for roughly 80 percent of everything Dodge sold in America. A successor is planned, and it inherits a very hard act to follow."
     ],
     "articles": [
       "the-three-row-hot-rod"
     ],
     "photo": {
-      "file": "Dodge Durango SRT Hellcat MYLE Festival 2025 DSC 9644.jpg",
-      "credit": "Alexander Migl",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "pos": ""
+      "credit": "Carveyance",
+      "caption": "A Durango SRT at the 2026 Los Angeles Auto Show"
     },
     "match": []
   },
@@ -5801,11 +5792,8 @@ const CARS = [
       "herringbone"
     ],
     "photo": {
-      "file": "Citroen DS Classic-Days 2022 IMG 7189.jpg",
-      "credit": "Alexander Migl",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "pos": ""
+      "credit": "Carveyance",
+      "caption": "A gold DS with directional headlights at the 2026 Los Angeles Auto Show"
     },
     "match": [
       "Citroën DS"
@@ -6033,7 +6021,7 @@ const CARS = [
     "successor": null,
     "quick": "Postwar France needed a car for people who had never owned one, and Citroën answered with the simplest machine it could build: a tiny air-cooled twin, a canvas roof and suspension with seemingly endless travel. It stayed in production for 41 years and about 5.1 million cars and vans.",
     "story": [
-      "The 2CV proves a car can be adored for doing very little. The original made 9 hp from a 375 cc flat-twin, weighed about 495 kg (1,091 lb) and topped out at 40 mph, and none of that was the point. Its soft, long-travel suspension let it lean hard through bends without losing its footing and float across rutted farm tracks, the roof rolled back for tall loads, the seats lifted out, and the engine asked for little beyond fuel and the occasional glance. Flaminio Bertoni, who also shaped the Traction Avant and the DS, gave it a face nobody could dislike.",
+      "The 2CV proves a car can be adored for doing very little. The original made 9 hp from a 375 cc flat-twin, weighed about 1,091 lb (495 kg) and topped out at 40 mph, and none of that was the point. Its soft, long-travel suspension let it lean hard through bends without losing its footing and float across rutted farm tracks, the roof rolled back for tall loads, the seats lifted out, and the engine asked for little beyond fuel and the occasional glance. Flaminio Bertoni, who also shaped the Traction Avant and the DS, gave it a face nobody could dislike.",
       "Over 41 years it became far more than transport: the car of farmers, students, artists and anyone who found pretension tiresome, proof that austerity could have a sense of humor. Later 2CV6 models stretched to 602 cc, 29 hp and a giddy 71 mph without changing the character at all. Production ended in 1990. In 2026 Citroën revealed an electric 2CV concept, shorter than the original and built around the same lightness and cheap-to-own simplicity, with a European-built production version promised by 2028."
     ],
     "articles": [
@@ -6120,11 +6108,8 @@ const CARS = [
       "ghost-run"
     ],
     "photo": {
-      "file": "1992 Lancia Delta Integrale Evoluzione in Black Mica, front right.jpg",
-      "credit": "Mr.choppers",
-      "license": "CC BY-SA 3.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-      "pos": ""
+      "credit": "Carveyance",
+      "caption": "A red Integrale Evoluzione at the 2026 Los Angeles Auto Show"
     },
     "match": [
       "Lancia Delta HF Integrale",
@@ -6262,7 +6247,7 @@ const CARS = [
       "name": "Volkswagen Golf GTI (Mk2)",
       "id": "volkswagen-golf-gti-mk2"
     },
-    "quick": "The car that made the fast family hatchback a category of its own, plotted as an unofficial side project by a handful of Volkswagen staff. With 108 hp and only about 840 kg (1,850 lb) to carry, it could embarrass costlier sports cars and still handle the weekly shopping, and a planned run of 5,000 grew to 461,690.",
+    "quick": "The car that made the fast family hatchback a category of its own, plotted as an unofficial side project by a handful of Volkswagen staff. With 108 hp and only about 1,850 lb (840 kg) to carry, it could embarrass costlier sports cars and still handle the weekly shopping, and a planned run of 5,000 grew to 461,690.",
     "story": [
       "The first GTI was never supposed to matter. A small group of Volkswagen engineers and marketers worked on a sporty Golf without official approval, rejected a stiff, roaring prototype as too crude, and settled on a car that was fast without being tiring to own. The board signed off 5,000 units to recover the costs. What arrived in 1976 was a 1.6-liter fuel-injected 4-cylinder with 108 hp, a red stripe around the grille, black arch extensions, plaid seats and a golf-ball shift knob, a uniform that every GTI since has worn in some form.",
       "On the road the Mk1 is all nerve endings. The unassisted steering reports every ripple, the car changes direction almost before the thought is complete, and lifting off the throttle mid-corner swings the tail around in a way that taught a generation how to drive a front-driver. It is not fast by any modern yardstick, topping out at 113 mph with brakes that wilt on a track. It never needed to be. It was the template, and nearly every hot hatch built since has been a reply to it."
@@ -7193,7 +7178,7 @@ const CARS = [
     "successor": null,
     "quick": "Polestar's first car and still its most extraordinary: a carbon-bodied 2+2 coupe pairing a supercharged and turbocharged 4-cylinder with 2 electric rear motors for 619 hp and 52 miles of electric range. Only 1,500 were built, and the high-performance plug-in formula it bet on in 2019 has since spread from BMW to Ferrari.",
     "story": [
-      "The Polestar 1 began as the Volvo Concept Coupe of 2013 and reached production almost untouched: long hood, short deck, wide stance and a single crisp line running from the door handle to the tail. Every outer panel is carbon fiber, yet it still weighs 2,345 kg (5,170 lb), because it carries a 2.0-liter 4-cylinder for the front wheels, a large battery through its middle and a pair of electric motors for the rear, each with its own gearset for genuine torque vectoring. On battery alone it is rear-wheel drive. With the battery empty it becomes front-wheel drive.",
+      "The Polestar 1 began as the Volvo Concept Coupe of 2013 and reached production almost untouched: long hood, short deck, wide stance and a single crisp line running from the door handle to the tail. Every outer panel is carbon fiber, yet it still weighs 5,170 lb (2,345 kg), because it carries a 2.0-liter 4-cylinder for the front wheels, a large battery through its middle and a pair of electric motors for the rear, each with its own gearset for genuine torque vectoring. On battery alone it is rear-wheel drive. With the battery empty it becomes front-wheel drive.",
       "Driven as intended, it is a remarkable all-rounder: about 52 silent miles for daily errands, then all 619 hp for the open road, with Car and Driver timing 0 to 60 mph in 3.7 seconds. The flaws are honest ones. The engine sounds coarse, the cabin borrows heavily from Volvo, the rear seats suit only small children and the trunk is tiny. But hand-adjusted Öhlins dampers, Akebono brakes and a design that has not aged a day make it the rarest and most quietly ambitious grand tourer of its moment."
     ],
     "articles": [
@@ -7258,7 +7243,7 @@ const CARS = [
       "id": null
     },
     "successor": null,
-    "quick": "A 7-seat, body-on-frame family SUV built on Ranger underpinnings, with coil springs, a rear locking differential and a 3,500 kg (7,716 lb) towing rating. It is a best seller in Australia and Southeast Asia, a Wheels Car of the Year winner, and has never been sold in the United States.",
+    "quick": "A 7-seat, body-on-frame family SUV built on Ranger underpinnings, with coil springs, a rear locking differential and a 7,716 lb (3,500 kg) towing rating. It is a best seller in Australia and Southeast Asia, a Wheels Car of the Year winner, and has never been sold in the United States.",
     "story": [
       "The Everest is a mid-size pickup that traded its bed for a 3-row wagon body, and it fixes the part that usually spoils that recipe: the rear leaf springs give way to coils on a live axle located by a Watt's link. The coils let it cover long highway miles with the calm of a big touring wagon instead of the jiggle of a work truck. The best versions pair a 3.0-liter turbodiesel V6, making 247 hp and 443 lb-ft, with a 10-speed automatic and a transfer case that can shuffle torque automatically on a slick road or lock both axles together for mud and low-range crawling.",
       "Developed in Australia and built in Thailand, the current generation arrived in 2022 and quickly became the benchmark of its class, with the only V6 among 4-cylinder rivals and underbody protection, a rear locker and recovery hooks on every version. It is not flawless: the interior is beginning to date, and Toyota still owns the reputation for running forever. In the United States, where Ford sells the Bronco and Explorer instead, it is known mostly from photographs and the odd test vehicle spotted around Detroit."
@@ -7341,7 +7326,7 @@ const CARS = [
     },
     "quick": "The driver's Diablo: Lamborghini removed the all-wheel-drive hardware, turned up the V12 and sold it as the cheapest Diablo on the price list. Rear-wheel drive, 335-section rear tires and no traction control or, on earlier cars, ABS made it a car that demanded respect and rewarded drivers who brought it.",
     "story": [
-      "The SV arrived at Geneva in 1995 with extra brake ducts in the nose, an adjustable rear wing, its name painted along the flanks in enormous script and a clear message about who it was for. Lamborghini pulled the Diablo VT's viscous coupling, front driveshafts and electronically adjustable dampers, raised the 5.7-liter V12 to 510 metric hp and charged less for it than for any other Diablo. It was no lighter than the standard car, at 1,576 kg (3,474 lb) dry, and it did not need to be.",
+      "The SV arrived at Geneva in 1995 with extra brake ducts in the nose, an adjustable rear wing, its name painted along the flanks in enormous script and a clear message about who it was for. Lamborghini pulled the Diablo VT's viscous coupling, front driveshafts and electronically adjustable dampers, raised the 5.7-liter V12 to 510 metric hp and charged less for it than for any other Diablo. It was no lighter than the standard car, at 3,474 lb (1,576 kg) dry, and it did not need to be.",
       "Inside, it is loud at idle, heavy in the clutch and nearly blind to the rear, and the dog-leg gearbox demands deliberate hands. Yet the power steering is sharp, the ride surprisingly supple, and Motor Trend's figures put 60 mph 3.6 to 3.8 seconds away. Short gearing traded top speed for acceleration, and period testers warned that braking hard in a bend could bring the tail around. Built in Lamborghini's leanest years, it is the last SV to send its power to the rear wheels alone, and for many the most rewarding Diablo of all."
     ],
     "articles": [
@@ -7412,7 +7397,7 @@ const CARS = [
     "quick": "A Mini-sized Swiss hatchback with 2 Kawasaki motorcycle sixes behind the seats, each one turning its own rear wheel through its own gearbox, and no differential to referee. It reached 62 mph in 5.0 seconds in 1982 and was, by its creator's own admission, a brute to tame. Only one was built.",
     "story": [
       "Franco Sbarro looked at the great automotive fantasies of the early 1980s, the 12-cylinder exotic and the hot hatch, and decided they belonged in the same body. His answer was a fiberglass shell about 3.1 meters long on a tube frame, with a pair of 1,286 cc inline-sixes from the Kawasaki Z1300 mounted crosswise behind the cabin and tied to each other by nothing sterner than V-belts. One lever worked both 5-speed gearboxes. The left engine pushed the left wheel, the right engine pushed the right, and inside there were 2 of every gauge except the speedometer.",
-      "On paper it was a triumph: 240 hp in a car of 800 kg (1,764 lb), a better power-to-weight ratio than a Countach, and a sprint to 62 mph that left a Ferrari 308 GTB behind. On the road it was another animal. The torque came late and thin, the gearing ran dry near 125 mph, and any mismatch between the 2 halves turned into a sudden urge to change direction. Sbarro himself conceded it was hard to tame. His backer, Bernd Grohe, paid for a calmer Ferrari-engined sequel, the Super Eight, which makes the Twelve the wild first draft."
+      "On paper it was a triumph: 240 hp in a car of 1,764 lb (800 kg), a better power-to-weight ratio than a Countach, and a sprint to 62 mph that left a Ferrari 308 GTB behind. On the road it was another animal. The torque came late and thin, the gearing ran dry near 125 mph, and any mismatch between the 2 halves turned into a sudden urge to change direction. Sbarro himself conceded it was hard to tame. His backer, Bernd Grohe, paid for a calmer Ferrari-engined sequel, the Super Eight, which makes the Twelve the wild first draft."
     ],
     "articles": [
       "twelve-angry-cylinders"
@@ -7470,7 +7455,7 @@ const CARS = [
     "quick": "Franco Sbarro's fix for the Super Twelve: the Super Twelve's look, wrapped this time around a shortened Ferrari 308 GTB with its 32-valve V8, gearbox, suspension and brakes left exactly as Ferrari built them. It had the same 240 hp and the same 800 kg as the twin-Kawasaki car, but 1 engine and 1 differential, which made it a car you could actually drive. Only one was built.",
     "story": [
       "The Super Twelve proved that 240 hp in a 3-meter hatchback was the easy part; getting it to the road was not. So for Geneva in March 1984, with Bernd Grohe paying, Franco Sbarro started from a whole Ferrari 308 GTB. He shortened the frame and kept the rest: the double wishbones, coil-overs and anti-roll bars at both ends, the ventilated discs, the transverse 2,927 cc V8 with 4 valves per cylinder and Bosch injection, and the 5-speed dogleg transaxle. Over it went a new fiberglass body in the Twelve's language, with the louvered nose panel, the chin spoiler and the slatted flanks, plus staggered gold-centered BBS wheels and, because the parts bin was handy, taillights from an Opel Ascona.",
-      "On paper almost nothing changed: the same 240 hp, the same 800 kg (1,764 lb) and only 14 lb-ft more torque. On the road everything did, because 1 engine feeding 1 differential behaves the same way every time. It was built to be used, with power windows and a Clarion cassette stereo, and its owners have covered something like 19,000 to 20,000 miles in it. Nobody ever published performance figures. It went from Grohe to the Sbarro Museum and on through private owners and dealers, and its Dutch registration identifies it by its Ferrari engine number rather than a chassis number of its own."
+      "On paper almost nothing changed: the same 240 hp, the same 1,764 lb (800 kg) and only 14 lb-ft more torque. On the road everything did, because 1 engine feeding 1 differential behaves the same way every time. It was built to be used, with power windows and a Clarion cassette stereo, and its owners have covered something like 19,000 to 20,000 miles in it. Nobody ever published performance figures. It went from Grohe to the Sbarro Museum and on through private owners and dealers, and its Dutch registration identifies it by its Ferrari engine number rather than a chassis number of its own."
     ],
     "articles": [
       "twelve-angry-cylinders"
@@ -7585,7 +7570,7 @@ const CARS = [
     "successor": null,
     "quick": "A doorless Swiss off-roader 2.3 meters (7.5 feet) tall, built in 1987 on Range Rover underpinnings, rolling on wheels salvaged from a crashed Boeing 727 and pushed along by a 350-hp Mercedes V8. 8 exhaust pipes poke up through the hood, and a folding mini-bike rides in the back for when the fuel runs out. It is Franco Sbarro at his most gleefully excessive.",
     "story": [
-      "The request sounded almost reasonable: a young German client, Thomas Gehrig, wanted something to explore his family's 150-acre property in. Franco Sbarro heard that and went shopping for aircraft parts. The wheels came off the landing gear of a Boeing 727 that had crashed at Geneva airport, each weighing 200 kg (441 lb) until Goodyear helped slim them down and developed tires to suit. The chassis was a heavily reworked Range Rover, the body was Kevlar rather than the polyester Sbarro usually worked in, and the engine was a big Mercedes V8 rated at 350 hp, good for a claimed 130 mph.",
+      "The request sounded almost reasonable: a young German client, Thomas Gehrig, wanted something to explore his family's 150-acre property in. Franco Sbarro heard that and went shopping for aircraft parts. The wheels came off the landing gear of a Boeing 727 that had crashed at Geneva airport, each weighing 441 lb (200 kg) until Goodyear helped slim them down and developed tires to suit. The chassis was a heavily reworked Range Rover, the body was Kevlar rather than the polyester Sbarro usually worked in, and the engine was a big Mercedes V8 rated at 350 hp, good for a claimed 130 mph.",
       "Everything about it is a cartoon made solid. There are no doors and no roof, 8 exhausts sprout through the hood, Recaro racing seats sit inside a roll cage, and the cargo bay carries a generator and a folding mini-motorcycle, a sensible precaution in a machine this thirsty. What it never did was reach the man who ordered it. The final bill outran Gehrig's means, and the Monster G was sold to a collector in Japan along with 4 other Sbarros before later going on display in Europe. It remains a single, unrepeatable joke told at full volume."
     ],
     "articles": [
@@ -8003,7 +7988,7 @@ const CARS = [
     "quick": "The third 4Runner, 1996–2002: a clean-sheet redesign on the Land Cruiser Prado's chassis, with coil springs all around and a 183-hp V6.",
     "story": [
       "Developed from 1990 under chief engineer Masaaki Ishiko, the third 4Runner arrived in late 1995 as a 1996 model, sharing its engine and transmission with the new Tacoma and its chassis with the Land Cruiser Prado. It had a longer wheelbase, a wider track, more room inside, dual airbags, anti-lock brakes, a lift-up tailgate, coil springs at all 4 corners and rack-and-pinion steering.",
-      "A 150-hp 2.7-liter 4-cylinder or a 183-hp 3.4-liter V6 powered it, towing rose to 2,268 kg (5,000 lb) with the V6, and a factory locking rear differential was a 4Runner first. Car and Driver timed a 1996 SR5 V6 with 4-wheel drive to 60 mph in 9.5 seconds. US sales peaked at about 128,000 in 1997, about 750,000 in all."
+      "A 150-hp 2.7-liter 4-cylinder or a 183-hp 3.4-liter V6 powered it, towing rose to 5,000 lb (2,268 kg) with the V6, and a factory locking rear differential was a 4Runner first. Car and Driver timed a 1996 SR5 V6 with 4-wheel drive to 60 mph in 9.5 seconds. US sales peaked at about 128,000 in 1997, about 750,000 in all."
     ],
     "articles": [],
     "photo": null,
@@ -8192,7 +8177,7 @@ const CARS = [
     },
     "quick": "Toyota's old-school 4Runner: a 4.0-liter V6, a 5-speed automatic and a ladder frame, sold for 15 model years with barely a change. Slow and thirsty by modern standards, and hugely popular anyway, because it goes almost anywhere and keeps going.",
     "story": [
-      "The fifth-generation 4Runner arrived for 2010 and stayed on sale through 2024, 15 model years with remarkably little change. Underneath sat a separate ladder frame, a 4.0-liter V6 with 270 hp and 278 lb-ft and a 5-speed automatic, with part-time four-wheel drive on most 4x4 grades and full-time four-wheel drive on the Limited. Every one was built at Toyota's Tahara plant in Japan, and it towed 2,268 kg (5,000 lb).",
+      "The fifth-generation 4Runner arrived for 2010 and stayed on sale through 2024, 15 model years with remarkably little change. Underneath sat a separate ladder frame, a 4.0-liter V6 with 270 hp and 278 lb-ft and a 5-speed automatic, with part-time four-wheel drive on most 4x4 grades and full-time four-wheel drive on the Limited. Every one was built at Toyota's Tahara plant in Japan, and it towed 5,000 lb (2,268 kg).",
       "A 2014 facelift sharpened the nose, the TRD Pro arrived for 2015 with Fox shocks and a paint color of its own each year, and 2020 finally brought an 8-inch touchscreen with Apple CarPlay and Android Auto, plus Toyota Safety Sense P on every grade. By the end it was one of the last body-on-frame family SUVs on the market, slow and thirsty by modern standards and loved for exactly the qualities that made it old."
     ],
     "articles": [],
@@ -8302,7 +8287,7 @@ const CARS = [
     "successor": null,
     "quick": "The 4Runner reinvented for 2025: the same body-on-frame toughness and roll-down rear window, but a turbocharged 4-cylinder or a 465 lb-ft hybrid in place of the old V6, 8 gears and a cabin from this decade.",
     "story": [
-      "The sixth-generation 4Runner arrived for 2025 on TNGA-F, the body-on-frame platform it shares with the Land Cruiser and the Lexus GX, and it's still built at Tahara in Japan. The V6 is gone. In its place is a turbocharged 2.4-liter 4-cylinder with 278 hp and 317 lb-ft through an 8-speed automatic, or the i-FORCE MAX hybrid, which adds an electric motor inside the transmission for 326 hp and 465 lb-ft. Towing rose to as much as 2,722 kg (6,000 lb).",
+      "The sixth-generation 4Runner arrived for 2025 on TNGA-F, the body-on-frame platform it shares with the Land Cruiser and the Lexus GX, and it's still built at Tahara in Japan. The V6 is gone. In its place is a turbocharged 2.4-liter 4-cylinder with 278 hp and 317 lb-ft through an 8-speed automatic, or the i-FORCE MAX hybrid, which adds an electric motor inside the transmission for 326 hp and 465 lb-ft. Towing rose to as much as 6,000 lb (2,722 kg).",
       "Toyota offers 9 grades, from the SR5 to the luxury Platinum and the overlanding Trailhunter, with the hybrid standard on the Platinum, TRD Pro and Trailhunter. The cabin finally caught up, with up to a 14-inch touchscreen and Toyota Safety Sense 3.0 as standard. And after a debate inside Toyota about its weight, the power rear window survived. A 4Runner's back glass has rolled down since the first one in 1984."
     ],
     "articles": [],
@@ -8573,10 +8558,7 @@ const CARS = [
       "A turbocharged version arrived for 1987, Toyota's first distributorless engine in the US, with 230 hp, and Car and Driver ran a 1987 Turbo to 60 in 6.4 seconds. Output rose to 232 hp in 1989. The A70's twin-cam inline-6 remained Toyota's flagship engine until the next Supra arrived."
     ],
     "articles": [],
-    "photo": {
-      "credit": "Carveyance",
-      "caption": "An A80 at the 2026 Los Angeles Auto Show"
-    },
+    "photo": null,
     "match": [
       "Toyota Supra"
     ]
@@ -8689,11 +8671,14 @@ const CARS = [
     },
     "quick": "The fourth Supra, 1993–2002: a sequential twin-turbo inline-6 with 320 hp and a Getrag 6-speed, and a 4.6-second run to 60 in Car and Driver's hands.",
     "story": [
-      "Development began in February 1989 under Isao Tsuzuki, using subframes, suspension and drivetrain parts from the Soarer, sold in America as the Lexus SC, and the fourth Supra was introduced in May 1993. Toyota worked hard on weight, and a base manual car weighed 1,456 kg (3,210 lb). The naturally aspirated 3.0-liter made 220 hp with a 5-speed manual, and Car and Driver timed a 1994 car to 60 mph in 6.2 seconds.",
+      "Development began in February 1989 under Isao Tsuzuki, using subframes, suspension and drivetrain parts from the Soarer, sold in America as the Lexus SC, and the fourth Supra was introduced in May 1993. Toyota worked hard on weight, and a base manual car weighed 3,210 lb (1,456 kg). The naturally aspirated 3.0-liter made 220 hp with a 5-speed manual, and Car and Driver timed a 1994 car to 60 mph in 6.2 seconds.",
       "The twin-turbo version, its turbochargers working in sequence rather than in parallel, made 320 hp in the US and came with a new 6-speed Getrag gearbox; Car and Driver ran a 1993 Turbo to 60 in 4.6 seconds. Sports-coupe sales faded in the late 1990s and a stronger yen raised prices, so the Supra left Canada in 1996 and the US after 1998. Production continued in Japan until August 2002, when emissions rules ended it."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "An A80 at the 2026 Los Angeles Auto Show"
+    },
     "match": [
       "Toyota Supra"
     ]
@@ -9061,7 +9046,8 @@ const CARS = [
     "successor": null,
     "alongside": [
       {
-        "name": "Subaru BRZ (second generation)"
+        "name": "Subaru BRZ (second generation)",
+        "id": "subaru-brz-zd8"
       }
     ],
     "quick": "The second-generation 86, with a 2.4-liter boxer that finally gives it midrange pull. Still light, still rear-drive, still available with a manual, and still one of the purest new sports cars you can buy for the money.",
@@ -12731,7 +12717,7 @@ const CARS = [
     },
     "quick": "The second Highlander, 2008–2013: bigger and heavier, with a 270-hp V6 that ran to 60 in 7 seconds, and built in Indiana from late 2009.",
     "story": [
-      "Revealed at the 2007 Chicago Auto Show, the second Highlander went on sale in the US in July 2007, with hybrids following in late September; it was never sold in Japan. It grew in every direction and gained about 225 kg (500 lb), but its 270-hp 3.5-liter V6 had 55 hp more than before and still used slightly less fuel, and Car and Driver timed a 2008 Limited to 60 mph in 7.0 seconds.",
+      "Revealed at the 2007 Chicago Auto Show, the second Highlander went on sale in the US in July 2007, with hybrids following in late September; it was never sold in Japan. It grew in every direction and gained about 500 lb (225 kg), but its 270-hp 3.5-liter V6 had 55 hp more than before and still used slightly less fuel, and Car and Driver timed a 2008 Limited to 60 mph in 7.0 seconds.",
       "A 187-hp 2.7-liter 4-cylinder with a 6-speed automatic returned for 2009, electric power steering arrived, and the 2011 update brought a new front end and more standard equipment. Gasoline models moved from Japan to Toyota's plant in Princeton, Indiana, in October 2009. US sales came to about 630,000."
     ],
     "articles": [],
@@ -12895,7 +12881,10 @@ const CARS = [
   },
   {
     "id": "toyota-highlander-xu70",
-    "family": {"id": "toyota-highlander", "name": "Toyota Highlander"},
+    "family": {
+      "id": "toyota-highlander",
+      "name": "Toyota Highlander"
+    },
     "name": "Toyota Highlander (XU70)",
     "aka": [
       "Highlander Hybrid"
@@ -13035,101 +13024,9 @@ const CARS = [
       "Toyota recalled about 751,000 2020–2023 Highlanders for front bumper cover tabs and, in 2026, about 690,000 2021–2025 Highlanders for second-row seat recliners that may not lock. It unveiled an all-electric 2027 Highlander in February 2026, which makes the 2026 the last Highlander with an engine."
     ],
     "articles": [],
-    "photo": {"credit": "Toyota"},
-    "match": [
-      "Toyota Highlander"
-    ],
-    "guide": {
-      "url": "/fitdrive/guides/toyota-highlander/",
-      "title": "The Toyota Highlander Buyer's Guide",
-      "blurb": "Which year and engine to buy, V6, turbo or hybrid, and the used-car checklist with the recalls to check, in 6 chapters."
-    }
-  },
-  {
-    "id": "toyota-highlander-5th-gen",
-    "family": {"id": "toyota-highlander", "name": "Toyota Highlander"},
-    "name": "Toyota Highlander (fifth generation)",
-    "aka": [
-      "Highlander EV",
-      "Highlander BEV",
-      "2028 Highlander",
-      "Highlander XLE",
-      "Highlander Limited"
-    ],
-    "make": "Toyota",
-    "maker": "Toyota",
-    "country": "United States",
-    "years": "2028–present",
-    "start": 2028,
-    "end": null,
-    "shop": {
-      "cargurus": "d298"
+    "photo": {
+      "credit": "Toyota"
     },
-    "body": "3-row midsize electric SUV",
-    "engine": "Battery-electric: 1 motor and a 77.0 kWh battery, or 2 motors and a 77.0 or 95.8 kWh battery",
-    "drive": "Front-wheel drive (XLE) or all-wheel drive",
-    "gearbox": "Single-speed reduction gear",
-    "specsFor": "2028 Toyota Highlander Limited AWD, 95.8 kWh battery, US market (Toyota's figures)",
-    "power": {
-      "hp": 338,
-      "note": "Total system output, all-wheel drive (front-wheel drive: 221 hp)",
-      "src": "https://pressroom.toyota.com/elevated-style-meets-modern-power-in-the-next-generation-2028-toyota-highlander/"
-    },
-    "weight": {
-      "na": "No curb weight from Toyota yet"
-    },
-    "zero60": {
-      "na": "No figure from Toyota yet"
-    },
-    "top": {
-      "na": "No US figure from Toyota"
-    },
-    "mpg": {
-      "na": "Not yet on fueleconomy.gov; Toyota estimates 315 miles of range"
-    },
-    "versions": [
-      {
-        "name": "AWD",
-        "detail": "2 motors, 77.0 or 95.8 kWh battery"
-      },
-      {
-        "name": "FWD",
-        "detail": "1 motor, 77.0 kWh battery, XLE only",
-        "specsFor": "2028 Toyota Highlander XLE FWD, 77.0 kWh battery, US market (Toyota's figures)",
-        "power": {
-          "hp": 221,
-          "note": "Total system output, 198 lb-ft",
-          "src": "https://pressroom.toyota.com/elevated-style-meets-modern-power-in-the-next-generation-2028-toyota-highlander/"
-        },
-        "weight": {
-          "na": "No curb weight from Toyota yet"
-        },
-        "zero60": {
-          "na": "No figure from Toyota yet"
-        },
-        "top": {
-          "na": "No US figure from Toyota"
-        },
-        "mpg": {
-          "na": "Not yet on fueleconomy.gov; Toyota estimates 287 miles of range"
-        }
-      }
-    ],
-    "built": {
-      "na": "Not on sale yet"
-    },
-    "predecessor": {
-      "name": "Toyota Highlander (XU70)",
-      "id": "toyota-highlander-xu70"
-    },
-    "successor": null,
-    "quick": "The fifth Highlander drops the engine entirely: a 7-seat electric SUV built in Kentucky, with as much as 338 hp and an estimated 315 miles of range, due in early 2027.",
-    "story": [
-      "Toyota revealed the fifth-generation Highlander in February 2026 as a 2027 model and has since moved it to the 2028 model year; either way, it is the first Highlander with no engine at all. It rides on a modified version of the TNGA-K platform under the old car, with the wheelbase stretched from 112 to 120.1 inches, and it is built in Georgetown, Kentucky, with batteries from Toyota's new plant in Liberty, North Carolina. The XLE has a 77.0 kWh battery and either front-wheel drive with 221 hp or 2 motors, all-wheel drive and 338 hp; the 95.8 kWh pack is optional on the XLE AWD and standard on the Limited, which Toyota estimates will go 315 miles on a charge.",
-      "That leaves gas and hybrid power to the Grand Highlander and hands Toyota's best-known 3-row name to the electric car. It charges through a NACS port, from 10% to 80% in about 30 minutes in ideal conditions, seats up to 7 with second-row captain's chairs or an optional bench, and is the first Toyota sold in the US that can run appliances from its battery. Inside are a 14-inch touchscreen, a 12.3-inch driver's display and a glass roof Toyota calls the largest in its lineup. Deliveries are due to start in early 2027 for the all-wheel-drive models and in mid-2027 for the XLE FWD, with prices still to come."
-    ],
-    "articles": [],
-    "photo": null,
     "match": [
       "Toyota Highlander"
     ],
@@ -13549,7 +13446,7 @@ const CARS = [
       "name": "Toyota Tacoma (N400)",
       "id": "toyota-tacoma-n400"
     },
-    "quick": "The third-generation Tacoma, with a 278-hp 3.5-liter V6 or a 159-hp 4-cylinder, leaf springs at the back and a reputation that keeps used prices high. With the V6 and the Tow Package, it's rated to tow 3,084 kg (6,800 lb).",
+    "quick": "The third-generation Tacoma, with a 278-hp 3.5-liter V6 or a 159-hp 4-cylinder, leaf springs at the back and a reputation that keeps used prices high. With the V6 and the Tow Package, it's rated to tow 6,800 lb (3,084 kg).",
     "story": [
       "Launched for 2016, the third-generation Tacoma kept a separate ladder frame and leaf-spring rear axle. The 3.5-liter V6 makes 278 hp and 265 lb-ft with a 6-speed automatic or a 6-speed manual, and the 2.7-liter 4-cylinder makes 159 hp. Car and Driver ran a 2017 TRD Pro from 0 to 60 mph in 7.7 seconds. The TRD Off-Road and TRD Pro add a locking rear differential, and the automatic versions get Crawl Control.",
       "Toyota Safety Sense P became standard for 2018, and Apple CarPlay and Android Auto arrived for 2020. US-market trucks were built in Mexico and, until 2021, in San Antonio, Texas. Certain 2017–2020 trucks are part of the fuel pump recall 20V-012/20V-682, and certain 2022–2023 trucks were recalled because rear axle nuts can loosen (24V-152)."
@@ -13868,7 +13765,7 @@ const CARS = [
       "name": "Toyota Tundra (XK70)",
       "id": "toyota-tundra-xk70"
     },
-    "quick": "The long-running V8 Tundra, built in San Antonio, Texas, with a 381-hp 5.7-liter V8, a 6-speed automatic and leaf springs at the back. Properly equipped, a 2017 was rated to tow 4,763 kg (10,500 lb).",
+    "quick": "The long-running V8 Tundra, built in San Antonio, Texas, with a 381-hp 5.7-liter V8, a 6-speed automatic and leaf springs at the back. Properly equipped, a 2017 was rated to tow 10,500 lb (4,763 kg).",
     "story": [
       "The second-generation Tundra went on sale for 2007 and lasted through 2021. By 2017, it offered a 310-hp 4.6-liter V8 and a 381-hp 5.7-liter V8 with 401 lb-ft, and from 2020 the 5.7 was the only engine. Car and Driver ran a 2017 CrewMax 4x4 and a 2020 TRD Pro from 0 to 60 mph in 6.4 seconds. The EPA rated a 5.7 4x4 at 14 mpg combined.",
       "Toyota Safety Sense P was standard on every grade by 2019, and Apple CarPlay and Android Auto arrived for 2020. Certain 2018–2020 trucks are part of the fuel pump recall 20V-012/20V-682, and certain 2007–2021 trucks were recalled because the power steering gear can leak."
@@ -13987,7 +13884,7 @@ const CARS = [
       "id": "toyota-tundra-xk50"
     },
     "successor": null,
-    "quick": "The all-new Tundra on the TNGA-F frame, with a twin-turbo V6 in place of the V8, a 10-speed automatic, coil springs at the back and a 437-hp, 583-lb-ft i-FORCE MAX hybrid. It tows up to 5,443 kg (12,000 lb).",
+    "quick": "The all-new Tundra on the TNGA-F frame, with a twin-turbo V6 in place of the V8, a 10-speed automatic, coil springs at the back and a 437-hp, 583-lb-ft i-FORCE MAX hybrid. It tows up to 12,000 lb (5,443 kg).",
     "story": [
       "The third-generation Tundra arrived for 2022 with a twin-turbo V6 that Toyota calls a 3.5-liter but that displaces 3,445 cc. It makes 389 hp and 479 lb-ft in most grades, and 437 hp and 583 lb-ft as the i-FORCE MAX hybrid. Car and Driver ran a gas Limited from 0 to 60 mph in 6.1 seconds and a hybrid TRD Pro in 5.7. The bed is a composite with aluminum reinforcement, and the flagship Capstone is hybrid only.",
       "Toyota has recalled certain 2022–2024 gas Tundras 3 times because machining debris can damage the engine's main bearings (24V-381, 25V-767 and 26V-320). A power tailgate became standard for 2025, and for 2026 the TRD Pro can have the Tacoma's IsoDynamic seats."
@@ -14145,7 +14042,7 @@ const CARS = [
     },
     "quick": "Toyota's V8 family hauler, built in Princeton, Indiana, with 4-wheel independent suspension and 120.1 cu ft of cargo space behind the front seats, about 38% more than the hybrid that replaced it.",
     "story": [
-      "The second-generation Sequoia was sold from 2008 to 2022, built on Tundra mechanicals but with independent suspension at all 4 corners, which leaves room for a low, flat cargo floor. In its later years, every one had a 381-hp 5.7-liter V8 and a 6-speed automatic, and it was rated to tow up to 3,357 kg (7,400 lb). MotorWeek ran a 2020 TRD Pro from 0 to 60 mph in 7.0 seconds.",
+      "The second-generation Sequoia was sold from 2008 to 2022, built on Tundra mechanicals but with independent suspension at all 4 corners, which leaves room for a low, flat cargo floor. In its later years, every one had a 381-hp 5.7-liter V8 and a 6-speed automatic, and it was rated to tow up to 7,400 lb (3,357 kg). MotorWeek ran a 2020 TRD Pro from 0 to 60 mph in 7.0 seconds.",
       "A 2018 update brought new styling and standard Toyota Safety Sense P, and a TRD Sport grade. Apple CarPlay, Android Auto and the off-road TRD Pro arrived for 2020, and a Nightshade Edition for 2021. Certain 2008–2022 Sequoias were recalled because the power steering gear can leak (21V-920)."
     ],
     "articles": [],
@@ -14551,7 +14448,7 @@ const CARS = [
     "zero60": {
       "sec": 16.0,
       "kind": "estimated",
-      "note": "Estimated. No FJ55 test on record; Motor Trend timed a 1975 FJ40 with the same 4.2-liter 2F six at 14.0 seconds, and the wagon is about 330 kg (728 lb) heavier",
+      "note": "Estimated. No FJ55 test on record; Motor Trend timed a 1975 FJ40 with the same 4.2-liter 2F six at 14.0 seconds, and the wagon is about 728 lb (330 kg) heavier",
       "src": "https://www.0-60specs.com/toyota/land-cruiser-0-60-times"
     },
     "top": {
@@ -15047,7 +14944,7 @@ const CARS = [
     "successor": null,
     "quick": "The 300 Series Land Cruiser, 2021 to today: the global flagship that replaced the 200, with twin-turbo V6 engines and about 200 kg less weight, sold almost everywhere but the US and Canada.",
     "story": [
-      "Unveiled on June 9, 2021, the 300 Series rides on the body-on-frame GA-F platform, with a redesigned frame that's lighter and stiffer; the whole vehicle weighs about 200 kg (441 lb) less than the 200 Series. Toyota also claims a lower center of gravity, better weight distribution and an improved suspension.",
+      "Unveiled on June 9, 2021, the 300 Series rides on the body-on-frame GA-F platform, with a redesigned frame that's lighter and stiffer; the whole vehicle weighs about 441 lb (200 kg) less than the 200 Series. Toyota also claims a lower center of gravity, better weight distribution and an improved suspension.",
       "Its 3.5-liter twin-turbo V6 gasoline engine makes 409 hp, and a 3.3-liter twin-turbo V6 diesel makes 304 hp. It went on sale in Japan on August 2, 2021, and in the Middle East, Australia, South Africa and Asia that year, but Toyota didn't bring it to the United States or Canada, citing slow sales of the 200 Series."
     ],
     "articles": [],
@@ -15122,7 +15019,7 @@ const CARS = [
     "successor": null,
     "quick": "The Land Cruiser's US comeback: a boxy 5-seat hybrid 4x4 with full-time 4WD, center and rear lockers and 23 mpg combined, starting at $55,950 for 2024, about $60,000 in 2026 dollars, against about $106,300 for the last V8.",
     "story": [
-      "Sold elsewhere as the Land Cruiser Prado, the 250 Series brought the name back to the US for 2024 after a 2-year gap. Every one has a 2.4-liter turbo 4-cylinder hybrid with 326 hp and 465 lb-ft, an 8-speed automatic and full-time 4WD with locking center and rear differentials, and the Land Cruiser grade adds a front anti-roll bar that disconnects. It's rated to tow 2,722 kg (6,000 lb). Car and Driver ran a 2024 First Edition from 0 to 60 mph in 7.7 seconds.",
+      "Sold elsewhere as the Land Cruiser Prado, the 250 Series brought the name back to the US for 2024 after a 2-year gap. Every one has a 2.4-liter turbo 4-cylinder hybrid with 326 hp and 465 lb-ft, an 8-speed automatic and full-time 4WD with locking center and rear differentials, and the Land Cruiser grade adds a front anti-roll bar that disconnects. It's rated to tow 6,000 lb (2,722 kg). Car and Driver ran a 2024 First Edition from 0 to 60 mph in 7.7 seconds.",
       "The 1958 grade has round headlights and the Land Cruiser grade rectangular ones, and the First Edition was sold for 2024 only. In October 2026, Toyota recalled about 106,000 2024–2027 models because a fuel tube connection near the tank can come apart and leak (26V-673)."
     ],
     "articles": [],
@@ -15462,7 +15359,7 @@ const CARS = [
     "successor": null,
     "quick": "A longer, more rugged sibling of the 2026 bZ, with 375 hp, all-wheel drive, 8.4 inches of ground clearance and up to 74.3 cubic feet of cargo space. The EPA range is up to 281 miles, or 260 with the optional all-terrain tires.",
     "story": [
-      "Introduced for 2026, the bZ Woodland is nearly 6 inches longer than the bZ and comes only with dual-motor all-wheel drive. It has a 74.7 kWh battery, a NACS port, X-MODE with Grip Control and a tow rating of 1,588 kg (3,500 lb). Toyota estimates 0 to 60 mph in 4.4 seconds.",
+      "Introduced for 2026, the bZ Woodland is nearly 6 inches longer than the bZ and comes only with dual-motor all-wheel drive. It has a 74.7 kWh battery, a NACS port, X-MODE with Grip Control and a tow rating of 3,500 lb (1,588 kg). Toyota estimates 0 to 60 mph in 4.4 seconds.",
       "There are 2 grades, the Woodland and the Woodland Premium, which adds JBL audio, ventilated front seats and a panoramic moonroof. Toyota priced it from $45,300 and expected it at US dealers in March 2026. In Japan, Toyota sells it as the bZ4X Touring."
     ],
     "articles": [],
@@ -17912,7 +17809,7 @@ const CARS = [
     "zero60": {
       "sec": 9.2,
       "kind": "estimated",
-      "note": "Estimated. Car and Driver timed the 1983 Cressida, which used the same 2.8-liter twin-cam 5M-GE six, at 8.7 seconds; the Crown is about 75 kg (165 lb) heavier",
+      "note": "Estimated. Car and Driver timed the 1983 Cressida, which used the same 2.8-liter twin-cam 5M-GE six, at 8.7 seconds; the Crown is about 165 lb (75 kg) heavier",
       "src": "https://www.0-60specs.com/toyota/cressida-0-60-times"
     },
     "top": {
@@ -18706,7 +18603,7 @@ const CARS = [
     "successor": null,
     "quick": "The Crown as a long, low hybrid SUV: 240 hp, all-wheel drive, 38 mpg combined and up to 68.8 cubic feet of cargo space. It replaced the Venza for 2025 and is sold in Japan as the Crown Estate.",
     "story": [
-      "Toyota revealed the Crown Signia in late 2023 and put it on sale in the summer of 2024 as a 2025 model, dropping the Venza to make room. Its 2.5-liter hybrid, with a motor at each axle, makes 240 hp, and the EPA rates it at 38 mpg combined. The XLE has 25.8 cubic feet of cargo space behind the rear seat and 68.8 with it folded, and it's rated to tow up to 1,225 kg (2,700 lb).",
+      "Toyota revealed the Crown Signia in late 2023 and put it on sale in the summer of 2024 as a 2025 model, dropping the Venza to make room. Its 2.5-liter hybrid, with a motor at each axle, makes 240 hp, and the EPA rates it at 38 mpg combined. The XLE has 25.8 cubic feet of cargo space behind the rear seat and 68.8 with it folded, and it's rated to tow up to 2,700 lb (1,225 kg).",
       "It came in XLE and Limited grades, priced from $43,590 and $47,990. In Japan, it's the Crown Estate, one of 4 current Crown body styles, and it's also offered there as a plug-in hybrid. Recalls on 2025 models include the blank instrument display (25V-595) and the rear camera software (25V-744)."
     ],
     "articles": [],
@@ -20285,7 +20182,7 @@ const CARS = [
     },
     "quick": "The first Civic, 1973–1979: a small front-wheel-drive hatchback that reached America just before the 1973 oil crisis and became Honda's first real success as a carmaker.",
     "story": [
-      "Honda started building the Civic in July 1972, and it was the company's first genuine hit on 4 wheels. It was bigger than the tiny N600 before it, with a water-cooled 1.2-liter 4-cylinder mounted sideways to drive the front wheels, about 50 hp, front disc brakes and independent suspension at all 4 corners. It weighed about 680 kg (1,500 lb), and Car and Driver timed one to 60 mph in 12.9 seconds. When the 1973 oil crisis sent Americans looking for small, thrifty cars, the Civic was already in showrooms.",
+      "Honda started building the Civic in July 1972, and it was the company's first genuine hit on 4 wheels. It was bigger than the tiny N600 before it, with a water-cooled 1.2-liter 4-cylinder mounted sideways to drive the front wheels, about 50 hp, front disc brakes and independent suspension at all 4 corners. It weighed about 1,500 lb (680 kg), and Car and Driver timed one to 60 mph in 12.9 seconds. When the 1973 oil crisis sent Americans looking for small, thrifty cars, the Civic was already in showrooms.",
       "For 1975 Honda added the CVCC engine, a 1.5-liter whose cylinder head burned fuel cleanly enough to pass US emissions rules without a catalytic converter; in California it was the only Civic engine on sale. A 5-speed manual and a wagon widened the range, and US sales passed 100,000 that year on the way to about 768,000 by 1979. The early cars rusted quickly where roads were salted, and Honda later agreed with the Federal Trade Commission to replace or pay for rusted fenders on 1975–1979 Civics."
     ],
     "articles": [],
@@ -22171,7 +22068,7 @@ const CARS = [
     "quick": "The third Civic Type R, 2007–2011: 2 different cars, a high-revving sedan for Japan and a heavier hatchback for Europe.",
     "story": [
       "For the eighth-generation Civic, Honda split the Type R in 2. Japan got the FD2, on sale from March 30, 2007: the first Type R sedan, larger and wider than before, with a 225-PS (222-hp) 2.0-liter that peaked at 8,000 rpm, a helical limited-slip differential, Brembo brakes and independent rear suspension. It lapped the Tsukuba circuit about a second quicker than the Integra Type R. Honda built 14,062 before tighter emissions rules ended production in August 2010.",
-      "Europe got the FN2, a 3-door hatchback built in Swindon with a 201-PS (198-hp) engine, a torsion-beam rear axle and a curb weight of 1,320 kg (2,910 lb). Top Gear magazine named it Hot Hatch of 2007, though the TV show later said it felt slower and less composed than the car it replaced. Honda built 29,039, including 3,510 sold in Japan as the Type R Euro."
+      "Europe got the FN2, a 3-door hatchback built in Swindon with a 201-PS (198-hp) engine, a torsion-beam rear axle and a curb weight of 2,910 lb (1,320 kg). Top Gear magazine named it Hot Hatch of 2007, though the TV show later said it felt slower and less composed than the car it replaced. Honda built 29,039, including 3,510 sold in Japan as the Type R Euro."
     ],
     "articles": [],
     "photo": null,
@@ -23211,9 +23108,14 @@ const CARS = [
     "predecessor": null,
     "successor": null,
     "articles": [],
-    "photo": {"credit": "Honda"},
+    "photo": {
+      "credit": "Honda"
+    },
     "id": "honda-cr-v-e-fcev",
-    "family": {"id": "honda-cr-v", "name": "Honda CR-V"},
+    "family": {
+      "id": "honda-cr-v",
+      "name": "Honda CR-V"
+    },
     "name": "Honda CR-V e:FCEV",
     "aka": [
       "CR-V Fuel Cell",
@@ -24248,7 +24150,10 @@ const CARS = [
   },
   {
     "id": "honda-insight-3rd-gen",
-    "family": {"id": "honda-insight", "name": "Honda Insight"},
+    "family": {
+      "id": "honda-insight",
+      "name": "Honda Insight"
+    },
     "name": "Honda Insight (third generation)",
     "aka": [
       "2019–2022 Insight",
@@ -24323,74 +24228,6 @@ const CARS = [
     "photo": {
       "credit": "Honda"
     },
-    "match": [
-      "Honda Insight"
-    ],
-    "guide": {
-      "url": "/fitdrive/guides/honda-insight/",
-      "title": "The Honda Insight Buyer's Guide",
-      "blurb": "The 2019–2022 hybrid sedan trim by trim, and the used checklist with the recalls and hybrid checks, in 2 chapters."
-    }
-  },
-  {
-    "id": "honda-insight-4th-gen",
-    "family": {"id": "honda-insight", "name": "Honda Insight"},
-    "name": "Honda Insight (fourth generation)",
-    "aka": [
-      "2026 Insight",
-      "Insight EV"
-    ],
-    "make": "Honda",
-    "maker": "Honda",
-    "country": "China",
-    "years": "2026–present",
-    "start": 2026,
-    "end": null,
-    "shop": {
-      "cargurus": "d591"
-    },
-    "body": "Compact electric crossover SUV, sold in Japan",
-    "engine": "Electric motor, 68.8 kWh battery",
-    "drive": "Front-wheel drive",
-    "gearbox": "Single-speed reduction gear",
-    "specsFor": "2026 Honda Insight, Japan market (Honda's figures)",
-    "power": {
-      "hp": 201,
-      "note": "150 kW (204 PS), 310 Nm",
-      "src": "https://www.honda.co.jp/factbook/auto/INSIGHT/202604/4260416-insight.pdf"
-    },
-    "weight": {
-      "kg": 1770,
-      "note": "Curb weight, Honda's figure",
-      "src": "https://www.honda.co.jp/factbook/auto/INSIGHT/202604/4260416-insight.pdf"
-    },
-    "zero60": {
-      "na": "No figure from Honda"
-    },
-    "top": {
-      "na": "No figure from Honda"
-    },
-    "mpg": {
-      "na": "Not sold in the US, so no EPA rating; 535 km (332 miles) of range on Japan's WLTC cycle"
-    },
-    "built": {
-      "count": 3000,
-      "approx": false,
-      "note": "Honda's planned limited run for Japan",
-      "src": "https://global.honda/en/newsroom/news/2026/4260416eng-insight.html"
-    },
-    "predecessor": {
-      "name": "Honda Insight (third generation)",
-      "id": "honda-insight-3rd-gen"
-    },
-    "successor": null,
-    "quick": "The fourth Insight is an electric crossover built in China for Japan: 201 hp, a 68.8 kWh battery, 535 km (332 miles) of WLTC range and a limited run of 3,000.",
-    "story": [
-      "Honda revived the Insight name in March 2026, launched the car on April 16 and kept almost nothing else. The first Insight, in 1999, was Honda's first mass-production hybrid, and the next 2 stayed hybrids; the fourth is a battery-electric crossover, made in China and a near twin of the e:NS2 that Honda sells there. A 150-kW (201-hp) motor drives the front wheels, the 68.8 kWh battery is rated at 535 km (332 miles) on Japan's WLTC cycle, and it weighs 1,770 kg (3,902 lb), about 825 lb more than a 2019 Insight Touring.",
-      "It went on sale in Japan on April 17 at ¥5,500,000, in a limited run of 3,000 cars, and a DC fast charger takes it from the low-battery warning to 80% in about 40 minutes. Honda gave it 12 Bose speakers, radiant heater panels whose automatic mode notices when someone is sitting in the back, and an optional connector that runs appliances at up to 1,500 W. It is not sold in the US, where the Insight story ended with the hybrid sedan in 2022."
-    ],
-    "articles": [],
-    "photo": null,
     "match": [
       "Honda Insight"
     ],
@@ -25219,7 +25056,7 @@ const CARS = [
     },
     "quick": "The third Passport, 2019–2025: a 2-row Pilot with a 280-hp V6, a huge cargo area and, from 2022, a TrailSport.",
     "story": [
-      "Honda revived the name at the 2018 Los Angeles Auto Show, and the new Passport went on sale on February 4, 2019, built in Lincoln, Alabama, on the Pilot's platform but shorter and with 2 rows of seats instead of 3. It had a 280-hp V6, a 9-speed automatic and front-wheel drive or torque-vectoring all-wheel drive, with up to 2,268 kg (5,000 lb) of towing and 77.9 cubic feet of cargo space with the rear seat folded. Car and Driver ran a 2019 Elite to 60 mph in 5.8 seconds.",
+      "Honda revived the name at the 2018 Los Angeles Auto Show, and the new Passport went on sale on February 4, 2019, built in Lincoln, Alabama, on the Pilot's platform but shorter and with 2 rows of seats instead of 3. It had a 280-hp V6, a 9-speed automatic and front-wheel drive or torque-vectoring all-wheel drive, with up to 5,000 lb (2,268 kg) of towing and 77.9 cubic feet of cargo space with the rear seat folded. Car and Driver ran a 2019 Elite to 60 mph in 5.8 seconds.",
       "A 2022 restyle brought a new nose and the first TrailSport, all-wheel drive became standard for 2023, and for 2024 the TrailSport got all-terrain tires and an off-road suspension tune. The last were built in March 2025. Its recalls include a rear subframe that can corrode on 2019–2023 cars from salt-belt states (26V365)."
     ],
     "articles": [],
@@ -25589,7 +25426,7 @@ const CARS = [
     },
     "quick": "The third Pilot, 2016–2022: sleeker, lighter and much quicker, with a 280-hp V6, torque-vectoring all-wheel drive and, at the top, a 9-speed automatic.",
     "story": [
-      "It debuted at the 2015 Chicago show and went on sale that June as a 2016 model, rounder than the boxy car before it and nearly 136 kg (300 lb) lighter in its upper trims. The direct-injected V6 made 280 hp. The LX, EX and EX-L used a 6-speed automatic, the Touring and new Elite a 9-speed, and all-wheel-drive models got i-VTM4, which can send more torque to the outside rear wheel in a turn. Car and Driver ran a 2017 Elite to 60 mph in 6 seconds.",
+      "It debuted at the 2015 Chicago show and went on sale that June as a 2016 model, rounder than the boxy car before it and nearly 300 lb (136 kg) lighter in its upper trims. The direct-injected V6 made 280 hp. The LX, EX and EX-L used a 6-speed automatic, the Touring and new Elite a 9-speed, and all-wheel-drive models got i-VTM4, which can send more torque to the outside rear wheel in a turn. Car and Driver ran a 2017 Elite to 60 mph in 6 seconds.",
       "The 2019 refresh made Honda Sensing standard and added CabinTalk; the 9-speed went into every Pilot for 2021, and a TrailSport appeared for 2022. Early 9-speeds got software updates for rough shifts, and recalls include the hood latch striker (21V932), connecting rod bearings on some 2016 and 2018–2019 engines (23V751) and rear subframe corrosion in salt-belt states (26V365)."
     ],
     "articles": [],
@@ -26451,7 +26288,7 @@ const CARS = [
     "quick": "The first Ridgeline, 2006–2014: a unibody pickup with a V6, 4-wheel drive, a lockable trunk under the bed and a tailgate that also swings open like a door.",
     "story": [
       "Honda began work in 2001 with a stretched Acura MDX carrying another maker's pickup bed, and the Ridgeline went on sale in March 2005 as a 2006 model, Unlike every other pickup in America, it had a unibody, a transverse 255-hp V6 and independent suspension at all 4 corners. Its bed hid an 8.5-cubic-foot lockable trunk with a drain plug, and the tailgate either folded down or swung open from the side.",
-      "It could tow 2,268 kg (5,000 lb), carried about 703 kg (1,550 lb), and won North American Truck of the Year and Motor Trend's Truck of the Year for 2006. Car and Driver ran an RTS to 60 mph in 7.9 seconds. Sales faded after 2008, a 2009 refresh raised output to 250 hp, and the last ones were built in early 2015."
+      "It could tow 5,000 lb (2,268 kg), carried about 1,550 lb (703 kg), and won North American Truck of the Year and Motor Trend's Truck of the Year for 2006. Car and Driver ran an RTS to 60 mph in 7.9 seconds. Sales faded after 2008, a 2009 refresh raised output to 250 hp, and the last ones were built in early 2015."
     ],
     "articles": [],
     "photo": {
@@ -26570,7 +26407,7 @@ const CARS = [
     "successor": null,
     "quick": "The second Ridgeline, 2017 on: a pickup on the Pilot's platform, with a 280-hp V6, a bigger bed, the in-bed trunk, the 2-way tailgate and the first truck-bed audio system.",
     "story": [
-      "After a year's gap, the second Ridgeline went on sale in June 2016, built in Lincoln, Alabama, on the same light-truck platform as the Pilot, with 73% of its parts shared. The bed grew to 64 inches long and about 5 feet wide, the lockable trunk beneath it holds 7.3 cubic feet, and payload rose to 718 kg (1,584 lb), with 2,268 kg (5,000 lb) of towing on all-wheel-drive trucks. It was North American Truck of the Year for 2017.",
+      "After a year's gap, the second Ridgeline went on sale in June 2016, built in Lincoln, Alabama, on the same light-truck platform as the Pilot, with 73% of its parts shared. The bed grew to 64 inches long and about 5 feet wide, the lockable trunk beneath it holds 7.3 cubic feet, and payload rose to 1,584 lb (718 kg), with 5,000 lb (2,268 kg) of towing on all-wheel-drive trucks. It was North American Truck of the Year for 2017.",
       "Car and Driver ran a 2017 RTL-E to 60 mph in 6.4 seconds. A 9-speed automatic replaced the 6-speed for 2020, and the 2021 restyle made all-wheel drive standard. A TrailSport arrived for 2024. In July 2026 Honda confirmed a third generation within 2 years and said production of this one would pause."
     ],
     "articles": [],
@@ -27339,7 +27176,7 @@ const CARS = [
     ],
     "quick": "The desert Bronco, 2022 on: 418 hp, FOX shocks, 37-inch tires and 85.7 inches of width, and the quickest Bronco Car and Driver has tested.",
     "story": [
-      "Ford Performance developed the Bronco Raptor for high-speed desert running as well as rock crawling, and revealed it in January 2022 as a 4-door only. It has a 3.0-liter twin-turbo V6 with 418 hp, a stronger frame, heavier-duty axles and drive shafts, F-150 Raptor brakes, FOX shocks and 37-inch tires, with 13.1 inches of ground clearance. At 85.7 inches wide, it carries the extra marker lights required on wide vehicles, and it can tow 2,041 kg (4,500 lb), 454 kg (1,000 lb) more than other Broncos.",
+      "Ford Performance developed the Bronco Raptor for high-speed desert running as well as rock crawling, and revealed it in January 2022 as a 4-door only. It has a 3.0-liter twin-turbo V6 with 418 hp, a stronger frame, heavier-duty axles and drive shafts, F-150 Raptor brakes, FOX shocks and 37-inch tires, with 13.1 inches of ground clearance. At 85.7 inches wide, it carries the extra marker lights required on wide vehicles, and it can tow 4,500 lb (2,041 kg), 1,000 lb (454 kg) more than other Broncos.",
       "It started at $68,500 for 2022, or $78,700 in 2026 dollars; for 2025 Ford cut the price by more than $10,000, to $79,995. Car and Driver ran a 2022 to 60 mph in 5.6 seconds. 2022 Raptors are covered by recall 24V635, for 3.0-liter intake valves, and 23V155, for the steering gear."
     ],
     "articles": [],
@@ -27696,7 +27533,7 @@ const CARS = [
     ],
     "quick": "The Maverick pickup, 2022 on: a compact hybrid truck that started at $19,995, became America's most affordable pickup and set a sales record in 2025.",
     "story": [
-      "Ford unveiled the Maverick on June 8, 2021, as its smallest truck, built in Hermosillo, Mexico, on the same unibody platform as the Escape and the Bronco Sport. It has 4 doors and a 4.5-foot bed, and at launch a 191-hp hybrid with front-wheel drive was standard, at $19,995, or $23,000 in 2026 dollars; a 250-hp 2.0-liter EcoBoost with front- or all-wheel drive was optional, and with all-wheel drive and the 4K Tow Package it can tow 1,814 kg (4,000 lb). For 2024 the EcoBoost became standard and the hybrid a $1,500 option.",
+      "Ford unveiled the Maverick on June 8, 2021, as its smallest truck, built in Hermosillo, Mexico, on the same unibody platform as the Escape and the Bronco Sport. It has 4 doors and a 4.5-foot bed, and at launch a 191-hp hybrid with front-wheel drive was standard, at $19,995, or $23,000 in 2026 dollars; a 250-hp 2.0-liter EcoBoost with front- or all-wheel drive was optional, and with all-wheel drive and the 4K Tow Package it can tow 4,000 lb (1,814 kg). For 2024 the EcoBoost became standard and the hybrid a $1,500 option.",
       "The 2025 update, unveiled on July 31, 2024, brought a new face, a 13.2-inch screen and hybrid all-wheel drive, and added the Lobo and a separate Tremor model. Car and Driver ran a 2022 hybrid to 60 mph in 7.7 seconds and a 2025 hybrid with all-wheel drive in 6.7. Ford sold a record 155,051 in 2025. Its many recalls include 23V380, for hybrid engine failures that can cause fires on 2022–2023 trucks."
     ],
     "articles": [],
@@ -28422,7 +28259,7 @@ const CARS = [
     },
     "quick": "The Ranger's return, 2019–2023: the global midsize Ranger, built in Michigan, with a 270-hp turbo 4, a 10-speed and a 3,402-kg (7,500-lb) tow rating.",
     "story": [
-      "After 7 years without one, Ford brought the Ranger back for 2019 with the midsize truck it had been selling around the world, adapted for the US and built at the Michigan Assembly Plant in Wayne. Every one has a 2.3-liter turbo 4-cylinder with 270 hp and a 10-speed automatic, rear-wheel drive or part-time 4-wheel drive, and either a SuperCab with a 6-foot bed or a SuperCrew with a 5-foot bed. Properly equipped, it tows 3,402 kg (7,500 lb). It started at $24,300 for an XL SuperCab, or $32,000 in 2026 dollars.",
+      "After 7 years without one, Ford brought the Ranger back for 2019 with the midsize truck it had been selling around the world, adapted for the US and built at the Michigan Assembly Plant in Wayne. Every one has a 2.3-liter turbo 4-cylinder with 270 hp and a 10-speed automatic, rear-wheel drive or part-time 4-wheel drive, and either a SuperCab with a 6-foot bed or a SuperCrew with a 5-foot bed. Properly equipped, it tows 7,500 lb (3,402 kg). It started at $24,300 for an XL SuperCab, or $32,000 in 2026 dollars.",
       "Car and Driver ran a rear-drive XL SuperCab to 60 mph in 6.0 seconds and an FX4 SuperCrew 4x4 in 6.5. A Tremor off-road package arrived for 2021. US sales peaked at 101,486 in 2020, and this was the last Ranger sold in America with an extended cab."
     ],
     "articles": [],
@@ -28552,7 +28389,7 @@ const CARS = [
     ],
     "quick": "The redesigned Ranger, 2024 on: a wider truck with a modern cabin, an optional 315-hp V6 and, in America, a SuperCrew only.",
     "story": [
-      "Ford revealed the US version of the redesigned Ranger in 2023 and began building it in Wayne, Michigan, as a 2024 model. It's wider, with a cabin from a newer era, and in America it comes only as a 4-door SuperCrew with a bed just under 5 feet. The 2.3-liter turbo 4-cylinder carried over, and a 2.7-liter twin-turbo V6 with 315 hp became available; both tow up to 3,402 kg (7,500 lb). It started at $32,565 for an XL, or $34,900 in 2026 dollars.",
+      "Ford revealed the US version of the redesigned Ranger in 2023 and began building it in Wayne, Michigan, as a 2024 model. It's wider, with a cabin from a newer era, and in America it comes only as a 4-door SuperCrew with a bed just under 5 feet. The 2.3-liter turbo 4-cylinder carried over, and a 2.7-liter twin-turbo V6 with 315 hp became available; both tow up to 7,500 lb (3,402 kg). It started at $32,565 for an XL, or $34,900 in 2026 dollars.",
       "Car and Driver ran a 2.3-liter Lariat 4x4 to 60 mph in 6.2 seconds and a 2.7-liter XLT FX4 in 5.6. Its recalls include 25V541, side curtain air bags on 2024–2026 trucks. For 2027, Ford Authority reports that the 3.0-liter V6 replaces the 2.7 on the XLT and Lariat."
     ],
     "articles": [],
@@ -28633,7 +28470,7 @@ const CARS = [
     "quick": "The first Ranger Raptor sold in America, 2024 on: 405 hp, FOX Live Valve shocks and a reinforced frame, built in Michigan.",
     "story": [
       "Ford had sold a Ranger Raptor in other countries for years before the 2024 redesign brought one to America, built in Wayne, Michigan. It has a 3.0-liter twin-turbo V6 with 405 hp and 430 lb-ft, the 10-speed automatic, 2.5-inch FOX Live Valve internal-bypass shocks, reinforced frame rails, shock towers and suspension mounts, its own body with a FORD grille, and Trail Control as standard. It started at $55,365, or $59,400 in 2026 dollars.",
-      "Car and Driver ran a 2024 to 60 mph in 5.3 seconds and a 2026 in 5.2, the quickest Rangers on record. It tows less than a regular Ranger, 2,499 kg (5,510 lb), and the EPA rates it at 17 mpg combined."
+      "Car and Driver ran a 2024 to 60 mph in 5.3 seconds and a 2026 in 5.2, the quickest Rangers on record. It tows less than a regular Ranger, 5,510 lb (2,499 kg), and the EPA rates it at 17 mpg combined."
     ],
     "articles": [],
     "photo": {
@@ -31774,7 +31611,7 @@ const CARS = [
     },
     "quick": "The little silver Spyder that took Porsche from class wins to overall wins: third at Le Mans in 1958, winner of the Targa Florio in 1959 and 1960, and first and second at Sebring in 1960.",
     "story": [
-      "The 718 replaced the 550 in 1957 and kept its recipe: a small open body, a four-cam flat-4 behind the driver and as little weight as Porsche could manage, about 570 kg (1,257 lb). Jean Behra and Hans Herrmann took an RSK to third overall at Le Mans in 1958, behind cars with far bigger engines, and in 1959 Edgar Barth and Wolfgang Seidel won the Targa Florio outright.",
+      "The 718 replaced the 550 in 1957 and kept its recipe: a small open body, a four-cam flat-4 behind the driver and as little weight as Porsche could manage, about 1,257 lb (570 kg). Jean Behra and Hans Herrmann took an RSK to third overall at Le Mans in 1958, behind cars with far bigger engines, and in 1959 Edgar Barth and Wolfgang Seidel won the Targa Florio outright.",
       "For 1960 the rules asked for a full-width windshield and a bigger cockpit, so Porsche redrew the car as the RS 60, with a new double-wishbone rear suspension and an optional 1.6-liter engine of 160 hp. It finished first and second at the 1960 Sebring 12 Hours, won the Targa Florio again and gave Porsche its third European Hill Climb Championship in a row. The RS 61 of 1961 was almost the same car and won the hill-climb title too. It is the car that taught Porsche to win outright."
     ],
     "articles": [],
@@ -32810,7 +32647,7 @@ const CARS = [
     "quick": "The car that gave Porsche its first overall win at Le Mans, in 1970, and its second in 1971. A flat-12, a short tail and, in its last Can-Am form, about 1,100 hp.",
     "story": [
       "When the rules opened a class for 5-liter sports cars, Porsche built 25 of them at once to qualify, each with an air-cooled flat-12 behind the driver. The first long-tailed 917s were frightening at speed, so in 1969 Porsche and John Wyer's team tested at the Österreichring and came back with a short, upswept tail. That car, the 917 K, made its debut at Daytona in January 1970, and the Gulf-blue cars Wyer ran became the most famous livery in endurance racing.",
-      "In June 1970 Hans Herrmann and Richard Attwood won Le Mans in a red and white 917 K, Porsche's first overall win there, and a 917 with a magnesium frame won again in 1971. By then the 5.0-liter engine made about 630 bhp in a car that weighed about 820 kg (1,808 lb). When the rules changed, the 917 went to the Can-Am in North America, and the turbocharged 917/30 of 1973 made about 1,100 bhp. It is the car Steve McQueen drove in the film Le Mans, and it is still the shape most people picture when they think of a Porsche race car."
+      "In June 1970 Hans Herrmann and Richard Attwood won Le Mans in a red and white 917 K, Porsche's first overall win there, and a 917 with a magnesium frame won again in 1971. By then the 5.0-liter engine made about 630 bhp in a car that weighed about 1,808 lb (820 kg). When the rules changed, the 917 went to the Can-Am in North America, and the turbocharged 917/30 of 1973 made about 1,100 bhp. It is the car Steve McQueen drove in the film Le Mans, and it is still the shape most people picture when they think of a Porsche race car."
     ],
     "articles": [],
     "photo": {
@@ -33108,7 +32945,7 @@ const CARS = [
     "successor": null,
     "quick": "A GT3 RS with no wing, no roll cage and a 6-speed manual: the 911 Porsche built for people who wanted to change gear themselves. It cost $184,900, and 991 were made.",
     "story": [
-      "Porsche had just made the GT3 automatic only, and some of its best customers were unhappy. The 911 R was the answer, shown in Geneva in March 2016: the 500-hp 4.0-liter engine from the GT3 RS, a 6-speed manual and nothing else, with no fixed wing, no roll cage and about 50 kg (110 lb) less than the RS. It was named after the light 911 R race car of 1967, came with stripes and houndstooth seats that recall the first 911s, and cost $184,900, or $259,100 in 2026 dollars.",
+      "Porsche had just made the GT3 automatic only, and some of its best customers were unhappy. The 911 R was the answer, shown in Geneva in March 2016: the 500-hp 4.0-liter engine from the GT3 RS, a 6-speed manual and nothing else, with no fixed wing, no roll cage and about 110 lb (50 kg) less than the RS. It was named after the light 911 R race car of 1967, came with stripes and houndstooth seats that recall the first 911s, and cost $184,900, or $259,100 in 2026 dollars.",
       "Car and Driver timed it at 3.4 seconds to 60 mph, and Porsche quoted a top speed of 200 mph, higher than the RS's because it has less drag. It sold out at once, and one owner soon listed his for $1.25 million. Prices have fallen back since, but the point had been made. Porsche added a manual to the GT3 again and built cars like the GT3 Touring and the S/T for the same kind of buyer."
     ],
     "articles": [],
@@ -33494,7 +33331,7 @@ const CARS = [
     "successor": null,
     "quick": "The most powerful Boxster Porsche built: the Cayman GT4 RS's 9,000-rpm flat-6 in an open car, 30 years after the Boxster concept.",
     "story": [
-      "Porsche launched the Spyder RS 30 years after it showed the first Boxster concept, and gave it the drivetrain of the 718 Cayman GT4 RS: a 4.0-liter flat-6 that revs to 9,000 rpm and makes 493 hp. It comes only with the 7-speed PDK, and it weighs 27 kg (59 lb) less than a 718 Spyder with that gearbox.",
+      "Porsche launched the Spyder RS 30 years after it showed the first Boxster concept, and gave it the drivetrain of the 718 Cayman GT4 RS: a 4.0-liter flat-6 that revs to 9,000 rpm and makes 493 hp. It comes only with the 7-speed PDK, and it weighs 59 lb (27 kg) less than a 718 Spyder with that gearbox.",
       "It is a sound you hear more than a number you read, but the numbers are good too: Car and Driver timed it at 2.8 seconds to 60 mph. It cost $160,700, or $172,300 in 2026 dollars, Porsche built it for the 2024 and 2025 model years only, and it stands at the end of the gasoline Boxster line."
     ],
     "articles": [],
@@ -33632,7 +33469,7 @@ const CARS = [
     },
     "quick": "A Renault 5 with its engine moved to where the back seats were, its rear fenders pumped out like a cartoon, built to win rallies. It won Monte Carlo on its first try.",
     "story": [
-      "Lancia was winning rallies with the mid-engined Stratos, and Renault's answer was to turn its small family hatchback inside out. The 5 Turbo kept the 5's shape and windows but put a turbocharged 1.4-liter 4-cylinder engine behind the front seats, driving the rear wheels, and covered the back with enormous fenders and air intakes drawn by Marc Deschamps at Bertone, with an interior by Marcello Gandini. Alpine built it in Dieppe, and the first cars made 160 PS (158 hp) in a car of about 970 kg (2,138 lb).",
+      "Lancia was winning rallies with the mid-engined Stratos, and Renault's answer was to turn its small family hatchback inside out. The 5 Turbo kept the 5's shape and windows but put a turbocharged 1.4-liter 4-cylinder engine behind the front seats, driving the rear wheels, and covered the back with enormous fenders and air intakes drawn by Marc Deschamps at Bertone, with an interior by Marcello Gandini. Alpine built it in Dieppe, and the first cars made 160 PS (158 hp) in a car of about 2,138 lb (970 kg).",
       "Jean Ragnotti won the 1981 Monte Carlo Rally with one on its first World Rally Championship start, and he won the Tour de Corse with it in 1982. Renault needed only enough road cars to qualify it for racing, but people wanted them, and 4,987 were built: 1,820 of the original Turbo 1 and 3,167 of the cheaper Turbo 2, which Renault said reached 62 mph in 6.9 seconds. The rally Maxi Turbo grew to about 350 PS. It never came to the US new, which makes the blue one at a Porsche event in California, an owner's import, a rare sight."
     ],
     "articles": [],
@@ -33791,7 +33628,7 @@ const CARS = [
     },
     "quick": "The Silver Arrow built for the 3-liter Grand Prix formula of 1938. It won 3 of 4 championship races that year, made Rudolf Caracciola European Champion, and the Petersen's chassis won the German Grand Prix.",
     "story": [
-      "When the rules capped supercharged engines at 3.0 liters for 1938, Mercedes-Benz answered with a jewel: a 2,962 cc V12 with 2 Roots superchargers, set in a low oval-tube frame under bodywork so slim the driver sat between the frame rails. Rudolf Uhlenhaut and his team gave it between 425 and 474 hp in 1938, and the 2-stage M163 engine of 1939 reached 483 hp at 7,800 rpm in a car of 910 kg (2,006 lb). The W 154 won 3 of its 4 championship races in 1938 and made Rudolf Caracciola European Champion, the last before the war.",
+      "When the rules capped supercharged engines at 3.0 liters for 1938, Mercedes-Benz answered with a jewel: a 2,962 cc V12 with 2 Roots superchargers, set in a low oval-tube frame under bodywork so slim the driver sat between the frame rails. Rudolf Uhlenhaut and his team gave it between 425 and 474 hp in 1938, and the 2-stage M163 engine of 1939 reached 483 hp at 7,800 rpm in a car of 2,006 lb (910 kg). The W 154 won 3 of its 4 championship races in 1938 and made Rudolf Caracciola European Champion, the last before the war.",
       "The Petersen's car, known as Wagen 7, has one of the best stories of the 16 built: it was constructed for Caracciola's planned entry in the 1938 Indianapolis 500, which never happened, so it went racing at home instead and won its debut, the 1938 German Grand Prix at the Nürburgring, driven by the Englishman Dick Seaman. The W 154s raced on after the war too: 3 of them ran the 1951 Formula Libre races in Argentina, where their drivers included Hermann Lang, Karl Kling and a rising Juan Manuel Fangio."
     ],
     "articles": [],
@@ -34358,7 +34195,7 @@ const CARS = [
       "src": "https://www.autoblog.com/buy/2003-Mercedes_Benz-SL_Class/review/"
     },
     "weight": {
-      "na": "Varies by version; the SL 55 AMG weighed about 1,905 kg (4,200 lb)"
+      "na": "Varies by version; the SL 55 AMG weighed about 4,200 lb (1,905 kg)"
     },
     "zero60": {
       "sec": 6.1,
@@ -35619,7 +35456,7 @@ const CARS = [
     "versions": [
       {
         "name": "NSX (NA1)",
-        "detail": "1991–1996; 3.0-liter, 270 hp manual or 252 hp automatic; 1,365 kg (3,010 lb); 5.2 s to 60; 162 mph; EPA 18 city/24 highway as first rated"
+        "detail": "1991–1996; 3.0-liter, 270 hp manual or 252 hp automatic; 3,010 lb (1,365 kg); 5.2 s to 60; 162 mph; EPA 18 city/24 highway as first rated"
       },
       {
         "name": "NSX-R (NA1)",
@@ -35630,7 +35467,7 @@ const CARS = [
         "top": {"mph": 168, "kind": "estimated", "note": "Published estimate"},
         "mpg": {"combined": 21.6, "unit": "mpg", "kind": "estimated", "note": "US gallons, from Japan's 10–15-mode test"},
         "specsFor": "NSX-R, Japanese market",
-        "detail": "1992–1995; 483 built, Japan only; 276 hp; 1,230 kg (2,712 lb); about 4.9 s and 168 mph, published estimates; 21.6 mpg US from Japan's 10–15-mode test"
+        "detail": "1992–1995; 483 built, Japan only; 276 hp; 2,712 lb (1,230 kg); about 4.9 s and 168 mph, published estimates; 21.6 mpg US from Japan's 10–15-mode test"
       },
       {
         "name": "NSX-T",
@@ -35639,7 +35476,7 @@ const CARS = [
         "zero60": {"sec": 5.2, "kind": "tested", "note": "Period US tests"},
         "top": {"mph": 168, "kind": "estimated", "note": "Published estimate"},
         "specsFor": "1995 NSX-T, US market",
-        "detail": "1995 on; removable targa roof; 270 hp; 1,425 kg (3,142 lb); 5.2 s to 60"
+        "detail": "1995 on; removable targa roof; 270 hp; 3,142 lb (1,425 kg); 5.2 s to 60"
       },
       {
         "name": "NSX / NSX-T 3.2",
@@ -35648,7 +35485,7 @@ const CARS = [
         "zero60": {"sec": 5.0, "kind": "tested", "note": "Car and Driver"},
         "top": {"mph": 168, "kind": "estimated", "note": "Published estimate"},
         "specsFor": "1997 NSX-T 3.2, manual",
-        "detail": "1997–2005; 290 hp 6-speed manual, 1,435 kg (3,164 lb), 5.0 s to 60 by Car and Driver, 168 mph; the automatic kept the 3.0 and 252 hp throughout"
+        "detail": "1997–2005; 290 hp 6-speed manual, 3,164 lb (1,435 kg), 5.0 s to 60 by Car and Driver, 168 mph; the automatic kept the 3.0 and 252 hp throughout"
       },
       {
         "name": "NSX-R (NA2)",
@@ -35658,7 +35495,7 @@ const CARS = [
         "top": {"mph": 174, "kind": "estimated", "note": "Published estimate"},
         "mpg": {"combined": 20.2, "unit": "mpg", "kind": "estimated", "note": "US gallons, from Japan's 10–15-mode test"},
         "specsFor": "NSX-R (NA2), Japanese market",
-        "detail": "2002–2005; 3.2-liter, officially still 276 hp (280 PS); 1,270 kg (2,800 lb); about 4.9 s and 174 mph, published estimates; 20.2 mpg US from the 10–15-mode test"
+        "detail": "2002–2005; 3.2-liter, officially still 276 hp (280 PS); 2,800 lb (1,270 kg); about 4.9 s and 174 mph, published estimates; 20.2 mpg US from the 10–15-mode test"
       }
     ],
     "predecessor": null,
@@ -36007,7 +35844,7 @@ const CARS = [
     "successor": null,
     "quick": "The Seven company's first new idea in decades: a light, simple electric coupe designed by Anthony Jannarelly, targeting 1,430 kg when most EVs weigh 2 tons. The Petersen has the white prototype.",
     "story": [
-      "Caterham has built one car, the Lotus-derived Seven, since 1973, so Project V is the biggest step in the company's history: a clean-sheet electric coupe, first shown in 2023 and styled by Anthony Jannarelly. The pitch is that Caterham's values survive electrification if the weight does not come along; the targets are 1,430 kg (3,153 lb), a 200-kW (268-hp) rear motor, under 5.0 seconds to 62 mph and 143 mph flat out, modest numbers on paper and exactly the point, because a light car needs fewer of them.",
+      "Caterham has built one car, the Lotus-derived Seven, since 1973, so Project V is the biggest step in the company's history: a clean-sheet electric coupe, first shown in 2023 and styled by Anthony Jannarelly. The pitch is that Caterham's values survive electrification if the weight does not come along; the targets are 3,153 lb (1,430 kg), a 200-kW (268-hp) rear motor, under 5.0 seconds to 62 mph and 143 mph flat out, modest numbers on paper and exactly the point, because a light car needs fewer of them.",
       "The white car at the Petersen is the development prototype, wearing its Caterham lettering and riding on the low, simple proportions the renderings promised. Production has not started, and Caterham's own page still lists every figure as a target, which is how this page treats them. If it reaches the road as drawn, it will be the closest thing yet to a Seven philosophy in a closed car with a battery, and one of very few EVs designed by subtraction."
     ],
     "articles": [],
@@ -36596,7 +36433,7 @@ const CARS = [
     },
     "successor": {
       "name": "Ford Model B and Model 18 V8",
-      "id": null
+      "id": "ford-model-18-1932"
     },
     "quick": "The car that followed the unfollowable: Ford shut down the Model T, retooled for 6 months, and sold 4.86 million Model As in 4 years at $385 to $570. Millions of Americans learned to drive a clutch in one.",
     "story": [
@@ -36642,7 +36479,7 @@ const CARS = [
       "src": "https://www.edmunds.com/mercury/capri/1991/mpg/"
     },
     "weight": {
-      "na": "About 1,090 kg (2,400 lb) by published figures, varying with equipment"
+      "na": "About 2,400 lb (1,090 kg) by published figures, varying with equipment"
     },
     "zero60": {
       "sec": 8.1,
@@ -36743,7 +36580,7 @@ const CARS = [
       "src": "https://healeyclub.org/content.aspx?club_id=215328&module_id=241633"
     },
     "weight": {
-      "na": "About 1,250 kg (2,750 lb) by period figures"
+      "na": "About 2,750 lb (1,250 kg) by period figures"
     },
     "zero60": {
       "sec": 11.5,
@@ -36826,7 +36663,7 @@ const CARS = [
       "src": "https://www.edmunds.com/mercury/tracer/1992/st-2492/features-specs/"
     },
     "weight": {
-      "na": "About 1,130 kg (2,500 lb) published"
+      "na": "About 2,500 lb (1,130 kg) published"
     },
     "zero60": {
       "na": "The buff books never timed one; low 9s was the Escort GT's number with the same running gear"
@@ -37248,7 +37085,7 @@ const CARS = [
     "successor": null,
     "quick": "A Suzuki Sidekick in Geo clothes, built by a GM-Suzuki joint venture in Ontario: 80 hp, a folding top, real low-range 4WD, and more charm per pound than anything else of its decade.",
     "story": [
-      "The Tracker was the Suzuki Sidekick built at CAMI, the GM-Suzuki joint-venture plant in Ingersoll, Ontario, and sold through GM's import-fighting Geo brand. The recipe was honest: a ladder frame, a 1.6-liter four with 80 hp, a transfer case with real low range, and a top that folded, all at 1,085 kg (2,392 lb) and an EPA 23 combined. Zero to 60 took a modeled 13.1 seconds, which overstates the hurry anyone was ever in.",
+      "The Tracker was the Suzuki Sidekick built at CAMI, the GM-Suzuki joint-venture plant in Ingersoll, Ontario, and sold through GM's import-fighting Geo brand. The recipe was honest: a ladder frame, a 1.6-liter four with 80 hp, a transfer case with real low range, and a top that folded, all at 2,392 lb (1,085 kg) and an EPA 23 combined. Zero to 60 took a modeled 13.1 seconds, which overstates the hurry anyone was ever in.",
       "It was the cheapest way in America to own a convertible and a 4x4 at once, and that double act made it the unofficial vehicle of beach towns, ski resorts and college parking lots for a decade. The formula, a tiny, boxy, cheerful off-roader with the roof off, has since become the most collectible idea in trucks, and early Trackers are following the same path as their Sidekick twins and the Jimny cousins: bought for nothing, kept forever. The teal convertible in the photo is the entire 1990s in one image."
     ],
     "articles": [],
@@ -37480,7 +37317,7 @@ const CARS = [
       "src": "https://soec.org/?p=14016"
     },
     "weight": {
-      "na": "Around 1,565 kg (3,450 lb) depending on body"
+      "na": "Around 3,450 lb (1,565 kg) depending on body"
     },
     "zero60": {
       "sec": 4.6,
@@ -37582,7 +37419,7 @@ const CARS = [
     "weight": {
       "kg": 1615,
       "lb": 3560,
-      "note": "Curb; the gullwing doors alone weighed about 41 kg (90 lb) each",
+      "note": "Curb; the gullwing doors alone weighed about 90 lb (41 kg) each",
       "src": "https://www.classicandsportscar.com/en-nz/features/de-lorean-dmc-12-vs-bricklin-sv-1-fibreglass-heroes"
     },
     "zero60": {
@@ -37962,9 +37799,9 @@ const CARS = [
       "id": null
     },
     "successor": null,
-    "quick": "A Tercel in a cocktail dress: 100 hp, 939 kg (2,070 lb), 27 mpg and nothing to prove. The sporty-looking small coupe for people who wanted the look without the insurance bill, built with Toyota's full seriousness.",
+    "quick": "A Tercel in a cocktail dress: 100 hp, 2,070 lb (939 kg), 27 mpg and nothing to prove. The sporty-looking small coupe for people who wanted the look without the insurance bill, built with Toyota's full seriousness.",
     "story": [
-      "The Paseo was what the industry used to call a secretary's car, a label that says more about the industry than the car. Underneath sat Tercel mechanicals, a 100-hp 1.5-liter twin-cam and a curb weight of just 939 kg (2,070 lb), which meant it was actually reasonably eager with the 5-speed: 60 in 9.8 seconds, a claimed 118 mph flat out, and an EPA 27 combined that made the whole proposition nearly free to run. In Japan it was the Cynos; here it slotted under the Celica as the sporty shape without the sporty price.",
+      "The Paseo was what the industry used to call a secretary's car, a label that says more about the industry than the car. Underneath sat Tercel mechanicals, a 100-hp 1.5-liter twin-cam and a curb weight of just 2,070 lb (939 kg), which meant it was actually reasonably eager with the 5-speed: 60 in 9.8 seconds, a claimed 118 mph flat out, and an EPA 27 combined that made the whole proposition nearly free to run. In Japan it was the Cynos; here it slotted under the Celica as the sporty shape without the sporty price.",
       "The honest way to see it is as the spiritual floor of the coupe market, and a reminder that the floor used to be pretty good: rear-drive-look proportions, a low cowl, windows you could see out of, and Toyota assembly quality applied without irony to the cheapest body style in the lineup. The segment itself, the small cheap coupe, is extinct now, killed by crossovers and insurance math, which has quietly turned clean Paseos into the kind of car people smile at in parking lots. Nobody saved them, which is why nobody can find one."
     ],
     "articles": [],
@@ -38416,7 +38253,7 @@ const CARS = [
     "weight": {
       "kg": 1002,
       "lb": 2210,
-      "note": "Curb, as tested; Mazda quoted as little as 940 kg (2,070 lb)",
+      "note": "Curb, as tested; Mazda quoted as little as 2,070 lb (940 kg)",
       "src": "https://www.caranddriver.com/features/a38015568/buy-1990-mazda-mx-5-miata/"
     },
     "zero60": {
@@ -38482,7 +38319,7 @@ const CARS = [
     },
     "quick": "The car that revived the roadster single-handed: 431,506 built, $13,800 at launch, and a formula — jinba ittai, horse and rider as one — nothing has improved on since. The V8 Monster Miata is the unhinged footnote.",
     "story": [
-      "By 1989 the affordable roadster was extinct; the British had died of their own electrics and nobody had replaced them. Mazda's team, prodded by journalist Bob Hall and guided by the credo jinba ittai, horse and rider as one, built the Lotus Elan's idea with Hiroshima reliability: a 116-hp 1.6 twin-cam, 50/50 balance, a top you could drop one-handed at a stoplight, and 998 kg (2,210 lb) as Car and Driver tested it. At the Chicago show the sticker read $13,800, or $37,400 in 2026 dollars, and the waiting lists formed before the applause stopped.",
+      "By 1989 the affordable roadster was extinct; the British had died of their own electrics and nobody had replaced them. Mazda's team, prodded by journalist Bob Hall and guided by the credo jinba ittai, horse and rider as one, built the Lotus Elan's idea with Hiroshima reliability: a 116-hp 1.6 twin-cam, 50/50 balance, a top you could drop one-handed at a stoplight, and 2,210 lb (998 kg) as Car and Driver tested it. At the Chicago show the sticker read $13,800, or $37,400 in 2026 dollars, and the waiting lists formed before the applause stopped.",
       "The numbers were never the point, 9.2 seconds to 60 and 116 mph flat out, and the sales proved it: 431,506 NAs in 8 years, 228,961 of them American, the fastest any roadster has ever sold. The strangest tribute came from San Diego, where Monster Motorsports began dropping Ford 5.0 V8s into them as the Monster Miata, a bolt-in conversion kit that made national magazines and turned jinba ittai into a rodeo. The MX-5 line has since passed a million and never once needed rescuing, which is the whole legacy: Mazda made the simple sports car permanent."
     ],
     "articles": [],
@@ -38838,7 +38675,7 @@ const CARS = [
     "successor": null,
     "quick": "GM's 1992 moonshot: a 635-kg (1,400 lb) carbon-fiber 4-seater, body built by Burt Rutan's Scaled Composites, returning a researched 62 mpg at a time when carbon was for fighter jets. One exists.",
     "story": [
-      "In 1992 General Motors built, essentially, an airplane for the road: the Ultralite's entire structure was a carbon-fiber monocoque laid up by Scaled Composites, Burt Rutan's Mojave aircraft shop, bringing the whole 4-seat car in at 635 kg (1,400 lb), half a contemporary sedan. A 111-hp 3-cylinder two-stroke lived in a removable rear pod, the drag coefficient was a then-absurd 0.19, and the research math worked out to a composite 62 mpg with 135 mph available, numbers that put it a generation ahead of anything in production.",
+      "In 1992 General Motors built, essentially, an airplane for the road: the Ultralite's entire structure was a carbon-fiber monocoque laid up by Scaled Composites, Burt Rutan's Mojave aircraft shop, bringing the whole 4-seat car in at 1,400 lb (635 kg), half a contemporary sedan. A 111-hp 3-cylinder two-stroke lived in a removable rear pod, the drag coefficient was a then-absurd 0.19, and the research math worked out to a composite 62 mpg with 135 mph available, numbers that put it a generation ahead of anything in production.",
       "It was never going to be built, carbon cost then being what it was, and GM said so; the Ultralite was an argument, not a product. But the argument landed inside the company: the obsession with mass, drag and efficiency-first packaging flows straight from this car into the EV1 4 years later, and the industry's entire lightweighting conversation since owes it a citation, which is literally how it appears in NASA technical papers. One was built. It survives in GM's Heritage Collection, and no Commons photographer has caught it yet."
     ],
     "articles": [],
@@ -39786,7 +39623,7 @@ const CARS = [
       "src": "https://grundymgtc.com/tc-history"
     },
     "weight": {
-      "na": "About 800 kg (1,760 lb)"
+      "na": "About 1,760 lb (800 kg)"
     },
     "zero60": {
       "sec": 22.7,
@@ -39888,7 +39725,7 @@ const CARS = [
     "successor": null,
     "quick": "The prewar sports car answer key: 80 hp beating 200-hp monsters on balance and lightness, a Mille Miglia outright win in 1940, and a direct bloodline to the postwar Bristols and the 507.",
     "story": [
-      "While the supercharged giants of the 1930s added cylinders, the 328 subtracted weight: a tubular frame, 830 kg (1,830 lb), and a 2.0-liter six whose clever cross-pushrod hemispherical head made 80 hp feel like twice that. It won its class at the Nürburgring on debut in 1936 and then simply kept winning, because on real roads balance beat brute force, a lesson every sports car since has been built on. The capstone came in April 1940, days before the war closed in: a streamlined 328 coupe won the Mille Miglia outright at record average speed.",
+      "While the supercharged giants of the 1930s added cylinders, the 328 subtracted weight: a tubular frame, 1,830 lb (830 kg), and a 2.0-liter six whose clever cross-pushrod hemispherical head made 80 hp feel like twice that. It won its class at the Nürburgring on debut in 1936 and then simply kept winning, because on real roads balance beat brute force, a lesson every sports car since has been built on. The capstone came in April 1940, days before the war closed in: a streamlined 328 coupe won the Mille Miglia outright at record average speed.",
       "Only 464 were built, and the design outlived its circumstances remarkably: the engine and know-how went to Britain as war reparations, powering the Bristol 400 series and half of 1950s British racing, while at home the 328's spirit resurfaced in the 507 and, BMW itself will tell you, in every M car's obsession with balance. The white roadster in the photo, kidney grilles laid almost flat, is one of the few shapes of the 1930s that still reads as modern."
     ],
     "articles": [],
@@ -39930,7 +39767,7 @@ const CARS = [
       "src": "https://www.sunbeamalpineowners.club/seriesV"
     },
     "weight": {
-      "na": "About 1,000 kg (2,200 lb)"
+      "na": "About 2,200 lb (1,000 kg)"
     },
     "zero60": {
       "sec": 13.6,
@@ -40028,7 +39865,7 @@ const CARS = [
       "src": "https://www.bmwgroup-classic.com/en/models/bmw-isetta.html"
     },
     "weight": {
-      "na": "About 360 kg (790 lb)"
+      "na": "About 790 lb (360 kg)"
     },
     "zero60": {
       "na": "53 mph is the whole story"
@@ -40208,7 +40045,7 @@ const CARS = [
       "src": "https://www.classicandsportscar.com/features/bentley-blower"
     },
     "weight": {
-      "na": "Around 1,900 kg (4,200 lb) with touring body"
+      "na": "Around 4,200 lb (1,900 kg) with touring body"
     },
     "zero60": {
       "na": "Not a measure of 1930"
@@ -40429,7 +40266,7 @@ const CARS = [
       "src": "https://www.dieselworldmag.com/diesel-trucks/volkswagen-rabbit-pickup/"
     },
     "weight": {
-      "na": "About 1,050 kg (2,300 lb)"
+      "na": "About 2,300 lb (1,050 kg)"
     },
     "zero60": {
       "sec": 15.5,
@@ -40577,7 +40414,7 @@ const CARS = [
       "src": "https://www.hagerty.co.uk/articles/buying-guides/fiat-x1-9-buying-guide/"
     },
     "weight": {
-      "na": "About 920 kg (2,030 lb)"
+      "na": "About 2,030 lb (920 kg)"
     },
     "zero60": {
       "sec": 10.4,
@@ -40683,7 +40520,7 @@ const CARS = [
       "src": "https://microcarfan.com/fiat-500-topolino/"
     },
     "weight": {
-      "na": "About 535 kg (1,180 lb)"
+      "na": "About 1,180 lb (535 kg)"
     },
     "zero60": {
       "na": "53 mph was the ceiling; 60 never arrived"
@@ -40706,7 +40543,7 @@ const CARS = [
     "predecessor": null,
     "successor": {
       "name": "Fiat Nuova 500",
-      "id": null
+      "id": "fiat-500-nuova"
     },
     "quick": "The smallest mass-produced car in the world when it appeared in 1936: a real car in miniature — water-cooled 4, hydraulic brakes, independent front suspension — that put Italy on wheels. Italians named it the little mouse.",
     "story": [
@@ -42496,7 +42333,7 @@ const CARS = [
     ],
     "quick": "Ford bet the best-selling vehicle in America on aluminum, cut up to 750 pounds, and won: the 2018 trucks nearly broke the all-time sales record.",
     "story": [
-      "No company had ever risked what Ford risked in 2015: converting the body of America's best-selling vehicle to aluminum. Rivals ran attack ads about beer cans while Ford quietly banked the result, as much as 340 kg (750 lb) gone, with a high-strength steel frame underneath. Every number improved, towing, payload, economy, acceleration, and the warranty claims the skeptics promised never materialized. The 2017 trucks added the 10-speed automatic co-developed with GM, and Car and Driver ran a 3.5 EcoBoost 4x4 to 60 mph in 5.7 seconds, sports-sedan pace from a crew-cab pickup.",
+      "No company had ever risked what Ford risked in 2015: converting the body of America's best-selling vehicle to aluminum. Rivals ran attack ads about beer cans while Ford quietly banked the result, as much as 750 lb (340 kg) gone, with a high-strength steel frame underneath. Every number improved, towing, payload, economy, acceleration, and the warranty claims the skeptics promised never materialized. The 2017 trucks added the 10-speed automatic co-developed with GM, and Car and Driver ran a 3.5 EcoBoost 4x4 to 60 mph in 5.7 seconds, sports-sedan pace from a crew-cab pickup.",
       "The 2018 refresh widened the net further: a 3.3 base V6, a 395-hp 5.0, more torque for the 2.7 EcoBoost, and the first diesel F-150, the 250-hp 3.0 Power Stroke, rated up to 25 mpg combined. America answered with 909,330 F-Series sales in calendar 2018, the best year since 2004. The aluminum gamble is why the modern truck wars are fought in materials labs and software teams as much as engine bays, and the second-generation Raptor of 2017, covered on its own page, gave the generation its icon."
     ],
     "articles": [],
@@ -44026,7 +43863,7 @@ const CARS = [
     "quick": "The aluminum body reaches the heavy trucks, the 7.3 “Godzilla” revives the big gas V8, and the 6.7 crosses 1,000 lb-ft: the 2017–22 Super Duty.",
     "story": [
       "2 years after the F-150 went aluminum, the Super Duty followed, finally sharing a cab with the half-ton again for the first time since 1997 and shedding up to 350 pounds, which Ford spent straight back into frame, axles and towing. By 2020 the numbers had gone vertical: the 6.7 Power Stroke hit 475 hp and 1,050 lb-ft through a new 10-speed, and the gas side welcomed the 7.3-liter “Godzilla,” a pushrod V8 of gloriously old-school construction making 430 hp, an instant crate-engine cult hero. The Tremor package brought 35-inch tires and real off-road hardware to the 3-quarter-ton class.",
-      "This is the generation where heavy-duty towing numbers stopped sounding like trucks and started sounding like freight: properly equipped F-450s rated to pull 16,783 kg (37,000 lb) by gooseneck, with cameras and trailer tech that made it almost civilized. For used buyers the 2020–22 trucks are the prize — the 10-speed, the stronger 6.7, Godzilla as the no-DEF alternative — and they are priced accordingly. The quiet story is reliability: the 6.7 and 7.3 both aged well, and the Super Duty's grip on the segment tightened into the next generation."
+      "This is the generation where heavy-duty towing numbers stopped sounding like trucks and started sounding like freight: properly equipped F-450s rated to pull 37,000 lb (16,783 kg) by gooseneck, with cameras and trailer tech that made it almost civilized. For used buyers the 2020–22 trucks are the prize — the 10-speed, the stronger 6.7, Godzilla as the no-DEF alternative — and they are priced accordingly. The quiet story is reliability: the 6.7 and 7.3 both aged well, and the Super Duty's grip on the segment tightened into the next generation."
     ],
     "articles": [],
     "photo": {
@@ -44223,7 +44060,7 @@ const CARS = [
     ],
     "quick": "The current heavy: 500 hp and 1,200 lb-ft from the High Output 6.7, 4 V8s and nothing smaller, and towing ratings that read like freight class.",
     "story": [
-      "The 2023 redesign kept the Super Duty formula — steel frame, aluminum body, V8s only — and pushed every number past parody. The High Output 6.7 Power Stroke makes 500 hp and 1,200 lb-ft, enough for a properly equipped F-450 to tow 18,144 kg (40,000 lb) by gooseneck, and even the “small” engine is a 6.8-liter, 405-hp V8. Onboard scales, Pro Power generators and trailer-reversing software migrated over from the F-150, civilizing a truck whose diesel crew-cab versions weigh as much as 2 Miatas with a Monster Miata on top.",
+      "The 2023 redesign kept the Super Duty formula — steel frame, aluminum body, V8s only — and pushed every number past parody. The High Output 6.7 Power Stroke makes 500 hp and 1,200 lb-ft, enough for a properly equipped F-450 to tow 40,000 lb (18,144 kg) by gooseneck, and even the “small” engine is a 6.8-liter, 405-hp V8. Onboard scales, Pro Power generators and trailer-reversing software migrated over from the F-150, civilizing a truck whose diesel crew-cab versions weigh as much as 2 Miatas with a Monster Miata on top.",
       "For 2026 the lineup runs 5 trims, XL to Platinum, with the F-250 XL SuperCrew opening at $48,890 and loaded High Output Platinums listing near $100,000 — money that would have bought a house when the first Super Duty shipped. The buyers keep coming because nothing else tows like it and because the work never stopped: the Super Duty is the quiet majority of those 800,000-plus F-Series sales every year, the truck under America's horse trailers, boat ramps and utility fleets. The half-ton gets the headlines; this is the one doing the lifting."
     ],
     "articles": [],
@@ -44466,7 +44303,7 @@ const CARS = [
     "quick": "The F-Series you rent, follow and get towed by: Class 6–7 chassis cabs, 2000 on, wearing box bodies, wreckers and water tanks — the line's commercial summit.",
     "story": [
       "Above the Super Duty pickups sits the F-Series almost nobody owns and almost everybody uses: the F-650 and F-750, Class 6–7 chassis cabs launched for 2000 and built, until 2015, by Blue Diamond, a Ford–Navistar joint venture in General Escobedo, Mexico. Buyers specified them like industrial equipment, with diesels from 3 suppliers over the years — Ford's own Power Strokes, Caterpillar's 3126 and C7 until Cat quit the on-highway business after 2009, and Cummins ISB sixes through 2015 — under bodies that became movers' boxes, wreckers, dump trucks, buses and fire apparatus. The strangest branch was the Super Truck craze: F-650s converted into gigantic luxury pickups for athletes with monster-truck taste.",
-      "In 2016, Ford brought the line home in every sense: assembly moved to Avon Lake, Ohio, and the outside engines gave way to Ford's own 6.7 Power Stroke, rated up to 330 hp for medium-duty work, with the gas V10 soldiering on until the 7.3-liter “Godzilla” V8 replaced it in 2021. Nothing about an F-650 is fast — they are speed-limited, 5-ton-plus bare, and rated by GVWR up to 16,783 kg (37,000 lb) — and that is the point. The F-Series' 49-year sales streak is usually told through pickups; these are the trucks quietly carrying the other end of the ledger, one rental move and roadside tow at a time."
+      "In 2016, Ford brought the line home in every sense: assembly moved to Avon Lake, Ohio, and the outside engines gave way to Ford's own 6.7 Power Stroke, rated up to 330 hp for medium-duty work, with the gas V10 soldiering on until the 7.3-liter “Godzilla” V8 replaced it in 2021. Nothing about an F-650 is fast — they are speed-limited, 5-ton-plus bare, and rated by GVWR up to 37,000 lb (16,783 kg) — and that is the point. The F-Series' 49-year sales streak is usually told through pickups; these are the trucks quietly carrying the other end of the ledger, one rental move and roadside tow at a time."
     ],
     "articles": [],
     "photo": {
@@ -45870,7 +45707,7 @@ const CARS = [
     "quick": "Ford retired the Bronco, stretched an F-150 into 4 doors and 3 rows, and the Expedition invented the modern full-size family SUV — 1.27 million sold in 6 years.",
     "story": [
       "By the mid-1990s the 2-door Bronco was a dead end: families wanted 4 doors, and the Explorer had proven how big that market was. Ford spent about $1.3 billion — roughly $2.8 billion in 2026 dollars — developing the UN93 program, and on October 2, 1996 the Expedition replaced the Bronco outright. It was an F-150 underneath, with the same new Triton V8s, a 4-speed automatic, and ControlTrac 4-wheel drive that could stay engaged on dry pavement. Up to 9 people could ride in it, and it could tow what a half-ton pickup could.",
-      "The timing was perfect. Gas was cheap, the F-150 chassis was fresh, and the Expedition landed 2 years before GM could answer with the redesigned Tahoe's 4-door momentum. The 4.6 made 215 hp at launch and the optional 5.4 made 230, climbing to 260 by 1999 — enough to move 2,424 kg (5,345 lb) to 60 mph in the mid-9s. Buyers took 1.27 million of them in 6 years, and the Eddie Bauer trim — leather, 2-tone paint — became shorthand for the whole late-90s suburban moment."
+      "The timing was perfect. Gas was cheap, the F-150 chassis was fresh, and the Expedition landed 2 years before GM could answer with the redesigned Tahoe's 4-door momentum. The 4.6 made 215 hp at launch and the optional 5.4 made 230, climbing to 260 by 1999 — enough to move 5,345 lb (2,424 kg) to 60 mph in the mid-9s. Buyers took 1.27 million of them in 6 years, and the Eddie Bauer trim — leather, 2-tone paint — became shorthand for the whole late-90s suburban moment."
     ],
     "articles": [],
     "photo": {
@@ -46025,7 +45862,7 @@ const CARS = [
     "quick": "A hydroformed frame and the first independent rear suspension in a full-size SUV — the 2003 Expedition rode like no truck before it, and the 3rd row finally folded flat into the floor.",
     "story": [
       "The U222 Expedition, unveiled at the Detroit show in January 2002, kept the formula but rebuilt the hardware. The frame was hydroformed and boxed, and at the back Ford did something no full-size SUV had done: it threw out the live axle for fully independent suspension. The payoff wasn't just ride quality — with no axle hopping under the floor, the 3rd-row seat could power-fold flat into it, a trick the Tahoe wouldn't match for years. Critics called it the best-driving big SUV of its day.",
-      "The engines lagged the chassis at first — the carried-over 260-hp 5.4 had 2,579 kg (5,686 lb) to move — until the 24-valve 5.4 arrived for 2005 with 300 hp. But the segment itself was cresting: gas prices climbed, and Expedition sales fell every year of the run, from the 2003 peak to about half that pace by 2006. Ford still moved 542,733 of them in 4 years, and the King Ranch trim joined Eddie Bauer at the top of the range."
+      "The engines lagged the chassis at first — the carried-over 260-hp 5.4 had 5,686 lb (2,579 kg) to move — until the 24-valve 5.4 arrived for 2005 with 300 hp. But the segment itself was cresting: gas prices climbed, and Expedition sales fell every year of the run, from the 2003 peak to about half that pace by 2006. Ford still moved 542,733 of them in 4 years, and the King Ranch trim joined Eddie Bauer at the top of the range."
     ],
     "articles": [],
     "photo": {
@@ -46618,7 +46455,7 @@ const CARS = [
     ],
     "quick": "Split Gate tailgate, a 440-hp option, a Tremor on 33s — and a tested 4.9 to 60: the 2025 Expedition is the quickest, strangest-tailgated one yet.",
     "story": [
-      "Revealed October 3, 2024, the 5th-generation Expedition leads with a party trick: the Split Gate, a 2-piece tailgate whose lower section folds down like a pickup's, with an available tailgating package of cushions and cupholders aimed straight at stadium parking lots. The trim walk changed too — XL, XLT and Limited are gone, replaced by Active at $62,700 for 2026, then King Ranch, Platinum at $74,250, the new off-road Tremor at $81,700, and King Ranch topping out at $84,360. Towing peaks at 4,354 kg (9,600 lb) with the heavy-duty package.",
+      "Revealed October 3, 2024, the 5th-generation Expedition leads with a party trick: the Split Gate, a 2-piece tailgate whose lower section folds down like a pickup's, with an available tailgating package of cushions and cupholders aimed straight at stadium parking lots. The trim walk changed too — XL, XLT and Limited are gone, replaced by Active at $62,700 for 2026, then King Ranch, Platinum at $74,250, the new off-road Tremor at $81,700, and King Ranch topping out at $84,360. Towing peaks at 9,600 lb (4,354 kg) with the heavy-duty package.",
       "Under the new skin the formula holds — body-on-frame, 10-speed, 3.5 EcoBoost — but the high-output engine's 440 hp is now a box to tick on the Platinum and standard on the Tremor, which rides on 33-inch all-terrains behind a steel bumper. Car and Driver ran a Max Platinum with the 440 to 60 in 4.9 seconds, making this the quickest Expedition ever tested, and Edmunds' pick of the range is the Platinum. Ford sold 85,921 in 2025 with the changeover in full swing."
     ],
     "articles": [],
@@ -47139,7 +46976,7 @@ const CARS = [
     ],
     "quick": "One Ford made the Escape and Europe's Kuga the same car — and America bought more than 300,000 a year, 4 years running. Over 2 million sold makes this the biggest Escape of all.",
     "story": [
-      "For 2013 the boxy Escape gave way to a swoopy global crossover — the same vehicle Europe knew as the Kuga, built in Louisville under the One Ford strategy. The hybrid and the V6 were gone; in their place came EcoBoost turbos, a 173-hp 1.6 and a 237-hp 2.0, over a 168-hp 2.5 base engine. A 2013 S started at $23,295, about $33,600 in 2026 dollars. The 2.0 was the sleeper: around 7 seconds to 60 and 1,588 kg (3,500 lb) of towing in a compact crossover.",
+      "For 2013 the boxy Escape gave way to a swoopy global crossover — the same vehicle Europe knew as the Kuga, built in Louisville under the One Ford strategy. The hybrid and the V6 were gone; in their place came EcoBoost turbos, a 173-hp 1.6 and a 237-hp 2.0, over a 168-hp 2.5 base engine. A 2013 S started at $23,295, about $33,600 in 2026 dollars. The 2.0 was the sleeper: around 7 seconds to 60 and 3,500 lb (1,588 kg) of towing in a compact crossover.",
       "The market's answer was overwhelming — 295,993 sales in year 1, then 4 consecutive years above 300,000, peaking at 308,296 in 2017. The generation's blemishes were real, though: the 1.6 EcoBoost drew recalls for engine-fire risk, 2014 models for door latches, and Ford retired the 1.6 for a new 1.5 in the 2017 refresh, which also brought Sync 3 and an Edge-style face. More than 2 million third-generation Escapes found US driveways — the high-water mark the nameplate never saw again."
     ],
     "articles": [],
@@ -48536,7 +48373,7 @@ const CARS = [
     "versions": [
       {
         "name": "Fiesta S",
-        "detail": "The sporty trim — at 832 kg (1,835 lb), lighter than almost anything else on American roads"
+        "detail": "The sporty trim — at 1,835 lb (832 kg), lighter than almost anything else on American roads"
       },
       {
         "name": "Ghia",
@@ -48573,9 +48410,9 @@ const CARS = [
       "id": null
     },
     "alongside": [],
-    "quick": "Ford's first front-drive car in America lasted 3 years, weighed 832 kg (1,835 lb), out-accelerated some V8s — and was killed by the fuel-economy rules it existed to serve.",
+    "quick": "Ford's first front-drive car in America lasted 3 years, weighed 1,835 lb (832 kg), out-accelerated some V8s — and was killed by the fuel-economy rules it existed to serve.",
     "story": [
-      "The Fiesta was the biggest gamble in Ford's postwar history — an all-new front-wheel-drive supermini, developed as Project Bobcat and built in Germany and Spain — and from 1978 America got a taste. The federalized car carried a 1.6 Kent crossflow half-buried under emissions gear, round sealed-beam headlamps and park-bench bumpers, in Base, Decor, Sport and Ghia trims. At 832 kg (1,835 lb) it barely weighed anything, which made 66 hp feel like plenty: under 11 seconds to 60, nearly 100 mph, and corners taken like a toy.",
+      "The Fiesta was the biggest gamble in Ford's postwar history — an all-new front-wheel-drive supermini, developed as Project Bobcat and built in Germany and Spain — and from 1978 America got a taste. The federalized car carried a 1.6 Kent crossflow half-buried under emissions gear, round sealed-beam headlamps and park-bench bumpers, in Base, Decor, Sport and Ghia trims. At 1,835 lb (832 kg) it barely weighed anything, which made 66 hp feel like plenty: under 11 seconds to 60, nearly 100 mph, and corners taken like a toy.",
       "The irony killed it. Because the Fiesta was imported, CAFE rules let Ford count only about 75,000 a year toward its fleet economy average — and from 1980, none at all. Ford needed a domestic small car it could count, so the US-built Escort replaced both the Fiesta and the Pinto for 1981, and the little German Ford vanished from America for 30 years. Survivors are rare, cheap and adored — the Fiesta that explains why the 2011 one mattered."
     ],
     "articles": [],
@@ -53322,7 +53159,7 @@ const CARS = [
     "quick": "Bentley's turbocharged flagship sedan from 1985 to 1997, a stiffened Mulsanne Turbo with a 6.75-liter V8. It gave Bentley a sporting identity separate from Rolls-Royce and pointed the brand toward the performance cars it builds today.",
     "story": [
       "By the late 1970s a Bentley was mostly a Rolls-Royce with a different grille, and the Turbo R is the car that gave the brand its personality back. The Mulsanne Turbo of 1982 had already bolted a Garrett turbocharger to Crewe's 6.75-liter V8, reviving the forced-induction bravado of the 1929 Blower, a car W.O. Bentley himself never liked, but it wallowed through corners. The Turbo R of 1985 was the fix, and the R stood for roadholding. Engineers raised roll stiffness by 50%, doubled the front anti-roll bar rate, added a Panhard rod at the rear, firmed the damping and fitted wider tires on alloy wheels, a first for Bentley. Crewe never published horsepower, so a period estimate of about 296 hp will have to do.",
-      "Fuel injection and anti-lock brakes arrived for 1987, a 4-speed automatic replaced the old 3-speed around 1992, and a 1995 update brought new engine management. The result moved like nothing weighing about 2,450 kg (5,400 lb) had any right to, cocooned in leather and walnut, and drank accordingly: the EPA rated the 1989 car at 10 mpg combined. Motor Sport, testing a 1993 long-wheelbase car, praised its “startling straightline pace” while grumbling that it shuddered over broken concrete. Crewe built 7,230 Turbo Rs across both wheelbases, and the Continental R coupe that grew out of it carried the idea further. Today a used one costs a fraction of its new price, but keeping it running remains an expensive hobby."
+      "Fuel injection and anti-lock brakes arrived for 1987, a 4-speed automatic replaced the old 3-speed around 1992, and a 1995 update brought new engine management. The result moved like nothing weighing about 5,400 lb (2,450 kg) had any right to, cocooned in leather and walnut, and drank accordingly: the EPA rated the 1989 car at 10 mpg combined. Motor Sport, testing a 1993 long-wheelbase car, praised its “startling straightline pace” while grumbling that it shuddered over broken concrete. Crewe built 7,230 Turbo Rs across both wheelbases, and the Continental R coupe that grew out of it carried the idea further. Today a used one costs a fraction of its new price, but keeping it running remains an expensive hobby."
     ],
     "articles": [],
     "photo": {
@@ -53615,7 +53452,7 @@ const CARS = [
     ],
     "quick": "Vittorio Jano's small twin-cam six, supercharged in its Gran Sport form, won the Mille Miglia in 1929 and 1930 and most of what else it entered. Sold as a bare chassis, it also wore some of the loveliest bodies of its time, including Touring's white 1931 Flying Star.",
     "story": [
-      "Vittorio Jano's 6C began as a 1.5-liter car, and in 1929 he stretched it to 1,752 cc and made the small Alfa that won nearly everything. The sporting versions had twin overhead camshafts, and the Gran Sport added a Roots supercharger for 85 hp in a car of about 920 kg (2,028 lb), which was plenty on the mountain roads of Italy. Giuseppe Campari and Giulio Ramponi won the 1929 Mille Miglia, and in 1930 Tazio Nuvolari and Battista Guidotti won it at a record average of 100.43 km/h, leading home an Alfa 1-2-3-4. Guidotti later said they hunted down Achille Varzi before dawn with their headlights switched off, so Varzi would not see them coming. Nuvolari never denied it, though the rising daylight may have done more for them than the darkness.",
+      "Vittorio Jano's 6C began as a 1.5-liter car, and in 1929 he stretched it to 1,752 cc and made the small Alfa that won nearly everything. The sporting versions had twin overhead camshafts, and the Gran Sport added a Roots supercharger for 85 hp in a car of about 2,028 lb (920 kg), which was plenty on the mountain roads of Italy. Giuseppe Campari and Giulio Ramponi won the 1929 Mille Miglia, and in 1930 Tazio Nuvolari and Battista Guidotti won it at a record average of 100.43 km/h, leading home an Alfa 1-2-3-4. Guidotti later said they hunted down Achille Varzi before dawn with their headlights switched off, so Varzi would not see them coming. Nuvolari never denied it, though the rising daylight may have done more for them than the darkness.",
       "Most 6C 1750s left Portello as bare chassis, and the coachbuilders made the most of them: Zagato built featherweight spiders for racing, while Touring, Castagna and others dressed the car for the boulevard. The most famous is Touring's Flying Star, a one-off spider in off-white built for the 1931 Concorso d'Eleganza at Villa d'Este, its fenders sweeping down into split running boards. Entered by the model Josette Pozzo, it won the Coppa d'Oro that September, then dropped out of sight for decades before resurfacing in the United States around 2000; in 2007 it went back to Villa d'Este and won its class. Alfa built about 2,600 of the 6C 1750 across 6 series, and in 1933 the line gave way to the 6C 1900 and the bigger 8-cylinder 8C 2300."
     ],
     "articles": [],
@@ -53783,7 +53620,7 @@ const CARS = [
     ],
     "predecessor": {
       "name": "Ford Model 18 and Model B (1932)",
-      "id": null
+      "id": "ford-model-18-1932"
     },
     "successor": {
       "name": "Ford Model 48 (1935)",
@@ -53886,7 +53723,7 @@ const CARS = [
     ],
     "quick": "The first Porsche designed from the start as a race car: a tiny aluminum spyder with a 4-cam flat-4 behind the driver, which won its class at Le Mans in its first year and gave Porsche its first major overall win at the 1956 Targa Florio. It is also the car in which James Dean died.",
     "story": [
-      "The 550 was the first Porsche designed from the start as a race car. It shared the 356's 2,100 mm wheelbase but put Ernst Fuhrmann's Type 547 engine in front of the rear axle: a 1,498 cc air-cooled flat-4 with 2 overhead camshafts on each bank and twin-plug ignition, making 110 PS at 6,200 rpm in a car of about 550 kg (1,213 lb). The first cars ran in 1953 as coupes with removable hardtops, won their debut at the Nürburgring that May and finished first and second in their class at Le Mans. At the 1954 Carrera Panamericana a 550 won its class and finished third overall against far bigger cars, and on the Mille Miglia Hans Herrmann and his co-driver famously slipped under a lowering railroad barrier and kept going.",
+      "The 550 was the first Porsche designed from the start as a race car. It shared the 356's 2,100 mm wheelbase but put Ernst Fuhrmann's Type 547 engine in front of the rear axle: a 1,498 cc air-cooled flat-4 with 2 overhead camshafts on each bank and twin-plug ignition, making 110 PS at 6,200 rpm in a car of about 1,213 lb (550 kg). The first cars ran in 1953 as coupes with removable hardtops, won their debut at the Nürburgring that May and finished first and second in their class at Le Mans. At the 1954 Carrera Panamericana a 550 won its class and finished third overall against far bigger cars, and on the Mille Miglia Hans Herrmann and his co-driver famously slipped under a lowering railroad barrier and kept going.",
       "Customer Spyders cost $6,800, about $85,000 in 2026 dollars, and Sports Car Market later called them \"demanding little jellybean buggies\" that paid back only the drivers who took the trouble to learn them. James Dean took delivery of chassis 550-0055, the car known as \"Little Bastard,\" on September 21, 1955. On September 30, driving to a race at Salinas, he died in a collision at Cholame, California; his mechanic, Rolf Wütherich, survived. The 550A of 1956 brought a spaceframe chassis, a 5-speed gearbox and about 135 hp, and it gave Porsche its first overall win in a major sports car race, the 1956 Targa Florio. Porsche built 90 of the original 550s, prototypes included, and about 40 550As before the 718 RSK took over in 1957."
     ],
     "articles": [],
@@ -54645,7 +54482,7 @@ const CARS = [
     "quick": "The big S-Class coupe of the 1990s, sold as the 500 SEC and 600 SEC, then the S-Class Coupe and finally the first CL. It rode on a shortened W140 platform with no B-pillar and a V8 or V12, and the 600 SEC was the most expensive series-production car built in Germany when it arrived.",
     "story": [
       "Mercedes-Benz chose Detroit, not Geneva, for the coupe's world premiere in January 1992; Europe saw it 2 months later. It rode on a shortened version of the W140 sedan's platform, kept the pillarless side glass of the SEC line and carried over the sedan's showpieces: double-paned windows, soft-closing doors, motorized arms that handed the front seat belts forward, and small rods that rose from the rear fenders to mark the corners when parking. Buyers chose a 5.0-liter V8 of 315 hp or a 6.0-liter V12 of 389 hp. At DM 220,020 in February 1992, about $135,000 then and $325,000 in 2026 dollars, the 600 SEC was the most expensive series-production car built in Germany at the time.",
-      "It is a heavy car, 2,240 kg (4,938 lb) with the V12, and it uses that mass to feel unhurried rather than slow: Mercedes quoted 6.6 seconds to 62 mph and a governed 155 mph, with 570 Nm (420 lb-ft) doing the work quietly. The coupe also served as the company's showcase. In 1995 the S 600 Coupe became the first Mercedes with the ESP stability system and the first with GPS navigation, and a 5-speed automatic replaced the 4-speed. The names changed twice, to S 500 and S 600 Coupe in June 1993 and to CL in 1996, and a 4.2-liter V8 joined in 1994. The same complexity that impressed in 1992 makes a neglected one costly to put right today. Sindelfingen built 26,022 before the second-generation CL took over."
+      "It is a heavy car, 4,938 lb (2,240 kg) with the V12, and it uses that mass to feel unhurried rather than slow: Mercedes quoted 6.6 seconds to 62 mph and a governed 155 mph, with 570 Nm (420 lb-ft) doing the work quietly. The coupe also served as the company's showcase. In 1995 the S 600 Coupe became the first Mercedes with the ESP stability system and the first with GPS navigation, and a 5-speed automatic replaced the 4-speed. The names changed twice, to S 500 and S 600 Coupe in June 1993 and to CL in 1996, and a 4.2-liter V8 joined in 1994. The same complexity that impressed in 1992 makes a neglected one costly to put right today. Sindelfingen built 26,022 before the second-generation CL took over."
     ],
     "articles": [],
     "photo": {
@@ -54723,7 +54560,7 @@ const CARS = [
     ],
     "quick": "Dan Gurney's All American Racers built it for Toyota, and it won 21 of the 27 IMSA races it entered between 1991 and 1993. A 2.1-liter turbocharged 4-cylinder gave it about 750 hp, and it was still winning when the GTP class closed at the end of 1993.",
     "story": [
-      "Next to the Porsche 962s and Jaguars it raced, the MkIII's engine looked almost modest: a production-based Toyota 4-cylinder of 2.1 liters with a single Garrett turbocharger, developed in California by Toyota Racing Development's Drino Miller. In endurance trim it was rated at about 750 hp, and P.J. Jones has recalled something close to 1,000 for qualifying. John Ward designed the carbon-fiber tub, the first All American Racers made in-house, and Hiro Fujimori shaped the body, giving it a separate front diffuser and, a few races in, a 2-element rear wing that lifted downforce toward 4,500 kg (10,000 lb). Only 6 chassis were built. The car first raced at Laguna Seca in July 1991 and was a winner before that season was over.",
+      "Next to the Porsche 962s and Jaguars it raced, the MkIII's engine looked almost modest: a production-based Toyota 4-cylinder of 2.1 liters with a single Garrett turbocharger, developed in California by Toyota Racing Development's Drino Miller. In endurance trim it was rated at about 750 hp, and P.J. Jones has recalled something close to 1,000 for qualifying. John Ward designed the carbon-fiber tub, the first All American Racers made in-house, and Hiro Fujimori shaped the body, giving it a separate front diffuser and, a few races in, a 2-element rear wing that lifted downforce toward 10,000 lb (4,500 kg). Only 6 chassis were built. The car first raced at Laguna Seca in July 1991 and was a winner before that season was over.",
       "What came next was close to a clean sweep. Juan Manuel Fangio II, nephew of the 5-time Formula 1 champion, took the GTP drivers' title in 1992 and 1993 in the No. 99, and the Eagles won 14 races in a row across those 2 seasons, an IMSA record. For 1993 the rules added weight, tightened the intake restrictor and replaced carbon brakes with steel, and the car still won every race it entered. At Daytona, Jones, Rocky Moran and Mark Dismore drove the No. 98 to AAR's only Daytona 24 win, and Jones's pole lap of 1:33.875 stood for about 26 years; Fangio and Andy Wallace won Sebring. The 1993 field was thin, since Nissan and Jaguar had pulled their factory teams after 1992, and when Toyota withdrew too, GTP ended with the season."
     ],
     "articles": [],
@@ -54908,7 +54745,7 @@ const CARS = [
     ],
     "quick": "A 1993 Ford concept sedan built to show what aluminum could do: its bonded aluminum body structure weighed 46 percent less than the same structure in steel. About the size of a Taurus and roughly 30 percent lighter, it also hinted at the shape of the 1996 Taurus.",
     "story": [
-      "Ford spent the early 1990s testing aluminum seriously, down to a small batch of aluminum-bodied Mercury Sables driven on public roads, and the Synthesis 2010 was the showpiece of that work. Its unit body was built from aluminum panels joined with structural adhesive and cured in an oven, a process Ford called weld bonding, and the company said the structure weighed 46 percent less than an equivalent steel one. The finished car came in at about 1,020 kg (2,250 lb), against roughly 1,450 kg (3,200 lb) for a production Taurus of similar size, and Ford put its recyclability at more than 98 percent. Aluminum also went into the brakes, the suspension arms and the drivetrain. It was meant to appear at Detroit in January 1993, was pulled from that show, and made its debut at Frankfurt in September.",
+      "Ford spent the early 1990s testing aluminum seriously, down to a small batch of aluminum-bodied Mercury Sables driven on public roads, and the Synthesis 2010 was the showpiece of that work. Its unit body was built from aluminum panels joined with structural adhesive and cured in an oven, a process Ford called weld bonding, and the company said the structure weighed 46 percent less than an equivalent steel one. The finished car came in at about 2,250 lb (1,020 kg), against roughly 3,200 lb (1,450 kg) for a production Taurus of similar size, and Ford put its recyclability at more than 98 percent. Aluminum also went into the brakes, the suspension arms and the drivetrain. It was meant to appear at Detroit in January 1993, was pulled from that show, and made its debut at Frankfurt in September.",
       "The engine was as experimental as the body. Ford designed the car around a 1.2-liter 3-cylinder 2-stroke of about 80 hp, a type it said weighed around 40 percent less than a 4-stroke of equal output, and later installed a 1.8-liter Escort 4-cylinder. The details were just as inventive. High-intensity discharge headlamps sat behind covers matched to the body, the tail lamps used neon, and solar cells in the top of the windshield ran a system that purged hot air from the cabin while the car was parked. The paint, called Ceramic Blue, was a tinted coat over polished aluminum that could read as almost bare silver. There was no grille, only a thin slot in the bumper, and the rounded shape fed into early design work for the 1996 Taurus."
     ],
     "articles": [],
@@ -55722,7 +55559,7 @@ const CARS = [
     "quick": "A small 2-door off-roader with a canvas top over the back seats, built on Isuzu pickup hardware and aimed at the beach. It was the short, open-backed sibling of the Rodeo and was sold in Europe and Japan under several other names.",
     "story": [
       "The late 1980s were crowded with small, cheap 4x4s for people who mostly wanted to look like they went off-road, from Suzuki's Samurai and Sidekick to the Geo Tracker. Isuzu's entry arrived in spring 1989 and took a tougher route. The Amigo rode on the frame and running gear of Isuzu's pickup, kept a hard roof over the front seats, put a button-down canvas top over the rear, and hung a full-size spare on a side-opening tailgate. A 96-hp 2.3-liter 4-cylinder powered the base 2-wheel-drive S, and a 120-hp 2.6 went into everything else, including the part-time 4-wheel-drive versions, whose front hubs had to be locked by hand.",
-      "None of this made it quick or frugal. A 4WD Amigo weighed about 1,480 kg (3,265 lb), the EPA rated it at 16 mpg combined, and Consumer Guide found it neither the fastest nor the thriftiest small sport utility around. The Amigo's real job was image. Isuzu sold it as a California beach toy, ran an ad that rewrote the Slinky jingle to show it walking down a staircase, and left serious family duty to the 4-door Rodeo built on the same basic platform from 1991. Overseas the short-wheelbase body became the Isuzu MU in Japan and the Frontera Sport for Opel, Vauxhall and Holden. The US version bowed out after 1994, and the name returned in 1998 on the second generation."
+      "None of this made it quick or frugal. A 4WD Amigo weighed about 3,265 lb (1,480 kg), the EPA rated it at 16 mpg combined, and Consumer Guide found it neither the fastest nor the thriftiest small sport utility around. The Amigo's real job was image. Isuzu sold it as a California beach toy, ran an ad that rewrote the Slinky jingle to show it walking down a staircase, and left serious family duty to the 4-door Rodeo built on the same basic platform from 1991. Overseas the short-wheelbase body became the Isuzu MU in Japan and the Frontera Sport for Opel, Vauxhall and Holden. The US version bowed out after 1994, and the name returned in 1998 on the second generation."
     ],
     "articles": [],
     "photo": {
@@ -56125,7 +55962,7 @@ const CARS = [
     "quick": "Honda's second CRX was a 2-seat hatchback sold as a fuel miser (the HF) or a small sports car (the Si) on the same body. It made Car and Driver's 10Best for 1988 and gave way to the del Sol after 1991.",
     "story": [
       "The first CRX proved that a tiny Civic-based 2-seater could sell on thrift and on fun at the same time, and the second one sharpened both. Honda made it lower and wider, stretched the wheelbase by almost 4 inches, and set a clear glass panel into the vertical tail so the driver could see what was behind. The bigger change was underneath, where the old torsion bars and rear beam gave way to what Honda called double wishbones at all 4 corners, as on the new Civic. Americans got 3 versions. The HF used an 8-valve 1.5-liter with 62 hp and was tuned for economy, the base car had a 92-hp 16-valve engine, and the Si had a 1.6-liter that made 105 hp at launch and 108 from 1989.",
-      "The Si was the one the magazines wanted. It weighed 915 kg (2,017 lb) in 1988 form and cost $10,195, about $29,000 in 2026 dollars. That year the CRX made Car and Driver's 10Best, and the Si was named Motor Trend's Import Car of the Year and one of Road & Track's 10 Best Cars. It had flaws. The steering needed 4.2 turns from lock to lock, early cars locked their brakes too easily, and the cabin was loud. Japan got the better car from late 1989, the SiR with Honda's 160-PS (158-hp) VTEC 1.6, which America never saw. A rising yen kept pushing US prices up, and after 1991 Honda replaced the CRX with the targa-roofed del Sol, a different kind of car. Honda's US totals for this generation came to 171,393."
+      "The Si was the one the magazines wanted. It weighed 2,017 lb (915 kg) in 1988 form and cost $10,195, about $29,000 in 2026 dollars. That year the CRX made Car and Driver's 10Best, and the Si was named Motor Trend's Import Car of the Year and one of Road & Track's 10 Best Cars. It had flaws. The steering needed 4.2 turns from lock to lock, early cars locked their brakes too easily, and the cabin was loud. Japan got the better car from late 1989, the SiR with Honda's 160-PS (158-hp) VTEC 1.6, which America never saw. A rising yen kept pushing US prices up, and after 1991 Honda replaced the CRX with the targa-roofed del Sol, a different kind of car. Honda's US totals for this generation came to 171,393."
     ],
     "articles": [],
     "photo": {
@@ -56407,9 +56244,9 @@ const CARS = [
         "id": null
       }
     ],
-    "quick": "Suzuki's second-generation Swift GT was a 3-door subcompact with a 100-hp twin-cam 16-valve 1.3-liter, 4-wheel disc brakes and a curb weight around 771 kg (1,700 lb). It shared its body with the Geo Metro and carried the GTi name for 1 model year before Volkswagen objected.",
+    "quick": "Suzuki's second-generation Swift GT was a 3-door subcompact with a 100-hp twin-cam 16-valve 1.3-liter, 4-wheel disc brakes and a curb weight around 1,700 lb (771 kg). It shared its body with the Geo Metro and carried the GTi name for 1 model year before Volkswagen objected.",
     "story": [
-      "In America this shape was better known as the Geo Metro, the 3-cylinder economy car Chevrolet sold from the same Suzuki design. The Swift GTi was the same small hatchback with a very different heart. Suzuki fitted its G13B, a 1.3-liter with twin overhead camshafts, 16 valves and multipoint fuel injection, rated at 100 hp at 6,450 rpm and willing to rev to 7,500. In a car weighing about 771 kg (1,700 lb), that was plenty. Disc brakes at all 4 wheels, independent suspension all around and firmer springs finished the job. At $8,995 in 1989, about $24,400 in 2026 dollars, it undercut a CRX Si, and the Chicago Tribune put its 0-to-60 time at 8.18 seconds.",
+      "In America this shape was better known as the Geo Metro, the 3-cylinder economy car Chevrolet sold from the same Suzuki design. The Swift GTi was the same small hatchback with a very different heart. Suzuki fitted its G13B, a 1.3-liter with twin overhead camshafts, 16 valves and multipoint fuel injection, rated at 100 hp at 6,450 rpm and willing to rev to 7,500. In a car weighing about 1,700 lb (771 kg), that was plenty. Disc brakes at all 4 wheels, independent suspension all around and firmer springs finished the job. At $8,995 in 1989, about $24,400 in 2026 dollars, it undercut a CRX Si, and the Chicago Tribune put its 0-to-60 time at 8.18 seconds.",
       "The lowercase i was meant to keep Volkswagen's lawyers away. It did not, and after a settlement the car became the Swift GT for 1990, keeping the same engine through 1994, the last year the hatchback came from Japan for the US market. Reviewers split along predictable lines. Consumer Guide liked its agility and marked it down hard for ride comfort, noise and rear legroom, which is roughly the contract every small, fast hatchback offers. Rally drivers and club racers ran them anyway, and Grassroots Motorsports notes that a turbocharged G13B can make 200 hp or more. The EPA rates the 1989 GTi at 28 mpg combined under today's method, so the fun came cheap, too."
     ],
     "articles": [],
@@ -56593,7 +56430,7 @@ const CARS = [
     "weight": {
       "kg": 1528,
       "lb": 3369,
-      "note": "Curb weight, 2.0 AWD; the 1.0 FWD ran about 1,370 kg (3,020 lb)",
+      "note": "Curb weight, 2.0 AWD; the 1.0 FWD ran about 3,020 lb (1,370 kg)",
       "src": "https://www.060specs.com/ford/ecosport"
     },
     "zero60": {
@@ -57650,143 +57487,6 @@ const CARS = [
     }
   },
   {
-    "id": "gmc-sierra-6th-gen",
-    "family": {"id": "gmc-sierra", "name": "GMC Sierra"},
-    "name": "GMC Sierra (sixth generation)",
-    "aka": [
-      "2027 Sierra 1500",
-      "Next-generation Sierra 1500",
-      "2027 Sierra Denali Ultimate",
-      "2027 Sierra AT4X"
-    ],
-    "make": "GMC",
-    "maker": "General Motors",
-    "country": "United States",
-    "years": "2027–present",
-    "start": 2027,
-    "end": null,
-    "shop": {
-      "cargurus": "d116"
-    },
-    "body": "Full-size pickup",
-    "engine": "2.7-liter TurboMax 4-cylinder, 5.7- or 6.6-liter V8, or 3.0-liter Duramax turbo-diesel inline-6",
-    "drive": "Rear-wheel drive or 4-wheel drive",
-    "gearbox": "10-speed automatic",
-    "specsFor": "2027 GMC Sierra 1500 Denali Ultimate, 6.6-liter V8, US market (GMC's figures)",
-    "power": {
-      "hp": 481,
-      "note": "6.6-liter V8, 501 lb-ft",
-      "src": "https://www.gmc.com/future-vehicles/2027-next-generation-sierra-1500"
-    },
-    "weight": {
-      "na": "No published curb weight found yet"
-    },
-    "zero60": {
-      "na": "No figure from GMC and no road test yet"
-    },
-    "top": {
-      "na": "No figure from GMC"
-    },
-    "mpg": {
-      "na": "EPA-rated in November 2026; figures to follow"
-    },
-    "versions": [
-      {
-        "name": "6.6-liter V8",
-        "detail": "Standard on the Denali Ultimate"
-      },
-      {
-        "name": "5.7-liter V8",
-        "detail": "Standard on the AT4 and Denali",
-        "specsFor": "2027 GMC Sierra 1500 with the 5.7-liter V8, US market (GMC's figures)",
-        "power": {
-          "hp": 402,
-          "note": "5.7-liter V8, 428 lb-ft; tows up to 13,500 lb",
-          "src": "https://www.gmc.com/future-vehicles/2027-next-generation-sierra-1500"
-        },
-        "weight": {
-          "na": "No published curb weight found yet"
-        },
-        "zero60": {
-          "na": "No figure from GMC and no road test yet"
-        },
-        "top": {
-          "na": "No figure from GMC"
-        },
-        "mpg": {
-          "na": "EPA-rated in November 2026; figures to follow"
-        }
-      },
-      {
-        "name": "2.7-liter TurboMax",
-        "detail": "Turbo 4-cylinder, standard on the Pro and Elevation",
-        "specsFor": "2027 GMC Sierra 1500 with the 2.7-liter TurboMax, US market (GMC's figures)",
-        "power": {
-          "hp": 350,
-          "note": "2.7-liter turbo 4-cylinder, 455 lb-ft",
-          "src": "https://www.gmc.com/future-vehicles/2027-next-generation-sierra-1500"
-        },
-        "weight": {
-          "na": "No published curb weight found yet"
-        },
-        "zero60": {
-          "na": "No figure from GMC and no road test yet"
-        },
-        "top": {
-          "na": "No figure from GMC"
-        },
-        "mpg": {
-          "na": "No EPA rating announced yet"
-        }
-      },
-      {
-        "name": "3.0-liter Duramax diesel",
-        "detail": "Turbo-diesel inline-6, standard on the AT4X",
-        "specsFor": "2027 GMC Sierra 1500 with the 3.0-liter Duramax, US market (GMC's figures)",
-        "power": {
-          "hp": 305,
-          "note": "3.0-liter turbo-diesel inline-6, 495 lb-ft; tows up to 12,100 lb",
-          "src": "https://www.gmc.com/future-vehicles/2027-next-generation-sierra-1500"
-        },
-        "weight": {
-          "na": "No published curb weight found yet"
-        },
-        "zero60": {
-          "na": "No figure from GMC and no road test yet"
-        },
-        "top": {
-          "na": "No figure from GMC"
-        },
-        "mpg": {
-          "na": "EPA-rated in November 2026; figures to follow"
-        }
-      }
-    ],
-    "built": {
-      "na": "Just launched"
-    },
-    "predecessor": {
-      "name": "GMC Sierra (T1XX)",
-      "id": "gmc-sierra-t1xx"
-    },
-    "successor": null,
-    "quick": "GMC's next-generation Sierra 1500 for 2027, with new 402-hp 5.7-liter and 481-hp 6.6-liter V8s, a 350-hp TurboMax, a 305-hp Duramax diesel and up to 13,500 lb of towing.",
-    "story": [
-      "GMC revealed the next-generation Sierra 1500 on June 25, 2026, alongside a redesigned Chevrolet Silverado, and promised the first trucks at dealers before the end of the year. It is the sixth Sierra since GMC put the one name on its full-size pickup in 1988, and the news is under the hood: GM's new small-block V8s replace the 5.3 and 6.2 with a 402-hp 5.7 and a 481-hp 6.6, which GMC calls the most powerful naturally aspirated V8 in the class. The 2.7-liter TurboMax 4-cylinder grows from 310 to 350 hp, the 3.0-liter Duramax inline-6 makes 305 hp, every engine uses a 10-speed automatic, and the 5.7 tows up to 13,500 lb.",
-      "Otherwise the plan is the one that gave the Sierra its best year in 2025: more screens, more tricks and more Denali. The Denali Ultimate has more than 60 inches of displays, among them a 16.3-inch center screen that tilts to reveal a hidden storage space and a 15-inch head-up display, and the MultiPro tailgate gains 4 more tie-downs for 16 in all. The AT4X rides 2 inches higher on 35-inch Goodyear mud-terrain tires and Multimatic dampers, and an optional 34-gallon tank gives the diesel more than 900 miles of highway range. Prices start at $39,300 for the Pro and reach $85,100 for the Denali Ultimate."
-    ],
-    "articles": [],
-    "photo": null,
-    "match": [
-      "GMC Sierra"
-    ],
-    "guide": {
-      "url": "/fitdrive/guides/gmc-sierra/",
-      "title": "The GMC Sierra Buyer's Guide",
-      "blurb": "Both 1500 generations, beds and payload, trims and towing, the HD and EV extremes, old against new, and the used checklist with the full recall file, in 7 chapters."
-    }
-  },
-  {
     "id": "gmc-sierra-ev",
     "family": {
       "id": "gmc-sierra",
@@ -58462,7 +58162,7 @@ const CARS = [
     ],
     "quick": "The generation that survived $4 gas and the financial crisis — and gave the Denali a 403-hp Corvette-adjacent 6.2 while it was at it.",
     "story": [
-      "The GMT900 Yukon landed for 2007 with the best timing in the world and the worst. The truck itself was excellent — stiffer, quieter, handsomer, with a Denali that now packed a 380-hp 6.2 (403 from 2009) and ran to 60 in 6.2 seconds in Car and Driver's hands, embarrassing the previous Escalade. Then gas hit $4 and the economy fell over. Yukon sales dropped from 63,428 in 2007 to 29,411 in 2009, and GM's answer was the strangest Yukon ever: a two-mode hybrid co-developed with Chrysler and BMW that returned 20 mpg in the city, a 65% improvement, in a truck that could still tow 2,722 kg (6,000 lb).",
+      "The GMT900 Yukon landed for 2007 with the best timing in the world and the worst. The truck itself was excellent — stiffer, quieter, handsomer, with a Denali that now packed a 380-hp 6.2 (403 from 2009) and ran to 60 in 6.2 seconds in Car and Driver's hands, embarrassing the previous Escalade. Then gas hit $4 and the economy fell over. Yukon sales dropped from 63,428 in 2007 to 29,411 in 2009, and GM's answer was the strangest Yukon ever: a two-mode hybrid co-developed with Chrysler and BMW that returned 20 mpg in the city, a 65% improvement, in a truck that could still tow 6,000 lb (2,722 kg).",
       "A 2007 Denali stickered at $47,115 — about $76,400 in 2026 dollars — and today the same truck is a $12,000-to-$18,000 proposition, which makes it one of the cheapest ways into 403 hp and 8 seats that exists. The things to check are the things that age: Active Fuel Management lifters on the 5.3, dash cracks, and the hybrid's battery, which is a fascinating conversation piece until you price a replacement."
     ],
     "articles": [],
@@ -58549,7 +58249,7 @@ const CARS = [
       },
       {
         "name": "Yukon XL Denali",
-        "detail": "The 224-inch flagship; Car and Driver ran 0–60 in 5.8 seconds at 2,733 kg (6,025 lb)",
+        "detail": "The 224-inch flagship; Car and Driver ran 0–60 in 5.8 seconds at 6,025 lb (2,733 kg)",
         "power": {
           "hp": 420,
           "note": "6.2 V8, like the regular Denali",
@@ -58593,7 +58293,7 @@ const CARS = [
     ],
     "quick": "The Yukon that made 420 hp a family-hauler number — and quietly became one of the best used-SUV values GM ever built.",
     "story": [
-      "The 2015 redesign gave the Yukon the K2XX treatment that was working so well on the Sierra: a stiffer frame, direct-injected EcoTec3 V8s, and a cabin that finally matched the price. The Denali's 420-hp 6.2 shoved 2,606 kg (5,746 lb) to 60 mph in 5.5 seconds in Car and Driver's testing — sports-sedan pace from a truck with 3 rows and a trailer hitch. Buyers noticed; family sales climbed from about 74,000 in 2015 to over 90,000 in 2016, and the Denali mix kept rising the whole run.",
+      "The 2015 redesign gave the Yukon the K2XX treatment that was working so well on the Sierra: a stiffer frame, direct-injected EcoTec3 V8s, and a cabin that finally matched the price. The Denali's 420-hp 6.2 shoved 5,746 lb (2,606 kg) to 60 mph in 5.5 seconds in Car and Driver's testing — sports-sedan pace from a truck with 3 rows and a trailer hitch. Buyers noticed; family sales climbed from about 74,000 in 2015 to over 90,000 in 2016, and the Denali mix kept rising the whole run.",
       "An SLE opened at $47,740 in 2015 ($67,700 in 2026 dollars) and a Denali 4WD at $67,520 ($95,800), which is exactly why the used math works now: the depreciation already happened to somebody else. The homework is the same as any GM truck of this era — Active Fuel Management lifters on both engines, the 8-speed's torque-converter shudder on 2015–2019 Denalis (the Mobil 1 LV ATF HP flush bulletin applies here too), and the condensers and magnetic dampers that cost real money when they let go."
     ],
     "articles": [],
@@ -58756,12 +58456,12 @@ const CARS = [
       },
       {
         "name": "Chevrolet Tahoe",
-        "id": null
+        "id": "chevrolet-tahoe-t1xx"
       }
     ],
     "quick": "The first Yukon with an independent rear end — which sounds like a spec-sheet footnote and is actually the whole story: more room, better ride, and a third row adults use voluntarily.",
     "story": [
-      "The 2021 Yukon's headline was hidden under the floor: an independent rear suspension, the first in the model's history, which dropped the cargo deck, freed up 10 inches of third-row legroom and taught 2,643 kg (5,827 lb) of SUV to ride like something expensive. Car and Driver's 6.2 Denali hit 60 in 6.0 seconds, but the smarter engine is the 3.0-liter Duramax diesel — 22 mpg combined against the big V8's 16, with identical torque. The 2025 refresh leaned in, pushing the diesel to 305 hp and 495 lb-ft and offering it in every trim including the new AT4 Ultimate.",
+      "The 2021 Yukon's headline was hidden under the floor: an independent rear suspension, the first in the model's history, which dropped the cargo deck, freed up 10 inches of third-row legroom and taught 5,827 lb (2,643 kg) of SUV to ride like something expensive. Car and Driver's 6.2 Denali hit 60 in 6.0 seconds, but the smarter engine is the 3.0-liter Duramax diesel — 22 mpg combined against the big V8's 16, with identical torque. The 2025 refresh leaned in, pushing the diesel to 305 hp and 495 lb-ft and offering it in every trim including the new AT4 Ultimate.",
       "Pricing tells you what the Yukon has become. A 2021 SLE opened at $50,700 ($62,900 in 2026 dollars); the 2025 refresh deleted the SLE and SLT entirely, made Elevation the base trim at $68,895, and sent the Denali Ultimate past $100,000. GMC sold 87,402 Yukons in 2024 — the nameplate's best year since the GMT900 era — which suggests nobody is blinking at the invoice."
     ],
     "articles": [],
@@ -58904,7 +58604,7 @@ const CARS = [
     ],
     "quick": "GMC's first unibody anything — a 3-row crossover the size of a Yukon that drove like a big car, and promptly outsold most of the lineup.",
     "story": [
-      "The 2007 Acadia was GMC's first unibody vehicle in a century of body-on-frame trucks, and the company hedged by making it enormous: 200.7 inches long, 2,142 kg (4,722 lb), room for 8, and a cargo hold that swallowed 116.9 cubic feet. The 275-hp 3.6 V6 (288 hp with direct injection from 2009) and 6-speed automatic moved it smoothly if never urgently. An SLE opened at $29,255 — about $47,500 in 2026 dollars — and America's families signed up at a rate of 72,765 in the first full year.",
+      "The 2007 Acadia was GMC's first unibody vehicle in a century of body-on-frame trucks, and the company hedged by making it enormous: 200.7 inches long, 4,722 lb (2,142 kg), room for 8, and a cargo hold that swallowed 116.9 cubic feet. The 275-hp 3.6 V6 (288 hp with direct injection from 2009) and 6-speed automatic moved it smoothly if never urgently. An SLE opened at $29,255 — about $47,500 in 2026 dollars — and America's families signed up at a rate of 72,765 in the first full year.",
       "The gamble became a franchise. A Denali trim arrived for 2011 and a heavy facelift for 2013, and when the all-new, smaller Acadia launched in 2017, dealers kept selling the old big one as the Acadia Limited for a year because customers kept asking for it. Used, the things to know are the era's GM habits: the 3.6's timing chains stretch when oil changes were skipped, and the transmission's wave plate is the known weak point on high-mile examples."
     ],
     "articles": [],
@@ -59067,7 +58767,7 @@ const CARS = [
     ],
     "quick": "GM put the Acadia on a diet — 700 lb lighter, 7 inches shorter — and built the quickest Acadia yet. Buyers mostly wanted the big one back.",
     "story": [
-      "The 2017 redesign shrank the Acadia by 7 inches and roughly 318 kg (700 lb), moving it to the C1XX architecture and turning a lumbering 8-seater into something that drove like a tall car. The payoff showed up at the test track: Car and Driver ran a 310-hp Denali AWD to 60 mph in 6.1 seconds at just 1,995 kg (4,399 lb) — quicker than the old one by 2 seconds. A base SL opened at $29,995 ($41,200 in 2026 dollars), the Denali topped out past $47,070 ($64,600), and a 2020 refresh swapped the base 2.5 for a 228-hp 2.0 turbo with a 9-speed.",
+      "The 2017 redesign shrank the Acadia by 7 inches and roughly 700 lb (318 kg), moving it to the C1XX architecture and turning a lumbering 8-seater into something that drove like a tall car. The payoff showed up at the test track: Car and Driver ran a 310-hp Denali AWD to 60 mph in 6.1 seconds at just 4,399 lb (1,995 kg) — quicker than the old one by 2 seconds. A base SL opened at $29,995 ($41,200 in 2026 dollars), the Denali topped out past $47,070 ($64,600), and a 2020 refresh swapped the base 2.5 for a 228-hp 2.0 turbo with a 9-speed.",
       "The market's verdict was more complicated. Families who had loved the Acadia precisely for its size drifted to the Chevy Traverse, which kept the big footprint, and Acadia sales settled around 50,000 a year — solid, not spectacular. That ambivalence is the used buyer's gain: a 2018–2021 V6 Acadia is one of the cheapest ways into a 310-hp, 6-second 3-row, and the known checks are short — the 3.6's oil-change history, the 9-speed's software updates, and the usual GM infotainment gremlins."
     ],
     "articles": [],
@@ -59236,12 +58936,12 @@ const CARS = [
       },
       {
         "name": "Chevrolet Traverse",
-        "id": null
+        "id": "chevrolet-traverse-3rd-gen"
       }
     ],
     "quick": "The Acadia grew back. Ten inches longer, a 328-hp turbo 4 in place of the V6, and a Denali Ultimate crown — GMC admitting the 2017 diet was a mistake.",
     "story": [
-      "For 2024 GMC reversed course: the third-generation Acadia stretched back out to 204 inches — nearly its original size — and gained weight doing it, with Consumer Reports' Elevation AWD scaling 2,168 kg (4,780 lb), 174 kg (384 lb) more than the old Denali they'd tested. The V6 is gone; every Acadia now runs a 328-hp 2.5-liter turbo 4 through an 8-speed, good for 60 mph in 7.6 seconds in CR's hands and 21 mpg combined. An Elevation AWD listed at $44,600 ($47,800 in 2026 dollars), and the trim ladder now reads like a Sierra's: Elevation, the off-road AT4, Denali, and — new for 2026 — a $64,795 Denali Ultimate with massaging seats and Super Cruise.",
+      "For 2024 GMC reversed course: the third-generation Acadia stretched back out to 204 inches — nearly its original size — and gained weight doing it, with Consumer Reports' Elevation AWD scaling 4,780 lb (2,168 kg), 384 lb (174 kg) more than the old Denali they'd tested. The V6 is gone; every Acadia now runs a 328-hp 2.5-liter turbo 4 through an 8-speed, good for 60 mph in 7.6 seconds in CR's hands and 21 mpg combined. An Elevation AWD listed at $44,600 ($47,800 in 2026 dollars), and the trim ladder now reads like a Sierra's: Elevation, the off-road AT4, Denali, and — new for 2026 — a $64,795 Denali Ultimate with massaging seats and Super Cruise.",
       "The bet is that families want Yukon presence at crossover money, and the early numbers say it is working well enough: 49,177 sold in 2024, steady against the old model despite the price climb. New-buyer advice is simple — the AT4's standard AWD makes it the value sweet spot — and used examples are just now reaching second owners, with the turbo 4's long-term record still being written."
     ],
     "articles": [],
@@ -59544,7 +59244,7 @@ const CARS = [
     ],
     "quick": "Smaller, lighter, turbo-everything — including GMC's only diesel crossover, a 39-mpg-highway curiosity that lasted exactly 2 model years.",
     "story": [
-      "The 2018 redesign shrank the Terrain by 3 inches and roughly 159 kg (350 lb) and went all-turbo: a 170-hp 1.5 for the many, a 252-hp 2.0 with a 9-speed for the Denali crowd, and — briefly — a 137-hp 1.6-liter turbodiesel rated at 39 mpg highway. Car and Driver averaged 34 mpg over 1,200 miles in the diesel while timing its 0–60 saunter at 9.7 seconds; buyers mostly declined, and both the diesel and the 2.0 were gone after 2019, leaving the 1.5 to carry the line. An SLE opened at $24,995, about $33,500 in 2026 dollars; a Denali listed at $37,995 ($50,900).",
+      "The 2018 redesign shrank the Terrain by 3 inches and roughly 350 lb (159 kg) and went all-turbo: a 170-hp 1.5 for the many, a 252-hp 2.0 with a 9-speed for the Denali crowd, and — briefly — a 137-hp 1.6-liter turbodiesel rated at 39 mpg highway. Car and Driver averaged 34 mpg over 1,200 miles in the diesel while timing its 0–60 saunter at 9.7 seconds; buyers mostly declined, and both the diesel and the 2.0 were gone after 2019, leaving the 1.5 to carry the line. An SLE opened at $24,995, about $33,500 in 2026 dollars; a Denali listed at $37,995 ($50,900).",
       "Sales told a stranger story: a 114,311 peak in 2018, a collapse to 47,488 in the chip-starved 2021, and a recovery to the 70,000s. For used buyers the sorting is by engine. The 2018–2019 2.0T Denali is the quick, well-equipped sleeper; the 1.5 is slow but has proven durable with oil-change discipline; the diesel is a frugal oddity best bought from a specialist's driveway. The 9-speed wants its software updates, the stop-start system its clean battery, and the push-button shifter a patient first week."
     ],
     "articles": [],
@@ -59692,7 +59392,7 @@ const CARS = [
     "alongside": [
       {
         "name": "Chevrolet Equinox",
-        "id": null
+        "id": "chevrolet-equinox-4th-gen"
       },
       {
         "name": "GMC Acadia (third generation)",
@@ -59701,7 +59401,7 @@ const CARS = [
     ],
     "quick": "A bold new suit over a carried-over 175-hp heart — the Terrain bets that a 15-inch screen and Denali chrome matter more than pace. The sales charts may prove it right.",
     "story": [
-      "The 2025 Terrain is a redesign of everything the eye lands on and almost nothing underneath: new squared-off bodywork, a cabin built around a 15-inch portrait touchscreen, and the same 175-hp 1.5-liter turbo, now through an 8-speed. Consumer Reports bought an Elevation AWD for $37,540, weighed it at 1,632 kg (3,598 lb), and clocked 0–60 in a leisurely 9.1 seconds — among the slowest in the class, in a package among the best-looking. EPA figures run 25 combined with AWD, 27 with front drive.",
+      "The 2025 Terrain is a redesign of everything the eye lands on and almost nothing underneath: new squared-off bodywork, a cabin built around a 15-inch portrait touchscreen, and the same 175-hp 1.5-liter turbo, now through an 8-speed. Consumer Reports bought an Elevation AWD for $37,540, weighed it at 3,598 lb (1,632 kg), and clocked 0–60 in a leisurely 9.1 seconds — among the slowest in the class, in a package among the best-looking. EPA figures run 25 combined with AWD, 27 with front drive.",
       "GMC launched with a single Elevation trim at $31,395, then widened the range for 2026 with the AT4 at $39,995 and the first-ever Terrain Denali at $42,395, both with standard AWD. It is a familiar bet — style, screens and badge-craft over outright pace — and it is the same one the slow-but-handsome second generation won with for 7 years. Early buyers should shop the 2026 trims; the 2025-only Elevation will be the depreciation value pick in 3 years' time."
     ],
     "articles": [],
@@ -60174,7 +59874,7 @@ const CARS = [
     "alongside": [
       {
         "name": "Chevrolet Colorado",
-        "id": null
+        "id": "chevrolet-colorado-3rd-gen"
       },
       {
         "name": "GMC Sierra (T1XX)",
@@ -60183,7 +59883,7 @@ const CARS = [
     ],
     "quick": "One engine, one cab, aimed straight uphill — the Canyon stopped being a small work truck and became a scaled-down Sierra with a $64,845 flagship.",
     "story": [
-      "The 2023 redesign made the Canyon's ambitions explicit: crew cab only, a wider track, a 3/4-scale Sierra face, and a single engine — the 310-hp, 430-lb-ft 2.7-liter TurboMax — for every trim from the $38,890 Elevation (about $42,900 in 2026 dollars) to the AT4X Edition 1 at $64,845 ($71,600). Consumer Reports clocked 60 mph in 6.9 seconds, quick for the class, and the AT4X added Multimatic spool-valve dampers, twin lockers and a Baja mode that made it the Colorado ZR2's better-dressed twin at 2,254 kg (4,970 lb).",
+      "The 2023 redesign made the Canyon's ambitions explicit: crew cab only, a wider track, a 3/4-scale Sierra face, and a single engine — the 310-hp, 430-lb-ft 2.7-liter TurboMax — for every trim from the $38,890 Elevation (about $42,900 in 2026 dollars) to the AT4X Edition 1 at $64,845 ($71,600). Consumer Reports clocked 60 mph in 6.9 seconds, quick for the class, and the AT4X added Multimatic spool-valve dampers, twin lockers and a Baja mode that made it the Colorado ZR2's better-dressed twin at 4,970 lb (2,254 kg).",
       "What vanished was the entry point: no V6 option, no diesel, no extended cab, and a base price $11,000 up on the old truck's. GMC's bet is that mid-size buyers now shop like full-size ones — on trim, tech and capability theater — and the segment's direction suggests the house wins. Early used examples are now surfacing off lease; the TurboMax has been solid in the Sierra since 2019, the 8-speed behind it unremarkable in the good sense, and the AT4X's dampers are the one line item worth a specialist's inspection before money changes hands."
     ],
     "articles": [],
@@ -60235,7 +59935,7 @@ const CARS = [
     "weight": {
       "kg": 2105,
       "lb": 4641,
-      "note": "1500 Cargo; a 2500 Passenger weighed 2,628 kg (5,793 lb)",
+      "note": "1500 Cargo; a 2500 Passenger weighed 5,793 lb (2,628 kg)",
       "src": "https://www.kbb.com/gmc/savana/1996/specs"
     },
     "zero60": {
@@ -60324,7 +60024,7 @@ const CARS = [
     ],
     "quick": "GM's last all-new full-size van — GMT400 truck bones under a box that turned out to be a 30-year design.",
     "story": [
-      "In January 1996 the Savana replaced the Vandura, a van GM had been building since 1970, and it did so with the company's best truck hardware of the day: the GMT600 platform borrowed its chassis thinking from the GMT400 Sierra, built at Wentzville, Missouri. The lineup ran 1500, 2500 and 3500, cargo and passenger, short and long wheelbase, with engines from a 200-hp 4.3 V6 through the 245-hp 5.7 Vortec volume engine to a 290-hp 7.4 big-block and a 6.5 turbodiesel. A 15-passenger 3500 could seat a church group; a 1500 Cargo weighed 2,105 kg (4,641 lb) and hauled a plumber's life.",
+      "In January 1996 the Savana replaced the Vandura, a van GM had been building since 1970, and it did so with the company's best truck hardware of the day: the GMT600 platform borrowed its chassis thinking from the GMT400 Sierra, built at Wentzville, Missouri. The lineup ran 1500, 2500 and 3500, cargo and passenger, short and long wheelbase, with engines from a 200-hp 4.3 V6 through the 245-hp 5.7 Vortec volume engine to a 290-hp 7.4 big-block and a 6.5 turbodiesel. A 15-passenger 3500 could seat a church group; a 1500 Cargo weighed 4,641 lb (2,105 kg) and hauled a plumber's life.",
       "Nobody saved these vans, which is why clean ones are now hard to find: they were bought to work and worked until they stopped. The 5.7 Vortec shares parts with a decade of GMT400 pickups, so keeping one alive is cheap and easy, and the big-block 7.4s and period conversion vans have a following that surprises people. Rust and sheer use decide everything on the used market — the odometer is almost beside the point on a van that may have idled through 10,000 job sites."
     ],
     "articles": [],
@@ -60459,7 +60159,7 @@ const CARS = [
     ],
     "quick": "The work van that outlived its own electric replacement — 1 facelift in 3 decades and still rolling off the Wentzville line.",
     "story": [
-      "The 2003 revision gave the Savana a new face, 4-wheel disc brakes, a driver-side rear passenger door and — unique in the class — optional all-wheel drive on the 1500. From there the formula barely moved while the engines paraded through: 4.8, 5.3 and 6.0 V8s, a 340-hp 8.1 big-block, 6.6 Duramax diesels, a little 2.8 Duramax 4-cylinder, and since 2021 the 401-hp 6.6 L8T that tows 4,536 kg (10,000 lb). The half-ton 1500 died in 2014; the 2500 and 3500, cargo, 12-to-15-passenger and cutaway, carried on. A 2014 Savana started at $36,030 — about $51,200 in 2026 dollars — while the 2026 van runs $44,595 to $52,445.",
+      "The 2003 revision gave the Savana a new face, 4-wheel disc brakes, a driver-side rear passenger door and — unique in the class — optional all-wheel drive on the 1500. From there the formula barely moved while the engines paraded through: 4.8, 5.3 and 6.0 V8s, a 340-hp 8.1 big-block, 6.6 Duramax diesels, a little 2.8 Duramax 4-cylinder, and since 2021 the 401-hp 6.6 L8T that tows 10,000 lb (4,536 kg). The half-ton 1500 died in 2014; the 2500 and 3500, cargo, 12-to-15-passenger and cutaway, carried on. A 2014 Savana started at $36,030 — about $51,200 in 2026 dollars — while the 2026 van runs $44,595 to $52,445.",
       "The remarkable part is that the obituary was already written. In 2022 the industry reported the Savana would die after 2025, replaced by GM's BrightDrop electric van — and instead BrightDrop's production was suspended in May 2025 and then ended for good, while the Savana rolled into a 32nd model year for 2027. It persists because it is paid-for engineering that fleets understand: body-on-frame, pushrod engines, parts everywhere, nothing to relearn. The Ford Transit outsells it many times over, and the Savana itself is outsold 3 to 1 by its Chevrolet Express twin, yet GMC still moved 21,788 of them in the US in 2023 — buyers who want exactly this and nothing newer."
     ],
     "articles": [],
@@ -60711,7 +60411,7 @@ const CARS = [
     "weight": {
       "kg": 1769,
       "lb": 3900,
-      "note": "4-door 4WD; early 2-doors ran closer to 1,500 kg (3,300 lb)"
+      "note": "4-door 4WD; early 2-doors ran closer to 3,300 lb (1,500 kg)"
     },
     "zero60": {
       "na": "Period tests of the 4.3 ran low-10s; the 2.8 required a calendar"
@@ -60911,7 +60611,7 @@ const CARS = [
     "weight": {
       "kg": 1406,
       "lb": 3100,
-      "note": "Extended-cab V6; base trucks under 1,270 kg (2,800 lb)"
+      "note": "Extended-cab V6; base trucks under 2,800 lb (1,270 kg)"
     },
     "zero60": {
       "na": "The 4.3 did it briskly for the class; the diesel measured acceleration in zip codes"
@@ -61539,7 +61239,7 @@ const CARS = [
     ],
     "quick": "1,000 hp, 4-wheel steering and a removable roof on a 199-kWh battery — GM's moonshot truck, reborn electric.",
     "story": [
-      "GM revived Hummer in 2022 as an electric supertruck and refused to do it by halves: the Edition 1 launched with 1,000 hp from 3 motors, a 199.1-kWh Ultium pack — still among the largest batteries ever put in a production vehicle — 4-wheel steering with the sideways CrabWalk party trick, removable Infinity Roof panels, and a launch mode named Watts to Freedom that lowers the truck and conditions the battery before delivering a 0–60 run in the low 3s. It weighs around 4,355 kg (9,600 lb) and apologizes for none of it.",
+      "GM revived Hummer in 2022 as an electric supertruck and refused to do it by halves: the Edition 1 launched with 1,000 hp from 3 motors, a 199.1-kWh Ultium pack — still among the largest batteries ever put in a production vehicle — 4-wheel steering with the sideways CrabWalk party trick, removable Infinity Roof panels, and a launch mode named Watts to Freedom that lowers the truck and conditions the battery before delivering a 0–60 run in the low 3s. It weighs around 9,600 lb (4,355 kg) and apologizes for none of it.",
       "The range settled into the dual-motor 2X and tri-motor 3X, with 2026 bringing the Carbon Fiber Edition and prices of $99,095 and $107,195 — which is the used buyer's opportunity, because early trucks depreciated hard from 6 figures. The 8-year, 100,000-mile battery warranty travels with the truck, the recall file is short and software-flavored, and the checklist in the buyer's guide covers the water-sealing and 12-volt gremlins worth knowing about. As a used performance purchase per dollar, almost nothing on sale touches it."
     ],
     "articles": [],
@@ -62003,5 +61703,8405 @@ const CARS = [
     "match": [
       "Lincoln Navigator"
     ]
+  },
+  {
+    "id": "acura-integra-type-r-dc2",
+    "family": {"id": "acura-integra", "name": "Acura Integra"},
+    "name": "Acura Integra Type R (DC2)",
+    "aka": [
+      "Honda Integra Type R",
+      "Integra Type R"
+    ],
+    "make": "Acura",
+    "maker": "Honda (Suzuka, Japan)",
+    "country": "Japan",
+    "years": "1997–2001",
+    "start": 1997,
+    "end": 2001,
+    "shop": null,
+    "body": "3-door hatchback coupe",
+    "engine": "1.8-liter DOHC VTEC inline-4",
+    "drive": "Front-wheel drive",
+    "gearbox": "5-speed manual, limited-slip differential",
+    "specsFor": "2001 Integra Type R (US)",
+    "power": {
+      "hp": 195,
+      "note": "At 8,000 rpm, Acura's figure",
+      "src": "https://acuranews.com/en-US/releases/release-038578562975f17ab17410004c34c8a5-2001-acura-integra-type-r-specifications"
+    },
+    "weight": {
+      "kg": 1197,
+      "lb": 2639,
+      "note": "Curb, Acura's figure",
+      "src": "https://acuranews.com/en-US/releases/release-038578562975f17ab17410004c34c8a5-2001-acura-integra-type-r-specifications"
+    },
+    "zero60": {
+      "sec": 7.0,
+      "kind": "tested",
+      "note": "The Auto Channel road test, 1997",
+      "src": "https://www.theautochannel.com/vehicles/new/reviews/1997/russ091997.html"
+    },
+    "top": {
+      "na": "Acura published no top speed"
+    },
+    "mpg": {
+      "combined": 24,
+      "city": 22,
+      "hwy": 28,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2001 1.8 VTEC manual (listed with the GS-R)",
+      "src": "https://www.fueleconomy.gov/feg/noframes/16490.shtml"
+    },
+    "built": {
+      "count": 10409,
+      "approx": false,
+      "note": "US sales: 1997, 1998, 2000 and 2001",
+      "src": "https://www.hagerty.com/media/?p=185725"
+    },
+    "versions": [
+      {
+        "name": "2000–2001",
+        "detail": "Phoenix Yellow and black pearl join the range; there was no 1999 car"
+      },
+      {
+        "name": "1997–1998",
+        "detail": "Championship White only"
+      }
+    ],
+    "predecessor": null,
+    "successor": {
+      "name": "Acura RSX Type-S",
+      "id": null
+    },
+    "quick": "Honda's Type R treatment applied to the Integra: a 195-hp, 8,400-rpm 1.8-liter in a stripped, stiffened front-drive coupe. Acura sold barely 10,000 in the US, and it is still the front-drive car the others get measured against.",
+    "story": [
+      "On paper the Type R barely looked different from the Integra GS-R it was based on. The difference was in how it was built. Honda polished the intake ports by hand and fitted higher-lift cams, lighter intake valves, high-compression pistons and a forged crankshaft, then added a lighter flywheel, closer gear ratios, a limited-slip differential, a stiffer body and bigger brakes, and took comfort features out. The engine made its 195 hp at 8,000 rpm and kept pulling to an 8,400-rpm redline, with just 130 lb-ft of torque, peaking at 7,500 rpm. Below the top third of the tachometer it felt like a nice Integra. Above it, it felt like a race car, and the front end turned in and held on in a way front-drive cars weren't supposed to.",
+      "Acura priced the first cars at $23,100 in 1997, about $47,500 in 2026 dollars, and sold only 10,409 across 4 model years, with no 1999 car at all. The 1997 and 1998 cars came only in Championship White, and Phoenix Yellow arrived for 2000. Owners raced them and modified them, which is why clean, original examples are scarce, and Hagerty's value for a first-year car in excellent condition rose about 60 percent between 2018 and 2023. The Phoenix Yellow car in the photo sat on Acura's stand at the 2026 Los Angeles Auto Show, where it shared the floor with the 2027 Integra Type S Heritage Edition, painted to match it for the Type R's 30th US anniversary."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A Phoenix Yellow Type R at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "ferrari-f355",
+    "family": null,
+    "name": "Ferrari F355",
+    "aka": [
+      "F355 Berlinetta",
+      "F355 GTS",
+      "F355 Spider",
+      "F355 F1",
+      "355"
+    ],
+    "make": "Ferrari",
+    "maker": "Ferrari (Maranello)",
+    "country": "Italy",
+    "years": "1994–1999",
+    "start": 1994,
+    "end": 1999,
+    "shop": {
+      "list": "collector"
+    },
+    "body": "2-door coupe, targa (GTS), convertible (Spider)",
+    "engine": "3.5-liter V8, 5 valves per cylinder",
+    "drive": "Rear-wheel drive",
+    "gearbox": "6-speed manual; 6-speed F1 automated manual (1997 on)",
+    "specsFor": "F355 Berlinetta, 6-speed manual",
+    "power": {
+      "hp": 375,
+      "note": "380 PS at 8,250 rpm, Ferrari's figure",
+      "src": "https://en.wikipedia.org/wiki/Ferrari_F355"
+    },
+    "weight": {
+      "kg": 1483,
+      "lb": 3270,
+      "note": "Curb, lightest version",
+      "src": "https://en.wikipedia.org/wiki/Ferrari_F355"
+    },
+    "zero60": {
+      "sec": 4.5,
+      "kind": "tested",
+      "note": "Car and Driver test",
+      "src": "https://en.wikipedia.org/wiki/Ferrari_F355"
+    },
+    "top": {
+      "mph": 179,
+      "kind": "tested",
+      "note": "Car and Driver test, at the rev limiter",
+      "src": "https://en.wikipedia.org/wiki/Ferrari_F355"
+    },
+    "mpg": {
+      "combined": 11,
+      "city": 9,
+      "hwy": 14,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 1997 F355, 6-speed manual",
+      "src": "https://www.fueleconomy.gov/feg/noframes/13259.shtml"
+    },
+    "built": {
+      "count": 11273,
+      "approx": false,
+      "note": "All bodies, 1994–1999",
+      "src": "https://en.wikipedia.org/wiki/Ferrari_F355"
+    },
+    "versions": [
+      {
+        "name": "Berlinetta",
+        "detail": "Fixed-roof coupe, 4,871 built"
+      },
+      {
+        "name": "GTS",
+        "detail": "Removable targa roof panel, 2,577 built"
+      },
+      {
+        "name": "Spider",
+        "detail": "Convertible, 3,717 built"
+      },
+      {
+        "name": "F1 (1997)",
+        "detail": "Automated manual with paddles behind the wheel"
+      }
+    ],
+    "predecessor": {
+      "name": "Ferrari 348",
+      "id": null
+    },
+    "successor": {
+      "name": "Ferrari 360 Modena",
+      "id": null
+    },
+    "quick": "The F355 replaced the 348 in 1994 with a 375-hp, 3.5-liter V8 carrying 5 valves per cylinder and a body shaped in the wind tunnel. From 1997 it could be ordered with paddle shifters, and it became the most-produced Ferrari up to that time.",
+    "story": [
+      "The F355 arrived in May 1994 with a bigger V8 and a new cylinder head carrying 5 valves per cylinder. Ferrari fitted titanium connecting rods and dry-sump oiling and tuned it to make its peak 375 hp at 8,250 rpm, so the best part of every gear happens close to the top. Maurizio Corbi drew the body at Pininfarina, and it spent more than 1,300 hours in the wind tunnel, which shows in how clean it is: no tall wing, no tacked-on scoops. Car and Driver ran one to 60 mph in 4.5 seconds and to 179 mph, where it simply ran out of revs.",
+      "In 1997 Ferrari added the F1 option, an automated manual worked by paddles behind the steering wheel, borrowed in spirit from its Formula 1 cars. Most buyers still chose the open-gated 6-speed manual: of 11,273 cars built across Berlinetta, GTS targa and Spider bodies, roughly 8,500 were manuals. That total made the F355 Ferrari's most-produced model up to that point, and for many people it is still the car they picture when they think of a 1990s Ferrari. The red F355 in the photo sat in the collector hall at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A red F355 at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "ferrari-308-gtb-gts",
+    "family": null,
+    "name": "Ferrari 308 GTB/GTS",
+    "aka": [
+      "Ferrari 308",
+      "308 GTB",
+      "308 GTS",
+      "308 GTBi",
+      "308 GTSi",
+      "308 Quattrovalvole"
+    ],
+    "make": "Ferrari",
+    "maker": "Ferrari (Maranello)",
+    "country": "Italy",
+    "years": "1975–1985",
+    "start": 1975,
+    "end": 1985,
+    "shop": null,
+    "body": "2-door coupe (GTB), targa (GTS)",
+    "engine": "2.9-liter V8",
+    "drive": "Rear-wheel drive",
+    "gearbox": "5-speed manual",
+    "specsFor": "308 GTB/GTS Quattrovalvole (Europe)",
+    "power": {
+      "hp": 240,
+      "note": "At 7,000 rpm, Ferrari's figure; US cars 235",
+      "src": "https://www.ferrari.com/en-BR/auto/308-gts-quattrovalvole"
+    },
+    "weight": {
+      "na": "Ferrari lists no weight for the Quattrovalvole"
+    },
+    "zero60": {
+      "sec": 6.1,
+      "kind": "tested",
+      "note": "Motor Sport test, March 1983",
+      "src": "https://www.motorsportmagazine.com/archive/article/march-1983/53/putting-punch-prancing-horse/"
+    },
+    "top": {
+      "mph": 150,
+      "kind": "claimed",
+      "note": "\"Fractionally over 150 mph,\" per Motor Sport",
+      "src": "https://www.motorsportmagazine.com/archive/article/march-1983/53/putting-punch-prancing-horse/"
+    },
+    "mpg": {
+      "combined": 11,
+      "city": 9,
+      "hwy": 15,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 1985 308 (US), 5-speed manual",
+      "src": "https://www.fueleconomy.gov/feg/noframes/11.shtml"
+    },
+    "built": {
+      "count": 12143,
+      "approx": false,
+      "note": "All 308 GTB and GTS, 1975–1985",
+      "src": "https://en.wikipedia.org/wiki/Ferrari_308_GTB/GTS"
+    },
+    "versions": [
+      {
+        "name": "Quattrovalvole (1982)",
+        "detail": "4 valves per cylinder; power back up to 240 hp"
+      },
+      {
+        "name": "GTB (1975)",
+        "detail": "Carburetors; the first 808 had fiberglass bodies"
+      },
+      {
+        "name": "GTS (1977)",
+        "detail": "Removable targa roof panel"
+      },
+      {
+        "name": "GTBi / GTSi (1980)",
+        "detail": "Bosch fuel injection, less power"
+      }
+    ],
+    "predecessor": {
+      "name": "Dino 246 GT",
+      "id": null
+    },
+    "successor": {
+      "name": "Ferrari 328",
+      "id": null
+    },
+    "quick": "Leonardo Fioravanti's 308 GTB and GTS set the template for the mid-engine Ferrari V8 from 1975 to 1985. The 2.9-liter engine went from carburetors to fuel injection to 4 valves per cylinder, and a GTS spent 8 seasons on television in Magnum, P.I.",
+    "story": [
+      "The first 308 GTBs had bodies of glass-reinforced plastic, an unusual move for Ferrari, and 808 were built that way before steel took over in 1977 and added about 150 kg (331 lb). The targa-topped GTS followed that year and outsold the coupe from then on. In 1980 Bosch fuel injection replaced the 4 Weber carburetors, and the GTBi and GTSi lost a lot of their punch, with US cars rated at just over 200 hp. The fix came in 1982 with the Quattrovalvole, whose 4-valve heads brought European cars back to 240 hp and made the 308 feel like itself again.",
+      "Motor Sport's test car in 1983 reached 60 mph in 6.1 seconds, was credited with just over 150 mph, and impressed the magazine with how much better it was finished than the early cars. In Britain it cost £23,172, about $35,100 at the time and about $116,000 in 2026 dollars. On American television, Tom Selleck's Thomas Magnum drove a 308 GTS around Oahu from 1980 to 1988, which did more for the car's fame than any road test. About 12,100 GTBs and GTSs were built in all. The white 308 in the photo sat in the collector hall at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A white 308 at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "alfa-romeo-giulia-gt-105",
+    "family": null,
+    "name": "Alfa Romeo Giulia GT coupe (105 Series)",
+    "aka": [
+      "Giulia Sprint GT",
+      "Alfa Romeo GTV",
+      "GT 1300 Junior",
+      "Giulia GTA",
+      "1750 GTV",
+      "2000 GTV",
+      "Bertone coupe"
+    ],
+    "make": "Alfa Romeo",
+    "maker": "Alfa Romeo (Arese, Milan)",
+    "country": "Italy",
+    "years": "1963–1977",
+    "start": 1963,
+    "end": 1977,
+    "shop": null,
+    "body": "2-door coupe (also GTC convertible)",
+    "engine": "1.3- to 2.0-liter twin-cam inline-4",
+    "drive": "Rear-wheel drive",
+    "gearbox": "5-speed manual",
+    "specsFor": "Giulia Sprint GT, 1,570 cc (1963–1966)",
+    "power": {
+      "hp": 105,
+      "note": "106 PS DIN; 122 hp SAE gross",
+      "src": "https://en.wikipedia.org/wiki/Alfa_Romeo_105/115_Series_Coupés"
+    },
+    "weight": {
+      "na": "No sourced figure for the Sprint GT"
+    },
+    "zero60": {
+      "na": "No period 0–60 test found for the Sprint GT"
+    },
+    "top": {
+      "mph": 113,
+      "kind": "tested",
+      "note": "181.9 km/h, Quattroruote test, December 1964",
+      "src": "https://en.wikipedia.org/wiki/Alfa_Romeo_105/115_Series_Coupés"
+    },
+    "mpg": {
+      "na": "Sold before the EPA's current ratings began"
+    },
+    "built": {
+      "count": 224004,
+      "approx": true,
+      "note": "Main road versions; GTA and Zagato cars extra",
+      "src": "https://en.wikipedia.org/wiki/Alfa_Romeo_105/115_Series_Coupés"
+    },
+    "versions": [
+      {
+        "name": "Giulia Sprint GT (1963)",
+        "detail": "The original 1.6-liter step-front coupe"
+      },
+      {
+        "name": "GTA (1965)",
+        "detail": "Aluminum outer panels and a twin-plug head, built for racing"
+      },
+      {
+        "name": "GT 1300 Junior (1966)",
+        "detail": "Smaller engine, the best seller"
+      },
+      {
+        "name": "1750 GTV (1967)",
+        "detail": "1,779 cc, 120 hp"
+      },
+      {
+        "name": "2000 GTV (1971)",
+        "detail": "1,962 cc; SPICA injection in the US"
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "quick": "Giorgetto Giugiaro drew this coupe at Bertone, and Alfa Romeo built it from 1963 to 1977 with twin-cam engines from 1.3 to 2.0 liters. Sprint GT, GTV, GT Junior and GTA are all the same basic car, and together they ran to more than 220,000 copies.",
+    "story": [
+      "The early cars are known by their step front: the leading edge of the hood sits about 1 cm (0.4 in) above the nose, a small detail that makes the face instantly recognizable. Underneath was the running gear of the Giulia sedan, including its twin-cam 4-cylinder and a 5-speed gearbox. The 1,570-cc Sprint GT made 105 hp by the DIN rating, which was modest even then, but the car was light, precise and eager to rev, and Italy's Quattroruote clocked one at 181.9 km/h (113 mph) in 1964, just past the 180 km/h Alfa had promised.",
+      "The GTA of 1965 swapped the steel outer panels for aluminum, which is what Alleggerita, \"lightened,\" means, and added a twin-plug head; it was built to race and looks nearly identical to the road car. The GT 1300 Junior of 1966 became the biggest seller, with more than 91,000 built, and later 1750 and 2000 GTVs grew the engine, with US-market 2000 GTVs using SPICA mechanical fuel injection. Decades later these coupes remain among the most loved Alfas of all. The red step-front coupe in the photo, a four-leaf clover on its flank, sat in the collector hall at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A red step-front coupe at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "maserati-ghibli-am115",
+    "family": null,
+    "name": "Maserati Ghibli (AM115)",
+    "aka": [
+      "Maserati Ghibli (1967)",
+      "Ghibli Spyder",
+      "Ghibli SS"
+    ],
+    "make": "Maserati",
+    "maker": "Maserati (Modena)",
+    "country": "Italy",
+    "years": "1967–1973",
+    "start": 1967,
+    "end": 1973,
+    "shop": null,
+    "body": "2-door coupe, convertible (Spyder)",
+    "engine": "4.7- and 4.9-liter V8",
+    "drive": "Rear-wheel drive",
+    "gearbox": "5-speed manual",
+    "specsFor": "Ghibli 4.7 coupe",
+    "power": {
+      "hp": 330,
+      "note": "At 5,000 rpm",
+      "src": "https://www.ultimatecarpage.com/spec/5068/Maserati-Ghibli.html"
+    },
+    "weight": {
+      "kg": 1650,
+      "lb": 3638,
+      "note": "As listed by Ultimatecarpage",
+      "src": "https://www.ultimatecarpage.com/spec/5068/Maserati-Ghibli.html"
+    },
+    "zero60": {
+      "na": "No sourced period test"
+    },
+    "top": {
+      "mph": 165,
+      "kind": "claimed",
+      "note": "265 km/h",
+      "src": "https://www.ultimatecarpage.com/spec/5068/Maserati-Ghibli.html"
+    },
+    "mpg": {
+      "na": "Sold before the EPA's current ratings began"
+    },
+    "built": {
+      "count": 1170,
+      "approx": true,
+      "note": "Coupes, including the SS",
+      "src": "https://www.ultimatecarpage.com/spec/5068/Maserati-Ghibli.html"
+    },
+    "predecessor": null,
+    "successor": {
+      "name": "Maserati Khamsin",
+      "id": null
+    },
+    "quick": "Giorgetto Giugiaro drew the Ghibli at Ghia, and Maserati gave it a 4.7-liter, 330-hp V8 and a claimed 265 km/h (165 mph). It is one of the great front-engine GT shapes of the 1960s, and only about 1,170 coupes were made.",
+    "story": [
+      "Named for a hot desert wind, the Ghibli went on sale in 1967 and was long and very low for its day, with a nose that stretches far ahead of the windshield and headlights that pop up out of it. The V8 made 330 hp at 5,000 rpm with 393 Nm (290 lb-ft) of torque, through a 5-speed manual. At about 1,650 kg (3,638 lb) it was a car for covering big distances quickly rather than for tight mountain roads, and Maserati claimed 265 km/h (165 mph), which put it among the fastest cars a person could buy.",
+      "A convertible Spyder joined the coupe, and the later Ghibli SS used a 4.9-liter version of the V8. Production ran to about 1,170 coupes, including the SS, which makes the Ghibli rarer than most of its rivals and gives it a quieter reputation than it deserves. Maserati later reused the name for a 1990s coupe and a 2010s sedan, neither of which has much to do with this car. The blue coupe in the photo sat in the collector hall at the 2026 Los Angeles Auto Show, shot from the rear quarter so its long, sloping tail takes the spotlight."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A blue Ghibli coupe at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "bmw-m5-e28",
+    "family": {"id": "bmw-m5", "name": "BMW M5"},
+    "name": "BMW M5 (E28)",
+    "aka": [
+      "E28 M5",
+      "BMW M5 (first generation)"
+    ],
+    "make": "BMW",
+    "maker": "BMW Motorsport (Munich and Garching)",
+    "country": "Germany",
+    "years": "1985–1988",
+    "start": 1985,
+    "end": 1988,
+    "shop": null,
+    "body": "4-door sedan",
+    "engine": "3.5-liter DOHC 24-valve inline-6",
+    "drive": "Rear-wheel drive",
+    "gearbox": "5-speed manual",
+    "specsFor": "1988 M5 (North America)",
+    "power": {
+      "hp": 256,
+      "note": "S38 with catalytic converter; Europe 282 hp",
+      "src": "https://en.wikipedia.org/wiki/BMW_M5"
+    },
+    "weight": {
+      "na": "No sourced curb weight"
+    },
+    "zero60": {
+      "sec": 6.7,
+      "kind": "estimated",
+      "note": "About 6.7 seconds, North American cars",
+      "src": "https://wiki.mye28.com/index.php?title=M5"
+    },
+    "top": {
+      "mph": 152,
+      "kind": "claimed",
+      "note": "About 152 mph (245 km/h)",
+      "src": "https://wiki.mye28.com/index.php?title=M5"
+    },
+    "mpg": {
+      "combined": 12,
+      "city": 9,
+      "hwy": 17,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 1988 5 Series 3.5 manual (the M5)",
+      "src": "https://www.fueleconomy.gov/feg/noframes/4370.shtml"
+    },
+    "built": {
+      "count": 2241,
+      "approx": false,
+      "note": "All E28 M5s; 1,340 for North America",
+      "src": "https://en.wikipedia.org/wiki/BMW_M5"
+    },
+    "predecessor": null,
+    "successor": {
+      "name": "BMW M5 (E34)",
+      "id": null
+    },
+    "quick": "The first M5 put the 24-valve straight-6 developed for BMW's M1 supercar into a plain-looking 5 Series sedan, assembled by hand by BMW Motorsport. Only 2,241 were made, 1,340 of them for North America.",
+    "story": [
+      "BMW Motorsport built the E28 M5 by hand, first at its Preussenstrasse works in Munich and then at Garching, and the recipe was simple: take the 3.5-liter, 24-valve straight-6 developed for the M1 and fit it to the mid-size 5 Series. European cars made 282 hp. North American cars, built for a single year from late 1986 with a catalytic converter, were rated at 256 hp. At launch it was billed as the fastest production sedan in the world, and it looked like nothing of the kind, with little to set it apart from an ordinary 5 Series beyond its wheels, spoilers and small badges. That restraint was the whole appeal.",
+      "The US car cost $46,500 in 1988, about $130,000 in 2026 dollars, which bought a sedan that would run to 60 mph in about 6.7 seconds and top out around 150 mph while carrying 4 adults and their luggage. It set the template every M5 since has followed, though the later cars became far more powerful and far less subtle. Of 2,241 built, 1,340 went to North America, which makes the E28 one of the rarer M cars here. The black M5 in the photo sat in the collector hall at the 2026 Los Angeles Auto Show, beside an art-painted BMW race car."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A black E28 M5 at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "bmw-2002",
+    "family": null,
+    "name": "BMW 2002",
+    "aka": [
+      "2002ti",
+      "2002tii",
+      "2002 Turbo",
+      "BMW 02 Series",
+      "BMW 2002 Touring"
+    ],
+    "make": "BMW",
+    "maker": "BMW (Munich)",
+    "country": "Germany",
+    "years": "1968–1976",
+    "start": 1968,
+    "end": 1976,
+    "shop": null,
+    "body": "2-door sedan; also Touring hatchback and convertible",
+    "engine": "2.0-liter inline-4",
+    "drive": "Rear-wheel drive",
+    "gearbox": "4-speed manual; 3-speed automatic (1969 on)",
+    "specsFor": "1968 2002, single carburetor",
+    "power": {
+      "hp": 100,
+      "note": "Motor Sport's figure for the 1968 car",
+      "src": "https://www.motorsportmagazine.com/archive/article/september-1968/42/road-impressions-of-the-bmw-2002/"
+    },
+    "weight": {
+      "na": "No sourced curb weight"
+    },
+    "zero60": {
+      "sec": 9.2,
+      "kind": "tested",
+      "note": "Motor Sport test, September 1968",
+      "src": "https://www.motorsportmagazine.com/archive/article/september-1968/42/road-impressions-of-the-bmw-2002/"
+    },
+    "top": {
+      "mph": 110,
+      "kind": "tested",
+      "note": "Motor Sport test, September 1968",
+      "src": "https://www.motorsportmagazine.com/archive/article/september-1968/42/road-impressions-of-the-bmw-2002/"
+    },
+    "mpg": {
+      "na": "Sold before the EPA's current ratings began"
+    },
+    "built": {
+      "count": 339092,
+      "approx": false,
+      "note": "Standard 2002 sedans; tii, Turbo and Touring counted separately",
+      "src": "https://en.wikipedia.org/wiki/BMW_02_Series"
+    },
+    "versions": [
+      {
+        "name": "2002 (1968)",
+        "detail": "Single carburetor, 100 hp"
+      },
+      {
+        "name": "2002ti",
+        "detail": "Twin carburetors, 120 PS"
+      },
+      {
+        "name": "2002tii (1971)",
+        "detail": "Mechanical fuel injection, 130 PS; 38,703 built"
+      },
+      {
+        "name": "2002 Turbo (1973)",
+        "detail": "170 PS; 1,672 built"
+      }
+    ],
+    "predecessor": {
+      "name": "BMW 1600-2",
+      "id": null
+    },
+    "successor": {
+      "name": "BMW 3 Series (E21)",
+      "id": null
+    },
+    "quick": "A pair of BMW engineers each fitted a 2.0-liter engine to their own 1600-2, and the production car that followed in 1968 became the one that made BMW's name in America. Light, quick and practical, the 2002 is the ancestor of every 3 Series.",
+    "story": [
+      "The 2002 started as a private experiment. Helmut Werner Bönsch, BMW's head of product planning, and Alex von Falkenhausen, who designed the engine, each fitted the 2.0-liter 4-cylinder from BMW's bigger sedans to their own 2-door 1600-2, found they had done the same thing, and took the idea to the board together. At the same time BMW's US importer, Max Hoffman, was asking for something sportier to sell in America. The result, launched in 1968, put 100 hp into a small, light sedan, and Motor Sport's road test that year recorded 0 to 60 mph in 9.2 seconds and 110 mph flat out.",
+      "In America, Car and Driver's David E. Davis wrote the review that made it famous, and at $2,850 in 1968, about $27,000 in 2026 dollars, it was a lot of car for the money. BMW built 339,092 standard 2002s, plus the fuel-injected tii, the Touring hatchback and the 2002 Turbo. The 3 Series took over in 1975, and nearly every small sports sedan since owes it something. The green 2002 in the photo, with round taillights and yellow driving lamps, sat in the collector hall at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "seeAlso": [
+      "homage-by-accident"
+    ],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A green 2002 with yellow driving lamps at the 2026 Los Angeles Auto Show"
+    },
+    "match": [
+      "BMW 2002"
+    ]
+  },
+  {
+    "id": "land-rover-defender-1983",
+    "family": null,
+    "name": "Land Rover Defender (1983–2016)",
+    "aka": [
+      "Land Rover Ninety",
+      "Land Rover One Ten",
+      "Defender 90",
+      "Defender 110",
+      "Defender 130",
+      "NAS Defender 90"
+    ],
+    "make": "Land Rover",
+    "maker": "Land Rover (Solihull, England)",
+    "country": "United Kingdom",
+    "years": "1983–2016",
+    "start": 1983,
+    "end": 2016,
+    "shop": null,
+    "body": "2- and 4-door SUV, soft top, pickup",
+    "engine": "Gasoline and diesel 4-, 5- and 8-cylinder",
+    "drive": "Four-wheel drive",
+    "gearbox": "5-speed manual; 4-speed automatic (US, 1997)",
+    "specsFor": "1994 Defender 90 (North America), 3.9 V8",
+    "power": {
+      "hp": 182,
+      "note": "At 4,750 rpm",
+      "src": "https://www.edmunds.com/land-rover/defender/1994/st-4572/features-specs"
+    },
+    "weight": {
+      "kg": 1615,
+      "lb": 3560,
+      "note": "Curb",
+      "src": "https://www.edmunds.com/land-rover/defender/1994/st-4572/features-specs"
+    },
+    "zero60": {
+      "na": "No sourced test of the North American car"
+    },
+    "top": {
+      "na": "No sourced figure for the North American car"
+    },
+    "mpg": {
+      "combined": 13,
+      "city": 12,
+      "hwy": 15,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 1994 Defender 90, 5-speed manual",
+      "src": "https://www.fueleconomy.gov/feg/noframes/11545.shtml"
+    },
+    "built": {
+      "count": 2016933,
+      "approx": false,
+      "note": "Series and Defender models together, 1948–2016",
+      "src": "https://en.wikipedia.org/wiki/Land_Rover_Defender"
+    },
+    "predecessor": {
+      "name": "Land Rover Series III",
+      "id": null
+    },
+    "successor": {
+      "name": "Land Rover Defender (L663)",
+      "id": null
+    },
+    "quick": "The coil-sprung descendant of the 1948 Land Rover, sold as the Ninety and One Ten until 1990 and as the Defender until production ended in January 2016. North America got it only from 1993 to 1997, mostly as the V8 Defender 90.",
+    "story": [
+      "The Defender kept the basic idea of the original Land Rover, a tough separate chassis, slab-sided bodywork and serious low-range gearing, and added coil springs, which made it more comfortable on the road and better off it. It was built at Solihull in one form or another for 67 years, and when the last soft-top 90 rolled off the line on January 29, 2016, it was the 2,016,933rd of the Series and Defender line. It was never fast, never quiet and never especially comfortable, and its owners loved it anyway, because there was almost nowhere it couldn't go.",
+      "North America got it late and briefly. After a batch of 500 Defender 110s in 1993, Land Rover sold the short-wheelbase Defender 90 for the 1994 to 1997 model years with the 3.9-liter V8 from the Range Rover, rated at 182 hp, and a 5-speed manual, with a 4.0-liter V8 and an automatic arriving for 1997. Imports stopped after that, which is a big part of why clean North American trucks are prized today. The light blue 90 in the photo, with an exterior roll cage and a white roof, sat in the collector hall at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A light blue Defender 90 at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "mercedes-benz-g-class-w460-w463",
+    "family": null,
+    "name": "Mercedes-Benz G-Class (first generation)",
+    "aka": [
+      "G-Wagen",
+      "Geländewagen",
+      "Mercedes-Benz W460",
+      "Mercedes-Benz W463",
+      "Puch G",
+      "Mercedes-Benz G500",
+      "Mercedes-Benz G55 AMG"
+    ],
+    "make": "Mercedes-Benz",
+    "maker": "Mercedes-Benz and Steyr-Daimler-Puch (Graz, Austria)",
+    "country": "Germany / Austria",
+    "years": "1979–2018",
+    "start": 1979,
+    "end": 2018,
+    "shop": null,
+    "body": "2-door SUV and convertible; 4-door SUV",
+    "engine": "Gasoline and diesel 4- to 12-cylinder",
+    "drive": "Four-wheel drive",
+    "gearbox": "4- and 5-speed manual; 4- to 7-speed automatic",
+    "specsFor": "2002 G500 (US)",
+    "power": {
+      "hp": 292,
+      "note": "5.0-liter V8",
+      "src": "https://en.wikipedia.org/wiki/Mercedes-Benz_G-Class"
+    },
+    "weight": {
+      "na": "No sourced curb weight"
+    },
+    "zero60": {
+      "sec": 9.7,
+      "kind": "claimed",
+      "note": "0–62 mph (100 km/h), Mercedes' figure",
+      "src": "https://en.wikipedia.org/wiki/Mercedes-Benz_G-Class"
+    },
+    "top": {
+      "mph": 118,
+      "kind": "claimed",
+      "note": "190 km/h, Mercedes' figure",
+      "src": "https://en.wikipedia.org/wiki/Mercedes-Benz_G-Class"
+    },
+    "mpg": {
+      "combined": 12,
+      "city": 11,
+      "hwy": 13,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2002 G500",
+      "src": "https://www.fueleconomy.gov/feg/noframes/18214.shtml"
+    },
+    "built": {
+      "na": "Mercedes gives totals only for all generations combined"
+    },
+    "predecessor": null,
+    "successor": {
+      "name": "Mercedes-Benz G-Class (W465)",
+      "id": null
+    },
+    "quick": "Developed with Steyr-Daimler-Puch and built in Graz, Austria, from 1979, the G-Class started as a military and utility vehicle and turned into a luxury icon without ever losing its square shape. The first generation lasted until 2018.",
+    "story": [
+      "Daimler-Benz and Steyr-Daimler-Puch began work on the G in 1972, with design and testing in Stuttgart and production planning in Graz, and the Shah of Iran's interest in a military vehicle helped get it started. Civilian sales began in 1979 with short- and long-wheelbase wagons and a short-wheelbase cabriolet, and the basic body barely changed for almost 40 years. Mercedes didn't sell it officially in the US until the 2002 model year, so for years Americans who wanted one bought gray-market imports.",
+      "The first official US G500 used a 5.0-liter V8 with 292 hp, reached 100 km/h (62 mph) in about 10 seconds and was limited to 190 km/h (118 mph), and the EPA rated it at 12 mpg combined. The AMG G55 that followed made 349 hp, and later versions went much further, which is how a utility vehicle became a status symbol. The cabriolet bowed out with the Final Edition 200 of 2013, and all 200 sold before it was even shown. The silver cabriolet in the photo, soft top up, sat beside a Defender in the collector hall at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A silver G-Class cabriolet at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "international-scout-ii",
+    "family": null,
+    "name": "International Harvester Scout II",
+    "aka": [
+      "Scout II",
+      "International Scout II",
+      "Scout Traveler",
+      "Scout Terra",
+      "Super Scout II"
+    ],
+    "make": "International",
+    "maker": "International Harvester (Fort Wayne, Indiana)",
+    "country": "United States",
+    "years": "1971–1980",
+    "start": 1971,
+    "end": 1980,
+    "shop": null,
+    "body": "2-door SUV; Traveler wagon and Terra pickup (1976 on)",
+    "engine": "3.2-liter inline-4 to 5.7-liter V8; Nissan diesel 6",
+    "drive": "Rear- or four-wheel drive",
+    "gearbox": "3- and 4-speed manual; 3-speed automatic",
+    "specsFor": "Scout II, 345 V8",
+    "power": {
+      "na": "IH's ratings changed year to year; no sourced figure"
+    },
+    "weight": {
+      "na": "No sourced curb weight"
+    },
+    "zero60": {
+      "na": "No sourced period test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "na": "Built before the EPA's current ratings began"
+    },
+    "built": {
+      "count": 532674,
+      "approx": false,
+      "note": "All Scouts, 1960–1980",
+      "src": "https://en.wikipedia.org/wiki/International_Harvester_Scout"
+    },
+    "predecessor": {
+      "name": "International Scout 800",
+      "id": null
+    },
+    "successor": {
+      "name": "Scout Traveler (2028)",
+      "id": null
+    },
+    "quick": "International Harvester's second Scout was built in Fort Wayne, Indiana, from 1971 to October 1980, a tough, simple rival to the Ford Bronco and Jeep CJ. It offered everything from a 4-cylinder to a 345-cubic-inch V8 and even a Nissan diesel.",
+    "story": [
+      "International Harvester built farm machinery and trucks, and the Scout II felt like it: square, upright and built on a 100-inch wheelbase, with a removable top and engines that ran from IH's own 196-cubic-inch 4-cylinder through AMC 6-cylinders to 304 and 345 V8s. From 1976 the long-wheelbase Traveler and Terra stretched it to 118 inches, and IH, which had no small diesel of its own, offered a Nissan 6-cylinder diesel, turbocharged for 1979 and 1980. It was tough, too; a 1977 Super Scout II finished first among production 4x4s in the Baja 1000.",
+      "What it lacked was a healthy parent. International Harvester struggled through the 1970s, and the last Scout came off the line on October 21, 1980, ending a run of 532,674 Scouts since 1960. The name sat idle for more than 40 years until Volkswagen revived it as Scout Motors, whose new Traveler and Terra are due as 2028 models. The pale green Scout II in the photo, with a roof rack, sat in the collector hall at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A pale green Scout II at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "toyota-chaser-x100",
+    "family": null,
+    "name": "Toyota Chaser (X100)",
+    "aka": [
+      "JZX100",
+      "Chaser Tourer V",
+      "Toyota Chaser JZX100"
+    ],
+    "make": "Toyota",
+    "maker": "Toyota (Kanto Auto Works and Toyota Motor Kyushu)",
+    "country": "Japan",
+    "years": "1996–2001",
+    "start": 1996,
+    "end": 2001,
+    "shop": {
+      "list": "collector"
+    },
+    "body": "4-door pillared hardtop sedan",
+    "engine": "2.0- to 3.0-liter inline-6; 2.4-liter turbodiesel",
+    "drive": "Rear-wheel drive",
+    "gearbox": "4-speed automatic; 5-speed manual",
+    "specsFor": "Tourer V, 2.5 turbo, 5-speed manual",
+    "power": {
+      "hp": 276,
+      "note": "280 PS, Toyota's figure",
+      "src": "https://www.toyota-global.com/company/history_of_toyota/75years/vehicle_lineage/car/id60011062/index.html"
+    },
+    "weight": {
+      "kg": 1450,
+      "lb": 3197,
+      "note": "Curb, Tourer V manual",
+      "src": "https://www.auto-data.net/en/toyota-chaser-zx-100-2.5i-24v-twin-turbo-280hp-3241"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Toyota published no top speed"
+    },
+    "mpg": {
+      "na": "Never sold in the US"
+    },
+    "built": {
+      "na": "Toyota gives no production total"
+    },
+    "predecessor": {
+      "name": "Toyota Chaser (X90)",
+      "id": null
+    },
+    "successor": {
+      "name": "Toyota Verossa",
+      "id": null
+    },
+    "alongside": [
+      {
+        "name": "Toyota Mark II (X100)",
+        "id": null
+      },
+      {
+        "name": "Toyota Cresta (X100)",
+        "id": null
+      }
+    ],
+    "quick": "The last Chaser, a 4-door hardtop sedan built for Japan from 1996 to 2001. The Tourer V, with a turbocharged 2.5-liter straight-6, rear-wheel drive and an available 5-speed manual, has made it a favorite of drifters and import fans.",
+    "story": [
+      "The Chaser was a sibling of the Mark II and Cresta, and Toyota sold the X100 as a dynamic sports sedan even though, strictly speaking, it was a pillared hardtop. The version that matters is the Tourer V. Its turbocharged 2.5-liter straight-6 swapped the earlier car's twin turbos for a single turbocharger and kept the same 280 PS (276 hp), and it could be ordered with a 5-speed manual driving the rear wheels. In a 1,450-kg (3,197-lb) sedan that made a quiet, comfortable family car that could also cover ground very quickly.",
+      "Toyota won the 1998 Japanese Touring Car Championship with a race-prepared X100, and the road car's strong engine, rear-drive layout and manual gearbox later made it a drifting favorite. The Verossa replaced it in 2001, and the Chaser name has not returned. Because it was never sold in the US, cars arrive here only under the 25-year import rule, usually already lowered and modified. The white Chaser in the photo, slammed on wide polished-lip wheels and still wearing Japanese plates, sat at a JDM display at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A white JZX100 Chaser at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "pontiac-firebird-2nd-gen",
+    "family": null,
+    "name": "Pontiac Firebird (second generation)",
+    "aka": [
+      "Pontiac Trans Am (1970–1981)",
+      "Firebird Trans Am",
+      "Firebird Formula",
+      "Firebird Esprit"
+    ],
+    "make": "Pontiac",
+    "maker": "Pontiac (General Motors)",
+    "country": "United States",
+    "years": "1970–1981",
+    "start": 1970,
+    "end": 1981,
+    "shop": null,
+    "body": "2-door coupe",
+    "engine": "3.8-liter V6 to 7.5-liter V8",
+    "drive": "Rear-wheel drive",
+    "gearbox": "3- and 4-speed manual; 3-speed automatic",
+    "specsFor": "1977 Trans Am, 6.6-liter (400) V8, W72",
+    "power": {
+      "hp": 200,
+      "note": "W72 400; the standard engine made 180",
+      "src": "https://en.wikipedia.org/wiki/Pontiac_Firebird_(second_generation)"
+    },
+    "weight": {
+      "na": "No sourced 1977 curb weight"
+    },
+    "zero60": {
+      "na": "Car and Driver's 1977 test gave no 0–60 time"
+    },
+    "top": {
+      "mph": 110,
+      "kind": "tested",
+      "note": "Car and Driver, April 1977, limited by gearing",
+      "src": "https://autos.yahoo.com/1977-chevrolet-camaro-z-28-120000576.html"
+    },
+    "mpg": {
+      "na": "Built before the EPA's current ratings began"
+    },
+    "built": {
+      "count": 1179416,
+      "approx": false,
+      "note": "All second-generation Firebirds, 1970–1981",
+      "src": "https://en.wikipedia.org/wiki/Pontiac_Firebird_(second_generation)"
+    },
+    "predecessor": {
+      "name": "Pontiac Firebird (first generation)",
+      "id": null
+    },
+    "successor": {
+      "name": "Pontiac Firebird (third generation)",
+      "id": null
+    },
+    "alongside": [
+      {
+        "name": "Chevrolet Camaro (second generation)",
+        "id": null
+      }
+    ],
+    "quick": "Pontiac's second Firebird ran from 1970 to 1981 and grew from a slow seller into a phenomenon, helped by the Trans Am's hood bird and a starring role in Smokey and the Bandit. More than 1.1 million were built.",
+    "story": [
+      "The second-generation Firebird arrived for 1970 sharing its body with the Camaro, but Pontiac gave it its own nose, its own engines and, in Trans Am form, its own attitude. Sales were thin early on, under 30,000 in 1972, then climbed every year through the late 1970s. The 1977 facelift brought 4 square headlights, and the Trans Am's 6.6-liter V8 made 180 hp, or 200 hp in W72 form. Car and Driver's test car that April ran the quarter mile in 16.9 seconds and pulled 0.80 g on the skidpad, and the magazine found it grippier and more neutral than the Camaro Z/28 it was up against.",
+      "Smokey and the Bandit made the 1977 Trans Am Special Edition one of the most famous cars of the decade, and Trans Am sales rose about 70 percent in the next 2 years, to 117,108 in 1979. The Firebird had a long television career too: Jim Rockford's car in The Rockford Files changed with each model year and wore Esprit badges on what was really a Formula. In 1977 a Trans Am started at $5,427, about $29,600 in 2026 dollars. The gold Firebird in the photo sat at a Rockford Files display at the 2026 Los Angeles Auto Show, promoting a revival of the series."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A gold second-generation Firebird at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "chevrolet-bel-air-1955",
+    "family": null,
+    "name": "Chevrolet Bel Air (1955–1957)",
+    "aka": [
+      "Tri-Five Chevrolet",
+      "1955 Chevrolet",
+      "1957 Chevrolet Bel Air",
+      "Chevrolet Nomad (1955–1957)"
+    ],
+    "make": "Chevrolet",
+    "maker": "Chevrolet (General Motors)",
+    "country": "United States",
+    "years": "1955–1957",
+    "start": 1955,
+    "end": 1957,
+    "shop": null,
+    "body": "2- and 4-door sedan and hardtop, convertible, wagon (Nomad)",
+    "engine": "3.9-liter inline-6; 4.3- and 4.6-liter V8",
+    "drive": "Rear-wheel drive",
+    "gearbox": "3-speed manual; 2-speed Powerglide automatic",
+    "specsFor": "1955 Bel Air, 265 V8, Powerglide",
+    "power": {
+      "hp": 162,
+      "note": "2-barrel 265 V8; 180 with the Power Pack",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Bel_Air"
+    },
+    "weight": {
+      "kg": 1568,
+      "lb": 3456,
+      "note": "1955",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Bel_Air"
+    },
+    "zero60": {
+      "sec": 12.9,
+      "kind": "tested",
+      "note": "Popular Mechanics, March 1955",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Bel_Air"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "na": "Built before the EPA's current ratings began"
+    },
+    "built": {
+      "na": "Sources don't agree on Bel Air-only totals"
+    },
+    "versions": [
+      {
+        "name": "1955",
+        "detail": "Egg-crate grille; the 265 V8 debuts"
+      },
+      {
+        "name": "1956",
+        "detail": "Wider grille, two-tone side trim"
+      },
+      {
+        "name": "1957",
+        "detail": "Tail fins; 283 V8 with optional fuel injection"
+      },
+      {
+        "name": "Nomad",
+        "detail": "2-door wagon with its own roofline and trim"
+      }
+    ],
+    "predecessor": {
+      "name": "Chevrolet Bel Air (1953–1954)",
+      "id": null
+    },
+    "successor": {
+      "name": "Chevrolet Bel Air (1958)",
+      "id": null
+    },
+    "quick": "The 1955, 1956 and 1957 Chevrolets, the Tri-Five cars, introduced the small-block V8 and became the defining American car of the 1950s. The Bel Air was the top of the range, and the 2-door Nomad wagon was its rarest member.",
+    "story": [
+      "For 1955 Chevrolet threw out its stodgy image along with its old engine. The new 265-cubic-inch V8 was a compact, short-stroke overhead-valve design that made 162 hp, or 180 with the Power Pack's 4-barrel carburetor, and Chevrolet would keep developing the idea for decades. The styling was new too, with an egg-crate grille often called Ferrari-inspired, and GM's advertising called the car \"The Hot One.\" Popular Mechanics timed a V8 with the Powerglide automatic to 60 mph in 12.9 seconds, brisk for a family car in 1955.",
+      "The 1956 facelift brought a wider, more conventional grille and two-tone side trim, and a 2-door Bel Air sedan cost $2,025, about $24,600 in 2026 dollars. For 1957 came modest tail fins and an optional 283-cubic-inch V8 with Rochester mechanical fuel injection, rated at 283 hp, 1 hp per cubic inch. Hot rodders and restorers have kept these cars on the road ever since; the 1956 Nomad alone found 7,886 buyers. The red 1955 Bel Air in the photo, all chrome bumper and egg-crate grille, sat in the classics hall at the 2026 Los Angeles Auto Show, near a blue '56 and a yellow-and-white '56 wagon."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A red 1955 Bel Air at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "chevrolet-corvette-c3",
+    "family": {
+      "id": "chevrolet-corvette",
+      "name": "Chevrolet Corvette"
+    },
+    "name": "Chevrolet Corvette (C3)",
+    "aka": [
+      "Corvette Stingray (1969–1976)",
+      "Mako Shark Corvette",
+      "Chevrolet Corvette C3"
+    ],
+    "make": "Chevrolet",
+    "maker": "Chevrolet (General Motors)",
+    "country": "United States",
+    "years": "1968–1982",
+    "start": 1968,
+    "end": 1982,
+    "shop": null,
+    "body": "2-door coupe with T-tops; convertible (to 1975)",
+    "engine": "5.0- to 7.4-liter V8",
+    "drive": "Rear-wheel drive",
+    "gearbox": "4-speed manual; 3-speed automatic",
+    "specsFor": "1974 Corvette, L48 350 V8",
+    "power": {
+      "hp": 195,
+      "note": "SAE net",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C3)"
+    },
+    "weight": {
+      "kg": 1597,
+      "lb": 3520,
+      "note": "Curb, as listed for the C3",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C3)"
+    },
+    "zero60": {
+      "sec": 6.8,
+      "kind": "tested",
+      "note": "High Performance Cars, September 1973",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C3)"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "na": "Built before the EPA's current ratings began"
+    },
+    "built": {
+      "count": 542741,
+      "approx": false,
+      "note": "All C3s, 1968–1982",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C3)"
+    },
+    "versions": [
+      {
+        "name": "1974 L48",
+        "detail": "The base 350 in the year of the new rear bumper"
+      },
+      {
+        "name": "1968",
+        "detail": "Mako Shark styling, T-tops, 427 big-blocks"
+      },
+      {
+        "name": "1970 LT-1",
+        "detail": "High-revving 350 small-block, 370 hp gross"
+      }
+    ],
+    "predecessor": {
+      "name": "Chevrolet Corvette (C2) Sting Ray",
+      "id": null
+    },
+    "successor": {
+      "name": "Chevrolet Corvette (C4)",
+      "id": null
+    },
+    "quick": "The longest-running Corvette, built from 1968 to 1982 with Mako Shark II styling, T-tops and engines that went from 430-hp big-blocks to a 165-hp low point in 1975. More than 540,000 were made.",
+    "story": [
+      "Larry Shinoda's Mako Shark II show car, done under Bill Mitchell, became the 1968 Corvette almost intact: pinched waist, long pointed nose and front fenders that rise over the wheels like waves. It brought removable T-top roof panels and, from 1969, the Stingray name on its front fenders. Early cars could be ordered with 427-cubic-inch big-blocks, and the race-ready L88 and ZL1 were rated at 430 hp, a figure many believe was understated, while the high-revving 1970 LT-1 small-block made 370 hp.",
+      "Then the 1970s caught up with it. Federal 5-mph bumpers changed the nose in 1973 and the tail in 1974, emissions rules squeezed the engines, and by 1975 the base car made just 165 hp. It kept selling anyway, because buyers wanted the shape more than the numbers, and a 1974 L48 still ran to 60 mph in 6.8 seconds. Prices climbed from $4,663 in 1968, about $44,200 in 2026 dollars, to $18,290 by 1982, about $62,500. The white chrome-bumper Stingray in the photo sat in the classics hall at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A white chrome-bumper Stingray at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "chevrolet-chevy-ii-nova-1966",
+    "family": null,
+    "name": "Chevrolet Chevy II / Nova (1966–1967)",
+    "aka": [
+      "Chevy II Nova SS",
+      "Nova SS (1966–1967)",
+      "1966 Chevy II"
+    ],
+    "make": "Chevrolet",
+    "maker": "Chevrolet (General Motors)",
+    "country": "United States",
+    "years": "1966–1967",
+    "start": 1966,
+    "end": 1967,
+    "shop": null,
+    "body": "2-door hardtop and sedan, 4-door sedan, wagon",
+    "engine": "2.5-liter inline-4 to 5.4-liter V8",
+    "drive": "Rear-wheel drive",
+    "gearbox": "3- and 4-speed manual; 2-speed Powerglide automatic",
+    "specsFor": "1966 Chevy II Nova SS, L79 327 V8, 4-speed",
+    "power": {
+      "hp": 350,
+      "note": "SAE gross, at 5,800 rpm",
+      "src": "https://macsmotorcitygarage.com/chevys-giant-killer-the-1966-chevy-ii-l79/"
+    },
+    "weight": {
+      "kg": 1601,
+      "lb": 3530,
+      "note": "Car Life test weight, with air conditioning",
+      "src": "https://macsmotorcitygarage.com/chevys-giant-killer-the-1966-chevy-ii-l79/"
+    },
+    "zero60": {
+      "na": "Car Life's L79 test gave a quarter-mile time, not 0–60"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "na": "Built before the EPA's current ratings began"
+    },
+    "built": {
+      "na": "Production records for these years conflict; about 106,500 for 1967 alone"
+    },
+    "predecessor": {
+      "name": "Chevrolet Chevy II (1962–1965)",
+      "id": null
+    },
+    "successor": {
+      "name": "Chevrolet Nova (1968–1974)",
+      "id": null
+    },
+    "quick": "Chevrolet's compact got a crisp, squared-off restyle for 1966, and with the optional 350-hp L79 327 it became a giant killer that could run with big-block muscle cars.",
+    "story": [
+      "The 1966 Chevy II took its cues from the Super Nova concept car: a bold grille, humped fenders, a semi-fastback roof and vertical taillights on a small, light body. Engines ran from a 90-hp 4-cylinder to a 275-hp 327, and for 1966 Chevrolet offered the L79 327, rated at 350 hp, in the Chevy II. In a car this size that was serious. Car Life's L79 Nova SS hardtop ran the quarter mile in 15.1 seconds at 93 mph even with air conditioning, and on the drag strip Bill \"Grumpy\" Jenkins's Nova ran with Chrysler's 426 Hemi cars.",
+      "The Nova SS package added bucket seats, special trim and badges. The 1967 car was a light update with new safety equipment, including an energy-absorbing steering column and a dual brake master cylinder, but sales fell by more than a third, to about 106,500, in the same year Chevrolet launched the Camaro. A new, larger Nova replaced it for 1968. The blue hardtop in the photo, hood up to show off its engine, sat in the classics hall at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A blue 1966–67 Chevy II at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "mercury-eight-1949",
+    "family": null,
+    "name": "Mercury Eight (1949–1951)",
+    "aka": [
+      "1949 Mercury",
+      "Mercury Monterey (1950–1951)",
+      "Mercury lead sled"
+    ],
+    "make": "Mercury",
+    "maker": "Mercury (Ford Motor Company)",
+    "country": "United States",
+    "years": "1949–1951",
+    "start": 1949,
+    "end": 1951,
+    "shop": null,
+    "body": "2- and 4-door sedan, coupe, convertible, wagon",
+    "engine": "4.2-liter flathead V8",
+    "drive": "Rear-wheel drive",
+    "gearbox": "3-speed manual with overdrive; Merc-O-Matic automatic (1951)",
+    "specsFor": "1949 Mercury Eight",
+    "power": {
+      "hp": 110,
+      "note": "255 flathead V8; 112 hp from 1951",
+      "src": "https://www.collectorcarmarket.com/profiles/mercury/profile-1949-51-mercury-eight.html"
+    },
+    "weight": {
+      "na": "No sourced curb weight"
+    },
+    "zero60": {
+      "na": "No sourced period test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "na": "Built before the EPA's current ratings began"
+    },
+    "built": {
+      "count": 905347,
+      "approx": false,
+      "note": "1949: 301,302; 1950: 293,658; 1951: 310,387",
+      "src": "https://www.collectorcarmarket.com/profiles/mercury/profile-1949-51-mercury-eight.html"
+    },
+    "predecessor": {
+      "name": "Mercury Eight (1946–1948)",
+      "id": null
+    },
+    "successor": {
+      "name": "Mercury Custom and Monterey (1952)",
+      "id": null
+    },
+    "quick": "The 1949 Mercury traded the prewar look for a smooth, slab-sided body shared with Lincoln, and customizers chopped and lowered it into the original lead sleds. James Dean drove one in Rebel Without a Cause.",
+    "story": [
+      "Ford's postwar Mercury was a big step forward. The 1949 car dropped running boards and separate fenders for a smooth envelope body, got independent front suspension in place of Ford's old transverse leaf, and used a 255-cubic-inch flathead V8 rated at 110 hp, with an overdrive worked by a handle under the dash. Buyers liked it: Mercury built 301,302 cars for 1949 and became the sixth best-selling make in the country. A 2-door sedan cost $1,979, about $27,400 in 2026 dollars, and an automatic, the Merc-O-Matic, arrived for 1951.",
+      "Its real fame came later. In 1949 Sam Barris built the first lead sled from a new Mercury, chopping the roof and smoothing the body with lead filler, and in 1953 Sam and George Barris built the Hirohata Merc, often called the most famous custom car ever. James Dean's '49 Mercury in Rebel Without a Cause fixed the picture of the brooding young man and his low, dark car. The blue Mercury in the photo, riding low on whitewalls, sat in the classics hall at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A blue Mercury on whitewalls at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "ford-model-18-1932",
+    "family": null,
+    "name": "Ford Model 18 and Model B (1932)",
+    "aka": [
+      "1932 Ford",
+      "Deuce",
+      "Ford Model 18",
+      "Ford Model B (1932)"
+    ],
+    "make": "Ford",
+    "maker": "Ford Motor Company (Dearborn, Michigan)",
+    "country": "United States",
+    "years": "1932",
+    "start": 1932,
+    "end": 1932,
+    "shop": null,
+    "body": "Roadster, coupe, sedan, convertible, phaeton",
+    "engine": "3.3-liter inline-4 (Model B); 3.6-liter flathead V8 (Model 18)",
+    "drive": "Rear-wheel drive",
+    "gearbox": "3-speed manual",
+    "specsFor": "Model 18 V8",
+    "power": {
+      "hp": 65,
+      "note": "221-cubic-inch flathead V8",
+      "src": "https://en.wikipedia.org/wiki/Ford_Model_B_(1932)"
+    },
+    "weight": {
+      "na": "No sourced curb weight"
+    },
+    "zero60": {
+      "na": "No period test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "na": "Built before the EPA's current ratings began"
+    },
+    "built": {
+      "count": 432186,
+      "approx": false,
+      "note": "1932 sales: 298,647 V8s and 133,539 Model Bs",
+      "src": "https://en.wikipedia.org/wiki/Ford_Model_B_(1932)"
+    },
+    "versions": [
+      {
+        "name": "Model 18",
+        "detail": "The flathead V8, 65 hp"
+      },
+      {
+        "name": "Model B",
+        "detail": "The 4-cylinder, 50 hp"
+      }
+    ],
+    "predecessor": {
+      "name": "Ford Model A",
+      "id": "ford-model-a"
+    },
+    "successor": {
+      "name": "Ford Model 40",
+      "id": "ford-model-40"
+    },
+    "quick": "The 1932 Ford brought the flathead V8 to the low-priced market, at just $10 more than the 4-cylinder Model B. Hot rodders made the Deuce the most important car in their world, and it still is.",
+    "story": [
+      "Henry Ford's 1932 cars came in 2 forms: the Model B, with an improved 50-hp 4-cylinder, and the Model 18, with an all-new 221-cubic-inch flathead V8 making 65 hp. The V8 was the headline. It was the first V8 offered in a low-priced, mass-market car, and Ford charged only $10 more for it; a roadster cost $495, about $11,900 in 2026 dollars. Buyers took the hint, and in the depths of the Depression Ford sold 298,647 V8 cars that year against 133,539 Model Bs.",
+      "The '32 earned a second life after World War II, when young hot rodders found it light, simple, cheap and easy to strip, lower and fit with more engine. The roadster and coupe became the most sought-after bodies, the Beach Boys sang about a \"Little Deuce Coupe\" in 1963, and a '32 coupe was one of the stars of American Graffiti a decade later. Ford replaced it with the Model 40 for 1933. The blue roadster in the photo, a hot rod with its hood panels off and chrome headlights, sat in the classics hall at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A blue '32 roadster hot rod at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "plymouth-p15",
+    "family": null,
+    "name": "Plymouth Deluxe and Special Deluxe (P15)",
+    "aka": [
+      "Plymouth P15",
+      "1946 Plymouth",
+      "Plymouth Special Deluxe (1946–1949)"
+    ],
+    "make": "Plymouth",
+    "maker": "Plymouth (Chrysler Corporation)",
+    "country": "United States",
+    "years": "1946–1949",
+    "start": 1946,
+    "end": 1949,
+    "shop": null,
+    "body": "2- and 4-door sedan, coupe, convertible, wagon",
+    "engine": "3.6-liter flathead inline-6",
+    "drive": "Rear-wheel drive",
+    "gearbox": "3-speed manual",
+    "specsFor": "1946 Special Deluxe 4-door sedan",
+    "power": {
+      "hp": 95,
+      "note": "217.8-cubic-inch flathead 6",
+      "src": "https://metroparts.com/classic-car-guides-ratings-features/plymouth/1946-plymouth-p15-special-deluxe-catalog/"
+    },
+    "weight": {
+      "kg": 1409,
+      "lb": 3107,
+      "note": "1946 Special Deluxe 4-door sedan",
+      "src": "https://p15-d24.com/p15d24/reference/p15_reference.html"
+    },
+    "zero60": {
+      "na": "No period test"
+    },
+    "top": {
+      "na": "No reliable figure"
+    },
+    "mpg": {
+      "na": "Built before the EPA's current ratings began"
+    },
+    "built": {
+      "count": 1059489,
+      "approx": false,
+      "note": "All P15s, 1946–1949",
+      "src": "https://p15-d24.com/p15d24/reference/p15_reference.html"
+    },
+    "versions": [
+      {
+        "name": "Special Deluxe",
+        "detail": "The better-trimmed line, with the convertible and wagon"
+      },
+      {
+        "name": "Deluxe",
+        "detail": "The plainer line"
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "quick": "Plymouth's first postwar car, built from 1946 into early 1949 as a facelift of its prewar design. More than a million were made, and survivors now turn up as everything from originals to hot rods.",
+    "story": [
+      "When civilian car production restarted after World War II, Plymouth went back to its prewar design with a new face. The P15 got a wider grille of stacked chrome bars, new bumpers and trim, and came in 2 lines, the plain Deluxe and the better-trimmed Special Deluxe, in body styles from a business coupe to a convertible and a station wagon. Under the hood was a 217.8-cubic-inch flathead 6 making 95 hp. It was built to be durable and cheap to run rather than exciting, and in a country hungry for new cars, that was exactly right.",
+      "Plymouth built 1,059,489 P15s, most of them Special Deluxe 4-door sedans, at prices that started at $1,099 for a 1946 Deluxe business coupe, about $18,600 in 2026 dollars, and it also built more than 53,000 right-hand-drive cars for export. Because the P15 is plentiful, sturdy and still cheap to buy, plenty have been turned into hot rods and customs. The black-and-yellow Plymouth in the photo, with flames on its fenders and its hood propped open, is one of them; it sat in the classics hall at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A flamed Plymouth hot rod at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "fiat-500-nuova",
+    "family": null,
+    "name": "Fiat 500 (1957–1975)",
+    "aka": [
+      "Fiat Nuova 500",
+      "Nuova 500",
+      "Fiat Bambina",
+      "Fiat 500 D",
+      "Fiat 500 F",
+      "Fiat 500 L",
+      "Cinquecento"
+    ],
+    "make": "Fiat",
+    "maker": "Fiat (Turin)",
+    "country": "Italy",
+    "years": "1957–1975",
+    "start": 1957,
+    "end": 1975,
+    "shop": null,
+    "body": "2-door sedan with fabric roof; Giardiniera wagon",
+    "engine": "0.5-liter air-cooled 2-cylinder (rear)",
+    "drive": "Rear-wheel drive",
+    "gearbox": "4-speed manual (non-synchronized)",
+    "specsFor": "1957 Nuova 500, 479 cc",
+    "power": {
+      "hp": 13,
+      "note": "479-cc twin",
+      "src": "https://en.wikipedia.org/wiki/Fiat_500"
+    },
+    "weight": {
+      "kg": 499,
+      "lb": 1100,
+      "note": "Curb",
+      "src": "https://en.wikipedia.org/wiki/Fiat_500"
+    },
+    "zero60": {
+      "na": "No period test"
+    },
+    "top": {
+      "na": "No sourced figure for the 479-cc car"
+    },
+    "mpg": {
+      "na": "Built before the EPA's current ratings began"
+    },
+    "built": {
+      "count": 3893294,
+      "approx": false,
+      "note": "All 500 variants, 1957–1975",
+      "src": "https://en.wikipedia.org/wiki/Fiat_500"
+    },
+    "predecessor": {
+      "name": "Fiat 500 Topolino",
+      "id": "fiat-500-topolino"
+    },
+    "successor": {
+      "name": "Fiat 126",
+      "id": null
+    },
+    "quick": "Dante Giacosa's Nuova 500 put Italy on wheels: a 2.97-meter (9.7-ft), rear-engine car with an air-cooled 2-cylinder engine and a fabric roof. Nearly 3.9 million were built from 1957 to 1975.",
+    "story": [
+      "Fiat launched the Nuova 500 in July 1957, and Dante Giacosa made it about as small and simple as a real car could be. The 479-cc air-cooled twin sat in the tail, made 13 hp and drove the rear wheels through a 4-speed gearbox without synchromesh, and the whole car weighed 499 kg (1,100 lb). Early cars had rear-hinged doors and a roll-back fabric roof, and it was surprisingly slippery for its shape. In 1959 the design won Italy's Compasso d'Oro, the first time that prize went to a carmaker.",
+      "The 500 grew up gently through the D, F and L versions and the Giardiniera wagon, and tuners such as Abarth turned it into small, loud race cars. It was sold in North America only briefly and in tiny numbers, about 300 cars from 1958 to 1960. Production ended in 1975, by which time 3,893,294 had been built and the Fiat 126 had taken over. The light blue 500 in the photo sat on Fiat's stand at the 2026 Los Angeles Auto Show, not far from the electric Topolino."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A light blue Fiat 500 at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "tesla-cybercab",
+    "family": null,
+    "name": "Tesla Cybercab",
+    "aka": [
+      "Cybercab",
+      "Tesla Robotaxi"
+    ],
+    "make": "Tesla",
+    "maker": "Tesla (Gigafactory Texas, Austin)",
+    "country": "United States",
+    "years": "2026–present",
+    "start": 2026,
+    "end": null,
+    "shop": null,
+    "body": "2-door, 2-seat robotaxi",
+    "engine": "Single electric motor",
+    "drive": "Front-wheel drive",
+    "gearbox": "Single-speed",
+    "specsFor": "2026 Cybercab, from EPA documents",
+    "power": {
+      "hp": 219,
+      "note": "163 kW, from EPA documents",
+      "src": "https://en.wikipedia.org/wiki/Tesla_Cybercab"
+    },
+    "weight": {
+      "kg": 1412,
+      "lb": 3113,
+      "note": "Curb, from EPA documents",
+      "src": "https://en.wikipedia.org/wiki/Tesla_Cybercab"
+    },
+    "zero60": {
+      "na": "Tesla hasn't published one"
+    },
+    "top": {
+      "na": "Tesla hasn't published one"
+    },
+    "mpg": {
+      "na": "EPA documents give a preliminary range, not an MPGe rating"
+    },
+    "built": {
+      "na": "Production began in February 2026; Tesla hasn't published totals"
+    },
+    "predecessor": null,
+    "successor": null,
+    "quick": "Tesla's 2-seat robotaxi has no steering wheel or pedals and is built to drive itself in Tesla's ride-hailing service. Production began at Gigafactory Texas in February 2026.",
+    "story": [
+      "Tesla unveiled the Cybercab at its We, Robot event at Warner Bros. Studios in Burbank in October 2024, where about 20 prototypes drove themselves around the studio lot giving rides. The production car is a 2-seat coupe with no steering wheel or pedals, meant only for autonomous operation, and its doors lift upward to let passengers in. EPA documents filed in June 2026 show a single 219-hp motor driving the front wheels, a 48-kWh battery and a curb weight of 1,412 kg (3,113 lb). Tesla's 2024 plan had called for at least 35 kWh and 200 miles of range, and the preliminary EPA range figures came in well past that.",
+      "The first production Cybercab rolled off the line at Gigafactory Texas in February 2026, with testing on public roads in Austin and Silicon Valley and crash testing following in the spring. What happens next depends less on the car itself than on Tesla's self-driving software and on how quickly the Robotaxi service it was built for can grow. Carveyance has covered how ride-hailing replaced the taxi meter and where robotaxis go next. The gold Cybercab in the photo, doors raised, sat on Tesla's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "seeAlso": [
+      "the-meter-the-app-and-the-machine",
+      "the-robotaxi-becomes-a-production-car",
+      "the-three-company-robotaxi"
+    ],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A gold Cybercab, doors raised, at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "acura-nexera-vision",
+    "family": null,
+    "name": "Acura NEXERA Vision (concept)",
+    "aka": [],
+    "make": "Acura",
+    "maker": "Acura (Acura Design studio, Los Angeles)",
+    "country": "United States / Japan",
+    "years": "2026",
+    "start": 2026,
+    "end": 2026,
+    "shop": null,
+    "body": "2-door coupe (concept)",
+    "engine": "Not announced",
+    "drive": "",
+    "gearbox": "",
+    "specsFor": "NEXERA Vision show car",
+    "power": {
+      "na": "A design concept; Acura released no figures"
+    },
+    "weight": {
+      "na": "A design concept; Acura released no figures"
+    },
+    "zero60": {
+      "na": "A design concept; Acura released no figures"
+    },
+    "top": {
+      "na": "A design concept; Acura released no figures"
+    },
+    "mpg": {
+      "na": "A concept car, never rated"
+    },
+    "built": {
+      "na": "A show car"
+    },
+    "predecessor": null,
+    "successor": null,
+    "quick": "Acura's 2026 design study, a low, matte-titanium coupe with butterfly doors that previews the brand's next look. Its A-shaped lighting is due on production cars first, starting with the next RDX Hybrid.",
+    "story": [
+      "Acura first showed the NEXERA Vision in August 2026, at The Quail and on the concept lawn at the Pebble Beach Concours d'Elegance during Monterey Car Week, and then brought it to Los Angeles. It was designed at Acura's studio in Los Angeles, and its job is to set the look of Acura's next models rather than to go on sale itself. Its headlights and taillights are thin strips inspired by the brand's A badge, and the phantom lighting behind them stays hidden in the bodywork until the lamps switch on, so the body looks unbroken when the car is off.",
+      "Beyond the lights, it is pure show car: dual-hinge butterfly doors in forged carbon fiber, an active rear spoiler and diffuser, carbon-ceramic Brembo brakes and 22-inch center-lock wheels, with a black-and-white cabin trimmed in Alcantara and recycled aluminum. Acura has released no powertrain details, and the doors are unlikely to reach a showroom, but the lighting is coming first on the next RDX Hybrid, which Acura's display at the show said would arrive in 2028. The matte titanium NEXERA in the photo, doors raised, sat on Acura's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "The NEXERA Vision, doors raised, at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "chevrolet-corvette-c8",
+    "family": {
+      "id": "chevrolet-corvette",
+      "name": "Chevrolet Corvette"
+    },
+    "name": "Chevrolet Corvette Stingray (C8)",
+    "aka": [
+      "C8 Corvette",
+      "Corvette Stingray",
+      "Corvette E-Ray"
+    ],
+    "make": "Chevrolet",
+    "maker": "Chevrolet (Bowling Green, Kentucky)",
+    "country": "United States",
+    "years": "2020–present",
+    "start": 2020,
+    "end": null,
+    "shop": null,
+    "body": "2-door coupe with removable roof panel; hardtop convertible",
+    "engine": "6.2-liter V8, mid-mounted",
+    "drive": "Rear-wheel drive (E-Ray: all-wheel drive)",
+    "gearbox": "8-speed dual-clutch automatic",
+    "specsFor": "Stingray coupe with the Z51 package",
+    "power": {
+      "hp": 495,
+      "note": "LT2 V8 with the performance exhaust",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C8)"
+    },
+    "weight": {
+      "kg": 1654,
+      "lb": 3647,
+      "note": "Curb",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C8)"
+    },
+    "zero60": {
+      "sec": 2.8,
+      "kind": "tested",
+      "note": "Car and Driver test, 2019",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C8)"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 19,
+      "city": 16,
+      "hwy": 25,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Stingray (via Edmunds)",
+      "src": "https://www.edmunds.com/chevrolet/corvette/2026/features-specs/"
+    },
+    "built": {
+      "count": 164369,
+      "approx": true,
+      "note": "Stingray coupes and convertibles, model years 2020–2025",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C8)"
+    },
+    "versions": [
+      {
+        "name": "Stingray Z51",
+        "detail": "The standard car with the performance package"
+      },
+      {
+        "name": "E-Ray (2024)",
+        "detail": "Hybrid with an electric front axle, all-wheel drive",
+        "power": {
+          "hp": 655,
+          "note": "Combined"
+        },
+        "zero60": {
+          "sec": 2.5,
+          "kind": "claimed",
+          "note": "Chevrolet's figure"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Chevrolet Corvette (C7)",
+      "id": null
+    },
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Chevrolet Corvette ZR1 (C8)",
+        "id": "chevrolet-corvette-zr1-c8"
+      },
+      {
+        "name": "Chevrolet Corvette ZR1X",
+        "id": "chevrolet-corvette-zr1x"
+      }
+    ],
+    "quick": "The Corvette that finally moved its engine behind the seats. The C8 Stingray arrived for 2020 with a 495-hp V8 in the middle, a dual-clutch gearbox and supercar acceleration at a sports-car price.",
+    "story": [
+      "Corvette engineers had talked about a mid-engine car for decades, and the C8 is the one that finally made it to the showroom. Chevrolet revealed it in Tustin, California, on July 18, 2019, and production began at Bowling Green, Kentucky, on February 3, 2020. Moving the 6.2-liter V8 behind the cabin put more weight over the rear wheels, which is where a car this powerful needs it, and Car and Driver's Z51 test car reached 60 mph in 2.8 seconds. It also changed the shape: a short nose, a cab-forward cabin and a removable roof panel that stows in the trunk.",
+      "The formula worked. Chevrolet built more than 164,000 Stingray coupes and convertibles in the first 6 model years, with a peak of 47,372 for 2023, and the C8 has since grown into a family that includes the E-Ray hybrid, the Z06, the ZR1, the ZR1X and the Grand Sport. A 2026 Stingray coupe starts at $70,000, a lot more than a Corvette used to cost, but still a fraction of anything else that accelerates like it. The red Stingray in the photo sat on Chevrolet's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A red Stingray coupe at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "chevrolet-corvette-zr1-c8",
+    "family": {
+      "id": "chevrolet-corvette",
+      "name": "Chevrolet Corvette"
+    },
+    "name": "Chevrolet Corvette ZR1 (C8)",
+    "aka": [
+      "2025 Corvette ZR1",
+      "C8 ZR1"
+    ],
+    "make": "Chevrolet",
+    "maker": "Chevrolet (Bowling Green, Kentucky)",
+    "country": "United States",
+    "years": "2025–present",
+    "start": 2025,
+    "end": null,
+    "shop": {
+      "list": "collector"
+    },
+    "body": "2-door coupe and hardtop convertible",
+    "engine": "5.5-liter twin-turbocharged V8, mid-mounted",
+    "drive": "Rear-wheel drive",
+    "gearbox": "8-speed dual-clutch automatic",
+    "specsFor": "2025 ZR1 coupe with the ZTK package",
+    "power": {
+      "hp": 1064,
+      "note": "At 7,000 rpm, Chevrolet's figure",
+      "src": "https://news.gm.com/home.detail.html/Pages/news/us/en/2024/dec/1218-zr1.html"
+    },
+    "weight": {
+      "na": "Chevrolet hasn't published one"
+    },
+    "zero60": {
+      "sec": 2.3,
+      "kind": "claimed",
+      "note": "Chevrolet's figure; 2.5 without ZTK",
+      "src": "https://news.gm.com/home.detail.html/Pages/news/us/en/2024/dec/1218-zr1.html"
+    },
+    "top": {
+      "mph": 233,
+      "kind": "claimed",
+      "note": "Chevrolet's figure",
+      "src": "https://news.gm.com/home.detail.html/Pages/news/us/en/2024/dec/1218-zr1.html"
+    },
+    "mpg": {
+      "combined": 14,
+      "city": 12,
+      "hwy": 18,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 ZR1 (via Edmunds)",
+      "src": "https://www.edmunds.com/chevrolet/corvette/2026/zr1/features-specs/"
+    },
+    "built": {
+      "na": "Chevrolet hasn't published totals"
+    },
+    "predecessor": {
+      "name": "Chevrolet Corvette ZR1 (C7)",
+      "id": null
+    },
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Chevrolet Corvette ZR1X",
+        "id": "chevrolet-corvette-zr1x"
+      },
+      {
+        "name": "Chevrolet Corvette Stingray (C8)",
+        "id": "chevrolet-corvette-c8"
+      }
+    ],
+    "quick": "A 1,064-hp, twin-turbocharged mid-engine Corvette that Chevrolet says reaches 60 mph in 2.3 seconds and 233 mph flat out. It costs about as much as a well-equipped exotic and outruns most of them.",
+    "story": [
+      "Chevrolet revealed the C8 ZR1 in July 2024 and put a twin-turbocharged 5.5-liter V8 behind the seats, rated at 1,064 hp at 7,000 rpm and 828 lb-ft of torque. Those figures put it in hypercar territory. With the ZTK Performance Package and its big rear wing, Chevrolet timed it to 60 mph in 2.3 seconds and through the quarter mile in 9.6 seconds on an unprepared drag strip using pump fuel, and the company says the car is capable of 233 mph.",
+      "On the Nürburgring Nordschleife, a ZR1 lapped in 6 minutes 50.763 seconds in July 2025, the kind of time that used to belong to cars costing several times as much. A 2026 ZR1 coupe starts at $182,000, which makes it the second most expensive Corvette after the hybrid ZR1X, and the EPA rates it at 14 mpg combined. The yellow ZR1 in the photo, wing and all, sat on Chevrolet's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A yellow ZR1 with the big rear wing at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "chevrolet-corvette-zr1x",
+    "family": {
+      "id": "chevrolet-corvette",
+      "name": "Chevrolet Corvette"
+    },
+    "name": "Chevrolet Corvette ZR1X",
+    "aka": [
+      "Corvette ZR1X",
+      "2026 Corvette ZR1X"
+    ],
+    "make": "Chevrolet",
+    "maker": "Chevrolet (Bowling Green, Kentucky)",
+    "country": "United States",
+    "years": "2026–present",
+    "start": 2026,
+    "end": null,
+    "shop": {
+      "list": "collector"
+    },
+    "body": "2-door coupe and hardtop convertible",
+    "engine": "5.5-liter twin-turbocharged V8 plus a front electric motor",
+    "drive": "All-wheel drive",
+    "gearbox": "8-speed dual-clutch automatic",
+    "specsFor": "2026 ZR1X",
+    "power": {
+      "hp": 1250,
+      "note": "Combined, Chevrolet's figure",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C8)"
+    },
+    "weight": {
+      "na": "Chevrolet hasn't published one"
+    },
+    "zero60": {
+      "sec": 1.68,
+      "kind": "claimed",
+      "note": "Chevrolet's run on a prepped surface",
+      "src": "https://www.kbb.com/car-news/chevrolet-corvette-zr1x-sets-1-68-second-0-60-time"
+    },
+    "top": {
+      "na": "Chevrolet hasn't published one"
+    },
+    "mpg": {
+      "na": "No EPA figure found yet"
+    },
+    "built": {
+      "na": "Chevrolet hasn't published totals"
+    },
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Chevrolet Corvette ZR1 (C8)",
+        "id": "chevrolet-corvette-zr1-c8"
+      },
+      {
+        "name": "Chevrolet Corvette Stingray (C8)",
+        "id": "chevrolet-corvette-c8"
+      }
+    ],
+    "quick": "The ZR1's twin-turbo V8 combined with the E-Ray's electric front axle, for 1,250 hp and all-wheel drive. It is the quickest and most expensive Corvette ever built.",
+    "story": [
+      "Chevrolet revealed the ZR1X in June 2025 by combining 2 cars it had already built: the 1,064-hp twin-turbo V8 of the ZR1 driving the rear wheels, and an electric motor on the front axle from the E-Ray hybrid. Together they make 1,250 hp. All-wheel drive changes how that power reaches the road, and in January 2026 Chevrolet said a development engineer had taken a ZR1X to 60 mph in 1.68 seconds on a prepped surface, which would put it among the quickest-accelerating production cars ever.",
+      "It also proved itself on a race track. In July 2025 a ZR1X lapped the Nürburgring Nordschleife in 6 minutes 49.275 seconds, faster than the ZR1 and, at the time, the quickest lap by an American production car. With destination, it costs $211,395, which makes it the most expensive Corvette Chevrolet has ever sold, and it is still a bargain next to the European hypercars it can run with. The white ZR1X in the photo, with blue stripes over the hood and roof, sat on Chevrolet's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A white ZR1X with blue stripes at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "chevrolet-blazer-ev",
+    "family": null,
+    "name": "Chevrolet Blazer EV",
+    "aka": [
+      "Blazer EV SS",
+      "Blazer EV RS"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Ramos Arizpe, Mexico)",
+    "country": "United States / Mexico",
+    "years": "2024–present",
+    "start": 2024,
+    "end": null,
+    "shop": null,
+    "body": "4-door crossover SUV",
+    "engine": "1 or 2 electric motors",
+    "drive": "Front-, rear- or all-wheel drive",
+    "gearbox": "Single-speed",
+    "specsFor": "2026 Blazer EV LT, front-wheel drive",
+    "power": {
+      "hp": 220,
+      "note": "Edmunds' listing",
+      "src": "https://www.edmunds.com/chevrolet/blazer-ev/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2272,
+      "lb": 5009,
+      "note": "Curb",
+      "src": "https://www.edmunds.com/chevrolet/blazer-ev/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No test of this version"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 104,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "EPA, 2026 LT FWD; 312-mile range (via Edmunds)",
+      "src": "https://www.edmunds.com/chevrolet/blazer-ev/2026/features-specs/"
+    },
+    "built": {
+      "count": 46234,
+      "approx": true,
+      "note": "US sales, 2023–2025",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Blazer_EV"
+    },
+    "versions": [
+      {
+        "name": "LT",
+        "detail": "The volume version; 85-kWh battery"
+      },
+      {
+        "name": "RS AWD",
+        "detail": "Dual motors; Edmunds drove one 320 miles on a charge",
+        "zero60": {
+          "sec": 6.2,
+          "kind": "tested",
+          "note": "Edmunds test",
+          "src": "https://www.edmunds.com/chevrolet/blazer-ev/2025/review/"
+        }
+      },
+      {
+        "name": "SS",
+        "detail": "The first electric Chevrolet to wear the SS badge",
+        "power": {
+          "hp": 615,
+          "note": "With 650 lb-ft",
+          "src": "https://en.wikipedia.org/wiki/Chevrolet_Blazer_EV"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "quick": "Chevrolet's electric midsize crossover borrows the Blazer name and a sporty shape. After a rocky launch it settled into a range-focused EV, with a 615-hp SS at the top.",
+    "story": [
+      "The Blazer EV was revealed in 2022 and reached buyers in late 2023, built in Ramos Arizpe, Mexico, on GM's dedicated electric platform with Ultium battery packs of 85 or 102 kWh. The launch was rough. Chevrolet dropped the planned $44,995 base version (about $49,800 in 2026 dollars) in August 2023, then paused production in December 2023 over software, charging and battery problems, and sales didn't resume until March 2024.",
+      "Once fixed, it turned out to be good at the thing that matters most in an EV, going a long way. Edmunds drove a dual-motor RS 320 miles on a charge, well beyond its 283-mile EPA rating, while calling its acceleration only middling, with a 6.2-second run to 60 mph. The SS, with 615 hp, answers that complaint. Chevrolet sold more than 22,000 in the US in both 2024 and 2025, and a 2026 LT starts at $44,700. The red Blazer EV in the photo sat on Chevrolet's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A red Blazer EV at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "chevrolet-silverado-5th-gen",
+    "family": null,
+    "name": "Chevrolet Silverado 1500 (2027)",
+    "aka": [
+      "2027 Silverado",
+      "next-generation Silverado"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Silao, Mexico; Fort Wayne, Indiana)",
+    "country": "United States / Mexico",
+    "years": "2027–present",
+    "start": 2027,
+    "end": null,
+    "shop": null,
+    "body": "2- and 4-door pickup",
+    "engine": "2.7-liter turbo inline-4, 5.7- or 6.6-liter V8, 3.0-liter Duramax diesel inline-6",
+    "drive": "Rear-wheel drive or four-wheel drive",
+    "gearbox": "10-speed automatic",
+    "specsFor": "2027 Silverado 1500 with the 6.6 V8",
+    "power": {
+      "hp": 481,
+      "note": "L78 6.6 V8, Chevrolet's figure",
+      "src": "https://news.gm.com/home.detail.html/Pages/news/us/en/2026/jun/0516-chevrolet-next-generation-2027-silverado.html"
+    },
+    "weight": {
+      "na": "No published curb weight yet"
+    },
+    "zero60": {
+      "na": "No road test yet"
+    },
+    "top": {
+      "na": "Chevrolet hasn't published one"
+    },
+    "mpg": {
+      "na": "EPA figures not reachable from here yet"
+    },
+    "built": {
+      "na": "Production began in October 2026"
+    },
+    "versions": [
+      {
+        "name": "6.6 V8",
+        "detail": "The most powerful Silverado 1500 engine ever"
+      },
+      {
+        "name": "5.7 V8",
+        "detail": "Best towing: up to 13,700 lb",
+        "power": {
+          "hp": 402,
+          "note": "With 428 lb-ft",
+          "src": "https://news.gm.com/home.detail.html/Pages/news/us/en/2026/jun/0516-chevrolet-next-generation-2027-silverado.html"
+        }
+      },
+      {
+        "name": "2.7 TurboMax",
+        "detail": "The 4-cylinder, up from 310 hp",
+        "power": {
+          "hp": 350,
+          "note": "With 455 lb-ft",
+          "src": "https://news.gm.com/home.detail.html/Pages/news/us/en/2026/jun/0516-chevrolet-next-generation-2027-silverado.html"
+        }
+      },
+      {
+        "name": "3.0 Duramax",
+        "detail": "The diesel inline-6",
+        "power": {
+          "hp": 305,
+          "note": "With 495 lb-ft",
+          "src": "https://news.gm.com/home.detail.html/Pages/news/us/en/2026/jun/0516-chevrolet-next-generation-2027-silverado.html"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Chevrolet Silverado 1500 (2019–2026)",
+      "id": null
+    },
+    "successor": null,
+    "alongside": [
+      {
+        "name": "GMC Sierra (sixth generation)",
+        "id": null
+      }
+    ],
+    "quick": "The next-generation Silverado 1500, revealed in June 2026 with 2 new V8s, a 481-hp 6.6 and a 402-hp 5.7, and a cabin built around a 16.3-inch screen.",
+    "story": [
+      "Chevrolet revealed the 2027 Silverado 1500 on June 16, 2026, and the big news is that it doubles down on V8s while rivals move to turbo 6-cylinders and hybrids. The new L78 6.6-liter V8 makes 481 hp and the L76 5.7 makes 402 hp, alongside a 350-hp version of the 2.7-liter TurboMax 4-cylinder and the 305-hp, 3.0-liter Duramax diesel, all with a 10-speed automatic. The 5.7 tows the most, up to 13,700 lb. Inside, every version gets a 16.3-inch center screen and a 12.2-inch driver display, and the ZR2 and High Country add an 11.5-inch screen for the passenger.",
+      "Prices with destination run from $41,395 for a Work Truck to $79,995 for the ZR2, which gets 35-inch tires, a 2-inch lift and locking differentials front and rear. Production started at Silao, Mexico, on October 12, 2026, with Fort Wayne, Indiana, to follow. The stakes are high: Chevrolet sold 577,434 Silverados in the US in 2025. The green 2027 Silverado in the photo sat on Chevrolet's stand at the 2026 Los Angeles Auto Show, one of the first chances for the public to see the new truck up close."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A green 2027 Silverado at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "chevrolet-silverado-hd-t1",
+    "family": null,
+    "name": "Chevrolet Silverado HD (2020–present)",
+    "aka": [
+      "Silverado 2500HD",
+      "Silverado 3500HD",
+      "Silverado HD ZR2"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Flint, Michigan)",
+    "country": "United States",
+    "years": "2020–present",
+    "start": 2020,
+    "end": null,
+    "shop": null,
+    "body": "2- and 4-door heavy-duty pickup",
+    "engine": "6.6-liter gas V8 or 6.6-liter Duramax turbodiesel V8",
+    "drive": "Rear-wheel drive or four-wheel drive",
+    "gearbox": "10-speed automatic",
+    "specsFor": "2026 Silverado 2500HD LT Crew Cab 4WD, 6.6 gas V8",
+    "power": {
+      "hp": 401,
+      "note": "6.6 gas V8, with 464 lb-ft",
+      "src": "https://www.edmunds.com/chevrolet/silverado-2500hd/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 3033,
+      "lb": 6686,
+      "note": "Curb, LT Crew Cab 4WD",
+      "src": "https://www.edmunds.com/chevrolet/silverado-2500hd/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "na": "Above 8,500 lb GVWR, heavy-duty pickups are exempt from EPA ratings"
+    },
+    "built": {
+      "na": "Chevrolet folds HD sales into the Silverado total"
+    },
+    "versions": [
+      {
+        "name": "6.6 gas V8",
+        "detail": "The standard engine"
+      },
+      {
+        "name": "6.6 Duramax diesel",
+        "detail": "470 hp and 975 lb-ft from 2024",
+        "power": {
+          "hp": 470,
+          "note": "445 hp before 2024",
+          "src": "https://en.wikipedia.org/wiki/Chevrolet_Silverado"
+        }
+      },
+      {
+        "name": "ZR2 (2024)",
+        "detail": "The off-road heavy-duty, announced in April 2023"
+      },
+      {
+        "name": "3500HD dually",
+        "detail": "Tows up to 36,000 lb with the diesel"
+      }
+    ],
+    "predecessor": {
+      "name": "Chevrolet Silverado HD (2015–2019)",
+      "id": null
+    },
+    "successor": null,
+    "alongside": [
+      {
+        "name": "GMC Sierra HD",
+        "id": "gmc-sierra-hd-t1"
+      }
+    ],
+    "quick": "Chevrolet's 2500HD and 3500HD pickups, built since 2019 with a 401-hp gas V8 or a Duramax diesel that grew to 470 hp and 975 lb-ft for 2024. A 3500HD dually can tow 36,000 lb.",
+    "story": [
+      "The current heavy-duty Silverado debuted at GM's Flint Truck Assembly in February 2019 and reached dealers that summer as a 2020 model. Its engines are both 6.6 liters: a 401-hp gas V8, and the Duramax turbodiesel V8, which made 445 hp and 910 lb-ft at launch and was raised to 470 hp and 975 lb-ft in the 2024 update. Both run through a 10-speed automatic. These trucks are built for weight, and a 3500HD dually with the diesel is rated to tow 36,000 lb.",
+      "The 2024 refresh also brought the 2500HD ZR2, an off-road heavy-duty with a lifted suspension and all-terrain tires, plus a ZR2 Bison version. A 2026 2500HD starts at $45,900 for a Work Truck and runs past $73,000 for a ZR2 or High Country. Heavy-duty trucks weigh too much for EPA fuel-economy ratings, so there isn't one to quote. The blue 2500HD in the photo sat on Chevrolet's stand at the 2026 Los Angeles Auto Show, with tow mirrors and a hood scoop."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A blue Silverado 2500HD at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "chevrolet-colorado-3rd-gen",
+    "family": null,
+    "name": "Chevrolet Colorado (third generation)",
+    "aka": [
+      "Colorado ZR2",
+      "Colorado Trail Boss",
+      "Colorado Z71"
+    ],
+    "make": "Chevrolet",
+    "maker": "Chevrolet (General Motors)",
+    "country": "United States",
+    "years": "2023–present",
+    "start": 2023,
+    "end": null,
+    "shop": null,
+    "body": "4-door crew cab midsize pickup",
+    "engine": "2.7-liter turbo inline-4",
+    "drive": "Rear-wheel drive or four-wheel drive",
+    "gearbox": "8-speed automatic",
+    "specsFor": "2026 Colorado Trail Boss 4WD",
+    "power": {
+      "hp": 310,
+      "note": "With 430 lb-ft",
+      "src": "https://www.edmunds.com/chevrolet/colorado/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2109,
+      "lb": 4650,
+      "note": "Curb, Trail Boss 4WD",
+      "src": "https://www.edmunds.com/chevrolet/colorado/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 18,
+      "city": 17,
+      "hwy": 20,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Trail Boss 4WD (via Edmunds)",
+      "src": "https://www.edmunds.com/chevrolet/colorado/2026/features-specs/"
+    },
+    "built": {
+      "count": 276897,
+      "approx": true,
+      "note": "US sales, 2023–2025",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Colorado"
+    },
+    "versions": [
+      {
+        "name": "Trail Boss",
+        "detail": "Lifted, with all-terrain tires"
+      },
+      {
+        "name": "ZR2",
+        "detail": "The serious off-roader, from $50,700 in 2026"
+      },
+      {
+        "name": "Work Truck",
+        "detail": "The base truck, from $32,400 in 2026"
+      }
+    ],
+    "predecessor": {
+      "name": "Chevrolet Colorado (second generation)",
+      "id": null
+    },
+    "successor": null,
+    "alongside": [
+      {
+        "name": "GMC Canyon (third generation)",
+        "id": "gmc-canyon-3rd-gen"
+      }
+    ],
+    "quick": "The third Colorado, launched for 2023 as a crew-cab-only truck with a 2.7-liter turbo 4-cylinder of up to 310 hp. It shares its engine with the Silverado, and sales have grown every year since.",
+    "story": [
+      "Chevrolet revealed the third-generation Colorado in July 2022 and simplified it: every truck is a crew cab with one bed length, and every engine is a version of the 2.7-liter turbocharged 4-cylinder from the full-size Silverado, with the strongest making 310 hp and 430 lb-ft through an 8-speed automatic. Edmunds praised its quick acceleration and towing with the stronger engines, its personality and its off-road ability, while finding the base engine coarse and the cabin tighter than some rivals.",
+      "The range runs from the plain Work Truck to the lifted Trail Boss, the Z71 and the ZR2, the off-road flagship. Buyers have responded: US sales climbed from 71,018 in 2023 to 98,012 in 2024 and 107,867 in 2025. A 2026 Colorado starts at $32,400, and a ZR2 at $50,700. The white Colorado in the photo sat on Chevrolet's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A white Colorado at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "chevrolet-equinox-4th-gen",
+    "family": null,
+    "name": "Chevrolet Equinox (fourth generation)",
+    "aka": [
+      "Equinox ACTIV",
+      "2025 Equinox"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (San Luis Potosí, Mexico)",
+    "country": "United States / Mexico",
+    "years": "2025–present",
+    "start": 2025,
+    "end": null,
+    "shop": null,
+    "body": "4-door compact crossover SUV",
+    "engine": "1.5-liter turbo inline-4",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "CVT (front-drive) or 8-speed automatic (all-wheel drive)",
+    "specsFor": "2026 Equinox LT, front-wheel drive",
+    "power": {
+      "hp": 175,
+      "note": "With 184 lb-ft",
+      "src": "https://www.edmunds.com/chevrolet/equinox/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1555,
+      "lb": 3428,
+      "note": "Curb",
+      "src": "https://www.edmunds.com/chevrolet/equinox/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 27,
+      "city": 26,
+      "hwy": 29,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Equinox (via Edmunds)",
+      "src": "https://www.edmunds.com/chevrolet/equinox/2026/features-specs/"
+    },
+    "built": {
+      "na": "Chevrolet reports sales for all Equinox models together"
+    },
+    "versions": [
+      {
+        "name": "LT",
+        "detail": "From $28,800 in 2026"
+      },
+      {
+        "name": "ACTIV",
+        "detail": "All-terrain tires and its own front end"
+      },
+      {
+        "name": "RS",
+        "detail": "The sporty-looking trim"
+      }
+    ],
+    "predecessor": {
+      "name": "Chevrolet Equinox (third generation)",
+      "id": null
+    },
+    "successor": null,
+    "alongside": [
+      {
+        "name": "GMC Terrain (third generation)",
+        "id": "gmc-terrain-3rd-gen"
+      }
+    ],
+    "quick": "The fourth Equinox, introduced for 2025 with a squarer, tougher look and an ACTIV trim with all-terrain tires. It is still a simple, affordable compact SUV with a 175-hp turbo 4-cylinder.",
+    "story": [
+      "Chevrolet unveiled this Equinox on January 23, 2024, and the change is mostly in the styling: the softer shape of the old car gave way to a boxy body, a wide grille and, on the ACTIV, a unique front end and all-terrain tires. Under the hood is the familiar 1.5-liter turbocharged 4-cylinder, rated at 175 hp, with a CVT on front-drive models and an 8-speed automatic on all-wheel drive ones. For 2027 Chevrolet drops the CVT and gives every Equinox the 8-speed.",
+      "It is built in San Luis Potosí, Mexico, alongside the GMC Terrain, and the trim range is short: LT, RS and ACTIV. The EPA rates the 2026 car at 27 mpg combined, and an LT starts at $28,800. It remains one of Chevrolet's best sellers, with Equinox sales of 274,356 in the US in 2025. The blue Equinox in the photo sat on Chevrolet's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A blue Equinox at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "chevrolet-trailblazer-2021",
+    "family": null,
+    "name": "Chevrolet Trailblazer (2021–present)",
+    "aka": [
+      "Trailblazer ACTIV",
+      "Trailblazer RS"
+    ],
+    "make": "Chevrolet",
+    "maker": "GM Korea (Incheon, South Korea)",
+    "country": "United States / South Korea",
+    "years": "2021–present",
+    "start": 2021,
+    "end": null,
+    "shop": null,
+    "body": "4-door subcompact crossover SUV",
+    "engine": "1.2- or 1.3-liter turbo inline-3",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "CVT (front-drive) or 9-speed automatic (all-wheel drive)",
+    "specsFor": "2026 Trailblazer LT, 1.2 turbo, CVT",
+    "power": {
+      "hp": 137,
+      "note": "1.2 turbo; the 1.3 makes 155",
+      "src": "https://www.edmunds.com/chevrolet/trailblazer/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1374,
+      "lb": 3029,
+      "note": "Curb",
+      "src": "https://www.edmunds.com/chevrolet/trailblazer/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 30,
+      "city": 30,
+      "hwy": 31,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Trailblazer 1.2 (via Edmunds)",
+      "src": "https://www.edmunds.com/chevrolet/trailblazer/2026/features-specs/"
+    },
+    "built": {
+      "count": 502118,
+      "approx": true,
+      "note": "US sales, 2020–2025",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Trailblazer_(2020)"
+    },
+    "versions": [
+      {
+        "name": "1.2 turbo",
+        "detail": "Front-drive LS and LT"
+      },
+      {
+        "name": "1.3 turbo",
+        "detail": "All-wheel drive, RS and ACTIV",
+        "power": {
+          "hp": 155,
+          "note": "1.3-liter 3-cylinder",
+          "src": "https://en.wikipedia.org/wiki/Chevrolet_Trailblazer_(2020)"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Chevrolet Trax (second generation)",
+        "id": "chevrolet-trax-2nd-gen"
+      }
+    ],
+    "quick": "A small crossover built in South Korea and sold in the US since 2020. It borrowed a famous name from Chevrolet's old midsize SUV and uses turbocharged 3-cylinder engines.",
+    "story": [
+      "The new Trailblazer was shown in Shanghai in April 2019, made its North American debut at the Los Angeles Auto Show that November, and went on sale early in 2020 as a 2021 model. It took its name from the much bigger body-on-frame Trailblazer of the 2000s, but has almost nothing in common with it: this one is a compact, car-based crossover built in Incheon, South Korea, with a 137-hp 1.2-liter or 155-hp 1.3-liter 3-cylinder turbo, and a 9-speed automatic on all-wheel-drive models.",
+      "A 2024 facelift brought a new front end, new lights and an 11-inch touchscreen, and the Trailblazer has settled in as a steady seller, with more than 100,000 US sales in each of 2023, 2024 and 2025. A 2026 LS starts at $23,300, and the EPA rates the 1.2 at 30 mpg combined. The white Trailblazer in the photo sat on Chevrolet's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A white Trailblazer at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "chevrolet-trax-2nd-gen",
+    "family": null,
+    "name": "Chevrolet Trax (second generation)",
+    "aka": [
+      "2024 Trax",
+      "Trax ACTIV",
+      "Trax RS"
+    ],
+    "make": "Chevrolet",
+    "maker": "GM Korea (South Korea)",
+    "country": "United States / South Korea",
+    "years": "2024–present",
+    "start": 2024,
+    "end": null,
+    "shop": null,
+    "body": "4-door subcompact crossover SUV",
+    "engine": "1.2-liter turbo inline-3",
+    "drive": "Front-wheel drive",
+    "gearbox": "6-speed automatic",
+    "specsFor": "2026 Trax",
+    "power": {
+      "hp": 137,
+      "note": "With 162 lb-ft",
+      "src": "https://www.edmunds.com/chevrolet/trax/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1358,
+      "lb": 2994,
+      "note": "Curb",
+      "src": "https://www.edmunds.com/chevrolet/trax/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 30,
+      "city": 28,
+      "hwy": 32,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Trax (via Edmunds)",
+      "src": "https://www.edmunds.com/chevrolet/trax/2026/features-specs/"
+    },
+    "built": {
+      "count": 516410,
+      "approx": true,
+      "note": "US sales, 2023–2025",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Trax"
+    },
+    "predecessor": {
+      "name": "Chevrolet Trax (first generation)",
+      "id": null
+    },
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Chevrolet Trailblazer (2021–present)",
+        "id": "chevrolet-trailblazer-2021"
+      }
+    ],
+    "quick": "Chevrolet's cheapest SUV became one of its biggest hits. The 2024 Trax grew longer and lower, kept a simple 137-hp 3-cylinder and front-wheel drive, and has sold more than 200,000 a year in the US.",
+    "story": [
+      "The second-generation Trax was unveiled for North America in October 2022 and went on sale in the spring of 2023 as a 2024 model. It was a very different car from the tall, narrow first Trax: larger, lower and more car-like, with a 1.2-liter turbocharged 3-cylinder of 137 hp, a 6-speed automatic and front-wheel drive only. Built in South Korea, it was priced below the Trailblazer, and its cargo space of 25.6 cubic feet behind the rear seat is generous for its size.",
+      "The formula of plenty of space for not much money worked better than almost anyone expected. US sales jumped from 109,382 in 2023 to 200,689 in 2024 and 206,339 in 2025. A 2026 Trax starts at $21,700, and Chevrolet revealed a facelift in October 2026 with a new face and larger screens running on Google software. The silver Trax in the photo sat on Chevrolet's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A silver Trax at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "chevrolet-tahoe-t1xx",
+    "family": null,
+    "name": "Chevrolet Tahoe (T1XX)",
+    "aka": [
+      "Tahoe (fifth generation)",
+      "Tahoe Z71",
+      "Tahoe High Country"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Arlington, Texas)",
+    "country": "United States",
+    "years": "2021–present",
+    "start": 2021,
+    "end": null,
+    "shop": null,
+    "body": "4-door full-size SUV",
+    "engine": "5.3- or 6.2-liter V8, or 3.0-liter Duramax diesel inline-6",
+    "drive": "Rear-wheel drive or four-wheel drive",
+    "gearbox": "10-speed automatic",
+    "specsFor": "2026 Tahoe Z71 4WD, 5.3 V8",
+    "power": {
+      "hp": 355,
+      "note": "5.3 V8, with 383 lb-ft",
+      "src": "https://www.edmunds.com/chevrolet/tahoe/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2588,
+      "lb": 5705,
+      "note": "Curb, Z71 4WD",
+      "src": "https://www.edmunds.com/chevrolet/tahoe/2026/features-specs/"
+    },
+    "zero60": {
+      "sec": 7.7,
+      "kind": "tested",
+      "note": "Edmunds test, 5.3 V8",
+      "src": "https://www.edmunds.com/chevrolet/tahoe/2025/review/"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 17,
+      "city": 15,
+      "hwy": 19,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Z71 4WD (via Edmunds)",
+      "src": "https://www.edmunds.com/chevrolet/tahoe/2026/features-specs/"
+    },
+    "built": {
+      "count": 541463,
+      "approx": true,
+      "note": "US Tahoe sales, 2021–2025",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Tahoe"
+    },
+    "versions": [
+      {
+        "name": "5.3 V8",
+        "detail": "The standard engine"
+      },
+      {
+        "name": "3.0 Duramax",
+        "detail": "305 hp and 495 lb-ft from 2025",
+        "power": {
+          "hp": 305,
+          "note": "277 hp before 2025",
+          "src": "https://en.wikipedia.org/wiki/Chevrolet_Tahoe"
+        },
+        "zero60": {
+          "sec": 7.5,
+          "kind": "tested",
+          "note": "Edmunds test",
+          "src": "https://www.edmunds.com/chevrolet/tahoe/2025/review/"
+        }
+      },
+      {
+        "name": "6.2 V8",
+        "detail": "Standard on the High Country"
+      }
+    ],
+    "predecessor": {
+      "name": "Chevrolet Tahoe (K2XX)",
+      "id": null
+    },
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Chevrolet Suburban (T1XX)",
+        "id": "chevrolet-suburban-t1xx"
+      },
+      {
+        "name": "GMC Yukon (T1XX)",
+        "id": "gmc-yukon-t1xx"
+      }
+    ],
+    "quick": "The fifth Tahoe was the first with independent rear suspension, which lowered the floor and made the third row usable for adults. With a choice of V8s or a frugal diesel, it is the default big American family SUV.",
+    "story": [
+      "Chevrolet revealed this Tahoe on December 10, 2019, at Little Caesars Arena in Detroit, and production began at Arlington, Texas, in May 2020. The big change was underneath: an independent multilink rear suspension in place of a solid axle, which lowered the cargo floor and added 10 inches of third-row legroom and 11 cubic feet of cargo space behind the third row. Engines are a 5.3 or 6.2-liter V8 or a 3.0-liter Duramax diesel inline-6, all with a 10-speed automatic.",
+      "The 2025 refresh added a 17.7-inch touchscreen, a new console and a stronger diesel with 305 hp and 495 lb-ft. Edmunds timed a 5.3 Tahoe to 60 mph in 7.7 seconds and the diesel in 7.5, with the 6.2 about a second quicker. Chevrolet sold 114,202 Tahoes in the US in 2025, its best year of this generation so far, and a 2026 Tahoe LS starts at $60,700. The white Tahoe Z71 in the photo sat on Chevrolet's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A white Tahoe Z71 at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "chevrolet-suburban-t1xx",
+    "family": null,
+    "name": "Chevrolet Suburban (T1XX)",
+    "aka": [
+      "Suburban (twelfth generation)",
+      "Suburban High Country"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Arlington, Texas)",
+    "country": "United States",
+    "years": "2021–present",
+    "start": 2021,
+    "end": null,
+    "shop": null,
+    "body": "4-door full-size extended-length SUV",
+    "engine": "5.3- or 6.2-liter V8, or 3.0-liter Duramax diesel inline-6",
+    "drive": "Rear-wheel drive or four-wheel drive",
+    "gearbox": "10-speed automatic",
+    "specsFor": "2026 Suburban RST 4WD, 5.3 V8",
+    "power": {
+      "hp": 355,
+      "note": "5.3 V8, with 383 lb-ft",
+      "src": "https://www.edmunds.com/chevrolet/suburban/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2664,
+      "lb": 5873,
+      "note": "Curb, RST 4WD",
+      "src": "https://www.edmunds.com/chevrolet/suburban/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 16,
+      "city": 14,
+      "hwy": 19,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 RST 4WD (via Edmunds)",
+      "src": "https://www.edmunds.com/chevrolet/suburban/2026/features-specs/"
+    },
+    "built": {
+      "na": "No sourced sales split"
+    },
+    "predecessor": {
+      "name": "Chevrolet Suburban (K2XX)",
+      "id": null
+    },
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Chevrolet Tahoe (T1XX)",
+        "id": "chevrolet-tahoe-t1xx"
+      },
+      {
+        "name": "GMC Yukon (T1XX)",
+        "id": "gmc-yukon-t1xx"
+      }
+    ],
+    "quick": "The long-wheelbase version of the Tahoe, and the latest in a line of Suburbans that goes back to the 1930s. It carries 8 people and their luggage without anyone having to choose.",
+    "story": [
+      "The Suburban is the Tahoe stretched, and since the 2021 model year that has meant the same independent rear suspension, lower floor and big third row, plus far more space behind it. Engines are shared with the Tahoe: a 355-hp 5.3-liter V8, a 6.2-liter V8 on the High Country, and the 3.0-liter Duramax diesel, all through a 10-speed automatic. It is a big vehicle by any measure, and a 4WD RST weighs 2,664 kg (5,873 lb).",
+      "Chevrolet introduced the refreshed 2025 Suburban alongside the Tahoe, with the same 17.7-inch screen and the stronger 305-hp diesel. The EPA rates a 5.3 RST 4WD at 16 mpg combined, and a 2026 Suburban LS starts at $63,700. The Suburban name has been on Chevrolets since the 1930s, and its job has never really changed: carry the most people and things the farthest. The dark blue Suburban High Country in the photo sat on Chevrolet's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A dark blue Suburban High Country at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "chevrolet-traverse-3rd-gen",
+    "family": null,
+    "name": "Chevrolet Traverse (third generation)",
+    "aka": [
+      "Traverse Z71",
+      "Traverse RS",
+      "2024 Traverse"
+    ],
+    "make": "Chevrolet",
+    "maker": "Chevrolet (General Motors)",
+    "country": "United States",
+    "years": "2024–present",
+    "start": 2024,
+    "end": null,
+    "shop": null,
+    "body": "4-door 3-row midsize crossover SUV",
+    "engine": "2.5-liter turbo inline-4",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "8-speed automatic",
+    "specsFor": "2026 Traverse LT, front-wheel drive",
+    "power": {
+      "hp": 328,
+      "note": "With 326 lb-ft",
+      "src": "https://www.edmunds.com/chevrolet/traverse/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2043,
+      "lb": 4504,
+      "note": "Curb, LT FWD",
+      "src": "https://www.edmunds.com/chevrolet/traverse/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 22,
+      "city": 20,
+      "hwy": 26,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 LT FWD (via Edmunds)",
+      "src": "https://www.edmunds.com/chevrolet/traverse/2026/features-specs/"
+    },
+    "built": {
+      "count": 254113,
+      "approx": true,
+      "note": "US sales, 2024–2025",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Traverse"
+    },
+    "versions": [
+      {
+        "name": "LT",
+        "detail": "From $40,800 in 2026"
+      },
+      {
+        "name": "Z71",
+        "detail": "All-wheel drive, all-terrain tires and off-road suspension"
+      },
+      {
+        "name": "RS",
+        "detail": "The sportiest-looking trim"
+      },
+      {
+        "name": "High Country",
+        "detail": "The luxury trim"
+      }
+    ],
+    "predecessor": {
+      "name": "Chevrolet Traverse (second generation)",
+      "id": null
+    },
+    "successor": null,
+    "alongside": [
+      {
+        "name": "GMC Acadia (third generation)",
+        "id": "gmc-acadia-3rd-gen"
+      }
+    ],
+    "quick": "Chevrolet's 3-row family crossover, redesigned for 2024 with a squarer body, a 328-hp turbo 4-cylinder in place of the old V6 and a Z71 off-road trim. Sales have grown fast.",
+    "story": [
+      "Chevrolet unveiled the third Traverse on July 17, 2023, and deliveries began in April 2024. The V6 was gone, replaced by a 2.5-liter turbocharged 4-cylinder making 328 hp and 326 lb-ft through an 8-speed automatic, and the soft, rounded body gave way to a squarer shape with an upright nose. The range now includes an all-wheel-drive Z71 with all-terrain tires and off-road-tuned suspension, alongside the RS and High Country, and Super Cruise hands-free driver assistance is available.",
+      "Edmunds liked the strong engine and Super Cruise, and found the 4-cylinder loud when worked hard and too much plastic in the cabin. Buyers weren't put off: US sales rose from 105,835 in 2024 to 148,278 in 2025. A 2026 Traverse LT starts at $40,800, and the EPA rates it at 22 mpg combined with front-wheel drive. The green Traverse Z71 in the photo sat on Chevrolet's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A green Traverse Z71 at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "jeep-cherokee-km",
+    "family": null,
+    "name": "Jeep Cherokee (KM)",
+    "aka": [
+      "2026 Jeep Cherokee",
+      "Cherokee Hybrid"
+    ],
+    "make": "Jeep",
+    "maker": "Stellantis (Toluca, Mexico)",
+    "country": "United States / Mexico",
+    "years": "2026–present",
+    "start": 2026,
+    "end": null,
+    "shop": null,
+    "body": "4-door compact SUV",
+    "engine": "1.6-liter turbo inline-4 hybrid",
+    "drive": "All-wheel drive",
+    "gearbox": "Electric CVT",
+    "specsFor": "2026 Cherokee Limited",
+    "power": {
+      "hp": 210,
+      "note": "Combined hybrid output",
+      "src": "https://en.wikipedia.org/wiki/Jeep_Cherokee_(KM)"
+    },
+    "weight": {
+      "kg": 1948,
+      "lb": 4295,
+      "note": "Curb, Limited",
+      "src": "https://www.edmunds.com/jeep/cherokee/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 37,
+      "city": 39,
+      "hwy": 35,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Limited (via Edmunds)",
+      "src": "https://www.edmunds.com/jeep/cherokee/2026/features-specs/"
+    },
+    "built": {
+      "na": "Just launched; Jeep hasn't published totals"
+    },
+    "predecessor": {
+      "name": "Jeep Cherokee (KL)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The Cherokee name came back for 2026 after a 2-year break, on a boxier compact SUV that is hybrid-only at launch and rated at 37 mpg combined.",
+    "story": [
+      "Jeep let the Cherokee name lapse after the KL generation and brought it back after a 2-year gap, teasing the new one in May 2025 and unveiling it on August 21, 2025. The shape is a deliberate throwback, boxy and upright with the 7-slot grille, while the hardware is new: a 1.6-liter turbocharged 4-cylinder working with 2 electric motors and a small battery for a combined 210 hp, driving all 4 wheels through an electric CVT.",
+      "The EPA rates the Limited at 37 mpg combined. The first cars are built in Toluca, Mexico, and Stellantis has said it will reopen its Belvidere, Illinois, plant to build the Cherokee and Compass from 2027. A 2026 Cherokee starts at $35,000. The blue Cherokee in the photo sat on Jeep's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A blue 2026 Cherokee at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "jeep-wagoneer-ws",
+    "family": null,
+    "name": "Jeep Wagoneer and Grand Wagoneer (WS)",
+    "aka": [
+      "Wagoneer (2022)",
+      "Grand Wagoneer (2022)",
+      "Wagoneer L",
+      "Grand Wagoneer L",
+      "Grand Wagoneer REV"
+    ],
+    "make": "Jeep",
+    "maker": "Stellantis (Warren, Michigan)",
+    "country": "United States",
+    "years": "2022–present",
+    "start": 2022,
+    "end": null,
+    "shop": null,
+    "body": "4-door full-size SUV, standard and long wheelbase",
+    "engine": "3.0-liter twin-turbo inline-6 (earlier 5.7 V8); range-extended EV",
+    "drive": "Rear-wheel drive or four-wheel drive",
+    "gearbox": "8-speed automatic",
+    "specsFor": "2025 Wagoneer, 3.0 twin-turbo, RWD",
+    "power": {
+      "hp": 420,
+      "note": "Standard-output 3.0 twin-turbo",
+      "src": "https://www.edmunds.com/jeep/wagoneer/2025/features-specs/"
+    },
+    "weight": {
+      "kg": 2703,
+      "lb": 5960,
+      "note": "Curb",
+      "src": "https://www.edmunds.com/jeep/wagoneer/2025/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 20,
+      "city": 17,
+      "hwy": 24,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2025 Wagoneer (via Edmunds)",
+      "src": "https://www.edmunds.com/jeep/wagoneer/2025/features-specs/"
+    },
+    "built": {
+      "na": "Jeep hasn't published sales for these models"
+    },
+    "versions": [
+      {
+        "name": "Wagoneer (3.0)",
+        "detail": "The mainstream model, sold until the 2026 rename"
+      },
+      {
+        "name": "Grand Wagoneer (3.0 high output)",
+        "detail": "The luxury model: 510 hp, then 540 for 2025",
+        "power": {
+          "hp": 540,
+          "note": "2025 high-output engine",
+          "src": "https://en.wikipedia.org/wiki/Jeep_Wagoneer_(WS)"
+        }
+      },
+      {
+        "name": "Grand Wagoneer REV",
+        "detail": "Range-extended EV with a 3.6 V6 generator and 92-kWh battery",
+        "power": {
+          "hp": 647,
+          "note": "Jeep's estimate; its 2026 LA show display quoted 670",
+          "src": "https://www.cars.com/articles/refreshed-2026-jeep-grand-wagoneers-base-price-plummets-to-64740-517266"
+        },
+        "zero60": {
+          "sec": 5.0,
+          "kind": "claimed",
+          "note": "Jeep's estimate",
+          "src": "https://www.cars.com/articles/refreshed-2026-jeep-grand-wagoneers-base-price-plummets-to-64740-517266"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Jeep Grand Wagoneer (SJ)",
+      "id": "jeep-grand-wagoneer-sj"
+    },
+    "successor": null,
+    "quick": "Jeep's revival of the Wagoneer name, launched for 2022 as a big, luxurious rival to the Tahoe and Escalade. For 2026 every version became a Grand Wagoneer, with a new face and a range-extended electric option.",
+    "story": [
+      "Production versions of the new Wagoneer and Grand Wagoneer were revealed on March 11, 2021, and built at Warren, Michigan, as body-on-frame SUVs in 2 lengths. At first they wore no Jeep badge at all, sold as \"Wagoneer by Jeep\" in a bid for a premium sub-brand. The early 5.7-liter V8 gave way to a 3.0-liter twin-turbo straight-6: 420 hp in the Wagoneer, and 510 hp, later 540, in the Grand Wagoneer.",
+      "Jeep reset the line for 2026. Every model is now a Grand Wagoneer with a Jeep badge, a new face replaces the chrome with a light bar and a backlit 7-slot grille, and the base price dropped to $64,740, more than $20,000 below the 2025 car. Then came the REV, a range-extended EV in which a 3.6-liter V6 only charges a 92-kWh battery for 2 electric motors; Jeep estimated 647 hp and 0 to 60 mph in 5.0 seconds. The blue Grand Wagoneer in the photo, wearing the new light bar, sat on Jeep's stand at the 2026 Los Angeles Auto Show, where Jeep's display quoted 670 hp for the 2027 REV."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A blue Grand Wagoneer at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "jeep-grand-cherokee-wl",
+    "family": null,
+    "name": "Jeep Grand Cherokee (WL)",
+    "aka": [
+      "Grand Cherokee (fifth generation)",
+      "Grand Cherokee L",
+      "Grand Cherokee 4xe",
+      "Grand Cherokee Trailhawk"
+    ],
+    "make": "Jeep",
+    "maker": "Stellantis (Detroit, Michigan)",
+    "country": "United States",
+    "years": "2021–present",
+    "start": 2021,
+    "end": null,
+    "shop": null,
+    "body": "4-door midsize SUV; 3-row L version",
+    "engine": "2.0-liter turbo inline-4, 3.6-liter V6, 5.7-liter V8 or 4xe plug-in hybrid",
+    "drive": "Rear-wheel drive or four-wheel drive",
+    "gearbox": "8-speed automatic",
+    "specsFor": "2026 Grand Cherokee Limited 4WD, 2.0 turbo",
+    "power": {
+      "hp": 324,
+      "note": "2.0 turbo 4-cylinder, with 332 lb-ft",
+      "src": "https://www.edmunds.com/jeep/grand-cherokee/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1935,
+      "lb": 4266,
+      "note": "Curb, Limited 4WD",
+      "src": "https://www.edmunds.com/jeep/grand-cherokee/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 22,
+      "city": 20,
+      "hwy": 25,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Limited 4WD (via Edmunds)",
+      "src": "https://www.edmunds.com/jeep/grand-cherokee/2026/features-specs/"
+    },
+    "built": {
+      "count": 894169,
+      "approx": true,
+      "note": "US Grand Cherokee sales, 2022–2025",
+      "src": "https://en.wikipedia.org/wiki/Jeep_Grand_Cherokee_(WL)"
+    },
+    "versions": [
+      {
+        "name": "2.0 turbo",
+        "detail": "The step-up engine for 2026"
+      },
+      {
+        "name": "3.6 V6",
+        "detail": "The base engine on Laredo trims",
+        "power": {
+          "hp": 290,
+          "note": "Pentastar V6",
+          "src": "https://en.wikipedia.org/wiki/Jeep_Grand_Cherokee_(WL)"
+        }
+      },
+      {
+        "name": "4xe",
+        "detail": "Plug-in hybrid",
+        "power": {
+          "hp": 375,
+          "note": "Combined",
+          "src": "https://en.wikipedia.org/wiki/Jeep_Grand_Cherokee_(WL)"
+        }
+      },
+      {
+        "name": "Grand Cherokee L",
+        "detail": "The longer 3-row version, revealed first"
+      }
+    ],
+    "predecessor": {
+      "name": "Jeep Grand Cherokee (WK2)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The fifth Grand Cherokee arrived in 2021, first as the 3-row Grand Cherokee L and then as the familiar 2-row SUV, with a plug-in 4xe hybrid among its engines. It is one of Jeep's best sellers.",
+    "story": [
+      "Jeep did things in an unusual order with this generation, revealing the 3-row Grand Cherokee L on January 7, 2021, and the regular 2-row model on September 30. Both are built in Detroit, the L at the new Mack Avenue plant and the 2-row at Jefferson North. Engines started with a 290-hp, 3.6-liter V6 and an optional 5.7 V8, and the 4xe plug-in hybrid pairs a turbocharged 2.0-liter 4-cylinder with electric assist for 375 hp. For 2026 a 324-hp turbo 4-cylinder became the step-up engine.",
+      "It is a big business for Jeep. Grand Cherokee sales in the US were 210,082 in 2025, and more than 210,000 every year since 2021. A 2026 Laredo starts at $38,920, and Jeep showed an updated 2027 Trailhawk in Los Angeles. The white Grand Cherokee Trailhawk in the photo, with a black hood and red tow hooks, sat on Jeep's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A white Grand Cherokee Trailhawk at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "jeep-recon",
+    "family": null,
+    "name": "Jeep Recon",
+    "aka": [
+      "Recon Moab",
+      "2026 Jeep Recon"
+    ],
+    "make": "Jeep",
+    "maker": "Stellantis (Toluca, Mexico)",
+    "country": "United States / Mexico",
+    "years": "2026–present",
+    "start": 2026,
+    "end": null,
+    "shop": null,
+    "body": "4-door electric SUV with removable doors",
+    "engine": "2 electric motors",
+    "drive": "All-wheel drive",
+    "gearbox": "Single-speed",
+    "specsFor": "2026 Recon Moab",
+    "power": {
+      "hp": 650,
+      "note": "With 620 lb-ft",
+      "src": "https://www.edmunds.com/jeep/recon/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2772,
+      "lb": 6112,
+      "note": "Curb, as listed by Edmunds",
+      "src": "https://www.edmunds.com/jeep/recon/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced figure"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 71,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "EPA, Moab; 222-mile range (via Edmunds)",
+      "src": "https://www.edmunds.com/jeep/recon/2026/features-specs/"
+    },
+    "built": {
+      "na": "Just launched"
+    },
+    "predecessor": null,
+    "successor": null,
+    "quick": "Jeep's electric answer to the Wrangler: a 650-hp, dual-motor SUV with removable doors and a locking rear differential on the Moab. It reached dealers in June 2026.",
+    "story": [
+      "Jeep first showed the Recon in a set of images in 2022 and introduced the production 2026 model in November 2025. It rides on Stellantis' STLA Large platform with independent suspension and a unibody, and it is built in Toluca, Mexico. Like a Wrangler, it is meant to come apart: removable doors are standard, and a big power-opening roof lets the sky in. Its 2 motors make 650 hp and 620 lb-ft, and the Moab trim adds a switchable locking rear differential, a Rock mode and a 15:1 final drive.",
+      "The price for all that is weight and range. Edmunds lists a Moab at 2,772 kg (6,112 lb), with an EPA range of 222 miles. Recon reached dealers on June 26, 2026, with the Moab starting at $65,000. The olive Recon in the photo, doors off, sat on Jeep's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "An olive Recon, doors off, at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "jeep-wrangler-jl",
+    "family": null,
+    "name": "Jeep Wrangler (JL)",
+    "aka": [
+      "Wrangler Unlimited (JL)",
+      "Wrangler 4xe",
+      "Wrangler Rubicon 392",
+      "Wrangler Rubicon"
+    ],
+    "make": "Jeep",
+    "maker": "Stellantis (Toledo, Ohio)",
+    "country": "United States",
+    "years": "2018–present",
+    "start": 2018,
+    "end": null,
+    "shop": null,
+    "body": "2- and 4-door SUV with removable top and doors",
+    "engine": "3.6-liter V6, 2.0-liter turbo inline-4, 6.4-liter V8; earlier 4xe and diesel",
+    "drive": "Four-wheel drive",
+    "gearbox": "6-speed manual or 8-speed automatic",
+    "specsFor": "2026 Wrangler Sport S 4-door, 3.6 V6",
+    "power": {
+      "hp": 285,
+      "note": "Pentastar V6, with 260 lb-ft",
+      "src": "https://www.edmunds.com/jeep/wrangler/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1944,
+      "lb": 4285,
+      "note": "Curb, Sport S 4-door",
+      "src": "https://www.edmunds.com/jeep/wrangler/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 19,
+      "city": 16,
+      "hwy": 22,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Sport S 4-door (via Edmunds)",
+      "src": "https://www.edmunds.com/jeep/wrangler/2026/features-specs/"
+    },
+    "built": {
+      "na": "No sourced sales total"
+    },
+    "versions": [
+      {
+        "name": "3.6 V6",
+        "detail": "The standard engine; a manual is still offered"
+      },
+      {
+        "name": "4xe (2021)",
+        "detail": "Plug-in hybrid; dropped in the US in 2025",
+        "power": {
+          "hp": 375,
+          "note": "Combined",
+          "src": "https://en.wikipedia.org/wiki/Jeep_Wrangler_(JL)"
+        }
+      },
+      {
+        "name": "Rubicon 392 (2021)",
+        "detail": "6.4 Hemi V8",
+        "power": {
+          "hp": 470,
+          "note": "With 470 lb-ft",
+          "src": "https://en.wikipedia.org/wiki/Jeep_Wrangler_(JL)"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Jeep Wrangler (JK)",
+      "id": null
+    },
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Jeep Gladiator (JT)",
+        "id": "jeep-gladiator-jt"
+      }
+    ],
+    "quick": "The fourth Wrangler, launched in 2017, kept the removable doors, fold-down windshield and solid axles, and added a turbo 4-cylinder, a plug-in hybrid and a 470-hp V8.",
+    "story": [
+      "Jeep unveiled the JL at the Los Angeles Auto Show on November 29, 2017, and builds it in Toledo, Ohio. It looks a lot like the JK it replaced, by design, and it still has solid axles, removable doors and a windshield that folds. The 285-hp, 3.6-liter V6 is standard and can still be paired with a 6-speed manual, a rarity now. Around it Jeep added a 270-hp turbo 4-cylinder, a 3.0 diesel, the 375-hp 4xe plug-in hybrid and, for 2021, the Rubicon 392 with a 470-hp, 6.4-liter Hemi V8.",
+      "The 2024 update brought a new grille, a 12-inch touchscreen and a Rubicon X, and dropped the diesel. Stellantis then ended the 4xe in the US in 2025, citing poor sales and the loss of federal tax credits. A 2026 2-door Sport starts at $36,035, and a 392 tops $79,000. The purple Wrangler Rubicon in the photo, with a winch on its bumper, sat on Jeep's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A purple Wrangler Rubicon at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "jeep-gladiator-jt",
+    "family": null,
+    "name": "Jeep Gladiator (JT)",
+    "aka": [
+      "Gladiator Rubicon",
+      "Gladiator Mojave",
+      "2020 Gladiator"
+    ],
+    "make": "Jeep",
+    "maker": "Stellantis (Toledo, Ohio)",
+    "country": "United States",
+    "years": "2020–present",
+    "start": 2020,
+    "end": null,
+    "shop": null,
+    "body": "4-door crew cab pickup with removable top and doors",
+    "engine": "3.6-liter V6; earlier 3.0 diesel V6",
+    "drive": "Four-wheel drive",
+    "gearbox": "8-speed automatic",
+    "specsFor": "2026 Gladiator Sport S",
+    "power": {
+      "hp": 285,
+      "note": "Pentastar V6",
+      "src": "https://www.edmunds.com/jeep/gladiator/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2130,
+      "lb": 4695,
+      "note": "Curb, Sport S",
+      "src": "https://www.edmunds.com/jeep/gladiator/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 19,
+      "city": 17,
+      "hwy": 22,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Sport S (via Edmunds)",
+      "src": "https://www.edmunds.com/jeep/gladiator/2026/features-specs/"
+    },
+    "built": {
+      "count": 439247,
+      "approx": true,
+      "note": "US sales, 2019–2025",
+      "src": "https://en.wikipedia.org/wiki/Jeep_Gladiator_(JT)"
+    },
+    "versions": [
+      {
+        "name": "Rubicon",
+        "detail": "Lockers and the disconnecting sway bar"
+      },
+      {
+        "name": "Mojave",
+        "detail": "The first Desert-Rated Jeep, with FOX shocks"
+      },
+      {
+        "name": "3.0 EcoDiesel",
+        "detail": "Offered 2021–2023",
+        "power": {
+          "hp": 260,
+          "note": "With 442 lb-ft",
+          "src": "https://en.wikipedia.org/wiki/Jeep_Gladiator_(JT)"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Jeep Wrangler (JL)",
+        "id": "jeep-wrangler-jl"
+      }
+    ],
+    "quick": "A Wrangler with a pickup bed. It keeps the removable top and doors and the fold-down windshield, and adds a 5-foot bed.",
+    "story": [
+      "Jeep revealed the Gladiator at the 2018 Los Angeles Auto Show and put it on sale in the spring of 2019 as a 2020 model, built in Toledo alongside the Wrangler. It is essentially a 4-door Wrangler stretched to carry a 5-foot bed, with the same 285-hp, 3.6-liter V6 and, until 2023, a 3.0 diesel. In 2020 Jeep added the Mojave, its first Desert-Rated model, with FOX shocks and 33-inch tires built for speed over sand rather than crawling over rocks.",
+      "Sales peaked at 89,712 in the US in 2021, then settled, with 56,790 in 2025 and more than 439,000 since launch. A 2026 Sport starts at $39,820, and a top Mojave X runs past $61,000. The yellow Gladiator Rubicon in the photo sat on Jeep's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A yellow Gladiator Rubicon at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "ram-1500-dt",
+    "family": null,
+    "name": "Ram 1500 (DT)",
+    "aka": [
+      "Ram 1500 (fifth generation)",
+      "Ram 1500 RHO",
+      "Ram 1500 TRX",
+      "Ram 1500 Rebel"
+    ],
+    "make": "Ram",
+    "maker": "Stellantis (Sterling Heights, Michigan)",
+    "country": "United States",
+    "years": "2019–present",
+    "start": 2019,
+    "end": null,
+    "shop": null,
+    "body": "2- and 4-door pickup",
+    "engine": "3.6-liter V6 mild hybrid, 3.0-liter twin-turbo inline-6 or 5.7-liter V8",
+    "drive": "Rear-wheel drive or four-wheel drive",
+    "gearbox": "8-speed automatic",
+    "specsFor": "2026 Ram 1500 Big Horn Crew Cab 4WD, 3.6 V6",
+    "power": {
+      "hp": 305,
+      "note": "3.6 V6 mild hybrid, with 269 lb-ft",
+      "src": "https://www.edmunds.com/ram/1500/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2260,
+      "lb": 4982,
+      "note": "Curb, Big Horn Crew Cab 4WD",
+      "src": "https://www.edmunds.com/ram/1500/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 21,
+      "city": 19,
+      "hwy": 24,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Big Horn 4WD, 3.6 V6 (via Edmunds)",
+      "src": "https://www.edmunds.com/ram/1500/2026/features-specs/"
+    },
+    "built": {
+      "na": "Ram reports 1500 and heavy-duty sales together"
+    },
+    "versions": [
+      {
+        "name": "3.6 V6",
+        "detail": "The base engine, with mild-hybrid eTorque"
+      },
+      {
+        "name": "3.0 Hurricane",
+        "detail": "Twin-turbo inline-6 from 2025, in 420- and 540-hp forms",
+        "power": {
+          "hp": 540,
+          "note": "High-output version",
+          "src": "https://en.wikipedia.org/wiki/Ram_1500_(DT)"
+        }
+      },
+      {
+        "name": "5.7 Hemi V8",
+        "detail": "Dropped for 2025, back for 2026"
+      }
+    ],
+    "predecessor": {
+      "name": "Ram 1500 (DS)",
+      "id": null
+    },
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Ram Heavy Duty (2019–present)",
+        "id": "ram-heavy-duty-dj"
+      }
+    ],
+    "quick": "The fifth-generation Ram 1500, launched for 2019. For 2025 it swapped its Hemi V8 for a twin-turbo inline-6 of up to 540 hp, and for 2026 the Hemi came back.",
+    "story": [
+      "Ram introduced this 1500 at the Detroit auto show in January 2018 as a 2019 model, built at Sterling Heights, Michigan. Its engines started with a 3.6-liter V6 and the 5.7-liter Hemi V8, both with mild-hybrid eTorque assistance. The big change came for 2025, when Ram dropped the Hemi in favor of the 3.0-liter Hurricane twin-turbo inline-6, rated at 420 hp or, in high-output form, 540 hp. Ram put the V8 back for 2026.",
+      "In February 2026 Stellantis also began building Ram 1500 Crew Cabs at Saltillo, Mexico. A 2026 Tradesman starts at $42,025, and a high-performance RHO at $73,795. The red Ram in the photo, with a hood scoop and big off-road tires, sat on Ram's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A red Ram 1500 at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "ram-heavy-duty-dj",
+    "family": null,
+    "name": "Ram Heavy Duty (2019–present)",
+    "aka": [
+      "Ram 2500",
+      "Ram 3500",
+      "Ram Power Wagon"
+    ],
+    "make": "Ram",
+    "maker": "Stellantis (Saltillo, Mexico)",
+    "country": "United States / Mexico",
+    "years": "2019–present",
+    "start": 2019,
+    "end": null,
+    "shop": null,
+    "body": "2- and 4-door heavy-duty pickup",
+    "engine": "6.4-liter V8 or 6.7-liter Cummins turbodiesel inline-6",
+    "drive": "Rear-wheel drive or four-wheel drive",
+    "gearbox": "8-speed automatic",
+    "specsFor": "2026 Ram 2500 Big Horn Crew Cab 4WD, 6.4 V8",
+    "power": {
+      "hp": 405,
+      "note": "6.4 V8, with 429 lb-ft",
+      "src": "https://www.edmunds.com/ram/2500/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 3058,
+      "lb": 6742,
+      "note": "Curb, Big Horn Crew Cab 4WD",
+      "src": "https://www.edmunds.com/ram/2500/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "na": "Above 8,500 lb GVWR, heavy-duty pickups are exempt from EPA ratings"
+    },
+    "built": {
+      "na": "Ram reports 1500 and heavy-duty sales together"
+    },
+    "versions": [
+      {
+        "name": "6.4 Hemi V8",
+        "detail": "The standard gas engine"
+      },
+      {
+        "name": "6.7 Cummins",
+        "detail": "Standard- and high-output turbodiesel; ZF 8-speed from 2025"
+      },
+      {
+        "name": "Power Wagon",
+        "detail": "The off-road 2500, from $73,250 in 2026"
+      }
+    ],
+    "predecessor": {
+      "name": "Ram Heavy Duty (2010–2018)",
+      "id": null
+    },
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Ram 1500 (DT)",
+        "id": "ram-1500-dt"
+      }
+    ],
+    "quick": "Ram's 2500 and 3500 pickups, built in Saltillo, Mexico, since 2019 with a 6.4-liter Hemi V8 or the 6.7-liter Cummins diesel.",
+    "story": [
+      "Ram showed the current heavy-duty trucks at the Detroit auto show on January 14, 2019, a year after the 1500. They share the 1500's look and much of its cabin, but underneath they are built for work, with the 6.4-liter Hemi V8 as the base engine and the 6.7-liter Cummins turbodiesel inline-6, in standard and high-output forms, as the upgrade. For 2025 Cummins trucks gained a ZF 8-speed automatic.",
+      "The range runs from the plain Tradesman, at $46,855 for a 2026 regular cab, to the Limited and the off-road Power Wagon, at $73,250. A 2500 Big Horn Crew Cab 4WD weighs 3,058 kg (6,742 lb), and like all heavy-duty pickups it is too heavy for an EPA fuel-economy rating. The blue Ram HD in the photo sat on Ram's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A blue Ram heavy-duty at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "dodge-charger-2024",
+    "family": null,
+    "name": "Dodge Charger (2024–present)",
+    "aka": [
+      "Charger Daytona",
+      "Charger Sixpack",
+      "Charger Scat Pack",
+      "Charger R/T"
+    ],
+    "make": "Dodge",
+    "maker": "Stellantis (Windsor, Ontario)",
+    "country": "United States / Canada",
+    "years": "2024–present",
+    "start": 2024,
+    "end": null,
+    "shop": null,
+    "body": "2-door coupe and 4-door liftback sedan",
+    "engine": "3.0-liter twin-turbo inline-6, or 2 electric motors (Daytona)",
+    "drive": "All-wheel drive",
+    "gearbox": "8-speed automatic; single-speed (Daytona)",
+    "specsFor": "2026 Charger Scat Pack, 3.0 twin-turbo",
+    "power": {
+      "hp": 550,
+      "note": "High-output Hurricane inline-6",
+      "src": "https://www.edmunds.com/dodge/charger/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2184,
+      "lb": 4816,
+      "note": "Curb, as listed by Edmunds",
+      "src": "https://www.edmunds.com/dodge/charger/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced figure for this version"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 19,
+      "city": 16,
+      "hwy": 23,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 gas Charger (via Edmunds)",
+      "src": "https://www.edmunds.com/dodge/charger/2026/features-specs/"
+    },
+    "built": {
+      "count": 7421,
+      "approx": false,
+      "note": "US sales in 2025, the first full year",
+      "src": "https://en.wikipedia.org/wiki/Dodge_Charger_(2024)"
+    },
+    "versions": [
+      {
+        "name": "Scat Pack (gas)",
+        "detail": "550-hp high-output Hurricane"
+      },
+      {
+        "name": "R/T (gas)",
+        "detail": "Standard-output Hurricane",
+        "power": {
+          "hp": 420,
+          "note": "",
+          "src": "https://en.wikipedia.org/wiki/Dodge_Charger_(2024)"
+        }
+      },
+      {
+        "name": "Daytona Scat Pack (electric)",
+        "detail": "Dual motors and the Fratzonic exhaust",
+        "power": {
+          "hp": 670,
+          "note": "",
+          "src": "https://en.wikipedia.org/wiki/Dodge_Charger_(2024)"
+        }
+      },
+      {
+        "name": "Daytona R/T (electric)",
+        "detail": "",
+        "power": {
+          "hp": 496,
+          "note": "",
+          "src": "https://en.wikipedia.org/wiki/Dodge_Charger_(2024)"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Dodge Charger (LD)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "Dodge replaced its Hemi muscle cars with an all-wheel-drive Charger, sold as a coupe or a 4-door liftback, first as the electric Daytona and then with a twin-turbo inline-6 of up to 550 hp.",
+    "story": [
+      "Dodge previewed the new Charger on March 5, 2024, in 2-door and 4-door forms, built in Windsor, Ontario, on the STLA Large platform. It came first as the electric Charger Daytona, with 496 hp in R/T form or 670 hp as a Scat Pack, and a Fratzonic Chambered exhaust that pipes an artificial roar of up to 126 decibels. Gas versions followed with the 3.0-liter Hurricane twin-turbo inline-6, at 420 hp in the R/T and 550 hp in the Scat Pack, and every Charger drives all 4 wheels.",
+      "It was a big leap for a brand built on V8 Challengers and Chargers. Dodge sold 7,421 in the US in 2025. A 2026 gas R/T coupe starts at $49,995 and an electric Daytona Scat Pack at $59,995. The dark blue Charger in the photo sat on Dodge's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A dark blue Charger at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "chrysler-pacifica-ru",
+    "family": null,
+    "name": "Chrysler Pacifica (RU)",
+    "aka": [
+      "Pacifica Hybrid",
+      "Chrysler Voyager (2020)",
+      "Pacifica minivan"
+    ],
+    "make": "Chrysler",
+    "maker": "Stellantis (Windsor, Ontario)",
+    "country": "United States / Canada",
+    "years": "2017–present",
+    "start": 2017,
+    "end": null,
+    "shop": null,
+    "body": "4-door minivan",
+    "engine": "3.6-liter V6, or 3.6-liter V6 plug-in hybrid",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "9-speed automatic; eCVT (hybrid)",
+    "specsFor": "2026 Pacifica Select, 3.6 V6",
+    "power": {
+      "hp": 287,
+      "note": "With 262 lb-ft",
+      "src": "https://www.edmunds.com/chrysler/pacifica/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2051,
+      "lb": 4521,
+      "note": "Curb, Select",
+      "src": "https://www.edmunds.com/chrysler/pacifica/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 22,
+      "city": 19,
+      "hwy": 28,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Select (via Edmunds)",
+      "src": "https://www.edmunds.com/chrysler/pacifica/2026/features-specs/"
+    },
+    "built": {
+      "count": 365741,
+      "approx": true,
+      "note": "US sales of Pacifica and Voyager, 2023–2025",
+      "src": "https://en.wikipedia.org/wiki/Chrysler_Pacifica_(RU)"
+    },
+    "versions": [
+      {
+        "name": "3.6 V6",
+        "detail": "Front- or all-wheel drive, with Stow 'n Go seats"
+      },
+      {
+        "name": "Plug-in hybrid",
+        "detail": "The first of its kind among US minivans; no Stow 'n Go"
+      }
+    ],
+    "predecessor": {
+      "name": "Chrysler Town & Country",
+      "id": null
+    },
+    "successor": null,
+    "quick": "Chrysler's minivan since 2016, the successor to the Town & Country, and the first plug-in hybrid minivan sold in the US. A second facelift arrived in 2026.",
+    "story": [
+      "Chrysler revealed the Pacifica at the Detroit auto show on January 11, 2016, as the replacement for the Town & Country, and it went on sale that summer, built in Windsor, Ontario. A plug-in hybrid followed for 2017, the first in its class in the US. The gas model uses a 287-hp, 3.6-liter V6 with a 9-speed automatic, and the Stow 'n Go seats that fold into the floor carried over; the hybrid gives them up to make room for its battery.",
+      "A 2021 refresh added all-wheel drive and a new infotainment system, and a second facelift, with a new front end and logo, was announced on February 25, 2026. Sales of the Pacifica and its cheaper Voyager twin were 125,798 in the US in 2025. A 2026 Pacifica Select starts at $44,445. The black Pacifica in the photo, wearing the new front end, sat on Chrysler's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A black Pacifica with the 2026 front end at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "fiat-topolino-2023",
+    "family": null,
+    "name": "Fiat Topolino (2023–present)",
+    "aka": [
+      "Fiat Topolino EV"
+    ],
+    "make": "Fiat",
+    "maker": "Stellantis (Kenitra, Morocco)",
+    "country": "Italy / Morocco",
+    "years": "2023–present",
+    "start": 2023,
+    "end": null,
+    "shop": null,
+    "body": "2-seat electric quadricycle",
+    "engine": "Single electric motor",
+    "drive": "Front-wheel drive",
+    "gearbox": "Single-speed",
+    "specsFor": "Topolino (same hardware as the Citroën Ami)",
+    "power": {
+      "hp": 8,
+      "note": "6 kW",
+      "src": "https://en.wikipedia.org/wiki/Fiat_Topolino_(2023)"
+    },
+    "weight": {
+      "kg": 485,
+      "lb": 1069,
+      "note": "Including battery",
+      "src": "https://en.wikipedia.org/wiki/Fiat_Topolino_(2023)"
+    },
+    "zero60": {
+      "na": "Tops out at 28 mph"
+    },
+    "top": {
+      "mph": 28,
+      "kind": "claimed",
+      "note": "45 km/h, the limit for its class in Europe",
+      "src": "https://en.wikipedia.org/wiki/Fiat_Topolino_(2023)"
+    },
+    "mpg": {
+      "na": "Not rated by the EPA"
+    },
+    "built": {
+      "na": "Fiat doesn't publish a separate total"
+    },
+    "predecessor": {
+      "name": "Fiat 500 Topolino",
+      "id": "fiat-500-topolino"
+    },
+    "successor": null,
+    "quick": "A tiny electric 2-seater that revives the Topolino name. It is a rebadged Citroën Ami, with an 8-hp motor, a 47-mile range and a 28-mph top speed, and Stellantis plans to sell it in the US.",
+    "story": [
+      "The modern Topolino borrows its name from Fiat's 1936 baby car and its hardware from the Citroën Ami. Built in Kenitra, Morocco, it is a quadricycle under European rules, which keeps it light and simple: a 5.5-kWh battery, a 6-kW (8-hp) motor driving the front wheels, a top speed of 45 km/h (28 mph) and a range of up to 75 km (47 miles). The whole car weighs 485 kg (1,069 lb).",
+      "It is meant for short city trips, and Fiat gives it its own face and colors. On December 8, 2025, Stellantis said it would bring the Topolino to the United States. The mint-green Topolino in the photo sat on Fiat's stand at the 2026 Los Angeles Auto Show, near a classic Fiat 500."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A mint-green Topolino at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "alfa-romeo-giulia-952",
+    "family": null,
+    "name": "Alfa Romeo Giulia (952)",
+    "aka": [
+      "Giulia Quadrifoglio",
+      "Giulia (2016)"
+    ],
+    "make": "Alfa Romeo",
+    "maker": "Stellantis (Cassino, Italy)",
+    "country": "Italy",
+    "years": "2016–present",
+    "start": 2016,
+    "end": null,
+    "shop": null,
+    "body": "4-door sedan",
+    "engine": "2.0-liter turbo inline-4; 2.9-liter twin-turbo V6 (Quadrifoglio)",
+    "drive": "Rear-wheel drive or all-wheel drive",
+    "gearbox": "8-speed automatic",
+    "specsFor": "2026 Giulia AWD, 2.0 turbo",
+    "power": {
+      "hp": 280,
+      "note": "With 306 lb-ft",
+      "src": "https://www.edmunds.com/alfa-romeo/giulia/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1647,
+      "lb": 3632,
+      "note": "Curb",
+      "src": "https://www.edmunds.com/alfa-romeo/giulia/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test of this version"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 26,
+      "city": 23,
+      "hwy": 31,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Giulia (via Edmunds)",
+      "src": "https://www.edmunds.com/alfa-romeo/giulia/2026/features-specs/"
+    },
+    "built": {
+      "na": "Sales figures on record are incomplete"
+    },
+    "versions": [
+      {
+        "name": "2.0 turbo",
+        "detail": "The volume engine"
+      },
+      {
+        "name": "Quadrifoglio",
+        "detail": "2.9-liter twin-turbo V6; lapped the Nürburgring in 7:32 in 2016",
+        "power": {
+          "hp": 505,
+          "note": "US rating",
+          "src": "https://en.wikipedia.org/wiki/Alfa_Romeo_Giulia_(952)"
+        },
+        "zero60": {
+          "sec": 3.6,
+          "kind": "tested",
+          "note": "Car and Driver test",
+          "src": "https://en.wikipedia.org/wiki/Alfa_Romeo_Giulia_(952)"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Alfa Romeo Stelvio (949)",
+        "id": "alfa-romeo-stelvio-949"
+      }
+    ],
+    "quick": "The sedan that brought Alfa Romeo back to rear-wheel drive and back to America, on a new platform built for it. The 505-hp Quadrifoglio set a Nürburgring record for 4-door sedans.",
+    "story": [
+      "Alfa Romeo unveiled the Giulia at its museum in Arese on June 24, 2015, and production started at Cassino, Italy, in April 2016. It sits on the Giorgio platform, a rear-drive design Alfa developed for itself, and it drives with the kind of quick, light steering and balance the brand had been promising for decades. The 2.0-liter turbo 4-cylinder makes 280 hp in US form.",
+      "The headline version is the Quadrifoglio, with a 2.9-liter twin-turbo V6 rated at 505 hp in the US. Car and Driver ran one to 60 mph in 3.6 seconds, and in September 2016 a Quadrifoglio with an automatic lapped the Nürburgring in 7 minutes 32 seconds. A 2026 Giulia starts at $44,995. The blue Giulia in the photo sat on Alfa Romeo's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A blue Giulia at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "alfa-romeo-stelvio-949",
+    "family": null,
+    "name": "Alfa Romeo Stelvio (949)",
+    "aka": [
+      "Stelvio Quadrifoglio",
+      "Stelvio (2017)"
+    ],
+    "make": "Alfa Romeo",
+    "maker": "Stellantis (Cassino, Italy)",
+    "country": "Italy",
+    "years": "2017–present",
+    "start": 2017,
+    "end": null,
+    "shop": null,
+    "body": "4-door compact SUV",
+    "engine": "2.0-liter turbo inline-4; 2.9-liter twin-turbo V6 (Quadrifoglio)",
+    "drive": "All-wheel drive",
+    "gearbox": "8-speed automatic",
+    "specsFor": "2026 Stelvio, 2.0 turbo",
+    "power": {
+      "hp": 280,
+      "note": "With 306 lb-ft",
+      "src": "https://www.edmunds.com/alfa-romeo/stelvio/2026/features-specs/"
+    },
+    "weight": {
+      "na": "Edmunds lists only gross weight"
+    },
+    "zero60": {
+      "na": "No sourced test of this version"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 24,
+      "city": 22,
+      "hwy": 28,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Stelvio (via Edmunds)",
+      "src": "https://www.edmunds.com/alfa-romeo/stelvio/2026/features-specs/"
+    },
+    "built": {
+      "na": "No sourced total"
+    },
+    "versions": [
+      {
+        "name": "2.0 turbo",
+        "detail": "The volume engine"
+      },
+      {
+        "name": "Quadrifoglio",
+        "detail": "Lapped the Nürburgring in 7:51.7 in 2017, a record for a production SUV",
+        "power": {
+          "hp": 505,
+          "note": "US rating",
+          "src": "https://en.wikipedia.org/wiki/Alfa_Romeo_Stelvio"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Alfa Romeo Giulia (952)",
+        "id": "alfa-romeo-giulia-952"
+      }
+    ],
+    "quick": "Alfa Romeo's first SUV, built on the Giulia's rear-drive-based platform and named after one of Europe's great mountain passes. The Quadrifoglio once held the Nürburgring record for production SUVs.",
+    "story": [
+      "Alfa Romeo revealed the Stelvio at the Los Angeles Auto Show in November 2016 and began building it at Cassino at the end of that year. It shares the Giorgio platform with the Giulia sedan, which gives it unusually sharp handling for an SUV, and in the US it comes with all-wheel drive and a 280-hp, 2.0-liter turbo 4-cylinder.",
+      "The Quadrifoglio adds the Giulia Q's 2.9-liter twin-turbo V6, rated at 505 hp, and on September 29, 2017, one lapped the Nürburgring in 7 minutes 51.7 seconds, the fastest production SUV at the time. A 2026 Stelvio starts at $49,995, and the EPA rates it at 24 mpg combined. The red Stelvio in the photo sat on Alfa Romeo's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A red Stelvio at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "alfa-romeo-tonale",
+    "family": null,
+    "name": "Alfa Romeo Tonale",
+    "aka": [
+      "Tonale Veloce",
+      "Tonale plug-in hybrid"
+    ],
+    "make": "Alfa Romeo",
+    "maker": "Stellantis (Pomigliano d'Arco, Italy)",
+    "country": "Italy",
+    "years": "2022–present",
+    "start": 2022,
+    "end": null,
+    "shop": null,
+    "body": "4-door compact crossover SUV",
+    "engine": "2.0-liter turbo inline-4; earlier plug-in hybrid",
+    "drive": "All-wheel drive",
+    "gearbox": "9-speed automatic",
+    "specsFor": "2026 Tonale (US), 2.0 turbo",
+    "power": {
+      "hp": 268,
+      "note": "With 295 lb-ft",
+      "src": "https://www.edmunds.com/alfa-romeo/tonale/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1685,
+      "lb": 3715,
+      "note": "Curb",
+      "src": "https://www.edmunds.com/alfa-romeo/tonale/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 24,
+      "city": 21,
+      "hwy": 29,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Tonale (via Edmunds)",
+      "src": "https://www.edmunds.com/alfa-romeo/tonale/2026/features-specs/"
+    },
+    "built": {
+      "na": "No sourced total"
+    },
+    "versions": [
+      {
+        "name": "2.0 turbo",
+        "detail": "The 2026 US engine"
+      },
+      {
+        "name": "Plug-in hybrid",
+        "detail": "Combined output",
+        "power": {
+          "hp": 285,
+          "note": "Combined",
+          "src": "https://en.wikipedia.org/wiki/Alfa_Romeo_Tonale"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Dodge Hornet",
+        "id": null
+      }
+    ],
+    "quick": "Alfa Romeo's small SUV, built near Naples since 2022 and sold in America alongside its Dodge Hornet twin. Alfa withdrew it from North America after the 2026 model year.",
+    "story": [
+      "The Tonale went into production in February 2022 at Pomigliano d'Arco, near Naples, as Alfa Romeo's entry-level SUV. In August 2022 Stellantis showed a restyled, cheaper version for North America only, the Dodge Hornet. In the US the Tonale was sold as a plug-in hybrid with 285 hp combined, and for 2026 Edmunds lists a 268-hp, 2.0-liter turbo with a 9-speed automatic and all-wheel drive.",
+      "Its run in North America was short: the Tonale was withdrawn from the market after the 2026 model year. A 2026 Tonale Sprint starts at $37,495. The green Tonale in the photo, in a deep metallic shade, sat on Alfa Romeo's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A green Tonale at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "hyundai-tucson-5th-gen",
+    "family": null,
+    "name": "Hyundai Tucson (fifth generation)",
+    "aka": [
+      "Tucson Hybrid",
+      "Tucson XRT Pro"
+    ],
+    "make": "Hyundai",
+    "maker": "Hyundai Motor Company (Ulsan, South Korea; Montgomery, Alabama)",
+    "country": "South Korea / United States",
+    "years": "2026–present",
+    "start": 2026,
+    "end": null,
+    "shop": null,
+    "body": "4-door compact SUV",
+    "engine": "1.6-liter turbo inline-4, gas or hybrid",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "Automatic; 6-speed in the hybrid",
+    "specsFor": "2027 Tucson Hybrid, Hyundai's US figures",
+    "power": {
+      "hp": 233,
+      "note": "Hybrid system, with 280 lb-ft",
+      "src": "https://motorweek.org/this-just-in/2027-hyundai-tucson-revealed-new-looks-retains-multi-powertrain-strategy/"
+    },
+    "weight": {
+      "na": "No published curb weight yet"
+    },
+    "zero60": {
+      "na": "No road test yet"
+    },
+    "top": {
+      "na": "Hyundai hasn't published one"
+    },
+    "mpg": {
+      "combined": 42,
+      "unit": "mpg",
+      "kind": "claimed",
+      "note": "Hyundai's target for the hybrid; EPA figures to come",
+      "src": "https://motorweek.org/this-just-in/2027-hyundai-tucson-revealed-new-looks-retains-multi-powertrain-strategy/"
+    },
+    "built": {
+      "na": "Korean sales began in September 2026; US sales start in early 2027"
+    },
+    "versions": [
+      {
+        "name": "Hybrid",
+        "detail": "Turbo 1.6 and 2 electric motors"
+      },
+      {
+        "name": "Gas",
+        "detail": "Replaces the old 2.5-liter; up to 28 mpg combined, per Hyundai",
+        "power": {
+          "hp": 184,
+          "note": "With 195 lb-ft",
+          "src": "https://www.kbb.com/car-news/2027-hyundai-tucson-brings-bold-look-new-tech-rugged-capability/"
+        }
+      },
+      {
+        "name": "XRT Pro",
+        "detail": "Hybrid only in the US, with just over 8 inches of ground clearance"
+      }
+    ],
+    "predecessor": {
+      "name": "Hyundai Tucson (NX4)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The fifth-generation Tucson, revealed in August 2026: boxier and bigger, with a turbo 1.6-liter 4-cylinder in every version, a 233-hp hybrid aimed at 42 mpg, and a hybrid-only XRT Pro for light off-roading.",
+    "story": [
+      "Hyundai revealed the fifth-generation Tucson on August 19, 2026, and showed the US version in New York that October. It is boxier and bigger than the car it replaces: about 2.5 inches longer, at roughly 185 inches, with a 110-inch wheelbase and about 2 inches more width. Every version now uses a turbocharged 1.6-liter 4-cylinder. The gas model makes 184 hp and 195 lb-ft and replaces the old 2.5-liter, and the hybrid adds 2 electric motors for 233 hp and 280 lb-ft, with a target of 42 mpg combined. A plug-in hybrid is offered elsewhere, but Hyundai has no plans to sell it in the US for now.",
+      "A new XRT Pro replaces the XRT in the US. It is hybrid only, rides more than an inch higher, with just over 8 inches of ground clearance, and adds skid plates and front recovery hooks. Inside, a 12.9-inch touchscreen, or an optional 17-inch one, runs Hyundai's Pleos Connect system, and the climate and audio controls keep physical buttons. The Tucson is built in Ulsan, South Korea; Nošovice, Czechia; and Montgomery, Alabama, and reaches US showrooms in early 2027. It has big shoes to fill: Hyundai sold 234,230 Tucsons in the US in 2025. The copper Tucson in the photo sat on Hyundai's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A copper 2027 Tucson at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "hyundai-palisade-lx3",
+    "family": null,
+    "name": "Hyundai Palisade (LX3)",
+    "aka": [
+      "Palisade Hybrid",
+      "Palisade XRT Pro"
+    ],
+    "make": "Hyundai",
+    "maker": "Hyundai Motor Company (Ulsan, South Korea)",
+    "country": "South Korea",
+    "years": "2025–present",
+    "start": 2025,
+    "end": null,
+    "shop": null,
+    "body": "4-door 3-row SUV",
+    "engine": "3.5-liter V6 or 2.5-liter turbo inline-4 hybrid",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "8-speed automatic; 6-speed in the hybrid",
+    "specsFor": "2026 Palisade Calligraphy AWD, 3.5 V6",
+    "power": {
+      "hp": 287,
+      "note": "3.5 V6, with 260 lb-ft",
+      "src": "https://www.edmunds.com/hyundai/palisade/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2210,
+      "lb": 4872,
+      "note": "Curb, Calligraphy AWD",
+      "src": "https://www.edmunds.com/hyundai/palisade/2026/features-specs/"
+    },
+    "zero60": {
+      "sec": 8.8,
+      "kind": "tested",
+      "note": "Edmunds test, Calligraphy V6",
+      "src": "https://www.edmunds.com/car-news/2026-hyundai-palisade-hybrid-first-drive-review-tested.html"
+    },
+    "top": {
+      "na": "Hyundai hasn't published one"
+    },
+    "mpg": {
+      "combined": 20,
+      "city": 18,
+      "hwy": 24,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Calligraphy AWD, V6 (via Edmunds)",
+      "src": "https://www.edmunds.com/hyundai/palisade/2026/features-specs/"
+    },
+    "built": {
+      "na": "Hyundai doesn't split Palisade sales by generation"
+    },
+    "versions": [
+      {
+        "name": "3.5 V6",
+        "detail": "Tows up to 5,000 lb"
+      },
+      {
+        "name": "Hybrid",
+        "detail": "A 2.5 turbo and 2 electric motors; tows up to 4,000 lb",
+        "power": {
+          "hp": 329,
+          "note": "With 339 lb-ft",
+          "src": "https://en.wikipedia.org/wiki/Hyundai_Palisade"
+        },
+        "zero60": {
+          "sec": 7.4,
+          "kind": "tested",
+          "note": "Edmunds test, Calligraphy Hybrid",
+          "src": "https://www.edmunds.com/car-news/2026-hyundai-palisade-hybrid-first-drive-review-tested.html"
+        },
+        "mpg": {
+          "combined": 34,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, the most efficient Palisade Hybrid",
+          "src": "https://www.edmunds.com/car-news/2026-hyundai-palisade-hybrid-first-drive-review-tested.html"
+        }
+      },
+      {
+        "name": "XRT Pro",
+        "detail": "Gets 8.4 inches of ground clearance and recovery hooks front and rear"
+      }
+    ],
+    "predecessor": {
+      "name": "Hyundai Palisade (LX2)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "Hyundai's second-generation 3-row SUV, longer and boxier than the first, and the first Palisade offered as a hybrid, with 329 hp and up to 34 mpg.",
+    "story": [
+      "The first Palisade made its debut at the Los Angeles Auto Show in November 2018. Its replacement was revealed on December 6, 2024, and the North American version followed at the New York auto show on April 16, 2025. It is longer than before, at 199.2 inches (5,060 mm) for most trims, and is built in Ulsan, South Korea. The 287-hp, 3.5-liter V6 carries over with an 8-speed automatic and is rated to tow 5,000 lb.",
+      "The new option is a hybrid: a turbocharged 2.5-liter 4-cylinder and 2 electric motors make 329 hp and 339 lb-ft, and in its most efficient form it is rated at 34 mpg combined. In Edmunds' testing, a Palisade Hybrid Calligraphy reached 60 mph in 7.4 seconds, against 8.8 seconds for the V6. The off-road XRT Pro gets 8.4 inches of ground clearance and recovery hooks front and rear. Hyundai sold 123,929 Palisades in the US in 2025, a record for the model, and a 2026 Palisade SE starts at $39,435. The black Palisade in the photo sat on Hyundai's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A black Palisade at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "hyundai-ioniq-5",
+    "family": null,
+    "name": "Hyundai Ioniq 5",
+    "aka": [
+      "IONIQ 5",
+      "Ioniq 5 N",
+      "Ioniq 5 XRT"
+    ],
+    "make": "Hyundai",
+    "maker": "Hyundai Motor Company (Ulsan, South Korea; Bryan County, Georgia)",
+    "country": "South Korea / United States",
+    "years": "2021–present",
+    "start": 2021,
+    "end": null,
+    "shop": null,
+    "body": "4-door electric crossover",
+    "engine": "1 or 2 electric motors",
+    "drive": "Rear-wheel drive or all-wheel drive",
+    "gearbox": "Single-speed",
+    "specsFor": "2026 Ioniq 5 SEL RWD, 84.0-kWh battery",
+    "power": {
+      "hp": 225,
+      "note": "With 258 lb-ft",
+      "src": "https://www.edmunds.com/hyundai/ioniq-5/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2007,
+      "lb": 4425,
+      "note": "Curb, SEL RWD",
+      "src": "https://www.edmunds.com/hyundai/ioniq-5/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced figure for this version"
+    },
+    "top": {
+      "na": "No sourced figure for this version"
+    },
+    "mpg": {
+      "combined": 114,
+      "city": 129,
+      "hwy": 100,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "EPA, 2026 SEL RWD, with 318 miles of range (via Edmunds)",
+      "src": "https://www.edmunds.com/hyundai/ioniq-5/2026/features-specs/"
+    },
+    "built": {
+      "count": 148492,
+      "approx": false,
+      "note": "US sales, 2021–2025",
+      "src": "https://en.wikipedia.org/wiki/Hyundai_Ioniq_5"
+    },
+    "versions": [
+      {
+        "name": "SEL RWD",
+        "detail": "The 84.0-kWh long-range battery"
+      },
+      {
+        "name": "XRT",
+        "detail": "Off-road trim with 2 motors, from the 2025 model year",
+        "power": {
+          "hp": 320,
+          "note": "Dual motors",
+          "src": "https://en.wikipedia.org/wiki/Hyundai_Ioniq_5"
+        }
+      },
+      {
+        "name": "Ioniq 5 N",
+        "detail": "Makes 601 hp normally; $59,900 before destination",
+        "power": {
+          "hp": 641,
+          "note": "With N Grin Boost, for 10 seconds",
+          "src": "https://en.wikipedia.org/wiki/Hyundai_Ioniq_5"
+        },
+        "top": {
+          "mph": 162,
+          "kind": "claimed",
+          "note": "260 km/h",
+          "src": "https://en.wikipedia.org/wiki/Hyundai_Ioniq_5"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Genesis GV60",
+        "id": "genesis-gv60"
+      }
+    ],
+    "quick": "Hyundai's first car on its E-GMP electric platform, a square-cut crossover that was World Car of the Year for 2022 and led to the 641-hp Ioniq 5 N.",
+    "story": [
+      "Hyundai revealed the Ioniq 5 on February 23, 2021, as the first model on its Electric Global Modular Platform, or E-GMP, which uses an 800-volt system. Batteries have ranged from 58 kWh to 84 kWh, and the car won 3 of the 2022 World Car Awards: World Car of the Year, World Electric Vehicle of the Year and World Car Design of the Year. A facelift was revealed on March 3, 2024, and an off-road XRT with 320 hp followed for the 2025 model year.",
+      "Hyundai began building the Ioniq 5 for the US at its new Metaplant America in Bryan County, Georgia, in 2024, alongside production in Ulsan, South Korea, and US sales reached 47,039 in 2025. The range now runs from a $35,000 SE Standard Range to the Ioniq 5 N, which makes 601 hp, or 641 hp for 10 seconds with N Grin Boost, and tops out at 162 mph (260 km/h). The gray Ioniq 5 XRT in the photo sat on Hyundai's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A gray Ioniq 5 XRT at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "hyundai-ioniq-6",
+    "family": null,
+    "name": "Hyundai Ioniq 6",
+    "aka": [
+      "IONIQ 6",
+      "Ioniq 6 N"
+    ],
+    "make": "Hyundai",
+    "maker": "Hyundai Motor Company (Asan, South Korea)",
+    "country": "South Korea",
+    "years": "2022–present",
+    "start": 2022,
+    "end": null,
+    "shop": null,
+    "body": "4-door electric sedan",
+    "engine": "1 or 2 electric motors",
+    "drive": "Rear-wheel drive or all-wheel drive",
+    "gearbox": "Single-speed",
+    "specsFor": "2025 Ioniq 6 SE Standard Range, 53.0-kWh battery",
+    "power": {
+      "hp": 149,
+      "note": "With 258 lb-ft",
+      "src": "https://www.edmunds.com/hyundai/ioniq-6/2025/features-specs/"
+    },
+    "weight": {
+      "kg": 1785,
+      "lb": 3935,
+      "note": "Curb",
+      "src": "https://www.edmunds.com/hyundai/ioniq-6/2025/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced figure for this version"
+    },
+    "top": {
+      "na": "No sourced figure for this version"
+    },
+    "mpg": {
+      "combined": 135,
+      "city": 151,
+      "hwy": 120,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "EPA, 2025 SE Standard Range, with 240 miles of range (via Edmunds)",
+      "src": "https://www.edmunds.com/hyundai/ioniq-6/2025/features-specs/"
+    },
+    "built": {
+      "count": 35741,
+      "approx": false,
+      "note": "US sales, 2023–2025",
+      "src": "https://en.wikipedia.org/wiki/Hyundai_Ioniq_6"
+    },
+    "versions": [
+      {
+        "name": "SE Standard Range",
+        "detail": "Single motor and the 53.0-kWh battery"
+      },
+      {
+        "name": "AWD Long Range",
+        "detail": "Dual motors and a 77.4-kWh battery, before the facelift",
+        "power": {
+          "hp": 321,
+          "note": "",
+          "src": "https://en.wikipedia.org/wiki/Hyundai_Ioniq_6"
+        }
+      },
+      {
+        "name": "Ioniq 6 N",
+        "detail": "Makes 601 hp normally; US sales start in spring 2027",
+        "power": {
+          "hp": 641,
+          "note": "With N Grin Boost, for up to 10 seconds",
+          "src": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001068"
+        },
+        "zero60": {
+          "sec": 3.2,
+          "kind": "claimed",
+          "note": "Hyundai's estimate, with N Launch Control and N Grin Boost",
+          "src": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001068"
+        },
+        "top": {
+          "mph": 160,
+          "kind": "claimed",
+          "note": "Hyundai's figure",
+          "src": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001068"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "quick": "Hyundai's streamlined electric sedan, with a drag coefficient of just 0.21, named World Car of the Year for 2023, and the basis of the 641-hp Ioniq 6 N.",
+    "story": [
+      "Based on the Prophecy concept of 2020, the Ioniq 6 was unveiled at the Busan motor show in July 2022 on the same E-GMP platform as the Ioniq 5, and is built in Asan, South Korea. Its curved shape gives it a drag coefficient of 0.21. It was named World Car of the Year for 2023. Versions ran from a 149-hp, 53-kWh single-motor car to a 321-hp dual-motor model, and a facelift with new front and rear ends was revealed at the Seoul Mobility Show on April 3, 2025.",
+      "The Ioniq 6 N followed at the Goodwood Festival of Speed on July 10, 2025. Like the Ioniq 5 N, it makes 601 hp, or 641 hp for up to 10 seconds with N Grin Boost, from an 84.0-kWh battery, with 568 lb-ft. Hyundai quotes about 3.2 seconds to 60 mph and up to 160 mph. It made its North American debut at the Los Angeles show in November 2025, and its US launch has since moved to spring 2027. Hyundai sold 10,478 Ioniq 6s in the US in 2025. The light-blue Ioniq 6 N in the photo was back on Hyundai's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A light-blue Ioniq 6 N at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "hyundai-elantra-cn8",
+    "family": null,
+    "name": "Hyundai Elantra (CN8)",
+    "aka": [
+      "Hyundai Avante",
+      "Elantra Hybrid"
+    ],
+    "make": "Hyundai",
+    "maker": "Hyundai Motor Company",
+    "country": "South Korea",
+    "years": "2026–present",
+    "start": 2026,
+    "end": null,
+    "shop": null,
+    "body": "4-door compact sedan",
+    "engine": "2.0-liter inline-4 or 1.6-liter inline-4 hybrid",
+    "drive": "Front-wheel drive",
+    "gearbox": "IVT (Hyundai's CVT); 6-speed dual-clutch in the hybrid",
+    "specsFor": "2027 Elantra, 2.0 gas",
+    "power": {
+      "hp": 147,
+      "note": "With 132 lb-ft",
+      "src": "https://www.autoevolution.com/news/2027-hyundai-elantra-officially-unveiled-in-los-angeles-it-s-longer-wider-taller-smarter-278696.html"
+    },
+    "weight": {
+      "na": "No published curb weight yet"
+    },
+    "zero60": {
+      "na": "No road test yet"
+    },
+    "top": {
+      "na": "Hyundai hasn't published one"
+    },
+    "mpg": {
+      "na": "No EPA rating yet"
+    },
+    "built": {
+      "na": "Korean sales began in August 2026; no totals yet"
+    },
+    "versions": [
+      {
+        "name": "2.0 gas",
+        "detail": "Carried over from the last Elantra"
+      },
+      {
+        "name": "Hybrid",
+        "detail": "Sold as a 2028 model in the US, with a 6-speed dual-clutch",
+        "power": {
+          "hp": 155,
+          "note": "Combined",
+          "src": "https://www.autoevolution.com/news/2027-hyundai-elantra-officially-unveiled-in-los-angeles-it-s-longer-wider-taller-smarter-278696.html"
+        }
+      },
+      {
+        "name": "Elantra N",
+        "detail": "Planned, with a new turbocharged 2.5-liter 4-cylinder"
+      }
+    ],
+    "predecessor": {
+      "name": "Hyundai Elantra (CN7)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The eighth-generation Elantra, revealed in Busan in June 2026 and shown for North America at the 2026 Los Angeles Auto Show: bigger and sharper-edged, with a 147-hp 2.0 and a new 155-hp hybrid.",
+    "story": [
+      "Hyundai unveiled the eighth-generation Elantra, sold as the Avante in Korea, at the Busan International Mobility Show on June 26, 2026, and Korean sales began that August. Compared with the outgoing car, it is 3.4 inches (85 mm) longer, 1.2 inches (30 mm) wider and 0.4 inches (10 mm) taller, on a wheelbase 1.2 inches longer. Hyundai calls the look Art of Steel: the front end takes its cue from the Ioniq V concept, and the lights form an H.",
+      "For North America, Hyundai unveiled it at the Los Angeles Auto Show in November 2026, near its US headquarters. The gas car keeps a 147-hp, 2.0-liter 4-cylinder with Hyundai's IVT, a CVT, and a new hybrid, sold as a 2028 model in the US, makes 155 hp through a 6-speed dual-clutch. An Elantra N with a new turbocharged 2.5-liter is planned. Inside, a 12.9-inch touchscreen runs Pleos Connect, with physical knobs for the climate and audio. The new Elantra reaches the US in 2027, with prices still to come; Hyundai sold 148,200 Elantras in the US in 2025. The gray Elantra in the photo sat among the new cars on Hyundai's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A gray 2027 Elantra at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "genesis-gv80",
+    "family": null,
+    "name": "Genesis GV80",
+    "aka": [
+      "GV80 Coupe"
+    ],
+    "make": "Genesis",
+    "maker": "Hyundai Motor Group (Ulsan, South Korea)",
+    "country": "South Korea",
+    "years": "2020–present",
+    "start": 2020,
+    "end": null,
+    "shop": null,
+    "body": "4-door midsize luxury SUV, also as a coupe-SUV",
+    "engine": "2.5-liter turbo inline-4 or 3.5-liter turbo V6",
+    "drive": "Rear-wheel drive or all-wheel drive",
+    "gearbox": "8-speed automatic",
+    "specsFor": "2026 GV80 3.5T Prestige AWD",
+    "power": {
+      "hp": 375,
+      "note": "3.5T V6, with 391 lb-ft",
+      "src": "https://www.edmunds.com/genesis/gv80/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2418,
+      "lb": 5330,
+      "note": "Curb, 3.5T Prestige AWD, as listed by Edmunds",
+      "src": "https://www.edmunds.com/genesis/gv80/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Genesis hasn't published one"
+    },
+    "mpg": {
+      "combined": 19,
+      "city": 16,
+      "hwy": 22,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 3.5T Prestige AWD (via Edmunds)",
+      "src": "https://www.edmunds.com/genesis/gv80/2026/features-specs/"
+    },
+    "built": {
+      "count": 83352,
+      "approx": false,
+      "note": "US sales, 2020–2024",
+      "src": "https://en.wikipedia.org/wiki/Genesis_GV80"
+    },
+    "versions": [
+      {
+        "name": "3.5T",
+        "detail": "Turbo V6"
+      },
+      {
+        "name": "2.5T",
+        "detail": "Turbo 4-cylinder",
+        "power": {
+          "hp": 300,
+          "note": "",
+          "src": "https://en.wikipedia.org/wiki/Genesis_GV80"
+        }
+      },
+      {
+        "name": "GV80 Coupe 3.5T e-S/C",
+        "detail": "Adds a 48-volt electric supercharger",
+        "power": {
+          "hp": 409,
+          "note": "",
+          "src": "https://en.wikipedia.org/wiki/Genesis_GV80"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "quick": "Genesis's first SUV, launched in 2020 on a rear-wheel-drive platform with turbo 4- and 6-cylinder engines, and since 2023 also offered as the sleeker GV80 Coupe.",
+    "story": [
+      "Previewed by a concept at the 2017 New York auto show, the GV80 was unveiled in January 2020 as Genesis's first SUV. It rides on Hyundai's rear-wheel-drive M3 platform and is built in Ulsan, South Korea. US sales began in November 2020 with a 300-hp, 2.5-liter turbo 4-cylinder and a 375-hp, 3.5-liter turbo V6; Korea also got a diesel.",
+      "A facelift and a new body, the GV80 Coupe, were unveiled together on September 27, 2023. The Coupe's top engine adds a 48-volt electric supercharger to the 3.5 turbo for 409 hp. US sales of the GV80 reached 24,301 in 2024, and a 2026 GV80 2.5T starts at $57,700. The green GV80 in the photo sat on Genesis's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A green GV80 at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "genesis-gv70",
+    "family": null,
+    "name": "Genesis GV70",
+    "aka": [
+      "Electrified GV70"
+    ],
+    "make": "Genesis",
+    "maker": "Hyundai Motor Group (Ulsan, South Korea; Montgomery, Alabama)",
+    "country": "South Korea / United States",
+    "years": "2020–present",
+    "start": 2020,
+    "end": null,
+    "shop": null,
+    "body": "4-door compact luxury SUV",
+    "engine": "2.5-liter turbo inline-4, 3.5-liter turbo V6 or 2 electric motors",
+    "drive": "All-wheel drive",
+    "gearbox": "8-speed automatic; single-speed (Electrified)",
+    "specsFor": "2026 GV70 2.5T Advanced AWD",
+    "power": {
+      "hp": 300,
+      "note": "2.5T, with 311 lb-ft",
+      "src": "https://www.edmunds.com/genesis/gv70/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1965,
+      "lb": 4332,
+      "note": "Curb, 2.5T Advanced",
+      "src": "https://www.edmunds.com/genesis/gv70/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Genesis hasn't published one"
+    },
+    "mpg": {
+      "combined": 22,
+      "city": 20,
+      "hwy": 26,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 2.5T Advanced AWD (via Edmunds)",
+      "src": "https://www.edmunds.com/genesis/gv70/2026/features-specs/"
+    },
+    "built": {
+      "count": 81134,
+      "approx": false,
+      "note": "US sales of the gas GV70, 2021–2024",
+      "src": "https://en.wikipedia.org/wiki/Genesis_GV70"
+    },
+    "versions": [
+      {
+        "name": "2.5T",
+        "detail": "Turbo 4-cylinder"
+      },
+      {
+        "name": "3.5T",
+        "detail": "Turbo V6",
+        "power": {
+          "hp": 375,
+          "note": "",
+          "src": "https://en.wikipedia.org/wiki/Genesis_GV70"
+        }
+      },
+      {
+        "name": "Electrified GV70",
+        "detail": "Battery grew from 77.4 to 84 kWh in 2024",
+        "power": {
+          "hp": 429,
+          "note": "Dual motors",
+          "src": "https://en.wikipedia.org/wiki/Genesis_GV70"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "quick": "Genesis's compact luxury SUV, launched in December 2020 and named MotorTrend's SUV of the Year for 2022, with turbo 4- and 6-cylinder engines and an electric version.",
+    "story": [
+      "Genesis launched the GV70 on December 8, 2020, with a film streamed online, as a smaller sister to the GV80. It uses the same pair of engines: a 300-hp, 2.5-liter turbo 4-cylinder and a 375-hp, 3.5-liter turbo V6. MotorTrend named it its SUV of the Year for 2022. The Electrified GV70, revealed at Auto Guangzhou on November 19, 2021, has 2 motors and 429 hp, and its battery grew from 77.4 kWh to 84 kWh in 2024.",
+      "A facelift was unveiled on April 26, 2024. GV70s for the US are built in Montgomery, Alabama, as well as in Ulsan, South Korea. US sales of the gas GV70 reached 26,944 in 2024, and a 2026 GV70 2.5T starts at $48,985. The gray GV70 in the photo sat on Genesis's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A gray GV70 at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "genesis-g70",
+    "family": null,
+    "name": "Genesis G70",
+    "aka": [
+      "G70 Shooting Brake"
+    ],
+    "make": "Genesis",
+    "maker": "Hyundai Motor Group (Ulsan, South Korea)",
+    "country": "South Korea",
+    "years": "2017–present",
+    "start": 2017,
+    "end": null,
+    "shop": null,
+    "body": "4-door compact sports sedan; also a wagon outside the US",
+    "engine": "2.0- or 2.5-liter turbo inline-4 or 3.3-liter turbo V6",
+    "drive": "Rear-wheel drive or all-wheel drive",
+    "gearbox": "8-speed automatic; 6-speed manual until 2021",
+    "specsFor": "2026 G70 3.3T Sport Prestige AWD",
+    "power": {
+      "hp": 368,
+      "note": "3.3T V6, with 376 lb-ft",
+      "src": "https://www.edmunds.com/genesis/g70/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1843,
+      "lb": 4063,
+      "note": "Curb, 3.3T Sport Prestige AWD",
+      "src": "https://www.edmunds.com/genesis/g70/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Genesis hasn't published one"
+    },
+    "mpg": {
+      "combined": 19,
+      "city": 17,
+      "hwy": 23,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 3.3T Sport Prestige AWD (via Edmunds)",
+      "src": "https://www.edmunds.com/genesis/g70/2026/features-specs/"
+    },
+    "built": {
+      "count": 81480,
+      "approx": false,
+      "note": "US sales, 2018–2025",
+      "src": "https://en.wikipedia.org/wiki/Genesis_G70"
+    },
+    "versions": [
+      {
+        "name": "3.3T",
+        "detail": "Turbo V6; 365 hp before the facelift"
+      },
+      {
+        "name": "2.5T",
+        "detail": "Replaced the 2.0T from 2023",
+        "power": {
+          "hp": 300,
+          "note": "",
+          "src": "https://en.wikipedia.org/wiki/Genesis_G70"
+        }
+      },
+      {
+        "name": "2.0T",
+        "detail": "Offered with a 6-speed manual and rear drive in North America until the 2022 model year",
+        "power": {
+          "hp": 252,
+          "note": "",
+          "src": "https://en.wikipedia.org/wiki/Genesis_G70"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "quick": "Genesis's compact rear-drive sports sedan, which won both MotorTrend Car of the Year and North American Car of the Year for 2019, and was once offered with a manual.",
+    "story": [
+      "Genesis launched the G70 in Seoul's Olympic Park on September 15, 2017. Built in Ulsan on Hyundai's rear-wheel-drive M2 platform, it arrived with a 252-hp, 2.0-liter turbo 4-cylinder and a 365-hp, 3.3-liter turbo V6, and in North America the rear-drive 2.0 could be had with a 6-speed manual. It won the 2019 MotorTrend Car of the Year and the 2019 North American Car of the Year.",
+      "A facelift was announced on September 8, 2020, and reached the US as a 2022 model, the year the manual was dropped; the V6 rose to 368 hp. A wagon, the G70 Shooting Brake, was added for Europe in 2021, and a 300-hp, 2.5-liter turbo replaced the 2.0 from 2023. US sales were 10,863 in 2025, and a 2026 G70 2.5T starts at $43,450. The white G70 in the photo sat on Genesis's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A white G70 at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "genesis-g80-rg3",
+    "family": null,
+    "name": "Genesis G80 (RG3)",
+    "aka": [
+      "Electrified G80"
+    ],
+    "make": "Genesis",
+    "maker": "Hyundai Motor Group (Ulsan, South Korea)",
+    "country": "South Korea",
+    "years": "2020–present",
+    "start": 2020,
+    "end": null,
+    "shop": null,
+    "body": "4-door midsize luxury sedan",
+    "engine": "2.5-liter turbo inline-4 or 3.5-liter turbo V6; electric until 2025",
+    "drive": "Rear-wheel drive or all-wheel drive",
+    "gearbox": "8-speed automatic",
+    "specsFor": "G80 3.5T Sport Prestige AWD",
+    "power": {
+      "hp": 375,
+      "note": "3.5T V6, with 391 lb-ft",
+      "src": "https://www.edmunds.com/genesis/g80/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2095,
+      "lb": 4619,
+      "note": "Curb, 3.5T Sport Prestige",
+      "src": "https://www.edmunds.com/genesis/g80/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Genesis hasn't published one"
+    },
+    "mpg": {
+      "combined": 19,
+      "city": 16,
+      "hwy": 24,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2025 3.5T Sport Prestige (via Edmunds)",
+      "src": "https://www.edmunds.com/genesis/g80/2025/features-specs/"
+    },
+    "built": {
+      "count": 18084,
+      "approx": false,
+      "note": "US sales of the gas G80, 2021–2024",
+      "src": "https://en.wikipedia.org/wiki/Genesis_G80"
+    },
+    "versions": [
+      {
+        "name": "3.5T",
+        "detail": "Turbo V6"
+      },
+      {
+        "name": "2.5T",
+        "detail": "Turbo 4-cylinder",
+        "power": {
+          "hp": 300,
+          "note": "",
+          "src": "https://en.wikipedia.org/wiki/Genesis_G80"
+        }
+      },
+      {
+        "name": "Electrified G80",
+        "detail": "Dual motors; dropped in August 2025",
+        "power": {
+          "hp": 365,
+          "note": "",
+          "src": "https://en.wikipedia.org/wiki/Genesis_G80"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Genesis G80 (DH)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The third-generation G80, Genesis's midsize luxury sedan since 2020, with turbo 4- and 6-cylinder engines; an electric version ran until 2025.",
+    "story": [
+      "The G80 began as the second-generation Hyundai Genesis sedan and took its new name in 2016, when Genesis became Hyundai's separate luxury division. The third generation was revealed in an online livestream on March 30, 2020, and went on sale in the US that summer. Built in Ulsan, South Korea, it uses the same 300-hp, 2.5-liter turbo 4-cylinder and 375-hp, 3.5-liter turbo V6 as the GV80.",
+      "A facelift was revealed on December 14, 2023, for the 2024 model year. The Electrified G80, with 2 motors and 365 hp, found few buyers in the US, 77 in the first half of 2025, and Genesis dropped it that August. US sales of the gas G80 were 3,758 in 2024, and a 2026 G80 2.5T AWD starts at $58,450. The dark gray G80 in the photo sat on Genesis's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A dark gray G80 at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "genesis-gv90",
+    "family": null,
+    "name": "Genesis GV90",
+    "aka": [
+      "GV90 Neolun",
+      "Genesis Neolun"
+    ],
+    "make": "Genesis",
+    "maker": "Hyundai Motor Group (Ulsan, South Korea)",
+    "country": "South Korea",
+    "years": "2026–present",
+    "start": 2026,
+    "end": null,
+    "shop": null,
+    "body": "4-door full-size electric SUV",
+    "engine": "2 electric motors",
+    "drive": "All-wheel drive",
+    "gearbox": "Single-speed",
+    "specsFor": "GV90, Genesis's figures",
+    "power": {
+      "hp": 657,
+      "note": "With 590 lb-ft",
+      "src": "https://www.motor1.com/news/805518/2027-genesis-gv90-horsepower-price-details/"
+    },
+    "weight": {
+      "na": "Genesis hasn't published a curb weight"
+    },
+    "zero60": {
+      "na": "Genesis hasn't published one"
+    },
+    "top": {
+      "na": "Genesis hasn't published one"
+    },
+    "mpg": {
+      "na": "No EPA rating yet; Genesis estimates about 311 miles of range for the 7-seater"
+    },
+    "built": {
+      "na": "Launched in Korea in November 2026; no totals yet"
+    },
+    "versions": [
+      {
+        "name": "GV90",
+        "detail": "Seats 7; about 311 miles of range, per Genesis"
+      },
+      {
+        "name": "GV90 Neolun",
+        "detail": "Coach doors; up to 286 miles (460 km) of range on 24-inch wheels, per Genesis"
+      },
+      {
+        "name": "Neolun Executive Suite",
+        "detail": "Seats 4"
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "quick": "Genesis's flagship electric SUV, 208.1 inches long with a 123.5-kWh battery and 657 hp, also offered as the GV90 Neolun with rear-hinged coach doors.",
+    "story": [
+      "The GV90 grew out of the Neolun concept that Genesis showed at the New York and Busan auto shows in 2024. The production model was unveiled on August 19, 2026, in South Korea and at San Francisco's Palace of Fine Arts at the same time. It is built in Hyundai's new EV plant in Ulsan, on the eMP platform rather than the E-GMP under the GV60. It is 208.1 inches (5,285 mm) long on a 127.8-inch wheelbase, and its 2 motors give 657 hp and 590 lb-ft from a 123.5-kWh battery, the largest in any Hyundai Motor Group EV so far.",
+      "The Neolun versions add the Neolun Arch Gate, rear-hinged coach doors with no pillar between front and rear, and the Executive Suite has just 4 seats. Genesis estimates about 311 miles (500 km) of range for the 7-seater. It launched in Korea on November 10, 2026, priced from 139.5 million won (about $104,000) for the 7-seater and 189.9 million won (about $141,500) for the Neolun, and the US launch is due in early 2027. The white GV90 in the photo sat on Genesis's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A white GV90 at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "genesis-gv60",
+    "family": null,
+    "name": "Genesis GV60",
+    "aka": [
+      "GV60 Magma"
+    ],
+    "make": "Genesis",
+    "maker": "Hyundai Motor Group (Ulsan, South Korea)",
+    "country": "South Korea",
+    "years": "2021–present",
+    "start": 2021,
+    "end": null,
+    "shop": null,
+    "body": "4-door electric compact crossover",
+    "engine": "1 or 2 electric motors",
+    "drive": "Rear-wheel drive or all-wheel drive",
+    "gearbox": "Single-speed",
+    "specsFor": "2026 GV60 Advanced AWD",
+    "power": {
+      "hp": 314,
+      "note": "With 446 lb-ft",
+      "src": "https://www.edmunds.com/genesis/gv60/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2173,
+      "lb": 4791,
+      "note": "Curb",
+      "src": "https://www.edmunds.com/genesis/gv60/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Genesis hasn't published one"
+    },
+    "mpg": {
+      "combined": 96,
+      "city": 102,
+      "hwy": 89,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "EPA, 2026 GV60, with 267 miles of range (via Edmunds)",
+      "src": "https://www.edmunds.com/genesis/gv60/2026/features-specs/"
+    },
+    "built": {
+      "count": 7856,
+      "approx": false,
+      "note": "US sales, 2022–2024",
+      "src": "https://en.wikipedia.org/wiki/Genesis_GV60"
+    },
+    "versions": [
+      {
+        "name": "Advanced AWD",
+        "detail": "Dual motors and an 84.0-kWh battery"
+      },
+      {
+        "name": "Performance AWD",
+        "detail": "The quickest GV60 before the Magma",
+        "power": {
+          "hp": 429,
+          "note": "",
+          "src": "https://en.wikipedia.org/wiki/Genesis_GV60"
+        }
+      },
+      {
+        "name": "GV60 Magma",
+        "detail": "About 600 hp normally; from $69,950",
+        "power": {
+          "hp": 641,
+          "note": "With Boost",
+          "src": "https://www.theautochannel.com/news/2026/07/29/1697666-genesis-reveals-u-s-pricing-for-gv60-magma-brand-s.html"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Hyundai Ioniq 5",
+        "id": "hyundai-ioniq-5"
+      }
+    ],
+    "quick": "Genesis's first model on Hyundai's E-GMP electric platform, a compact crossover that can recognize its driver's face, and the base for the 641-hp GV60 Magma, the brand's first high-performance car.",
+    "story": [
+      "Revealed on August 19, 2021, the GV60 was Genesis's first model on E-GMP, the platform under the Hyundai Ioniq 5 and Kia EV6, and it is built in Ulsan, South Korea. Its Face Connect system recognizes the driver's face to unlock the doors and set the seat, steering wheel and mirrors. Outputs run from 225 hp with 1 motor to 429 hp for the dual-motor Performance, and a facelift was announced on January 6, 2025.",
+      "The GV60 Magma, revealed on November 20, 2025, is Genesis's first high-performance model. Its 2 motors make about 600 hp, or up to 641 hp with Boost. US pricing, announced on July 29, 2026, starts at $69,950, with sales first at select retailers in California and New York. A regular 2026 GV60 starts at $52,525. The orange GV60 Magma in the photo sat on Genesis's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "An orange GV60 Magma at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "kia-telluride-2nd-gen",
+    "family": null,
+    "name": "Kia Telluride (second generation)",
+    "aka": [
+      "Telluride Hybrid",
+      "Telluride X-Pro",
+      "Telluride X-Line"
+    ],
+    "make": "Kia",
+    "maker": "Kia Corporation (West Point, Georgia)",
+    "country": "South Korea / United States",
+    "years": "2026–present",
+    "start": 2026,
+    "end": null,
+    "shop": null,
+    "body": "4-door 3-row SUV",
+    "engine": "2.5-liter turbo inline-4, gas or hybrid",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "8-speed automatic",
+    "specsFor": "2027 Telluride X-Line EX AWD",
+    "power": {
+      "hp": 274,
+      "note": "2.5 turbo, with 311 lb-ft",
+      "src": "https://www.edmunds.com/kia/telluride/2027/features-specs/"
+    },
+    "weight": {
+      "kg": 2152,
+      "lb": 4744,
+      "note": "Curb, X-Line EX AWD",
+      "src": "https://www.edmunds.com/kia/telluride/2027/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Kia hasn't published one"
+    },
+    "mpg": {
+      "combined": 20,
+      "city": 18,
+      "hwy": 24,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2027 X-Line EX AWD (via Edmunds)",
+      "src": "https://www.edmunds.com/kia/telluride/2027/features-specs/"
+    },
+    "built": {
+      "na": "Deliveries began in early 2026; Kia reports Telluride sales as one total"
+    },
+    "versions": [
+      {
+        "name": "2.5 turbo",
+        "detail": "Replaced the old 3.8 V6; tows up to 5,000 lb"
+      },
+      {
+        "name": "Hybrid",
+        "detail": "The same turbo 4-cylinder hybrid as the Hyundai Palisade",
+        "power": {
+          "hp": 329,
+          "note": "With 339 lb-ft",
+          "src": "https://en.wikipedia.org/wiki/Kia_Telluride"
+        }
+      },
+      {
+        "name": "X-Pro",
+        "detail": "Off-road package with 9.1 inches of ground clearance; not offered on the hybrid"
+      }
+    ],
+    "predecessor": {
+      "name": "Kia Telluride (first generation)",
+      "id": null
+    },
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Hyundai Palisade (LX3)",
+        "id": "hyundai-palisade-lx3"
+      }
+    ],
+    "quick": "The second-generation Telluride, Kia's American-built 3-row SUV, revealed at the 2025 Los Angeles Auto Show with a turbo 4-cylinder in place of the V6 and its first hybrid.",
+    "story": [
+      "The first Telluride was revealed at the Detroit auto show in January 2019 as a 2020 model, and it was named both World Car of the Year and MotorTrend's SUV of the Year for 2020. Kia sold 123,281 in the US in 2025, its best year yet. The second generation was revealed online on November 10, 2025, and shown in public at the Los Angeles Auto Show 10 days later. Kia skipped the 2026 model year, and deliveries of the 2027 model began in early 2026.",
+      "Like the first, it is built in West Point, Georgia; the first Telluride Hybrid off the line, on February 24, 2026, was the plant's 5,000,000th vehicle. A 274-hp, 2.5-liter turbo 4-cylinder replaces the old 3.8 V6, and the hybrid version of the same engine makes 329 hp and 339 lb-ft, the same figures as the hybrid in its Hyundai cousin, the Palisade. The X-Pro package adds 9.1 inches of ground clearance. A 2027 Telluride LX starts at $39,190. The sand-colored Telluride in the photo sat on Kia's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A sand-colored 2027 Telluride at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "kia-ev9",
+    "family": null,
+    "name": "Kia EV9",
+    "aka": [
+      "EV9 GT",
+      "EV9 GT-Line"
+    ],
+    "make": "Kia",
+    "maker": "Kia Corporation (Gwangmyeong, South Korea; West Point, Georgia)",
+    "country": "South Korea / United States",
+    "years": "2023–present",
+    "start": 2023,
+    "end": null,
+    "shop": null,
+    "body": "4-door 3-row electric SUV",
+    "engine": "1 or 2 electric motors",
+    "drive": "Rear-wheel drive or all-wheel drive",
+    "gearbox": "Single-speed",
+    "specsFor": "2026 EV9 GT-Line AWD, 99.8-kWh battery",
+    "power": {
+      "hp": 379,
+      "note": "With 516 lb-ft",
+      "src": "https://www.edmunds.com/kia/ev9/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2636,
+      "lb": 5811,
+      "note": "Curb, GT-Line AWD",
+      "src": "https://www.edmunds.com/kia/ev9/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Kia hasn't published one"
+    },
+    "mpg": {
+      "combined": 82,
+      "city": 92,
+      "hwy": 72,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "EPA, 2026 GT-Line, with 280 miles of range (via Edmunds)",
+      "src": "https://www.edmunds.com/kia/ev9/2026/features-specs/"
+    },
+    "built": {
+      "count": 38186,
+      "approx": false,
+      "note": "US sales, 2023–2025",
+      "src": "https://en.wikipedia.org/wiki/Kia_EV9"
+    },
+    "versions": [
+      {
+        "name": "GT-Line AWD",
+        "detail": "Dual motors and the 99.8-kWh battery"
+      },
+      {
+        "name": "Standard Range RWD",
+        "detail": "Single motor and a 76.1-kWh battery",
+        "power": {
+          "hp": 215,
+          "note": "",
+          "src": "https://en.wikipedia.org/wiki/Kia_EV9"
+        }
+      },
+      {
+        "name": "GT",
+        "detail": "The high-performance version, released in November 2024"
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "quick": "Kia's 3-row electric SUV, shown as a concept at the 2021 Los Angeles Auto Show, built in Georgia since 2024 and named World Car of the Year for 2024.",
+    "story": [
+      "Kia showed the EV9 as a concept at the Los Angeles Auto Show in November 2021 and presented the production SUV on March 14, 2023. It was the second Kia on the E-GMP electric platform, after the EV6. Batteries are 76.1 kWh or 99.8 kWh, and dual-motor versions make about 380 hp. It was named World Car of the Year for 2024.",
+      "Production began in Gwangmyeong, South Korea, and US assembly started at Kia's plant in West Point, Georgia, in May 2024. A high-performance EV9 GT followed in November 2024. US sales were 22,017 in 2024 and 15,051 in 2025, and a 2026 EV9 GT-Line starts at $71,900. The silver EV9 in the photo sat on Kia's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A silver EV9 at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "kia-ev6",
+    "family": null,
+    "name": "Kia EV6",
+    "aka": [
+      "EV6 GT",
+      "EV6 GT-Line"
+    ],
+    "make": "Kia",
+    "maker": "Kia Corporation (Hwaseong, South Korea; West Point, Georgia)",
+    "country": "South Korea / United States",
+    "years": "2021–present",
+    "start": 2021,
+    "end": null,
+    "shop": null,
+    "body": "4-door electric crossover",
+    "engine": "1 or 2 electric motors",
+    "drive": "Rear-wheel drive or all-wheel drive",
+    "gearbox": "Single-speed",
+    "specsFor": "2026 EV6 Light Long Range RWD, 84.0-kWh battery",
+    "power": {
+      "hp": 225,
+      "note": "With 258 lb-ft",
+      "src": "https://www.edmunds.com/kia/ev6/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2050,
+      "lb": 4520,
+      "note": "Curb, Light Long Range",
+      "src": "https://www.edmunds.com/kia/ev6/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced figure for this version"
+    },
+    "top": {
+      "na": "No sourced figure for this version"
+    },
+    "mpg": {
+      "combined": 114,
+      "city": 128,
+      "hwy": 101,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "EPA, 2026 Light Long Range, with 319 miles of range (via Edmunds)",
+      "src": "https://www.edmunds.com/kia/ev6/2026/features-specs/"
+    },
+    "built": {
+      "count": 74025,
+      "approx": false,
+      "note": "US sales, 2022–2025",
+      "src": "https://en.wikipedia.org/wiki/Kia_EV6"
+    },
+    "versions": [
+      {
+        "name": "Light Long Range RWD",
+        "detail": "Single motor and the 84.0-kWh battery"
+      },
+      {
+        "name": "Long Range AWD",
+        "detail": "Dual motors, before the facelift",
+        "power": {
+          "hp": 321,
+          "note": "",
+          "src": "https://en.wikipedia.org/wiki/Kia_EV6"
+        }
+      },
+      {
+        "name": "GT",
+        "detail": "Built only in Korea",
+        "power": {
+          "hp": 577,
+          "note": "",
+          "src": "https://en.wikipedia.org/wiki/Kia_EV6"
+        },
+        "top": {
+          "mph": 162,
+          "kind": "claimed",
+          "note": "260 km/h",
+          "src": "https://en.wikipedia.org/wiki/Kia_EV6"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Hyundai Ioniq 5",
+        "id": "hyundai-ioniq-5"
+      },
+      {
+        "name": "Genesis GV60",
+        "id": "genesis-gv60"
+      }
+    ],
+    "quick": "Kia's first car on the E-GMP electric platform it shares with the Hyundai Ioniq 5, a low, sleek crossover that won European Car of the Year for 2022 and spawned a 577-hp GT.",
+    "story": [
+      "Kia released the first photos of the EV6 on March 15, 2021, and launched it that August as its first car on E-GMP, the electric platform it shares with the Hyundai Ioniq 5 and Genesis GV60. It is built in Hwaseong, South Korea, and was named European Car of the Year for 2022. Batteries have ranged from 58 kWh to 84 kWh, and the twin-motor GT makes 577 hp and reaches 162 mph (260 km/h).",
+      "A facelift was revealed on May 14, 2024, and brought the 84.0-kWh battery in place of the 77.4-kWh one. From the 2025 model year, US EV6s are built in West Point, Georgia, though the GT still comes from Korea. US sales were 12,933 in 2025, and a 2026 EV6 Light starts at $37,900. The white EV6 in the photo sat on Kia's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A white EV6 at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "kia-ev3",
+    "family": null,
+    "name": "Kia EV3",
+    "aka": [
+      "EV3 GT",
+      "EV3 GT-Line"
+    ],
+    "make": "Kia",
+    "maker": "Kia Corporation (Gwangmyeong, South Korea; Monterrey, Mexico)",
+    "country": "South Korea / Mexico",
+    "years": "2024–present",
+    "start": 2024,
+    "end": null,
+    "shop": null,
+    "body": "4-door small electric SUV",
+    "engine": "1 or 2 electric motors",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "Single-speed",
+    "specsFor": "2027 EV3 Wind FWD, 81.4-kWh battery, US figures",
+    "power": {
+      "hp": 201,
+      "note": "With 209 lb-ft",
+      "src": "https://motorweek.org/this-just-in/2027-kia-ev3-starts-at-31385-top-trim-gt-at-47385/"
+    },
+    "weight": {
+      "na": "No sourced US curb weight"
+    },
+    "zero60": {
+      "na": "No sourced figure"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "na": "No sourced EPA efficiency figure; Kia quotes 321 miles of range for this version"
+    },
+    "built": {
+      "count": 118335,
+      "approx": false,
+      "note": "Global sales, 2024–2025",
+      "src": "https://en.wikipedia.org/wiki/Kia_EV3"
+    },
+    "versions": [
+      {
+        "name": "Wind FWD",
+        "detail": "The 81.4-kWh battery; 321 miles of range, per Kia"
+      },
+      {
+        "name": "Light",
+        "detail": "A 58.3-kWh battery and 221 miles of range; $31,385 with delivery"
+      },
+      {
+        "name": "AWD",
+        "detail": "Dual motors on Wind, Land and GT-Line",
+        "power": {
+          "hp": 261,
+          "note": "With 284 lb-ft",
+          "src": "https://motorweek.org/this-just-in/2027-kia-ev3-starts-at-31385-top-trim-gt-at-47385/"
+        }
+      },
+      {
+        "name": "GT",
+        "detail": "The top version, at $47,385 with delivery",
+        "power": {
+          "hp": 288,
+          "note": "With 345 lb-ft",
+          "src": "https://motorweek.org/this-just-in/2027-kia-ev3-starts-at-31385-top-trim-gt-at-47385/"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "quick": "Kia's most affordable electric vehicle in the US, a small SUV that was World Car of the Year for 2025 and reached American showrooms as a 2027 model from $31,385.",
+    "story": [
+      "Kia unveiled the EV3 on May 23, 2024, and Korean sales began that July. It uses a 400-volt version of Kia's E-GMP electric architecture, with batteries of 58.3 kWh or 81.4 kWh and up to 373 miles (600 km) of range on the European WLTP test. It was named World Car of the Year for 2025 and sold 97,649 worldwide that year.",
+      "The US version was shown at the New York auto show in April 2026 as a 2027 model, and pricing announced that August runs from $31,385 with delivery for the 201-hp Light to $47,385 for the 288-hp, all-wheel-drive GT. Kia quotes 221 miles of range for the Light and 321 miles for the long-range front-drive versions. Production in Monterrey, Mexico, began on August 4, 2026, alongside Gwangmyeong, South Korea. The white EV3 in the photo sat on Kia's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A white EV3 at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "kia-k4",
+    "family": null,
+    "name": "Kia K4",
+    "aka": [
+      "K4 Hatchback",
+      "K4 GT-Line"
+    ],
+    "make": "Kia",
+    "maker": "Kia Corporation (Monterrey, Mexico)",
+    "country": "South Korea / Mexico",
+    "years": "2024–present",
+    "start": 2024,
+    "end": null,
+    "shop": null,
+    "body": "4-door compact sedan or 5-door hatchback",
+    "engine": "2.0-liter inline-4 or 1.6-liter turbo inline-4",
+    "drive": "Front-wheel drive",
+    "gearbox": "CVT; 8-speed automatic with the turbo",
+    "specsFor": "2026 K4 LXS sedan, 2.0",
+    "power": {
+      "hp": 147,
+      "note": "With 132 lb-ft",
+      "src": "https://www.edmunds.com/kia/k4/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1341,
+      "lb": 2956,
+      "note": "Curb, LXS sedan",
+      "src": "https://www.edmunds.com/kia/k4/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Kia hasn't published one"
+    },
+    "mpg": {
+      "combined": 33,
+      "city": 29,
+      "hwy": 39,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 LXS sedan (via Edmunds)",
+      "src": "https://www.edmunds.com/kia/k4/2026/features-specs/"
+    },
+    "built": {
+      "count": 280292,
+      "approx": false,
+      "note": "US sales, 2024–2025",
+      "src": "https://en.wikipedia.org/wiki/Kia_K4"
+    },
+    "versions": [
+      {
+        "name": "2.0",
+        "detail": "With a CVT"
+      },
+      {
+        "name": "1.6 turbo",
+        "detail": "GT-Line Turbo sedan and hatchback, with an 8-speed automatic",
+        "power": {
+          "hp": 190,
+          "note": "",
+          "src": "https://en.wikipedia.org/wiki/Kia_K4"
+        }
+      },
+      {
+        "name": "Hatchback",
+        "detail": "Sold in North America from the 2026 model year"
+      }
+    ],
+    "predecessor": {
+      "name": "Kia Forte",
+      "id": null
+    },
+    "successor": null,
+    "quick": "Kia's compact sedan since 2024, the replacement for the Forte, built in Mexico and joined by a hatchback for 2026.",
+    "story": [
+      "Kia revealed the K4 at the New York auto show on March 27, 2024, as the replacement for the Forte, and surprised the crowd with a hatchback version at the same show. It is built in Monterrey, Mexico. US K4s use a 147-hp, 2.0-liter 4-cylinder with a CVT or a 190-hp, 1.6-liter turbo with an 8-speed automatic.",
+      "The K4 caught on quickly: Kia sold 139,778 in the US in 2024 and 140,514 in 2025. The hatchback went on sale in North America for the 2026 model year. A 2026 K4 LX starts at $22,290, and a GT-Line Turbo sedan at $28,390. The red K4 in the photo sat on Kia's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A red K4 at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "kia-carnival-ka4",
+    "family": null,
+    "name": "Kia Carnival (KA4)",
+    "aka": [
+      "Kia Carnival MPV",
+      "Carnival Hybrid"
+    ],
+    "make": "Kia",
+    "maker": "Kia Corporation (Gwangmyeong, South Korea)",
+    "country": "South Korea",
+    "years": "2020–present",
+    "start": 2020,
+    "end": null,
+    "shop": null,
+    "body": "4-door minivan",
+    "engine": "3.5-liter V6 or 1.6-liter turbo inline-4 hybrid",
+    "drive": "Front-wheel drive",
+    "gearbox": "8-speed automatic; 6-speed in the hybrid",
+    "specsFor": "2027 Carnival EX, 3.5 V6",
+    "power": {
+      "hp": 287,
+      "note": "3.5 V6, with 260 lb-ft",
+      "src": "https://www.edmunds.com/kia/carnival/2027/features-specs/"
+    },
+    "weight": {
+      "kg": 2143,
+      "lb": 4725,
+      "note": "Curb, EX",
+      "src": "https://www.edmunds.com/kia/carnival/2027/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Kia hasn't published one"
+    },
+    "mpg": {
+      "combined": 21,
+      "city": 18,
+      "hwy": 26,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2027 EX, V6 (via Edmunds)",
+      "src": "https://www.edmunds.com/kia/carnival/2027/features-specs/"
+    },
+    "built": {
+      "count": 210191,
+      "approx": false,
+      "note": "US sales, 2021–2025",
+      "src": "https://en.wikipedia.org/wiki/Kia_Carnival"
+    },
+    "versions": [
+      {
+        "name": "3.5 V6",
+        "detail": "From $37,490 for the LX"
+      },
+      {
+        "name": "Hybrid",
+        "detail": "From the 2025 model year; from $41,490",
+        "power": {
+          "hp": 242,
+          "note": "Combined",
+          "src": "https://www.autoevolution.com/news/2027-kia-carnival-arrives-soon-in-america-with-minor-changes-and-an-even-subtler-price-increase-272476.html"
+        },
+        "mpg": {
+          "combined": 32,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA combined",
+          "src": "https://www.autoevolution.com/news/2027-kia-carnival-arrives-soon-in-america-with-minor-changes-and-an-even-subtler-price-increase-272476.html"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Kia Sedona",
+      "id": null
+    },
+    "successor": null,
+    "quick": "Kia's fourth-generation minivan, which Kia calls an MPV, sold in the US since 2021 under the Carnival name in place of the Sedona and offered as a hybrid since 2025.",
+    "story": [
+      "Kia launched the fourth-generation Carnival in South Korea in September 2020. In the US, where the 3 earlier generations had been sold as the Sedona from 2001, it went on sale in March 2021 as a 2022 model under the global name, and Kia markets it as an MPV rather than a minivan. US Carnivals are built in Gwangmyeong, South Korea. A facelift was revealed in Korea on October 27, 2023, and for the 2025 model year the US got a 1.6-liter turbo hybrid alongside the V6.",
+      "For 2027, the V6 makes 287 hp and the hybrid 242 hp, rated at 32 mpg combined, and prices run from $37,490 for a V6 LX to $53,590 for a Hybrid SX Prestige. Sales have climbed every year since 2022, to 71,917 in the US in 2025. The Carnival in the photo is a Hybrid SX Prestige in Iceberg Green, a new color for 2027; its window sticker at the 2026 Los Angeles Auto Show showed $57,920 with options and delivery, and a 32-mpg EPA rating."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A Carnival Hybrid SX Prestige in Iceberg Green at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "kia-seltos-sp3",
+    "family": null,
+    "name": "Kia Seltos (second generation)",
+    "aka": [
+      "Seltos X-Line",
+      "Seltos Hybrid"
+    ],
+    "make": "Kia",
+    "maker": "Kia Corporation",
+    "country": "South Korea",
+    "years": "2026–present",
+    "start": 2026,
+    "end": null,
+    "shop": null,
+    "body": "4-door small SUV",
+    "engine": "2.0-liter inline-4, 1.6-liter turbo inline-4 or 1.6-liter hybrid",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "CVT; 8-speed automatic with the turbo",
+    "specsFor": "2027 Seltos X-Line S AWD, 2.0",
+    "power": {
+      "hp": 147,
+      "note": "2.0, with 132 lb-ft",
+      "src": "https://www.edmunds.com/kia/seltos/2027/features-specs/"
+    },
+    "weight": {
+      "kg": 1625,
+      "lb": 3583,
+      "note": "Curb, X-Line S AWD",
+      "src": "https://www.edmunds.com/kia/seltos/2027/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Kia hasn't published one"
+    },
+    "mpg": {
+      "combined": 28,
+      "city": 26,
+      "hwy": 30,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2027 X-Line S AWD (via Edmunds)",
+      "src": "https://www.edmunds.com/kia/seltos/2027/features-specs/"
+    },
+    "built": {
+      "na": "Just launched; Kia hasn't published totals"
+    },
+    "versions": [
+      {
+        "name": "2.0",
+        "detail": "With a CVT; from $24,990"
+      },
+      {
+        "name": "1.6 turbo",
+        "detail": "X-Line SX AWD, with an 8-speed automatic"
+      },
+      {
+        "name": "Hybrid",
+        "detail": "A 1.6 hybrid with a 6-speed dual-clutch, due in North America from late 2026"
+      }
+    ],
+    "predecessor": {
+      "name": "Kia Seltos (first generation)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The second-generation Seltos, Kia's small SUV, unveiled in December 2025 and sold in the US as a 2027 model, with a hybrid on the way.",
+    "story": [
+      "Kia unveiled the second-generation Seltos on December 10, 2025, in South Korea, India, Europe and America at the same time, and showed the US version at the New York auto show in April 2026 as a 2027 model. Its squared-off look echoes the EV9. North American Seltos use a 147-hp, 2.0-liter 4-cylinder with a CVT or a 1.6-liter turbo with an 8-speed automatic, and a hybrid with a 6-speed dual-clutch and electric all-wheel drive is due from late 2026.",
+      "The first Seltos sold steadily in the US, from 46,280 in 2020 to 56,798 in 2025. A 2027 Seltos LX starts at $24,990. The white Seltos in the photo sat on Kia's stand at the 2026 Los Angeles Auto Show, near a red one dressed as an outdoor-gear prototype, with a kayak on the roof and bikes on the back."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A white Seltos at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "subaru-forester-sl",
+    "family": null,
+    "name": "Subaru Forester (SL)",
+    "aka": [
+      "Forester Hybrid",
+      "Forester Wilderness"
+    ],
+    "make": "Subaru",
+    "maker": "Subaru Corporation (Gunma, Japan; Lafayette, Indiana)",
+    "country": "Japan / United States",
+    "years": "2024–present",
+    "start": 2024,
+    "end": null,
+    "shop": null,
+    "body": "4-door compact SUV",
+    "engine": "2.5-liter flat-4, gas or hybrid",
+    "drive": "All-wheel drive",
+    "gearbox": "CVT",
+    "specsFor": "2026 Forester Premium, 2.5",
+    "power": {
+      "hp": 180,
+      "note": "With 178 lb-ft",
+      "src": "https://www.edmunds.com/subaru/forester/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1619,
+      "lb": 3569,
+      "note": "Curb, Premium",
+      "src": "https://www.edmunds.com/subaru/forester/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Subaru hasn't published one"
+    },
+    "mpg": {
+      "combined": 29,
+      "city": 26,
+      "hwy": 33,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Premium (via Edmunds)",
+      "src": "https://www.edmunds.com/subaru/forester/2026/features-specs/"
+    },
+    "built": {
+      "count": 350591,
+      "approx": true,
+      "note": "US sales, 2024–2025; the first months include the last fifth-generation cars",
+      "src": "https://en.wikipedia.org/wiki/Subaru_Forester"
+    },
+    "versions": [
+      {
+        "name": "2.5",
+        "detail": "From $29,995"
+      },
+      {
+        "name": "Hybrid",
+        "detail": "On sale from February 2025; a Hybrid Wilderness follows for 2027"
+      },
+      {
+        "name": "Wilderness",
+        "detail": "Gets 9.3 inches of ground clearance, all-terrain tires and a 3,500-lb tow rating"
+      }
+    ],
+    "predecessor": {
+      "name": "Subaru Forester (SK)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The sixth-generation Forester, revealed at the 2023 Los Angeles Auto Show, offered as a hybrid from 2025 and, since the 2026 model year, built in Indiana for the US.",
+    "story": [
+      "Subaru revealed the sixth-generation Forester at the Los Angeles Auto Show on November 16, 2023. It stays on the Subaru Global Platform, made 10% stiffer, and US models use a 180-hp, 2.5-liter flat-4 with a CVT and all-wheel drive. A hybrid with the same 2.5-liter engine went on sale in February 2025, and a Wilderness version, with 9.3 inches of ground clearance and all-terrain tires, followed as a 2026 model.",
+      "From the 2026 model year, Foresters for the US are built at Subaru of Indiana Automotive in Lafayette, Indiana, rather than in Japan. A Forester Hybrid Wilderness was unveiled at the New York auto show on April 1, 2026, for the 2027 model year. US sales were 175,521 in 2024 and 175,070 in 2025, and a 2026 Forester starts at $29,995. The green Forester in the photo sat on Subaru's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A green Forester at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "subaru-crosstrek-3rd-gen",
+    "family": null,
+    "name": "Subaru Crosstrek (third generation)",
+    "aka": [
+      "Crosstrek Hybrid",
+      "Crosstrek Wilderness"
+    ],
+    "make": "Subaru",
+    "maker": "Subaru Corporation (Gunma, Japan; Lafayette, Indiana)",
+    "country": "Japan / United States",
+    "years": "2022–present",
+    "start": 2022,
+    "end": null,
+    "shop": null,
+    "body": "5-door small SUV",
+    "engine": "2.0- or 2.5-liter flat-4, or 2.5-liter hybrid",
+    "drive": "All-wheel drive",
+    "gearbox": "CVT",
+    "specsFor": "2026 Crosstrek Premium, 2.5",
+    "power": {
+      "hp": 180,
+      "note": "With 178 lb-ft",
+      "src": "https://www.edmunds.com/subaru/crosstrek/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1499,
+      "lb": 3304,
+      "note": "Curb, Premium",
+      "src": "https://www.edmunds.com/subaru/crosstrek/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Subaru hasn't published one"
+    },
+    "mpg": {
+      "combined": 29,
+      "city": 26,
+      "hwy": 33,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Premium (via Edmunds)",
+      "src": "https://www.edmunds.com/subaru/crosstrek/2026/features-specs/"
+    },
+    "built": {
+      "count": 532728,
+      "approx": false,
+      "note": "US sales, 2023–2025",
+      "src": "https://en.wikipedia.org/wiki/Subaru_Crosstrek"
+    },
+    "versions": [
+      {
+        "name": "2.5",
+        "detail": "Rated at 182 hp through 2025 and 180 hp from 2026"
+      },
+      {
+        "name": "Hybrid",
+        "detail": "New for 2026, built in Japan",
+        "power": {
+          "hp": 194,
+          "note": "Combined",
+          "src": "https://en.wikipedia.org/wiki/Subaru_Crosstrek"
+        }
+      },
+      {
+        "name": "Wilderness",
+        "detail": "Gets 9.3 inches of ground clearance and a 3,500-lb tow rating"
+      }
+    ],
+    "predecessor": {
+      "name": "Subaru Crosstrek (second generation)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The third-generation Crosstrek, Subaru's small all-wheel-drive SUV, offered as a rugged Wilderness and, from 2026, as a 194-hp hybrid.",
+    "story": [
+      "Subaru revealed the third-generation Crosstrek in Japan on September 15, 2022, and the North American version at the Chicago Auto Show on February 9, 2023. A Wilderness version, shown in New York that April, adds 9.3 inches of ground clearance, a 700-lb roof-rack rating and a 3,500-lb tow rating. Subaru of Indiana Automotive in Lafayette, Indiana, began building 2.5-liter Crosstreks on May 17, 2023, and for 2026 every non-hybrid US Crosstrek comes from there.",
+      "The Crosstrek Hybrid, new for 2026 and built in Japan, pairs an Atkinson-cycle 2.5-liter with an electric motor for 194 hp. US sales rose from 159,193 in 2023 to 191,724 in 2025, ahead of the Forester's 175,070. A 2026 Crosstrek starts at $26,995. The tan Crosstrek in the photo, with a roof box and yellow fog lights, sat on Subaru's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A tan Crosstrek at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "subaru-outback-7th-gen",
+    "family": null,
+    "name": "Subaru Outback (seventh generation)",
+    "aka": [
+      "Outback Wilderness",
+      "Outback XT"
+    ],
+    "make": "Subaru",
+    "maker": "Subaru Corporation",
+    "country": "Japan / United States",
+    "years": "2025–present",
+    "start": 2025,
+    "end": null,
+    "shop": null,
+    "body": "5-door crossover SUV",
+    "engine": "2.5-liter flat-4 or 2.4-liter turbo flat-4",
+    "drive": "All-wheel drive",
+    "gearbox": "CVT",
+    "specsFor": "2026 Outback Premium, 2.5",
+    "power": {
+      "hp": 180,
+      "note": "With 178 lb-ft",
+      "src": "https://www.edmunds.com/subaru/outback/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1697,
+      "lb": 3741,
+      "note": "Curb, Premium",
+      "src": "https://www.edmunds.com/subaru/outback/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Subaru hasn't published one"
+    },
+    "mpg": {
+      "combined": 27,
+      "city": 25,
+      "hwy": 31,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Premium (via Edmunds)",
+      "src": "https://www.edmunds.com/subaru/outback/2026/features-specs/"
+    },
+    "built": {
+      "na": "On sale since late 2025; no generation total yet"
+    },
+    "versions": [
+      {
+        "name": "2.5",
+        "detail": "From $34,995"
+      },
+      {
+        "name": "2.4 turbo",
+        "detail": "XT and Wilderness models",
+        "power": {
+          "hp": 260,
+          "note": "With 277 lb-ft",
+          "src": "https://media.subaru.com/pressrelease/2309/1/subaru-debuts-all-new-2026-outback-bold-new"
+        }
+      },
+      {
+        "name": "Wilderness",
+        "detail": "Turbo only, with all-terrain tires and a 3,500-lb tow rating"
+      }
+    ],
+    "predecessor": {
+      "name": "Subaru Outback (sixth generation)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The seventh-generation Outback, revealed in 2025 for the nameplate's 30th anniversary, which trades the raised-wagon look for a boxier, taller SUV shape.",
+    "story": [
+      "Subaru revealed the seventh-generation Outback at the New York auto show on April 16, 2025, 30 years after the first one went on sale; more than 3 million have been sold in the US. The raised wagon became a boxier crossover SUV with a taller roof, and it no longer shares a platform with a sedan, since the Legacy was dropped in 2025.",
+      "It keeps a familiar pair of engines: a 180-hp, 2.5-liter flat-4, or a 260-hp, 2.4-liter turbo for the XT and Wilderness models, both with a CVT and all-wheel drive. Inside, a 12.1-inch touchscreen sits beside a 12.3-inch digital gauge cluster. The new Outback went on sale in late 2025, and a 2026 Outback starts at $34,995. The black Outback in the photo sat on Subaru's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A black Outback at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "subaru-trailseeker",
+    "family": null,
+    "name": "Subaru Trailseeker",
+    "aka": [
+      "Subaru E-Outback"
+    ],
+    "make": "Subaru",
+    "maker": "Subaru Corporation, with Toyota",
+    "country": "Japan",
+    "years": "2026–present",
+    "start": 2026,
+    "end": null,
+    "shop": null,
+    "body": "5-door electric crossover",
+    "engine": "2 electric motors",
+    "drive": "All-wheel drive",
+    "gearbox": "Single-speed",
+    "specsFor": "2026 Trailseeker Premium",
+    "power": {
+      "hp": 375,
+      "note": "Dual motors",
+      "src": "https://www.edmunds.com/subaru/trailseeker/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2025,
+      "lb": 4465,
+      "note": "Curb, Premium",
+      "src": "https://www.edmunds.com/subaru/trailseeker/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Subaru hasn't published one"
+    },
+    "mpg": {
+      "combined": 117,
+      "city": 126,
+      "hwy": 107,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "EPA, 2026 Premium, with 281 miles of range (via Edmunds)",
+      "src": "https://www.edmunds.com/subaru/trailseeker/2026/features-specs/"
+    },
+    "built": {
+      "na": "Just launched; Subaru hasn't published totals"
+    },
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Toyota bZ Woodland",
+        "id": "toyota-bz-woodland"
+      },
+      {
+        "name": "Subaru Solterra",
+        "id": "subaru-solterra"
+      }
+    ],
+    "quick": "A longer, all-wheel-drive electric wagon built on the Solterra, introduced in 2025 and sold in Europe as the E-Outback; its Toyota twin is the bZ Woodland.",
+    "story": [
+      "Subaru introduced the Trailseeker on April 16, 2025, as a longer version of its electric Solterra, built on the platform Subaru and Toyota developed together. It is 4,845 mm (190.7 in) long, comes only with all-wheel drive, and can tow 3,500 lb. Toyota sells the same car as the bZ Woodland, and in Europe Subaru calls it the E-Outback.",
+      "In the US, a 2026 Trailseeker Premium has 2 motors with 375 hp, a 74.7-kWh battery and an EPA range of 281 miles, and starts at $39,995. Japanese pre-orders opened on April 9, 2026. The gray Trailseeker in the photo, with gear on its roof rack, sat on Subaru's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A gray Trailseeker at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "subaru-uncharted",
+    "family": null,
+    "name": "Subaru Uncharted",
+    "aka": [
+      "Uncharted EV"
+    ],
+    "make": "Subaru",
+    "maker": "Subaru Corporation, with Toyota (Japan)",
+    "country": "Japan",
+    "years": "2026–present",
+    "start": 2026,
+    "end": null,
+    "shop": null,
+    "body": "5-door small electric crossover",
+    "engine": "1 or 2 electric motors",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "Single-speed",
+    "specsFor": "2026 Uncharted Premium FWD",
+    "power": {
+      "hp": 221,
+      "note": "Single motor",
+      "src": "https://www.edmunds.com/subaru/uncharted/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1880,
+      "lb": 4145,
+      "note": "Curb, Premium FWD",
+      "src": "https://www.edmunds.com/subaru/uncharted/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced figure for this version"
+    },
+    "top": {
+      "na": "Subaru hasn't published one"
+    },
+    "mpg": {
+      "combined": 129,
+      "city": 140,
+      "hwy": 118,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "EPA, 2026 Premium FWD, with 308 miles of range (via Edmunds)",
+      "src": "https://www.edmunds.com/subaru/uncharted/2026/features-specs/"
+    },
+    "built": {
+      "na": "On sale since early 2026; Subaru hasn't published totals"
+    },
+    "versions": [
+      {
+        "name": "Premium FWD",
+        "detail": "Single motor; from $34,995"
+      },
+      {
+        "name": "Sport and GT",
+        "detail": "Dual motors and all-wheel drive; under 5 seconds to 60 mph, per Subaru; from $39,795",
+        "power": {
+          "hp": 338,
+          "note": "",
+          "src": "https://media.subaru.com/pressrelease/2403/1/all-new-2026-subaru-uncharted-ev-arrives-more"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Toyota C-HR (electric)",
+        "id": "toyota-c-hr-ev"
+      }
+    ],
+    "quick": "Subaru's smallest electric crossover, revealed in 2025 and sold from early 2026, nearly 7 inches shorter than the Solterra and offered with front- or all-wheel drive.",
+    "story": [
+      "Subaru unveiled the Uncharted in New York on July 17, 2025, as its first compact electric crossover. It shares its basic design with Toyota's electric C-HR and is assembled in Japan. Every version has a 74.7-kWh battery; the front-drive Premium makes 221 hp and the dual-motor Sport and GT make 338 hp, with 0 to 60 mph in under 5 seconds, according to Subaru.",
+      "It is nearly 7 inches shorter than the Solterra but still has 8.2 inches of ground clearance and more than 25 cubic feet of cargo space behind the rear seats. Prices announced in December 2025 start at $34,995, plus $1,450 for delivery, and the front-drive Premium is EPA-rated at 308 miles. The orange Uncharted in the photo sat on Subaru's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "An orange Uncharted at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "subaru-solterra",
+    "family": null,
+    "name": "Subaru Solterra",
+    "aka": [
+      "Solterra XT"
+    ],
+    "make": "Subaru",
+    "maker": "Subaru Corporation, with Toyota",
+    "country": "Japan",
+    "years": "2022–present",
+    "start": 2022,
+    "end": null,
+    "shop": null,
+    "body": "5-door electric crossover",
+    "engine": "2 electric motors",
+    "drive": "All-wheel drive",
+    "gearbox": "Single-speed",
+    "specsFor": "2026 Solterra Premium",
+    "power": {
+      "hp": 233,
+      "note": "Dual motors",
+      "src": "https://www.edmunds.com/subaru/solterra/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1994,
+      "lb": 4395,
+      "note": "Curb, Premium",
+      "src": "https://www.edmunds.com/subaru/solterra/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Subaru hasn't published one"
+    },
+    "mpg": {
+      "combined": 120,
+      "city": 131,
+      "hwy": 109,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "EPA, 2026 Premium, with 288 miles of range (via Edmunds)",
+      "src": "https://www.edmunds.com/subaru/solterra/2026/features-specs/"
+    },
+    "built": {
+      "na": "No sourced total"
+    },
+    "versions": [
+      {
+        "name": "Premium",
+        "detail": "From $38,495"
+      },
+      {
+        "name": "XT",
+        "detail": "Stronger motors, new for the 2026 facelift",
+        "power": {
+          "hp": 338,
+          "note": "",
+          "src": "https://en.wikipedia.org/wiki/Subaru_Solterra"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Toyota bZ4X",
+        "id": "toyota-bz4x"
+      }
+    ],
+    "quick": "Subaru's first electric car, co-developed with Toyota and sold since 2022 alongside the bZ4X, with a 2026 facelift that added power, battery and range.",
+    "story": [
+      "Subaru announced the Solterra name on May 11, 2021, and the car went on sale in mid-2022 as its first electric model. It is a twin of the Toyota bZ4X, built on the e-TNGA platform the 2 companies developed together, with Subaru contributing the all-wheel-drive system and work on crash safety.",
+      "A facelift for 2026, shown at the New York auto show in April 2025, brought a new front end, stronger motors with 233 hp, a 74.7-kWh battery and about 25% more range, plus a dual-motor XT with 338 hp. A 2026 Solterra Premium is EPA-rated at 288 miles and starts at $38,495. The black Solterra in the photo sat on Subaru's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A black Solterra at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "subaru-brz-zd8",
+    "family": null,
+    "name": "Subaru BRZ (ZD8)",
+    "aka": [
+      "BRZ tS"
+    ],
+    "make": "Subaru",
+    "maker": "Subaru Corporation (Ōta, Gunma, Japan)",
+    "country": "Japan",
+    "years": "2021–present",
+    "start": 2021,
+    "end": null,
+    "shop": null,
+    "body": "2-door sports coupe",
+    "engine": "2.4-liter flat-4",
+    "drive": "Rear-wheel drive",
+    "gearbox": "6-speed manual or 6-speed automatic",
+    "specsFor": "2026 BRZ tS, 6-speed manual",
+    "power": {
+      "hp": 228,
+      "note": "With 184 lb-ft",
+      "src": "https://www.edmunds.com/subaru/brz/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1293,
+      "lb": 2851,
+      "note": "Curb, tS",
+      "src": "https://www.edmunds.com/subaru/brz/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Subaru hasn't published one"
+    },
+    "mpg": {
+      "combined": 22,
+      "city": 20,
+      "hwy": 27,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 tS, manual (via Edmunds)",
+      "src": "https://www.edmunds.com/subaru/brz/2026/features-specs/"
+    },
+    "built": {
+      "count": 13760,
+      "approx": false,
+      "note": "US sales, 2022–2025",
+      "src": "https://en.wikipedia.org/wiki/Subaru_BRZ"
+    },
+    "versions": [
+      {
+        "name": "tS",
+        "detail": "Manual only; added for 2024"
+      },
+      {
+        "name": "Limited",
+        "detail": "From $35,860 with the manual"
+      }
+    ],
+    "predecessor": {
+      "name": "Subaru BRZ (first generation)",
+      "id": null
+    },
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Toyota GR86",
+        "id": "toyota-gr86-zn8"
+      }
+    ],
+    "quick": "The second-generation BRZ, Subaru's rear-drive sports coupe built alongside its Toyota twin, the GR86, with a 228-hp, 2.4-liter flat-4.",
+    "story": [
+      "The second-generation BRZ debuted on November 18, 2020, and went on sale in the US in late 2021; its Toyota twin, the GR86, followed on April 5, 2021. The 2 share a structure that borrows from the Subaru Global Platform and a 2.4-liter flat-4 that makes 228 hp at 7,000 rpm and 184 lb-ft, driving the rear wheels through a 6-speed manual or automatic.",
+      "The manual-only BRZ tS arrived for 2024. The BRZ has always sold in small numbers next to its twin: 2,882 in the US in 2025, against 9,940 GR86s. A 2026 BRZ Limited with the manual starts at $35,860. The white BRZ in the photo sat on Subaru's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A white BRZ at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "subaru-wrx-vb",
+    "family": null,
+    "name": "Subaru WRX (VB)",
+    "aka": [
+      "WRX tS"
+    ],
+    "make": "Subaru",
+    "maker": "Subaru Corporation (Ōta, Gunma, Japan)",
+    "country": "Japan",
+    "years": "2021–present",
+    "start": 2021,
+    "end": null,
+    "shop": null,
+    "body": "4-door sports sedan",
+    "engine": "2.4-liter turbo flat-4",
+    "drive": "All-wheel drive",
+    "gearbox": "6-speed manual or CVT (Subaru Performance Transmission)",
+    "specsFor": "2026 WRX Premium, 6-speed manual",
+    "power": {
+      "hp": 271,
+      "note": "With 258 lb-ft",
+      "src": "https://www.edmunds.com/subaru/wrx/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1520,
+      "lb": 3351,
+      "note": "Curb, Premium",
+      "src": "https://www.edmunds.com/subaru/wrx/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Subaru hasn't published one"
+    },
+    "mpg": {
+      "combined": 22,
+      "city": 19,
+      "hwy": 26,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Premium, manual (via Edmunds)",
+      "src": "https://www.edmunds.com/subaru/wrx/2026/features-specs/"
+    },
+    "built": {
+      "count": 72860,
+      "approx": false,
+      "note": "US sales, 2022–2025",
+      "src": "https://en.wikipedia.org/wiki/Subaru_WRX"
+    },
+    "versions": [
+      {
+        "name": "Premium",
+        "detail": "With the 6-speed manual"
+      },
+      {
+        "name": "tS",
+        "detail": "Tuned by STI, with Brembo brakes; replaced the TR for 2025; $44,995"
+      }
+    ],
+    "predecessor": {
+      "name": "Subaru WRX (VA)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The fifth-generation WRX, Subaru's turbocharged all-wheel-drive sports sedan, with a 271-hp, 2.4-liter flat-4 and a manual still on offer.",
+    "story": [
+      "The WRX began in 1992 as a version of the Impreza built for the World Rally Championship, and Subaru says the name stands for World Rally eXperimental. The fifth generation was revealed on September 10, 2021, after the New York auto show where it was meant to debut was canceled. It is built in Ōta, Gunma, Japan, and uses a 2.4-liter turbo flat-4 with 271 hp and 258 lb-ft, driving all 4 wheels through a 6-speed manual or a CVT that Subaru calls the Subaru Performance Transmission.",
+      "For 2025 the tS, tuned by STI and fitted with Brembo brakes, replaced the TR. US sales of this generation peaked at 24,681 in 2023 and fell to 10,930 in 2025. A 2026 WRX starts at $32,495. The blue WRX in the photo sat on Subaru's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A blue WRX at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "nissan-frontier-d41",
+    "family": null,
+    "name": "Nissan Frontier (D41)",
+    "aka": [
+      "Frontier PRO-4X",
+      "Frontier Sport Edition"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company",
+    "country": "Japan / United States",
+    "years": "2021–present",
+    "start": 2021,
+    "end": null,
+    "shop": null,
+    "body": "2- and 4-door midsize pickup",
+    "engine": "3.8-liter V6",
+    "drive": "Rear-wheel drive or four-wheel drive",
+    "gearbox": "9-speed automatic",
+    "specsFor": "2026 Frontier PRO-4X Crew Cab 4WD",
+    "power": {
+      "hp": 310,
+      "note": "With 281 lb-ft",
+      "src": "https://www.edmunds.com/nissan/frontier/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2160,
+      "lb": 4763,
+      "note": "Curb, PRO-4X Crew Cab, short bed",
+      "src": "https://www.edmunds.com/nissan/frontier/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "combined": 18,
+      "city": 16,
+      "hwy": 20,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 PRO-4X Crew Cab 4WD (via Edmunds)",
+      "src": "https://www.edmunds.com/nissan/frontier/2026/features-specs/"
+    },
+    "built": {
+      "na": "Nissan doesn't publish a total for this generation"
+    },
+    "versions": [
+      {
+        "name": "PRO-4X",
+        "detail": "Bilstein shocks and a locking rear differential"
+      },
+      {
+        "name": "Sport Edition",
+        "detail": "New for 2027, on the SV, with all-terrain tires and a skid plate"
+      },
+      {
+        "name": "PRO-4X R package",
+        "detail": "New for 2027, with more aggressive all-terrain tires"
+      }
+    ],
+    "predecessor": {
+      "name": "Nissan Frontier (D40)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The third-generation Frontier, Nissan's midsize pickup since the 2022 model year, with a 310-hp V6 as standard and a 9-speed automatic.",
+    "story": [
+      "The Frontier name arrived in North America for the 1998 model year, replacing the Hardbody pickup. The third generation was unveiled on February 4, 2021, as a 2022 model. It is 5 inches longer than the truck it replaced but keeps a revised version of its steel ladder frame, and every Frontier has a 3.8-liter V6 with 310 hp and 281 lb-ft, driving through a 9-speed automatic.",
+      "For 2027, an SV-based Sport Edition adds black trim, all-terrain tires and a skid plate, and a PRO-4X R package brings tougher all-terrain tires to the off-road PRO-4X, which already has Bilstein shocks and a locking rear differential. Towing is rated at up to 7,150 lb. A 2026 Frontier S King Cab starts at $32,150. The gray Frontier PRO-4X in the photo, with a row of lights on its roof, sat on Nissan's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A gray 2027 Frontier PRO-4X at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "nissan-armada-y63",
+    "family": null,
+    "name": "Nissan Armada (third generation)",
+    "aka": [
+      "Armada Patrol PRO-4X",
+      "Armada NISMO",
+      "Nissan Patrol"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Japan)",
+    "country": "Japan",
+    "years": "2024–present",
+    "start": 2024,
+    "end": null,
+    "shop": null,
+    "body": "4-door full-size SUV",
+    "engine": "3.5-liter twin-turbo V6",
+    "drive": "Rear-wheel drive or four-wheel drive",
+    "gearbox": "9-speed automatic",
+    "specsFor": "2026 Armada Platinum Reserve 4WD",
+    "power": {
+      "hp": 425,
+      "note": "With 516 lb-ft",
+      "src": "https://www.edmunds.com/nissan/armada/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2757,
+      "lb": 6078,
+      "note": "Curb, Platinum Reserve 4WD",
+      "src": "https://www.edmunds.com/nissan/armada/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "combined": 17,
+      "city": 16,
+      "hwy": 19,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Platinum Reserve 4WD (via Edmunds)",
+      "src": "https://www.edmunds.com/nissan/armada/2026/features-specs/"
+    },
+    "built": {
+      "na": "Nissan doesn't publish a total for this generation"
+    },
+    "versions": [
+      {
+        "name": "Platinum Reserve",
+        "detail": "The top luxury version"
+      },
+      {
+        "name": "PRO-4X",
+        "detail": "Four-wheel drive only, with a 33-degree approach angle"
+      },
+      {
+        "name": "NISMO",
+        "detail": "The first NISMO sold in North America; $79,530"
+      },
+      {
+        "name": "Patrol PRO-4X",
+        "detail": "New for 2027, with NISMO rock sliders and a roof rack; $81,265 with delivery"
+      }
+    ],
+    "predecessor": {
+      "name": "Nissan Armada (second generation)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The third-generation Armada, Nissan's twin-turbo full-size SUV, and the global Patrol under another name; for 2027 its off-road version brings the Patrol badge back to the US.",
+    "story": [
+      "The Armada began in 2003 as the Pathfinder Armada, built in Canton, Mississippi, on the Titan pickup's frame, and since the 2017 model year it has been a version of the Patrol, Nissan's big off-roader for the rest of the world. The third generation was unveiled on September 3, 2024, and went on sale that December with a 3.5-liter twin-turbo V6 making 425 hp and 516 lb-ft, through a 9-speed automatic. A NISMO version followed in June 2025, the first NISMO model sold in North America.",
+      "For 2027, Nissan has put the Patrol name on the off-road PRO-4X. The Patrol has been sold almost continuously since 1951, including in the US until 1969, and the Armada Patrol PRO-4X adds NISMO rock sliders and a roof rack, at $81,265 with delivery; production started in November 2026. US Armada sales were 17,465 in 2025. The gray Armada Patrol in the photo, with a roof basket, sat on Nissan's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A gray 2027 Armada Patrol PRO-4X at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "nissan-sentra-9th-gen",
+    "family": null,
+    "name": "Nissan Sentra (ninth generation)",
+    "aka": [
+      "Nissan Sylphy",
+      "Sentra SR"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Aguascalientes, Mexico)",
+    "country": "Japan / Mexico",
+    "years": "2025–present",
+    "start": 2025,
+    "end": null,
+    "shop": null,
+    "body": "4-door compact sedan",
+    "engine": "2.0-liter inline-4",
+    "drive": "Front-wheel drive",
+    "gearbox": "CVT",
+    "specsFor": "2026 Sentra SV",
+    "power": {
+      "hp": 149,
+      "note": "With 146 lb-ft",
+      "src": "https://www.edmunds.com/nissan/sentra/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1405,
+      "lb": 3097,
+      "note": "Curb, SV",
+      "src": "https://www.edmunds.com/nissan/sentra/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "combined": 33,
+      "city": 30,
+      "hwy": 38,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 SV (via Edmunds)",
+      "src": "https://www.edmunds.com/nissan/sentra/2026/features-specs/"
+    },
+    "built": {
+      "na": "On sale since late 2025; no generation total yet"
+    },
+    "versions": [
+      {
+        "name": "SV",
+        "detail": "The most popular trim"
+      },
+      {
+        "name": "SR Midnight Edition",
+        "detail": "New for 2027: dark trim, 18-inch wheels and a two-tone body"
+      }
+    ],
+    "predecessor": {
+      "name": "Nissan Sentra (eighth generation)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The ninth-generation Sentra, shown in September 2025 as a 2026 model, still with a 149-hp 2.0 and a CVT, retuned for 2027.",
+    "story": [
+      "The Sentra name, coined for Nissan by Ira Bachrach of NameLab, went on sale in the US in May 1982, replacing the Datsun 310. The ninth generation was previewed in China as the Sylphy on September 11, 2025, and shown in the US on September 23 as a 2026 model. It keeps the 149-hp, 2.0-liter 4-cylinder and CVT of the car it replaced, and US Sentras are built in Aguascalientes, Mexico.",
+      "For 2027, Nissan retuned the CVT for smoother, more direct response and added a Midnight Edition for the SR. Prices run from $24,135 to $29,235 with delivery, and the most efficient version is rated at 30 mpg city and 38 highway. US Sentra sales were 152,578 in 2025. The red Sentra in the photo, with a black roof, sat on Nissan's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A red 2027 Sentra at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "nissan-pathfinder-r53",
+    "family": null,
+    "name": "Nissan Pathfinder (R53)",
+    "aka": [
+      "Pathfinder Rock Creek"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company",
+    "country": "Japan / United States",
+    "years": "2021–present",
+    "start": 2021,
+    "end": null,
+    "shop": null,
+    "body": "4-door 3-row SUV",
+    "engine": "3.5-liter V6",
+    "drive": "Front-wheel drive or four-wheel drive",
+    "gearbox": "9-speed automatic",
+    "specsFor": "2026 Pathfinder Platinum 4WD",
+    "power": {
+      "hp": 284,
+      "note": "With 259 lb-ft",
+      "src": "https://www.edmunds.com/nissan/pathfinder/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2105,
+      "lb": 4641,
+      "note": "Curb, Platinum 4WD",
+      "src": "https://www.edmunds.com/nissan/pathfinder/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "combined": 22,
+      "city": 20,
+      "hwy": 25,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Platinum 4WD (via Edmunds)",
+      "src": "https://www.edmunds.com/nissan/pathfinder/2026/features-specs/"
+    },
+    "built": {
+      "count": 312085,
+      "approx": false,
+      "note": "US sales, 2022–2025",
+      "src": "https://en.wikipedia.org/wiki/Nissan_Pathfinder"
+    },
+    "versions": [
+      {
+        "name": "Platinum",
+        "detail": "Tows up to 6,000 lb"
+      },
+      {
+        "name": "Rock Creek",
+        "detail": "Off-road trim since the 2023 model year"
+      }
+    ],
+    "predecessor": {
+      "name": "Nissan Pathfinder (R52)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The fifth-generation Pathfinder, a 3-row family SUV that dropped the CVT for a 9-speed automatic in 2021 and was refreshed for 2026.",
+    "story": [
+      "The Pathfinder began as a 2-door, body-on-frame SUV for the 1987 US model year. The fifth generation was unveiled on February 4, 2021, and Nissan skipped the 2021 model year to launch it as a 2022 model. Its 3.5-liter V6 still makes 284 hp and 259 lb-ft, but a 9-speed automatic replaced the CVT, and the off-road Rock Creek arrived for 2023.",
+      "A facelift unveiled on November 13, 2025, brought new front and rear ends, a bigger grille and a 12.3-inch touchscreen in every version. Sales have grown every year since 2022, to 101,598 in the US in 2025. A 2026 Pathfinder S starts at $37,500. The red Pathfinder in the photo, wearing the 2026 face, sat on Nissan's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A red 2026 Pathfinder at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "nissan-kicks-2nd-gen",
+    "family": null,
+    "name": "Nissan Kicks (second generation)",
+    "aka": [
+      "Kicks Rock Creek"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Aguascalientes, Mexico)",
+    "country": "Japan / Mexico",
+    "years": "2024–present",
+    "start": 2024,
+    "end": null,
+    "shop": null,
+    "body": "4-door small SUV",
+    "engine": "2.0-liter inline-4",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "CVT",
+    "specsFor": "2026 Kicks SV FWD",
+    "power": {
+      "hp": 141,
+      "note": "With 140 lb-ft",
+      "src": "https://www.edmunds.com/nissan/kicks/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1372,
+      "lb": 3024,
+      "note": "Curb, SV FWD",
+      "src": "https://www.edmunds.com/nissan/kicks/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "combined": 31,
+      "city": 28,
+      "hwy": 35,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 SV FWD (via Edmunds)",
+      "src": "https://www.edmunds.com/nissan/kicks/2026/features-specs/"
+    },
+    "built": {
+      "count": 103575,
+      "approx": true,
+      "note": "US sales in 2025, including the older Kicks Play",
+      "src": "https://en.wikipedia.org/wiki/Nissan_Kicks"
+    },
+    "versions": [
+      {
+        "name": "FWD",
+        "detail": "From $22,730"
+      },
+      {
+        "name": "AWD",
+        "detail": "Offered outside Japan for the first time; from $24,230"
+      },
+      {
+        "name": "Rock Creek",
+        "detail": "Rugged-look version shown for 2027"
+      }
+    ],
+    "predecessor": {
+      "name": "Nissan Kicks (first generation)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The second-generation Kicks, Nissan's smallest SUV in the US, with a 2.0-liter engine and, for the first time outside Japan, all-wheel drive.",
+    "story": [
+      "Nissan revealed the second-generation Kicks in the US on March 22, 2024, as a 2025 model. It is built in Aguascalientes, Mexico, where the start of production slipped about 6 months, to June 2024, after failed crash tests and the theft of tooling at a supplier. A 141-hp, 2.0-liter 4-cylinder with a CVT replaced the old 1.6, and all-wheel drive became an option.",
+      "The older car stayed on sale for a while as the cheaper Kicks Play, and the 2 together sold 103,575 in the US in 2025. A 2026 Kicks S starts at $22,730. The white Kicks in the photo is a 2027 Rock Creek, with red accents and roof rails, on Nissan's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A white 2027 Kicks Rock Creek at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "nissan-rogue-4th-gen",
+    "family": null,
+    "name": "Nissan Rogue (fourth generation)",
+    "aka": [
+      "Rogue Hybrid",
+      "Rogue e-Power"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company",
+    "country": "Japan",
+    "years": "2026–present",
+    "start": 2026,
+    "end": null,
+    "shop": null,
+    "body": "4-door compact SUV",
+    "engine": "1.5-liter turbo inline-3 driving a generator (e-Power)",
+    "drive": "All-wheel drive",
+    "gearbox": "Single-speed (electric drive)",
+    "specsFor": "2027 Rogue Hybrid, Nissan's figures",
+    "power": {
+      "hp": 225,
+      "note": "Combined",
+      "src": "https://www.motor1.com/news/808824/2027-nisssan-rouge-hybrid-powertrain-specs-price/"
+    },
+    "weight": {
+      "na": "No published curb weight yet"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "combined": 38,
+      "city": 40,
+      "hwy": 36,
+      "unit": "mpg",
+      "kind": "claimed",
+      "note": "Nissan's own testing; EPA figures to come",
+      "src": "https://www.motor1.com/news/808824/2027-nisssan-rouge-hybrid-powertrain-specs-price/"
+    },
+    "built": {
+      "na": "Just launched; no totals yet"
+    },
+    "versions": [
+      {
+        "name": "Rogue Hybrid",
+        "detail": "From $37,065 with delivery for the SV AWD"
+      }
+    ],
+    "predecessor": {
+      "name": "Nissan Rogue (third generation)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The fourth-generation Rogue, unveiled in April 2026, and the first Nissan in the US with e-Power, a hybrid whose gas engine only charges the battery while electric motors drive all 4 wheels.",
+    "story": [
+      "Nissan sold 217,896 Rogues in the US in 2025. The third generation, revealed in June 2020, was joined for 2026 by a plug-in hybrid borrowed from the Mitsubishi Outlander, shown at the 2025 Los Angeles Auto Show and dropped for 2027. The fourth generation was unveiled on April 13, 2026, alongside the next Juke.",
+      "Its headline is the Rogue Hybrid, Nissan's first e-Power model in the US. A turbocharged 1.5-liter 3-cylinder never drives the wheels; it charges a 1.67-kWh battery that feeds 2 electric motors driving all 4 wheels, for 225 hp. Nissan quotes 38 mpg combined from its own testing. Prices run from $37,065 to $45,065 with delivery, and the first versions arrived in fall 2026. The blue Rogue Hybrid in the photo sat on Nissan's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A blue 2027 Rogue Hybrid at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "nissan-z-rz34",
+    "family": {
+      "id": "nissan-z",
+      "name": "Nissan Z"
+    },
+    "name": "Nissan Z (RZ34)",
+    "aka": [
+      "Fairlady Z (RZ34)",
+      "Z Nismo"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Tochigi, Japan)",
+    "country": "Japan",
+    "years": "2022–present",
+    "start": 2022,
+    "end": null,
+    "shop": null,
+    "body": "2-door sports coupe",
+    "engine": "3.0-liter twin-turbo V6",
+    "drive": "Rear-wheel drive",
+    "gearbox": "6-speed manual or 9-speed automatic",
+    "specsFor": "2026 Z Performance, 6-speed manual",
+    "power": {
+      "hp": 400,
+      "note": "With 350 lb-ft",
+      "src": "https://www.edmunds.com/nissan/z/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1604,
+      "lb": 3536,
+      "note": "Curb, Performance manual",
+      "src": "https://www.edmunds.com/nissan/z/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "combined": 20,
+      "city": 18,
+      "hwy": 24,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Performance, manual (via Edmunds)",
+      "src": "https://www.edmunds.com/nissan/z/2026/features-specs/"
+    },
+    "built": {
+      "count": 10685,
+      "approx": false,
+      "note": "US sales, 2022–2025",
+      "src": "https://en.wikipedia.org/wiki/Nissan_Z_(RZ34)"
+    },
+    "versions": [
+      {
+        "name": "Performance",
+        "detail": "With the 6-speed manual"
+      },
+      {
+        "name": "Nismo",
+        "detail": "From the 2024 model year; a manual became available for 2026",
+        "power": {
+          "hp": 420,
+          "note": "With 384 lb-ft",
+          "src": "https://en.wikipedia.org/wiki/Nissan_Z_(RZ34)"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Nissan 370Z",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The seventh-generation Z, a retro-styled 400-hp twin-turbo sports car with a manual still offered, facelifted for 2027.",
+    "story": [
+      "Nissan showed the Proto Z concept on September 15, 2020, and unveiled the production Z in New York on August 17, 2021. Built in Tochigi, Japan, it uses a 3.0-liter twin-turbo V6 with 400 hp and 350 lb-ft, and a 6-speed manual or a 9-speed automatic licensed from Mercedes-Benz. Parts shortages pushed the first deliveries to late 2022. A 420-hp Nismo followed for 2024.",
+      "For 2027, the regular Z gets a new front bumper with a split grille and a Z logo in place of the Nissan badge, and the Nismo, which got a manual for 2026, adds front brake rotors from the GT-R and loses 19 lb. US sales have risen each year, to 5,487 in 2025. A 2026 Z Sport starts at $42,970. The green Z in the photo, with a black roof, sat on Nissan's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A green Z with a black roof at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "volkswagen-jetta-mk7",
+    "family": null,
+    "name": "Volkswagen Jetta (Mk7)",
+    "aka": [
+      "Jetta GLI"
+    ],
+    "make": "Volkswagen",
+    "maker": "Volkswagen (Puebla, Mexico)",
+    "country": "Germany / Mexico",
+    "years": "2018–present",
+    "start": 2018,
+    "end": null,
+    "shop": null,
+    "body": "4-door compact sedan",
+    "engine": "1.5-liter turbo inline-4; 2.0-liter turbo inline-4 in the GLI",
+    "drive": "Front-wheel drive",
+    "gearbox": "8-speed automatic (Jetta SE)",
+    "specsFor": "2026 Jetta SE",
+    "power": {
+      "hp": 158,
+      "note": "With 184 lb-ft",
+      "src": "https://www.edmunds.com/volkswagen/jetta/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1387,
+      "lb": 3058,
+      "note": "Curb, SE",
+      "src": "https://www.edmunds.com/volkswagen/jetta/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 33,
+      "city": 29,
+      "hwy": 40,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 SE (via Edmunds)",
+      "src": "https://www.edmunds.com/volkswagen/jetta/2026/features-specs/"
+    },
+    "built": {
+      "count": 211787,
+      "approx": false,
+      "note": "US sales, 2022–2025",
+      "src": "https://en.wikipedia.org/wiki/Volkswagen_Jetta"
+    },
+    "versions": [
+      {
+        "name": "SE",
+        "detail": "The most popular trim"
+      },
+      {
+        "name": "GLI",
+        "detail": "The sporty version, with a 2.0-liter turbo"
+      }
+    ],
+    "predecessor": {
+      "name": "Volkswagen Jetta (Mk6)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The seventh-generation Jetta, Volkswagen's compact sedan for the US since the 2019 model year, built in Mexico, with a 158-hp 1.5 turbo and a sporty GLI.",
+    "story": [
+      "The Jetta made its debut at the Frankfurt show in 1979, and the first ones were built in Wolfsburg. The seventh generation was revealed at the Detroit auto show on January 14, 2018, and sold in the US as a 2019 model, built in Puebla, Mexico. A 2022 facelift, revealed in Chicago, replaced the 1.4-liter turbo with a 1.5, while the GLI kept its 2.0-liter turbo.",
+      "A 2026 Jetta SE makes 158 hp and 184 lb-ft through an 8-speed automatic and is rated at 33 mpg combined; the range starts at $23,995. US sales were 71,829 in 2024 and 54,291 in 2025. The light-gray Jetta GLI in the photo, with red trim around its lower grille, sat on Volkswagen's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A light-gray Jetta GLI at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "volkswagen-id-buzz",
+    "family": null,
+    "name": "Volkswagen ID. Buzz",
+    "aka": [
+      "ID. Buzz 1st Edition"
+    ],
+    "make": "Volkswagen",
+    "maker": "Volkswagen (Hanover, Germany)",
+    "country": "Germany",
+    "years": "2022–present",
+    "start": 2022,
+    "end": null,
+    "shop": null,
+    "body": "Electric van",
+    "engine": "1 or 2 electric motors",
+    "drive": "Rear-wheel drive or all-wheel drive",
+    "gearbox": "Single-speed",
+    "specsFor": "2025 ID. Buzz 1st Edition AWD, 91-kWh battery",
+    "power": {
+      "hp": 335,
+      "note": "With 512 lb-ft",
+      "src": "https://www.edmunds.com/volkswagen/id-buzz/2025/features-specs/"
+    },
+    "weight": {
+      "kg": 2811,
+      "lb": 6197,
+      "note": "Curb, 1st Edition AWD",
+      "src": "https://www.edmunds.com/volkswagen/id-buzz/2025/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 80,
+      "city": 87,
+      "hwy": 74,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "EPA, 2025 1st Edition AWD, with 231 miles of range (via Edmunds)",
+      "src": "https://www.edmunds.com/volkswagen/id-buzz/2025/features-specs/"
+    },
+    "built": {
+      "count": 76185,
+      "approx": false,
+      "note": "Global production, 2022–2024",
+      "src": "https://en.wikipedia.org/wiki/Volkswagen_ID._Buzz"
+    },
+    "versions": [
+      {
+        "name": "AWD",
+        "detail": "Dual motors; the 1st Edition started at $69,995"
+      },
+      {
+        "name": "RWD",
+        "detail": "Single motor; from $59,995 for the Pro S"
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "quick": "Volkswagen's electric take on its classic bus, shown as a concept in 2017, built in Germany since 2022 and sold in the US in long-wheelbase form from 2024.",
+    "story": [
+      "Volkswagen showed the ID. Buzz as a concept at the Detroit auto show in January 2017, styled after its original Type 2 bus, and revealed the production van on March 9, 2022. It is built in Hanover, Germany, where production began that June. A longer North American version, with a 91-kWh battery, was revealed in Huntington Beach, California, on June 2, 2023, and went on sale in June 2024 as a 2025 model.",
+      "With 2 motors, a 2025 ID. Buzz makes 335 hp and 512 lb-ft, weighs 2,811 kg (6,197 lb) and is EPA-rated at 231 miles; prices started at $59,995. In December 2025, Volkswagen said it would skip the 2026 model year in the US and return with a 2027 model. The green-and-white ID. Buzz in the photo sat on Volkswagen's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A green-and-white ID. Buzz at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "volkswagen-tiguan-mk3",
+    "family": null,
+    "name": "Volkswagen Tiguan (third generation)",
+    "aka": [
+      "Tiguan R-Line"
+    ],
+    "make": "Volkswagen",
+    "maker": "Volkswagen",
+    "country": "Germany",
+    "years": "2024–present",
+    "start": 2024,
+    "end": null,
+    "shop": null,
+    "body": "4-door compact SUV",
+    "engine": "2.0-liter turbo inline-4 (US)",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "8-speed automatic",
+    "specsFor": "2026 Tiguan SEL R-Line Turbo AWD",
+    "power": {
+      "hp": 268,
+      "note": "With 258 lb-ft",
+      "src": "https://www.edmunds.com/volkswagen/tiguan/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1819,
+      "lb": 4010,
+      "note": "Curb, SEL R-Line Turbo AWD",
+      "src": "https://www.edmunds.com/volkswagen/tiguan/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 25,
+      "city": 22,
+      "hwy": 29,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 SEL R-Line Turbo AWD (via Edmunds)",
+      "src": "https://www.edmunds.com/volkswagen/tiguan/2026/features-specs/"
+    },
+    "built": {
+      "na": "Volkswagen doesn't split Tiguan sales by generation"
+    },
+    "versions": [
+      {
+        "name": "SEL R-Line Turbo",
+        "detail": "The most powerful US version"
+      },
+      {
+        "name": "S",
+        "detail": "The base version; from $30,805"
+      }
+    ],
+    "predecessor": {
+      "name": "Volkswagen Tiguan (second generation)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The third-generation Tiguan, Volkswagen's compact SUV on the MQB Evo platform, sold in the US since the 2025 model year with up to 268 hp.",
+    "story": [
+      "Volkswagen showed a prototype of the third-generation Tiguan on June 14, 2023, presented the production SUV on September 19, 2023, and launched it in 2024. It rides on the MQB Evo platform, which in North America it shares with the larger Tayron.",
+      "In the US, a 2.0-liter turbo 4-cylinder drives through an 8-speed automatic, with 268 hp and 258 lb-ft in the SEL R-Line Turbo, which is rated at 25 mpg combined with all-wheel drive. US Tiguan sales were 94,372 in 2024 and 78,621 in 2025, and a 2026 Tiguan S starts at $30,805. The gray Tiguan in the photo sat on Volkswagen's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A gray Tiguan at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "volkswagen-atlas-2nd-gen",
+    "family": null,
+    "name": "Volkswagen Atlas (second generation)",
+    "aka": [
+      "Atlas Cross Sport"
+    ],
+    "make": "Volkswagen",
+    "maker": "Volkswagen (Chattanooga, Tennessee)",
+    "country": "Germany / United States",
+    "years": "2026–present",
+    "start": 2026,
+    "end": null,
+    "shop": null,
+    "body": "4-door 3-row SUV; also a 2-row Cross Sport",
+    "engine": "2.0-liter turbo inline-4",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "8-speed automatic",
+    "specsFor": "2027 Atlas, Volkswagen's figures",
+    "power": {
+      "hp": 282,
+      "note": "Up from 269 hp",
+      "src": "https://www.kbb.com/car-news/volkswagen-debuts-all-new-2027-atlas"
+    },
+    "weight": {
+      "na": "No published curb weight yet"
+    },
+    "zero60": {
+      "na": "No road test yet"
+    },
+    "top": {
+      "na": "Volkswagen hasn't published one"
+    },
+    "mpg": {
+      "na": "No EPA rating yet"
+    },
+    "built": {
+      "na": "On sale since fall 2026; no totals yet"
+    },
+    "versions": [
+      {
+        "name": "Atlas",
+        "detail": "Seats up to 7; tows 5,000 lb; from $43,135 with delivery"
+      },
+      {
+        "name": "Atlas Cross Sport",
+        "detail": "The 2-row version, 5.4 inches shorter; on sale in early 2027",
+        "power": {
+          "hp": 282,
+          "note": "With 258 lb-ft",
+          "src": "https://www.motor1.com/news/804369/2027-volkswagen-atlas-cross-sport-debut-details/"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Volkswagen Atlas (first generation)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The second-generation Atlas, Volkswagen's American-built 3-row SUV, revealed in March 2026 with a 282-hp turbo 4-cylinder, and its 2-row sibling, the new Atlas Cross Sport.",
+    "story": [
+      "The first Atlas was introduced at the Los Angeles Auto Show on November 17, 2016, and went on sale in May 2017 as a 2018 model, built in Chattanooga, Tennessee, for the US. It started with a 2.0-liter turbo 4-cylinder and a 3.6-liter VR6; from 2024, a 269-hp turbo 4-cylinder was the only engine. US sales were 71,044 in 2025, plus 31,564 of the 2-row Atlas Cross Sport.",
+      "The second generation was revealed on March 31, 2026, ahead of the New York auto show, and is still built in Chattanooga. It moves to the MQB Evo platform and is about an inch longer, and its turbo 4-cylinder now makes 282 hp, with front-wheel drive as standard, all-wheel drive optional and a 5,000-lb tow rating. All but the base model get a 15-inch touchscreen. Prices run from $43,135 to $58,135 with delivery. The 2-row Atlas Cross Sport followed on August 10, 2026, with the same 282-hp engine, 258 lb-ft and an 8-speed automatic; it is 5.4 inches shorter, is built alongside the Atlas in Chattanooga and goes on sale in early 2027. The green car in the photo is the new Cross Sport, on Volkswagen's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A green 2027 Atlas Cross Sport at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "volkswagen-golf-r-mk8",
+    "family": null,
+    "name": "Volkswagen Golf R (Mk8)",
+    "aka": [
+      "Golf R Mk8.5"
+    ],
+    "make": "Volkswagen",
+    "maker": "Volkswagen",
+    "country": "Germany",
+    "years": "2020–present",
+    "start": 2020,
+    "end": null,
+    "shop": null,
+    "body": "5-door hot hatchback",
+    "engine": "2.0-liter turbo inline-4",
+    "drive": "All-wheel drive",
+    "gearbox": "7-speed dual-clutch; 6-speed manual until 2024",
+    "specsFor": "2026 Golf R",
+    "power": {
+      "hp": 328,
+      "note": "With 295 lb-ft",
+      "src": "https://www.edmunds.com/volkswagen/golf-r/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1570,
+      "lb": 3461,
+      "note": "Curb",
+      "src": "https://www.edmunds.com/volkswagen/golf-r/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced 0-60 mph figure"
+    },
+    "top": {
+      "mph": 155,
+      "kind": "claimed",
+      "note": "250 km/h, limited",
+      "src": "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk8"
+    },
+    "mpg": {
+      "combined": 25,
+      "city": 22,
+      "hwy": 31,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Golf R (via Edmunds)",
+      "src": "https://www.edmunds.com/volkswagen/golf-r/2026/features-specs/"
+    },
+    "built": {
+      "na": "Volkswagen doesn't publish a Golf R total"
+    },
+    "versions": [
+      {
+        "name": "Mk8.5",
+        "detail": "Facelifted in the second half of 2024; automatic only"
+      },
+      {
+        "name": "Mk8",
+        "detail": "The original, with a 6-speed manual offered in North America",
+        "power": {
+          "hp": 315,
+          "note": "",
+          "src": "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk8"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Volkswagen Golf GTI (Mk8)",
+        "id": "volkswagen-golf-gti-mk8"
+      }
+    ],
+    "quick": "The eighth-generation Golf R, Volkswagen's all-wheel-drive super hatchback, with 328 hp since its 2024 facelift and, from 2025, a dual-clutch automatic only.",
+    "story": [
+      "Volkswagen revealed the Mk8 Golf R in November 2020. Its turbocharged 2.0-liter 4-cylinder made 315 hp, driving all 4 wheels through a 7-speed dual-clutch automatic, and North American buyers could also order a 6-speed manual. Top speed is limited to 155 mph (250 km/h).",
+      "The R got the Mk8.5 facelift in the second half of 2024, and Volkswagen dropped manual Golfs worldwide for the 2025 model year. In the US, a 2026 Golf R makes 328 hp and 295 lb-ft, weighs 1,570 kg (3,461 lb), is rated at 25 mpg combined and starts at $49,455. The blue Golf R in the photo sat on Volkswagen's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A blue Golf R at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "acura-integra-de",
+    "family": {
+      "id": "acura-integra",
+      "name": "Acura Integra"
+    },
+    "name": "Acura Integra (fifth generation)",
+    "aka": [
+      "Integra Type S",
+      "Integra A-Spec"
+    ],
+    "make": "Acura",
+    "maker": "Honda (Marysville, Ohio)",
+    "country": "Japan / United States",
+    "years": "2022–present",
+    "start": 2022,
+    "end": null,
+    "shop": null,
+    "body": "5-door liftback",
+    "engine": "1.5-liter turbo inline-4; 2.0-liter turbo inline-4 in the Type S",
+    "drive": "Front-wheel drive",
+    "gearbox": "CVT or 6-speed manual",
+    "specsFor": "2026 Integra with A-Spec and Technology packages, CVT",
+    "power": {
+      "hp": 200,
+      "note": "With 192 lb-ft",
+      "src": "https://www.edmunds.com/acura/integra/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1429,
+      "lb": 3150,
+      "note": "Curb, A-Spec with Technology, CVT",
+      "src": "https://www.edmunds.com/acura/integra/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Acura hasn't published one"
+    },
+    "mpg": {
+      "combined": 32,
+      "city": 29,
+      "hwy": 37,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 A-Spec with Technology, CVT (via Edmunds)",
+      "src": "https://www.edmunds.com/acura/integra/2026/features-specs/"
+    },
+    "built": {
+      "count": 89693,
+      "approx": false,
+      "note": "US sales, 2022–2025",
+      "src": "https://en.wikipedia.org/wiki/Acura_Integra"
+    },
+    "versions": [
+      {
+        "name": "1.5 turbo",
+        "detail": "From $33,400"
+      },
+      {
+        "name": "Type S",
+        "detail": "Rev-matching 6-speed manual only, a body 2.8 inches wider and $53,900",
+        "power": {
+          "hp": 320,
+          "note": "With 310 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/release-13f25e90cfe47cd58453f1f7100e339f-2024-integra-type-s-press-kit"
+        },
+        "weight": {
+          "kg": 1460,
+          "lb": 3219,
+          "note": "Curb",
+          "src": "https://acuranews.com/en-US/releases/release-13f25e90cfe47cd58453f1f7100e339f-2024-integra-type-s-press-kit"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "quick": "The Integra revived in 2022 after more than 2 decades away from Acura's US lineup: a Civic-based, Ohio-built 5-door liftback with a 200-hp turbo, and a 320-hp Type S with a manual.",
+    "story": [
+      "Acura launched the Integra in the US in 1986, alongside the Legend, and dropped the name after 2001, when the next generation became the RSX. The name came back with a prototype shown in Monterey in August 2021, and the production car went on sale on June 2, 2022, as a 5-door liftback that replaced the ILX sedan. It shares its platform with the 11th-generation Civic, is built in Marysville, Ohio, and uses a 200-hp, 1.5-liter turbo 4-cylinder with a CVT or a 6-speed manual.",
+      "The Type S followed in 2023 with a 2.0-liter turbo making 320 hp and 310 lb-ft, a rev-matching 6-speed manual and a body 2.8 inches wider than the regular car. US Integra sales peaked at 32,090 in 2023 and were 20,178 in 2025. A 2026 Integra starts at $33,400 and a Type S at $53,900. The yellow Integra Type S in the photo sat on Acura's stand at the 2026 Los Angeles Auto Show, near a yellow Integra Type R from the DC2 generation."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A yellow Integra Type S at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "acura-mdx-4th-gen",
+    "family": null,
+    "name": "Acura MDX (fourth generation)",
+    "aka": [
+      "MDX Type S",
+      "MDX A-Spec"
+    ],
+    "make": "Acura",
+    "maker": "Honda (East Liberty, Ohio)",
+    "country": "Japan / United States",
+    "years": "2021–present",
+    "start": 2021,
+    "end": null,
+    "shop": null,
+    "body": "4-door 3-row luxury SUV",
+    "engine": "3.5-liter V6 or 3.0-liter turbo V6 (Type S)",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "10-speed automatic",
+    "specsFor": "2026 MDX AWD with Advance Package, 3.5 V6",
+    "power": {
+      "hp": 290,
+      "note": "With 267 lb-ft",
+      "src": "https://www.edmunds.com/acura/mdx/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2061,
+      "lb": 4544,
+      "note": "Curb, AWD with Advance Package",
+      "src": "https://www.edmunds.com/acura/mdx/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Acura hasn't published one"
+    },
+    "mpg": {
+      "combined": 21,
+      "city": 19,
+      "hwy": 25,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 AWD with Advance Package (via Edmunds)",
+      "src": "https://www.edmunds.com/acura/mdx/2026/features-specs/"
+    },
+    "built": {
+      "count": 255653,
+      "approx": false,
+      "note": "US sales, 2021–2025",
+      "src": "https://en.wikipedia.org/wiki/Acura_MDX"
+    },
+    "versions": [
+      {
+        "name": "3.5 V6",
+        "detail": "From $51,800"
+      },
+      {
+        "name": "Type S",
+        "detail": "A 3.0-liter turbo V6, Brembo front brakes and all-wheel drive; $75,850 with the Advance Package"
+      }
+    ],
+    "predecessor": {
+      "name": "Acura MDX (third generation)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The fourth-generation MDX, Acura's Ohio-built 3-row SUV since 2021, with a 290-hp V6 and a 10-speed automatic, or a turbo V6 in the Type S.",
+    "story": [
+      "The MDX arrived on October 5, 2000, as a 2001 model, replacing the SLX. The fourth generation was previewed by a prototype on October 14, 2020, and went on sale on February 2, 2021, built in East Liberty, Ohio. It has a 290-hp, 3.5-liter V6 with a 10-speed automatic, and the Type S adds a 3.0-liter turbo V6, Brembo front brakes and standard all-wheel drive.",
+      "A facelift was revealed on April 9, 2024, for the 2025 model year, with the powertrains unchanged. US sales were 41,460 in 2025. A 2026 MDX starts at $51,800, and a Type S with the Advance Package at $75,850. The silver MDX in the photo sat on Acura's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A silver MDX at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "acura-adx",
+    "family": null,
+    "name": "Acura ADX",
+    "aka": [
+      "ADX A-Spec"
+    ],
+    "make": "Acura",
+    "maker": "Honda (Celaya, Mexico)",
+    "country": "Japan / Mexico",
+    "years": "2025–present",
+    "start": 2025,
+    "end": null,
+    "shop": null,
+    "body": "4-door small luxury SUV",
+    "engine": "1.5-liter turbo inline-4",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "CVT",
+    "specsFor": "2026 ADX AWD with A-Spec and Advance packages",
+    "power": {
+      "hp": 190,
+      "note": "With 179 lb-ft",
+      "src": "https://www.edmunds.com/acura/adx/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1638,
+      "lb": 3611,
+      "note": "Curb, AWD with A-Spec and Advance packages",
+      "src": "https://www.edmunds.com/acura/adx/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Acura hasn't published one"
+    },
+    "mpg": {
+      "combined": 27,
+      "city": 25,
+      "hwy": 30,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 AWD with A-Spec and Advance packages (via Edmunds)",
+      "src": "https://www.edmunds.com/acura/adx/2026/features-specs/"
+    },
+    "built": {
+      "na": "Acura hasn't published a total"
+    },
+    "versions": [
+      {
+        "name": "AWD A-Spec Advance",
+        "detail": "The most popular version; $44,000"
+      },
+      {
+        "name": "FWD",
+        "detail": "From $35,000"
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Acura Integra (fifth generation)",
+        "id": "acura-integra-de"
+      }
+    ],
+    "quick": "Acura's smallest SUV, unveiled in November 2024 and built in Mexico on the same architecture as the Honda HR-V, with a version of the Integra's 1.5-liter turbo.",
+    "story": [
+      "Acura unveiled the ADX on November 14, 2024, and it went on sale in early 2025 as the smallest SUV in the lineup. It shares its architecture with the Honda HR-V and ZR-V and is built at Honda's plant in Celaya, Mexico, alongside the HR-V.",
+      "Its engine is a version of the Integra's turbocharged 1.5-liter 4-cylinder, making 190 hp and 179 lb-ft through a CVT, with front- or all-wheel drive. A 2026 ADX starts at $35,000. The gray ADX in the photo sat on Acura's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A gray ADX at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "porsche-macan-electric",
+    "family": null,
+    "name": "Porsche Macan Electric",
+    "aka": [
+      "Macan 4 Electric",
+      "Macan 4S Electric",
+      "Macan Turbo Electric"
+    ],
+    "make": "Porsche",
+    "maker": "Porsche AG (Leipzig, Germany)",
+    "country": "Germany",
+    "years": "2024–present",
+    "start": 2024,
+    "end": null,
+    "shop": null,
+    "body": "5-door electric compact SUV",
+    "engine": "1 or 2 electric motors",
+    "drive": "Rear-wheel drive or all-wheel drive",
+    "gearbox": "Single-speed",
+    "specsFor": "2026 Macan Electric, the base rear-drive version",
+    "power": {
+      "hp": 335,
+      "note": "Single rear motor",
+      "src": "https://www.kbb.com/porsche/macan-electric/2026/"
+    },
+    "weight": {
+      "kg": 2330,
+      "lb": 5137,
+      "note": "Porsche's European figure",
+      "src": "https://en.wikipedia.org/wiki/Porsche_Macan"
+    },
+    "zero60": {
+      "sec": 5.4,
+      "kind": "claimed",
+      "note": "Porsche's figure (via KBB)",
+      "src": "https://www.kbb.com/porsche/macan-electric/2026/"
+    },
+    "top": {
+      "mph": 136,
+      "kind": "claimed",
+      "note": "219 km/h",
+      "src": "https://en.wikipedia.org/wiki/Porsche_Macan"
+    },
+    "mpg": {
+      "combined": 105,
+      "city": 114,
+      "hwy": 96,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "EPA, 2026 Macan Electric (via KBB); range runs from 290 to 332 miles by version",
+      "src": "https://www.kbb.com/porsche/macan-electric/2026/"
+    },
+    "built": {
+      "na": "Porsche doesn't split Macan sales between electric and gas"
+    },
+    "versions": [
+      {
+        "name": "Macan Electric",
+        "detail": "From $82,650"
+      },
+      {
+        "name": "Macan 4S Electric",
+        "detail": "Dual motors; from $92,250",
+        "power": {
+          "hp": 442,
+          "note": "",
+          "src": "https://www.kbb.com/porsche/macan-electric/2026/"
+        },
+        "zero60": {
+          "sec": 3.9,
+          "kind": "claimed",
+          "note": "Porsche's figure (via KBB)",
+          "src": "https://www.kbb.com/porsche/macan-electric/2026/"
+        }
+      },
+      {
+        "name": "Macan Turbo Electric",
+        "detail": "From $115,050",
+        "power": {
+          "hp": 576,
+          "note": "",
+          "src": "https://www.kbb.com/porsche/macan-electric/2026/"
+        },
+        "zero60": {
+          "sec": 3.1,
+          "kind": "claimed",
+          "note": "Porsche's figure (via KBB)",
+          "src": "https://www.kbb.com/porsche/macan-electric/2026/"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Porsche Cayenne Electric",
+        "id": "porsche-cayenne-electric"
+      }
+    ],
+    "quick": "Porsche's second-generation Macan, all-electric and built on the PPE platform it shares with Audi, sold since 2024 alongside the gas Macan.",
+    "story": [
+      "Porsche revealed the electric Macan on January 25, 2024, as the second generation of its compact SUV. It is built on the Premium Platform Electric, or PPE, which Porsche shares with the Audi Q6 e-tron, and production started in Leipzig, Germany, in May 2024, on the same line as the gas Macan, which carries on alongside it.",
+      "In the US, the range runs from the 335-hp, rear-drive Macan Electric at $82,650 to the 576-hp Macan Turbo Electric at $115,050, which Porsche says reaches 60 mph in 3.1 seconds. EPA ranges run from 290 to 332 miles depending on the version. The green Macan in the photo, on gold wheels, sat on Porsche's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A green Macan Electric at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "porsche-cayenne-electric",
+    "family": null,
+    "name": "Porsche Cayenne Electric",
+    "aka": [
+      "Cayenne S Electric",
+      "Cayenne Turbo Electric",
+      "Cayenne Coupe Electric"
+    ],
+    "make": "Porsche",
+    "maker": "Porsche AG (Bratislava, Slovakia)",
+    "country": "Germany / Slovakia",
+    "years": "2026–present",
+    "start": 2026,
+    "end": null,
+    "shop": null,
+    "body": "5-door electric SUV, also as a coupe",
+    "engine": "2 electric motors",
+    "drive": "All-wheel drive",
+    "gearbox": "Single-speed",
+    "specsFor": "Cayenne Electric, the base version",
+    "power": {
+      "hp": 436,
+      "note": "With launch control",
+      "src": "https://en.wikipedia.org/wiki/Porsche_Cayenne"
+    },
+    "weight": {
+      "kg": 2542,
+      "lb": 5604,
+      "note": "Curb, as listed by KBB",
+      "src": "https://www.kbb.com/porsche/cayenne-electric/2027/"
+    },
+    "zero60": {
+      "sec": 4.5,
+      "kind": "claimed",
+      "note": "Porsche's figure (via KBB)",
+      "src": "https://www.kbb.com/porsche/cayenne-electric/2027/"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 90,
+      "city": 96,
+      "hwy": 84,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "EPA (via KBB); range is 303 to 325 miles depending on version",
+      "src": "https://www.kbb.com/porsche/cayenne-electric/2027/"
+    },
+    "built": {
+      "na": "Production began in February 2026; Porsche hasn't published totals"
+    },
+    "versions": [
+      {
+        "name": "Cayenne Electric",
+        "detail": "From $111,350"
+      },
+      {
+        "name": "Cayenne S Electric",
+        "detail": "From $128,650",
+        "power": {
+          "hp": 657,
+          "note": "",
+          "src": "https://en.wikipedia.org/wiki/Porsche_Cayenne"
+        }
+      },
+      {
+        "name": "Cayenne Turbo Electric",
+        "detail": "The most powerful Porsche road car yet; from $165,350",
+        "power": {
+          "hp": 1139,
+          "note": "With launch control",
+          "src": "https://www.kbb.com/porsche/cayenne-electric/2027/"
+        },
+        "zero60": {
+          "sec": 2.4,
+          "kind": "claimed",
+          "note": "Porsche's figure (via KBB)",
+          "src": "https://www.kbb.com/porsche/cayenne-electric/2027/"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Porsche Macan Electric",
+        "id": "porsche-macan-electric"
+      }
+    ],
+    "quick": "The all-electric Cayenne, unveiled in November 2025 and built in Slovakia; its Turbo, with up to 1,139 hp, is the most powerful Porsche road car ever.",
+    "story": [
+      "Porsche unveiled the Cayenne Electric on November 19, 2025, on the same PPE platform as the electric Macan, and series production began in Bratislava, Slovakia, in February 2026. Its battery holds 113 kWh, or 108 kWh usable, and charges at up to 400 kW, from 10% to 80% in as little as 16 minutes; an 11-kW inductive charging pad is offered for home.",
+      "The base car makes 436 hp with launch control, the S 657 hp, and the Turbo up to 1,139 hp with launch control, the most of any Porsche road car so far; Porsche quotes 2.4 seconds to 60 mph for the Turbo. US prices run from $111,350 to $165,350, and EPA ranges from 303 to 325 miles. The green Cayenne Electric in the photo sat on Porsche's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A green Cayenne Electric at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "porsche-taycan",
+    "family": null,
+    "name": "Porsche Taycan",
+    "aka": [
+      "Taycan Turbo GT",
+      "Taycan Cross Turismo",
+      "Taycan Turbo S"
+    ],
+    "make": "Porsche",
+    "maker": "Porsche AG (Stuttgart, Germany)",
+    "country": "Germany",
+    "years": "2019–present",
+    "start": 2019,
+    "end": null,
+    "shop": null,
+    "body": "4-door electric sports sedan; also a wagon",
+    "engine": "1 or 2 electric motors",
+    "drive": "Rear-wheel drive or all-wheel drive",
+    "gearbox": "2-speed (rear axle)",
+    "specsFor": "2026 Taycan, the base rear-drive sedan",
+    "power": {
+      "hp": 402,
+      "note": "With 302 lb-ft",
+      "src": "https://www.edmunds.com/porsche/taycan/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2100,
+      "lb": 4630,
+      "note": "Curb, base sedan",
+      "src": "https://www.edmunds.com/porsche/taycan/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced figure for this version"
+    },
+    "top": {
+      "na": "No sourced figure for this version"
+    },
+    "mpg": {
+      "combined": 91,
+      "city": 94,
+      "hwy": 88,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "EPA, 2026 base Taycan, with 274 miles of range (via Edmunds)",
+      "src": "https://www.edmunds.com/porsche/taycan/2026/features-specs/"
+    },
+    "built": {
+      "count": 173916,
+      "approx": false,
+      "note": "Global sales, 2020–2025",
+      "src": "https://en.wikipedia.org/wiki/Porsche_Taycan"
+    },
+    "versions": [
+      {
+        "name": "Taycan",
+        "detail": "From $105,800"
+      },
+      {
+        "name": "Turbo GT",
+        "detail": "Makes 780 hp normally; $243,700",
+        "power": {
+          "hp": 1020,
+          "note": "With launch control",
+          "src": "https://en.wikipedia.org/wiki/Porsche_Taycan"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "quick": "Porsche's first electric car, shown as the Mission E concept in 2015 and launched in 2019 with an 800-volt system; a 2024 facelift brought bigger batteries and the 1,020-hp Turbo GT.",
+    "story": [
+      "Porsche previewed its first electric car as the Mission E concept at the 2015 Frankfurt show and revealed the production Taycan at the same show in 2019. It is built in Stuttgart and uses an 800-volt system for fast charging. Sales peaked at 41,296 worldwide in 2021.",
+      "A facelift unveiled in February 2024 raised battery capacity to 89 kWh and 105 kWh, increased DC charging from 270 kW to 320 kW and borrowed its rear motor from the electric Macan. The Turbo GT that followed in March makes 1,020 hp with launch control. A 2026 Taycan starts at $105,800, and a Turbo GT at $243,700. The light-blue Taycan in the photo sat on Porsche's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A light-blue Taycan at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "cadillac-optiq",
+    "family": null,
+    "name": "Cadillac Optiq",
+    "aka": [
+      "Optiq-V"
+    ],
+    "make": "Cadillac",
+    "maker": "General Motors (Ramos Arizpe, Mexico)",
+    "country": "United States / Mexico",
+    "years": "2024–present",
+    "start": 2024,
+    "end": null,
+    "shop": null,
+    "body": "4-door electric compact luxury SUV",
+    "engine": "Electric",
+    "drive": "All-wheel drive at launch",
+    "gearbox": "Single-speed",
+    "specsFor": "2026 Optiq Sport",
+    "power": {
+      "hp": 315,
+      "note": "With 332 lb-ft",
+      "src": "https://www.edmunds.com/cadillac/optiq/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2355,
+      "lb": 5192,
+      "note": "Curb, Sport",
+      "src": "https://www.edmunds.com/cadillac/optiq/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Cadillac hasn't published one"
+    },
+    "mpg": {
+      "combined": 105,
+      "city": 117,
+      "hwy": 93,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "EPA, 2026 Sport, with 317 miles of range (via Edmunds)",
+      "src": "https://www.edmunds.com/cadillac/optiq/2026/features-specs/"
+    },
+    "built": {
+      "count": 12187,
+      "approx": false,
+      "note": "US sales in 2025, the first full year",
+      "src": "https://en.wikipedia.org/wiki/Cadillac_Optiq"
+    },
+    "versions": [
+      {
+        "name": "Sport",
+        "detail": "From $50,600"
+      },
+      {
+        "name": "Optiq-V",
+        "detail": "The performance version; $67,300"
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "quick": "Cadillac's smallest electric SUV, revealed in 2024 and built in Mexico on GM's BEV3 platform, with an 85-kWh battery and about 317 miles of range.",
+    "story": [
+      "Cadillac revealed the North American Optiq in Paris on May 29, 2024, as its entry-level electric SUV. It is built on GM's BEV3 platform at Ramos Arizpe, Mexico, with an 85-kWh Ultium battery, and North American sales began in early 2025 with 2 motors and 300 hp.",
+      "For 2026, Edmunds lists the Optiq Sport at 315 hp and 332 lb-ft, with an EPA range of 317 miles; an Optiq-V performance version sits at the top at $67,300. US sales were 12,187 in 2025, and a 2026 Optiq starts at $49,995. The white Optiq in the photo sat on Cadillac's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A white Optiq at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "cadillac-escalade-5th-gen",
+    "family": null,
+    "name": "Cadillac Escalade (fifth generation)",
+    "aka": [
+      "Escalade ESV",
+      "Escalade-V"
+    ],
+    "make": "Cadillac",
+    "maker": "General Motors (Arlington, Texas)",
+    "country": "United States",
+    "years": "2020–present",
+    "start": 2020,
+    "end": null,
+    "shop": null,
+    "body": "4-door full-size luxury SUV",
+    "engine": "6.2-liter V8; supercharged 6.2 V8 in the Escalade-V",
+    "drive": "Rear-wheel drive or four-wheel drive",
+    "gearbox": "10-speed automatic",
+    "specsFor": "2026 Escalade Platinum Sport 4WD, 6.2 V8",
+    "power": {
+      "hp": 420,
+      "note": "With 460 lb-ft",
+      "src": "https://www.edmunds.com/cadillac/escalade/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2752,
+      "lb": 6067,
+      "note": "Curb, Platinum Sport 4WD",
+      "src": "https://www.edmunds.com/cadillac/escalade/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced figure for this version"
+    },
+    "top": {
+      "na": "Cadillac hasn't published one"
+    },
+    "mpg": {
+      "combined": 16,
+      "city": 14,
+      "hwy": 18,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Platinum Sport 4WD (via Edmunds)",
+      "src": "https://www.edmunds.com/cadillac/escalade/2026/features-specs/"
+    },
+    "built": {
+      "count": 212808,
+      "approx": false,
+      "note": "US sales, 2021–2025, including the ESV",
+      "src": "https://en.wikipedia.org/wiki/Cadillac_Escalade"
+    },
+    "versions": [
+      {
+        "name": "6.2 V8",
+        "detail": "From $91,100"
+      },
+      {
+        "name": "Escalade-V",
+        "detail": "Supercharged V8; $168,000 for 2026",
+        "power": {
+          "hp": 682,
+          "note": "With 653 lb-ft",
+          "src": "https://en.wikipedia.org/wiki/Cadillac_Escalade"
+        },
+        "zero60": {
+          "sec": 4.4,
+          "kind": "claimed",
+          "note": "Cadillac's figure",
+          "src": "https://en.wikipedia.org/wiki/Cadillac_Escalade"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Chevrolet Tahoe (T1XX)",
+        "id": "chevrolet-tahoe-t1xx"
+      },
+      {
+        "name": "GMC Yukon (T1XX)",
+        "id": "gmc-yukon-t1xx"
+      }
+    ],
+    "quick": "The fifth-generation Escalade, revealed in Beverly Hills in 2020, the first with independent rear suspension, refreshed for 2025 with a 55-inch dashboard display.",
+    "story": [
+      "Cadillac revealed the fifth-generation Escalade in Beverly Hills on February 4, 2020, and it went on sale that fall, built in Arlington, Texas, on the same GMT T1XX platform as the Chevrolet Tahoe and GMC Yukon. It was the first Escalade with independent rear suspension and introduced a 38-inch curved OLED display. The supercharged Escalade-V added 682 hp and 653 lb-ft.",
+      "A facelift released on July 17, 2024, for the 2025 model year brought a new front end, a 55-inch display and 3 years of Super Cruise as standard, while the diesel was dropped. US sales rose to 49,366 in 2025, and a 2026 Escalade starts at $91,100. The black Escalade in the photo sat on Cadillac's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A black Escalade at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "buick-enclave-3rd-gen",
+    "family": null,
+    "name": "Buick Enclave (third generation)",
+    "aka": [
+      "Enclave Avenir",
+      "Enclave Sport Touring"
+    ],
+    "make": "Buick",
+    "maker": "General Motors",
+    "country": "United States",
+    "years": "2024–present",
+    "start": 2024,
+    "end": null,
+    "shop": null,
+    "body": "4-door 3-row SUV",
+    "engine": "2.5-liter turbo inline-4",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "8-speed automatic",
+    "specsFor": "2026 Enclave Preferred",
+    "power": {
+      "hp": 328,
+      "note": "With 326 lb-ft",
+      "src": "https://www.edmunds.com/buick/enclave/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2058,
+      "lb": 4537,
+      "note": "Curb, Preferred",
+      "src": "https://www.edmunds.com/buick/enclave/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Buick hasn't published one"
+    },
+    "mpg": {
+      "combined": 22,
+      "city": 20,
+      "hwy": 25,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Preferred (via Edmunds)",
+      "src": "https://www.edmunds.com/buick/enclave/2026/features-specs/"
+    },
+    "built": {
+      "na": "Buick doesn't split Enclave sales by generation"
+    },
+    "versions": [
+      {
+        "name": "Preferred",
+        "detail": "From $46,400"
+      },
+      {
+        "name": "Avenir",
+        "detail": "The top version; $60,000"
+      }
+    ],
+    "predecessor": {
+      "name": "Buick Enclave (second generation)",
+      "id": null
+    },
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Chevrolet Traverse (third generation)",
+        "id": "chevrolet-traverse-3rd-gen"
+      },
+      {
+        "name": "GMC Acadia (third generation)",
+        "id": "gmc-acadia-3rd-gen"
+      }
+    ],
+    "quick": "The third-generation Enclave, Buick's 3-row SUV, unveiled in April 2024 with a 328-hp turbo 4-cylinder in place of the old V6.",
+    "story": [
+      "The Enclave went into production on April 11, 2007, as a 2008 model, priced from $32,790, and sold 44,706 in the US in its first calendar year. The third generation was unveiled on April 9, 2024, sharing its basics with the Chevrolet Traverse and GMC Acadia.",
+      "Every version now uses a turbocharged 2.5-liter 4-cylinder with 328 hp and 326 lb-ft and an 8-speed automatic, in Preferred, Sport Touring and Avenir trims. US sales rebounded to 39,754 in 2025, and a 2026 Enclave starts at $46,400. The black Enclave in the photo sat on Buick's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A black Enclave at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "bmw-m5-g90",
+    "family": {
+      "id": "bmw-m5",
+      "name": "BMW M5"
+    },
+    "name": "BMW M5 (G90)",
+    "aka": [
+      "M5 Touring (G99)"
+    ],
+    "make": "BMW",
+    "maker": "BMW (Dingolfing, Germany)",
+    "country": "Germany",
+    "years": "2024–present",
+    "start": 2024,
+    "end": null,
+    "shop": null,
+    "body": "4-door sports sedan and 5-door wagon",
+    "engine": "4.4-liter twin-turbo V8 plug-in hybrid",
+    "drive": "All-wheel drive",
+    "gearbox": "8-speed automatic",
+    "specsFor": "2026 M5 sedan",
+    "power": {
+      "hp": 717,
+      "note": "Combined, with 738 lb-ft",
+      "src": "https://www.edmunds.com/bmw/m5/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2445,
+      "lb": 5390,
+      "note": "Curb, North American sedan",
+      "src": "https://www.edmunds.com/bmw/m5/2026/features-specs/"
+    },
+    "zero60": {
+      "sec": 3.4,
+      "kind": "claimed",
+      "note": "BMW's figure (via Edmunds)",
+      "src": "https://www.edmunds.com/bmw/m5/2026/features-specs/"
+    },
+    "top": {
+      "mph": 190,
+      "kind": "claimed",
+      "note": "With the M Driver's Package; 160 mph otherwise",
+      "src": "https://en.wikipedia.org/wiki/BMW_M5"
+    },
+    "mpg": {
+      "combined": 14,
+      "city": 12,
+      "hwy": 19,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, sedan, on gas; 47 MPGe and 29 miles on electricity (via Edmunds)",
+      "src": "https://www.edmunds.com/bmw/m5/2026/features-specs/"
+    },
+    "built": {
+      "na": "BMW hasn't published a total for this generation"
+    },
+    "versions": [
+      {
+        "name": "Sedan",
+        "detail": "From $123,300"
+      },
+      {
+        "name": "M5 Touring",
+        "detail": "The first M5 wagon sold in North America; from $125,300"
+      }
+    ],
+    "predecessor": {
+      "name": "BMW M5 (F90)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The seventh-generation M5, the first plug-in hybrid M5, with 717 hp and 738 lb-ft, and the first M5 wagon BMW has sold in North America.",
+    "story": [
+      "The first M5, built on the E28 5 Series, debuted in 1985 as the fastest production sedan in the world. The seventh generation made its debut at the Goodwood Festival of Speed in July 2024 and is built in Dingolfing, Germany. It pairs a 4.4-liter twin-turbo V8 with an electric motor inside its 8-speed automatic for 717 hp and 738 lb-ft, with an 18.6-kWh battery for short electric-only trips.",
+      "The North American sedan weighs 2,445 kg (5,390 lb), and BMW quotes 3.4 seconds to 60 mph. The Touring wagon, on sale from the 2025 model year, is the first M5 Touring offered in North America and the first M5 wagon since the E61. A 2026 M5 sedan starts at $123,300 and the Touring at $125,300. The M5 Touring in the photo, in BMW Performance Driving School colors, sat at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "An M5 Touring in BMW Performance Driving School colors at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "ferrari-purosangue",
+    "family": null,
+    "name": "Ferrari Purosangue",
+    "aka": [],
+    "make": "Ferrari",
+    "maker": "Ferrari (Maranello, Italy)",
+    "country": "Italy",
+    "years": "2022–present",
+    "start": 2022,
+    "end": null,
+    "shop": null,
+    "body": "4-door high-riding sports car",
+    "engine": "6.5-liter V12",
+    "drive": "All-wheel drive",
+    "gearbox": "8-speed dual-clutch",
+    "specsFor": "Purosangue, Ferrari's figures",
+    "power": {
+      "hp": 715,
+      "note": "At 7,750 rpm, with 528 lb-ft",
+      "src": "https://en.wikipedia.org/wiki/Ferrari_Purosangue"
+    },
+    "weight": {
+      "kg": 2170,
+      "lb": 4784,
+      "note": "Curb, Ferrari's figure",
+      "src": "https://en.wikipedia.org/wiki/Ferrari_Purosangue"
+    },
+    "zero60": {
+      "sec": 3.3,
+      "kind": "claimed",
+      "note": "0 to 62 mph (100 km/h), Ferrari's figure",
+      "src": "https://en.wikipedia.org/wiki/Ferrari_Purosangue"
+    },
+    "top": {
+      "mph": 193,
+      "kind": "claimed",
+      "note": "Over 310 km/h",
+      "src": "https://en.wikipedia.org/wiki/Ferrari_Purosangue"
+    },
+    "mpg": {
+      "na": "No sourced EPA figure"
+    },
+    "built": {
+      "na": "Ferrari doesn't publish model totals"
+    },
+    "predecessor": null,
+    "successor": null,
+    "quick": "Ferrari's first 4-door, a high-riding V12 grand tourer revealed in 2022 with 715 hp and rear doors hinged at the back.",
+    "story": [
+      "Ferrari revealed the Purosangue on September 13, 2022, as a 2023 model and its first 4-door car. It is built in Maranello with a naturally aspirated 6.5-liter V12 making 715 hp at 7,750 rpm and 528 lb-ft, driving through an 8-speed dual-clutch gearbox. Ferrari quotes 3.3 seconds to 62 mph (100 km/h) and more than 193 mph (310 km/h).",
+      "Its rear doors are hinged at the back, coach-style, and close against a fixed central pillar, which makes the back seats easier to reach. It weighs 2,170 kg (4,784 lb). The black Purosangue in the photo wore Beverly Hills Police livery on the show floor at the 2026 Los Angeles Auto Show. It isn't the first Ferrari dressed that way: in 2012, a California rental company put a Ferrari FF in black-and-white Beverly Hills Police colors as a publicity car."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A Purosangue in Beverly Hills Police livery at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "toyota-highlander-5th-gen",
+    "family": {
+      "id": "toyota-highlander",
+      "name": "Toyota Highlander"
+    },
+    "name": "Toyota Highlander (fifth generation)",
+    "aka": [
+      "Highlander EV",
+      "Highlander BEV",
+      "2028 Highlander",
+      "Highlander XLE",
+      "Highlander Limited"
+    ],
+    "make": "Toyota",
+    "maker": "Toyota",
+    "country": "United States",
+    "years": "2028–present",
+    "start": 2028,
+    "end": null,
+    "shop": {
+      "cargurus": "d298"
+    },
+    "body": "3-row midsize electric SUV",
+    "engine": "Battery-electric: 1 motor and a 77.0 kWh battery, or 2 motors and a 77.0 or 95.8 kWh battery",
+    "drive": "Front-wheel drive (XLE) or all-wheel drive",
+    "gearbox": "Single-speed reduction gear",
+    "specsFor": "2028 Toyota Highlander Limited AWD, 95.8 kWh battery, US market (Toyota's figures)",
+    "power": {
+      "hp": 338,
+      "note": "Total system output, all-wheel drive (front-wheel drive: 221 hp)",
+      "src": "https://pressroom.toyota.com/elevated-style-meets-modern-power-in-the-next-generation-2028-toyota-highlander/"
+    },
+    "weight": {
+      "na": "No curb weight from Toyota yet"
+    },
+    "zero60": {
+      "na": "No figure from Toyota yet"
+    },
+    "top": {
+      "na": "No US figure from Toyota"
+    },
+    "mpg": {
+      "na": "Not yet on fueleconomy.gov; Toyota estimates 315 miles of range"
+    },
+    "versions": [
+      {
+        "name": "AWD",
+        "detail": "2 motors, 77.0 or 95.8 kWh battery"
+      },
+      {
+        "name": "FWD",
+        "detail": "1 motor, 77.0 kWh battery, XLE only",
+        "specsFor": "2028 Toyota Highlander XLE FWD, 77.0 kWh battery, US market (Toyota's figures)",
+        "power": {
+          "hp": 221,
+          "note": "Total system output, 198 lb-ft",
+          "src": "https://pressroom.toyota.com/elevated-style-meets-modern-power-in-the-next-generation-2028-toyota-highlander/"
+        },
+        "weight": {
+          "na": "No curb weight from Toyota yet"
+        },
+        "zero60": {
+          "na": "No figure from Toyota yet"
+        },
+        "top": {
+          "na": "No US figure from Toyota"
+        },
+        "mpg": {
+          "na": "Not yet on fueleconomy.gov; Toyota estimates 287 miles of range"
+        }
+      }
+    ],
+    "built": {
+      "na": "Not on sale yet"
+    },
+    "predecessor": {
+      "name": "Toyota Highlander (XU70)",
+      "id": "toyota-highlander-xu70"
+    },
+    "successor": null,
+    "quick": "The fifth Highlander drops the engine entirely: a 7-seat electric SUV built in Kentucky, with as much as 338 hp and an estimated 315 miles of range, due in early 2027.",
+    "story": [
+      "Toyota revealed the fifth-generation Highlander in February 2026 as a 2027 model and has since moved it to the 2028 model year; either way, it is the first Highlander with no engine at all. It rides on a modified version of the TNGA-K platform under the old car, with the wheelbase stretched from 112 to 120.1 inches, and it is built in Georgetown, Kentucky, with batteries from Toyota's new plant in Liberty, North Carolina. The XLE has a 77.0 kWh battery and either front-wheel drive with 221 hp or 2 motors, all-wheel drive and 338 hp; the 95.8 kWh pack is optional on the XLE AWD and standard on the Limited, which Toyota estimates will go 315 miles on a charge.",
+      "That leaves gas and hybrid power to the Grand Highlander and hands Toyota's best-known 3-row name to the electric car. It charges through a NACS port, from 10% to 80% in about 30 minutes in ideal conditions, seats up to 7 with second-row captain's chairs or an optional bench, and is the first Toyota sold in the US that can run appliances from its battery. Inside are a 14-inch touchscreen, a 12.3-inch driver's display and a glass roof Toyota calls the largest in its lineup. Deliveries are due to start in early 2027 for the all-wheel-drive models and in mid-2027 for the XLE FWD, with prices still to come."
+    ],
+    "articles": [],
+    "photo": null,
+    "match": [
+      "Toyota Highlander"
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/toyota-highlander/",
+      "title": "The Toyota Highlander Buyer's Guide",
+      "blurb": "Which year and engine to buy, V6, turbo or hybrid, and the used-car checklist with the recalls to check, in 6 chapters."
+    }
+  },
+  {
+    "id": "honda-insight-4th-gen",
+    "family": {
+      "id": "honda-insight",
+      "name": "Honda Insight"
+    },
+    "name": "Honda Insight (fourth generation)",
+    "aka": [
+      "2026 Insight",
+      "Insight EV"
+    ],
+    "make": "Honda",
+    "maker": "Honda",
+    "country": "China",
+    "years": "2026–present",
+    "start": 2026,
+    "end": null,
+    "shop": {
+      "cargurus": "d591"
+    },
+    "body": "Compact electric crossover SUV, sold in Japan",
+    "engine": "Electric motor, 68.8 kWh battery",
+    "drive": "Front-wheel drive",
+    "gearbox": "Single-speed reduction gear",
+    "specsFor": "2026 Honda Insight, Japan market (Honda's figures)",
+    "power": {
+      "hp": 201,
+      "note": "150 kW (204 PS), 310 Nm",
+      "src": "https://www.honda.co.jp/factbook/auto/INSIGHT/202604/4260416-insight.pdf"
+    },
+    "weight": {
+      "kg": 1770,
+      "note": "Curb weight, Honda's figure",
+      "src": "https://www.honda.co.jp/factbook/auto/INSIGHT/202604/4260416-insight.pdf"
+    },
+    "zero60": {
+      "na": "No figure from Honda"
+    },
+    "top": {
+      "na": "No figure from Honda"
+    },
+    "mpg": {
+      "na": "Not sold in the US, so no EPA rating; 535 km (332 miles) of range on Japan's WLTC cycle"
+    },
+    "built": {
+      "count": 3000,
+      "approx": false,
+      "note": "Honda's planned limited run for Japan",
+      "src": "https://global.honda/en/newsroom/news/2026/4260416eng-insight.html"
+    },
+    "predecessor": {
+      "name": "Honda Insight (third generation)",
+      "id": "honda-insight-3rd-gen"
+    },
+    "successor": null,
+    "quick": "The fourth Insight is an electric crossover built in China for Japan: 201 hp, a 68.8 kWh battery, 535 km (332 miles) of WLTC range and a limited run of 3,000.",
+    "story": [
+      "Honda revived the Insight name in March 2026, launched the car on April 16 and kept almost nothing else. The first Insight, in 1999, was Honda's first mass-production hybrid, and the next 2 stayed hybrids; the fourth is a battery-electric crossover, made in China and a near twin of the e:NS2 that Honda sells there. A 150-kW (201-hp) motor drives the front wheels, the 68.8 kWh battery is rated at 535 km (332 miles) on Japan's WLTC cycle, and it weighs 3,902 lb (1,770 kg), about 825 lb more than a 2019 Insight Touring.",
+      "It went on sale in Japan on April 17 at ¥5,500,000, in a limited run of 3,000 cars, and a DC fast charger takes it from the low-battery warning to 80% in about 40 minutes. Honda gave it 12 Bose speakers, radiant heater panels whose automatic mode notices when someone is sitting in the back, and an optional connector that runs appliances at up to 1,500 W. It is not sold in the US, where the Insight story ended with the hybrid sedan in 2022."
+    ],
+    "articles": [],
+    "photo": null,
+    "match": [
+      "Honda Insight"
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/honda-insight/",
+      "title": "The Honda Insight Buyer's Guide",
+      "blurb": "The 2019–2022 hybrid sedan trim by trim, and the used checklist with the recalls and hybrid checks, in 2 chapters."
+    }
+  },
+  {
+    "id": "gmc-sierra-6th-gen",
+    "family": {
+      "id": "gmc-sierra",
+      "name": "GMC Sierra"
+    },
+    "name": "GMC Sierra (sixth generation)",
+    "aka": [
+      "2027 Sierra 1500",
+      "Next-generation Sierra 1500",
+      "2027 Sierra Denali Ultimate",
+      "2027 Sierra AT4X"
+    ],
+    "make": "GMC",
+    "maker": "General Motors",
+    "country": "United States",
+    "years": "2027–present",
+    "start": 2027,
+    "end": null,
+    "shop": {
+      "cargurus": "d116"
+    },
+    "body": "Full-size pickup",
+    "engine": "2.7-liter TurboMax 4-cylinder, 5.7- or 6.6-liter V8, or 3.0-liter Duramax turbo-diesel inline-6",
+    "drive": "Rear-wheel drive or 4-wheel drive",
+    "gearbox": "10-speed automatic",
+    "specsFor": "2027 GMC Sierra 1500 Denali Ultimate, 6.6-liter V8, US market (GMC's figures)",
+    "power": {
+      "hp": 481,
+      "note": "6.6-liter V8, 501 lb-ft",
+      "src": "https://www.gmc.com/future-vehicles/2027-next-generation-sierra-1500"
+    },
+    "weight": {
+      "na": "No published curb weight found yet"
+    },
+    "zero60": {
+      "na": "No figure from GMC and no road test yet"
+    },
+    "top": {
+      "na": "No figure from GMC"
+    },
+    "mpg": {
+      "na": "EPA-rated in November 2026; figures to follow"
+    },
+    "versions": [
+      {
+        "name": "6.6-liter V8",
+        "detail": "Standard on the Denali Ultimate"
+      },
+      {
+        "name": "5.7-liter V8",
+        "detail": "Standard on the AT4 and Denali",
+        "specsFor": "2027 GMC Sierra 1500 with the 5.7-liter V8, US market (GMC's figures)",
+        "power": {
+          "hp": 402,
+          "note": "5.7-liter V8, 428 lb-ft; tows up to 13,500 lb",
+          "src": "https://www.gmc.com/future-vehicles/2027-next-generation-sierra-1500"
+        },
+        "weight": {
+          "na": "No published curb weight found yet"
+        },
+        "zero60": {
+          "na": "No figure from GMC and no road test yet"
+        },
+        "top": {
+          "na": "No figure from GMC"
+        },
+        "mpg": {
+          "na": "EPA-rated in November 2026; figures to follow"
+        }
+      },
+      {
+        "name": "2.7-liter TurboMax",
+        "detail": "Turbo 4-cylinder, standard on the Pro and Elevation",
+        "specsFor": "2027 GMC Sierra 1500 with the 2.7-liter TurboMax, US market (GMC's figures)",
+        "power": {
+          "hp": 350,
+          "note": "2.7-liter turbo 4-cylinder, 455 lb-ft",
+          "src": "https://www.gmc.com/future-vehicles/2027-next-generation-sierra-1500"
+        },
+        "weight": {
+          "na": "No published curb weight found yet"
+        },
+        "zero60": {
+          "na": "No figure from GMC and no road test yet"
+        },
+        "top": {
+          "na": "No figure from GMC"
+        },
+        "mpg": {
+          "na": "No EPA rating announced yet"
+        }
+      },
+      {
+        "name": "3.0-liter Duramax diesel",
+        "detail": "Turbo-diesel inline-6, standard on the AT4X",
+        "specsFor": "2027 GMC Sierra 1500 with the 3.0-liter Duramax, US market (GMC's figures)",
+        "power": {
+          "hp": 305,
+          "note": "3.0-liter turbo-diesel inline-6, 495 lb-ft; tows up to 12,100 lb",
+          "src": "https://www.gmc.com/future-vehicles/2027-next-generation-sierra-1500"
+        },
+        "weight": {
+          "na": "No published curb weight found yet"
+        },
+        "zero60": {
+          "na": "No figure from GMC and no road test yet"
+        },
+        "top": {
+          "na": "No figure from GMC"
+        },
+        "mpg": {
+          "na": "EPA-rated in November 2026; figures to follow"
+        }
+      }
+    ],
+    "built": {
+      "na": "Just launched"
+    },
+    "predecessor": {
+      "name": "GMC Sierra (T1XX)",
+      "id": "gmc-sierra-t1xx"
+    },
+    "successor": null,
+    "quick": "GMC's next-generation Sierra 1500 for 2027, with new 402-hp 5.7-liter and 481-hp 6.6-liter V8s, a 350-hp TurboMax, a 305-hp Duramax diesel and up to 13,500 lb of towing.",
+    "story": [
+      "GMC revealed the next-generation Sierra 1500 on June 25, 2026, alongside a redesigned Chevrolet Silverado, and promised the first trucks at dealers before the end of the year. It is the sixth Sierra since GMC put the one name on its full-size pickup in 1988, and the news is under the hood: GM's new small-block V8s replace the 5.3 and 6.2 with a 402-hp 5.7 and a 481-hp 6.6, which GMC calls the most powerful naturally aspirated V8 in the class. The 2.7-liter TurboMax 4-cylinder grows from 310 to 350 hp, the 3.0-liter Duramax inline-6 makes 305 hp, every engine uses a 10-speed automatic, and the 5.7 tows up to 13,500 lb.",
+      "Otherwise the plan is the one that gave the Sierra its best year in 2025: more screens, more tricks and more Denali. The Denali Ultimate has more than 60 inches of displays, among them a 16.3-inch center screen that tilts to reveal a hidden storage space and a 15-inch head-up display, and the MultiPro tailgate gains 4 more tie-downs for 16 in all. The AT4X rides 2 inches higher on 35-inch Goodyear mud-terrain tires and Multimatic dampers, and an optional 34-gallon tank gives the diesel more than 900 miles of highway range. Prices start at $39,300 for the Pro and reach $85,100 for the Denali Ultimate."
+    ],
+    "articles": [],
+    "photo": null,
+    "match": [
+      "GMC Sierra"
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/gmc-sierra/",
+      "title": "The GMC Sierra Buyer's Guide",
+      "blurb": "Both 1500 generations, beds and payload, trims and towing, the HD and EV extremes, old against new, and the used checklist with the full recall file, in 7 chapters."
+    }
   }
 ];

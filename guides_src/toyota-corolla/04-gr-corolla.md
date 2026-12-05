@@ -63,7 +63,7 @@ Toyota set up a dedicated GR Factory inside its Motomachi plant, the birthplace 
 - [SlashGear: 2023 GR Corolla grades and prices](https://www.slashgear.com/994650/2023-toyota-gr-corolla-price-revealed-and-its-aggressive)
 - [Cars.com: 2023 GR Corolla, 0–60 claims, differentials, tires and EPA ratings](https://www.cars.com/research/toyota-gr_corolla-2023)
 - [Fast Car: the Core's open differentials](https://www.fastcar.co.uk/fast-car-news/toyota-gr-corolla-specs-pricing-revealed/)
-- [Edmunds: the Morizo drops the rear seat, 1,445 kg (3,186 lb)](https://www.edmunds.com/car-news/driven-toyota-corolla-gr-grabs-a-fistful-of-hot-hatch-heck-yeah.html/1000/Chevy%20Traverse%20Edmunds%20Cargo%20Test%20here)
+- [Edmunds: the Morizo drops the rear seat, 3,186 lb (1,445 kg)](https://www.edmunds.com/car-news/driven-toyota-corolla-gr-grabs-a-fistful-of-hot-hatch-heck-yeah.html/1000/Chevy%20Traverse%20Edmunds%20Cargo%20Test%20here)
 - [Car and Driver via AOL: the 2023 Morizo and 2024 Premium tested, 4.4 seconds](https://www.aol.com/tested-toyota-gr-corolla-quicker-153000033.html)
 - [Toyota: the 2025 GR Corolla adds the automatic, 295 lb-ft and Premium Plus](https://pressroom.toyota.com/ready-to-hit-the-streets-the-2025-toyota-gr-corolla-adds-new-direct-automatic-transmission-option-and-more/)
 - [Toyota: standard Torsen limited-slip differentials for 2025](https://pressroom.toyota.com/?p=95728)

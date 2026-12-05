@@ -6,7 +6,7 @@ seo: Ford F-150 Bed Lengths and Payload: 5.5 vs 6.5 vs 8-Foot Box, Pro Access Ta
 kicker: 2015–2026 · Boxes, gates and payload
 dek: Ford still sells 3 beds when rivals trimmed to 2, invented a tailgate you can walk through, and quietly cut its own bragging-rights payload number. Here is the cargo math behind the sticker.
 photo: ch3-hero
-stats: 67.1 / 78.9 / 97.6 in = the 3 boxes | 1,504 kg = the 2023 maximum (3,315 lb) | 1,113 kg = the 2024-on maximum (2,455 lb) | 796 kg = the hybrid's best (1,755 lb)
+stats: 67.1 / 78.9 / 97.6 in = the 3 boxes | 3,315 lb = the 2023 maximum (1,504 kg) | 2,455 lb = the 2024-on maximum (1,113 kg) | 1,755 lb = the hybrid's best (796 kg)
 ---
 The F-150 kept the full configuration menu through both generations: a 5.5-foot box on SuperCrews, the 6.5-foot middle path, and the 8-foot bed that still lays sheet goods and 8-foot lumber flat with the gate up — regular cab and long box, the shape fleets have bought since the Eisenhower administration. The aluminum bed deserves its own sentence: it cannot rust, which is why a 10-year-old F-150 bed floor looks the way steel beds looked at 3.
 

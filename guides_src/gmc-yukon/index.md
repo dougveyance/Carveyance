@@ -4,7 +4,7 @@ seo: GMC Yukon Buyer's Guide (2015–2026): K2XX vs T1XX, Yukon XL, Denali, Dies
 dek: America's family flagship in GMC trim — 420-hp Denalis, a diesel that sips, and a 2021 rear-suspension change that quietly rebuilt the whole truck. Here is which Yukon to buy, and what to check before you do.
 photo: hub-hero
 ---
-The Yukon is what happened when GMC realized the family hauler could be the flagship. The 2015–2020 K2XX trucks gave it sports-sedan pace — Car and Driver ran a 420-hp Denali to 60 mph in 5.5 seconds — and the 2021 T1XX redesign gave it the thing no spec sheet sells: an independent rear suspension that freed 10 inches of third-row legroom, dropped the load floor and taught 2,643 kg (5,827 lb) to ride like a limousine. Add a 3.0-liter Duramax diesel that returns 22 mpg combined where the 6.2 manages 16, and the lineup now runs from honest 8-seater to the $100,000-plus Denali Ultimate.
+The Yukon is what happened when GMC realized the family hauler could be the flagship. The 2015–2020 K2XX trucks gave it sports-sedan pace — Car and Driver ran a 420-hp Denali to 60 mph in 5.5 seconds — and the 2021 T1XX redesign gave it the thing no spec sheet sells: an independent rear suspension that freed 10 inches of third-row legroom, dropped the load floor and taught 5,827 lb (2,643 kg) to ride like a limousine. Add a 3.0-liter Duramax diesel that returns 22 mpg combined where the 6.2 manages 16, and the lineup now runs from honest 8-seater to the $100,000-plus Denali Ultimate.
 
 This guide has 6 chapters — the 2 generations, the space-and-third-row math (including the XL question), the trim ladder and towing, the used checklist with the full recall file, and old-against-new. The used market is the good news. Yukons depreciate like the big SUVs they are, which means the $95,800-in-2026-dollars Denali of 2015 is now a mid-$20,000s truck. The known issues — lifters, a shuddering 8-speed, condensers — are specific and checkable, and the checklist covers every one.
 
@@ -27,7 +27,7 @@ This guide has 6 chapters — the 2 generations, the space-and-third-row math (i
 | Gearboxes | 6-, 8-, 10-speed | 10-speed |
 | EPA combined | 15–17 mpg | 15–22 mpg |
 | Cargo behind 3rd row | 15.3 cu ft (XL: 38.9) | 25.5 cu ft (XL: 41.5) |
-| Tows up to | 3,856 kg (8,500 lb) | 3,810 kg (8,400 lb) |
+| Tows up to | 8,500 lb (3,856 kg) | 8,400 lb (3,810 kg) |
 | Standard driver aids | Optional on most trims | AEB standard, all trims |
 
 - **Think twice if** the space problem is occasional rather than chronic — an [Acadia](/fitdrive/guides/gmc-acadia/) does the 3-row job a size down — or if the spec sheet matters more than the badge, in which case price the Chevrolet Tahoe twin first.

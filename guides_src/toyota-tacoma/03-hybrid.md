@@ -6,7 +6,7 @@ seo: Toyota Tacoma i-FORCE MAX Hybrid (2024–2026): Power, MPG, Towing, Trailhu
 kicker: 2024–2026 · i-FORCE MAX hybrid
 dek: Not a fuel-saver with a bed. The hybrid Tacoma exists to make 465 lb-ft, and it does.
 photo: ch3-hero
-stats: 326 hp = Combined output | 465 lb-ft = Torque | 23 mpg = EPA combined, most grades | 2,722 kg = Tows up to (6,000 lb)
+stats: 326 hp = Combined output | 465 lb-ft = Torque | 23 mpg = EPA combined, most grades | 6,000 lb = Tows up to (2,722 kg)
 ---
 If you hear "hybrid" and think of a Prius, the i-FORCE MAX will surprise you. Toyota built it to add muscle, not to stretch a tank of gas. It takes the same 2.4-liter turbo as the gas Tacoma and adds a 48-hp electric motor inside the 8-speed automatic, fed by a 1.87-kWh nickel-metal hydride battery. Together they make 326 hp and 465 lb-ft, 148 lb-ft more than the gas turbo and 200 more than the old V6.
 
@@ -22,7 +22,7 @@ The electric motor fills in the gap before the turbo builds boost, so the hybrid
 
 The fuel savings are real but small. The EPA rates most hybrid grades at 23 mpg combined (22 city, 24 highway), against 20 or 21 for a gas 4x4. At 15,000 miles a year and $4 a gallon, the difference between 20 and 23 mpg is about $390. That won't pay back the hybrid's price premium on fuel alone. Buy it for the way it drives.
 
-Towing goes down, not up: the hybrid is rated for 2,699 to 2,722 kg (5,950 to 6,000 lb), against up to 2,948 kg (6,500 lb) for the gas turbo. Maximum payload is about 776 kg (1,710 lb).
+Towing goes down, not up: the hybrid is rated for 2,699 to 2,722 kg (5,950 to 6,000 lb), against up to 6,500 lb (2,948 kg) for the gas turbo. Maximum payload is about 1,710 lb (776 kg).
 
 ## Living with it
 

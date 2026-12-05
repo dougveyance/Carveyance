@@ -889,7 +889,7 @@ const CARS_INDEX = [
   },
   "next": null,
   "photo": {
-   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/1999_Lotus_Esprit_V8_type_918.jpg/960px-1999_Lotus_Esprit_V8_type_918.jpg",
+   "card": "/assets/images/cars/lotus-esprit-v8.jpg?v=692fe591",
    "pos": "",
    "fit": ""
   }
@@ -4438,7 +4438,7 @@ const CARS_INDEX = [
   },
   "next": null,
   "photo": {
-   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Chevrolet_Corvette_Grand_Sport_Coup%C3%A9_(C8,_2026)_(55208173086).jpg/960px-Chevrolet_Corvette_Grand_Sport_Coup%C3%A9_(C8,_2026)_(55208173086).jpg",
+   "card": "/assets/images/cars/chevrolet-corvette-grand-sport.jpg?v=2eaf1210",
    "pos": "",
    "fit": ""
   }
@@ -5096,7 +5096,7 @@ const CARS_INDEX = [
   },
   "next": null,
   "photo": {
-   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Dodge_Durango_SRT_Hellcat_MYLE_Festival_2025_DSC_9644.jpg/960px-Dodge_Durango_SRT_Hellcat_MYLE_Festival_2025_DSC_9644.jpg",
+   "card": "/assets/images/cars/dodge-durango.jpg?v=4ea0debc",
    "pos": "",
    "fit": ""
   }
@@ -5190,7 +5190,7 @@ const CARS_INDEX = [
    "name": "Citroën CX"
   },
   "photo": {
-   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Citroen_DS_Classic-Days_2022_IMG_7189.jpg/960px-Citroen_DS_Classic-Days_2022_IMG_7189.jpg",
+   "card": "/assets/images/cars/citroen-ds.jpg?v=8f68ca39",
    "pos": "",
    "fit": ""
   }
@@ -5497,7 +5497,7 @@ const CARS_INDEX = [
   },
   "next": null,
   "photo": {
-   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/1992_Lancia_Delta_Integrale_Evoluzione_in_Black_Mica,_front_right.jpg/960px-1992_Lancia_Delta_Integrale_Evoluzione_in_Black_Mica,_front_right.jpg",
+   "card": "/assets/images/cars/lancia-delta-hf-integrale.jpg?v=03f38aae",
    "pos": "",
    "fit": ""
   }
@@ -5582,7 +5582,7 @@ const CARS_INDEX = [
   "body": "Three-door hatchback",
   "engine": "1.6-liter fuel-injected inline-4",
   "country": "Germany",
-  "quick": "The car that made the fast family hatchback a category of its own, plotted as an unofficial side project by a handful of Volkswagen staff. With 108 hp and only about 840 kg (1,850 lb) to carry, it could embarrass costlier sports cars and still handle the weekly shopping, and a planned run of 5,000 grew to 461,690.",
+  "quick": "The car that made the fast family hatchback a category of its own, plotted as an unofficial side project by a handful of Volkswagen staff. With 108 hp and only about 1,850 lb (840 kg) to carry, it could embarrass costlier sports cars and still handle the weekly shopping, and a planned run of 5,000 grew to 461,690.",
   "articles": [
    "the-one-and-only"
   ],
@@ -6316,7 +6316,7 @@ const CARS_INDEX = [
   "body": "Five-door, seven-seat body-on-frame SUV",
   "engine": "3.0-liter turbodiesel V6",
   "country": "Australia",
-  "quick": "A 7-seat, body-on-frame family SUV built on Ranger underpinnings, with coil springs, a rear locking differential and a 3,500 kg (7,716 lb) towing rating. It is a best seller in Australia and Southeast Asia, a Wheels Car of the Year winner, and has never been sold in the United States.",
+  "quick": "A 7-seat, body-on-frame family SUV built on Ranger underpinnings, with coil springs, a rear locking differential and a 7,716 lb (3,500 kg) towing rating. It is a best seller in Australia and Southeast Asia, a Wheels Car of the Year winner, and has never been sold in the United States.",
   "articles": [
    "the-ford-america-will-not-sell-you",
    "the-segment-america-never-got"
@@ -7707,7 +7707,7 @@ const CARS_INDEX = [
   },
   "alongside": [
    {
-    "id": null,
+    "id": "subaru-brz-zd8",
     "name": "Subaru BRZ (second generation)"
    }
   ],
@@ -10244,59 +10244,6 @@ const CARS_INDEX = [
   }
  },
  {
-  "id": "toyota-highlander-5th-gen",
-  "name": "Toyota Highlander (fifth generation)",
-  "aka": [
-   "Highlander EV",
-   "Highlander BEV",
-   "2028 Highlander",
-   "Highlander XLE",
-   "Highlander Limited"
-  ],
-  "make": "Toyota",
-  "maker": "Toyota",
-  "years": "2028–present",
-  "start": 2028,
-  "body": "3-row midsize electric SUV",
-  "engine": "Battery-electric: 1 motor and a 77.0 kWh battery, or 2 motors and a 77.0 or 95.8 kWh battery",
-  "country": "United States",
-  "quick": "The fifth Highlander drops the engine entirely: a 7-seat electric SUV built in Kentucky, with as much as 338 hp and an estimated 315 miles of range, due in early 2027.",
-  "articles": [
-   "the-generator-car",
-   "the-camry-goes-home"
-  ],
-  "latest": "2026-11-30",
-  "ownDates": [],
-  "dates": [
-   "2026-11-30"
-  ],
-  "drive": "Front-wheel drive (XLE) or all-wheel drive",
-  "gearbox": "Single-speed reduction gear",
-  "specsFor": "2028 Toyota Highlander Limited AWD, 95.8 kWh battery, US market (Toyota's figures)",
-  "guide": {
-   "url": "/fitdrive/guides/toyota-highlander/",
-   "title": "The Toyota Highlander Buyer's Guide"
-  },
-  "shop": {
-   "cargurus": "d298"
-  },
-  "hp": 338,
-  "kg": null,
-  "kgNote": "",
-  "lbs": null,
-  "z60": null,
-  "top": null,
-  "mpg": null,
-  "built": null,
-  "alongside": [],
-  "prev": {
-   "id": "toyota-highlander-xu70",
-   "name": "Toyota Highlander (XU70)"
-  },
-  "next": null,
-  "photo": null
- },
- {
   "id": "toyota-grand-highlander",
   "name": "Toyota Grand Highlander",
   "aka": [
@@ -10507,7 +10454,7 @@ const CARS_INDEX = [
   "body": "Midsize pickup truck (Access Cab or Double Cab)",
   "engine": "3.5-liter V6 or 2.7-liter 4-cylinder",
   "country": "Mexico and United States",
-  "quick": "The third-generation Tacoma, with a 278-hp 3.5-liter V6 or a 159-hp 4-cylinder, leaf springs at the back and a reputation that keeps used prices high. With the V6 and the Tow Package, it's rated to tow 3,084 kg (6,800 lb).",
+  "quick": "The third-generation Tacoma, with a 278-hp 3.5-liter V6 or a 159-hp 4-cylinder, leaf springs at the back and a reputation that keeps used prices high. With the V6 and the Tow Package, it's rated to tow 6,800 lb (3,084 kg).",
   "articles": [
    "everything-is-two-cars"
   ],
@@ -10720,7 +10667,7 @@ const CARS_INDEX = [
   "body": "Full-size pickup truck (Regular Cab, Double Cab or CrewMax)",
   "engine": "5.7-liter V8 or 4.6-liter V8",
   "country": "United States",
-  "quick": "The long-running V8 Tundra, built in San Antonio, Texas, with a 381-hp 5.7-liter V8, a 6-speed automatic and leaf springs at the back. Properly equipped, a 2017 was rated to tow 4,763 kg (10,500 lb).",
+  "quick": "The long-running V8 Tundra, built in San Antonio, Texas, with a 381-hp 5.7-liter V8, a 6-speed automatic and leaf springs at the back. Properly equipped, a 2017 was rated to tow 10,500 lb (4,763 kg).",
   "articles": [
    "industry-brief-2026-11-30",
    "the-camry-goes-home"
@@ -10799,7 +10746,7 @@ const CARS_INDEX = [
   "body": "Full-size pickup truck (Double Cab or CrewMax)",
   "engine": "3.4-liter twin-turbo V6, or the same engine with an electric motor (i-FORCE MAX hybrid)",
   "country": "United States",
-  "quick": "The all-new Tundra on the TNGA-F frame, with a twin-turbo V6 in place of the V8, a 10-speed automatic, coil springs at the back and a 437-hp, 583-lb-ft i-FORCE MAX hybrid. It tows up to 5,443 kg (12,000 lb).",
+  "quick": "The all-new Tundra on the TNGA-F frame, with a twin-turbo V6 in place of the V8, a 10-speed automatic, coil springs at the back and a 437-hp, 583-lb-ft i-FORCE MAX hybrid. It tows up to 12,000 lb (5,443 kg).",
   "articles": [
    "industry-brief-2026-11-30",
    "the-camry-goes-home"
@@ -11352,7 +11299,7 @@ const CARS_INDEX = [
   "z60": {
    "sec": 16.0,
    "kind": "estimated",
-   "note": "Estimated. No FJ55 test on record; Motor Trend timed a 1975 FJ40 with the same 4.2-liter 2F six at 14.0 seconds, and the wagon is about 330 kg (728 lb) heavier"
+   "note": "Estimated. No FJ55 test on record; Motor Trend timed a 1975 FJ40 with the same 4.2-liter 2F six at 14.0 seconds, and the wagon is about 728 lb (330 kg) heavier"
   },
   "top": null,
   "mpg": {
@@ -14013,7 +13960,7 @@ const CARS_INDEX = [
   "z60": {
    "sec": 9.2,
    "kind": "estimated",
-   "note": "Estimated. Car and Driver timed the 1983 Cressida, which used the same 2.8-liter twin-cam 5M-GE six, at 8.7 seconds; the Crown is about 75 kg (165 lb) heavier"
+   "note": "Estimated. Car and Driver timed the 1983 Cressida, which used the same 2.8-liter twin-cam 5M-GE six, at 8.7 seconds; the Crown is about 165 lb (75 kg) heavier"
   },
   "top": null,
   "mpg": {
@@ -18152,59 +18099,6 @@ const CARS_INDEX = [
    "pos": "",
    "fit": ""
   }
- },
- {
-  "id": "honda-insight-4th-gen",
-  "name": "Honda Insight (fourth generation)",
-  "aka": [
-   "2026 Insight",
-   "Insight EV"
-  ],
-  "make": "Honda",
-  "maker": "Honda",
-  "years": "2026–present",
-  "start": 2026,
-  "body": "Compact electric crossover SUV, sold in Japan",
-  "engine": "Electric motor, 68.8 kWh battery",
-  "country": "China",
-  "quick": "The fourth Insight is an electric crossover built in China for Japan: 201 hp, a 68.8 kWh battery, 535 km (332 miles) of WLTC range and a limited run of 3,000.",
-  "articles": [
-   "honda-hybrid-not-a-bridge"
-  ],
-  "latest": "2026-10-12",
-  "ownDates": [],
-  "dates": [
-   "2026-10-12"
-  ],
-  "drive": "Front-wheel drive",
-  "gearbox": "Single-speed reduction gear",
-  "specsFor": "2026 Honda Insight, Japan market (Honda's figures)",
-  "guide": {
-   "url": "/fitdrive/guides/honda-insight/",
-   "title": "The Honda Insight Buyer's Guide"
-  },
-  "shop": {
-   "cargurus": "d591"
-  },
-  "hp": 201,
-  "kg": 1770,
-  "kgNote": "Curb weight, Honda's figure",
-  "lbs": null,
-  "z60": null,
-  "top": null,
-  "mpg": null,
-  "built": {
-   "count": 3000,
-   "approx": false,
-   "note": "Honda's planned limited run for Japan"
-  },
-  "alongside": [],
-  "prev": {
-   "id": "honda-insight-3rd-gen",
-   "name": "Honda Insight (third generation)"
-  },
-  "next": null,
-  "photo": null
  },
  {
   "id": "honda-odyssey-1st-gen",
@@ -25749,7 +25643,7 @@ const CARS_INDEX = [
    "name": "Ford Model T"
   },
   "next": {
-   "id": null,
+   "id": "ford-model-18-1932",
    "name": "Ford Model B and Model 18 V8"
   },
   "photo": {
@@ -26375,7 +26269,7 @@ const CARS_INDEX = [
   },
   "hp": 175,
   "kg": 1615,
-  "kgNote": "Curb; the gullwing doors alone weighed about 41 kg (90 lb) each",
+  "kgNote": "Curb; the gullwing doors alone weighed about 90 lb (41 kg) each",
   "lbs": 3560,
   "z60": {
    "sec": 8.3,
@@ -26589,7 +26483,7 @@ const CARS_INDEX = [
   "body": "2-door coupe on Tercel bones",
   "engine": "1.5-liter 5E-FE 4",
   "country": "Japan",
-  "quick": "A Tercel in a cocktail dress: 100 hp, 939 kg (2,070 lb), 27 mpg and nothing to prove. The sporty-looking small coupe for people who wanted the look without the insurance bill, built with Toyota's full seriousness.",
+  "quick": "A Tercel in a cocktail dress: 100 hp, 2,070 lb (939 kg), 27 mpg and nothing to prove. The sporty-looking small coupe for people who wanted the look without the insurance bill, built with Toyota's full seriousness.",
   "articles": [],
   "latest": "",
   "ownDates": [],
@@ -26914,7 +26808,7 @@ const CARS_INDEX = [
   },
   "hp": 116,
   "kg": 1002,
-  "kgNote": "Curb, as tested; Mazda quoted as little as 940 kg (2,070 lb)",
+  "kgNote": "Curb, as tested; Mazda quoted as little as 2,070 lb (940 kg)",
   "lbs": 2210,
   "z60": {
    "sec": 9.2,
@@ -28190,7 +28084,7 @@ const CARS_INDEX = [
   "alongside": [],
   "prev": null,
   "next": {
-   "id": null,
+   "id": "fiat-500-nuova",
    "name": "Fiat Nuova 500"
   },
   "photo": {
@@ -31602,7 +31496,7 @@ const CARS_INDEX = [
   "body": "3-door subcompact hatchback — the first front-wheel-drive Ford sold in America",
   "engine": "1.6 Kent crossflow, federalized with a catalyst and air pump",
   "country": "Germany",
-  "quick": "Ford's first front-drive car in America lasted 3 years, weighed 832 kg (1,835 lb), out-accelerated some V8s — and was killed by the fuel-economy rules it existed to serve.",
+  "quick": "Ford's first front-drive car in America lasted 3 years, weighed 1,835 lb (832 kg), out-accelerated some V8s — and was killed by the fuel-economy rules it existed to serve.",
   "articles": [],
   "latest": "",
   "ownDates": [],
@@ -34455,7 +34349,7 @@ const CARS_INDEX = [
   },
   "alongside": [],
   "prev": {
-   "id": null,
+   "id": "ford-model-18-1932",
    "name": "Ford Model 18 and Model B (1932)"
   },
   "next": {
@@ -36182,7 +36076,7 @@ const CARS_INDEX = [
   "body": "3-door hatchback",
   "engine": "1.3-liter DOHC 16-valve inline-4 (G13B)",
   "country": "Japan",
-  "quick": "Suzuki's second-generation Swift GT was a 3-door subcompact with a 100-hp twin-cam 16-valve 1.3-liter, 4-wheel disc brakes and a curb weight around 771 kg (1,700 lb). It shared its body with the Geo Metro and carried the GTi name for 1 model year before Volkswagen objected.",
+  "quick": "Suzuki's second-generation Swift GT was a 3-door subcompact with a 100-hp twin-cam 16-valve 1.3-liter, 4-wheel disc brakes and a curb weight around 1,700 lb (771 kg). It shared its body with the Geo Metro and carried the GTi name for 1 model year before Volkswagen objected.",
   "articles": [],
   "latest": "",
   "ownDates": [],
@@ -36344,7 +36238,7 @@ const CARS_INDEX = [
   },
   "hp": 166,
   "kg": 1528,
-  "kgNote": "Curb weight, 2.0 AWD; the 1.0 FWD ran about 1,370 kg (3,020 lb)",
+  "kgNote": "Curb weight, 2.0 AWD; the 1.0 FWD ran about 3,020 lb (1,370 kg)",
   "lbs": 3369,
   "z60": {
    "sec": 10.0,
@@ -36870,62 +36764,6 @@ const CARS_INDEX = [
   }
  },
  {
-  "id": "gmc-sierra-6th-gen",
-  "name": "GMC Sierra (sixth generation)",
-  "aka": [
-   "2027 Sierra 1500",
-   "Next-generation Sierra 1500",
-   "2027 Sierra Denali Ultimate",
-   "2027 Sierra AT4X"
-  ],
-  "make": "GMC",
-  "maker": "General Motors",
-  "years": "2027–present",
-  "start": 2027,
-  "body": "Full-size pickup",
-  "engine": "2.7-liter TurboMax 4-cylinder, 5.7- or 6.6-liter V8, or 3.0-liter Duramax turbo-diesel inline-6",
-  "country": "United States",
-  "quick": "GMC's next-generation Sierra 1500 for 2027, with new 402-hp 5.7-liter and 481-hp 6.6-liter V8s, a 350-hp TurboMax, a 305-hp Duramax diesel and up to 13,500 lb of towing.",
-  "articles": [
-   "trucks-paying-for-the-future",
-   "diesel-hybrid-or-generator",
-   "industry-brief-2026-09-21",
-   "diesels-lost-advantage"
-  ],
-  "latest": "2026-10-26",
-  "ownDates": [],
-  "dates": [
-   "2026-10-26",
-   "2026-09-24",
-   "2026-09-22"
-  ],
-  "drive": "Rear-wheel drive or 4-wheel drive",
-  "gearbox": "10-speed automatic",
-  "specsFor": "2027 GMC Sierra 1500 Denali Ultimate, 6.6-liter V8, US market (GMC's figures)",
-  "guide": {
-   "url": "/fitdrive/guides/gmc-sierra/",
-   "title": "The GMC Sierra Buyer's Guide"
-  },
-  "shop": {
-   "cargurus": "d116"
-  },
-  "hp": 481,
-  "kg": null,
-  "kgNote": "",
-  "lbs": null,
-  "z60": null,
-  "top": null,
-  "mpg": null,
-  "built": null,
-  "alongside": [],
-  "prev": {
-   "id": "gmc-sierra-t1xx",
-   "name": "GMC Sierra (T1XX)"
-  },
-  "next": null,
-  "photo": null
- },
- {
   "id": "gmc-sierra-ev",
   "name": "GMC Sierra EV",
   "aka": [
@@ -37401,7 +37239,7 @@ const CARS_INDEX = [
     "name": "GMC Sierra (T1XX)"
    },
    {
-    "id": null,
+    "id": "chevrolet-tahoe-t1xx",
     "name": "Chevrolet Tahoe"
    }
   ],
@@ -37612,7 +37450,7 @@ const CARS_INDEX = [
     "name": "GMC Yukon (T1XX)"
    },
    {
-    "id": null,
+    "id": "chevrolet-traverse-3rd-gen",
     "name": "Chevrolet Traverse"
    }
   ],
@@ -37818,7 +37656,7 @@ const CARS_INDEX = [
   "built": null,
   "alongside": [
    {
-    "id": null,
+    "id": "chevrolet-equinox-4th-gen",
     "name": "Chevrolet Equinox"
    },
    {
@@ -38030,7 +37868,7 @@ const CARS_INDEX = [
   "built": null,
   "alongside": [
    {
-    "id": null,
+    "id": "chevrolet-colorado-3rd-gen",
     "name": "Chevrolet Colorado"
    },
    {
@@ -38077,7 +37915,7 @@ const CARS_INDEX = [
   "shop": null,
   "hp": 245,
   "kg": 2105,
-  "kgNote": "1500 Cargo; a 2500 Passenger weighed 2,628 kg (5,793 lb)",
+  "kgNote": "1500 Cargo; a 2500 Passenger weighed 5,793 lb (2,628 kg)",
   "lbs": 4641,
   "z60": {
    "sec": 10.2,
@@ -38318,7 +38156,7 @@ const CARS_INDEX = [
   "shop": null,
   "hp": 195,
   "kg": 1769,
-  "kgNote": "4-door 4WD; early 2-doors ran closer to 1,500 kg (3,300 lb)",
+  "kgNote": "4-door 4WD; early 2-doors ran closer to 3,300 lb (1,500 kg)",
   "lbs": 3900,
   "z60": null,
   "top": null,
@@ -38440,7 +38278,7 @@ const CARS_INDEX = [
   "shop": null,
   "hp": 160,
   "kg": 1406,
-  "kgNote": "Extended-cab V6; base trucks under 1,270 kg (2,800 lb)",
+  "kgNote": "Extended-cab V6; base trucks under 2,800 lb (1,270 kg)",
   "lbs": 3100,
   "z60": null,
   "top": null,
@@ -39074,5 +38912,5487 @@ const CARS_INDEX = [
    "pos": "",
    "fit": ""
   }
+ },
+ {
+  "id": "acura-integra-type-r-dc2",
+  "name": "Acura Integra Type R (DC2)",
+  "aka": [
+   "Honda Integra Type R",
+   "Integra Type R"
+  ],
+  "make": "Acura",
+  "maker": "Honda (Suzuka, Japan)",
+  "years": "1997–2001",
+  "start": 1997,
+  "body": "3-door hatchback coupe",
+  "engine": "1.8-liter DOHC VTEC inline-4",
+  "country": "Japan",
+  "quick": "Honda's Type R treatment applied to the Integra: a 195-hp, 8,400-rpm 1.8-liter in a stripped, stiffened front-drive coupe. Acura sold barely 10,000 in the US, and it is still the front-drive car the others get measured against.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "5-speed manual, limited-slip differential",
+  "specsFor": "2001 Integra Type R (US)",
+  "guide": null,
+  "shop": null,
+  "hp": 195,
+  "kg": 1197,
+  "kgNote": "Curb, Acura's figure",
+  "lbs": 2639,
+  "z60": {
+   "sec": 7.0,
+   "kind": "tested",
+   "note": "The Auto Channel road test, 1997"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 24,
+   "city": 22,
+   "hwy": 28,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2001 1.8 VTEC manual (listed with the GS-R)"
+  },
+  "built": {
+   "count": 10409,
+   "approx": false,
+   "note": "US sales: 1997, 1998, 2000 and 2001"
+  },
+  "alongside": [],
+  "prev": null,
+  "next": {
+   "id": null,
+   "name": "Acura RSX Type-S"
+  },
+  "photo": {
+   "card": "/assets/images/cars/acura-integra-type-r-dc2.jpg?v=549bf8d2",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "ferrari-f355",
+  "name": "Ferrari F355",
+  "aka": [
+   "F355 Berlinetta",
+   "F355 GTS",
+   "F355 Spider",
+   "F355 F1",
+   "355"
+  ],
+  "make": "Ferrari",
+  "maker": "Ferrari (Maranello)",
+  "years": "1994–1999",
+  "start": 1994,
+  "body": "2-door coupe, targa (GTS), convertible (Spider)",
+  "engine": "3.5-liter V8, 5 valves per cylinder",
+  "country": "Italy",
+  "quick": "The F355 replaced the 348 in 1994 with a 375-hp, 3.5-liter V8 carrying 5 valves per cylinder and a body shaped in the wind tunnel. From 1997 it could be ordered with paddle shifters, and it became the most-produced Ferrari up to that time.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "6-speed manual; 6-speed F1 automated manual (1997 on)",
+  "specsFor": "F355 Berlinetta, 6-speed manual",
+  "guide": null,
+  "shop": {
+   "list": "collector"
+  },
+  "hp": 375,
+  "kg": 1483,
+  "kgNote": "Curb, lightest version",
+  "lbs": 3270,
+  "z60": {
+   "sec": 4.5,
+   "kind": "tested",
+   "note": "Car and Driver test"
+  },
+  "top": {
+   "mph": 179,
+   "kind": "tested",
+   "note": "Car and Driver test, at the rev limiter"
+  },
+  "mpg": {
+   "combined": 11,
+   "city": 9,
+   "hwy": 14,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 1997 F355, 6-speed manual"
+  },
+  "built": {
+   "count": 11273,
+   "approx": false,
+   "note": "All bodies, 1994–1999"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Ferrari 348"
+  },
+  "next": {
+   "id": null,
+   "name": "Ferrari 360 Modena"
+  },
+  "photo": {
+   "card": "/assets/images/cars/ferrari-f355.jpg?v=a1941ad7",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "ferrari-308-gtb-gts",
+  "name": "Ferrari 308 GTB/GTS",
+  "aka": [
+   "Ferrari 308",
+   "308 GTB",
+   "308 GTS",
+   "308 GTBi",
+   "308 GTSi",
+   "308 Quattrovalvole"
+  ],
+  "make": "Ferrari",
+  "maker": "Ferrari (Maranello)",
+  "years": "1975–1985",
+  "start": 1975,
+  "body": "2-door coupe (GTB), targa (GTS)",
+  "engine": "2.9-liter V8",
+  "country": "Italy",
+  "quick": "Leonardo Fioravanti's 308 GTB and GTS set the template for the mid-engine Ferrari V8 from 1975 to 1985. The 2.9-liter engine went from carburetors to fuel injection to 4 valves per cylinder, and a GTS spent 8 seasons on television in Magnum, P.I.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "5-speed manual",
+  "specsFor": "308 GTB/GTS Quattrovalvole (Europe)",
+  "guide": null,
+  "shop": null,
+  "hp": 240,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": {
+   "sec": 6.1,
+   "kind": "tested",
+   "note": "Motor Sport test, March 1983"
+  },
+  "top": {
+   "mph": 150,
+   "kind": "claimed",
+   "note": "\"Fractionally over 150 mph,\" per Motor Sport"
+  },
+  "mpg": {
+   "combined": 11,
+   "city": 9,
+   "hwy": 15,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 1985 308 (US), 5-speed manual"
+  },
+  "built": {
+   "count": 12143,
+   "approx": false,
+   "note": "All 308 GTB and GTS, 1975–1985"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Dino 246 GT"
+  },
+  "next": {
+   "id": null,
+   "name": "Ferrari 328"
+  },
+  "photo": {
+   "card": "/assets/images/cars/ferrari-308-gtb-gts.jpg?v=cbf4edab",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "alfa-romeo-giulia-gt-105",
+  "name": "Alfa Romeo Giulia GT coupe (105 Series)",
+  "aka": [
+   "Giulia Sprint GT",
+   "Alfa Romeo GTV",
+   "GT 1300 Junior",
+   "Giulia GTA",
+   "1750 GTV",
+   "2000 GTV",
+   "Bertone coupe"
+  ],
+  "make": "Alfa Romeo",
+  "maker": "Alfa Romeo (Arese, Milan)",
+  "years": "1963–1977",
+  "start": 1963,
+  "body": "2-door coupe (also GTC convertible)",
+  "engine": "1.3- to 2.0-liter twin-cam inline-4",
+  "country": "Italy",
+  "quick": "Giorgetto Giugiaro drew this coupe at Bertone, and Alfa Romeo built it from 1963 to 1977 with twin-cam engines from 1.3 to 2.0 liters. Sprint GT, GTV, GT Junior and GTA are all the same basic car, and together they ran to more than 220,000 copies.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "5-speed manual",
+  "specsFor": "Giulia Sprint GT, 1,570 cc (1963–1966)",
+  "guide": null,
+  "shop": null,
+  "hp": 105,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": {
+   "mph": 113,
+   "kind": "tested",
+   "note": "181.9 km/h, Quattroruote test, December 1964"
+  },
+  "mpg": null,
+  "built": {
+   "count": 224004,
+   "approx": true,
+   "note": "Main road versions; GTA and Zagato cars extra"
+  },
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/alfa-romeo-giulia-gt-105.jpg?v=8b877a1d",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "maserati-ghibli-am115",
+  "name": "Maserati Ghibli (AM115)",
+  "aka": [
+   "Maserati Ghibli (1967)",
+   "Ghibli Spyder",
+   "Ghibli SS"
+  ],
+  "make": "Maserati",
+  "maker": "Maserati (Modena)",
+  "years": "1967–1973",
+  "start": 1967,
+  "body": "2-door coupe, convertible (Spyder)",
+  "engine": "4.7- and 4.9-liter V8",
+  "country": "Italy",
+  "quick": "Giorgetto Giugiaro drew the Ghibli at Ghia, and Maserati gave it a 4.7-liter, 330-hp V8 and a claimed 265 km/h (165 mph). It is one of the great front-engine GT shapes of the 1960s, and only about 1,170 coupes were made.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "5-speed manual",
+  "specsFor": "Ghibli 4.7 coupe",
+  "guide": null,
+  "shop": null,
+  "hp": 330,
+  "kg": 1650,
+  "kgNote": "As listed by Ultimatecarpage",
+  "lbs": 3638,
+  "z60": null,
+  "top": {
+   "mph": 165,
+   "kind": "claimed",
+   "note": "265 km/h"
+  },
+  "mpg": null,
+  "built": {
+   "count": 1170,
+   "approx": true,
+   "note": "Coupes, including the SS"
+  },
+  "alongside": [],
+  "prev": null,
+  "next": {
+   "id": null,
+   "name": "Maserati Khamsin"
+  },
+  "photo": {
+   "card": "/assets/images/cars/maserati-ghibli-am115.jpg?v=ef17bf1e",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "bmw-m5-e28",
+  "name": "BMW M5 (E28)",
+  "aka": [
+   "E28 M5",
+   "BMW M5 (first generation)"
+  ],
+  "make": "BMW",
+  "maker": "BMW Motorsport (Munich and Garching)",
+  "years": "1985–1988",
+  "start": 1985,
+  "body": "4-door sedan",
+  "engine": "3.5-liter DOHC 24-valve inline-6",
+  "country": "Germany",
+  "quick": "The first M5 put the 24-valve straight-6 developed for BMW's M1 supercar into a plain-looking 5 Series sedan, assembled by hand by BMW Motorsport. Only 2,241 were made, 1,340 of them for North America.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "5-speed manual",
+  "specsFor": "1988 M5 (North America)",
+  "guide": null,
+  "shop": null,
+  "hp": 256,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": {
+   "sec": 6.7,
+   "kind": "estimated",
+   "note": "About 6.7 seconds, North American cars"
+  },
+  "top": {
+   "mph": 152,
+   "kind": "claimed",
+   "note": "About 152 mph (245 km/h)"
+  },
+  "mpg": {
+   "combined": 12,
+   "city": 9,
+   "hwy": 17,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 1988 5 Series 3.5 manual (the M5)"
+  },
+  "built": {
+   "count": 2241,
+   "approx": false,
+   "note": "All E28 M5s; 1,340 for North America"
+  },
+  "alongside": [],
+  "prev": null,
+  "next": {
+   "id": null,
+   "name": "BMW M5 (E34)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/bmw-m5-e28.jpg?v=be4c114f",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "bmw-2002",
+  "name": "BMW 2002",
+  "aka": [
+   "2002ti",
+   "2002tii",
+   "2002 Turbo",
+   "BMW 02 Series",
+   "BMW 2002 Touring"
+  ],
+  "make": "BMW",
+  "maker": "BMW (Munich)",
+  "years": "1968–1976",
+  "start": 1968,
+  "body": "2-door sedan; also Touring hatchback and convertible",
+  "engine": "2.0-liter inline-4",
+  "country": "Germany",
+  "quick": "A pair of BMW engineers each fitted a 2.0-liter engine to their own 1600-2, and the production car that followed in 1968 became the one that made BMW's name in America. Light, quick and practical, the 2002 is the ancestor of every 3 Series.",
+  "articles": [
+   "homage-by-accident"
+  ],
+  "latest": "2026-08-25",
+  "ownDates": [],
+  "dates": [
+   "2026-08-25"
+  ],
+  "drive": "Rear-wheel drive",
+  "gearbox": "4-speed manual; 3-speed automatic (1969 on)",
+  "specsFor": "1968 2002, single carburetor",
+  "guide": null,
+  "shop": null,
+  "hp": 100,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": {
+   "sec": 9.2,
+   "kind": "tested",
+   "note": "Motor Sport test, September 1968"
+  },
+  "top": {
+   "mph": 110,
+   "kind": "tested",
+   "note": "Motor Sport test, September 1968"
+  },
+  "mpg": null,
+  "built": {
+   "count": 339092,
+   "approx": false,
+   "note": "Standard 2002 sedans; tii, Turbo and Touring counted separately"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "BMW 1600-2"
+  },
+  "next": {
+   "id": null,
+   "name": "BMW 3 Series (E21)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/bmw-2002.jpg?v=56b55af9",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "land-rover-defender-1983",
+  "name": "Land Rover Defender (1983–2016)",
+  "aka": [
+   "Land Rover Ninety",
+   "Land Rover One Ten",
+   "Defender 90",
+   "Defender 110",
+   "Defender 130",
+   "NAS Defender 90"
+  ],
+  "make": "Land Rover",
+  "maker": "Land Rover (Solihull, England)",
+  "years": "1983–2016",
+  "start": 1983,
+  "body": "2- and 4-door SUV, soft top, pickup",
+  "engine": "Gasoline and diesel 4-, 5- and 8-cylinder",
+  "country": "United Kingdom",
+  "quick": "The coil-sprung descendant of the 1948 Land Rover, sold as the Ninety and One Ten until 1990 and as the Defender until production ended in January 2016. North America got it only from 1993 to 1997, mostly as the V8 Defender 90.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Four-wheel drive",
+  "gearbox": "5-speed manual; 4-speed automatic (US, 1997)",
+  "specsFor": "1994 Defender 90 (North America), 3.9 V8",
+  "guide": null,
+  "shop": null,
+  "hp": 182,
+  "kg": 1615,
+  "kgNote": "Curb",
+  "lbs": 3560,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 13,
+   "city": 12,
+   "hwy": 15,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 1994 Defender 90, 5-speed manual"
+  },
+  "built": {
+   "count": 2016933,
+   "approx": false,
+   "note": "Series and Defender models together, 1948–2016"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Land Rover Series III"
+  },
+  "next": {
+   "id": null,
+   "name": "Land Rover Defender (L663)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/land-rover-defender-1983.jpg?v=2241b65c",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "mercedes-benz-g-class-w460-w463",
+  "name": "Mercedes-Benz G-Class (first generation)",
+  "aka": [
+   "G-Wagen",
+   "Geländewagen",
+   "Mercedes-Benz W460",
+   "Mercedes-Benz W463",
+   "Puch G",
+   "Mercedes-Benz G500",
+   "Mercedes-Benz G55 AMG"
+  ],
+  "make": "Mercedes-Benz",
+  "maker": "Mercedes-Benz and Steyr-Daimler-Puch (Graz, Austria)",
+  "years": "1979–2018",
+  "start": 1979,
+  "body": "2-door SUV and convertible; 4-door SUV",
+  "engine": "Gasoline and diesel 4- to 12-cylinder",
+  "country": "Germany / Austria",
+  "quick": "Developed with Steyr-Daimler-Puch and built in Graz, Austria, from 1979, the G-Class started as a military and utility vehicle and turned into a luxury icon without ever losing its square shape. The first generation lasted until 2018.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Four-wheel drive",
+  "gearbox": "4- and 5-speed manual; 4- to 7-speed automatic",
+  "specsFor": "2002 G500 (US)",
+  "guide": null,
+  "shop": null,
+  "hp": 292,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": {
+   "sec": 9.7,
+   "kind": "claimed",
+   "note": "0–62 mph (100 km/h), Mercedes' figure"
+  },
+  "top": {
+   "mph": 118,
+   "kind": "claimed",
+   "note": "190 km/h, Mercedes' figure"
+  },
+  "mpg": {
+   "combined": 12,
+   "city": 11,
+   "hwy": 13,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2002 G500"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": {
+   "id": null,
+   "name": "Mercedes-Benz G-Class (W465)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/mercedes-benz-g-class-w460-w463.jpg?v=e3df414c",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "international-scout-ii",
+  "name": "International Harvester Scout II",
+  "aka": [
+   "Scout II",
+   "International Scout II",
+   "Scout Traveler",
+   "Scout Terra",
+   "Super Scout II"
+  ],
+  "make": "International",
+  "maker": "International Harvester (Fort Wayne, Indiana)",
+  "years": "1971–1980",
+  "start": 1971,
+  "body": "2-door SUV; Traveler wagon and Terra pickup (1976 on)",
+  "engine": "3.2-liter inline-4 to 5.7-liter V8; Nissan diesel 6",
+  "country": "United States",
+  "quick": "International Harvester's second Scout was built in Fort Wayne, Indiana, from 1971 to October 1980, a tough, simple rival to the Ford Bronco and Jeep CJ. It offered everything from a 4-cylinder to a 345-cubic-inch V8 and even a Nissan diesel.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear- or four-wheel drive",
+  "gearbox": "3- and 4-speed manual; 3-speed automatic",
+  "specsFor": "Scout II, 345 V8",
+  "guide": null,
+  "shop": null,
+  "hp": null,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": {
+   "count": 532674,
+   "approx": false,
+   "note": "All Scouts, 1960–1980"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "International Scout 800"
+  },
+  "next": {
+   "id": null,
+   "name": "Scout Traveler (2028)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/international-scout-ii.jpg?v=7204d2bc",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "toyota-chaser-x100",
+  "name": "Toyota Chaser (X100)",
+  "aka": [
+   "JZX100",
+   "Chaser Tourer V",
+   "Toyota Chaser JZX100"
+  ],
+  "make": "Toyota",
+  "maker": "Toyota (Kanto Auto Works and Toyota Motor Kyushu)",
+  "years": "1996–2001",
+  "start": 1996,
+  "body": "4-door pillared hardtop sedan",
+  "engine": "2.0- to 3.0-liter inline-6; 2.4-liter turbodiesel",
+  "country": "Japan",
+  "quick": "The last Chaser, a 4-door hardtop sedan built for Japan from 1996 to 2001. The Tourer V, with a turbocharged 2.5-liter straight-6, rear-wheel drive and an available 5-speed manual, has made it a favorite of drifters and import fans.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "4-speed automatic; 5-speed manual",
+  "specsFor": "Tourer V, 2.5 turbo, 5-speed manual",
+  "guide": null,
+  "shop": {
+   "list": "collector"
+  },
+  "hp": 276,
+  "kg": 1450,
+  "kgNote": "Curb, Tourer V manual",
+  "lbs": 3197,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Toyota Mark II (X100)"
+   },
+   {
+    "id": null,
+    "name": "Toyota Cresta (X100)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Toyota Chaser (X90)"
+  },
+  "next": {
+   "id": null,
+   "name": "Toyota Verossa"
+  },
+  "photo": {
+   "card": "/assets/images/cars/toyota-chaser-x100.jpg?v=8e4fb0e8",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "pontiac-firebird-2nd-gen",
+  "name": "Pontiac Firebird (second generation)",
+  "aka": [
+   "Pontiac Trans Am (1970–1981)",
+   "Firebird Trans Am",
+   "Firebird Formula",
+   "Firebird Esprit"
+  ],
+  "make": "Pontiac",
+  "maker": "Pontiac (General Motors)",
+  "years": "1970–1981",
+  "start": 1970,
+  "body": "2-door coupe",
+  "engine": "3.8-liter V6 to 7.5-liter V8",
+  "country": "United States",
+  "quick": "Pontiac's second Firebird ran from 1970 to 1981 and grew from a slow seller into a phenomenon, helped by the Trans Am's hood bird and a starring role in Smokey and the Bandit. More than 1.1 million were built.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "3- and 4-speed manual; 3-speed automatic",
+  "specsFor": "1977 Trans Am, 6.6-liter (400) V8, W72",
+  "guide": null,
+  "shop": null,
+  "hp": 200,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": {
+   "mph": 110,
+   "kind": "tested",
+   "note": "Car and Driver, April 1977, limited by gearing"
+  },
+  "mpg": null,
+  "built": {
+   "count": 1179416,
+   "approx": false,
+   "note": "All second-generation Firebirds, 1970–1981"
+  },
+  "alongside": [
+   {
+    "id": null,
+    "name": "Chevrolet Camaro (second generation)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Pontiac Firebird (first generation)"
+  },
+  "next": {
+   "id": null,
+   "name": "Pontiac Firebird (third generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/pontiac-firebird-2nd-gen.jpg?v=14aa2db4",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-bel-air-1955",
+  "name": "Chevrolet Bel Air (1955–1957)",
+  "aka": [
+   "Tri-Five Chevrolet",
+   "1955 Chevrolet",
+   "1957 Chevrolet Bel Air",
+   "Chevrolet Nomad (1955–1957)"
+  ],
+  "make": "Chevrolet",
+  "maker": "Chevrolet (General Motors)",
+  "years": "1955–1957",
+  "start": 1955,
+  "body": "2- and 4-door sedan and hardtop, convertible, wagon (Nomad)",
+  "engine": "3.9-liter inline-6; 4.3- and 4.6-liter V8",
+  "country": "United States",
+  "quick": "The 1955, 1956 and 1957 Chevrolets, the Tri-Five cars, introduced the small-block V8 and became the defining American car of the 1950s. The Bel Air was the top of the range, and the 2-door Nomad wagon was its rarest member.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "3-speed manual; 2-speed Powerglide automatic",
+  "specsFor": "1955 Bel Air, 265 V8, Powerglide",
+  "guide": null,
+  "shop": null,
+  "hp": 162,
+  "kg": 1568,
+  "kgNote": "1955",
+  "lbs": 3456,
+  "z60": {
+   "sec": 12.9,
+   "kind": "tested",
+   "note": "Popular Mechanics, March 1955"
+  },
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Bel Air (1953–1954)"
+  },
+  "next": {
+   "id": null,
+   "name": "Chevrolet Bel Air (1958)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-bel-air-1955.jpg?v=8d205c31",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-corvette-c3",
+  "name": "Chevrolet Corvette (C3)",
+  "aka": [
+   "Corvette Stingray (1969–1976)",
+   "Mako Shark Corvette",
+   "Chevrolet Corvette C3"
+  ],
+  "make": "Chevrolet",
+  "maker": "Chevrolet (General Motors)",
+  "years": "1968–1982",
+  "start": 1968,
+  "body": "2-door coupe with T-tops; convertible (to 1975)",
+  "engine": "5.0- to 7.4-liter V8",
+  "country": "United States",
+  "quick": "The longest-running Corvette, built from 1968 to 1982 with Mako Shark II styling, T-tops and engines that went from 430-hp big-blocks to a 165-hp low point in 1975. More than 540,000 were made.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "4-speed manual; 3-speed automatic",
+  "specsFor": "1974 Corvette, L48 350 V8",
+  "guide": null,
+  "shop": null,
+  "hp": 195,
+  "kg": 1597,
+  "kgNote": "Curb, as listed for the C3",
+  "lbs": 3520,
+  "z60": {
+   "sec": 6.8,
+   "kind": "tested",
+   "note": "High Performance Cars, September 1973"
+  },
+  "top": null,
+  "mpg": null,
+  "built": {
+   "count": 542741,
+   "approx": false,
+   "note": "All C3s, 1968–1982"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Corvette (C2) Sting Ray"
+  },
+  "next": {
+   "id": null,
+   "name": "Chevrolet Corvette (C4)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-corvette-c3.jpg?v=3ae966d7",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-chevy-ii-nova-1966",
+  "name": "Chevrolet Chevy II / Nova (1966–1967)",
+  "aka": [
+   "Chevy II Nova SS",
+   "Nova SS (1966–1967)",
+   "1966 Chevy II"
+  ],
+  "make": "Chevrolet",
+  "maker": "Chevrolet (General Motors)",
+  "years": "1966–1967",
+  "start": 1966,
+  "body": "2-door hardtop and sedan, 4-door sedan, wagon",
+  "engine": "2.5-liter inline-4 to 5.4-liter V8",
+  "country": "United States",
+  "quick": "Chevrolet's compact got a crisp, squared-off restyle for 1966, and with the optional 350-hp L79 327 it became a giant killer that could run with big-block muscle cars.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "3- and 4-speed manual; 2-speed Powerglide automatic",
+  "specsFor": "1966 Chevy II Nova SS, L79 327 V8, 4-speed",
+  "guide": null,
+  "shop": null,
+  "hp": 350,
+  "kg": 1601,
+  "kgNote": "Car Life test weight, with air conditioning",
+  "lbs": 3530,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Chevy II (1962–1965)"
+  },
+  "next": {
+   "id": null,
+   "name": "Chevrolet Nova (1968–1974)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-chevy-ii-nova-1966.jpg?v=29810d9e",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "mercury-eight-1949",
+  "name": "Mercury Eight (1949–1951)",
+  "aka": [
+   "1949 Mercury",
+   "Mercury Monterey (1950–1951)",
+   "Mercury lead sled"
+  ],
+  "make": "Mercury",
+  "maker": "Mercury (Ford Motor Company)",
+  "years": "1949–1951",
+  "start": 1949,
+  "body": "2- and 4-door sedan, coupe, convertible, wagon",
+  "engine": "4.2-liter flathead V8",
+  "country": "United States",
+  "quick": "The 1949 Mercury traded the prewar look for a smooth, slab-sided body shared with Lincoln, and customizers chopped and lowered it into the original lead sleds. James Dean drove one in Rebel Without a Cause.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "3-speed manual with overdrive; Merc-O-Matic automatic (1951)",
+  "specsFor": "1949 Mercury Eight",
+  "guide": null,
+  "shop": null,
+  "hp": 110,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": {
+   "count": 905347,
+   "approx": false,
+   "note": "1949: 301,302; 1950: 293,658; 1951: 310,387"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Mercury Eight (1946–1948)"
+  },
+  "next": {
+   "id": null,
+   "name": "Mercury Custom and Monterey (1952)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/mercury-eight-1949.jpg?v=c59ab635",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "ford-model-18-1932",
+  "name": "Ford Model 18 and Model B (1932)",
+  "aka": [
+   "1932 Ford",
+   "Deuce",
+   "Ford Model 18",
+   "Ford Model B (1932)"
+  ],
+  "make": "Ford",
+  "maker": "Ford Motor Company (Dearborn, Michigan)",
+  "years": "1932",
+  "start": 1932,
+  "body": "Roadster, coupe, sedan, convertible, phaeton",
+  "engine": "3.3-liter inline-4 (Model B); 3.6-liter flathead V8 (Model 18)",
+  "country": "United States",
+  "quick": "The 1932 Ford brought the flathead V8 to the low-priced market, at just $10 more than the 4-cylinder Model B. Hot rodders made the Deuce the most important car in their world, and it still is.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "3-speed manual",
+  "specsFor": "Model 18 V8",
+  "guide": null,
+  "shop": null,
+  "hp": 65,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": {
+   "count": 432186,
+   "approx": false,
+   "note": "1932 sales: 298,647 V8s and 133,539 Model Bs"
+  },
+  "alongside": [],
+  "prev": {
+   "id": "ford-model-a",
+   "name": "Ford Model A"
+  },
+  "next": {
+   "id": "ford-model-40",
+   "name": "Ford Model 40"
+  },
+  "photo": {
+   "card": "/assets/images/cars/ford-model-18-1932.jpg?v=9ce778eb",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "plymouth-p15",
+  "name": "Plymouth Deluxe and Special Deluxe (P15)",
+  "aka": [
+   "Plymouth P15",
+   "1946 Plymouth",
+   "Plymouth Special Deluxe (1946–1949)"
+  ],
+  "make": "Plymouth",
+  "maker": "Plymouth (Chrysler Corporation)",
+  "years": "1946–1949",
+  "start": 1946,
+  "body": "2- and 4-door sedan, coupe, convertible, wagon",
+  "engine": "3.6-liter flathead inline-6",
+  "country": "United States",
+  "quick": "Plymouth's first postwar car, built from 1946 into early 1949 as a facelift of its prewar design. More than a million were made, and survivors now turn up as everything from originals to hot rods.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "3-speed manual",
+  "specsFor": "1946 Special Deluxe 4-door sedan",
+  "guide": null,
+  "shop": null,
+  "hp": 95,
+  "kg": 1409,
+  "kgNote": "1946 Special Deluxe 4-door sedan",
+  "lbs": 3107,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": {
+   "count": 1059489,
+   "approx": false,
+   "note": "All P15s, 1946–1949"
+  },
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/plymouth-p15.jpg?v=8213568b",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "fiat-500-nuova",
+  "name": "Fiat 500 (1957–1975)",
+  "aka": [
+   "Fiat Nuova 500",
+   "Nuova 500",
+   "Fiat Bambina",
+   "Fiat 500 D",
+   "Fiat 500 F",
+   "Fiat 500 L",
+   "Cinquecento"
+  ],
+  "make": "Fiat",
+  "maker": "Fiat (Turin)",
+  "years": "1957–1975",
+  "start": 1957,
+  "body": "2-door sedan with fabric roof; Giardiniera wagon",
+  "engine": "0.5-liter air-cooled 2-cylinder (rear)",
+  "country": "Italy",
+  "quick": "Dante Giacosa's Nuova 500 put Italy on wheels: a 2.97-meter (9.7-ft), rear-engine car with an air-cooled 2-cylinder engine and a fabric roof. Nearly 3.9 million were built from 1957 to 1975.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "4-speed manual (non-synchronized)",
+  "specsFor": "1957 Nuova 500, 479 cc",
+  "guide": null,
+  "shop": null,
+  "hp": 13,
+  "kg": 499,
+  "kgNote": "Curb",
+  "lbs": 1100,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": {
+   "count": 3893294,
+   "approx": false,
+   "note": "All 500 variants, 1957–1975"
+  },
+  "alongside": [],
+  "prev": {
+   "id": "fiat-500-topolino",
+   "name": "Fiat 500 Topolino"
+  },
+  "next": {
+   "id": null,
+   "name": "Fiat 126"
+  },
+  "photo": {
+   "card": "/assets/images/cars/fiat-500-nuova.jpg?v=625ab589",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "tesla-cybercab",
+  "name": "Tesla Cybercab",
+  "aka": [
+   "Cybercab",
+   "Tesla Robotaxi"
+  ],
+  "make": "Tesla",
+  "maker": "Tesla (Gigafactory Texas, Austin)",
+  "years": "2026–present",
+  "start": 2026,
+  "body": "2-door, 2-seat robotaxi",
+  "engine": "Single electric motor",
+  "country": "United States",
+  "quick": "Tesla's 2-seat robotaxi has no steering wheel or pedals and is built to drive itself in Tesla's ride-hailing service. Production began at Gigafactory Texas in February 2026.",
+  "articles": [
+   "the-meter-the-app-and-the-machine",
+   "the-robotaxi-becomes-a-production-car",
+   "the-three-company-robotaxi"
+  ],
+  "latest": "2026-11-30",
+  "ownDates": [],
+  "dates": [
+   "2026-11-30",
+   "2026-11-02",
+   "2026-07-22"
+  ],
+  "drive": "Front-wheel drive",
+  "gearbox": "Single-speed",
+  "specsFor": "2026 Cybercab, from EPA documents",
+  "guide": null,
+  "shop": null,
+  "hp": 219,
+  "kg": 1412,
+  "kgNote": "Curb, from EPA documents",
+  "lbs": 3113,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/tesla-cybercab.jpg?v=5516f8e8",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "acura-nexera-vision",
+  "name": "Acura NEXERA Vision (concept)",
+  "aka": [],
+  "make": "Acura",
+  "maker": "Acura (Acura Design studio, Los Angeles)",
+  "years": "2026",
+  "start": 2026,
+  "body": "2-door coupe (concept)",
+  "engine": "Not announced",
+  "country": "United States / Japan",
+  "quick": "Acura's 2026 design study, a low, matte-titanium coupe with butterfly doors that previews the brand's next look. Its A-shaped lighting is due on production cars first, starting with the next RDX Hybrid.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "",
+  "gearbox": "",
+  "specsFor": "NEXERA Vision show car",
+  "guide": null,
+  "shop": null,
+  "hp": null,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/acura-nexera-vision.jpg?v=895537e0",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-corvette-c8",
+  "name": "Chevrolet Corvette Stingray (C8)",
+  "aka": [
+   "C8 Corvette",
+   "Corvette Stingray",
+   "Corvette E-Ray"
+  ],
+  "make": "Chevrolet",
+  "maker": "Chevrolet (Bowling Green, Kentucky)",
+  "years": "2020–present",
+  "start": 2020,
+  "body": "2-door coupe with removable roof panel; hardtop convertible",
+  "engine": "6.2-liter V8, mid-mounted",
+  "country": "United States",
+  "quick": "The Corvette that finally moved its engine behind the seats. The C8 Stingray arrived for 2020 with a 495-hp V8 in the middle, a dual-clutch gearbox and supercar acceleration at a sports-car price.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive (E-Ray: all-wheel drive)",
+  "gearbox": "8-speed dual-clutch automatic",
+  "specsFor": "Stingray coupe with the Z51 package",
+  "guide": null,
+  "shop": null,
+  "hp": 495,
+  "kg": 1654,
+  "kgNote": "Curb",
+  "lbs": 3647,
+  "z60": {
+   "sec": 2.8,
+   "kind": "tested",
+   "note": "Car and Driver test, 2019"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 19,
+   "city": 16,
+   "hwy": 25,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Stingray (via Edmunds)"
+  },
+  "built": {
+   "count": 164369,
+   "approx": true,
+   "note": "Stingray coupes and convertibles, model years 2020–2025"
+  },
+  "alongside": [
+   {
+    "id": "chevrolet-corvette-zr1-c8",
+    "name": "Chevrolet Corvette ZR1 (C8)"
+   },
+   {
+    "id": "chevrolet-corvette-zr1x",
+    "name": "Chevrolet Corvette ZR1X"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Corvette (C7)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-corvette-c8.jpg?v=bca3757c",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-corvette-zr1-c8",
+  "name": "Chevrolet Corvette ZR1 (C8)",
+  "aka": [
+   "2025 Corvette ZR1",
+   "C8 ZR1"
+  ],
+  "make": "Chevrolet",
+  "maker": "Chevrolet (Bowling Green, Kentucky)",
+  "years": "2025–present",
+  "start": 2025,
+  "body": "2-door coupe and hardtop convertible",
+  "engine": "5.5-liter twin-turbocharged V8, mid-mounted",
+  "country": "United States",
+  "quick": "A 1,064-hp, twin-turbocharged mid-engine Corvette that Chevrolet says reaches 60 mph in 2.3 seconds and 233 mph flat out. It costs about as much as a well-equipped exotic and outruns most of them.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "8-speed dual-clutch automatic",
+  "specsFor": "2025 ZR1 coupe with the ZTK package",
+  "guide": null,
+  "shop": {
+   "list": "collector"
+  },
+  "hp": 1064,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": {
+   "sec": 2.3,
+   "kind": "claimed",
+   "note": "Chevrolet's figure; 2.5 without ZTK"
+  },
+  "top": {
+   "mph": 233,
+   "kind": "claimed",
+   "note": "Chevrolet's figure"
+  },
+  "mpg": {
+   "combined": 14,
+   "city": 12,
+   "hwy": 18,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 ZR1 (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "chevrolet-corvette-zr1x",
+    "name": "Chevrolet Corvette ZR1X"
+   },
+   {
+    "id": "chevrolet-corvette-c8",
+    "name": "Chevrolet Corvette Stingray (C8)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Corvette ZR1 (C7)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-corvette-zr1-c8.jpg?v=6aa44d0d",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-corvette-zr1x",
+  "name": "Chevrolet Corvette ZR1X",
+  "aka": [
+   "Corvette ZR1X",
+   "2026 Corvette ZR1X"
+  ],
+  "make": "Chevrolet",
+  "maker": "Chevrolet (Bowling Green, Kentucky)",
+  "years": "2026–present",
+  "start": 2026,
+  "body": "2-door coupe and hardtop convertible",
+  "engine": "5.5-liter twin-turbocharged V8 plus a front electric motor",
+  "country": "United States",
+  "quick": "The ZR1's twin-turbo V8 combined with the E-Ray's electric front axle, for 1,250 hp and all-wheel drive. It is the quickest and most expensive Corvette ever built.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive",
+  "gearbox": "8-speed dual-clutch automatic",
+  "specsFor": "2026 ZR1X",
+  "guide": null,
+  "shop": {
+   "list": "collector"
+  },
+  "hp": 1250,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": {
+   "sec": 1.68,
+   "kind": "claimed",
+   "note": "Chevrolet's run on a prepped surface"
+  },
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": "chevrolet-corvette-zr1-c8",
+    "name": "Chevrolet Corvette ZR1 (C8)"
+   },
+   {
+    "id": "chevrolet-corvette-c8",
+    "name": "Chevrolet Corvette Stingray (C8)"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-corvette-zr1x.jpg?v=8719e371",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-blazer-ev",
+  "name": "Chevrolet Blazer EV",
+  "aka": [
+   "Blazer EV SS",
+   "Blazer EV RS"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Ramos Arizpe, Mexico)",
+  "years": "2024–present",
+  "start": 2024,
+  "body": "4-door crossover SUV",
+  "engine": "1 or 2 electric motors",
+  "country": "United States / Mexico",
+  "quick": "Chevrolet's electric midsize crossover borrows the Blazer name and a sporty shape. After a rocky launch it settled into a range-focused EV, with a 615-hp SS at the top.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-, rear- or all-wheel drive",
+  "gearbox": "Single-speed",
+  "specsFor": "2026 Blazer EV LT, front-wheel drive",
+  "guide": null,
+  "shop": null,
+  "hp": 220,
+  "kg": 2272,
+  "kgNote": "Curb",
+  "lbs": 5009,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 104,
+   "city": null,
+   "hwy": null,
+   "unit": "MPGe",
+   "kind": "epa",
+   "note": "EPA, 2026 LT FWD; 312-mile range (via Edmunds)"
+  },
+  "built": {
+   "count": 46234,
+   "approx": true,
+   "note": "US sales, 2023–2025"
+  },
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-blazer-ev.jpg?v=535facdf",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-silverado-5th-gen",
+  "name": "Chevrolet Silverado 1500 (2027)",
+  "aka": [
+   "2027 Silverado",
+   "next-generation Silverado"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Silao, Mexico; Fort Wayne, Indiana)",
+  "years": "2027–present",
+  "start": 2027,
+  "body": "2- and 4-door pickup",
+  "engine": "2.7-liter turbo inline-4, 5.7- or 6.6-liter V8, 3.0-liter Duramax diesel inline-6",
+  "country": "United States / Mexico",
+  "quick": "The next-generation Silverado 1500, revealed in June 2026 with 2 new V8s, a 481-hp 6.6 and a 402-hp 5.7, and a cabin built around a 16.3-inch screen.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or four-wheel drive",
+  "gearbox": "10-speed automatic",
+  "specsFor": "2027 Silverado 1500 with the 6.6 V8",
+  "guide": null,
+  "shop": null,
+  "hp": 481,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "GMC Sierra (sixth generation)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Silverado 1500 (2019–2026)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-silverado-5th-gen.jpg?v=ed2149ab",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-silverado-hd-t1",
+  "name": "Chevrolet Silverado HD (2020–present)",
+  "aka": [
+   "Silverado 2500HD",
+   "Silverado 3500HD",
+   "Silverado HD ZR2"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Flint, Michigan)",
+  "years": "2020–present",
+  "start": 2020,
+  "body": "2- and 4-door heavy-duty pickup",
+  "engine": "6.6-liter gas V8 or 6.6-liter Duramax turbodiesel V8",
+  "country": "United States",
+  "quick": "Chevrolet's 2500HD and 3500HD pickups, built since 2019 with a 401-hp gas V8 or a Duramax diesel that grew to 470 hp and 975 lb-ft for 2024. A 3500HD dually can tow 36,000 lb.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or four-wheel drive",
+  "gearbox": "10-speed automatic",
+  "specsFor": "2026 Silverado 2500HD LT Crew Cab 4WD, 6.6 gas V8",
+  "guide": null,
+  "shop": null,
+  "hp": 401,
+  "kg": 3033,
+  "kgNote": "Curb, LT Crew Cab 4WD",
+  "lbs": 6686,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": "gmc-sierra-hd-t1",
+    "name": "GMC Sierra HD"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Silverado HD (2015–2019)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-silverado-hd-t1.jpg?v=2491765a",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-colorado-3rd-gen",
+  "name": "Chevrolet Colorado (third generation)",
+  "aka": [
+   "Colorado ZR2",
+   "Colorado Trail Boss",
+   "Colorado Z71"
+  ],
+  "make": "Chevrolet",
+  "maker": "Chevrolet (General Motors)",
+  "years": "2023–present",
+  "start": 2023,
+  "body": "4-door crew cab midsize pickup",
+  "engine": "2.7-liter turbo inline-4",
+  "country": "United States",
+  "quick": "The third Colorado, launched for 2023 as a crew-cab-only truck with a 2.7-liter turbo 4-cylinder of up to 310 hp. It shares its engine with the Silverado, and sales have grown every year since.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or four-wheel drive",
+  "gearbox": "8-speed automatic",
+  "specsFor": "2026 Colorado Trail Boss 4WD",
+  "guide": null,
+  "shop": null,
+  "hp": 310,
+  "kg": 2109,
+  "kgNote": "Curb, Trail Boss 4WD",
+  "lbs": 4650,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 18,
+   "city": 17,
+   "hwy": 20,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Trail Boss 4WD (via Edmunds)"
+  },
+  "built": {
+   "count": 276897,
+   "approx": true,
+   "note": "US sales, 2023–2025"
+  },
+  "alongside": [
+   {
+    "id": "gmc-canyon-3rd-gen",
+    "name": "GMC Canyon (third generation)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Colorado (second generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-colorado-3rd-gen.jpg?v=305ec313",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-equinox-4th-gen",
+  "name": "Chevrolet Equinox (fourth generation)",
+  "aka": [
+   "Equinox ACTIV",
+   "2025 Equinox"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (San Luis Potosí, Mexico)",
+  "years": "2025–present",
+  "start": 2025,
+  "body": "4-door compact crossover SUV",
+  "engine": "1.5-liter turbo inline-4",
+  "country": "United States / Mexico",
+  "quick": "The fourth Equinox, introduced for 2025 with a squarer, tougher look and an ACTIV trim with all-terrain tires. It is still a simple, affordable compact SUV with a 175-hp turbo 4-cylinder.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "CVT (front-drive) or 8-speed automatic (all-wheel drive)",
+  "specsFor": "2026 Equinox LT, front-wheel drive",
+  "guide": null,
+  "shop": null,
+  "hp": 175,
+  "kg": 1555,
+  "kgNote": "Curb",
+  "lbs": 3428,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 27,
+   "city": 26,
+   "hwy": 29,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Equinox (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "gmc-terrain-3rd-gen",
+    "name": "GMC Terrain (third generation)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Equinox (third generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-equinox-4th-gen.jpg?v=b5be0b32",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-trailblazer-2021",
+  "name": "Chevrolet Trailblazer (2021–present)",
+  "aka": [
+   "Trailblazer ACTIV",
+   "Trailblazer RS"
+  ],
+  "make": "Chevrolet",
+  "maker": "GM Korea (Incheon, South Korea)",
+  "years": "2021–present",
+  "start": 2021,
+  "body": "4-door subcompact crossover SUV",
+  "engine": "1.2- or 1.3-liter turbo inline-3",
+  "country": "United States / South Korea",
+  "quick": "A small crossover built in South Korea and sold in the US since 2020. It borrowed a famous name from Chevrolet's old midsize SUV and uses turbocharged 3-cylinder engines.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "CVT (front-drive) or 9-speed automatic (all-wheel drive)",
+  "specsFor": "2026 Trailblazer LT, 1.2 turbo, CVT",
+  "guide": null,
+  "shop": null,
+  "hp": 137,
+  "kg": 1374,
+  "kgNote": "Curb",
+  "lbs": 3029,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 30,
+   "city": 30,
+   "hwy": 31,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Trailblazer 1.2 (via Edmunds)"
+  },
+  "built": {
+   "count": 502118,
+   "approx": true,
+   "note": "US sales, 2020–2025"
+  },
+  "alongside": [
+   {
+    "id": "chevrolet-trax-2nd-gen",
+    "name": "Chevrolet Trax (second generation)"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-trailblazer-2021.jpg?v=1341196e",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-trax-2nd-gen",
+  "name": "Chevrolet Trax (second generation)",
+  "aka": [
+   "2024 Trax",
+   "Trax ACTIV",
+   "Trax RS"
+  ],
+  "make": "Chevrolet",
+  "maker": "GM Korea (South Korea)",
+  "years": "2024–present",
+  "start": 2024,
+  "body": "4-door subcompact crossover SUV",
+  "engine": "1.2-liter turbo inline-3",
+  "country": "United States / South Korea",
+  "quick": "Chevrolet's cheapest SUV became one of its biggest hits. The 2024 Trax grew longer and lower, kept a simple 137-hp 3-cylinder and front-wheel drive, and has sold more than 200,000 a year in the US.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "6-speed automatic",
+  "specsFor": "2026 Trax",
+  "guide": null,
+  "shop": null,
+  "hp": 137,
+  "kg": 1358,
+  "kgNote": "Curb",
+  "lbs": 2994,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 30,
+   "city": 28,
+   "hwy": 32,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Trax (via Edmunds)"
+  },
+  "built": {
+   "count": 516410,
+   "approx": true,
+   "note": "US sales, 2023–2025"
+  },
+  "alongside": [
+   {
+    "id": "chevrolet-trailblazer-2021",
+    "name": "Chevrolet Trailblazer (2021–present)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Trax (first generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-trax-2nd-gen.jpg?v=4ed61431",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-tahoe-t1xx",
+  "name": "Chevrolet Tahoe (T1XX)",
+  "aka": [
+   "Tahoe (fifth generation)",
+   "Tahoe Z71",
+   "Tahoe High Country"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Arlington, Texas)",
+  "years": "2021–present",
+  "start": 2021,
+  "body": "4-door full-size SUV",
+  "engine": "5.3- or 6.2-liter V8, or 3.0-liter Duramax diesel inline-6",
+  "country": "United States",
+  "quick": "The fifth Tahoe was the first with independent rear suspension, which lowered the floor and made the third row usable for adults. With a choice of V8s or a frugal diesel, it is the default big American family SUV.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or four-wheel drive",
+  "gearbox": "10-speed automatic",
+  "specsFor": "2026 Tahoe Z71 4WD, 5.3 V8",
+  "guide": null,
+  "shop": null,
+  "hp": 355,
+  "kg": 2588,
+  "kgNote": "Curb, Z71 4WD",
+  "lbs": 5705,
+  "z60": {
+   "sec": 7.7,
+   "kind": "tested",
+   "note": "Edmunds test, 5.3 V8"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 17,
+   "city": 15,
+   "hwy": 19,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Z71 4WD (via Edmunds)"
+  },
+  "built": {
+   "count": 541463,
+   "approx": true,
+   "note": "US Tahoe sales, 2021–2025"
+  },
+  "alongside": [
+   {
+    "id": "chevrolet-suburban-t1xx",
+    "name": "Chevrolet Suburban (T1XX)"
+   },
+   {
+    "id": "gmc-yukon-t1xx",
+    "name": "GMC Yukon (T1XX)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Tahoe (K2XX)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-tahoe-t1xx.jpg?v=633b8765",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-suburban-t1xx",
+  "name": "Chevrolet Suburban (T1XX)",
+  "aka": [
+   "Suburban (twelfth generation)",
+   "Suburban High Country"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Arlington, Texas)",
+  "years": "2021–present",
+  "start": 2021,
+  "body": "4-door full-size extended-length SUV",
+  "engine": "5.3- or 6.2-liter V8, or 3.0-liter Duramax diesel inline-6",
+  "country": "United States",
+  "quick": "The long-wheelbase version of the Tahoe, and the latest in a line of Suburbans that goes back to the 1930s. It carries 8 people and their luggage without anyone having to choose.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or four-wheel drive",
+  "gearbox": "10-speed automatic",
+  "specsFor": "2026 Suburban RST 4WD, 5.3 V8",
+  "guide": null,
+  "shop": null,
+  "hp": 355,
+  "kg": 2664,
+  "kgNote": "Curb, RST 4WD",
+  "lbs": 5873,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 16,
+   "city": 14,
+   "hwy": 19,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 RST 4WD (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "chevrolet-tahoe-t1xx",
+    "name": "Chevrolet Tahoe (T1XX)"
+   },
+   {
+    "id": "gmc-yukon-t1xx",
+    "name": "GMC Yukon (T1XX)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Suburban (K2XX)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-suburban-t1xx.jpg?v=7baa6ee0",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-traverse-3rd-gen",
+  "name": "Chevrolet Traverse (third generation)",
+  "aka": [
+   "Traverse Z71",
+   "Traverse RS",
+   "2024 Traverse"
+  ],
+  "make": "Chevrolet",
+  "maker": "Chevrolet (General Motors)",
+  "years": "2024–present",
+  "start": 2024,
+  "body": "4-door 3-row midsize crossover SUV",
+  "engine": "2.5-liter turbo inline-4",
+  "country": "United States",
+  "quick": "Chevrolet's 3-row family crossover, redesigned for 2024 with a squarer body, a 328-hp turbo 4-cylinder in place of the old V6 and a Z71 off-road trim. Sales have grown fast.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "8-speed automatic",
+  "specsFor": "2026 Traverse LT, front-wheel drive",
+  "guide": null,
+  "shop": null,
+  "hp": 328,
+  "kg": 2043,
+  "kgNote": "Curb, LT FWD",
+  "lbs": 4504,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 22,
+   "city": 20,
+   "hwy": 26,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 LT FWD (via Edmunds)"
+  },
+  "built": {
+   "count": 254113,
+   "approx": true,
+   "note": "US sales, 2024–2025"
+  },
+  "alongside": [
+   {
+    "id": "gmc-acadia-3rd-gen",
+    "name": "GMC Acadia (third generation)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Traverse (second generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-traverse-3rd-gen.jpg?v=7fafcdce",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "jeep-cherokee-km",
+  "name": "Jeep Cherokee (KM)",
+  "aka": [
+   "2026 Jeep Cherokee",
+   "Cherokee Hybrid"
+  ],
+  "make": "Jeep",
+  "maker": "Stellantis (Toluca, Mexico)",
+  "years": "2026–present",
+  "start": 2026,
+  "body": "4-door compact SUV",
+  "engine": "1.6-liter turbo inline-4 hybrid",
+  "country": "United States / Mexico",
+  "quick": "The Cherokee name came back for 2026 after a 2-year break, on a boxier compact SUV that is hybrid-only at launch and rated at 37 mpg combined.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive",
+  "gearbox": "Electric CVT",
+  "specsFor": "2026 Cherokee Limited",
+  "guide": null,
+  "shop": null,
+  "hp": 210,
+  "kg": 1948,
+  "kgNote": "Curb, Limited",
+  "lbs": 4295,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 37,
+   "city": 39,
+   "hwy": 35,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Limited (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Jeep Cherokee (KL)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/jeep-cherokee-km.jpg?v=2034308e",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "jeep-wagoneer-ws",
+  "name": "Jeep Wagoneer and Grand Wagoneer (WS)",
+  "aka": [
+   "Wagoneer (2022)",
+   "Grand Wagoneer (2022)",
+   "Wagoneer L",
+   "Grand Wagoneer L",
+   "Grand Wagoneer REV"
+  ],
+  "make": "Jeep",
+  "maker": "Stellantis (Warren, Michigan)",
+  "years": "2022–present",
+  "start": 2022,
+  "body": "4-door full-size SUV, standard and long wheelbase",
+  "engine": "3.0-liter twin-turbo inline-6 (earlier 5.7 V8); range-extended EV",
+  "country": "United States",
+  "quick": "Jeep's revival of the Wagoneer name, launched for 2022 as a big, luxurious rival to the Tahoe and Escalade. For 2026 every version became a Grand Wagoneer, with a new face and a range-extended electric option.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or four-wheel drive",
+  "gearbox": "8-speed automatic",
+  "specsFor": "2025 Wagoneer, 3.0 twin-turbo, RWD",
+  "guide": null,
+  "shop": null,
+  "hp": 420,
+  "kg": 2703,
+  "kgNote": "Curb",
+  "lbs": 5960,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 20,
+   "city": 17,
+   "hwy": 24,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2025 Wagoneer (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": "jeep-grand-wagoneer-sj",
+   "name": "Jeep Grand Wagoneer (SJ)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/jeep-wagoneer-ws.jpg?v=75b7e753",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "jeep-grand-cherokee-wl",
+  "name": "Jeep Grand Cherokee (WL)",
+  "aka": [
+   "Grand Cherokee (fifth generation)",
+   "Grand Cherokee L",
+   "Grand Cherokee 4xe",
+   "Grand Cherokee Trailhawk"
+  ],
+  "make": "Jeep",
+  "maker": "Stellantis (Detroit, Michigan)",
+  "years": "2021–present",
+  "start": 2021,
+  "body": "4-door midsize SUV; 3-row L version",
+  "engine": "2.0-liter turbo inline-4, 3.6-liter V6, 5.7-liter V8 or 4xe plug-in hybrid",
+  "country": "United States",
+  "quick": "The fifth Grand Cherokee arrived in 2021, first as the 3-row Grand Cherokee L and then as the familiar 2-row SUV, with a plug-in 4xe hybrid among its engines. It is one of Jeep's best sellers.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or four-wheel drive",
+  "gearbox": "8-speed automatic",
+  "specsFor": "2026 Grand Cherokee Limited 4WD, 2.0 turbo",
+  "guide": null,
+  "shop": null,
+  "hp": 324,
+  "kg": 1935,
+  "kgNote": "Curb, Limited 4WD",
+  "lbs": 4266,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 22,
+   "city": 20,
+   "hwy": 25,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Limited 4WD (via Edmunds)"
+  },
+  "built": {
+   "count": 894169,
+   "approx": true,
+   "note": "US Grand Cherokee sales, 2022–2025"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Jeep Grand Cherokee (WK2)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/jeep-grand-cherokee-wl.jpg?v=df228972",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "jeep-recon",
+  "name": "Jeep Recon",
+  "aka": [
+   "Recon Moab",
+   "2026 Jeep Recon"
+  ],
+  "make": "Jeep",
+  "maker": "Stellantis (Toluca, Mexico)",
+  "years": "2026–present",
+  "start": 2026,
+  "body": "4-door electric SUV with removable doors",
+  "engine": "2 electric motors",
+  "country": "United States / Mexico",
+  "quick": "Jeep's electric answer to the Wrangler: a 650-hp, dual-motor SUV with removable doors and a locking rear differential on the Moab. It reached dealers in June 2026.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive",
+  "gearbox": "Single-speed",
+  "specsFor": "2026 Recon Moab",
+  "guide": null,
+  "shop": null,
+  "hp": 650,
+  "kg": 2772,
+  "kgNote": "Curb, as listed by Edmunds",
+  "lbs": 6112,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 71,
+   "city": null,
+   "hwy": null,
+   "unit": "MPGe",
+   "kind": "epa",
+   "note": "EPA, Moab; 222-mile range (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/jeep-recon.jpg?v=6ca2328e",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "jeep-wrangler-jl",
+  "name": "Jeep Wrangler (JL)",
+  "aka": [
+   "Wrangler Unlimited (JL)",
+   "Wrangler 4xe",
+   "Wrangler Rubicon 392",
+   "Wrangler Rubicon"
+  ],
+  "make": "Jeep",
+  "maker": "Stellantis (Toledo, Ohio)",
+  "years": "2018–present",
+  "start": 2018,
+  "body": "2- and 4-door SUV with removable top and doors",
+  "engine": "3.6-liter V6, 2.0-liter turbo inline-4, 6.4-liter V8; earlier 4xe and diesel",
+  "country": "United States",
+  "quick": "The fourth Wrangler, launched in 2017, kept the removable doors, fold-down windshield and solid axles, and added a turbo 4-cylinder, a plug-in hybrid and a 470-hp V8.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Four-wheel drive",
+  "gearbox": "6-speed manual or 8-speed automatic",
+  "specsFor": "2026 Wrangler Sport S 4-door, 3.6 V6",
+  "guide": null,
+  "shop": null,
+  "hp": 285,
+  "kg": 1944,
+  "kgNote": "Curb, Sport S 4-door",
+  "lbs": 4285,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 19,
+   "city": 16,
+   "hwy": 22,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Sport S 4-door (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "jeep-gladiator-jt",
+    "name": "Jeep Gladiator (JT)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Jeep Wrangler (JK)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/jeep-wrangler-jl.jpg?v=8befd640",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "jeep-gladiator-jt",
+  "name": "Jeep Gladiator (JT)",
+  "aka": [
+   "Gladiator Rubicon",
+   "Gladiator Mojave",
+   "2020 Gladiator"
+  ],
+  "make": "Jeep",
+  "maker": "Stellantis (Toledo, Ohio)",
+  "years": "2020–present",
+  "start": 2020,
+  "body": "4-door crew cab pickup with removable top and doors",
+  "engine": "3.6-liter V6; earlier 3.0 diesel V6",
+  "country": "United States",
+  "quick": "A Wrangler with a pickup bed. It keeps the removable top and doors and the fold-down windshield, and adds a 5-foot bed.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Four-wheel drive",
+  "gearbox": "8-speed automatic",
+  "specsFor": "2026 Gladiator Sport S",
+  "guide": null,
+  "shop": null,
+  "hp": 285,
+  "kg": 2130,
+  "kgNote": "Curb, Sport S",
+  "lbs": 4695,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 19,
+   "city": 17,
+   "hwy": 22,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Sport S (via Edmunds)"
+  },
+  "built": {
+   "count": 439247,
+   "approx": true,
+   "note": "US sales, 2019–2025"
+  },
+  "alongside": [
+   {
+    "id": "jeep-wrangler-jl",
+    "name": "Jeep Wrangler (JL)"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/jeep-gladiator-jt.jpg?v=99bedcfe",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "ram-1500-dt",
+  "name": "Ram 1500 (DT)",
+  "aka": [
+   "Ram 1500 (fifth generation)",
+   "Ram 1500 RHO",
+   "Ram 1500 TRX",
+   "Ram 1500 Rebel"
+  ],
+  "make": "Ram",
+  "maker": "Stellantis (Sterling Heights, Michigan)",
+  "years": "2019–present",
+  "start": 2019,
+  "body": "2- and 4-door pickup",
+  "engine": "3.6-liter V6 mild hybrid, 3.0-liter twin-turbo inline-6 or 5.7-liter V8",
+  "country": "United States",
+  "quick": "The fifth-generation Ram 1500, launched for 2019. For 2025 it swapped its Hemi V8 for a twin-turbo inline-6 of up to 540 hp, and for 2026 the Hemi came back.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or four-wheel drive",
+  "gearbox": "8-speed automatic",
+  "specsFor": "2026 Ram 1500 Big Horn Crew Cab 4WD, 3.6 V6",
+  "guide": null,
+  "shop": null,
+  "hp": 305,
+  "kg": 2260,
+  "kgNote": "Curb, Big Horn Crew Cab 4WD",
+  "lbs": 4982,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 21,
+   "city": 19,
+   "hwy": 24,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Big Horn 4WD, 3.6 V6 (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "ram-heavy-duty-dj",
+    "name": "Ram Heavy Duty (2019–present)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Ram 1500 (DS)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/ram-1500-dt.jpg?v=19a08176",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "ram-heavy-duty-dj",
+  "name": "Ram Heavy Duty (2019–present)",
+  "aka": [
+   "Ram 2500",
+   "Ram 3500",
+   "Ram Power Wagon"
+  ],
+  "make": "Ram",
+  "maker": "Stellantis (Saltillo, Mexico)",
+  "years": "2019–present",
+  "start": 2019,
+  "body": "2- and 4-door heavy-duty pickup",
+  "engine": "6.4-liter V8 or 6.7-liter Cummins turbodiesel inline-6",
+  "country": "United States / Mexico",
+  "quick": "Ram's 2500 and 3500 pickups, built in Saltillo, Mexico, since 2019 with a 6.4-liter Hemi V8 or the 6.7-liter Cummins diesel.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or four-wheel drive",
+  "gearbox": "8-speed automatic",
+  "specsFor": "2026 Ram 2500 Big Horn Crew Cab 4WD, 6.4 V8",
+  "guide": null,
+  "shop": null,
+  "hp": 405,
+  "kg": 3058,
+  "kgNote": "Curb, Big Horn Crew Cab 4WD",
+  "lbs": 6742,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": "ram-1500-dt",
+    "name": "Ram 1500 (DT)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Ram Heavy Duty (2010–2018)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/ram-heavy-duty-dj.jpg?v=f5cb1dc6",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "dodge-charger-2024",
+  "name": "Dodge Charger (2024–present)",
+  "aka": [
+   "Charger Daytona",
+   "Charger Sixpack",
+   "Charger Scat Pack",
+   "Charger R/T"
+  ],
+  "make": "Dodge",
+  "maker": "Stellantis (Windsor, Ontario)",
+  "years": "2024–present",
+  "start": 2024,
+  "body": "2-door coupe and 4-door liftback sedan",
+  "engine": "3.0-liter twin-turbo inline-6, or 2 electric motors (Daytona)",
+  "country": "United States / Canada",
+  "quick": "Dodge replaced its Hemi muscle cars with an all-wheel-drive Charger, sold as a coupe or a 4-door liftback, first as the electric Daytona and then with a twin-turbo inline-6 of up to 550 hp.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive",
+  "gearbox": "8-speed automatic; single-speed (Daytona)",
+  "specsFor": "2026 Charger Scat Pack, 3.0 twin-turbo",
+  "guide": null,
+  "shop": null,
+  "hp": 550,
+  "kg": 2184,
+  "kgNote": "Curb, as listed by Edmunds",
+  "lbs": 4816,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 19,
+   "city": 16,
+   "hwy": 23,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 gas Charger (via Edmunds)"
+  },
+  "built": {
+   "count": 7421,
+   "approx": false,
+   "note": "US sales in 2025, the first full year"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Dodge Charger (LD)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/dodge-charger-2024.jpg?v=dc467d9a",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chrysler-pacifica-ru",
+  "name": "Chrysler Pacifica (RU)",
+  "aka": [
+   "Pacifica Hybrid",
+   "Chrysler Voyager (2020)",
+   "Pacifica minivan"
+  ],
+  "make": "Chrysler",
+  "maker": "Stellantis (Windsor, Ontario)",
+  "years": "2017–present",
+  "start": 2017,
+  "body": "4-door minivan",
+  "engine": "3.6-liter V6, or 3.6-liter V6 plug-in hybrid",
+  "country": "United States / Canada",
+  "quick": "Chrysler's minivan since 2016, the successor to the Town & Country, and the first plug-in hybrid minivan sold in the US. A second facelift arrived in 2026.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "9-speed automatic; eCVT (hybrid)",
+  "specsFor": "2026 Pacifica Select, 3.6 V6",
+  "guide": null,
+  "shop": null,
+  "hp": 287,
+  "kg": 2051,
+  "kgNote": "Curb, Select",
+  "lbs": 4521,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 22,
+   "city": 19,
+   "hwy": 28,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Select (via Edmunds)"
+  },
+  "built": {
+   "count": 365741,
+   "approx": true,
+   "note": "US sales of Pacifica and Voyager, 2023–2025"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Chrysler Town & Country"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chrysler-pacifica-ru.jpg?v=bd4c4754",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "fiat-topolino-2023",
+  "name": "Fiat Topolino (2023–present)",
+  "aka": [
+   "Fiat Topolino EV"
+  ],
+  "make": "Fiat",
+  "maker": "Stellantis (Kenitra, Morocco)",
+  "years": "2023–present",
+  "start": 2023,
+  "body": "2-seat electric quadricycle",
+  "engine": "Single electric motor",
+  "country": "Italy / Morocco",
+  "quick": "A tiny electric 2-seater that revives the Topolino name. It is a rebadged Citroën Ami, with an 8-hp motor, a 47-mile range and a 28-mph top speed, and Stellantis plans to sell it in the US.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "Single-speed",
+  "specsFor": "Topolino (same hardware as the Citroën Ami)",
+  "guide": null,
+  "shop": null,
+  "hp": 8,
+  "kg": 485,
+  "kgNote": "Including battery",
+  "lbs": 1069,
+  "z60": null,
+  "top": {
+   "mph": 28,
+   "kind": "claimed",
+   "note": "45 km/h, the limit for its class in Europe"
+  },
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": "fiat-500-topolino",
+   "name": "Fiat 500 Topolino"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/fiat-topolino-2023.jpg?v=1151b9e6",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "alfa-romeo-giulia-952",
+  "name": "Alfa Romeo Giulia (952)",
+  "aka": [
+   "Giulia Quadrifoglio",
+   "Giulia (2016)"
+  ],
+  "make": "Alfa Romeo",
+  "maker": "Stellantis (Cassino, Italy)",
+  "years": "2016–present",
+  "start": 2016,
+  "body": "4-door sedan",
+  "engine": "2.0-liter turbo inline-4; 2.9-liter twin-turbo V6 (Quadrifoglio)",
+  "country": "Italy",
+  "quick": "The sedan that brought Alfa Romeo back to rear-wheel drive and back to America, on a new platform built for it. The 505-hp Quadrifoglio set a Nürburgring record for 4-door sedans.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or all-wheel drive",
+  "gearbox": "8-speed automatic",
+  "specsFor": "2026 Giulia AWD, 2.0 turbo",
+  "guide": null,
+  "shop": null,
+  "hp": 280,
+  "kg": 1647,
+  "kgNote": "Curb",
+  "lbs": 3632,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 26,
+   "city": 23,
+   "hwy": 31,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Giulia (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "alfa-romeo-stelvio-949",
+    "name": "Alfa Romeo Stelvio (949)"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/alfa-romeo-giulia-952.jpg?v=0a59a16b",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "alfa-romeo-stelvio-949",
+  "name": "Alfa Romeo Stelvio (949)",
+  "aka": [
+   "Stelvio Quadrifoglio",
+   "Stelvio (2017)"
+  ],
+  "make": "Alfa Romeo",
+  "maker": "Stellantis (Cassino, Italy)",
+  "years": "2017–present",
+  "start": 2017,
+  "body": "4-door compact SUV",
+  "engine": "2.0-liter turbo inline-4; 2.9-liter twin-turbo V6 (Quadrifoglio)",
+  "country": "Italy",
+  "quick": "Alfa Romeo's first SUV, built on the Giulia's rear-drive-based platform and named after one of Europe's great mountain passes. The Quadrifoglio once held the Nürburgring record for production SUVs.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive",
+  "gearbox": "8-speed automatic",
+  "specsFor": "2026 Stelvio, 2.0 turbo",
+  "guide": null,
+  "shop": null,
+  "hp": 280,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 24,
+   "city": 22,
+   "hwy": 28,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Stelvio (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "alfa-romeo-giulia-952",
+    "name": "Alfa Romeo Giulia (952)"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/alfa-romeo-stelvio-949.jpg?v=abf8c466",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "alfa-romeo-tonale",
+  "name": "Alfa Romeo Tonale",
+  "aka": [
+   "Tonale Veloce",
+   "Tonale plug-in hybrid"
+  ],
+  "make": "Alfa Romeo",
+  "maker": "Stellantis (Pomigliano d'Arco, Italy)",
+  "years": "2022–present",
+  "start": 2022,
+  "body": "4-door compact crossover SUV",
+  "engine": "2.0-liter turbo inline-4; earlier plug-in hybrid",
+  "country": "Italy",
+  "quick": "Alfa Romeo's small SUV, built near Naples since 2022 and sold in America alongside its Dodge Hornet twin. Alfa withdrew it from North America after the 2026 model year.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive",
+  "gearbox": "9-speed automatic",
+  "specsFor": "2026 Tonale (US), 2.0 turbo",
+  "guide": null,
+  "shop": null,
+  "hp": 268,
+  "kg": 1685,
+  "kgNote": "Curb",
+  "lbs": 3715,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 24,
+   "city": 21,
+   "hwy": 29,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Tonale (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Dodge Hornet"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/alfa-romeo-tonale.jpg?v=85db0079",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "hyundai-tucson-5th-gen",
+  "name": "Hyundai Tucson (fifth generation)",
+  "aka": [
+   "Tucson Hybrid",
+   "Tucson XRT Pro"
+  ],
+  "make": "Hyundai",
+  "maker": "Hyundai Motor Company (Ulsan, South Korea; Montgomery, Alabama)",
+  "years": "2026–present",
+  "start": 2026,
+  "body": "4-door compact SUV",
+  "engine": "1.6-liter turbo inline-4, gas or hybrid",
+  "country": "South Korea / United States",
+  "quick": "The fifth-generation Tucson, revealed in August 2026: boxier and bigger, with a turbo 1.6-liter 4-cylinder in every version, a 233-hp hybrid aimed at 42 mpg, and a hybrid-only XRT Pro for light off-roading.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "Automatic; 6-speed in the hybrid",
+  "specsFor": "2027 Tucson Hybrid, Hyundai's US figures",
+  "guide": null,
+  "shop": null,
+  "hp": 233,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 42,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "claimed",
+   "note": "Hyundai's target for the hybrid; EPA figures to come"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Hyundai Tucson (NX4)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/hyundai-tucson-5th-gen.jpg?v=10a80742",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "hyundai-palisade-lx3",
+  "name": "Hyundai Palisade (LX3)",
+  "aka": [
+   "Palisade Hybrid",
+   "Palisade XRT Pro"
+  ],
+  "make": "Hyundai",
+  "maker": "Hyundai Motor Company (Ulsan, South Korea)",
+  "years": "2025–present",
+  "start": 2025,
+  "body": "4-door 3-row SUV",
+  "engine": "3.5-liter V6 or 2.5-liter turbo inline-4 hybrid",
+  "country": "South Korea",
+  "quick": "Hyundai's second-generation 3-row SUV, longer and boxier than the first, and the first Palisade offered as a hybrid, with 329 hp and up to 34 mpg.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "8-speed automatic; 6-speed in the hybrid",
+  "specsFor": "2026 Palisade Calligraphy AWD, 3.5 V6",
+  "guide": null,
+  "shop": null,
+  "hp": 287,
+  "kg": 2210,
+  "kgNote": "Curb, Calligraphy AWD",
+  "lbs": 4872,
+  "z60": {
+   "sec": 8.8,
+   "kind": "tested",
+   "note": "Edmunds test, Calligraphy V6"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 20,
+   "city": 18,
+   "hwy": 24,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Calligraphy AWD, V6 (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Hyundai Palisade (LX2)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/hyundai-palisade-lx3.jpg?v=931d86c1",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "hyundai-ioniq-5",
+  "name": "Hyundai Ioniq 5",
+  "aka": [
+   "IONIQ 5",
+   "Ioniq 5 N",
+   "Ioniq 5 XRT"
+  ],
+  "make": "Hyundai",
+  "maker": "Hyundai Motor Company (Ulsan, South Korea; Bryan County, Georgia)",
+  "years": "2021–present",
+  "start": 2021,
+  "body": "4-door electric crossover",
+  "engine": "1 or 2 electric motors",
+  "country": "South Korea / United States",
+  "quick": "Hyundai's first car on its E-GMP electric platform, a square-cut crossover that was World Car of the Year for 2022 and led to the 641-hp Ioniq 5 N.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or all-wheel drive",
+  "gearbox": "Single-speed",
+  "specsFor": "2026 Ioniq 5 SEL RWD, 84.0-kWh battery",
+  "guide": null,
+  "shop": null,
+  "hp": 225,
+  "kg": 2007,
+  "kgNote": "Curb, SEL RWD",
+  "lbs": 4425,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 114,
+   "city": 129,
+   "hwy": 100,
+   "unit": "MPGe",
+   "kind": "epa",
+   "note": "EPA, 2026 SEL RWD, with 318 miles of range (via Edmunds)"
+  },
+  "built": {
+   "count": 148492,
+   "approx": false,
+   "note": "US sales, 2021–2025"
+  },
+  "alongside": [
+   {
+    "id": "genesis-gv60",
+    "name": "Genesis GV60"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/hyundai-ioniq-5.jpg?v=33bb02fa",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "hyundai-ioniq-6",
+  "name": "Hyundai Ioniq 6",
+  "aka": [
+   "IONIQ 6",
+   "Ioniq 6 N"
+  ],
+  "make": "Hyundai",
+  "maker": "Hyundai Motor Company (Asan, South Korea)",
+  "years": "2022–present",
+  "start": 2022,
+  "body": "4-door electric sedan",
+  "engine": "1 or 2 electric motors",
+  "country": "South Korea",
+  "quick": "Hyundai's streamlined electric sedan, with a drag coefficient of just 0.21, named World Car of the Year for 2023, and the basis of the 641-hp Ioniq 6 N.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or all-wheel drive",
+  "gearbox": "Single-speed",
+  "specsFor": "2025 Ioniq 6 SE Standard Range, 53.0-kWh battery",
+  "guide": null,
+  "shop": null,
+  "hp": 149,
+  "kg": 1785,
+  "kgNote": "Curb",
+  "lbs": 3935,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 135,
+   "city": 151,
+   "hwy": 120,
+   "unit": "MPGe",
+   "kind": "epa",
+   "note": "EPA, 2025 SE Standard Range, with 240 miles of range (via Edmunds)"
+  },
+  "built": {
+   "count": 35741,
+   "approx": false,
+   "note": "US sales, 2023–2025"
+  },
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/hyundai-ioniq-6.jpg?v=e4d0307f",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "hyundai-elantra-cn8",
+  "name": "Hyundai Elantra (CN8)",
+  "aka": [
+   "Hyundai Avante",
+   "Elantra Hybrid"
+  ],
+  "make": "Hyundai",
+  "maker": "Hyundai Motor Company",
+  "years": "2026–present",
+  "start": 2026,
+  "body": "4-door compact sedan",
+  "engine": "2.0-liter inline-4 or 1.6-liter inline-4 hybrid",
+  "country": "South Korea",
+  "quick": "The eighth-generation Elantra, revealed in Busan in June 2026 and shown for North America at the 2026 Los Angeles Auto Show: bigger and sharper-edged, with a 147-hp 2.0 and a new 155-hp hybrid.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "IVT (Hyundai's CVT); 6-speed dual-clutch in the hybrid",
+  "specsFor": "2027 Elantra, 2.0 gas",
+  "guide": null,
+  "shop": null,
+  "hp": 147,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Hyundai Elantra (CN7)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/hyundai-elantra-cn8.jpg?v=61923fbc",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "genesis-gv80",
+  "name": "Genesis GV80",
+  "aka": [
+   "GV80 Coupe"
+  ],
+  "make": "Genesis",
+  "maker": "Hyundai Motor Group (Ulsan, South Korea)",
+  "years": "2020–present",
+  "start": 2020,
+  "body": "4-door midsize luxury SUV, also as a coupe-SUV",
+  "engine": "2.5-liter turbo inline-4 or 3.5-liter turbo V6",
+  "country": "South Korea",
+  "quick": "Genesis's first SUV, launched in 2020 on a rear-wheel-drive platform with turbo 4- and 6-cylinder engines, and since 2023 also offered as the sleeker GV80 Coupe.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or all-wheel drive",
+  "gearbox": "8-speed automatic",
+  "specsFor": "2026 GV80 3.5T Prestige AWD",
+  "guide": null,
+  "shop": null,
+  "hp": 375,
+  "kg": 2418,
+  "kgNote": "Curb, 3.5T Prestige AWD, as listed by Edmunds",
+  "lbs": 5330,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 19,
+   "city": 16,
+   "hwy": 22,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 3.5T Prestige AWD (via Edmunds)"
+  },
+  "built": {
+   "count": 83352,
+   "approx": false,
+   "note": "US sales, 2020–2024"
+  },
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/genesis-gv80.jpg?v=ed649671",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "genesis-gv70",
+  "name": "Genesis GV70",
+  "aka": [
+   "Electrified GV70"
+  ],
+  "make": "Genesis",
+  "maker": "Hyundai Motor Group (Ulsan, South Korea; Montgomery, Alabama)",
+  "years": "2020–present",
+  "start": 2020,
+  "body": "4-door compact luxury SUV",
+  "engine": "2.5-liter turbo inline-4, 3.5-liter turbo V6 or 2 electric motors",
+  "country": "South Korea / United States",
+  "quick": "Genesis's compact luxury SUV, launched in December 2020 and named MotorTrend's SUV of the Year for 2022, with turbo 4- and 6-cylinder engines and an electric version.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive",
+  "gearbox": "8-speed automatic; single-speed (Electrified)",
+  "specsFor": "2026 GV70 2.5T Advanced AWD",
+  "guide": null,
+  "shop": null,
+  "hp": 300,
+  "kg": 1965,
+  "kgNote": "Curb, 2.5T Advanced",
+  "lbs": 4332,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 22,
+   "city": 20,
+   "hwy": 26,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 2.5T Advanced AWD (via Edmunds)"
+  },
+  "built": {
+   "count": 81134,
+   "approx": false,
+   "note": "US sales of the gas GV70, 2021–2024"
+  },
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/genesis-gv70.jpg?v=80f70867",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "genesis-g70",
+  "name": "Genesis G70",
+  "aka": [
+   "G70 Shooting Brake"
+  ],
+  "make": "Genesis",
+  "maker": "Hyundai Motor Group (Ulsan, South Korea)",
+  "years": "2017–present",
+  "start": 2017,
+  "body": "4-door compact sports sedan; also a wagon outside the US",
+  "engine": "2.0- or 2.5-liter turbo inline-4 or 3.3-liter turbo V6",
+  "country": "South Korea",
+  "quick": "Genesis's compact rear-drive sports sedan, which won both MotorTrend Car of the Year and North American Car of the Year for 2019, and was once offered with a manual.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or all-wheel drive",
+  "gearbox": "8-speed automatic; 6-speed manual until 2021",
+  "specsFor": "2026 G70 3.3T Sport Prestige AWD",
+  "guide": null,
+  "shop": null,
+  "hp": 368,
+  "kg": 1843,
+  "kgNote": "Curb, 3.3T Sport Prestige AWD",
+  "lbs": 4063,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 19,
+   "city": 17,
+   "hwy": 23,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 3.3T Sport Prestige AWD (via Edmunds)"
+  },
+  "built": {
+   "count": 81480,
+   "approx": false,
+   "note": "US sales, 2018–2025"
+  },
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/genesis-g70.jpg?v=f5e1ed01",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "genesis-g80-rg3",
+  "name": "Genesis G80 (RG3)",
+  "aka": [
+   "Electrified G80"
+  ],
+  "make": "Genesis",
+  "maker": "Hyundai Motor Group (Ulsan, South Korea)",
+  "years": "2020–present",
+  "start": 2020,
+  "body": "4-door midsize luxury sedan",
+  "engine": "2.5-liter turbo inline-4 or 3.5-liter turbo V6; electric until 2025",
+  "country": "South Korea",
+  "quick": "The third-generation G80, Genesis's midsize luxury sedan since 2020, with turbo 4- and 6-cylinder engines; an electric version ran until 2025.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or all-wheel drive",
+  "gearbox": "8-speed automatic",
+  "specsFor": "G80 3.5T Sport Prestige AWD",
+  "guide": null,
+  "shop": null,
+  "hp": 375,
+  "kg": 2095,
+  "kgNote": "Curb, 3.5T Sport Prestige",
+  "lbs": 4619,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 19,
+   "city": 16,
+   "hwy": 24,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2025 3.5T Sport Prestige (via Edmunds)"
+  },
+  "built": {
+   "count": 18084,
+   "approx": false,
+   "note": "US sales of the gas G80, 2021–2024"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Genesis G80 (DH)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/genesis-g80-rg3.jpg?v=e65f476d",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "genesis-gv90",
+  "name": "Genesis GV90",
+  "aka": [
+   "GV90 Neolun",
+   "Genesis Neolun"
+  ],
+  "make": "Genesis",
+  "maker": "Hyundai Motor Group (Ulsan, South Korea)",
+  "years": "2026–present",
+  "start": 2026,
+  "body": "4-door full-size electric SUV",
+  "engine": "2 electric motors",
+  "country": "South Korea",
+  "quick": "Genesis's flagship electric SUV, 208.1 inches long with a 123.5-kWh battery and 657 hp, also offered as the GV90 Neolun with rear-hinged coach doors.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive",
+  "gearbox": "Single-speed",
+  "specsFor": "GV90, Genesis's figures",
+  "guide": null,
+  "shop": null,
+  "hp": 657,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/genesis-gv90.jpg?v=5859f290",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "genesis-gv60",
+  "name": "Genesis GV60",
+  "aka": [
+   "GV60 Magma"
+  ],
+  "make": "Genesis",
+  "maker": "Hyundai Motor Group (Ulsan, South Korea)",
+  "years": "2021–present",
+  "start": 2021,
+  "body": "4-door electric compact crossover",
+  "engine": "1 or 2 electric motors",
+  "country": "South Korea",
+  "quick": "Genesis's first model on Hyundai's E-GMP electric platform, a compact crossover that can recognize its driver's face, and the base for the 641-hp GV60 Magma, the brand's first high-performance car.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or all-wheel drive",
+  "gearbox": "Single-speed",
+  "specsFor": "2026 GV60 Advanced AWD",
+  "guide": null,
+  "shop": null,
+  "hp": 314,
+  "kg": 2173,
+  "kgNote": "Curb",
+  "lbs": 4791,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 96,
+   "city": 102,
+   "hwy": 89,
+   "unit": "MPGe",
+   "kind": "epa",
+   "note": "EPA, 2026 GV60, with 267 miles of range (via Edmunds)"
+  },
+  "built": {
+   "count": 7856,
+   "approx": false,
+   "note": "US sales, 2022–2024"
+  },
+  "alongside": [
+   {
+    "id": "hyundai-ioniq-5",
+    "name": "Hyundai Ioniq 5"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/genesis-gv60.jpg?v=de0ef5c6",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "kia-telluride-2nd-gen",
+  "name": "Kia Telluride (second generation)",
+  "aka": [
+   "Telluride Hybrid",
+   "Telluride X-Pro",
+   "Telluride X-Line"
+  ],
+  "make": "Kia",
+  "maker": "Kia Corporation (West Point, Georgia)",
+  "years": "2026–present",
+  "start": 2026,
+  "body": "4-door 3-row SUV",
+  "engine": "2.5-liter turbo inline-4, gas or hybrid",
+  "country": "South Korea / United States",
+  "quick": "The second-generation Telluride, Kia's American-built 3-row SUV, revealed at the 2025 Los Angeles Auto Show with a turbo 4-cylinder in place of the V6 and its first hybrid.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "8-speed automatic",
+  "specsFor": "2027 Telluride X-Line EX AWD",
+  "guide": null,
+  "shop": null,
+  "hp": 274,
+  "kg": 2152,
+  "kgNote": "Curb, X-Line EX AWD",
+  "lbs": 4744,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 20,
+   "city": 18,
+   "hwy": 24,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2027 X-Line EX AWD (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "hyundai-palisade-lx3",
+    "name": "Hyundai Palisade (LX3)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Kia Telluride (first generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/kia-telluride-2nd-gen.jpg?v=65451b9b",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "kia-ev9",
+  "name": "Kia EV9",
+  "aka": [
+   "EV9 GT",
+   "EV9 GT-Line"
+  ],
+  "make": "Kia",
+  "maker": "Kia Corporation (Gwangmyeong, South Korea; West Point, Georgia)",
+  "years": "2023–present",
+  "start": 2023,
+  "body": "4-door 3-row electric SUV",
+  "engine": "1 or 2 electric motors",
+  "country": "South Korea / United States",
+  "quick": "Kia's 3-row electric SUV, shown as a concept at the 2021 Los Angeles Auto Show, built in Georgia since 2024 and named World Car of the Year for 2024.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or all-wheel drive",
+  "gearbox": "Single-speed",
+  "specsFor": "2026 EV9 GT-Line AWD, 99.8-kWh battery",
+  "guide": null,
+  "shop": null,
+  "hp": 379,
+  "kg": 2636,
+  "kgNote": "Curb, GT-Line AWD",
+  "lbs": 5811,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 82,
+   "city": 92,
+   "hwy": 72,
+   "unit": "MPGe",
+   "kind": "epa",
+   "note": "EPA, 2026 GT-Line, with 280 miles of range (via Edmunds)"
+  },
+  "built": {
+   "count": 38186,
+   "approx": false,
+   "note": "US sales, 2023–2025"
+  },
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/kia-ev9.jpg?v=fccd33ca",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "kia-ev6",
+  "name": "Kia EV6",
+  "aka": [
+   "EV6 GT",
+   "EV6 GT-Line"
+  ],
+  "make": "Kia",
+  "maker": "Kia Corporation (Hwaseong, South Korea; West Point, Georgia)",
+  "years": "2021–present",
+  "start": 2021,
+  "body": "4-door electric crossover",
+  "engine": "1 or 2 electric motors",
+  "country": "South Korea / United States",
+  "quick": "Kia's first car on the E-GMP electric platform it shares with the Hyundai Ioniq 5, a low, sleek crossover that won European Car of the Year for 2022 and spawned a 577-hp GT.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or all-wheel drive",
+  "gearbox": "Single-speed",
+  "specsFor": "2026 EV6 Light Long Range RWD, 84.0-kWh battery",
+  "guide": null,
+  "shop": null,
+  "hp": 225,
+  "kg": 2050,
+  "kgNote": "Curb, Light Long Range",
+  "lbs": 4520,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 114,
+   "city": 128,
+   "hwy": 101,
+   "unit": "MPGe",
+   "kind": "epa",
+   "note": "EPA, 2026 Light Long Range, with 319 miles of range (via Edmunds)"
+  },
+  "built": {
+   "count": 74025,
+   "approx": false,
+   "note": "US sales, 2022–2025"
+  },
+  "alongside": [
+   {
+    "id": "hyundai-ioniq-5",
+    "name": "Hyundai Ioniq 5"
+   },
+   {
+    "id": "genesis-gv60",
+    "name": "Genesis GV60"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/kia-ev6.jpg?v=e17c6478",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "kia-ev3",
+  "name": "Kia EV3",
+  "aka": [
+   "EV3 GT",
+   "EV3 GT-Line"
+  ],
+  "make": "Kia",
+  "maker": "Kia Corporation (Gwangmyeong, South Korea; Monterrey, Mexico)",
+  "years": "2024–present",
+  "start": 2024,
+  "body": "4-door small electric SUV",
+  "engine": "1 or 2 electric motors",
+  "country": "South Korea / Mexico",
+  "quick": "Kia's most affordable electric vehicle in the US, a small SUV that was World Car of the Year for 2025 and reached American showrooms as a 2027 model from $31,385.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "Single-speed",
+  "specsFor": "2027 EV3 Wind FWD, 81.4-kWh battery, US figures",
+  "guide": null,
+  "shop": null,
+  "hp": 201,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": {
+   "count": 118335,
+   "approx": false,
+   "note": "Global sales, 2024–2025"
+  },
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/kia-ev3.jpg?v=fdf77cb5",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "kia-k4",
+  "name": "Kia K4",
+  "aka": [
+   "K4 Hatchback",
+   "K4 GT-Line"
+  ],
+  "make": "Kia",
+  "maker": "Kia Corporation (Monterrey, Mexico)",
+  "years": "2024–present",
+  "start": 2024,
+  "body": "4-door compact sedan or 5-door hatchback",
+  "engine": "2.0-liter inline-4 or 1.6-liter turbo inline-4",
+  "country": "South Korea / Mexico",
+  "quick": "Kia's compact sedan since 2024, the replacement for the Forte, built in Mexico and joined by a hatchback for 2026.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "CVT; 8-speed automatic with the turbo",
+  "specsFor": "2026 K4 LXS sedan, 2.0",
+  "guide": null,
+  "shop": null,
+  "hp": 147,
+  "kg": 1341,
+  "kgNote": "Curb, LXS sedan",
+  "lbs": 2956,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 33,
+   "city": 29,
+   "hwy": 39,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 LXS sedan (via Edmunds)"
+  },
+  "built": {
+   "count": 280292,
+   "approx": false,
+   "note": "US sales, 2024–2025"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Kia Forte"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/kia-k4.jpg?v=bc6c2990",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "kia-carnival-ka4",
+  "name": "Kia Carnival (KA4)",
+  "aka": [
+   "Kia Carnival MPV",
+   "Carnival Hybrid"
+  ],
+  "make": "Kia",
+  "maker": "Kia Corporation (Gwangmyeong, South Korea)",
+  "years": "2020–present",
+  "start": 2020,
+  "body": "4-door minivan",
+  "engine": "3.5-liter V6 or 1.6-liter turbo inline-4 hybrid",
+  "country": "South Korea",
+  "quick": "Kia's fourth-generation minivan, which Kia calls an MPV, sold in the US since 2021 under the Carnival name in place of the Sedona and offered as a hybrid since 2025.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "8-speed automatic; 6-speed in the hybrid",
+  "specsFor": "2027 Carnival EX, 3.5 V6",
+  "guide": null,
+  "shop": null,
+  "hp": 287,
+  "kg": 2143,
+  "kgNote": "Curb, EX",
+  "lbs": 4725,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 21,
+   "city": 18,
+   "hwy": 26,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2027 EX, V6 (via Edmunds)"
+  },
+  "built": {
+   "count": 210191,
+   "approx": false,
+   "note": "US sales, 2021–2025"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Kia Sedona"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/kia-carnival-ka4.jpg?v=a5b524a1",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "kia-seltos-sp3",
+  "name": "Kia Seltos (second generation)",
+  "aka": [
+   "Seltos X-Line",
+   "Seltos Hybrid"
+  ],
+  "make": "Kia",
+  "maker": "Kia Corporation",
+  "years": "2026–present",
+  "start": 2026,
+  "body": "4-door small SUV",
+  "engine": "2.0-liter inline-4, 1.6-liter turbo inline-4 or 1.6-liter hybrid",
+  "country": "South Korea",
+  "quick": "The second-generation Seltos, Kia's small SUV, unveiled in December 2025 and sold in the US as a 2027 model, with a hybrid on the way.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "CVT; 8-speed automatic with the turbo",
+  "specsFor": "2027 Seltos X-Line S AWD, 2.0",
+  "guide": null,
+  "shop": null,
+  "hp": 147,
+  "kg": 1625,
+  "kgNote": "Curb, X-Line S AWD",
+  "lbs": 3583,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 28,
+   "city": 26,
+   "hwy": 30,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2027 X-Line S AWD (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Kia Seltos (first generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/kia-seltos-sp3.jpg?v=5bac4689",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "subaru-forester-sl",
+  "name": "Subaru Forester (SL)",
+  "aka": [
+   "Forester Hybrid",
+   "Forester Wilderness"
+  ],
+  "make": "Subaru",
+  "maker": "Subaru Corporation (Gunma, Japan; Lafayette, Indiana)",
+  "years": "2024–present",
+  "start": 2024,
+  "body": "4-door compact SUV",
+  "engine": "2.5-liter flat-4, gas or hybrid",
+  "country": "Japan / United States",
+  "quick": "The sixth-generation Forester, revealed at the 2023 Los Angeles Auto Show, offered as a hybrid from 2025 and, since the 2026 model year, built in Indiana for the US.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive",
+  "gearbox": "CVT",
+  "specsFor": "2026 Forester Premium, 2.5",
+  "guide": null,
+  "shop": null,
+  "hp": 180,
+  "kg": 1619,
+  "kgNote": "Curb, Premium",
+  "lbs": 3569,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 29,
+   "city": 26,
+   "hwy": 33,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Premium (via Edmunds)"
+  },
+  "built": {
+   "count": 350591,
+   "approx": true,
+   "note": "US sales, 2024–2025; the first months include the last fifth-generation cars"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Subaru Forester (SK)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/subaru-forester-sl.jpg?v=d69392a3",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "subaru-crosstrek-3rd-gen",
+  "name": "Subaru Crosstrek (third generation)",
+  "aka": [
+   "Crosstrek Hybrid",
+   "Crosstrek Wilderness"
+  ],
+  "make": "Subaru",
+  "maker": "Subaru Corporation (Gunma, Japan; Lafayette, Indiana)",
+  "years": "2022–present",
+  "start": 2022,
+  "body": "5-door small SUV",
+  "engine": "2.0- or 2.5-liter flat-4, or 2.5-liter hybrid",
+  "country": "Japan / United States",
+  "quick": "The third-generation Crosstrek, Subaru's small all-wheel-drive SUV, offered as a rugged Wilderness and, from 2026, as a 194-hp hybrid.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive",
+  "gearbox": "CVT",
+  "specsFor": "2026 Crosstrek Premium, 2.5",
+  "guide": null,
+  "shop": null,
+  "hp": 180,
+  "kg": 1499,
+  "kgNote": "Curb, Premium",
+  "lbs": 3304,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 29,
+   "city": 26,
+   "hwy": 33,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Premium (via Edmunds)"
+  },
+  "built": {
+   "count": 532728,
+   "approx": false,
+   "note": "US sales, 2023–2025"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Subaru Crosstrek (second generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/subaru-crosstrek-3rd-gen.jpg?v=2b5eab77",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "subaru-outback-7th-gen",
+  "name": "Subaru Outback (seventh generation)",
+  "aka": [
+   "Outback Wilderness",
+   "Outback XT"
+  ],
+  "make": "Subaru",
+  "maker": "Subaru Corporation",
+  "years": "2025–present",
+  "start": 2025,
+  "body": "5-door crossover SUV",
+  "engine": "2.5-liter flat-4 or 2.4-liter turbo flat-4",
+  "country": "Japan / United States",
+  "quick": "The seventh-generation Outback, revealed in 2025 for the nameplate's 30th anniversary, which trades the raised-wagon look for a boxier, taller SUV shape.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive",
+  "gearbox": "CVT",
+  "specsFor": "2026 Outback Premium, 2.5",
+  "guide": null,
+  "shop": null,
+  "hp": 180,
+  "kg": 1697,
+  "kgNote": "Curb, Premium",
+  "lbs": 3741,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 27,
+   "city": 25,
+   "hwy": 31,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Premium (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Subaru Outback (sixth generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/subaru-outback-7th-gen.jpg?v=367014a1",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "subaru-trailseeker",
+  "name": "Subaru Trailseeker",
+  "aka": [
+   "Subaru E-Outback"
+  ],
+  "make": "Subaru",
+  "maker": "Subaru Corporation, with Toyota",
+  "years": "2026–present",
+  "start": 2026,
+  "body": "5-door electric crossover",
+  "engine": "2 electric motors",
+  "country": "Japan",
+  "quick": "A longer, all-wheel-drive electric wagon built on the Solterra, introduced in 2025 and sold in Europe as the E-Outback; its Toyota twin is the bZ Woodland.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive",
+  "gearbox": "Single-speed",
+  "specsFor": "2026 Trailseeker Premium",
+  "guide": null,
+  "shop": null,
+  "hp": 375,
+  "kg": 2025,
+  "kgNote": "Curb, Premium",
+  "lbs": 4465,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 117,
+   "city": 126,
+   "hwy": 107,
+   "unit": "MPGe",
+   "kind": "epa",
+   "note": "EPA, 2026 Premium, with 281 miles of range (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "toyota-bz-woodland",
+    "name": "Toyota bZ Woodland"
+   },
+   {
+    "id": "subaru-solterra",
+    "name": "Subaru Solterra"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/subaru-trailseeker.jpg?v=2f8e55b4",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "subaru-uncharted",
+  "name": "Subaru Uncharted",
+  "aka": [
+   "Uncharted EV"
+  ],
+  "make": "Subaru",
+  "maker": "Subaru Corporation, with Toyota (Japan)",
+  "years": "2026–present",
+  "start": 2026,
+  "body": "5-door small electric crossover",
+  "engine": "1 or 2 electric motors",
+  "country": "Japan",
+  "quick": "Subaru's smallest electric crossover, revealed in 2025 and sold from early 2026, nearly 7 inches shorter than the Solterra and offered with front- or all-wheel drive.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "Single-speed",
+  "specsFor": "2026 Uncharted Premium FWD",
+  "guide": null,
+  "shop": null,
+  "hp": 221,
+  "kg": 1880,
+  "kgNote": "Curb, Premium FWD",
+  "lbs": 4145,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 129,
+   "city": 140,
+   "hwy": 118,
+   "unit": "MPGe",
+   "kind": "epa",
+   "note": "EPA, 2026 Premium FWD, with 308 miles of range (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "toyota-c-hr-ev",
+    "name": "Toyota C-HR (electric)"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/subaru-uncharted.jpg?v=b07f07d2",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "subaru-solterra",
+  "name": "Subaru Solterra",
+  "aka": [
+   "Solterra XT"
+  ],
+  "make": "Subaru",
+  "maker": "Subaru Corporation, with Toyota",
+  "years": "2022–present",
+  "start": 2022,
+  "body": "5-door electric crossover",
+  "engine": "2 electric motors",
+  "country": "Japan",
+  "quick": "Subaru's first electric car, co-developed with Toyota and sold since 2022 alongside the bZ4X, with a 2026 facelift that added power, battery and range.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive",
+  "gearbox": "Single-speed",
+  "specsFor": "2026 Solterra Premium",
+  "guide": null,
+  "shop": null,
+  "hp": 233,
+  "kg": 1994,
+  "kgNote": "Curb, Premium",
+  "lbs": 4395,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 120,
+   "city": 131,
+   "hwy": 109,
+   "unit": "MPGe",
+   "kind": "epa",
+   "note": "EPA, 2026 Premium, with 288 miles of range (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "toyota-bz4x",
+    "name": "Toyota bZ4X"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/subaru-solterra.jpg?v=de3aa8cc",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "subaru-brz-zd8",
+  "name": "Subaru BRZ (ZD8)",
+  "aka": [
+   "BRZ tS"
+  ],
+  "make": "Subaru",
+  "maker": "Subaru Corporation (Ōta, Gunma, Japan)",
+  "years": "2021–present",
+  "start": 2021,
+  "body": "2-door sports coupe",
+  "engine": "2.4-liter flat-4",
+  "country": "Japan",
+  "quick": "The second-generation BRZ, Subaru's rear-drive sports coupe built alongside its Toyota twin, the GR86, with a 228-hp, 2.4-liter flat-4.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "6-speed manual or 6-speed automatic",
+  "specsFor": "2026 BRZ tS, 6-speed manual",
+  "guide": null,
+  "shop": null,
+  "hp": 228,
+  "kg": 1293,
+  "kgNote": "Curb, tS",
+  "lbs": 2851,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 22,
+   "city": 20,
+   "hwy": 27,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 tS, manual (via Edmunds)"
+  },
+  "built": {
+   "count": 13760,
+   "approx": false,
+   "note": "US sales, 2022–2025"
+  },
+  "alongside": [
+   {
+    "id": "toyota-gr86-zn8",
+    "name": "Toyota GR86"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Subaru BRZ (first generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/subaru-brz-zd8.jpg?v=131b8054",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "subaru-wrx-vb",
+  "name": "Subaru WRX (VB)",
+  "aka": [
+   "WRX tS"
+  ],
+  "make": "Subaru",
+  "maker": "Subaru Corporation (Ōta, Gunma, Japan)",
+  "years": "2021–present",
+  "start": 2021,
+  "body": "4-door sports sedan",
+  "engine": "2.4-liter turbo flat-4",
+  "country": "Japan",
+  "quick": "The fifth-generation WRX, Subaru's turbocharged all-wheel-drive sports sedan, with a 271-hp, 2.4-liter flat-4 and a manual still on offer.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive",
+  "gearbox": "6-speed manual or CVT (Subaru Performance Transmission)",
+  "specsFor": "2026 WRX Premium, 6-speed manual",
+  "guide": null,
+  "shop": null,
+  "hp": 271,
+  "kg": 1520,
+  "kgNote": "Curb, Premium",
+  "lbs": 3351,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 22,
+   "city": 19,
+   "hwy": 26,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Premium, manual (via Edmunds)"
+  },
+  "built": {
+   "count": 72860,
+   "approx": false,
+   "note": "US sales, 2022–2025"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Subaru WRX (VA)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/subaru-wrx-vb.jpg?v=5a610823",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-frontier-d41",
+  "name": "Nissan Frontier (D41)",
+  "aka": [
+   "Frontier PRO-4X",
+   "Frontier Sport Edition"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company",
+  "years": "2021–present",
+  "start": 2021,
+  "body": "2- and 4-door midsize pickup",
+  "engine": "3.8-liter V6",
+  "country": "Japan / United States",
+  "quick": "The third-generation Frontier, Nissan's midsize pickup since the 2022 model year, with a 310-hp V6 as standard and a 9-speed automatic.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or four-wheel drive",
+  "gearbox": "9-speed automatic",
+  "specsFor": "2026 Frontier PRO-4X Crew Cab 4WD",
+  "guide": null,
+  "shop": null,
+  "hp": 310,
+  "kg": 2160,
+  "kgNote": "Curb, PRO-4X Crew Cab, short bed",
+  "lbs": 4763,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 18,
+   "city": 16,
+   "hwy": 20,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 PRO-4X Crew Cab 4WD (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Nissan Frontier (D40)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-frontier-d41.jpg?v=65150c08",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-armada-y63",
+  "name": "Nissan Armada (third generation)",
+  "aka": [
+   "Armada Patrol PRO-4X",
+   "Armada NISMO",
+   "Nissan Patrol"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Japan)",
+  "years": "2024–present",
+  "start": 2024,
+  "body": "4-door full-size SUV",
+  "engine": "3.5-liter twin-turbo V6",
+  "country": "Japan",
+  "quick": "The third-generation Armada, Nissan's twin-turbo full-size SUV, and the global Patrol under another name; for 2027 its off-road version brings the Patrol badge back to the US.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or four-wheel drive",
+  "gearbox": "9-speed automatic",
+  "specsFor": "2026 Armada Platinum Reserve 4WD",
+  "guide": null,
+  "shop": null,
+  "hp": 425,
+  "kg": 2757,
+  "kgNote": "Curb, Platinum Reserve 4WD",
+  "lbs": 6078,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 17,
+   "city": 16,
+   "hwy": 19,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Platinum Reserve 4WD (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Nissan Armada (second generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-armada-y63.jpg?v=7555ddbe",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-sentra-9th-gen",
+  "name": "Nissan Sentra (ninth generation)",
+  "aka": [
+   "Nissan Sylphy",
+   "Sentra SR"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Aguascalientes, Mexico)",
+  "years": "2025–present",
+  "start": 2025,
+  "body": "4-door compact sedan",
+  "engine": "2.0-liter inline-4",
+  "country": "Japan / Mexico",
+  "quick": "The ninth-generation Sentra, shown in September 2025 as a 2026 model, still with a 149-hp 2.0 and a CVT, retuned for 2027.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "CVT",
+  "specsFor": "2026 Sentra SV",
+  "guide": null,
+  "shop": null,
+  "hp": 149,
+  "kg": 1405,
+  "kgNote": "Curb, SV",
+  "lbs": 3097,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 33,
+   "city": 30,
+   "hwy": 38,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 SV (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Nissan Sentra (eighth generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-sentra-9th-gen.jpg?v=17f76d51",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-pathfinder-r53",
+  "name": "Nissan Pathfinder (R53)",
+  "aka": [
+   "Pathfinder Rock Creek"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company",
+  "years": "2021–present",
+  "start": 2021,
+  "body": "4-door 3-row SUV",
+  "engine": "3.5-liter V6",
+  "country": "Japan / United States",
+  "quick": "The fifth-generation Pathfinder, a 3-row family SUV that dropped the CVT for a 9-speed automatic in 2021 and was refreshed for 2026.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or four-wheel drive",
+  "gearbox": "9-speed automatic",
+  "specsFor": "2026 Pathfinder Platinum 4WD",
+  "guide": null,
+  "shop": null,
+  "hp": 284,
+  "kg": 2105,
+  "kgNote": "Curb, Platinum 4WD",
+  "lbs": 4641,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 22,
+   "city": 20,
+   "hwy": 25,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Platinum 4WD (via Edmunds)"
+  },
+  "built": {
+   "count": 312085,
+   "approx": false,
+   "note": "US sales, 2022–2025"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Nissan Pathfinder (R52)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-pathfinder-r53.jpg?v=25f87b49",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-kicks-2nd-gen",
+  "name": "Nissan Kicks (second generation)",
+  "aka": [
+   "Kicks Rock Creek"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Aguascalientes, Mexico)",
+  "years": "2024–present",
+  "start": 2024,
+  "body": "4-door small SUV",
+  "engine": "2.0-liter inline-4",
+  "country": "Japan / Mexico",
+  "quick": "The second-generation Kicks, Nissan's smallest SUV in the US, with a 2.0-liter engine and, for the first time outside Japan, all-wheel drive.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "CVT",
+  "specsFor": "2026 Kicks SV FWD",
+  "guide": null,
+  "shop": null,
+  "hp": 141,
+  "kg": 1372,
+  "kgNote": "Curb, SV FWD",
+  "lbs": 3024,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 31,
+   "city": 28,
+   "hwy": 35,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 SV FWD (via Edmunds)"
+  },
+  "built": {
+   "count": 103575,
+   "approx": true,
+   "note": "US sales in 2025, including the older Kicks Play"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Nissan Kicks (first generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-kicks-2nd-gen.jpg?v=17554d5b",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-rogue-4th-gen",
+  "name": "Nissan Rogue (fourth generation)",
+  "aka": [
+   "Rogue Hybrid",
+   "Rogue e-Power"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company",
+  "years": "2026–present",
+  "start": 2026,
+  "body": "4-door compact SUV",
+  "engine": "1.5-liter turbo inline-3 driving a generator (e-Power)",
+  "country": "Japan",
+  "quick": "The fourth-generation Rogue, unveiled in April 2026, and the first Nissan in the US with e-Power, a hybrid whose gas engine only charges the battery while electric motors drive all 4 wheels.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive",
+  "gearbox": "Single-speed (electric drive)",
+  "specsFor": "2027 Rogue Hybrid, Nissan's figures",
+  "guide": null,
+  "shop": null,
+  "hp": 225,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 38,
+   "city": 40,
+   "hwy": 36,
+   "unit": "mpg",
+   "kind": "claimed",
+   "note": "Nissan's own testing; EPA figures to come"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Nissan Rogue (third generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-rogue-4th-gen.jpg?v=28ea3945",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-z-rz34",
+  "name": "Nissan Z (RZ34)",
+  "aka": [
+   "Fairlady Z (RZ34)",
+   "Z Nismo"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Tochigi, Japan)",
+  "years": "2022–present",
+  "start": 2022,
+  "body": "2-door sports coupe",
+  "engine": "3.0-liter twin-turbo V6",
+  "country": "Japan",
+  "quick": "The seventh-generation Z, a retro-styled 400-hp twin-turbo sports car with a manual still offered, facelifted for 2027.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "6-speed manual or 9-speed automatic",
+  "specsFor": "2026 Z Performance, 6-speed manual",
+  "guide": null,
+  "shop": null,
+  "hp": 400,
+  "kg": 1604,
+  "kgNote": "Curb, Performance manual",
+  "lbs": 3536,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 20,
+   "city": 18,
+   "hwy": 24,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Performance, manual (via Edmunds)"
+  },
+  "built": {
+   "count": 10685,
+   "approx": false,
+   "note": "US sales, 2022–2025"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Nissan 370Z"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-z-rz34.jpg?v=f84b78d6",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "volkswagen-jetta-mk7",
+  "name": "Volkswagen Jetta (Mk7)",
+  "aka": [
+   "Jetta GLI"
+  ],
+  "make": "Volkswagen",
+  "maker": "Volkswagen (Puebla, Mexico)",
+  "years": "2018–present",
+  "start": 2018,
+  "body": "4-door compact sedan",
+  "engine": "1.5-liter turbo inline-4; 2.0-liter turbo inline-4 in the GLI",
+  "country": "Germany / Mexico",
+  "quick": "The seventh-generation Jetta, Volkswagen's compact sedan for the US since the 2019 model year, built in Mexico, with a 158-hp 1.5 turbo and a sporty GLI.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "8-speed automatic (Jetta SE)",
+  "specsFor": "2026 Jetta SE",
+  "guide": null,
+  "shop": null,
+  "hp": 158,
+  "kg": 1387,
+  "kgNote": "Curb, SE",
+  "lbs": 3058,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 33,
+   "city": 29,
+   "hwy": 40,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 SE (via Edmunds)"
+  },
+  "built": {
+   "count": 211787,
+   "approx": false,
+   "note": "US sales, 2022–2025"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Volkswagen Jetta (Mk6)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/volkswagen-jetta-mk7.jpg?v=325d90be",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "volkswagen-id-buzz",
+  "name": "Volkswagen ID. Buzz",
+  "aka": [
+   "ID. Buzz 1st Edition"
+  ],
+  "make": "Volkswagen",
+  "maker": "Volkswagen (Hanover, Germany)",
+  "years": "2022–present",
+  "start": 2022,
+  "body": "Electric van",
+  "engine": "1 or 2 electric motors",
+  "country": "Germany",
+  "quick": "Volkswagen's electric take on its classic bus, shown as a concept in 2017, built in Germany since 2022 and sold in the US in long-wheelbase form from 2024.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or all-wheel drive",
+  "gearbox": "Single-speed",
+  "specsFor": "2025 ID. Buzz 1st Edition AWD, 91-kWh battery",
+  "guide": null,
+  "shop": null,
+  "hp": 335,
+  "kg": 2811,
+  "kgNote": "Curb, 1st Edition AWD",
+  "lbs": 6197,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 80,
+   "city": 87,
+   "hwy": 74,
+   "unit": "MPGe",
+   "kind": "epa",
+   "note": "EPA, 2025 1st Edition AWD, with 231 miles of range (via Edmunds)"
+  },
+  "built": {
+   "count": 76185,
+   "approx": false,
+   "note": "Global production, 2022–2024"
+  },
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/volkswagen-id-buzz.jpg?v=19fe2856",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "volkswagen-tiguan-mk3",
+  "name": "Volkswagen Tiguan (third generation)",
+  "aka": [
+   "Tiguan R-Line"
+  ],
+  "make": "Volkswagen",
+  "maker": "Volkswagen",
+  "years": "2024–present",
+  "start": 2024,
+  "body": "4-door compact SUV",
+  "engine": "2.0-liter turbo inline-4 (US)",
+  "country": "Germany",
+  "quick": "The third-generation Tiguan, Volkswagen's compact SUV on the MQB Evo platform, sold in the US since the 2025 model year with up to 268 hp.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "8-speed automatic",
+  "specsFor": "2026 Tiguan SEL R-Line Turbo AWD",
+  "guide": null,
+  "shop": null,
+  "hp": 268,
+  "kg": 1819,
+  "kgNote": "Curb, SEL R-Line Turbo AWD",
+  "lbs": 4010,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 25,
+   "city": 22,
+   "hwy": 29,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 SEL R-Line Turbo AWD (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Volkswagen Tiguan (second generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/volkswagen-tiguan-mk3.jpg?v=01848bcd",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "volkswagen-atlas-2nd-gen",
+  "name": "Volkswagen Atlas (second generation)",
+  "aka": [
+   "Atlas Cross Sport"
+  ],
+  "make": "Volkswagen",
+  "maker": "Volkswagen (Chattanooga, Tennessee)",
+  "years": "2026–present",
+  "start": 2026,
+  "body": "4-door 3-row SUV; also a 2-row Cross Sport",
+  "engine": "2.0-liter turbo inline-4",
+  "country": "Germany / United States",
+  "quick": "The second-generation Atlas, Volkswagen's American-built 3-row SUV, revealed in March 2026 with a 282-hp turbo 4-cylinder, and its 2-row sibling, the new Atlas Cross Sport.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "8-speed automatic",
+  "specsFor": "2027 Atlas, Volkswagen's figures",
+  "guide": null,
+  "shop": null,
+  "hp": 282,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Volkswagen Atlas (first generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/volkswagen-atlas-2nd-gen.jpg?v=95d96272",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "volkswagen-golf-r-mk8",
+  "name": "Volkswagen Golf R (Mk8)",
+  "aka": [
+   "Golf R Mk8.5"
+  ],
+  "make": "Volkswagen",
+  "maker": "Volkswagen",
+  "years": "2020–present",
+  "start": 2020,
+  "body": "5-door hot hatchback",
+  "engine": "2.0-liter turbo inline-4",
+  "country": "Germany",
+  "quick": "The eighth-generation Golf R, Volkswagen's all-wheel-drive super hatchback, with 328 hp since its 2024 facelift and, from 2025, a dual-clutch automatic only.",
+  "articles": [
+   "the-one-and-only"
+  ],
+  "latest": "2026-09-08",
+  "ownDates": [],
+  "dates": [
+   "2026-09-08"
+  ],
+  "drive": "All-wheel drive",
+  "gearbox": "7-speed dual-clutch; 6-speed manual until 2024",
+  "specsFor": "2026 Golf R",
+  "guide": null,
+  "shop": null,
+  "hp": 328,
+  "kg": 1570,
+  "kgNote": "Curb",
+  "lbs": 3461,
+  "z60": null,
+  "top": {
+   "mph": 155,
+   "kind": "claimed",
+   "note": "250 km/h, limited"
+  },
+  "mpg": {
+   "combined": 25,
+   "city": 22,
+   "hwy": 31,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Golf R (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "volkswagen-golf-gti-mk8",
+    "name": "Volkswagen Golf GTI (Mk8)"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/volkswagen-golf-r-mk8.jpg?v=1ee3469a",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "acura-integra-de",
+  "name": "Acura Integra (fifth generation)",
+  "aka": [
+   "Integra Type S",
+   "Integra A-Spec"
+  ],
+  "make": "Acura",
+  "maker": "Honda (Marysville, Ohio)",
+  "years": "2022–present",
+  "start": 2022,
+  "body": "5-door liftback",
+  "engine": "1.5-liter turbo inline-4; 2.0-liter turbo inline-4 in the Type S",
+  "country": "Japan / United States",
+  "quick": "The Integra revived in 2022 after more than 2 decades away from Acura's US lineup: a Civic-based, Ohio-built 5-door liftback with a 200-hp turbo, and a 320-hp Type S with a manual.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "CVT or 6-speed manual",
+  "specsFor": "2026 Integra with A-Spec and Technology packages, CVT",
+  "guide": null,
+  "shop": null,
+  "hp": 200,
+  "kg": 1429,
+  "kgNote": "Curb, A-Spec with Technology, CVT",
+  "lbs": 3150,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 32,
+   "city": 29,
+   "hwy": 37,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 A-Spec with Technology, CVT (via Edmunds)"
+  },
+  "built": {
+   "count": 89693,
+   "approx": false,
+   "note": "US sales, 2022–2025"
+  },
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/acura-integra-de.jpg?v=77f36b36",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "acura-mdx-4th-gen",
+  "name": "Acura MDX (fourth generation)",
+  "aka": [
+   "MDX Type S",
+   "MDX A-Spec"
+  ],
+  "make": "Acura",
+  "maker": "Honda (East Liberty, Ohio)",
+  "years": "2021–present",
+  "start": 2021,
+  "body": "4-door 3-row luxury SUV",
+  "engine": "3.5-liter V6 or 3.0-liter turbo V6 (Type S)",
+  "country": "Japan / United States",
+  "quick": "The fourth-generation MDX, Acura's Ohio-built 3-row SUV since 2021, with a 290-hp V6 and a 10-speed automatic, or a turbo V6 in the Type S.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "10-speed automatic",
+  "specsFor": "2026 MDX AWD with Advance Package, 3.5 V6",
+  "guide": null,
+  "shop": null,
+  "hp": 290,
+  "kg": 2061,
+  "kgNote": "Curb, AWD with Advance Package",
+  "lbs": 4544,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 21,
+   "city": 19,
+   "hwy": 25,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 AWD with Advance Package (via Edmunds)"
+  },
+  "built": {
+   "count": 255653,
+   "approx": false,
+   "note": "US sales, 2021–2025"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Acura MDX (third generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/acura-mdx-4th-gen.jpg?v=f81a33f7",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "acura-adx",
+  "name": "Acura ADX",
+  "aka": [
+   "ADX A-Spec"
+  ],
+  "make": "Acura",
+  "maker": "Honda (Celaya, Mexico)",
+  "years": "2025–present",
+  "start": 2025,
+  "body": "4-door small luxury SUV",
+  "engine": "1.5-liter turbo inline-4",
+  "country": "Japan / Mexico",
+  "quick": "Acura's smallest SUV, unveiled in November 2024 and built in Mexico on the same architecture as the Honda HR-V, with a version of the Integra's 1.5-liter turbo.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "CVT",
+  "specsFor": "2026 ADX AWD with A-Spec and Advance packages",
+  "guide": null,
+  "shop": null,
+  "hp": 190,
+  "kg": 1638,
+  "kgNote": "Curb, AWD with A-Spec and Advance packages",
+  "lbs": 3611,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 27,
+   "city": 25,
+   "hwy": 30,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 AWD with A-Spec and Advance packages (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "acura-integra-de",
+    "name": "Acura Integra (fifth generation)"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/acura-adx.jpg?v=949c9ee8",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "porsche-macan-electric",
+  "name": "Porsche Macan Electric",
+  "aka": [
+   "Macan 4 Electric",
+   "Macan 4S Electric",
+   "Macan Turbo Electric"
+  ],
+  "make": "Porsche",
+  "maker": "Porsche AG (Leipzig, Germany)",
+  "years": "2024–present",
+  "start": 2024,
+  "body": "5-door electric compact SUV",
+  "engine": "1 or 2 electric motors",
+  "country": "Germany",
+  "quick": "Porsche's second-generation Macan, all-electric and built on the PPE platform it shares with Audi, sold since 2024 alongside the gas Macan.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or all-wheel drive",
+  "gearbox": "Single-speed",
+  "specsFor": "2026 Macan Electric, the base rear-drive version",
+  "guide": null,
+  "shop": null,
+  "hp": 335,
+  "kg": 2330,
+  "kgNote": "Porsche's European figure",
+  "lbs": 5137,
+  "z60": {
+   "sec": 5.4,
+   "kind": "claimed",
+   "note": "Porsche's figure (via KBB)"
+  },
+  "top": {
+   "mph": 136,
+   "kind": "claimed",
+   "note": "219 km/h"
+  },
+  "mpg": {
+   "combined": 105,
+   "city": 114,
+   "hwy": 96,
+   "unit": "MPGe",
+   "kind": "epa",
+   "note": "EPA, 2026 Macan Electric (via KBB); range runs from 290 to 332 miles by version"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "porsche-cayenne-electric",
+    "name": "Porsche Cayenne Electric"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/porsche-macan-electric.jpg?v=b3a40212",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "porsche-cayenne-electric",
+  "name": "Porsche Cayenne Electric",
+  "aka": [
+   "Cayenne S Electric",
+   "Cayenne Turbo Electric",
+   "Cayenne Coupe Electric"
+  ],
+  "make": "Porsche",
+  "maker": "Porsche AG (Bratislava, Slovakia)",
+  "years": "2026–present",
+  "start": 2026,
+  "body": "5-door electric SUV, also as a coupe",
+  "engine": "2 electric motors",
+  "country": "Germany / Slovakia",
+  "quick": "The all-electric Cayenne, unveiled in November 2025 and built in Slovakia; its Turbo, with up to 1,139 hp, is the most powerful Porsche road car ever.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive",
+  "gearbox": "Single-speed",
+  "specsFor": "Cayenne Electric, the base version",
+  "guide": null,
+  "shop": null,
+  "hp": 436,
+  "kg": 2542,
+  "kgNote": "Curb, as listed by KBB",
+  "lbs": 5604,
+  "z60": {
+   "sec": 4.5,
+   "kind": "claimed",
+   "note": "Porsche's figure (via KBB)"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 90,
+   "city": 96,
+   "hwy": 84,
+   "unit": "MPGe",
+   "kind": "epa",
+   "note": "EPA (via KBB); range is 303 to 325 miles depending on version"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "porsche-macan-electric",
+    "name": "Porsche Macan Electric"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/porsche-cayenne-electric.jpg?v=084ee443",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "porsche-taycan",
+  "name": "Porsche Taycan",
+  "aka": [
+   "Taycan Turbo GT",
+   "Taycan Cross Turismo",
+   "Taycan Turbo S"
+  ],
+  "make": "Porsche",
+  "maker": "Porsche AG (Stuttgart, Germany)",
+  "years": "2019–present",
+  "start": 2019,
+  "body": "4-door electric sports sedan; also a wagon",
+  "engine": "1 or 2 electric motors",
+  "country": "Germany",
+  "quick": "Porsche's first electric car, shown as the Mission E concept in 2015 and launched in 2019 with an 800-volt system; a 2024 facelift brought bigger batteries and the 1,020-hp Turbo GT.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or all-wheel drive",
+  "gearbox": "2-speed (rear axle)",
+  "specsFor": "2026 Taycan, the base rear-drive sedan",
+  "guide": null,
+  "shop": null,
+  "hp": 402,
+  "kg": 2100,
+  "kgNote": "Curb, base sedan",
+  "lbs": 4630,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 91,
+   "city": 94,
+   "hwy": 88,
+   "unit": "MPGe",
+   "kind": "epa",
+   "note": "EPA, 2026 base Taycan, with 274 miles of range (via Edmunds)"
+  },
+  "built": {
+   "count": 173916,
+   "approx": false,
+   "note": "Global sales, 2020–2025"
+  },
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/porsche-taycan.jpg?v=8ebda099",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "cadillac-optiq",
+  "name": "Cadillac Optiq",
+  "aka": [
+   "Optiq-V"
+  ],
+  "make": "Cadillac",
+  "maker": "General Motors (Ramos Arizpe, Mexico)",
+  "years": "2024–present",
+  "start": 2024,
+  "body": "4-door electric compact luxury SUV",
+  "engine": "Electric",
+  "country": "United States / Mexico",
+  "quick": "Cadillac's smallest electric SUV, revealed in 2024 and built in Mexico on GM's BEV3 platform, with an 85-kWh battery and about 317 miles of range.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive at launch",
+  "gearbox": "Single-speed",
+  "specsFor": "2026 Optiq Sport",
+  "guide": null,
+  "shop": null,
+  "hp": 315,
+  "kg": 2355,
+  "kgNote": "Curb, Sport",
+  "lbs": 5192,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 105,
+   "city": 117,
+   "hwy": 93,
+   "unit": "MPGe",
+   "kind": "epa",
+   "note": "EPA, 2026 Sport, with 317 miles of range (via Edmunds)"
+  },
+  "built": {
+   "count": 12187,
+   "approx": false,
+   "note": "US sales in 2025, the first full year"
+  },
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/cadillac-optiq.jpg?v=35482180",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "cadillac-escalade-5th-gen",
+  "name": "Cadillac Escalade (fifth generation)",
+  "aka": [
+   "Escalade ESV",
+   "Escalade-V"
+  ],
+  "make": "Cadillac",
+  "maker": "General Motors (Arlington, Texas)",
+  "years": "2020–present",
+  "start": 2020,
+  "body": "4-door full-size luxury SUV",
+  "engine": "6.2-liter V8; supercharged 6.2 V8 in the Escalade-V",
+  "country": "United States",
+  "quick": "The fifth-generation Escalade, revealed in Beverly Hills in 2020, the first with independent rear suspension, refreshed for 2025 with a 55-inch dashboard display.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or four-wheel drive",
+  "gearbox": "10-speed automatic",
+  "specsFor": "2026 Escalade Platinum Sport 4WD, 6.2 V8",
+  "guide": null,
+  "shop": null,
+  "hp": 420,
+  "kg": 2752,
+  "kgNote": "Curb, Platinum Sport 4WD",
+  "lbs": 6067,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 16,
+   "city": 14,
+   "hwy": 18,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Platinum Sport 4WD (via Edmunds)"
+  },
+  "built": {
+   "count": 212808,
+   "approx": false,
+   "note": "US sales, 2021–2025, including the ESV"
+  },
+  "alongside": [
+   {
+    "id": "chevrolet-tahoe-t1xx",
+    "name": "Chevrolet Tahoe (T1XX)"
+   },
+   {
+    "id": "gmc-yukon-t1xx",
+    "name": "GMC Yukon (T1XX)"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/cadillac-escalade-5th-gen.jpg?v=eea123bd",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "buick-enclave-3rd-gen",
+  "name": "Buick Enclave (third generation)",
+  "aka": [
+   "Enclave Avenir",
+   "Enclave Sport Touring"
+  ],
+  "make": "Buick",
+  "maker": "General Motors",
+  "years": "2024–present",
+  "start": 2024,
+  "body": "4-door 3-row SUV",
+  "engine": "2.5-liter turbo inline-4",
+  "country": "United States",
+  "quick": "The third-generation Enclave, Buick's 3-row SUV, unveiled in April 2024 with a 328-hp turbo 4-cylinder in place of the old V6.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "8-speed automatic",
+  "specsFor": "2026 Enclave Preferred",
+  "guide": null,
+  "shop": null,
+  "hp": 328,
+  "kg": 2058,
+  "kgNote": "Curb, Preferred",
+  "lbs": 4537,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 22,
+   "city": 20,
+   "hwy": 25,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Preferred (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "chevrolet-traverse-3rd-gen",
+    "name": "Chevrolet Traverse (third generation)"
+   },
+   {
+    "id": "gmc-acadia-3rd-gen",
+    "name": "GMC Acadia (third generation)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Buick Enclave (second generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/buick-enclave-3rd-gen.jpg?v=2cc0f8d5",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "bmw-m5-g90",
+  "name": "BMW M5 (G90)",
+  "aka": [
+   "M5 Touring (G99)"
+  ],
+  "make": "BMW",
+  "maker": "BMW (Dingolfing, Germany)",
+  "years": "2024–present",
+  "start": 2024,
+  "body": "4-door sports sedan and 5-door wagon",
+  "engine": "4.4-liter twin-turbo V8 plug-in hybrid",
+  "country": "Germany",
+  "quick": "The seventh-generation M5, the first plug-in hybrid M5, with 717 hp and 738 lb-ft, and the first M5 wagon BMW has sold in North America.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive",
+  "gearbox": "8-speed automatic",
+  "specsFor": "2026 M5 sedan",
+  "guide": null,
+  "shop": null,
+  "hp": 717,
+  "kg": 2445,
+  "kgNote": "Curb, North American sedan",
+  "lbs": 5390,
+  "z60": {
+   "sec": 3.4,
+   "kind": "claimed",
+   "note": "BMW's figure (via Edmunds)"
+  },
+  "top": {
+   "mph": 190,
+   "kind": "claimed",
+   "note": "With the M Driver's Package; 160 mph otherwise"
+  },
+  "mpg": {
+   "combined": 14,
+   "city": 12,
+   "hwy": 19,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, sedan, on gas; 47 MPGe and 29 miles on electricity (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "BMW M5 (F90)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/bmw-m5-g90.jpg?v=a5f6b578",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "ferrari-purosangue",
+  "name": "Ferrari Purosangue",
+  "aka": [],
+  "make": "Ferrari",
+  "maker": "Ferrari (Maranello, Italy)",
+  "years": "2022–present",
+  "start": 2022,
+  "body": "4-door high-riding sports car",
+  "engine": "6.5-liter V12",
+  "country": "Italy",
+  "quick": "Ferrari's first 4-door, a high-riding V12 grand tourer revealed in 2022 with 715 hp and rear doors hinged at the back.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive",
+  "gearbox": "8-speed dual-clutch",
+  "specsFor": "Purosangue, Ferrari's figures",
+  "guide": null,
+  "shop": null,
+  "hp": 715,
+  "kg": 2170,
+  "kgNote": "Curb, Ferrari's figure",
+  "lbs": 4784,
+  "z60": {
+   "sec": 3.3,
+   "kind": "claimed",
+   "note": "0 to 62 mph (100 km/h), Ferrari's figure"
+  },
+  "top": {
+   "mph": 193,
+   "kind": "claimed",
+   "note": "Over 310 km/h"
+  },
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/ferrari-purosangue.jpg?v=50888f68",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "toyota-highlander-5th-gen",
+  "name": "Toyota Highlander (fifth generation)",
+  "aka": [
+   "Highlander EV",
+   "Highlander BEV",
+   "2028 Highlander",
+   "Highlander XLE",
+   "Highlander Limited"
+  ],
+  "make": "Toyota",
+  "maker": "Toyota",
+  "years": "2028–present",
+  "start": 2028,
+  "body": "3-row midsize electric SUV",
+  "engine": "Battery-electric: 1 motor and a 77.0 kWh battery, or 2 motors and a 77.0 or 95.8 kWh battery",
+  "country": "United States",
+  "quick": "The fifth Highlander drops the engine entirely: a 7-seat electric SUV built in Kentucky, with as much as 338 hp and an estimated 315 miles of range, due in early 2027.",
+  "articles": [
+   "the-generator-car",
+   "the-camry-goes-home"
+  ],
+  "latest": "2026-11-30",
+  "ownDates": [],
+  "dates": [
+   "2026-11-30"
+  ],
+  "drive": "Front-wheel drive (XLE) or all-wheel drive",
+  "gearbox": "Single-speed reduction gear",
+  "specsFor": "2028 Toyota Highlander Limited AWD, 95.8 kWh battery, US market (Toyota's figures)",
+  "guide": {
+   "url": "/fitdrive/guides/toyota-highlander/",
+   "title": "The Toyota Highlander Buyer's Guide"
+  },
+  "shop": {
+   "cargurus": "d298"
+  },
+  "hp": 338,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": "toyota-highlander-xu70",
+   "name": "Toyota Highlander (XU70)"
+  },
+  "next": null,
+  "photo": null
+ },
+ {
+  "id": "honda-insight-4th-gen",
+  "name": "Honda Insight (fourth generation)",
+  "aka": [
+   "2026 Insight",
+   "Insight EV"
+  ],
+  "make": "Honda",
+  "maker": "Honda",
+  "years": "2026–present",
+  "start": 2026,
+  "body": "Compact electric crossover SUV, sold in Japan",
+  "engine": "Electric motor, 68.8 kWh battery",
+  "country": "China",
+  "quick": "The fourth Insight is an electric crossover built in China for Japan: 201 hp, a 68.8 kWh battery, 535 km (332 miles) of WLTC range and a limited run of 3,000.",
+  "articles": [
+   "honda-hybrid-not-a-bridge"
+  ],
+  "latest": "2026-10-12",
+  "ownDates": [],
+  "dates": [
+   "2026-10-12"
+  ],
+  "drive": "Front-wheel drive",
+  "gearbox": "Single-speed reduction gear",
+  "specsFor": "2026 Honda Insight, Japan market (Honda's figures)",
+  "guide": {
+   "url": "/fitdrive/guides/honda-insight/",
+   "title": "The Honda Insight Buyer's Guide"
+  },
+  "shop": {
+   "cargurus": "d591"
+  },
+  "hp": 201,
+  "kg": 1770,
+  "kgNote": "Curb weight, Honda's figure",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": {
+   "count": 3000,
+   "approx": false,
+   "note": "Honda's planned limited run for Japan"
+  },
+  "alongside": [],
+  "prev": {
+   "id": "honda-insight-3rd-gen",
+   "name": "Honda Insight (third generation)"
+  },
+  "next": null,
+  "photo": null
+ },
+ {
+  "id": "gmc-sierra-6th-gen",
+  "name": "GMC Sierra (sixth generation)",
+  "aka": [
+   "2027 Sierra 1500",
+   "Next-generation Sierra 1500",
+   "2027 Sierra Denali Ultimate",
+   "2027 Sierra AT4X"
+  ],
+  "make": "GMC",
+  "maker": "General Motors",
+  "years": "2027–present",
+  "start": 2027,
+  "body": "Full-size pickup",
+  "engine": "2.7-liter TurboMax 4-cylinder, 5.7- or 6.6-liter V8, or 3.0-liter Duramax turbo-diesel inline-6",
+  "country": "United States",
+  "quick": "GMC's next-generation Sierra 1500 for 2027, with new 402-hp 5.7-liter and 481-hp 6.6-liter V8s, a 350-hp TurboMax, a 305-hp Duramax diesel and up to 13,500 lb of towing.",
+  "articles": [
+   "trucks-paying-for-the-future",
+   "diesel-hybrid-or-generator",
+   "industry-brief-2026-09-21",
+   "diesels-lost-advantage"
+  ],
+  "latest": "2026-10-26",
+  "ownDates": [],
+  "dates": [
+   "2026-10-26",
+   "2026-09-24",
+   "2026-09-22"
+  ],
+  "drive": "Rear-wheel drive or 4-wheel drive",
+  "gearbox": "10-speed automatic",
+  "specsFor": "2027 GMC Sierra 1500 Denali Ultimate, 6.6-liter V8, US market (GMC's figures)",
+  "guide": {
+   "url": "/fitdrive/guides/gmc-sierra/",
+   "title": "The GMC Sierra Buyer's Guide"
+  },
+  "shop": {
+   "cargurus": "d116"
+  },
+  "hp": 481,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": "gmc-sierra-t1xx",
+   "name": "GMC Sierra (T1XX)"
+  },
+  "next": null,
+  "photo": null
  }
 ];

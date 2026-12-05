@@ -6,7 +6,7 @@ seo: Honda Pilot Trims Explained (2017–2026): LX to Elite, TrailSport, AWD, Se
 kicker: 2017–2026 · Trims, all-wheel drive and towing
 dek: The trim decides the gearbox on older Pilots and the seating on newer ones. What each step up buys you, and how much the Pilot can really tow.
 photo: ch3-hero
-stats: 2,268 kg = Maximum towing, 2023–2026 (5,000 lb) | 3 = Seating layouts on the 2023–2026 Pilot | 9 = Speeds in the 2016–2022 Touring and Elite's automatic | $2,100 = All-wheel drive on a 2023 Sport, EX-L or Touring ($2,300 in 2026 dollars)
+stats: 5,000 lb = Maximum towing, 2023–2026 (2,268 kg) | 3 = Seating layouts on the 2023–2026 Pilot | 9 = Speeds in the 2016–2022 Touring and Elite's automatic | $2,100 = All-wheel drive on a 2023 Sport, EX-L or Touring ($2,300 in 2026 dollars)
 ---
 Most Pilot shoppers are choosing a trim as much as a car, and on this SUV the trim decides more than leather and screens. On a 2016–2020 Pilot it decides the gearbox, and on a 2023 or later Pilot it decides how many people you can carry and how the second row works. Check the actual car, not the listing.
 
@@ -26,7 +26,7 @@ Every all-wheel-drive Pilot since 2016 uses i-VTM4, which can vary the torque se
 
 ## Towing
 
-Properly equipped, a 2016–2022 Pilot can tow 1,588 kg (3,500 lb) with front-wheel drive and 2,268 kg (5,000 lb) with all-wheel drive. Honda rates the 2023 and later Pilot at up to 2,268 kg (5,000 lb), with a standard tow mode. The rating assumes the right hitch and wiring, and the trailer's tongue weight comes out of the Pilot's payload, along with everyone inside and their luggage. Before you tow, check the rating for the exact year and drivetrain in the owner's manual, and on a used Pilot, look at the hitch, the transmission fluid records and the brakes.
+Properly equipped, a 2016–2022 Pilot can tow 3,500 lb (1,588 kg) with front-wheel drive and 5,000 lb (2,268 kg) with all-wheel drive. Honda rates the 2023 and later Pilot at up to 5,000 lb (2,268 kg), with a standard tow mode. The rating assumes the right hitch and wiring, and the trailer's tongue weight comes out of the Pilot's payload, along with everyone inside and their luggage. Before you tow, check the rating for the exact year and drivetrain in the owner's manual, and on a used Pilot, look at the hitch, the transmission fluid records and the brakes.
 
 ## The verdict
 

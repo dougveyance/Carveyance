@@ -6,7 +6,7 @@ seo: GMC Canyon Trims Compared: SLE vs SLT vs Denali vs AT4 vs AT4X, Towing 7000
 kicker: 2015–2026 · Grades and towing
 dek: The Canyon's trim ladder runs from vinyl floors to spool-valve dampers, and its tow ratings barely move across a decade. Here is what each badge buys — and which engine actually earns the hitch.
 photo: ch4-hero
-stats: 3,175 kg = V6 towing, 7,000 lb | 3,493 kg = diesel and TurboMax towing, 7,700 lb | $51,300 = the 2024 Denali ($55,000 in 2026 dollars) | $54,300 = the 2024 AT4X ($58,200)
+stats: 7,000 lb = V6 towing (3,175 kg) | 7,700 lb = diesel and TurboMax towing (3,493 kg) | $51,300 = the 2024 Denali ($55,000 in 2026 dollars) | $54,300 = the 2024 AT4X ($58,200)
 ---
 Few trucks have climbed a social ladder this fast. In 2015 a Canyon was a work tool with GMC trim; by 2017 it had invented the luxury mid-size pickup; by 2023 its flagship wore Multimatic dampers developed on race cars. The used market now sells every rung at once, which makes the ladder worth reading closely.
 
@@ -20,7 +20,7 @@ Four rungs, all crew cab, all TurboMax. The Elevation is the volume truck and th
 
 ## Towing: flat by design
 
-The Canyon's tow ratings are a flat line with one dip. The second generation's V6 pulled 3,175 kg (7,000 lb); its 2.8 Duramax diesel raised that to 3,493 kg (7,700 lb) and added an exhaust brake and a trailering-friendly torque curve that made it the segment's quiet champion. The new TurboMax truck matches the diesel's 3,493 kg (7,700 lb) on every trim, with a 13,250-lb combined rating — the difference is it does the work with boost and gearing rather than compression, and pays at the pump when loaded. The 2.5 four of the old base trucks (1,588 kg / 3,500 lb) is the only rating to avoid if towing is the point. For a 7,000-lb boat or a pair of side-by-sides, any V6, diesel or TurboMax Canyon is honestly rated; for a trailer that *starts* at 7,000 lb, the margin says [Sierra](/fitdrive/guides/gmc-sierra/).
+The Canyon's tow ratings are a flat line with one dip. The second generation's V6 pulled 7,000 lb (3,175 kg); its 2.8 Duramax diesel raised that to 7,700 lb (3,493 kg) and added an exhaust brake and a trailering-friendly torque curve that made it the segment's quiet champion. The new TurboMax truck matches the diesel's 7,700 lb (3,493 kg) on every trim, with a 13,250-lb combined rating — the difference is it does the work with boost and gearing rather than compression, and pays at the pump when loaded. The 2.5 four of the old base trucks (1,588 kg / 3,500 lb) is the only rating to avoid if towing is the point. For a 7,000-lb boat or a pair of side-by-sides, any V6, diesel or TurboMax Canyon is honestly rated; for a trailer that *starts* at 7,000 lb, the margin says [Sierra](/fitdrive/guides/gmc-sierra/).
 
 ## The smart money
 

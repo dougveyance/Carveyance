@@ -6,7 +6,7 @@ seo: GMC Sierra 1500 Trims Compared: SLE vs SLT vs AT4 vs AT4X vs Denali vs Dena
 kicker: 2014–2026 · Grades and the hitch
 dek: The Sierra's trim ladder is GM's margin machine — 1 in 5 now sells as a Denali. Here is what every rung buys, both generations, and the towing numbers that actually decide the spec sheet.
 photo: ch4-hero
-stats: 5,987 kg = max 1500 towing, 13,200 lb | 5,352 kg = the K2XX's best (11,800 lb) | $69,900 = a 2024 Denali crew ($74,900 in 2026 dollars) | 1 in 5 = Sierras sold as Denalis
+stats: 13,200 lb = max 1500 towing (5,987 kg) | 11,800 lb = the K2XX's best (5,352 kg) | $69,900 = a 2024 Denali crew ($74,900 in 2026 dollars) | 1 in 5 = Sierras sold as Denalis
 ---
 No truck line climbed the luxury ladder more profitably than the Sierra. The K2XX years ran a simple range — work-spec base, SLE cloth, SLT leather, Denali chrome, with the All Terrain package as the Z71-hardware sleeper. The 2019 truck added the AT4 (factory 2-inch lift, off-road hardware, the franchise's breakout hit at $52,295), and the 2022 refresh completed the staircase: the rock-crawling AT4X with spool-valve dampers and front e-locker, and the Denali Ultimate with 16-way massaging seats, full-grain leather and Super Cruise — the hands-free system that will tow a trailer on mapped highways, which remains the single best gadget argument in the segment.
 
@@ -18,7 +18,7 @@ The pattern repeats across generations: SLT is the value rung — most of the De
 
 [[chart:tow]]
 
-The 1500's numbers are decided by engine and axle, not badge. The K2XX topped out at 5,352 kg (11,800 lb) with the 6.2 and Max Trailering package, with most 5.3s rated 9,100–10,900 lb. The current truck stretches to 5,987 kg (13,200 lb) properly equipped — the 6.2 with Max Trailering — while typical crew-cab 5.3s and diesels sit in the 8,800–9,500-lb band, and the 2.7 turbo covers 9,000-plus. Every 2019-on truck can carry the ProGrade trailering suite: the in-mirror trailer camera views, the trailer-light test that runs from your phone, and blind-zone coverage that extends to the trailer's length. The honest guidance is the same as every half-ton: a 7,000-lb boat is easy money for any V8 Sierra, a trailer that lives above 10,000 lb wants the Max Trailering axle and the 6.2 — and one that lives above 13,000 lb is an [HD conversation](../hd-and-ev/), where the ladder starts again at 22,430 lb.
+The 1500's numbers are decided by engine and axle, not badge. The K2XX topped out at 11,800 lb (5,352 kg) with the 6.2 and Max Trailering package, with most 5.3s rated 9,100–10,900 lb. The current truck stretches to 13,200 lb (5,987 kg) properly equipped — the 6.2 with Max Trailering — while typical crew-cab 5.3s and diesels sit in the 8,800–9,500-lb band, and the 2.7 turbo covers 9,000-plus. Every 2019-on truck can carry the ProGrade trailering suite: the in-mirror trailer camera views, the trailer-light test that runs from your phone, and blind-zone coverage that extends to the trailer's length. The honest guidance is the same as every half-ton: a 7,000-lb boat is easy money for any V8 Sierra, a trailer that lives above 10,000 lb wants the Max Trailering axle and the 6.2 — and one that lives above 13,000 lb is an [HD conversation](../hd-and-ev/), where the ladder starts again at 22,430 lb.
 
 ## The smart money
 

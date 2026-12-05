@@ -11,7 +11,7 @@ Used Tacomas sell on reputation, which is exactly why you shouldn't. A truck tha
 
 ## Pick the job first
 
-For towing up to 3,084 kg (6,800 lb), look at a 2017–2023 V6 with the Tow Package. For the best daily driver, look at a 2024–2026 turbo with coil springs. For the most torque and the best off-road hardware, look at a 2024–2026 hybrid TRD Pro or Trailhunter. For the lowest price, a 2017–2023 4-cylinder does light work, slowly. And if adults ride in the back every day, look at a Tundra instead.
+For towing up to 6,800 lb (3,084 kg), look at a 2017–2023 V6 with the Tow Package. For the best daily driver, look at a 2024–2026 turbo with coil springs. For the most torque and the best off-road hardware, look at a 2024–2026 hybrid TRD Pro or Trailhunter. For the lowest price, a 2017–2023 4-cylinder does light work, slowly. And if adults ride in the back every day, look at a Tundra instead.
 
 ## The years at a glance
 

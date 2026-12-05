@@ -6,15 +6,15 @@ seo: Toyota Tacoma 4-Cylinder vs V6 vs Turbo vs Hybrid: Power, MPG, Towing and W
 kicker: 2017–2026 · Choosing an engine
 dek: The old V6, the new turbo and the hybrid each suit a different owner. Here's how they compare on power, fuel, towing and feel.
 photo: ch6-hero
-stats: 465 lb-ft = Most torque, hybrid | 3,084 kg = Most towing, V6 (6,800 lb) | 23 mpg = Best EPA combined, hybrid 4x4
+stats: 465 lb-ft = Most torque, hybrid | 6,800 lb = Most towing, V6 (3,084 kg) | 23 mpg = Best EPA combined, hybrid 4x4
 ---
 Between 2017 and 2026, the Tacoma offered 4 engines: a 2.7-liter 4-cylinder and a 3.5-liter V6 in the old truck, and a 2.4-liter turbo and a turbo hybrid in the new one. Choosing between them matters more than choosing a year, because it decides how the truck pulls, what it can tow and what it costs to run.
 
 ## 4-cylinder or V6, 2017–2023
 
-The 2.7-liter makes 159 hp and is rated to tow 1,588 kg (3,500 lb). It suits a light-duty work truck driven gently around town. On the freeway, up long grades or with a loaded bed, it struggles. It doesn't save much fuel either: as a 4x4, the EPA rates it at the same 20 mpg combined as the V6.
+The 2.7-liter makes 159 hp and is rated to tow 3,500 lb (1,588 kg). It suits a light-duty work truck driven gently around town. On the freeway, up long grades or with a loaded bed, it struggles. It doesn't save much fuel either: as a 4x4, the EPA rates it at the same 20 mpg combined as the V6.
 
-The V6 makes 278 hp, tows up to 3,084 kg (6,800 lb) and is the one most buyers want. At the same price and condition, buy the V6. Choose the 4-cylinder only for local, light work at a real discount.
+The V6 makes 278 hp, tows up to 6,800 lb (3,084 kg) and is the one most buyers want. At the same price and condition, buy the V6. Choose the 4-cylinder only for local, light work at a real discount.
 
 ## Old V6 or new turbo
 

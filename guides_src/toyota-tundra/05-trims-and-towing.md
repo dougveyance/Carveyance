@@ -6,7 +6,7 @@ seo: Toyota Tundra Trims and Towing (2017–2026): SR to Capstone, 1794 Edition,
 kicker: 2017–2026 · Grades, payload and towing
 dek: From the work-truck SR to the $80,000 Capstone, each grade suits a different job. And the towing number on the brochure is rarely the one on your truck.
 photo: ch5-hero
-stats: 7 = Grades, 2026 | 5,443 kg = Best tow rating, 2022–2026 (12,000 lb) | 880 kg = Best payload, 2022–2026 (1,940 lb)
+stats: 7 = Grades, 2026 | 12,000 lb = Best tow rating, 2022–2026 (5,443 kg) | 1,940 lb = Best payload, 2022–2026 (880 kg)
 ---
 Full-size trucks are sold like luxury goods now, with leather, wood and big screens at the top of the range. None of that helps a Tundra haul mulch. Decide what the truck has to do, then pick the grade, and remember that every luxury feature adds weight that comes straight out of the payload.
 
@@ -31,7 +31,7 @@ They're aimed at different owners. The TRD Pro is for rough roads and trails, wi
 
 [[chart:tow]]
 
-Toyota rated the 2017 Tundra at up to 4,763 kg (10,500 lb), on a 4x2 Regular Cab with the 5.7-liter V8. For 2020, under the SAE J2807 standard, it quoted up to 4,627 kg (10,200 lb). The 2022–2026 truck is rated at up to 5,443 kg (12,000 lb), with a maximum payload of 880 kg (1,940 lb).
+Toyota rated the 2017 Tundra at up to 10,500 lb (4,763 kg), on a 4x2 Regular Cab with the 5.7-liter V8. For 2020, under the SAE J2807 standard, it quoted up to 10,200 lb (4,627 kg). The 2022–2026 truck is rated at up to 12,000 lb (5,443 kg), with a maximum payload of 1,940 lb (880 kg).
 
 Those peaks belong to specific, lightly equipped trucks. A loaded CrewMax with leather, a sunroof and a hybrid battery will be rated well below them. Before you buy for towing:
 

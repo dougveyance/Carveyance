@@ -6,7 +6,7 @@ seo: GMC Terrain Trims Compared: SLE vs SLT vs AT4 vs Denali, Towing Capacity 15
 kicker: 2018–2026 · Grades and towing
 dek: The Terrain's trim ladder is where the money goes — the engines barely differ and the towing rarely does. Here is what each badge buys, and the one engine that could actually pull.
 photo: ch4-hero
-stats: $39,995 = the 2026 AT4, AWD standard | $42,395 = the first Terrain Denali, 2026 | 680 kg = the standard tow rating (1,500 lb) | 1,588 kg = with the 2018–19 2.0T (3,500 lb)
+stats: $39,995 = the 2026 AT4, AWD standard | $42,395 = the first Terrain Denali, 2026 | 1,500 lb = the standard tow rating (680 kg) | 3,500 lb = with the 2018–19 2.0T (1,588 kg)
 ---
 Terrain shopping is badge shopping. With one mainstream engine for most of its modern life, the ladder is about equipment, and GMC prices the rungs closer together than the brochures suggest — which is exactly why the used market rewards buyers who know what each badge actually contains.
 
@@ -20,7 +20,7 @@ The 2025 launch year sold a single trim — Elevation, from $31,395 — with the
 
 ## Towing: 1 honest number and 1 asterisk
 
-The honest number is 680 kg (1,500 lb). That is the rating on every 1.5-liter Terrain of both generations, every diesel, and every current car — enough for a pair of dirt bikes, a small utility trailer or a micro-camper, and not a pound of ambition more. The asterisk is the 2018–2019 2.0T, which rated 1,588 kg (3,500 lb) properly equipped — the same as the first generation's V6 — and remains the only modern Terrain that tows like it means it. Payload runs about 450–460 kg (995–1,015 lb) on second-generation cars and up to 568 kg (1,252 lb) on the current one.
+The honest number is 1,500 lb (680 kg). That is the rating on every 1.5-liter Terrain of both generations, every diesel, and every current car — enough for a pair of dirt bikes, a small utility trailer or a micro-camper, and not a pound of ambition more. The asterisk is the 2018–2019 2.0T, which rated 3,500 lb (1,588 kg) properly equipped — the same as the first generation's V6 — and remains the only modern Terrain that tows like it means it. Payload runs about 450–460 kg (995–1,015 lb) on second-generation cars and up to 1,252 lb (568 kg) on the current one.
 
 The practical read: nobody should buy any Terrain *for* towing, and the 2.0T's 3,500 lb is a bonus for the buyer who already wanted the quick one. A real trailer habit belongs one size up — the [Acadia's](/fitdrive/guides/gmc-acadia/) 5,000-lb rating with its standard Trailering Package is the next rung, and the [Yukon](/fitdrive/guides/gmc-yukon/) is the one after that.
 

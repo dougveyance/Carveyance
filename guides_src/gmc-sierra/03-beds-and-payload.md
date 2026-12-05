@@ -6,9 +6,9 @@ seo: GMC Sierra 1500 Bed Lengths and Payload Compared: MultiPro, CarbonPro, Shor
 kicker: 2014–2026 · Boxes, gates and payload
 dek: The Sierra kept all 3 bed lengths when rivals trimmed their menus, then reinvented the tailgate and the bed floor themselves. Here is the cargo math — and which box actually earns its wheelbase.
 photo: ch3-hero
-stats: 69.9 / 79.4 / 98.2 in = the 3 current boxes | 1,016 kg = max current payload (2,240 lb) | 6 = positions in a MultiPro tailgate | 885 kg = a 2016 regular cab's payload (1,950 lb)
+stats: 69.9 / 79.4 / 98.2 in = the 3 current boxes | 2,240 lb = max current payload (1,016 kg) | 6 = positions in a MultiPro tailgate | 1,950 lb = a 2016 regular cab's payload (885 kg)
 ---
-Full-size trucks win on configuration, and the Sierra never gave the menu up: both generations offer 3 boxes — the 69.9-inch short bed on crew cabs, the 79.4-inch standard on doubles, and the 98.2-inch long box (97.8 in the old truck) that lays 8-foot lumber flat with the gate up. The payload numbers run where half-tons run: a 2016 regular-cab long-box rated about 885 kg (1,950 lb), and the current truck tops out around 1,016 kg (2,240 lb), with typical crew-cab V8s in the 1,960–2,020-lb band. Unlike the mid-size [Canyon](/fitdrive/guides/gmc-canyon/), where the trim ladder quietly eats payload, the Sierra's spread is configuration-driven — the work specs carry the most, as work specs should.
+Full-size trucks win on configuration, and the Sierra never gave the menu up: both generations offer 3 boxes — the 69.9-inch short bed on crew cabs, the 79.4-inch standard on doubles, and the 98.2-inch long box (97.8 in the old truck) that lays 8-foot lumber flat with the gate up. The payload numbers run where half-tons run: a 2016 regular-cab long-box rated about 1,950 lb (885 kg), and the current truck tops out around 2,240 lb (1,016 kg), with typical crew-cab V8s in the 1,960–2,020-lb band. Unlike the mid-size [Canyon](/fitdrive/guides/gmc-canyon/), where the trim ladder quietly eats payload, the Sierra's spread is configuration-driven — the work specs carry the most, as work specs should.
 
 ## The tailgate that started an arms race
 

@@ -2,7 +2,7 @@
 title: Ford Maverick Buyer's Guide
 seo: Ford Maverick Buyer's Guide (2022–2026): Hybrid or EcoBoost, FWD or AWD, Tremor, Lobo and Which Year to Buy
 kicker: FitDrive Buyer's Guide · Ford · 2022–2026
-dek: A small pickup with a hybrid that gets 37 mpg, a turbo that tows 1,814 kg (4,000 lb) and 2 very different specialists. What to know before you buy a Maverick, new or used.
+dek: A small pickup with a hybrid that gets 37 mpg, a turbo that tows 4,000 lb (1,814 kg) and 2 very different specialists. What to know before you buy a Maverick, new or used.
 photo: hub-hero
 ---
 For decades, pickup buyers were offered the same bargain: more size, more engine, more capability and more money. The Maverick, unveiled on June 8, 2021, asked a less fashionable question: what if the truck were only as big as the job? It's a compact, 4-door pickup built on the same unibody platform as the Escape and the Bronco Sport, at the same plant in Hermosillo, Mexico, with a 4.5-foot bed and, at launch, a standard hybrid. It became America's most affordable pickup and, in 2025, a record seller, with 155,051 sold.
@@ -15,7 +15,7 @@ Every Maverick so far belongs to the same generation, updated for 2025 with a ne
 - **Best all-rounder:** a 2025 or later hybrid with all-wheel drive, the combination the original Maverick should have had.
 - **Best for towing:** an EcoBoost with all-wheel drive and the 4K Tow Package, or a 2025 or later hybrid with all-wheel drive and the same package.
 - **Most fun:** the 2025 Lobo, lowered and quicker. Car and Driver ran one to 60 mph in 5.8 seconds.
-- **Think twice if** you tow more than 1,814 kg (4,000 lb), carry long loads or drive rough trails. A Ranger will suit you better.
+- **Think twice if** you tow more than 4,000 lb (1,814 kg), carry long loads or drive rough trails. A Ranger will suit you better.
 
 ## At a glance
 
@@ -26,7 +26,7 @@ Every Maverick so far belongs to the same generation, updated for 2025 with a ne
 | Power | 191 hp combined | 250 hp |
 | Drive | Front-wheel drive; all-wheel drive available from 2025 | Front- or all-wheel drive; all-wheel drive only for 2025 |
 | EPA combined | 37 mpg (38 for 2025–2026 front-drive) | 23 to 26 mpg |
-| Tows up to | 907 kg (2,000 lb); 1,814 kg (4,000 lb) with all-wheel drive and the 4K Tow Package from 2025 | 1,814 kg (4,000 lb) with all-wheel drive and the 4K Tow Package |
+| Tows up to | 2,000 lb (907 kg); 4,000 lb (1,814 kg) with all-wheel drive and the 4K Tow Package from 2025 | 4,000 lb (1,814 kg) with all-wheel drive and the 4K Tow Package |
 
 ## Sources
 

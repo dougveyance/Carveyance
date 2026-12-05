@@ -14,7 +14,7 @@ The Clarity Electric arrived on August 1, 2017, at select dealers in California 
 
 [[chart:mpge]]
 
-It has the same body and cabin as the other Claritys, with a 161-hp electric motor making 221 lb-ft of torque, driving the front wheels, and a 25.5-kWh battery under the floor. Honda listed its curb weight at 1,825 kg (4,024 lb).
+It has the same body and cabin as the other Claritys, with a 161-hp electric motor making 221 lb-ft of torque, driving the front wheels, and a 25.5-kWh battery under the floor. Honda listed its curb weight at 4,024 lb (1,825 kg).
 
 The EPA rated it at 89 miles of range and 114 MPGe combined: very efficient, but well short of the 238 miles of a 2017 Chevrolet Bolt. Honda quoted just over 3 hours for a full charge at 240 volts, and about 30 minutes to 80 percent at a DC fast charger using the CCS connector.
 

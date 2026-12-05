@@ -6,7 +6,7 @@ seo: Toyota Land Cruiser 200 Series vs 250 Series: V8 vs Hybrid, Towing, Fuel Co
 kicker: 2017–2021 vs 2024–2026 · Old against new
 dek: The old Land Cruiser seats more and tows more. The new one pulls harder off the line, burns far less fuel and costs less new. Here's how to choose.
 photo: ch5-hero
-stats: +64 lb-ft = Hybrid's torque advantage | +9 mpg = Hybrid's EPA advantage | +952 kg = V8's towing advantage (2,100 lb)
+stats: +64 lb-ft = Hybrid's torque advantage | +9 mpg = Hybrid's EPA advantage | +2,100 lb = V8's towing advantage (+952 kg)
 ---
 Put a 2021 next to a 2025 and it's tempting to call the new one an upgrade. It isn't, quite. They share a name and real off-road ability, but they sit at different points between luxury and utility, and neither wins just because it has more cylinders or more technology.
 
@@ -18,7 +18,7 @@ Put a 2021 next to a 2025 and it's tempting to call the new one an upgrade. It i
 | Torque | 401 lb-ft | **465 lb-ft** |
 | 0–60 mph, Car and Driver | **6.7 seconds** | 7.7 seconds |
 | Seats | **Up to 8** | 5 |
-| Tows up to | **3,674 kg (8,100 lb)** | 2,722 kg (6,000 lb) |
+| Tows up to | **8,100 lb (3,674 kg)** | 6,000 lb (2,722 kg) |
 | EPA combined | 14–15 mpg | **23 mpg** |
 | Front anti-roll bar | KDSS, adjusts itself | **Disconnects at a button**, Land Cruiser grade |
 | Locking differentials | Center | **Center and rear** |
@@ -36,7 +36,7 @@ At 15,000 miles a year and $4 a gallon, the hybrid saves about $1,677 a year. Th
 
 [[chart:tow]]
 
-The V8 is rated for 952 kg (2,100 lb) more. If your trailer is heavier than 2,722 kg (6,000 lb), the choice is made for you. If it's lighter, both will do, and payload is usually the limit. Check the door-jamb label of the truck you're buying.
+The V8 is rated for 2,100 lb (952 kg) more. If your trailer is heavier than 6,000 lb (2,722 kg), the choice is made for you. If it's lighter, both will do, and payload is usually the limit. Check the door-jamb label of the truck you're buying.
 
 ## Living with the V8
 
@@ -51,7 +51,7 @@ The 250 Series is easier to park, stronger off the line and better equipped for 
 | If you need... | Buy |
 |---|---|
 | 6 to 8 seats | 2017–2021 200 Series |
-| To tow more than 2,722 kg (6,000 lb) | 2017–2021 200 Series |
+| To tow more than 6,000 lb (2,722 kg) | 2017–2021 200 Series |
 | The most capable trail truck | 2024–2026 Land Cruiser grade |
 | Lower fuel bills and modern tech | 2024–2026 250 Series |
 | The lowest price for a nearly new one | 2025–2026 Land Cruiser 1958 |

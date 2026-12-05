@@ -12,7 +12,7 @@ Because Toyota changed the powertrain and the generation at the same time, choos
 
 ## How they feel
 
-The V6 makes 296 hp, and Car and Driver ran a 2017 from 0 to 60 mph in 6.8 seconds. The hybrid makes 245 hp and took 7.7 seconds, but it feels stronger than that number around town, because its electric motors pull hard from low speeds. The V6 is the better choice for frequent long climbs or fast freeway merges with a full load. Both are rated to tow up to 1,588 kg (3,500 lb).
+The V6 makes 296 hp, and Car and Driver ran a 2017 from 0 to 60 mph in 6.8 seconds. The hybrid makes 245 hp and took 7.7 seconds, but it feels stronger than that number around town, because its electric motors pull hard from low speeds. The V6 is the better choice for frequent long climbs or fast freeway merges with a full load. Both are rated to tow up to 3,500 lb (1,588 kg).
 
 ## Fuel
 

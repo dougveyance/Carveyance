@@ -17,7 +17,7 @@ This guide has 3 chapters: the 2017–2020 truck, the 2021–2026 truck, and the
 - **Best value:** a 2021–2023 Sport or RTL, with the 9-speed and standard all-wheel drive.
 - **Best for dirt roads:** a 2024 or later TrailSport, with all-terrain tires and steel underbody protection.
 - **Cheapest way in:** a 2017–2019 RT or RTL with front-wheel drive, if you don't need traction in snow or mud.
-- **Think twice if** you tow more than 2,268 kg (5,000 lb) or need a long bed. The Ridgeline has neither.
+- **Think twice if** you tow more than 5,000 lb (2,268 kg) or need a long bed. The Ridgeline has neither.
 
 ## At a glance
 

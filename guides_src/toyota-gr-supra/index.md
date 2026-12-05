@@ -25,7 +25,7 @@ For a shopper, the story splits 3 ways. The 2020 3.0 has 335 hp. The 2021–2026
 | Power | 255 hp | 335 hp | 382 hp |
 | Torque | 295 lb-ft | 365 lb-ft | 368 lb-ft |
 | 0–60 mph (Toyota) | 5.0 sec | 4.1 sec | 3.9 sec automatic, 4.2 manual |
-| Curb weight | 1,443 kg (3,181 lb) | 1,541 kg (3,397 lb) | 1,542 kg (3,400 lb) |
+| Curb weight | 3,181 lb (1,443 kg) | 3,397 lb (1,541 kg) | 3,400 lb (1,542 kg) |
 | EPA combined (2024) | 27 mpg | n/a | 26 mpg automatic, 21 manual |
 
 ## Sources

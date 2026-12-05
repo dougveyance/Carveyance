@@ -12,7 +12,7 @@ Every Super Duty conversation arrives here. The diesel premium on a new truck ru
 
 ## When the diesel wins
 
-Above roughly 5,443 kg (12,000 lb) of regular trailer weight, or any serious fifth-wheel and gooseneck work, the 6.7 Power Stroke is the correct tool and nothing else is close. 1,050 lb-ft moves mountains at 1,600 rpm, the exhaust brake saves your service brakes on grades, and resale returns a real share of the premium when you sell. Fuel economy under load is the diesel's quiet win: owners report towing mileage the gas trucks cannot approach, and the bigger tank range to match. If the truck is the business — horses, equipment, a camper that lives attached — buy the diesel and stop reading.
+Above roughly 12,000 lb (5,443 kg) of regular trailer weight, or any serious fifth-wheel and gooseneck work, the 6.7 Power Stroke is the correct tool and nothing else is close. 1,050 lb-ft moves mountains at 1,600 rpm, the exhaust brake saves your service brakes on grades, and resale returns a real share of the premium when you sell. Fuel economy under load is the diesel's quiet win: owners report towing mileage the gas trucks cannot approach, and the bigger tank range to match. If the truck is the business — horses, equipment, a camper that lives attached — buy the diesel and stop reading.
 
 ## When the gas V8 wins
 

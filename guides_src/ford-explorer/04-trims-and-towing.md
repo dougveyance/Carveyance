@@ -6,7 +6,7 @@ seo: Ford Explorer Trims Compared: XLT vs Limited vs Timberline vs Platinum vs S
 kicker: 2011–2026 · Grades and the hitch
 dek: Six badges have come and gone across the 2 modern generations, and only a few are worth paying for. What each trim buys, which rungs are the smart money — and the tow numbers that barely move between any of them.
 photo: ch4-hero
-stats: $38,465 = 2026 Active, to start | $56,905 = 2026 ST with AWD | 2,404 kg = max towing (5,300 lb) | 5 = trims on the 2026 ladder
+stats: $38,465 = 2026 Active, to start | $56,905 = 2026 ST with AWD | 5,300 lb = max towing (2,404 kg) | 5 = trims on the 2026 ladder
 ---
 Trim theater is an Explorer tradition, and every badge on the ladder works the same instinct: some rungs carry hardware, some carry upholstery, and telling them apart is most of the buying skill. This chapter sorts both modern ladders rung by rung.
 
@@ -20,7 +20,7 @@ The launch range ran XLT, Limited, Timberline (2021-on, the all-terrain-tires-an
 
 ## Towing: one number, essentially
 
-The Explorer tows like a crossover, not a truck, and the spread is small by design: 2,268 kg (5,000 lb) across the 2011–2019 range with the tow package, 2,404 kg (5,300 lb) on 2020-on trucks with the Class III package — hybrid included at 2,268 kg. That covers a pop-up camper, a pair of jet skis or a small boat with margin, and it is not negotiable past the ratings by trim or engine: the ST tows the same 5,300 lb as an Active. The package matters more than the badge — factory tow prep brings the hitch, wiring and trailer-sway tuning, so confirm it by the hitch and the window sticker rather than assuming. Towing beyond 5,300 lb is the [Expedition's](/fitdrive/guides/ford-expedition/) opening argument: 9,000-plus, one size up.
+The Explorer tows like a crossover, not a truck, and the spread is small by design: 5,000 lb (2,268 kg) across the 2011–2019 range with the tow package, 5,300 lb (2,404 kg) on 2020-on trucks with the Class III package — hybrid included at 2,268 kg. That covers a pop-up camper, a pair of jet skis or a small boat with margin, and it is not negotiable past the ratings by trim or engine: the ST tows the same 5,300 lb as an Active. The package matters more than the badge — factory tow prep brings the hitch, wiring and trailer-sway tuning, so confirm it by the hitch and the window sticker rather than assuming. Towing beyond 5,300 lb is the [Expedition's](/fitdrive/guides/ford-expedition/) opening argument: 9,000-plus, one size up.
 
 ## The smart money
 

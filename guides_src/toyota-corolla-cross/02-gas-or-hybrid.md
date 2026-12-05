@@ -34,7 +34,7 @@ Now compare the purchase price. When the hybrid launched for 2023, the base Hybr
 
 [[chart:cargo]]
 
-The hybrid's rear motor takes a bite out of the cargo floor, so it has 21.5 cubic feet behind the rear seat, the same as an all-wheel-drive gas model. A front-wheel-drive gas model has the most room, at 24.0. Passenger space is the same in every version, and every version is rated to tow 680 kg (1,500 lb).
+The hybrid's rear motor takes a bite out of the cargo floor, so it has 21.5 cubic feet behind the rear seat, the same as an all-wheel-drive gas model. A front-wheel-drive gas model has the most room, at 24.0. Passenger space is the same in every version, and every version is rated to tow 1,500 lb (680 kg).
 
 ## Choose the gas model if
 

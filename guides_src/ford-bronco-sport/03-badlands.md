@@ -6,7 +6,7 @@ seo: Ford Bronco Sport Badlands Review: 2.0-Liter, Twin-Clutch Rear Drive, Sasqu
 kicker: 2021–2026 · Badlands, First Edition and Heritage Limited
 dek: It isn't a wheel-and-decal package. The Badlands has a bigger engine and a different rear drive unit, and it's the Bronco Sport to buy if trails are a regular part of life.
 photo: ch3-hero
-stats: 250 hp = Power, 2025–2026 | 5.9 sec = 0–60 mph, 2021, Car and Driver | 1,225 kg = Tows up to (2,700 lb) | 23 mpg = EPA combined
+stats: 250 hp = Power, 2025–2026 | 5.9 sec = 0–60 mph, 2021, Car and Driver | 2,700 lb = Tows up to (1,225 kg) | 23 mpg = EPA combined
 ---
 A used Bronco Sport Big Bend and a Badlands share a silhouette, not a driving experience. If steep or loose surfaces are a regular part of your life, the Badlands is the one to look at. Other Bronco Sports are capable on maintained dirt roads and in snow on the right tires, but that doesn't make them interchangeable with it.
 
@@ -16,7 +16,7 @@ The Badlands has the 2.0-liter turbo 4-cylinder, rated at 245 hp for 2021–2024
 
 ## What it does better
 
-The bigger engine makes highway passing and steep grades feel relaxed: Car and Driver ran a 2021 Badlands to 60 mph in 5.9 seconds, 2.3 seconds quicker than the 1.5-liter Outer Banks it tested. It tows more, 1,225 kg (2,700 lb) for 2025–2026 against 998 kg (2,200 lb) for a 1.5-liter. It also sits a little higher, with 8.1 inches of ground clearance on 2026 models against 7.8.
+The bigger engine makes highway passing and steep grades feel relaxed: Car and Driver ran a 2021 Badlands to 60 mph in 5.9 seconds, 2.3 seconds quicker than the 1.5-liter Outer Banks it tested. It tows more, 2,700 lb (1,225 kg) for 2025–2026 against 2,200 lb (998 kg) for a 1.5-liter. It also sits a little higher, with 8.1 inches of ground clearance on 2026 models against 7.8.
 
 [[chart:tow]]
 

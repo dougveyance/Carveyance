@@ -14,7 +14,7 @@ The GT is the Mach-E that earns the Mustang badge in a straight line. Every one 
 
 [[chart:accel-gt]]
 
-Car and Driver ran a 2021 GT to 60 mph in 4.3 seconds and a 2021 GT Performance Edition in 3.7. The 2024 Rally took 3.3 seconds, the quickest time for a Mach-E in Car and Driver's tests. All 3 weigh about 2,220 to 2,260 kg (4,890 to 4,990 lb), so the speed comes from the motors' instant torque rather than from lightness.
+Car and Driver ran a 2021 GT to 60 mph in 4.3 seconds and a 2021 GT Performance Edition in 3.7. The 2024 Rally took 3.3 seconds, the quickest time for a Mach-E in Car and Driver's tests. All 3 weigh about 4,890 to 4,990 lb (2,220 to 2,260 kg), so the speed comes from the motors' instant torque rather than from lightness.
 
 ## How far they go
 

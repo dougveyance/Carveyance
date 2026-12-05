@@ -26,7 +26,7 @@ For a shopper, the story splits in 2. The first generation, through 2020, is a f
 | EPA range | 312 miles | 402 miles XLE; 357 miles 2021–2024 Limited |
 | EPA efficiency | 67 MPGe | 74 MPGe XLE |
 | Hydrogen tanks | 2, about 5.0 kg | 3, about 5.6 kg |
-| Curb weight | 1,850 kg (4,075 lb) | 1,930 kg (4,255 lb) XLE |
+| Curb weight | 4,075 lb (1,850 kg) | 4,255 lb (1,930 kg) XLE |
 | Seats | 4 | 5 |
 
 ## Sources

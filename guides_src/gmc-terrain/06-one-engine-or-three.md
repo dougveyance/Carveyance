@@ -12,7 +12,7 @@ A 2019 Terrain Denali and a 2026 Terrain Denali are the same size, the same shap
 
 ## How they feel
 
-The second generation holds every performance card. Its 252-hp 2.0T moved a Denali with real authority, and even the 170-hp 1.5 feels no slower than the new car, because the new car *is* the old 1.5 formula: 175 hp hauling 1,632 kg (3,598 lb) to 60 in Consumer Reports' 9.1 seconds, at the back of the class. The new body counters with composure — a quieter cabin, a better-damped ride on the 8-speed AWD versions — and with the cockpit: the 15-inch portrait screen and 11-inch cluster make a 2024 car's cabin look a decade older, not two years.
+The second generation holds every performance card. Its 252-hp 2.0T moved a Denali with real authority, and even the 170-hp 1.5 feels no slower than the new car, because the new car *is* the old 1.5 formula: 175 hp hauling 3,598 lb (1,632 kg) to 60 in Consumer Reports' 9.1 seconds, at the back of the class. The new body counters with composure — a quieter cabin, a better-damped ride on the 8-speed AWD versions — and with the cockpit: the 15-inch portrait screen and 11-inch cluster make a 2024 car's cabin look a decade older, not two years.
 
 ## Safety, old against new
 

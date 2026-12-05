@@ -12881,10 +12881,7 @@ const CARS = [
   },
   {
     "id": "toyota-highlander-xu70",
-    "family": {
-      "id": "toyota-highlander",
-      "name": "Toyota Highlander"
-    },
+    "family": {"id": "toyota-highlander", "name": "Toyota Highlander"},
     "name": "Toyota Highlander (XU70)",
     "aka": [
       "Highlander Hybrid"
@@ -13024,9 +13021,7 @@ const CARS = [
       "Toyota recalled about 751,000 2020–2023 Highlanders for front bumper cover tabs and, in 2026, about 690,000 2021–2025 Highlanders for second-row seat recliners that may not lock. It unveiled an all-electric 2027 Highlander in February 2026, which makes the 2026 the last Highlander with an engine."
     ],
     "articles": [],
-    "photo": {
-      "credit": "Toyota"
-    },
+    "photo": {"credit": "Toyota"},
     "match": [
       "Toyota Highlander"
     ],
@@ -23108,14 +23103,9 @@ const CARS = [
     "predecessor": null,
     "successor": null,
     "articles": [],
-    "photo": {
-      "credit": "Honda"
-    },
+    "photo": {"credit": "Honda"},
     "id": "honda-cr-v-e-fcev",
-    "family": {
-      "id": "honda-cr-v",
-      "name": "Honda CR-V"
-    },
+    "family": {"id": "honda-cr-v", "name": "Honda CR-V"},
     "name": "Honda CR-V e:FCEV",
     "aka": [
       "CR-V Fuel Cell",
@@ -24150,10 +24140,7 @@ const CARS = [
   },
   {
     "id": "honda-insight-3rd-gen",
-    "family": {
-      "id": "honda-insight",
-      "name": "Honda Insight"
-    },
+    "family": {"id": "honda-insight", "name": "Honda Insight"},
     "name": "Honda Insight (third generation)",
     "aka": [
       "2019–2022 Insight",
@@ -69798,10 +69785,7 @@ const CARS = [
   },
   {
     "id": "toyota-highlander-5th-gen",
-    "family": {
-      "id": "toyota-highlander",
-      "name": "Toyota Highlander"
-    },
+    "family": {"id": "toyota-highlander", "name": "Toyota Highlander"},
     "name": "Toyota Highlander (fifth generation)",
     "aka": [
       "Highlander EV",
@@ -69895,10 +69879,7 @@ const CARS = [
   },
   {
     "id": "honda-insight-4th-gen",
-    "family": {
-      "id": "honda-insight",
-      "name": "Honda Insight"
-    },
+    "family": {"id": "honda-insight", "name": "Honda Insight"},
     "name": "Honda Insight (fourth generation)",
     "aka": [
       "2026 Insight",
@@ -69966,10 +69947,7 @@ const CARS = [
   },
   {
     "id": "gmc-sierra-6th-gen",
-    "family": {
-      "id": "gmc-sierra",
-      "name": "GMC Sierra"
-    },
+    "family": {"id": "gmc-sierra", "name": "GMC Sierra"},
     "name": "GMC Sierra (sixth generation)",
     "aka": [
       "2027 Sierra 1500",

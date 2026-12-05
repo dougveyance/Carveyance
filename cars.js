@@ -67885,5 +67885,562 @@ const CARS = [
       "caption": "A blue WRX at the 2026 Los Angeles Auto Show"
     },
     "match": []
+  },
+  {
+    "id": "nissan-frontier-d41",
+    "family": null,
+    "name": "Nissan Frontier (D41)",
+    "aka": [
+      "Frontier PRO-4X",
+      "Frontier Sport Edition"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company",
+    "country": "Japan / United States",
+    "years": "2021–present",
+    "start": 2021,
+    "end": null,
+    "shop": null,
+    "body": "2- and 4-door midsize pickup",
+    "engine": "3.8-liter V6",
+    "drive": "Rear-wheel drive or four-wheel drive",
+    "gearbox": "9-speed automatic",
+    "specsFor": "2026 Frontier PRO-4X Crew Cab 4WD",
+    "power": {
+      "hp": 310,
+      "note": "With 281 lb-ft",
+      "src": "https://www.edmunds.com/nissan/frontier/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2160,
+      "lb": 4763,
+      "note": "Curb, PRO-4X Crew Cab, short bed",
+      "src": "https://www.edmunds.com/nissan/frontier/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "combined": 18,
+      "city": 16,
+      "hwy": 20,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 PRO-4X Crew Cab 4WD (via Edmunds)",
+      "src": "https://www.edmunds.com/nissan/frontier/2026/features-specs/"
+    },
+    "built": {
+      "na": "Nissan doesn't publish a total for this generation"
+    },
+    "versions": [
+      {
+        "name": "PRO-4X",
+        "detail": "Bilstein shocks and a locking rear differential"
+      },
+      {
+        "name": "Sport Edition",
+        "detail": "New for 2027, on the SV, with all-terrain tires and a skid plate"
+      },
+      {
+        "name": "PRO-4X R package",
+        "detail": "New for 2027, with more aggressive all-terrain tires"
+      }
+    ],
+    "predecessor": {
+      "name": "Nissan Frontier (D40)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The third-generation Frontier, Nissan's midsize pickup since the 2022 model year, with a 310-hp V6 as standard and a 9-speed automatic.",
+    "story": [
+      "The Frontier name arrived in North America for the 1998 model year, replacing the Hardbody pickup. The third generation was unveiled on February 4, 2021, as a 2022 model. It is 5 inches longer than the truck it replaced but keeps a revised version of its steel ladder frame, and every Frontier has a 3.8-liter V6 with 310 hp and 281 lb-ft, driving through a 9-speed automatic.",
+      "For 2027, an SV-based Sport Edition adds black trim, all-terrain tires and a skid plate, and a PRO-4X R package brings tougher all-terrain tires to the off-road PRO-4X, which already has Bilstein shocks and a locking rear differential. Towing is rated at up to 7,150 lb. A 2026 Frontier S King Cab starts at $32,150. The gray Frontier PRO-4X in the photo, with a row of lights on its roof, sat on Nissan's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A gray 2027 Frontier PRO-4X at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "nissan-armada-y63",
+    "family": null,
+    "name": "Nissan Armada (third generation)",
+    "aka": [
+      "Armada Patrol PRO-4X",
+      "Armada NISMO",
+      "Nissan Patrol"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Japan)",
+    "country": "Japan",
+    "years": "2024–present",
+    "start": 2024,
+    "end": null,
+    "shop": null,
+    "body": "4-door full-size SUV",
+    "engine": "3.5-liter twin-turbo V6",
+    "drive": "Rear-wheel drive or four-wheel drive",
+    "gearbox": "9-speed automatic",
+    "specsFor": "2026 Armada Platinum Reserve 4WD",
+    "power": {
+      "hp": 425,
+      "note": "With 516 lb-ft",
+      "src": "https://www.edmunds.com/nissan/armada/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2757,
+      "lb": 6078,
+      "note": "Curb, Platinum Reserve 4WD",
+      "src": "https://www.edmunds.com/nissan/armada/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "combined": 17,
+      "city": 16,
+      "hwy": 19,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Platinum Reserve 4WD (via Edmunds)",
+      "src": "https://www.edmunds.com/nissan/armada/2026/features-specs/"
+    },
+    "built": {
+      "na": "Nissan doesn't publish a total for this generation"
+    },
+    "versions": [
+      {
+        "name": "Platinum Reserve",
+        "detail": "The top luxury version"
+      },
+      {
+        "name": "PRO-4X",
+        "detail": "Four-wheel drive only, with a 33-degree approach angle"
+      },
+      {
+        "name": "NISMO",
+        "detail": "The first NISMO sold in North America; $79,530"
+      },
+      {
+        "name": "Patrol PRO-4X",
+        "detail": "New for 2027, with NISMO rock sliders and a roof rack; $81,265 with delivery"
+      }
+    ],
+    "predecessor": {
+      "name": "Nissan Armada (second generation)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The third-generation Armada, Nissan's twin-turbo full-size SUV, and the global Patrol under another name; for 2027 its off-road version brings the Patrol badge back to the US.",
+    "story": [
+      "The Armada began in 2003 as the Pathfinder Armada, built in Canton, Mississippi, on the Titan pickup's frame, and since the 2017 model year it has been a version of the Patrol, Nissan's big off-roader for the rest of the world. The third generation was unveiled on September 3, 2024, and went on sale that December with a 3.5-liter twin-turbo V6 making 425 hp and 516 lb-ft, through a 9-speed automatic. A NISMO version followed in June 2025, the first NISMO model sold in North America.",
+      "For 2027, Nissan has put the Patrol name on the off-road PRO-4X. The Patrol has been sold almost continuously since 1951, including in the US until 1969, and the Armada Patrol PRO-4X adds NISMO rock sliders and a roof rack, at $81,265 with delivery; production started in November 2026. US Armada sales were 17,465 in 2025. The gray Armada Patrol in the photo, with a roof basket, sat on Nissan's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A gray 2027 Armada Patrol PRO-4X at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "nissan-sentra-9th-gen",
+    "family": null,
+    "name": "Nissan Sentra (ninth generation)",
+    "aka": [
+      "Nissan Sylphy",
+      "Sentra SR"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Aguascalientes, Mexico)",
+    "country": "Japan / Mexico",
+    "years": "2025–present",
+    "start": 2025,
+    "end": null,
+    "shop": null,
+    "body": "4-door compact sedan",
+    "engine": "2.0-liter inline-4",
+    "drive": "Front-wheel drive",
+    "gearbox": "CVT",
+    "specsFor": "2026 Sentra SV",
+    "power": {
+      "hp": 149,
+      "note": "With 146 lb-ft",
+      "src": "https://www.edmunds.com/nissan/sentra/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1405,
+      "lb": 3097,
+      "note": "Curb, SV",
+      "src": "https://www.edmunds.com/nissan/sentra/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "combined": 33,
+      "city": 30,
+      "hwy": 38,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 SV (via Edmunds)",
+      "src": "https://www.edmunds.com/nissan/sentra/2026/features-specs/"
+    },
+    "built": {
+      "na": "On sale since late 2025; no generation total yet"
+    },
+    "versions": [
+      {
+        "name": "SV",
+        "detail": "The most popular trim"
+      },
+      {
+        "name": "SR Midnight Edition",
+        "detail": "New for 2027: dark trim, 18-inch wheels and a two-tone body"
+      }
+    ],
+    "predecessor": {
+      "name": "Nissan Sentra (eighth generation)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The ninth-generation Sentra, shown in September 2025 as a 2026 model, still with a 149-hp 2.0 and a CVT, retuned for 2027.",
+    "story": [
+      "The Sentra name, coined for Nissan by Ira Bachrach of NameLab, went on sale in the US in May 1982, replacing the Datsun 310. The ninth generation was previewed in China as the Sylphy on September 11, 2025, and shown in the US on September 23 as a 2026 model. It keeps the 149-hp, 2.0-liter 4-cylinder and CVT of the car it replaced, and US Sentras are built in Aguascalientes, Mexico.",
+      "For 2027, Nissan retuned the CVT for smoother, more direct response and added a Midnight Edition for the SR. Prices run from $24,135 to $29,235 with delivery, and the most efficient version is rated at 30 mpg city and 38 highway. US Sentra sales were 152,578 in 2025. The red Sentra in the photo, with a black roof, sat on Nissan's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A red 2027 Sentra at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "nissan-pathfinder-r53",
+    "family": null,
+    "name": "Nissan Pathfinder (R53)",
+    "aka": [
+      "Pathfinder Rock Creek"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company",
+    "country": "Japan / United States",
+    "years": "2021–present",
+    "start": 2021,
+    "end": null,
+    "shop": null,
+    "body": "4-door 3-row SUV",
+    "engine": "3.5-liter V6",
+    "drive": "Front-wheel drive or four-wheel drive",
+    "gearbox": "9-speed automatic",
+    "specsFor": "2026 Pathfinder Platinum 4WD",
+    "power": {
+      "hp": 284,
+      "note": "With 259 lb-ft",
+      "src": "https://www.edmunds.com/nissan/pathfinder/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2105,
+      "lb": 4641,
+      "note": "Curb, Platinum 4WD",
+      "src": "https://www.edmunds.com/nissan/pathfinder/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "combined": 22,
+      "city": 20,
+      "hwy": 25,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Platinum 4WD (via Edmunds)",
+      "src": "https://www.edmunds.com/nissan/pathfinder/2026/features-specs/"
+    },
+    "built": {
+      "count": 312085,
+      "approx": false,
+      "note": "US sales, 2022–2025",
+      "src": "https://en.wikipedia.org/wiki/Nissan_Pathfinder"
+    },
+    "versions": [
+      {
+        "name": "Platinum",
+        "detail": "Tows up to 6,000 lb"
+      },
+      {
+        "name": "Rock Creek",
+        "detail": "Off-road trim since the 2023 model year"
+      }
+    ],
+    "predecessor": {
+      "name": "Nissan Pathfinder (R52)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The fifth-generation Pathfinder, a 3-row family SUV that dropped the CVT for a 9-speed automatic in 2021 and was refreshed for 2026.",
+    "story": [
+      "The Pathfinder began as a 2-door, body-on-frame SUV for the 1987 US model year. The fifth generation was unveiled on February 4, 2021, and Nissan skipped the 2021 model year to launch it as a 2022 model. Its 3.5-liter V6 still makes 284 hp and 259 lb-ft, but a 9-speed automatic replaced the CVT, and the off-road Rock Creek arrived for 2023.",
+      "A facelift unveiled on November 13, 2025, brought new front and rear ends, a bigger grille and a 12.3-inch touchscreen in every version. Sales have grown every year since 2022, to 101,598 in the US in 2025. A 2026 Pathfinder S starts at $37,500. The red Pathfinder in the photo, wearing the 2026 face, sat on Nissan's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A red 2026 Pathfinder at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "nissan-kicks-2nd-gen",
+    "family": null,
+    "name": "Nissan Kicks (second generation)",
+    "aka": [
+      "Kicks Rock Creek"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Aguascalientes, Mexico)",
+    "country": "Japan / Mexico",
+    "years": "2024–present",
+    "start": 2024,
+    "end": null,
+    "shop": null,
+    "body": "4-door small SUV",
+    "engine": "2.0-liter inline-4",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "CVT",
+    "specsFor": "2026 Kicks SV FWD",
+    "power": {
+      "hp": 141,
+      "note": "With 140 lb-ft",
+      "src": "https://www.edmunds.com/nissan/kicks/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1372,
+      "lb": 3024,
+      "note": "Curb, SV FWD",
+      "src": "https://www.edmunds.com/nissan/kicks/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "combined": 31,
+      "city": 28,
+      "hwy": 35,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 SV FWD (via Edmunds)",
+      "src": "https://www.edmunds.com/nissan/kicks/2026/features-specs/"
+    },
+    "built": {
+      "count": 103575,
+      "approx": true,
+      "note": "US sales in 2025, including the older Kicks Play",
+      "src": "https://en.wikipedia.org/wiki/Nissan_Kicks"
+    },
+    "versions": [
+      {
+        "name": "FWD",
+        "detail": "From $22,730"
+      },
+      {
+        "name": "AWD",
+        "detail": "Offered outside Japan for the first time; from $24,230"
+      },
+      {
+        "name": "Rock Creek",
+        "detail": "Rugged-look version shown for 2027"
+      }
+    ],
+    "predecessor": {
+      "name": "Nissan Kicks (first generation)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The second-generation Kicks, Nissan's smallest SUV in the US, with a 2.0-liter engine and, for the first time outside Japan, all-wheel drive.",
+    "story": [
+      "Nissan revealed the second-generation Kicks in the US on March 22, 2024, as a 2025 model. It is built in Aguascalientes, Mexico, where the start of production slipped about 6 months, to June 2024, after failed crash tests and the theft of tooling at a supplier. A 141-hp, 2.0-liter 4-cylinder with a CVT replaced the old 1.6, and all-wheel drive became an option.",
+      "The older car stayed on sale for a while as the cheaper Kicks Play, and the 2 together sold 103,575 in the US in 2025. A 2026 Kicks S starts at $22,730. The white Kicks in the photo is a 2027 Rock Creek, with red accents and roof rails, on Nissan's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A white 2027 Kicks Rock Creek at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "nissan-rogue-4th-gen",
+    "family": null,
+    "name": "Nissan Rogue (fourth generation)",
+    "aka": [
+      "Rogue Hybrid",
+      "Rogue e-Power"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company",
+    "country": "Japan",
+    "years": "2026–present",
+    "start": 2026,
+    "end": null,
+    "shop": null,
+    "body": "4-door compact SUV",
+    "engine": "1.5-liter turbo inline-3 driving a generator (e-Power)",
+    "drive": "All-wheel drive",
+    "gearbox": "Single-speed (electric drive)",
+    "specsFor": "2027 Rogue Hybrid, Nissan's figures",
+    "power": {
+      "hp": 225,
+      "note": "Combined",
+      "src": "https://www.motor1.com/news/808824/2027-nisssan-rouge-hybrid-powertrain-specs-price/"
+    },
+    "weight": {
+      "na": "No published curb weight yet"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "combined": 38,
+      "city": 40,
+      "hwy": 36,
+      "unit": "mpg",
+      "kind": "claimed",
+      "note": "Nissan's own testing; EPA figures to come",
+      "src": "https://www.motor1.com/news/808824/2027-nisssan-rouge-hybrid-powertrain-specs-price/"
+    },
+    "built": {
+      "na": "Just launched; no totals yet"
+    },
+    "versions": [
+      {
+        "name": "Rogue Hybrid",
+        "detail": "From $37,065 with delivery for the SV AWD"
+      }
+    ],
+    "predecessor": {
+      "name": "Nissan Rogue (third generation)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The fourth-generation Rogue, unveiled in April 2026, and the first Nissan in the US with e-Power, a hybrid whose gas engine only charges the battery while electric motors drive all 4 wheels.",
+    "story": [
+      "Nissan sold 217,896 Rogues in the US in 2025. The third generation, revealed in June 2020, was joined for 2026 by a plug-in hybrid borrowed from the Mitsubishi Outlander, shown at the 2025 Los Angeles Auto Show and dropped for 2027. The fourth generation was unveiled on April 13, 2026, alongside the next Juke.",
+      "Its headline is the Rogue Hybrid, Nissan's first e-Power model in the US. A turbocharged 1.5-liter 3-cylinder never drives the wheels; it charges a 1.67-kWh battery that feeds 2 electric motors driving all 4 wheels, for 225 hp. Nissan quotes 38 mpg combined from its own testing. Prices run from $37,065 to $45,065 with delivery, and the first versions arrived in fall 2026. The blue Rogue Hybrid in the photo sat on Nissan's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A blue 2027 Rogue Hybrid at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "nissan-z-rz34",
+    "family": {
+      "id": "nissan-z",
+      "name": "Nissan Z"
+    },
+    "name": "Nissan Z (RZ34)",
+    "aka": [
+      "Fairlady Z (RZ34)",
+      "Z Nismo"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Tochigi, Japan)",
+    "country": "Japan",
+    "years": "2022–present",
+    "start": 2022,
+    "end": null,
+    "shop": null,
+    "body": "2-door sports coupe",
+    "engine": "3.0-liter twin-turbo V6",
+    "drive": "Rear-wheel drive",
+    "gearbox": "6-speed manual or 9-speed automatic",
+    "specsFor": "2026 Z Performance, 6-speed manual",
+    "power": {
+      "hp": 400,
+      "note": "With 350 lb-ft",
+      "src": "https://www.edmunds.com/nissan/z/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1604,
+      "lb": 3536,
+      "note": "Curb, Performance manual",
+      "src": "https://www.edmunds.com/nissan/z/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "combined": 20,
+      "city": 18,
+      "hwy": 24,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Performance, manual (via Edmunds)",
+      "src": "https://www.edmunds.com/nissan/z/2026/features-specs/"
+    },
+    "built": {
+      "count": 10685,
+      "approx": false,
+      "note": "US sales, 2022–2025",
+      "src": "https://en.wikipedia.org/wiki/Nissan_Z_(RZ34)"
+    },
+    "versions": [
+      {
+        "name": "Performance",
+        "detail": "With the 6-speed manual"
+      },
+      {
+        "name": "Nismo",
+        "detail": "From the 2024 model year; a manual became available for 2026",
+        "power": {
+          "hp": 420,
+          "note": "With 384 lb-ft",
+          "src": "https://en.wikipedia.org/wiki/Nissan_Z_(RZ34)"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Nissan 370Z",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The seventh-generation Z, a retro-styled 400-hp twin-turbo sports car with a manual still offered, facelifted for 2027.",
+    "story": [
+      "Nissan showed the Proto Z concept on September 15, 2020, and unveiled the production Z in New York on August 17, 2021. Built in Tochigi, Japan, it uses a 3.0-liter twin-turbo V6 with 400 hp and 350 lb-ft, and a 6-speed manual or a 9-speed automatic licensed from Mercedes-Benz. Parts shortages pushed the first deliveries to late 2022. A 420-hp Nismo followed for 2024.",
+      "For 2027, the regular Z gets a new front bumper with a split grille and a Z logo in place of the Nissan badge, and the Nismo, which got a manual for 2026, adds front brake rotors from the GT-R and loses 19 lb. US sales have risen each year, to 5,487 in 2025. A 2026 Z Sport starts at $42,970. The green Z in the photo, with a black roof, sat on Nissan's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A green Z with a black roof at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
   }
 ];

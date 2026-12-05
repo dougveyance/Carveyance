@@ -42989,5 +42989,373 @@ const CARS_INDEX = [
    "pos": "",
    "fit": ""
   }
+ },
+ {
+  "id": "nissan-frontier-d41",
+  "name": "Nissan Frontier (D41)",
+  "aka": [
+   "Frontier PRO-4X",
+   "Frontier Sport Edition"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company",
+  "years": "2021–present",
+  "start": 2021,
+  "body": "2- and 4-door midsize pickup",
+  "engine": "3.8-liter V6",
+  "country": "Japan / United States",
+  "quick": "The third-generation Frontier, Nissan's midsize pickup since the 2022 model year, with a 310-hp V6 as standard and a 9-speed automatic.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or four-wheel drive",
+  "gearbox": "9-speed automatic",
+  "specsFor": "2026 Frontier PRO-4X Crew Cab 4WD",
+  "guide": null,
+  "shop": null,
+  "hp": 310,
+  "kg": 2160,
+  "kgNote": "Curb, PRO-4X Crew Cab, short bed",
+  "lbs": 4763,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 18,
+   "city": 16,
+   "hwy": 20,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 PRO-4X Crew Cab 4WD (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Nissan Frontier (D40)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-frontier-d41.jpg?v=65150c08",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-armada-y63",
+  "name": "Nissan Armada (third generation)",
+  "aka": [
+   "Armada Patrol PRO-4X",
+   "Armada NISMO",
+   "Nissan Patrol"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Japan)",
+  "years": "2024–present",
+  "start": 2024,
+  "body": "4-door full-size SUV",
+  "engine": "3.5-liter twin-turbo V6",
+  "country": "Japan",
+  "quick": "The third-generation Armada, Nissan's twin-turbo full-size SUV, and the global Patrol under another name; for 2027 its off-road version brings the Patrol badge back to the US.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or four-wheel drive",
+  "gearbox": "9-speed automatic",
+  "specsFor": "2026 Armada Platinum Reserve 4WD",
+  "guide": null,
+  "shop": null,
+  "hp": 425,
+  "kg": 2757,
+  "kgNote": "Curb, Platinum Reserve 4WD",
+  "lbs": 6078,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 17,
+   "city": 16,
+   "hwy": 19,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Platinum Reserve 4WD (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Nissan Armada (second generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-armada-y63.jpg?v=7555ddbe",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-sentra-9th-gen",
+  "name": "Nissan Sentra (ninth generation)",
+  "aka": [
+   "Nissan Sylphy",
+   "Sentra SR"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Aguascalientes, Mexico)",
+  "years": "2025–present",
+  "start": 2025,
+  "body": "4-door compact sedan",
+  "engine": "2.0-liter inline-4",
+  "country": "Japan / Mexico",
+  "quick": "The ninth-generation Sentra, shown in September 2025 as a 2026 model, still with a 149-hp 2.0 and a CVT, retuned for 2027.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "CVT",
+  "specsFor": "2026 Sentra SV",
+  "guide": null,
+  "shop": null,
+  "hp": 149,
+  "kg": 1405,
+  "kgNote": "Curb, SV",
+  "lbs": 3097,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 33,
+   "city": 30,
+   "hwy": 38,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 SV (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Nissan Sentra (eighth generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-sentra-9th-gen.jpg?v=17f76d51",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-pathfinder-r53",
+  "name": "Nissan Pathfinder (R53)",
+  "aka": [
+   "Pathfinder Rock Creek"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company",
+  "years": "2021–present",
+  "start": 2021,
+  "body": "4-door 3-row SUV",
+  "engine": "3.5-liter V6",
+  "country": "Japan / United States",
+  "quick": "The fifth-generation Pathfinder, a 3-row family SUV that dropped the CVT for a 9-speed automatic in 2021 and was refreshed for 2026.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or four-wheel drive",
+  "gearbox": "9-speed automatic",
+  "specsFor": "2026 Pathfinder Platinum 4WD",
+  "guide": null,
+  "shop": null,
+  "hp": 284,
+  "kg": 2105,
+  "kgNote": "Curb, Platinum 4WD",
+  "lbs": 4641,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 22,
+   "city": 20,
+   "hwy": 25,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Platinum 4WD (via Edmunds)"
+  },
+  "built": {
+   "count": 312085,
+   "approx": false,
+   "note": "US sales, 2022–2025"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Nissan Pathfinder (R52)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-pathfinder-r53.jpg?v=25f87b49",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-kicks-2nd-gen",
+  "name": "Nissan Kicks (second generation)",
+  "aka": [
+   "Kicks Rock Creek"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Aguascalientes, Mexico)",
+  "years": "2024–present",
+  "start": 2024,
+  "body": "4-door small SUV",
+  "engine": "2.0-liter inline-4",
+  "country": "Japan / Mexico",
+  "quick": "The second-generation Kicks, Nissan's smallest SUV in the US, with a 2.0-liter engine and, for the first time outside Japan, all-wheel drive.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "CVT",
+  "specsFor": "2026 Kicks SV FWD",
+  "guide": null,
+  "shop": null,
+  "hp": 141,
+  "kg": 1372,
+  "kgNote": "Curb, SV FWD",
+  "lbs": 3024,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 31,
+   "city": 28,
+   "hwy": 35,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 SV FWD (via Edmunds)"
+  },
+  "built": {
+   "count": 103575,
+   "approx": true,
+   "note": "US sales in 2025, including the older Kicks Play"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Nissan Kicks (first generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-kicks-2nd-gen.jpg?v=17554d5b",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-rogue-4th-gen",
+  "name": "Nissan Rogue (fourth generation)",
+  "aka": [
+   "Rogue Hybrid",
+   "Rogue e-Power"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company",
+  "years": "2026–present",
+  "start": 2026,
+  "body": "4-door compact SUV",
+  "engine": "1.5-liter turbo inline-3 driving a generator (e-Power)",
+  "country": "Japan",
+  "quick": "The fourth-generation Rogue, unveiled in April 2026, and the first Nissan in the US with e-Power, a hybrid whose gas engine only charges the battery while electric motors drive all 4 wheels.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive",
+  "gearbox": "Single-speed (electric drive)",
+  "specsFor": "2027 Rogue Hybrid, Nissan's figures",
+  "guide": null,
+  "shop": null,
+  "hp": 225,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 38,
+   "city": 40,
+   "hwy": 36,
+   "unit": "mpg",
+   "kind": "claimed",
+   "note": "Nissan's own testing; EPA figures to come"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Nissan Rogue (third generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-rogue-4th-gen.jpg?v=28ea3945",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-z-rz34",
+  "name": "Nissan Z (RZ34)",
+  "aka": [
+   "Fairlady Z (RZ34)",
+   "Z Nismo"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Tochigi, Japan)",
+  "years": "2022–present",
+  "start": 2022,
+  "body": "2-door sports coupe",
+  "engine": "3.0-liter twin-turbo V6",
+  "country": "Japan",
+  "quick": "The seventh-generation Z, a retro-styled 400-hp twin-turbo sports car with a manual still offered, facelifted for 2027.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "6-speed manual or 9-speed automatic",
+  "specsFor": "2026 Z Performance, 6-speed manual",
+  "guide": null,
+  "shop": null,
+  "hp": 400,
+  "kg": 1604,
+  "kgNote": "Curb, Performance manual",
+  "lbs": 3536,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 20,
+   "city": 18,
+   "hwy": 24,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Performance, manual (via Edmunds)"
+  },
+  "built": {
+   "count": 10685,
+   "approx": false,
+   "note": "US sales, 2022–2025"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Nissan 370Z"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-z-rz34.jpg?v=f84b78d6",
+   "pos": "",
+   "fit": ""
+  }
  }
 ];

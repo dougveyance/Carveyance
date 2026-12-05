@@ -43615,5 +43615,164 @@ const CARS_INDEX = [
    "pos": "",
    "fit": ""
   }
+ },
+ {
+  "id": "acura-integra-de",
+  "name": "Acura Integra (fifth generation)",
+  "aka": [
+   "Integra Type S",
+   "Integra A-Spec"
+  ],
+  "make": "Acura",
+  "maker": "Honda (Marysville, Ohio)",
+  "years": "2022–present",
+  "start": 2022,
+  "body": "5-door liftback",
+  "engine": "1.5-liter turbo inline-4; 2.0-liter turbo inline-4 in the Type S",
+  "country": "Japan / United States",
+  "quick": "The Integra revived in 2022 after more than 2 decades away from Acura's US lineup: a Civic-based, Ohio-built 5-door liftback with a 200-hp turbo, and a 320-hp Type S with a manual.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "CVT or 6-speed manual",
+  "specsFor": "2026 Integra with A-Spec and Technology packages, CVT",
+  "guide": null,
+  "shop": null,
+  "hp": 200,
+  "kg": 1429,
+  "kgNote": "Curb, A-Spec with Technology, CVT",
+  "lbs": 3150,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 32,
+   "city": 29,
+   "hwy": 37,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 A-Spec with Technology, CVT (via Edmunds)"
+  },
+  "built": {
+   "count": 89693,
+   "approx": false,
+   "note": "US sales, 2022–2025"
+  },
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/acura-integra-de.jpg?v=77f36b36",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "acura-mdx-4th-gen",
+  "name": "Acura MDX (fourth generation)",
+  "aka": [
+   "MDX Type S",
+   "MDX A-Spec"
+  ],
+  "make": "Acura",
+  "maker": "Honda (East Liberty, Ohio)",
+  "years": "2021–present",
+  "start": 2021,
+  "body": "4-door 3-row luxury SUV",
+  "engine": "3.5-liter V6 or 3.0-liter turbo V6 (Type S)",
+  "country": "Japan / United States",
+  "quick": "The fourth-generation MDX, Acura's Ohio-built 3-row SUV since 2021, with a 290-hp V6 and a 10-speed automatic, or a turbo V6 in the Type S.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "10-speed automatic",
+  "specsFor": "2026 MDX AWD with Advance Package, 3.5 V6",
+  "guide": null,
+  "shop": null,
+  "hp": 290,
+  "kg": 2061,
+  "kgNote": "Curb, AWD with Advance Package",
+  "lbs": 4544,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 21,
+   "city": 19,
+   "hwy": 25,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 AWD with Advance Package (via Edmunds)"
+  },
+  "built": {
+   "count": 255653,
+   "approx": false,
+   "note": "US sales, 2021–2025"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Acura MDX (third generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/acura-mdx-4th-gen.jpg?v=f81a33f7",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "acura-adx",
+  "name": "Acura ADX",
+  "aka": [
+   "ADX A-Spec"
+  ],
+  "make": "Acura",
+  "maker": "Honda (Celaya, Mexico)",
+  "years": "2025–present",
+  "start": 2025,
+  "body": "4-door small luxury SUV",
+  "engine": "1.5-liter turbo inline-4",
+  "country": "Japan / Mexico",
+  "quick": "Acura's smallest SUV, unveiled in November 2024 and built in Mexico on the same architecture as the Honda HR-V, with a version of the Integra's 1.5-liter turbo.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "CVT",
+  "specsFor": "2026 ADX AWD with A-Spec and Advance packages",
+  "guide": null,
+  "shop": null,
+  "hp": 190,
+  "kg": 1638,
+  "kgNote": "Curb, AWD with A-Spec and Advance packages",
+  "lbs": 3611,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 27,
+   "city": 25,
+   "hwy": 30,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 AWD with A-Spec and Advance packages (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "acura-integra-de",
+    "name": "Acura Integra (fifth generation)"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/acura-adx.jpg?v=949c9ee8",
+   "pos": "",
+   "fit": ""
+  }
  }
 ];

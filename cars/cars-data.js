@@ -889,7 +889,7 @@ const CARS_INDEX = [
   },
   "next": null,
   "photo": {
-   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/4d/1999_Lotus_Esprit_V8_type_918.jpg/960px-1999_Lotus_Esprit_V8_type_918.jpg",
+   "card": "/assets/images/cars/lotus-esprit-v8.jpg?v=692fe591",
    "pos": "",
    "fit": ""
   }
@@ -4438,7 +4438,7 @@ const CARS_INDEX = [
   },
   "next": null,
   "photo": {
-   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/Chevrolet_Corvette_Grand_Sport_Coup%C3%A9_(C8,_2026)_(55208173086).jpg/960px-Chevrolet_Corvette_Grand_Sport_Coup%C3%A9_(C8,_2026)_(55208173086).jpg",
+   "card": "/assets/images/cars/chevrolet-corvette-grand-sport.jpg?v=2eaf1210",
    "pos": "",
    "fit": ""
   }
@@ -5096,7 +5096,7 @@ const CARS_INDEX = [
   },
   "next": null,
   "photo": {
-   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Dodge_Durango_SRT_Hellcat_MYLE_Festival_2025_DSC_9644.jpg/960px-Dodge_Durango_SRT_Hellcat_MYLE_Festival_2025_DSC_9644.jpg",
+   "card": "/assets/images/cars/dodge-durango.jpg?v=4ea0debc",
    "pos": "",
    "fit": ""
   }
@@ -5190,7 +5190,7 @@ const CARS_INDEX = [
    "name": "Citroën CX"
   },
   "photo": {
-   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/4/45/Citroen_DS_Classic-Days_2022_IMG_7189.jpg/960px-Citroen_DS_Classic-Days_2022_IMG_7189.jpg",
+   "card": "/assets/images/cars/citroen-ds.jpg?v=8f68ca39",
    "pos": "",
    "fit": ""
   }
@@ -5497,7 +5497,7 @@ const CARS_INDEX = [
   },
   "next": null,
   "photo": {
-   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/83/1992_Lancia_Delta_Integrale_Evoluzione_in_Black_Mica,_front_right.jpg/960px-1992_Lancia_Delta_Integrale_Evoluzione_in_Black_Mica,_front_right.jpg",
+   "card": "/assets/images/cars/lancia-delta-hf-integrale.jpg?v=03f38aae",
    "pos": "",
    "fit": ""
   }
@@ -25637,7 +25637,7 @@ const CARS_INDEX = [
    "name": "Ford Model T"
   },
   "next": {
-   "id": null,
+   "id": "ford-model-18-1932",
    "name": "Ford Model B and Model 18 V8"
   },
   "photo": {
@@ -28078,7 +28078,7 @@ const CARS_INDEX = [
   "alongside": [],
   "prev": null,
   "next": {
-   "id": null,
+   "id": "fiat-500-nuova",
    "name": "Fiat Nuova 500"
   },
   "photo": {
@@ -34343,7 +34343,7 @@ const CARS_INDEX = [
   },
   "alongside": [],
   "prev": {
-   "id": null,
+   "id": "ford-model-18-1932",
    "name": "Ford Model 18 and Model B (1932)"
   },
   "next": {
@@ -38900,6 +38900,1194 @@ const CARS_INDEX = [
   "next": null,
   "photo": {
    "card": "/assets/images/cars/lincoln-navigator.jpg?v=127b37db",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "acura-integra-type-r-dc2",
+  "name": "Acura Integra Type R (DC2)",
+  "aka": [
+   "Honda Integra Type R",
+   "Integra Type R"
+  ],
+  "make": "Acura",
+  "maker": "Honda (Suzuka, Japan)",
+  "years": "1997–2001",
+  "start": 1997,
+  "body": "3-door hatchback coupe",
+  "engine": "1.8-liter DOHC VTEC inline-4",
+  "country": "Japan",
+  "quick": "Honda's Type R treatment applied to the Integra: a 195-hp, 8,400-rpm 1.8-liter in a stripped, stiffened front-drive coupe. Acura sold barely 10,000 in the US, and it is still the front-drive car the others get measured against.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "5-speed manual, limited-slip differential",
+  "specsFor": "2001 Integra Type R (US)",
+  "guide": null,
+  "shop": null,
+  "hp": 195,
+  "kg": 1197,
+  "kgNote": "Curb, Acura's figure",
+  "lbs": 2639,
+  "z60": {
+   "sec": 7.0,
+   "kind": "tested",
+   "note": "The Auto Channel road test, 1997"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 24,
+   "city": 22,
+   "hwy": 28,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2001 1.8 VTEC manual (listed with the GS-R)"
+  },
+  "built": {
+   "count": 10409,
+   "approx": false,
+   "note": "US sales: 1997, 1998, 2000 and 2001"
+  },
+  "alongside": [],
+  "prev": null,
+  "next": {
+   "id": null,
+   "name": "Acura RSX Type-S"
+  },
+  "photo": {
+   "card": "/assets/images/cars/acura-integra-type-r-dc2.jpg?v=549bf8d2",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "ferrari-f355",
+  "name": "Ferrari F355",
+  "aka": [
+   "F355 Berlinetta",
+   "F355 GTS",
+   "F355 Spider",
+   "F355 F1",
+   "355"
+  ],
+  "make": "Ferrari",
+  "maker": "Ferrari (Maranello)",
+  "years": "1994–1999",
+  "start": 1994,
+  "body": "2-door coupe, targa (GTS), convertible (Spider)",
+  "engine": "3.5-liter V8, 5 valves per cylinder",
+  "country": "Italy",
+  "quick": "The F355 replaced the 348 in 1994 with a 375-hp, 3.5-liter V8 carrying 5 valves per cylinder and a body shaped in the wind tunnel. From 1997 it could be ordered with paddle shifters, and it became the most-produced Ferrari up to that time.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "6-speed manual; 6-speed F1 automated manual (1997 on)",
+  "specsFor": "F355 Berlinetta, 6-speed manual",
+  "guide": null,
+  "shop": {
+   "list": "collector"
+  },
+  "hp": 375,
+  "kg": 1483,
+  "kgNote": "Curb, lightest version",
+  "lbs": 3270,
+  "z60": {
+   "sec": 4.5,
+   "kind": "tested",
+   "note": "Car and Driver test"
+  },
+  "top": {
+   "mph": 179,
+   "kind": "tested",
+   "note": "Car and Driver test, at the rev limiter"
+  },
+  "mpg": {
+   "combined": 11,
+   "city": 9,
+   "hwy": 14,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 1997 F355, 6-speed manual"
+  },
+  "built": {
+   "count": 11273,
+   "approx": false,
+   "note": "All bodies, 1994–1999"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Ferrari 348"
+  },
+  "next": {
+   "id": null,
+   "name": "Ferrari 360 Modena"
+  },
+  "photo": {
+   "card": "/assets/images/cars/ferrari-f355.jpg?v=a1941ad7",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "ferrari-308-gtb-gts",
+  "name": "Ferrari 308 GTB/GTS",
+  "aka": [
+   "Ferrari 308",
+   "308 GTB",
+   "308 GTS",
+   "308 GTBi",
+   "308 GTSi",
+   "308 Quattrovalvole"
+  ],
+  "make": "Ferrari",
+  "maker": "Ferrari (Maranello)",
+  "years": "1975–1985",
+  "start": 1975,
+  "body": "2-door coupe (GTB), targa (GTS)",
+  "engine": "2.9-liter V8",
+  "country": "Italy",
+  "quick": "Leonardo Fioravanti's 308 GTB and GTS set the template for the mid-engine Ferrari V8 from 1975 to 1985. The 2.9-liter engine went from carburetors to fuel injection to 4 valves per cylinder, and a GTS spent 8 seasons on television in Magnum, P.I.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "5-speed manual",
+  "specsFor": "308 GTB/GTS Quattrovalvole (Europe)",
+  "guide": null,
+  "shop": null,
+  "hp": 240,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": {
+   "sec": 6.1,
+   "kind": "tested",
+   "note": "Motor Sport test, March 1983"
+  },
+  "top": {
+   "mph": 150,
+   "kind": "claimed",
+   "note": "\"Fractionally over 150 mph,\" per Motor Sport"
+  },
+  "mpg": {
+   "combined": 11,
+   "city": 9,
+   "hwy": 15,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 1985 308 (US), 5-speed manual"
+  },
+  "built": {
+   "count": 12143,
+   "approx": false,
+   "note": "All 308 GTB and GTS, 1975–1985"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Dino 246 GT"
+  },
+  "next": {
+   "id": null,
+   "name": "Ferrari 328"
+  },
+  "photo": {
+   "card": "/assets/images/cars/ferrari-308-gtb-gts.jpg?v=cbf4edab",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "alfa-romeo-giulia-gt-105",
+  "name": "Alfa Romeo Giulia GT coupe (105 Series)",
+  "aka": [
+   "Giulia Sprint GT",
+   "Alfa Romeo GTV",
+   "GT 1300 Junior",
+   "Giulia GTA",
+   "1750 GTV",
+   "2000 GTV",
+   "Bertone coupe"
+  ],
+  "make": "Alfa Romeo",
+  "maker": "Alfa Romeo (Arese, Milan)",
+  "years": "1963–1977",
+  "start": 1963,
+  "body": "2-door coupe (also GTC convertible)",
+  "engine": "1.3- to 2.0-liter twin-cam inline-4",
+  "country": "Italy",
+  "quick": "Giorgetto Giugiaro drew this coupe at Bertone, and Alfa Romeo built it from 1963 to 1977 with twin-cam engines from 1.3 to 2.0 liters. Sprint GT, GTV, GT Junior and GTA are all the same basic car, and together they ran to more than 220,000 copies.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "5-speed manual",
+  "specsFor": "Giulia Sprint GT, 1,570 cc (1963–1966)",
+  "guide": null,
+  "shop": null,
+  "hp": 105,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": {
+   "mph": 113,
+   "kind": "tested",
+   "note": "181.9 km/h, Quattroruote test, December 1964"
+  },
+  "mpg": null,
+  "built": {
+   "count": 224004,
+   "approx": true,
+   "note": "Main road versions; GTA and Zagato cars extra"
+  },
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/alfa-romeo-giulia-gt-105.jpg?v=8b877a1d",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "maserati-ghibli-am115",
+  "name": "Maserati Ghibli (AM115)",
+  "aka": [
+   "Maserati Ghibli (1967)",
+   "Ghibli Spyder",
+   "Ghibli SS"
+  ],
+  "make": "Maserati",
+  "maker": "Maserati (Modena)",
+  "years": "1967–1973",
+  "start": 1967,
+  "body": "2-door coupe, convertible (Spyder)",
+  "engine": "4.7- and 4.9-liter V8",
+  "country": "Italy",
+  "quick": "Giorgetto Giugiaro drew the Ghibli at Ghia, and Maserati gave it a 4.7-liter, 330-hp V8 and a claimed 265 km/h (165 mph). It is one of the great front-engine GT shapes of the 1960s, and only about 1,170 coupes were made.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "5-speed manual",
+  "specsFor": "Ghibli 4.7 coupe",
+  "guide": null,
+  "shop": null,
+  "hp": 330,
+  "kg": 1650,
+  "kgNote": "As listed by Ultimatecarpage",
+  "lbs": 3638,
+  "z60": null,
+  "top": {
+   "mph": 165,
+   "kind": "claimed",
+   "note": "265 km/h"
+  },
+  "mpg": null,
+  "built": {
+   "count": 1170,
+   "approx": true,
+   "note": "Coupes, including the SS"
+  },
+  "alongside": [],
+  "prev": null,
+  "next": {
+   "id": null,
+   "name": "Maserati Khamsin"
+  },
+  "photo": {
+   "card": "/assets/images/cars/maserati-ghibli-am115.jpg?v=ef17bf1e",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "bmw-m5-e28",
+  "name": "BMW M5 (E28)",
+  "aka": [
+   "E28 M5",
+   "BMW M5 (first generation)"
+  ],
+  "make": "BMW",
+  "maker": "BMW Motorsport (Munich and Garching)",
+  "years": "1985–1988",
+  "start": 1985,
+  "body": "4-door sedan",
+  "engine": "3.5-liter DOHC 24-valve inline-6",
+  "country": "Germany",
+  "quick": "The first M5 put the 24-valve straight-6 developed for BMW's M1 supercar into a plain-looking 5 Series sedan, assembled by hand by BMW Motorsport. Only 2,241 were made, 1,340 of them for North America.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "5-speed manual",
+  "specsFor": "1988 M5 (North America)",
+  "guide": null,
+  "shop": null,
+  "hp": 256,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": {
+   "sec": 6.7,
+   "kind": "estimated",
+   "note": "About 6.7 seconds, North American cars"
+  },
+  "top": {
+   "mph": 152,
+   "kind": "claimed",
+   "note": "About 152 mph (245 km/h)"
+  },
+  "mpg": {
+   "combined": 12,
+   "city": 9,
+   "hwy": 17,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 1988 5 Series 3.5 manual (the M5)"
+  },
+  "built": {
+   "count": 2241,
+   "approx": false,
+   "note": "All E28 M5s; 1,340 for North America"
+  },
+  "alongside": [],
+  "prev": null,
+  "next": {
+   "id": null,
+   "name": "BMW M5 (E34)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/bmw-m5-e28.jpg?v=be4c114f",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "bmw-2002",
+  "name": "BMW 2002",
+  "aka": [
+   "2002ti",
+   "2002tii",
+   "2002 Turbo",
+   "BMW 02 Series",
+   "BMW 2002 Touring"
+  ],
+  "make": "BMW",
+  "maker": "BMW (Munich)",
+  "years": "1968–1976",
+  "start": 1968,
+  "body": "2-door sedan; also Touring hatchback and convertible",
+  "engine": "2.0-liter inline-4",
+  "country": "Germany",
+  "quick": "A pair of BMW engineers each fitted a 2.0-liter engine to their own 1600-2, and the production car that followed in 1968 became the one that made BMW's name in America. Light, quick and practical, the 2002 is the ancestor of every 3 Series.",
+  "articles": [
+   "homage-by-accident"
+  ],
+  "latest": "2026-08-25",
+  "ownDates": [],
+  "dates": [
+   "2026-08-25"
+  ],
+  "drive": "Rear-wheel drive",
+  "gearbox": "4-speed manual; 3-speed automatic (1969 on)",
+  "specsFor": "1968 2002, single carburetor",
+  "guide": null,
+  "shop": null,
+  "hp": 100,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": {
+   "sec": 9.2,
+   "kind": "tested",
+   "note": "Motor Sport test, September 1968"
+  },
+  "top": {
+   "mph": 110,
+   "kind": "tested",
+   "note": "Motor Sport test, September 1968"
+  },
+  "mpg": null,
+  "built": {
+   "count": 339092,
+   "approx": false,
+   "note": "Standard 2002 sedans; tii, Turbo and Touring counted separately"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "BMW 1600-2"
+  },
+  "next": {
+   "id": null,
+   "name": "BMW 3 Series (E21)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/bmw-2002.jpg?v=56b55af9",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "land-rover-defender-1983",
+  "name": "Land Rover Defender (1983–2016)",
+  "aka": [
+   "Land Rover Ninety",
+   "Land Rover One Ten",
+   "Defender 90",
+   "Defender 110",
+   "Defender 130",
+   "NAS Defender 90"
+  ],
+  "make": "Land Rover",
+  "maker": "Land Rover (Solihull, England)",
+  "years": "1983–2016",
+  "start": 1983,
+  "body": "2- and 4-door SUV, soft top, pickup",
+  "engine": "Gasoline and diesel 4-, 5- and 8-cylinder",
+  "country": "United Kingdom",
+  "quick": "The coil-sprung descendant of the 1948 Land Rover, sold as the Ninety and One Ten until 1990 and as the Defender until production ended in January 2016. North America got it only from 1993 to 1997, mostly as the V8 Defender 90.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Four-wheel drive",
+  "gearbox": "5-speed manual; 4-speed automatic (US, 1997)",
+  "specsFor": "1994 Defender 90 (North America), 3.9 V8",
+  "guide": null,
+  "shop": null,
+  "hp": 182,
+  "kg": 1615,
+  "kgNote": "Curb",
+  "lbs": 3560,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 13,
+   "city": 12,
+   "hwy": 15,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 1994 Defender 90, 5-speed manual"
+  },
+  "built": {
+   "count": 2016933,
+   "approx": false,
+   "note": "Series and Defender models together, 1948–2016"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Land Rover Series III"
+  },
+  "next": {
+   "id": null,
+   "name": "Land Rover Defender (L663)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/land-rover-defender-1983.jpg?v=2241b65c",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "mercedes-benz-g-class-w460-w463",
+  "name": "Mercedes-Benz G-Class (first generation)",
+  "aka": [
+   "G-Wagen",
+   "Geländewagen",
+   "Mercedes-Benz W460",
+   "Mercedes-Benz W463",
+   "Puch G",
+   "Mercedes-Benz G500",
+   "Mercedes-Benz G55 AMG"
+  ],
+  "make": "Mercedes-Benz",
+  "maker": "Mercedes-Benz and Steyr-Daimler-Puch (Graz, Austria)",
+  "years": "1979–2018",
+  "start": 1979,
+  "body": "2-door SUV and convertible; 4-door SUV",
+  "engine": "Gasoline and diesel 4- to 12-cylinder",
+  "country": "Germany / Austria",
+  "quick": "Developed with Steyr-Daimler-Puch and built in Graz, Austria, from 1979, the G-Class started as a military and utility vehicle and turned into a luxury icon without ever losing its square shape. The first generation lasted until 2018.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Four-wheel drive",
+  "gearbox": "4- and 5-speed manual; 4- to 7-speed automatic",
+  "specsFor": "2002 G500 (US)",
+  "guide": null,
+  "shop": null,
+  "hp": 292,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": {
+   "sec": 9.7,
+   "kind": "claimed",
+   "note": "0–62 mph (100 km/h), Mercedes' figure"
+  },
+  "top": {
+   "mph": 118,
+   "kind": "claimed",
+   "note": "190 km/h, Mercedes' figure"
+  },
+  "mpg": {
+   "combined": 12,
+   "city": 11,
+   "hwy": 13,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2002 G500"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": {
+   "id": null,
+   "name": "Mercedes-Benz G-Class (W465)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/mercedes-benz-g-class-w460-w463.jpg?v=e3df414c",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "international-scout-ii",
+  "name": "International Harvester Scout II",
+  "aka": [
+   "Scout II",
+   "International Scout II",
+   "Scout Traveler",
+   "Scout Terra",
+   "Super Scout II"
+  ],
+  "make": "International",
+  "maker": "International Harvester (Fort Wayne, Indiana)",
+  "years": "1971–1980",
+  "start": 1971,
+  "body": "2-door SUV; Traveler wagon and Terra pickup (1976 on)",
+  "engine": "3.2-liter inline-4 to 5.7-liter V8; Nissan diesel 6",
+  "country": "United States",
+  "quick": "International Harvester's second Scout was built in Fort Wayne, Indiana, from 1971 to October 1980, a tough, simple rival to the Ford Bronco and Jeep CJ. It offered everything from a 4-cylinder to a 345-cubic-inch V8 and even a Nissan diesel.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear- or four-wheel drive",
+  "gearbox": "3- and 4-speed manual; 3-speed automatic",
+  "specsFor": "Scout II, 345 V8",
+  "guide": null,
+  "shop": null,
+  "hp": null,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": {
+   "count": 532674,
+   "approx": false,
+   "note": "All Scouts, 1960–1980"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "International Scout 800"
+  },
+  "next": {
+   "id": null,
+   "name": "Scout Traveler (2028)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/international-scout-ii.jpg?v=7204d2bc",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "toyota-chaser-x100",
+  "name": "Toyota Chaser (X100)",
+  "aka": [
+   "JZX100",
+   "Chaser Tourer V",
+   "Toyota Chaser JZX100"
+  ],
+  "make": "Toyota",
+  "maker": "Toyota (Kanto Auto Works and Toyota Motor Kyushu)",
+  "years": "1996–2001",
+  "start": 1996,
+  "body": "4-door pillared hardtop sedan",
+  "engine": "2.0- to 3.0-liter inline-6; 2.4-liter turbodiesel",
+  "country": "Japan",
+  "quick": "The last Chaser, a 4-door hardtop sedan built for Japan from 1996 to 2001. The Tourer V, with a turbocharged 2.5-liter straight-6, rear-wheel drive and an available 5-speed manual, has made it a favorite of drifters and import fans.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "4-speed automatic; 5-speed manual",
+  "specsFor": "Tourer V, 2.5 turbo, 5-speed manual",
+  "guide": null,
+  "shop": {
+   "list": "collector"
+  },
+  "hp": 276,
+  "kg": 1450,
+  "kgNote": "Curb, Tourer V manual",
+  "lbs": 3197,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Toyota Mark II (X100)"
+   },
+   {
+    "id": null,
+    "name": "Toyota Cresta (X100)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Toyota Chaser (X90)"
+  },
+  "next": {
+   "id": null,
+   "name": "Toyota Verossa"
+  },
+  "photo": {
+   "card": "/assets/images/cars/toyota-chaser-x100.jpg?v=8e4fb0e8",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "pontiac-firebird-2nd-gen",
+  "name": "Pontiac Firebird (second generation)",
+  "aka": [
+   "Pontiac Trans Am (1970–1981)",
+   "Firebird Trans Am",
+   "Firebird Formula",
+   "Firebird Esprit"
+  ],
+  "make": "Pontiac",
+  "maker": "Pontiac (General Motors)",
+  "years": "1970–1981",
+  "start": 1970,
+  "body": "2-door coupe",
+  "engine": "3.8-liter V6 to 7.5-liter V8",
+  "country": "United States",
+  "quick": "Pontiac's second Firebird ran from 1970 to 1981 and grew from a slow seller into a phenomenon, helped by the Trans Am's hood bird and a starring role in Smokey and the Bandit. More than 1.1 million were built.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "3- and 4-speed manual; 3-speed automatic",
+  "specsFor": "1977 Trans Am, 6.6-liter (400) V8, W72",
+  "guide": null,
+  "shop": null,
+  "hp": 200,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": {
+   "mph": 110,
+   "kind": "tested",
+   "note": "Car and Driver, April 1977, limited by gearing"
+  },
+  "mpg": null,
+  "built": {
+   "count": 1179416,
+   "approx": false,
+   "note": "All second-generation Firebirds, 1970–1981"
+  },
+  "alongside": [
+   {
+    "id": null,
+    "name": "Chevrolet Camaro (second generation)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Pontiac Firebird (first generation)"
+  },
+  "next": {
+   "id": null,
+   "name": "Pontiac Firebird (third generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/pontiac-firebird-2nd-gen.jpg?v=14aa2db4",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-bel-air-1955",
+  "name": "Chevrolet Bel Air (1955–1957)",
+  "aka": [
+   "Tri-Five Chevrolet",
+   "1955 Chevrolet",
+   "1957 Chevrolet Bel Air",
+   "Chevrolet Nomad (1955–1957)"
+  ],
+  "make": "Chevrolet",
+  "maker": "Chevrolet (General Motors)",
+  "years": "1955–1957",
+  "start": 1955,
+  "body": "2- and 4-door sedan and hardtop, convertible, wagon (Nomad)",
+  "engine": "3.9-liter inline-6; 4.3- and 4.6-liter V8",
+  "country": "United States",
+  "quick": "The 1955, 1956 and 1957 Chevrolets, the Tri-Five cars, introduced the small-block V8 and became the defining American car of the 1950s. The Bel Air was the top of the range, and the 2-door Nomad wagon was its rarest member.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "3-speed manual; 2-speed Powerglide automatic",
+  "specsFor": "1955 Bel Air, 265 V8, Powerglide",
+  "guide": null,
+  "shop": null,
+  "hp": 162,
+  "kg": 1568,
+  "kgNote": "1955",
+  "lbs": 3456,
+  "z60": {
+   "sec": 12.9,
+   "kind": "tested",
+   "note": "Popular Mechanics, March 1955"
+  },
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Bel Air (1953–1954)"
+  },
+  "next": {
+   "id": null,
+   "name": "Chevrolet Bel Air (1958)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-bel-air-1955.jpg?v=8d205c31",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-corvette-c3",
+  "name": "Chevrolet Corvette (C3)",
+  "aka": [
+   "Corvette Stingray (1969–1976)",
+   "Mako Shark Corvette",
+   "Chevrolet Corvette C3"
+  ],
+  "make": "Chevrolet",
+  "maker": "Chevrolet (General Motors)",
+  "years": "1968–1982",
+  "start": 1968,
+  "body": "2-door coupe with T-tops; convertible (to 1975)",
+  "engine": "5.0- to 7.4-liter V8",
+  "country": "United States",
+  "quick": "The longest-running Corvette, built from 1968 to 1982 with Mako Shark II styling, T-tops and engines that went from 430-hp big-blocks to a 165-hp low point in 1975. More than 540,000 were made.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "4-speed manual; 3-speed automatic",
+  "specsFor": "1974 Corvette, L48 350 V8",
+  "guide": null,
+  "shop": null,
+  "hp": 195,
+  "kg": 1597,
+  "kgNote": "Curb, as listed for the C3",
+  "lbs": 3520,
+  "z60": {
+   "sec": 6.8,
+   "kind": "tested",
+   "note": "High Performance Cars, September 1973"
+  },
+  "top": null,
+  "mpg": null,
+  "built": {
+   "count": 542741,
+   "approx": false,
+   "note": "All C3s, 1968–1982"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Corvette (C2) Sting Ray"
+  },
+  "next": {
+   "id": null,
+   "name": "Chevrolet Corvette (C4)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-corvette-c3.jpg?v=3ae966d7",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-chevy-ii-nova-1966",
+  "name": "Chevrolet Chevy II / Nova (1966–1967)",
+  "aka": [
+   "Chevy II Nova SS",
+   "Nova SS (1966–1967)",
+   "1966 Chevy II"
+  ],
+  "make": "Chevrolet",
+  "maker": "Chevrolet (General Motors)",
+  "years": "1966–1967",
+  "start": 1966,
+  "body": "2-door hardtop and sedan, 4-door sedan, wagon",
+  "engine": "2.5-liter inline-4 to 5.4-liter V8",
+  "country": "United States",
+  "quick": "Chevrolet's compact got a crisp, squared-off restyle for 1966, and with the optional 350-hp L79 327 it became a giant killer that could run with big-block muscle cars.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "3- and 4-speed manual; 2-speed Powerglide automatic",
+  "specsFor": "1966 Chevy II Nova SS, L79 327 V8, 4-speed",
+  "guide": null,
+  "shop": null,
+  "hp": 350,
+  "kg": 1601,
+  "kgNote": "Car Life test weight, with air conditioning",
+  "lbs": 3530,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Chevy II (1962–1965)"
+  },
+  "next": {
+   "id": null,
+   "name": "Chevrolet Nova (1968–1974)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-chevy-ii-nova-1966.jpg?v=29810d9e",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "mercury-eight-1949",
+  "name": "Mercury Eight (1949–1951)",
+  "aka": [
+   "1949 Mercury",
+   "Mercury Monterey (1950–1951)",
+   "Mercury lead sled"
+  ],
+  "make": "Mercury",
+  "maker": "Mercury (Ford Motor Company)",
+  "years": "1949–1951",
+  "start": 1949,
+  "body": "2- and 4-door sedan, coupe, convertible, wagon",
+  "engine": "4.2-liter flathead V8",
+  "country": "United States",
+  "quick": "The 1949 Mercury traded the prewar look for a smooth, slab-sided body shared with Lincoln, and customizers chopped and lowered it into the original lead sleds. James Dean drove one in Rebel Without a Cause.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "3-speed manual with overdrive; Merc-O-Matic automatic (1951)",
+  "specsFor": "1949 Mercury Eight",
+  "guide": null,
+  "shop": null,
+  "hp": 110,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": {
+   "count": 905347,
+   "approx": false,
+   "note": "1949: 301,302; 1950: 293,658; 1951: 310,387"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Mercury Eight (1946–1948)"
+  },
+  "next": {
+   "id": null,
+   "name": "Mercury Custom and Monterey (1952)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/mercury-eight-1949.jpg?v=c59ab635",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "ford-model-18-1932",
+  "name": "Ford Model 18 and Model B (1932)",
+  "aka": [
+   "1932 Ford",
+   "Deuce",
+   "Ford Model 18",
+   "Ford Model B (1932)"
+  ],
+  "make": "Ford",
+  "maker": "Ford Motor Company (Dearborn, Michigan)",
+  "years": "1932",
+  "start": 1932,
+  "body": "Roadster, coupe, sedan, convertible, phaeton",
+  "engine": "3.3-liter inline-4 (Model B); 3.6-liter flathead V8 (Model 18)",
+  "country": "United States",
+  "quick": "The 1932 Ford brought the flathead V8 to the low-priced market, at just $10 more than the 4-cylinder Model B. Hot rodders made the Deuce the most important car in their world, and it still is.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "3-speed manual",
+  "specsFor": "Model 18 V8",
+  "guide": null,
+  "shop": null,
+  "hp": 65,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": {
+   "count": 432186,
+   "approx": false,
+   "note": "1932 sales: 298,647 V8s and 133,539 Model Bs"
+  },
+  "alongside": [],
+  "prev": {
+   "id": "ford-model-a",
+   "name": "Ford Model A"
+  },
+  "next": {
+   "id": "ford-model-40",
+   "name": "Ford Model 40"
+  },
+  "photo": {
+   "card": "/assets/images/cars/ford-model-18-1932.jpg?v=9ce778eb",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "plymouth-p15",
+  "name": "Plymouth Deluxe and Special Deluxe (P15)",
+  "aka": [
+   "Plymouth P15",
+   "1946 Plymouth",
+   "Plymouth Special Deluxe (1946–1949)"
+  ],
+  "make": "Plymouth",
+  "maker": "Plymouth (Chrysler Corporation)",
+  "years": "1946–1949",
+  "start": 1946,
+  "body": "2- and 4-door sedan, coupe, convertible, wagon",
+  "engine": "3.6-liter flathead inline-6",
+  "country": "United States",
+  "quick": "Plymouth's first postwar car, built from 1946 into early 1949 as a facelift of its prewar design. More than a million were made, and survivors now turn up as everything from originals to hot rods.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "3-speed manual",
+  "specsFor": "1946 Special Deluxe 4-door sedan",
+  "guide": null,
+  "shop": null,
+  "hp": 95,
+  "kg": 1409,
+  "kgNote": "1946 Special Deluxe 4-door sedan",
+  "lbs": 3107,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": {
+   "count": 1059489,
+   "approx": false,
+   "note": "All P15s, 1946–1949"
+  },
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/plymouth-p15.jpg?v=8213568b",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "fiat-500-nuova",
+  "name": "Fiat 500 (1957–1975)",
+  "aka": [
+   "Fiat Nuova 500",
+   "Nuova 500",
+   "Fiat Bambina",
+   "Fiat 500 D",
+   "Fiat 500 F",
+   "Fiat 500 L",
+   "Cinquecento"
+  ],
+  "make": "Fiat",
+  "maker": "Fiat (Turin)",
+  "years": "1957–1975",
+  "start": 1957,
+  "body": "2-door sedan with fabric roof; Giardiniera wagon",
+  "engine": "0.5-liter air-cooled 2-cylinder (rear)",
+  "country": "Italy",
+  "quick": "Dante Giacosa's Nuova 500 put Italy on wheels: a 2.97-meter (9.7-ft), rear-engine car with an air-cooled 2-cylinder engine and a fabric roof. Nearly 3.9 million were built from 1957 to 1975.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "4-speed manual (non-synchronized)",
+  "specsFor": "1957 Nuova 500, 479 cc",
+  "guide": null,
+  "shop": null,
+  "hp": 13,
+  "kg": 499,
+  "kgNote": "Curb",
+  "lbs": 1100,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": {
+   "count": 3893294,
+   "approx": false,
+   "note": "All 500 variants, 1957–1975"
+  },
+  "alongside": [],
+  "prev": {
+   "id": "fiat-500-topolino",
+   "name": "Fiat 500 Topolino"
+  },
+  "next": {
+   "id": null,
+   "name": "Fiat 126"
+  },
+  "photo": {
+   "card": "/assets/images/cars/fiat-500-nuova.jpg?v=625ab589",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "tesla-cybercab",
+  "name": "Tesla Cybercab",
+  "aka": [
+   "Cybercab",
+   "Tesla Robotaxi"
+  ],
+  "make": "Tesla",
+  "maker": "Tesla (Gigafactory Texas, Austin)",
+  "years": "2026–present",
+  "start": 2026,
+  "body": "2-door, 2-seat robotaxi",
+  "engine": "Single electric motor",
+  "country": "United States",
+  "quick": "Tesla's 2-seat robotaxi has no steering wheel or pedals and is built to drive itself in Tesla's ride-hailing service. Production began at Gigafactory Texas in February 2026.",
+  "articles": [
+   "the-meter-the-app-and-the-machine",
+   "the-robotaxi-becomes-a-production-car",
+   "the-three-company-robotaxi"
+  ],
+  "latest": "2026-11-30",
+  "ownDates": [],
+  "dates": [
+   "2026-11-30",
+   "2026-11-02",
+   "2026-07-22"
+  ],
+  "drive": "Front-wheel drive",
+  "gearbox": "Single-speed",
+  "specsFor": "2026 Cybercab, from EPA documents",
+  "guide": null,
+  "shop": null,
+  "hp": 219,
+  "kg": 1412,
+  "kgNote": "Curb, from EPA documents",
+  "lbs": 3113,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/tesla-cybercab.jpg?v=5516f8e8",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "acura-nexera-vision",
+  "name": "Acura NEXERA Vision (concept)",
+  "aka": [],
+  "make": "Acura",
+  "maker": "Acura (Acura Design studio, Los Angeles)",
+  "years": "2026",
+  "start": 2026,
+  "body": "2-door coupe (concept)",
+  "engine": "Not announced",
+  "country": "United States / Japan",
+  "quick": "Acura's 2026 design study, a low, matte-titanium coupe with butterfly doors that previews the brand's next look. Its A-shaped lighting is due on production cars first, starting with the next RDX Hybrid.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "",
+  "gearbox": "",
+  "specsFor": "NEXERA Vision show car",
+  "guide": null,
+  "shop": null,
+  "hp": null,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/acura-nexera-vision.jpg?v=895537e0",
    "pos": "",
    "fit": ""
   }

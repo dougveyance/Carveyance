@@ -7707,7 +7707,7 @@ const CARS_INDEX = [
   },
   "alongside": [
    {
-    "id": null,
+    "id": "subaru-brz-zd8",
     "name": "Subaru BRZ (second generation)"
    }
   ],
@@ -42552,6 +42552,440 @@ const CARS_INDEX = [
   "next": null,
   "photo": {
    "card": "/assets/images/cars/kia-seltos-sp3.jpg?v=5bac4689",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "subaru-forester-sl",
+  "name": "Subaru Forester (SL)",
+  "aka": [
+   "Forester Hybrid",
+   "Forester Wilderness"
+  ],
+  "make": "Subaru",
+  "maker": "Subaru Corporation (Gunma, Japan; Lafayette, Indiana)",
+  "years": "2024–present",
+  "start": 2024,
+  "body": "4-door compact SUV",
+  "engine": "2.5-liter flat-4, gas or hybrid",
+  "country": "Japan / United States",
+  "quick": "The sixth-generation Forester, revealed at the 2023 Los Angeles Auto Show, offered as a hybrid from 2025 and, since the 2026 model year, built in Indiana for the US.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive",
+  "gearbox": "CVT",
+  "specsFor": "2026 Forester Premium, 2.5",
+  "guide": null,
+  "shop": null,
+  "hp": 180,
+  "kg": 1619,
+  "kgNote": "Curb, Premium",
+  "lbs": 3569,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 29,
+   "city": 26,
+   "hwy": 33,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Premium (via Edmunds)"
+  },
+  "built": {
+   "count": 350591,
+   "approx": true,
+   "note": "US sales, 2024–2025; the first months include the last fifth-generation cars"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Subaru Forester (SK)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/subaru-forester-sl.jpg?v=d69392a3",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "subaru-crosstrek-3rd-gen",
+  "name": "Subaru Crosstrek (third generation)",
+  "aka": [
+   "Crosstrek Hybrid",
+   "Crosstrek Wilderness"
+  ],
+  "make": "Subaru",
+  "maker": "Subaru Corporation (Gunma, Japan; Lafayette, Indiana)",
+  "years": "2022–present",
+  "start": 2022,
+  "body": "5-door small SUV",
+  "engine": "2.0- or 2.5-liter flat-4, or 2.5-liter hybrid",
+  "country": "Japan / United States",
+  "quick": "The third-generation Crosstrek, Subaru's small all-wheel-drive SUV, offered as a rugged Wilderness and, from 2026, as a 194-hp hybrid.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive",
+  "gearbox": "CVT",
+  "specsFor": "2026 Crosstrek Premium, 2.5",
+  "guide": null,
+  "shop": null,
+  "hp": 180,
+  "kg": 1499,
+  "kgNote": "Curb, Premium",
+  "lbs": 3304,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 29,
+   "city": 26,
+   "hwy": 33,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Premium (via Edmunds)"
+  },
+  "built": {
+   "count": 532728,
+   "approx": false,
+   "note": "US sales, 2023–2025"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Subaru Crosstrek (second generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/subaru-crosstrek-3rd-gen.jpg?v=2b5eab77",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "subaru-outback-7th-gen",
+  "name": "Subaru Outback (seventh generation)",
+  "aka": [
+   "Outback Wilderness",
+   "Outback XT"
+  ],
+  "make": "Subaru",
+  "maker": "Subaru Corporation",
+  "years": "2025–present",
+  "start": 2025,
+  "body": "5-door crossover SUV",
+  "engine": "2.5-liter flat-4 or 2.4-liter turbo flat-4",
+  "country": "Japan / United States",
+  "quick": "The seventh-generation Outback, revealed in 2025 for the nameplate's 30th anniversary, which trades the raised-wagon look for a boxier, taller SUV shape.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive",
+  "gearbox": "CVT",
+  "specsFor": "2026 Outback Premium, 2.5",
+  "guide": null,
+  "shop": null,
+  "hp": 180,
+  "kg": 1697,
+  "kgNote": "Curb, Premium",
+  "lbs": 3741,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 27,
+   "city": 25,
+   "hwy": 31,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Premium (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Subaru Outback (sixth generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/subaru-outback-7th-gen.jpg?v=367014a1",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "subaru-trailseeker",
+  "name": "Subaru Trailseeker",
+  "aka": [
+   "Subaru E-Outback"
+  ],
+  "make": "Subaru",
+  "maker": "Subaru Corporation, with Toyota",
+  "years": "2026–present",
+  "start": 2026,
+  "body": "5-door electric crossover",
+  "engine": "2 electric motors",
+  "country": "Japan",
+  "quick": "A longer, all-wheel-drive electric wagon built on the Solterra, introduced in 2025 and sold in Europe as the E-Outback; its Toyota twin is the bZ Woodland.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive",
+  "gearbox": "Single-speed",
+  "specsFor": "2026 Trailseeker Premium",
+  "guide": null,
+  "shop": null,
+  "hp": 375,
+  "kg": 2025,
+  "kgNote": "Curb, Premium",
+  "lbs": 4465,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 117,
+   "city": 126,
+   "hwy": 107,
+   "unit": "MPGe",
+   "kind": "epa",
+   "note": "EPA, 2026 Premium, with 281 miles of range (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "toyota-bz-woodland",
+    "name": "Toyota bZ Woodland"
+   },
+   {
+    "id": "subaru-solterra",
+    "name": "Subaru Solterra"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/subaru-trailseeker.jpg?v=2f8e55b4",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "subaru-uncharted",
+  "name": "Subaru Uncharted",
+  "aka": [
+   "Uncharted EV"
+  ],
+  "make": "Subaru",
+  "maker": "Subaru Corporation, with Toyota (Japan)",
+  "years": "2026–present",
+  "start": 2026,
+  "body": "5-door small electric crossover",
+  "engine": "1 or 2 electric motors",
+  "country": "Japan",
+  "quick": "Subaru's smallest electric crossover, revealed in 2025 and sold from early 2026, nearly 7 inches shorter than the Solterra and offered with front- or all-wheel drive.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "Single-speed",
+  "specsFor": "2026 Uncharted Premium FWD",
+  "guide": null,
+  "shop": null,
+  "hp": 221,
+  "kg": 1880,
+  "kgNote": "Curb, Premium FWD",
+  "lbs": 4145,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 129,
+   "city": 140,
+   "hwy": 118,
+   "unit": "MPGe",
+   "kind": "epa",
+   "note": "EPA, 2026 Premium FWD, with 308 miles of range (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "toyota-c-hr-ev",
+    "name": "Toyota C-HR (electric)"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/subaru-uncharted.jpg?v=b07f07d2",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "subaru-solterra",
+  "name": "Subaru Solterra",
+  "aka": [
+   "Solterra XT"
+  ],
+  "make": "Subaru",
+  "maker": "Subaru Corporation, with Toyota",
+  "years": "2022–present",
+  "start": 2022,
+  "body": "5-door electric crossover",
+  "engine": "2 electric motors",
+  "country": "Japan",
+  "quick": "Subaru's first electric car, co-developed with Toyota and sold since 2022 alongside the bZ4X, with a 2026 facelift that added power, battery and range.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive",
+  "gearbox": "Single-speed",
+  "specsFor": "2026 Solterra Premium",
+  "guide": null,
+  "shop": null,
+  "hp": 233,
+  "kg": 1994,
+  "kgNote": "Curb, Premium",
+  "lbs": 4395,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 120,
+   "city": 131,
+   "hwy": 109,
+   "unit": "MPGe",
+   "kind": "epa",
+   "note": "EPA, 2026 Premium, with 288 miles of range (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "toyota-bz4x",
+    "name": "Toyota bZ4X"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/subaru-solterra.jpg?v=de3aa8cc",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "subaru-brz-zd8",
+  "name": "Subaru BRZ (ZD8)",
+  "aka": [
+   "BRZ tS"
+  ],
+  "make": "Subaru",
+  "maker": "Subaru Corporation (Ōta, Gunma, Japan)",
+  "years": "2021–present",
+  "start": 2021,
+  "body": "2-door sports coupe",
+  "engine": "2.4-liter flat-4",
+  "country": "Japan",
+  "quick": "The second-generation BRZ, Subaru's rear-drive sports coupe built alongside its Toyota twin, the GR86, with a 228-hp, 2.4-liter flat-4.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "6-speed manual or 6-speed automatic",
+  "specsFor": "2026 BRZ tS, 6-speed manual",
+  "guide": null,
+  "shop": null,
+  "hp": 228,
+  "kg": 1293,
+  "kgNote": "Curb, tS",
+  "lbs": 2851,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 22,
+   "city": 20,
+   "hwy": 27,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 tS, manual (via Edmunds)"
+  },
+  "built": {
+   "count": 13760,
+   "approx": false,
+   "note": "US sales, 2022–2025"
+  },
+  "alongside": [
+   {
+    "id": "toyota-gr86-zn8",
+    "name": "Toyota GR86"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Subaru BRZ (first generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/subaru-brz-zd8.jpg?v=131b8054",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "subaru-wrx-vb",
+  "name": "Subaru WRX (VB)",
+  "aka": [
+   "WRX tS"
+  ],
+  "make": "Subaru",
+  "maker": "Subaru Corporation (Ōta, Gunma, Japan)",
+  "years": "2021–present",
+  "start": 2021,
+  "body": "4-door sports sedan",
+  "engine": "2.4-liter turbo flat-4",
+  "country": "Japan",
+  "quick": "The fifth-generation WRX, Subaru's turbocharged all-wheel-drive sports sedan, with a 271-hp, 2.4-liter flat-4 and a manual still on offer.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive",
+  "gearbox": "6-speed manual or CVT (Subaru Performance Transmission)",
+  "specsFor": "2026 WRX Premium, 6-speed manual",
+  "guide": null,
+  "shop": null,
+  "hp": 271,
+  "kg": 1520,
+  "kgNote": "Curb, Premium",
+  "lbs": 3351,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 22,
+   "city": 19,
+   "hwy": 26,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Premium, manual (via Edmunds)"
+  },
+  "built": {
+   "count": 72860,
+   "approx": false,
+   "note": "US sales, 2022–2025"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Subaru WRX (VA)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/subaru-wrx-vb.jpg?v=5a610823",
    "pos": "",
    "fit": ""
   }

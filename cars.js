@@ -65617,5 +65617,989 @@ const CARS = [
       "caption": "A green Tonale at the 2026 Los Angeles Auto Show"
     },
     "match": []
+  },
+  {
+    "id": "hyundai-tucson-5th-gen",
+    "family": null,
+    "name": "Hyundai Tucson (fifth generation)",
+    "aka": [
+      "Tucson Hybrid",
+      "Tucson XRT Pro"
+    ],
+    "make": "Hyundai",
+    "maker": "Hyundai Motor Company (Ulsan, South Korea; Montgomery, Alabama)",
+    "country": "South Korea / United States",
+    "years": "2026–present",
+    "start": 2026,
+    "end": null,
+    "shop": null,
+    "body": "4-door compact SUV",
+    "engine": "1.6-liter turbo inline-4, gas or hybrid",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "Automatic; 6-speed in the hybrid",
+    "specsFor": "2027 Tucson Hybrid, Hyundai's US figures",
+    "power": {
+      "hp": 233,
+      "note": "Hybrid system, with 280 lb-ft",
+      "src": "https://motorweek.org/this-just-in/2027-hyundai-tucson-revealed-new-looks-retains-multi-powertrain-strategy/"
+    },
+    "weight": {
+      "na": "No published curb weight yet"
+    },
+    "zero60": {
+      "na": "No road test yet"
+    },
+    "top": {
+      "na": "Hyundai hasn't published one"
+    },
+    "mpg": {
+      "combined": 42,
+      "unit": "mpg",
+      "kind": "claimed",
+      "note": "Hyundai's target for the hybrid; EPA figures to come",
+      "src": "https://motorweek.org/this-just-in/2027-hyundai-tucson-revealed-new-looks-retains-multi-powertrain-strategy/"
+    },
+    "built": {
+      "na": "Korean sales began in September 2026; US sales start in early 2027"
+    },
+    "versions": [
+      {
+        "name": "Hybrid",
+        "detail": "Turbo 1.6 and 2 electric motors"
+      },
+      {
+        "name": "Gas",
+        "detail": "Replaces the old 2.5-liter; up to 28 mpg combined, per Hyundai",
+        "power": {
+          "hp": 184,
+          "note": "With 195 lb-ft",
+          "src": "https://www.kbb.com/car-news/2027-hyundai-tucson-brings-bold-look-new-tech-rugged-capability/"
+        }
+      },
+      {
+        "name": "XRT Pro",
+        "detail": "Hybrid only in the US, with just over 8 inches of ground clearance"
+      }
+    ],
+    "predecessor": {
+      "name": "Hyundai Tucson (NX4)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The fifth-generation Tucson, revealed in August 2026: boxier and bigger, with a turbo 1.6-liter 4-cylinder in every version, a 233-hp hybrid aimed at 42 mpg, and a hybrid-only XRT Pro for light off-roading.",
+    "story": [
+      "Hyundai revealed the fifth-generation Tucson on August 19, 2026, and showed the US version in New York that October. It is boxier and bigger than the car it replaces: about 2.5 inches longer, at roughly 185 inches, with a 110-inch wheelbase and about 2 inches more width. Every version now uses a turbocharged 1.6-liter 4-cylinder. The gas model makes 184 hp and 195 lb-ft and replaces the old 2.5-liter, and the hybrid adds 2 electric motors for 233 hp and 280 lb-ft, with a target of 42 mpg combined. A plug-in hybrid is offered elsewhere, but Hyundai has no plans to sell it in the US for now.",
+      "A new XRT Pro replaces the XRT in the US. It is hybrid only, rides more than an inch higher, with just over 8 inches of ground clearance, and adds skid plates and front recovery hooks. Inside, a 12.9-inch touchscreen, or an optional 17-inch one, runs Hyundai's Pleos Connect system, and the climate and audio controls keep physical buttons. The Tucson is built in Ulsan, South Korea; Nošovice, Czechia; and Montgomery, Alabama, and reaches US showrooms in early 2027. It has big shoes to fill: Hyundai sold 234,230 Tucsons in the US in 2025. The copper Tucson in the photo sat on Hyundai's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A copper 2027 Tucson at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "hyundai-palisade-lx3",
+    "family": null,
+    "name": "Hyundai Palisade (LX3)",
+    "aka": [
+      "Palisade Hybrid",
+      "Palisade XRT Pro"
+    ],
+    "make": "Hyundai",
+    "maker": "Hyundai Motor Company (Ulsan, South Korea)",
+    "country": "South Korea",
+    "years": "2025–present",
+    "start": 2025,
+    "end": null,
+    "shop": null,
+    "body": "4-door 3-row SUV",
+    "engine": "3.5-liter V6 or 2.5-liter turbo inline-4 hybrid",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "8-speed automatic; 6-speed in the hybrid",
+    "specsFor": "2026 Palisade Calligraphy AWD, 3.5 V6",
+    "power": {
+      "hp": 287,
+      "note": "3.5 V6, with 260 lb-ft",
+      "src": "https://www.edmunds.com/hyundai/palisade/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2210,
+      "lb": 4872,
+      "note": "Curb, Calligraphy AWD",
+      "src": "https://www.edmunds.com/hyundai/palisade/2026/features-specs/"
+    },
+    "zero60": {
+      "sec": 8.8,
+      "kind": "tested",
+      "note": "Edmunds test, Calligraphy V6",
+      "src": "https://www.edmunds.com/car-news/2026-hyundai-palisade-hybrid-first-drive-review-tested.html"
+    },
+    "top": {
+      "na": "Hyundai hasn't published one"
+    },
+    "mpg": {
+      "combined": 20,
+      "city": 18,
+      "hwy": 24,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Calligraphy AWD, V6 (via Edmunds)",
+      "src": "https://www.edmunds.com/hyundai/palisade/2026/features-specs/"
+    },
+    "built": {
+      "na": "Hyundai doesn't split Palisade sales by generation"
+    },
+    "versions": [
+      {
+        "name": "3.5 V6",
+        "detail": "Tows up to 5,000 lb"
+      },
+      {
+        "name": "Hybrid",
+        "detail": "A 2.5 turbo and 2 electric motors; tows up to 4,000 lb",
+        "power": {
+          "hp": 329,
+          "note": "With 339 lb-ft",
+          "src": "https://en.wikipedia.org/wiki/Hyundai_Palisade"
+        },
+        "zero60": {
+          "sec": 7.4,
+          "kind": "tested",
+          "note": "Edmunds test, Calligraphy Hybrid",
+          "src": "https://www.edmunds.com/car-news/2026-hyundai-palisade-hybrid-first-drive-review-tested.html"
+        },
+        "mpg": {
+          "combined": 34,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, the most efficient Palisade Hybrid",
+          "src": "https://www.edmunds.com/car-news/2026-hyundai-palisade-hybrid-first-drive-review-tested.html"
+        }
+      },
+      {
+        "name": "XRT Pro",
+        "detail": "Gets 8.4 inches of ground clearance and recovery hooks front and rear"
+      }
+    ],
+    "predecessor": {
+      "name": "Hyundai Palisade (LX2)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "Hyundai's second-generation 3-row SUV, longer and boxier than the first, and the first Palisade offered as a hybrid, with 329 hp and up to 34 mpg.",
+    "story": [
+      "The first Palisade made its debut at the Los Angeles Auto Show in November 2018. Its replacement was revealed on December 6, 2024, and the North American version followed at the New York auto show on April 16, 2025. It is longer than before, at 199.2 inches (5,060 mm) for most trims, and is built in Ulsan, South Korea. The 287-hp, 3.5-liter V6 carries over with an 8-speed automatic and is rated to tow 5,000 lb.",
+      "The new option is a hybrid: a turbocharged 2.5-liter 4-cylinder and 2 electric motors make 329 hp and 339 lb-ft, and in its most efficient form it is rated at 34 mpg combined. In Edmunds' testing, a Palisade Hybrid Calligraphy reached 60 mph in 7.4 seconds, against 8.8 seconds for the V6. The off-road XRT Pro gets 8.4 inches of ground clearance and recovery hooks front and rear. Hyundai sold 123,929 Palisades in the US in 2025, a record for the model, and a 2026 Palisade SE starts at $39,435. The black Palisade in the photo sat on Hyundai's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A black Palisade at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "hyundai-ioniq-5",
+    "family": null,
+    "name": "Hyundai Ioniq 5",
+    "aka": [
+      "IONIQ 5",
+      "Ioniq 5 N",
+      "Ioniq 5 XRT"
+    ],
+    "make": "Hyundai",
+    "maker": "Hyundai Motor Company (Ulsan, South Korea; Bryan County, Georgia)",
+    "country": "South Korea / United States",
+    "years": "2021–present",
+    "start": 2021,
+    "end": null,
+    "shop": null,
+    "body": "4-door electric crossover",
+    "engine": "1 or 2 electric motors",
+    "drive": "Rear-wheel drive or all-wheel drive",
+    "gearbox": "Single-speed",
+    "specsFor": "2026 Ioniq 5 SEL RWD, 84.0-kWh battery",
+    "power": {
+      "hp": 225,
+      "note": "With 258 lb-ft",
+      "src": "https://www.edmunds.com/hyundai/ioniq-5/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2007,
+      "lb": 4425,
+      "note": "Curb, SEL RWD",
+      "src": "https://www.edmunds.com/hyundai/ioniq-5/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced figure for this version"
+    },
+    "top": {
+      "na": "No sourced figure for this version"
+    },
+    "mpg": {
+      "combined": 114,
+      "city": 129,
+      "hwy": 100,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "EPA, 2026 SEL RWD, with 318 miles of range (via Edmunds)",
+      "src": "https://www.edmunds.com/hyundai/ioniq-5/2026/features-specs/"
+    },
+    "built": {
+      "count": 148492,
+      "approx": false,
+      "note": "US sales, 2021–2025",
+      "src": "https://en.wikipedia.org/wiki/Hyundai_Ioniq_5"
+    },
+    "versions": [
+      {
+        "name": "SEL RWD",
+        "detail": "The 84.0-kWh long-range battery"
+      },
+      {
+        "name": "XRT",
+        "detail": "Off-road trim with 2 motors, from the 2025 model year",
+        "power": {
+          "hp": 320,
+          "note": "Dual motors",
+          "src": "https://en.wikipedia.org/wiki/Hyundai_Ioniq_5"
+        }
+      },
+      {
+        "name": "Ioniq 5 N",
+        "detail": "Makes 601 hp normally; $59,900 before destination",
+        "power": {
+          "hp": 641,
+          "note": "With N Grin Boost, for 10 seconds",
+          "src": "https://en.wikipedia.org/wiki/Hyundai_Ioniq_5"
+        },
+        "top": {
+          "mph": 162,
+          "kind": "claimed",
+          "note": "260 km/h",
+          "src": "https://en.wikipedia.org/wiki/Hyundai_Ioniq_5"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Genesis GV60",
+        "id": "genesis-gv60"
+      }
+    ],
+    "quick": "Hyundai's first car on its E-GMP electric platform, a square-cut crossover that was World Car of the Year for 2022 and led to the 641-hp Ioniq 5 N.",
+    "story": [
+      "Hyundai revealed the Ioniq 5 on February 23, 2021, as the first model on its Electric Global Modular Platform, or E-GMP, which uses an 800-volt system. Batteries have ranged from 58 kWh to 84 kWh, and the car won 3 of the 2022 World Car Awards: World Car of the Year, World Electric Vehicle of the Year and World Car Design of the Year. A facelift was revealed on March 3, 2024, and an off-road XRT with 320 hp followed for the 2025 model year.",
+      "Hyundai began building the Ioniq 5 for the US at its new Metaplant America in Bryan County, Georgia, in 2024, alongside production in Ulsan, South Korea, and US sales reached 47,039 in 2025. The range now runs from a $35,000 SE Standard Range to the Ioniq 5 N, which makes 601 hp, or 641 hp for 10 seconds with N Grin Boost, and tops out at 162 mph (260 km/h). The gray Ioniq 5 XRT in the photo sat on Hyundai's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A gray Ioniq 5 XRT at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "hyundai-ioniq-6",
+    "family": null,
+    "name": "Hyundai Ioniq 6",
+    "aka": [
+      "IONIQ 6",
+      "Ioniq 6 N"
+    ],
+    "make": "Hyundai",
+    "maker": "Hyundai Motor Company (Asan, South Korea)",
+    "country": "South Korea",
+    "years": "2022–present",
+    "start": 2022,
+    "end": null,
+    "shop": null,
+    "body": "4-door electric sedan",
+    "engine": "1 or 2 electric motors",
+    "drive": "Rear-wheel drive or all-wheel drive",
+    "gearbox": "Single-speed",
+    "specsFor": "2025 Ioniq 6 SE Standard Range, 53.0-kWh battery",
+    "power": {
+      "hp": 149,
+      "note": "With 258 lb-ft",
+      "src": "https://www.edmunds.com/hyundai/ioniq-6/2025/features-specs/"
+    },
+    "weight": {
+      "kg": 1785,
+      "lb": 3935,
+      "note": "Curb",
+      "src": "https://www.edmunds.com/hyundai/ioniq-6/2025/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced figure for this version"
+    },
+    "top": {
+      "na": "No sourced figure for this version"
+    },
+    "mpg": {
+      "combined": 135,
+      "city": 151,
+      "hwy": 120,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "EPA, 2025 SE Standard Range, with 240 miles of range (via Edmunds)",
+      "src": "https://www.edmunds.com/hyundai/ioniq-6/2025/features-specs/"
+    },
+    "built": {
+      "count": 35741,
+      "approx": false,
+      "note": "US sales, 2023–2025",
+      "src": "https://en.wikipedia.org/wiki/Hyundai_Ioniq_6"
+    },
+    "versions": [
+      {
+        "name": "SE Standard Range",
+        "detail": "Single motor and the 53.0-kWh battery"
+      },
+      {
+        "name": "AWD Long Range",
+        "detail": "Dual motors and a 77.4-kWh battery, before the facelift",
+        "power": {
+          "hp": 321,
+          "note": "",
+          "src": "https://en.wikipedia.org/wiki/Hyundai_Ioniq_6"
+        }
+      },
+      {
+        "name": "Ioniq 6 N",
+        "detail": "Makes 601 hp normally; US sales start in spring 2027",
+        "power": {
+          "hp": 641,
+          "note": "With N Grin Boost, for up to 10 seconds",
+          "src": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001068"
+        },
+        "zero60": {
+          "sec": 3.2,
+          "kind": "claimed",
+          "note": "Hyundai's estimate, with N Launch Control and N Grin Boost",
+          "src": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001068"
+        },
+        "top": {
+          "mph": 160,
+          "kind": "claimed",
+          "note": "Hyundai's figure",
+          "src": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001068"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "quick": "Hyundai's streamlined electric sedan, with a drag coefficient of just 0.21, named World Car of the Year for 2023, and the basis of the 641-hp Ioniq 6 N.",
+    "story": [
+      "Based on the Prophecy concept of 2020, the Ioniq 6 was unveiled at the Busan motor show in July 2022 on the same E-GMP platform as the Ioniq 5, and is built in Asan, South Korea. Its curved shape gives it a drag coefficient of 0.21. It was named World Car of the Year for 2023. Versions ran from a 149-hp, 53-kWh single-motor car to a 321-hp dual-motor model, and a facelift with new front and rear ends was revealed at the Seoul Mobility Show on April 3, 2025.",
+      "The Ioniq 6 N followed at the Goodwood Festival of Speed on July 10, 2025. Like the Ioniq 5 N, it makes 601 hp, or 641 hp for up to 10 seconds with N Grin Boost, from an 84.0-kWh battery, with 568 lb-ft. Hyundai quotes about 3.2 seconds to 60 mph and up to 160 mph. It made its North American debut at the Los Angeles show in November 2025, and its US launch has since moved to spring 2027. Hyundai sold 10,478 Ioniq 6s in the US in 2025. The light-blue Ioniq 6 N in the photo was back on Hyundai's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A light-blue Ioniq 6 N at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "hyundai-elantra-cn8",
+    "family": null,
+    "name": "Hyundai Elantra (CN8)",
+    "aka": [
+      "Hyundai Avante",
+      "Elantra Hybrid"
+    ],
+    "make": "Hyundai",
+    "maker": "Hyundai Motor Company",
+    "country": "South Korea",
+    "years": "2026–present",
+    "start": 2026,
+    "end": null,
+    "shop": null,
+    "body": "4-door compact sedan",
+    "engine": "2.0-liter inline-4 or 1.6-liter inline-4 hybrid",
+    "drive": "Front-wheel drive",
+    "gearbox": "IVT (Hyundai's CVT); 6-speed dual-clutch in the hybrid",
+    "specsFor": "2027 Elantra, 2.0 gas",
+    "power": {
+      "hp": 147,
+      "note": "With 132 lb-ft",
+      "src": "https://www.autoevolution.com/news/2027-hyundai-elantra-officially-unveiled-in-los-angeles-it-s-longer-wider-taller-smarter-278696.html"
+    },
+    "weight": {
+      "na": "No published curb weight yet"
+    },
+    "zero60": {
+      "na": "No road test yet"
+    },
+    "top": {
+      "na": "Hyundai hasn't published one"
+    },
+    "mpg": {
+      "na": "No EPA rating yet"
+    },
+    "built": {
+      "na": "Korean sales began in August 2026; no totals yet"
+    },
+    "versions": [
+      {
+        "name": "2.0 gas",
+        "detail": "Carried over from the last Elantra"
+      },
+      {
+        "name": "Hybrid",
+        "detail": "Sold as a 2028 model in the US, with a 6-speed dual-clutch",
+        "power": {
+          "hp": 155,
+          "note": "Combined",
+          "src": "https://www.autoevolution.com/news/2027-hyundai-elantra-officially-unveiled-in-los-angeles-it-s-longer-wider-taller-smarter-278696.html"
+        }
+      },
+      {
+        "name": "Elantra N",
+        "detail": "Planned, with a new turbocharged 2.5-liter 4-cylinder"
+      }
+    ],
+    "predecessor": {
+      "name": "Hyundai Elantra (CN7)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The eighth-generation Elantra, revealed in Busan in June 2026 and shown for North America at the 2026 Los Angeles Auto Show: bigger and sharper-edged, with a 147-hp 2.0 and a new 155-hp hybrid.",
+    "story": [
+      "Hyundai unveiled the eighth-generation Elantra, sold as the Avante in Korea, at the Busan International Mobility Show on June 26, 2026, and Korean sales began that August. Compared with the outgoing car, it is 3.4 inches (85 mm) longer, 1.2 inches (30 mm) wider and 0.4 inches (10 mm) taller, on a wheelbase 1.2 inches longer. Hyundai calls the look Art of Steel: the front end takes its cue from the Ioniq V concept, and the lights form an H.",
+      "For North America, Hyundai unveiled it at the Los Angeles Auto Show in November 2026, near its US headquarters. The gas car keeps a 147-hp, 2.0-liter 4-cylinder with Hyundai's IVT, a CVT, and a new hybrid, sold as a 2028 model in the US, makes 155 hp through a 6-speed dual-clutch. An Elantra N with a new turbocharged 2.5-liter is planned. Inside, a 12.9-inch touchscreen runs Pleos Connect, with physical knobs for the climate and audio. The new Elantra reaches the US in 2027, with prices still to come; Hyundai sold 148,200 Elantras in the US in 2025. The gray Elantra in the photo sat among the new cars on Hyundai's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A gray 2027 Elantra at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "genesis-gv80",
+    "family": null,
+    "name": "Genesis GV80",
+    "aka": [
+      "GV80 Coupe"
+    ],
+    "make": "Genesis",
+    "maker": "Hyundai Motor Group (Ulsan, South Korea)",
+    "country": "South Korea",
+    "years": "2020–present",
+    "start": 2020,
+    "end": null,
+    "shop": null,
+    "body": "4-door midsize luxury SUV, also as a coupe-SUV",
+    "engine": "2.5-liter turbo inline-4 or 3.5-liter turbo V6",
+    "drive": "Rear-wheel drive or all-wheel drive",
+    "gearbox": "8-speed automatic",
+    "specsFor": "2026 GV80 3.5T Prestige AWD",
+    "power": {
+      "hp": 375,
+      "note": "3.5T V6, with 391 lb-ft",
+      "src": "https://www.edmunds.com/genesis/gv80/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2418,
+      "lb": 5330,
+      "note": "Curb, 3.5T Prestige AWD, as listed by Edmunds",
+      "src": "https://www.edmunds.com/genesis/gv80/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Genesis hasn't published one"
+    },
+    "mpg": {
+      "combined": 19,
+      "city": 16,
+      "hwy": 22,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 3.5T Prestige AWD (via Edmunds)",
+      "src": "https://www.edmunds.com/genesis/gv80/2026/features-specs/"
+    },
+    "built": {
+      "count": 83352,
+      "approx": false,
+      "note": "US sales, 2020–2024",
+      "src": "https://en.wikipedia.org/wiki/Genesis_GV80"
+    },
+    "versions": [
+      {
+        "name": "3.5T",
+        "detail": "Turbo V6"
+      },
+      {
+        "name": "2.5T",
+        "detail": "Turbo 4-cylinder",
+        "power": {
+          "hp": 300,
+          "note": "",
+          "src": "https://en.wikipedia.org/wiki/Genesis_GV80"
+        }
+      },
+      {
+        "name": "GV80 Coupe 3.5T e-S/C",
+        "detail": "Adds a 48-volt electric supercharger",
+        "power": {
+          "hp": 409,
+          "note": "",
+          "src": "https://en.wikipedia.org/wiki/Genesis_GV80"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "quick": "Genesis's first SUV, launched in 2020 on a rear-wheel-drive platform with turbo 4- and 6-cylinder engines, and since 2023 also offered as the sleeker GV80 Coupe.",
+    "story": [
+      "Previewed by a concept at the 2017 New York auto show, the GV80 was unveiled in January 2020 as Genesis's first SUV. It rides on Hyundai's rear-wheel-drive M3 platform and is built in Ulsan, South Korea. US sales began in November 2020 with a 300-hp, 2.5-liter turbo 4-cylinder and a 375-hp, 3.5-liter turbo V6; Korea also got a diesel.",
+      "A facelift and a new body, the GV80 Coupe, were unveiled together on September 27, 2023. The Coupe's top engine adds a 48-volt electric supercharger to the 3.5 turbo for 409 hp. US sales of the GV80 reached 24,301 in 2024, and a 2026 GV80 2.5T starts at $57,700. The green GV80 in the photo sat on Genesis's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A green GV80 at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "genesis-gv70",
+    "family": null,
+    "name": "Genesis GV70",
+    "aka": [
+      "Electrified GV70"
+    ],
+    "make": "Genesis",
+    "maker": "Hyundai Motor Group (Ulsan, South Korea; Montgomery, Alabama)",
+    "country": "South Korea / United States",
+    "years": "2020–present",
+    "start": 2020,
+    "end": null,
+    "shop": null,
+    "body": "4-door compact luxury SUV",
+    "engine": "2.5-liter turbo inline-4, 3.5-liter turbo V6 or 2 electric motors",
+    "drive": "All-wheel drive",
+    "gearbox": "8-speed automatic; single-speed (Electrified)",
+    "specsFor": "2026 GV70 2.5T Advanced AWD",
+    "power": {
+      "hp": 300,
+      "note": "2.5T, with 311 lb-ft",
+      "src": "https://www.edmunds.com/genesis/gv70/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1965,
+      "lb": 4332,
+      "note": "Curb, 2.5T Advanced",
+      "src": "https://www.edmunds.com/genesis/gv70/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Genesis hasn't published one"
+    },
+    "mpg": {
+      "combined": 22,
+      "city": 20,
+      "hwy": 26,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 2.5T Advanced AWD (via Edmunds)",
+      "src": "https://www.edmunds.com/genesis/gv70/2026/features-specs/"
+    },
+    "built": {
+      "count": 81134,
+      "approx": false,
+      "note": "US sales of the gas GV70, 2021–2024",
+      "src": "https://en.wikipedia.org/wiki/Genesis_GV70"
+    },
+    "versions": [
+      {
+        "name": "2.5T",
+        "detail": "Turbo 4-cylinder"
+      },
+      {
+        "name": "3.5T",
+        "detail": "Turbo V6",
+        "power": {
+          "hp": 375,
+          "note": "",
+          "src": "https://en.wikipedia.org/wiki/Genesis_GV70"
+        }
+      },
+      {
+        "name": "Electrified GV70",
+        "detail": "Battery grew from 77.4 to 84 kWh in 2024",
+        "power": {
+          "hp": 429,
+          "note": "Dual motors",
+          "src": "https://en.wikipedia.org/wiki/Genesis_GV70"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "quick": "Genesis's compact luxury SUV, launched in December 2020 and named MotorTrend's SUV of the Year for 2022, with turbo 4- and 6-cylinder engines and an electric version.",
+    "story": [
+      "Genesis launched the GV70 on December 8, 2020, with a film streamed online, as a smaller sister to the GV80. It uses the same pair of engines: a 300-hp, 2.5-liter turbo 4-cylinder and a 375-hp, 3.5-liter turbo V6. MotorTrend named it its SUV of the Year for 2022. The Electrified GV70, revealed at Auto Guangzhou on November 19, 2021, has 2 motors and 429 hp, and its battery grew from 77.4 kWh to 84 kWh in 2024.",
+      "A facelift was unveiled on April 26, 2024. GV70s for the US are built in Montgomery, Alabama, as well as in Ulsan, South Korea. US sales of the gas GV70 reached 26,944 in 2024, and a 2026 GV70 2.5T starts at $48,985. The gray GV70 in the photo sat on Genesis's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A gray GV70 at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "genesis-g70",
+    "family": null,
+    "name": "Genesis G70",
+    "aka": [
+      "G70 Shooting Brake"
+    ],
+    "make": "Genesis",
+    "maker": "Hyundai Motor Group (Ulsan, South Korea)",
+    "country": "South Korea",
+    "years": "2017–present",
+    "start": 2017,
+    "end": null,
+    "shop": null,
+    "body": "4-door compact sports sedan; also a wagon outside the US",
+    "engine": "2.0- or 2.5-liter turbo inline-4 or 3.3-liter turbo V6",
+    "drive": "Rear-wheel drive or all-wheel drive",
+    "gearbox": "8-speed automatic; 6-speed manual until 2021",
+    "specsFor": "2026 G70 3.3T Sport Prestige AWD",
+    "power": {
+      "hp": 368,
+      "note": "3.3T V6, with 376 lb-ft",
+      "src": "https://www.edmunds.com/genesis/g70/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1843,
+      "lb": 4063,
+      "note": "Curb, 3.3T Sport Prestige AWD",
+      "src": "https://www.edmunds.com/genesis/g70/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Genesis hasn't published one"
+    },
+    "mpg": {
+      "combined": 19,
+      "city": 17,
+      "hwy": 23,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 3.3T Sport Prestige AWD (via Edmunds)",
+      "src": "https://www.edmunds.com/genesis/g70/2026/features-specs/"
+    },
+    "built": {
+      "count": 81480,
+      "approx": false,
+      "note": "US sales, 2018–2025",
+      "src": "https://en.wikipedia.org/wiki/Genesis_G70"
+    },
+    "versions": [
+      {
+        "name": "3.3T",
+        "detail": "Turbo V6; 365 hp before the facelift"
+      },
+      {
+        "name": "2.5T",
+        "detail": "Replaced the 2.0T from 2023",
+        "power": {
+          "hp": 300,
+          "note": "",
+          "src": "https://en.wikipedia.org/wiki/Genesis_G70"
+        }
+      },
+      {
+        "name": "2.0T",
+        "detail": "Offered with a 6-speed manual and rear drive in North America until the 2022 model year",
+        "power": {
+          "hp": 252,
+          "note": "",
+          "src": "https://en.wikipedia.org/wiki/Genesis_G70"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "quick": "Genesis's compact rear-drive sports sedan, which won both MotorTrend Car of the Year and North American Car of the Year for 2019, and was once offered with a manual.",
+    "story": [
+      "Genesis launched the G70 in Seoul's Olympic Park on September 15, 2017. Built in Ulsan on Hyundai's rear-wheel-drive M2 platform, it arrived with a 252-hp, 2.0-liter turbo 4-cylinder and a 365-hp, 3.3-liter turbo V6, and in North America the rear-drive 2.0 could be had with a 6-speed manual. It won the 2019 MotorTrend Car of the Year and the 2019 North American Car of the Year.",
+      "A facelift was announced on September 8, 2020, and reached the US as a 2022 model, the year the manual was dropped; the V6 rose to 368 hp. A wagon, the G70 Shooting Brake, was added for Europe in 2021, and a 300-hp, 2.5-liter turbo replaced the 2.0 from 2023. US sales were 10,863 in 2025, and a 2026 G70 2.5T starts at $43,450. The white G70 in the photo sat on Genesis's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A white G70 at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "genesis-g80-rg3",
+    "family": null,
+    "name": "Genesis G80 (RG3)",
+    "aka": [
+      "Electrified G80"
+    ],
+    "make": "Genesis",
+    "maker": "Hyundai Motor Group (Ulsan, South Korea)",
+    "country": "South Korea",
+    "years": "2020–present",
+    "start": 2020,
+    "end": null,
+    "shop": null,
+    "body": "4-door midsize luxury sedan",
+    "engine": "2.5-liter turbo inline-4 or 3.5-liter turbo V6; electric until 2025",
+    "drive": "Rear-wheel drive or all-wheel drive",
+    "gearbox": "8-speed automatic",
+    "specsFor": "G80 3.5T Sport Prestige AWD",
+    "power": {
+      "hp": 375,
+      "note": "3.5T V6, with 391 lb-ft",
+      "src": "https://www.edmunds.com/genesis/g80/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2095,
+      "lb": 4619,
+      "note": "Curb, 3.5T Sport Prestige",
+      "src": "https://www.edmunds.com/genesis/g80/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Genesis hasn't published one"
+    },
+    "mpg": {
+      "combined": 19,
+      "city": 16,
+      "hwy": 24,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2025 3.5T Sport Prestige (via Edmunds)",
+      "src": "https://www.edmunds.com/genesis/g80/2025/features-specs/"
+    },
+    "built": {
+      "count": 18084,
+      "approx": false,
+      "note": "US sales of the gas G80, 2021–2024",
+      "src": "https://en.wikipedia.org/wiki/Genesis_G80"
+    },
+    "versions": [
+      {
+        "name": "3.5T",
+        "detail": "Turbo V6"
+      },
+      {
+        "name": "2.5T",
+        "detail": "Turbo 4-cylinder",
+        "power": {
+          "hp": 300,
+          "note": "",
+          "src": "https://en.wikipedia.org/wiki/Genesis_G80"
+        }
+      },
+      {
+        "name": "Electrified G80",
+        "detail": "Dual motors; dropped in August 2025",
+        "power": {
+          "hp": 365,
+          "note": "",
+          "src": "https://en.wikipedia.org/wiki/Genesis_G80"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Genesis G80 (DH)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The third-generation G80, Genesis's midsize luxury sedan since 2020, with turbo 4- and 6-cylinder engines; an electric version ran until 2025.",
+    "story": [
+      "The G80 began as the second-generation Hyundai Genesis sedan and took its new name in 2016, when Genesis became Hyundai's separate luxury division. The third generation was revealed in an online livestream on March 30, 2020, and went on sale in the US that summer. Built in Ulsan, South Korea, it uses the same 300-hp, 2.5-liter turbo 4-cylinder and 375-hp, 3.5-liter turbo V6 as the GV80.",
+      "A facelift was revealed on December 14, 2023, for the 2024 model year. The Electrified G80, with 2 motors and 365 hp, found few buyers in the US, 77 in the first half of 2025, and Genesis dropped it that August. US sales of the gas G80 were 3,758 in 2024, and a 2026 G80 2.5T AWD starts at $58,450. The dark gray G80 in the photo sat on Genesis's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A dark gray G80 at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "genesis-gv90",
+    "family": null,
+    "name": "Genesis GV90",
+    "aka": [
+      "GV90 Neolun",
+      "Genesis Neolun"
+    ],
+    "make": "Genesis",
+    "maker": "Hyundai Motor Group (Ulsan, South Korea)",
+    "country": "South Korea",
+    "years": "2026–present",
+    "start": 2026,
+    "end": null,
+    "shop": null,
+    "body": "4-door full-size electric SUV",
+    "engine": "2 electric motors",
+    "drive": "All-wheel drive",
+    "gearbox": "Single-speed",
+    "specsFor": "GV90, Genesis's figures",
+    "power": {
+      "hp": 657,
+      "note": "With 590 lb-ft",
+      "src": "https://www.motor1.com/news/805518/2027-genesis-gv90-horsepower-price-details/"
+    },
+    "weight": {
+      "na": "Genesis hasn't published a curb weight"
+    },
+    "zero60": {
+      "na": "Genesis hasn't published one"
+    },
+    "top": {
+      "na": "Genesis hasn't published one"
+    },
+    "mpg": {
+      "na": "No EPA rating yet; Genesis estimates about 311 miles of range for the 7-seater"
+    },
+    "built": {
+      "na": "Launched in Korea in November 2026; no totals yet"
+    },
+    "versions": [
+      {
+        "name": "GV90",
+        "detail": "Seats 7; about 311 miles of range, per Genesis"
+      },
+      {
+        "name": "GV90 Neolun",
+        "detail": "Coach doors; up to 286 miles (460 km) of range on 24-inch wheels, per Genesis"
+      },
+      {
+        "name": "Neolun Executive Suite",
+        "detail": "Seats 4"
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "quick": "Genesis's flagship electric SUV, 208.1 inches long with a 123.5-kWh battery and 657 hp, also offered as the GV90 Neolun with rear-hinged coach doors.",
+    "story": [
+      "The GV90 grew out of the Neolun concept that Genesis showed at the New York and Busan auto shows in 2024. The production model was unveiled on August 19, 2026, in South Korea and at San Francisco's Palace of Fine Arts at the same time. It is built in Hyundai's new EV plant in Ulsan, on the eMP platform rather than the E-GMP under the GV60. It is 208.1 inches (5,285 mm) long on a 127.8-inch wheelbase, and its 2 motors give 657 hp and 590 lb-ft from a 123.5-kWh battery, the largest in any Hyundai Motor Group EV so far.",
+      "The Neolun versions add the Neolun Arch Gate, rear-hinged coach doors with no pillar between front and rear, and the Executive Suite has just 4 seats. Genesis estimates about 311 miles (500 km) of range for the 7-seater. It launched in Korea on November 10, 2026, priced from 139.5 million won (about $104,000) for the 7-seater and 189.9 million won (about $141,500) for the Neolun, and the US launch is due in early 2027. The white GV90 in the photo sat on Genesis's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A white GV90 at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "genesis-gv60",
+    "family": null,
+    "name": "Genesis GV60",
+    "aka": [
+      "GV60 Magma"
+    ],
+    "make": "Genesis",
+    "maker": "Hyundai Motor Group (Ulsan, South Korea)",
+    "country": "South Korea",
+    "years": "2021–present",
+    "start": 2021,
+    "end": null,
+    "shop": null,
+    "body": "4-door electric compact crossover",
+    "engine": "1 or 2 electric motors",
+    "drive": "Rear-wheel drive or all-wheel drive",
+    "gearbox": "Single-speed",
+    "specsFor": "2026 GV60 Advanced AWD",
+    "power": {
+      "hp": 314,
+      "note": "With 446 lb-ft",
+      "src": "https://www.edmunds.com/genesis/gv60/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2173,
+      "lb": 4791,
+      "note": "Curb",
+      "src": "https://www.edmunds.com/genesis/gv60/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Genesis hasn't published one"
+    },
+    "mpg": {
+      "combined": 96,
+      "city": 102,
+      "hwy": 89,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "EPA, 2026 GV60, with 267 miles of range (via Edmunds)",
+      "src": "https://www.edmunds.com/genesis/gv60/2026/features-specs/"
+    },
+    "built": {
+      "count": 7856,
+      "approx": false,
+      "note": "US sales, 2022–2024",
+      "src": "https://en.wikipedia.org/wiki/Genesis_GV60"
+    },
+    "versions": [
+      {
+        "name": "Advanced AWD",
+        "detail": "Dual motors and an 84.0-kWh battery"
+      },
+      {
+        "name": "Performance AWD",
+        "detail": "The quickest GV60 before the Magma",
+        "power": {
+          "hp": 429,
+          "note": "",
+          "src": "https://en.wikipedia.org/wiki/Genesis_GV60"
+        }
+      },
+      {
+        "name": "GV60 Magma",
+        "detail": "About 600 hp normally; from $69,950",
+        "power": {
+          "hp": 641,
+          "note": "With Boost",
+          "src": "https://www.theautochannel.com/news/2026/07/29/1697666-genesis-reveals-u-s-pricing-for-gv60-magma-brand-s.html"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Hyundai Ioniq 5",
+        "id": "hyundai-ioniq-5"
+      }
+    ],
+    "quick": "Genesis's first model on Hyundai's E-GMP electric platform, a compact crossover that can recognize its driver's face, and the base for the 641-hp GV60 Magma, the brand's first high-performance car.",
+    "story": [
+      "Revealed on August 19, 2021, the GV60 was Genesis's first model on E-GMP, the platform under the Hyundai Ioniq 5 and Kia EV6, and it is built in Ulsan, South Korea. Its Face Connect system recognizes the driver's face to unlock the doors and set the seat, steering wheel and mirrors. Outputs run from 225 hp with 1 motor to 429 hp for the dual-motor Performance, and a facelift was announced on January 6, 2025.",
+      "The GV60 Magma, revealed on November 20, 2025, is Genesis's first high-performance model. Its 2 motors make about 600 hp, or up to 641 hp with Boost. US pricing, announced on July 29, 2026, starts at $69,950, with sales first at select retailers in California and New York. A regular 2026 GV60 starts at $52,525. The orange GV60 Magma in the photo sat on Genesis's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "An orange GV60 Magma at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
   }
 ];

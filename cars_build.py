@@ -516,6 +516,126 @@ def fam_chip(label, val):
     return f'<span class="fc"><b>{esc(str(val))}</b> {esc(label)}</span>' if val else ""
 
 
+def supercar_link_row(c):
+    if not c.get("supercar"):
+        return ""
+    return ('<a class="lin" href="/cars/supercars/"><span class="dir">Timeline</span>'
+            '<span class="nm">The Supercar Timeline &middot; see its era</span><span class="go">&rarr;</span></a>')
+
+
+DECADE_KICKERS = {
+    1930: "Before the word existed — the prewar royals.",
+    1950: "Racing cars with license plates.",
+    1960: "The horsepower diaspora: Britain, Italy, America.",
+    1970: "The poster era begins.",
+    1980: "Turbochargers and excess.",
+    1990: "The golden decade — everyone, everywhere, flat out.",
+    2000: "Analog's last stand.",
+    2010: "The hybrid arms race.",
+    2020: "A thousand horsepower, and counting.",
+}
+
+
+def supercars_page(cars, photos):
+    sc = sorted([c for c in cars if c.get("supercar")], key=lambda c: (c.get("start") or 0, c["name"]))
+    url = f"{SITE}/cars/supercars/"
+    makes = sorted({c["make"] for c in sc}, key=str.lower)
+    title = "The Supercar Timeline: every supercar in the Index, by decade — The Car Index"
+    desc = (f"All {len(sc)} supercars in the Carveyance Car Index on one timeline, {sc[0].get('start')} to today: "
+            "decade by decade, or filtered to a single make — every Bugatti, every Porsche, every McLaren side by side.")
+    chips = '<button class="mch on" data-make="">All makes</button>' + "".join(
+        f'<button class="mch" data-make="{esc(m)}">{esc(m)}</button>' for m in makes)
+    sections, last = [], None
+    for c in sc:
+        dec = (c.get("start") or 0) // 10 * 10
+        if dec != last:
+            if last is not None:
+                sections.append("</ol></section>")
+            kick = DECADE_KICKERS.get(dec, "")
+            sections.append(f'<section class="dsec" data-dec="{dec}"><h2 class="dk"><span>The {dec}s</span><small>{esc(kick)}</small></h2><ol class="ftl stl">')
+            last = dec
+        ph = photos[c["id"]]
+        img = f'<img src="{esc(ph["card"])}" alt="" loading="lazy"{img_style(c)}>' if ph.get("card") else ""
+        chipr = (fam_chip("hp", (c.get("power") or {}).get("hp")) +
+                 fam_chip("sec 0-60", (c.get("zero60") or {}).get("sec")) +
+                 fam_chip("mph top", (c.get("top") or {}).get("mph")) +
+                 fam_chip("built", num((c.get("built") or {}).get("count")) if (c.get("built") or {}).get("count") else None))
+        sections.append(f"""<li class="frow" data-make="{esc(c["make"])}">
+  <a class="fim" href="/cars/{esc(c["id"])}/">{img}</a>
+  <div class="fin">
+    <div class="fk">{esc(c["make"])} &middot; {esc(c.get("years", ""))}</div>
+    <h2><a href="/cars/{esc(c["id"])}/">{esc(c["name"])}</a></h2>
+    <p class="fq">{esc(c.get("quick", ""))}</p>
+    <div class="fchips">{chipr}</div>
+  </div>
+</li>""")
+    sections.append("</ol></section>")
+    style = """<style>
+.fhero{background:#141820;color:#fff;padding:72px 0 36px}
+.fhero .wrap{max-width:1060px;margin:0 auto;padding:0 20px}
+.fhero .crumb{font:500 13px/1 'DM Sans',sans-serif;opacity:.75}.fhero .crumb a{color:#fff;text-decoration:none}
+.fhero h1{font-family:'DM Serif Display',serif;font-size:clamp(30px,5vw,52px);margin:14px 0 10px}
+.fhero p{font:300 17px/1.55 'DM Sans',sans-serif;max-width:680px;opacity:.9;margin:0}
+.mchips{max-width:1060px;margin:0 auto;padding:22px 20px 0;display:flex;flex-wrap:wrap;gap:8px}
+.mch{font:500 13px/1 'DM Sans',sans-serif;background:#f0ede6;border:1px solid #e0dcd2;border-radius:999px;padding:9px 14px;color:#141820;cursor:pointer}
+.mch.on{background:#141820;color:#fff;border-color:#141820}
+.dsec{max-width:1060px;margin:0 auto;padding:0 20px}
+.dk{font-family:'DM Serif Display',serif;font-size:30px;margin:40px 0 4px;color:#141820;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap}
+.dk small{font:300 15px/1.4 'DM Sans',sans-serif;color:#6a6e76}
+.ftl{list-style:none;margin:0;padding:18px 0 10px;display:flex;flex-direction:column;gap:22px}
+.frow{display:grid;grid-template-columns:300px 1fr;gap:22px;align-items:start;border-bottom:1px solid #e5e2da;padding-bottom:22px}
+.frow.hid{display:none}
+.dsec.hid{display:none}
+.fim{display:block;aspect-ratio:3/2;overflow:hidden;border-radius:10px;background:#dcd8d0}
+.fim img{width:100%;height:100%;object-fit:cover;display:block}
+.fin .fk{font:600 12px/1 'Bebas Neue',sans-serif;letter-spacing:.14em;font-size:15px;color:#9a6a2f}
+.fin h2{font-family:'DM Serif Display',serif;font-size:24px;margin:6px 0 8px}.fin h2 a{color:#141820;text-decoration:none}
+.fq{font:300 15px/1.55 'DM Sans',sans-serif;color:#3c4048;margin:0 0 10px}
+.fchips{display:flex;flex-wrap:wrap;gap:8px}
+.fc{font:500 12px/1 'DM Sans',sans-serif;background:#f0ede6;border-radius:999px;padding:7px 11px;color:#141820}.fc b{font-weight:600}
+.tfoot{max-width:1060px;margin:0 auto;padding:10px 20px 56px;font:300 15px/1.6 'DM Sans',sans-serif;color:#6a6e76}
+@media(max-width:700px){.frow{grid-template-columns:1fr}}
+</style>"""
+    script = """<script>
+document.querySelectorAll('.mch').forEach(function(b){b.addEventListener('click',function(){
+  document.querySelectorAll('.mch').forEach(function(x){x.classList.remove('on')});
+  b.classList.add('on');
+  var m=b.dataset.make;
+  document.querySelectorAll('.frow[data-make]').forEach(function(r){r.classList.toggle('hid', m!=='' && r.dataset.make!==m)});
+  document.querySelectorAll('.dsec').forEach(function(s){s.classList.toggle('hid', !s.querySelector('.frow:not(.hid)'))});
+})});
+</script>"""
+    return f"""{head(title, desc, url)}
+{style}
+</head>
+<body>
+
+{nav()}
+
+{findbar()}
+
+<header class="fhero">
+  <div class="wrap">
+    <div class="crumb"><a href="/">Carveyance</a> &nbsp;/&nbsp; <a href="/cars/">The Car Index</a></div>
+    <h1>The Supercar Timeline</h1>
+    <p>Every supercar in the Index on one line, {sc[0].get("start")} to today — {len(sc)} cars, decade by decade. Tap a make to see its whole run side by side: every Bugatti, every Porsche, every McLaren. Every card opens the full page.</p>
+  </div>
+</header>
+
+<div class="mchips" role="group" aria-label="Filter by make">{chips}</div>
+
+{"".join(sections)}
+
+<p class="tfoot">A car joins the timeline when its page does — the Index grows, so does this line.</p>
+
+{FOOT}
+{script}
+<script src="/assets/js/cv-menu.js" defer></script>
+</body>
+</html>
+"""
+
+
 def family_page(fid, fam, photos):
     members = fam["members"]
     url = f"{SITE}/cars/family-{fid}/"
@@ -735,9 +855,10 @@ def car_page(c, cars, by_id, arts, photos):
         <div class="lh">The family tree</div>
         {lineage_row("Before it", c.get("predecessor"), by_id)}
         <div class="lin this"><span class="dir">This car</span><span class="nm">{esc(c["name"])}</span></div>
-        {"".join(lineage_row("Alongside", x, by_id) for x in c.get("alongside") or [])}
+        {"".join(lineage_row("Same era", x, by_id) for x in c.get("alongside") or [])}
         {lineage_row("After it", c.get("successor"), by_id)}
         {family_link_row(c)}
+        {supercar_link_row(c)}
         {compare_row(c, by_id)}
       </div>
       <dl class="facts">{facts_html}</dl>
@@ -990,6 +1111,10 @@ def main():
         f.write("const CARS_INDEX = " + json.dumps(data, ensure_ascii=False, indent=1) + ";\n")
     slim = [{"i": c["id"], "n": c["name"], "m": c["make"], "y": c.get("years", ""),
              "s": c.get("start") or 0, "a": " ".join(c.get("aka") or [])} for c in cars]
+    if any(c.get("supercar") for c in cars):
+        slim.append({"i": "supercars", "n": "The Supercar Timeline", "m": "",
+                     "y": str(sum(1 for c in cars if c.get("supercar"))) + " cars, by decade", "s": 9997,
+                     "a": "supercar supercars hypercar timeline halo exotic"})
     slim += [{"i": "family-" + fid, "n": "The " + fam["name"] + " family", "m": fam["members"][0]["make"] if fam["members"] else "",
               "y": str(len(fam["members"])) + " in the Index", "s": 9999, "a": ""} for fid, fam in sorted(FAMS.items())]
     for gid in sorted(os.listdir("guides_src")) if os.path.isdir("guides_src") else []:
@@ -1018,6 +1143,10 @@ def main():
     os.makedirs(os.path.join("cars", "compare"), exist_ok=True)
     open(os.path.join("cars", "compare", "index.html"), "w", encoding="utf-8").write(compare_page())
     keep.add("compare")
+    if any(c.get("supercar") for c in cars):
+        os.makedirs(os.path.join("cars", "supercars"), exist_ok=True)
+        open(os.path.join("cars", "supercars", "index.html"), "w", encoding="utf-8").write(supercars_page(cars, photos))
+        keep.add("supercars")
     for fid, fam in FAMS.items():
         if len(fam["members"]) < 2:
             continue

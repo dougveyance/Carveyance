@@ -13011,7 +13011,10 @@ const CARS = [
       "name": "Toyota Highlander (XU50)",
       "id": "toyota-highlander-xu50"
     },
-    "successor": null,
+    "successor": {
+      "name": "Toyota Highlander (fifth generation)",
+      "id": "toyota-highlander-5th-gen"
+    },
     "quick": "The fourth-generation Highlander: a 295-hp V6 until 2022, a 265-hp turbo 4-cylinder from 2023 and a 243-hp hybrid rated at up to 36 mpg. The 2026 is the last gas and hybrid Highlander.",
     "story": [
       "Built on Toyota's TNGA-K platform, the 2020 Highlander grew to 194.9 inches long and finally gained Apple CarPlay and Android Auto. It kept the 295-hp V6 and switched the hybrid to a 2.5-liter 4-cylinder rated at 36 mpg combined with front-wheel drive. The XSE arrived for 2021, and for 2023 a 2.4-liter turbo with 310 lb-ft replaced the V6. All-wheel drive became standard on hybrids for 2025 and on every model for 2026.",
@@ -23113,9 +23116,9 @@ const CARS = [
     "make": "Honda",
     "maker": "Honda",
     "country": "United States",
-    "years": "2025–present",
+    "years": "2025–2026",
     "start": 2025,
-    "end": null,
+    "end": 2026,
     "shop": {
       "cargurus": "d589"
     },
@@ -24199,7 +24202,10 @@ const CARS = [
       "name": "Honda Insight (second generation)",
       "id": "honda-insight-2nd-gen"
     },
-    "successor": null,
+    "successor": {
+      "name": "Honda Insight (fourth generation)",
+      "id": "honda-insight-4th-gen"
+    },
     "quick": "The third Insight, 2019–2022: a hybrid sedan on the Civic's platform, built in Indiana and rated at up to 52 mpg.",
     "story": [
       "The third Insight went on sale on June 29, 2018, as a 2019 model, at $22,830 ($30,000 in 2026 dollars). Unlike the earlier cars, it looks like an ordinary sedan; it shares its platform with the Civic and was built alongside it in Greensburg, Indiana. A 1.5-liter Atkinson-cycle engine and Honda's 2-motor hybrid system make 151 hp, with no conventional gearbox, and the EPA rated the LX and EX at 52 mpg combined.",
@@ -57428,7 +57434,10 @@ const CARS = [
       "name": "GMC Sierra (K2XX)",
       "id": "gmc-sierra-k2xx"
     },
-    "successor": null,
+    "successor": {
+      "name": "GMC Sierra (sixth generation)",
+      "id": "gmc-sierra-6th-gen"
+    },
     "alongside": [
       {
         "name": "GMC Sierra EV",
@@ -69773,5 +69782,280 @@ const CARS = [
       "caption": "A Purosangue in Beverly Hills Police livery at the 2026 Los Angeles Auto Show"
     },
     "match": []
+  },
+  {
+    "id": "toyota-highlander-5th-gen",
+    "family": {"id": "toyota-highlander", "name": "Toyota Highlander"},
+    "name": "Toyota Highlander (fifth generation)",
+    "aka": [
+      "Highlander EV",
+      "Highlander BEV",
+      "2028 Highlander",
+      "Highlander XLE",
+      "Highlander Limited"
+    ],
+    "make": "Toyota",
+    "maker": "Toyota",
+    "country": "United States",
+    "years": "2028–present",
+    "start": 2028,
+    "end": null,
+    "shop": {"cargurus": "d298"},
+    "body": "3-row midsize electric SUV",
+    "engine": "Battery-electric: 1 motor and a 77.0 kWh battery, or 2 motors and a 77.0 or 95.8 kWh battery",
+    "drive": "Front-wheel drive (XLE) or all-wheel drive",
+    "gearbox": "Single-speed reduction gear",
+    "specsFor": "2028 Toyota Highlander Limited AWD, 95.8 kWh battery, US market (Toyota's figures)",
+    "power": {"hp": 338, "note": "Total system output, all-wheel drive (front-wheel drive: 221 hp)", "src": "https://pressroom.toyota.com/elevated-style-meets-modern-power-in-the-next-generation-2028-toyota-highlander/"},
+    "weight": {"na": "No curb weight from Toyota yet"},
+    "zero60": {"na": "No figure from Toyota yet"},
+    "top": {"na": "No US figure from Toyota"},
+    "mpg": {"na": "Not yet on fueleconomy.gov; Toyota estimates 315 miles of range"},
+    "versions": [
+      {
+        "name": "AWD",
+        "detail": "2 motors, 77.0 or 95.8 kWh battery"
+      },
+      {
+        "name": "FWD",
+        "detail": "1 motor, 77.0 kWh battery, XLE only",
+        "specsFor": "2028 Toyota Highlander XLE FWD, 77.0 kWh battery, US market (Toyota's figures)",
+        "power": {
+          "hp": 221,
+          "note": "Total system output, 198 lb-ft",
+          "src": "https://pressroom.toyota.com/elevated-style-meets-modern-power-in-the-next-generation-2028-toyota-highlander/"
+        },
+        "weight": {
+          "na": "No curb weight from Toyota yet"
+        },
+        "zero60": {
+          "na": "No figure from Toyota yet"
+        },
+        "top": {
+          "na": "No US figure from Toyota"
+        },
+        "mpg": {
+          "na": "Not yet on fueleconomy.gov; Toyota estimates 287 miles of range"
+        }
+      }
+    ],
+    "built": {"na": "Not on sale yet"},
+    "predecessor": {"name": "Toyota Highlander (XU70)", "id": "toyota-highlander-xu70"},
+    "successor": null,
+    "quick": "The fifth Highlander drops the engine entirely: a 7-seat electric SUV built in Kentucky, with as much as 338 hp and an estimated 315 miles of range, due in early 2027.",
+    "story": [
+      "Toyota revealed the fifth-generation Highlander in February 2026 as a 2027 model and has since moved it to the 2028 model year; either way, it is the first Highlander with no engine at all. It rides on a modified version of the TNGA-K platform under the old car, with the wheelbase stretched from 112 to 120.1 inches, and it is built in Georgetown, Kentucky, with batteries from Toyota's new plant in Liberty, North Carolina. The XLE has a 77.0 kWh battery and either front-wheel drive with 221 hp or 2 motors, all-wheel drive and 338 hp; the 95.8 kWh pack is optional on the XLE AWD and standard on the Limited, which Toyota estimates will go 315 miles on a charge.",
+      "That leaves gas and hybrid power to the Grand Highlander and hands Toyota's best-known 3-row name to the electric car. It charges through a NACS port, from 10% to 80% in about 30 minutes in ideal conditions, seats up to 7 with second-row captain's chairs or an optional bench, and is the first Toyota sold in the US that can run appliances from its battery. Inside are a 14-inch touchscreen, a 12.3-inch driver's display and a glass roof Toyota calls the largest in its lineup. Deliveries are due to start in early 2027 for the all-wheel-drive models and in mid-2027 for the XLE FWD, with prices still to come."
+    ],
+    "articles": [],
+    "photo": {"credit": "Carveyance", "caption": "The 2028 Highlander, electric and Kentucky-built, at the 2026 LA Auto Show"},
+    "match": [
+      "Toyota Highlander"
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/toyota-highlander/",
+      "title": "The Toyota Highlander Buyer's Guide",
+      "blurb": "Which year and engine to buy, V6, turbo or hybrid, and the used-car checklist with the recalls to check, in 6 chapters."
+    }
+  },
+  {
+    "id": "honda-insight-4th-gen",
+    "family": {"id": "honda-insight", "name": "Honda Insight"},
+    "name": "Honda Insight (fourth generation)",
+    "aka": [
+      "2026 Insight",
+      "Insight EV"
+    ],
+    "make": "Honda",
+    "maker": "Honda",
+    "country": "China",
+    "years": "2026–present",
+    "start": 2026,
+    "end": null,
+    "shop": {
+      "cargurus": "d591"
+    },
+    "body": "Compact electric crossover SUV, sold in Japan",
+    "engine": "Electric motor, 68.8 kWh battery",
+    "drive": "Front-wheel drive",
+    "gearbox": "Single-speed reduction gear",
+    "specsFor": "2026 Honda Insight, Japan market (Honda's figures)",
+    "power": {
+      "hp": 201,
+      "note": "150 kW (204 PS), 310 Nm",
+      "src": "https://www.honda.co.jp/factbook/auto/INSIGHT/202604/4260416-insight.pdf"
+    },
+    "weight": {
+      "kg": 1770,
+      "note": "Curb weight, Honda's figure",
+      "src": "https://www.honda.co.jp/factbook/auto/INSIGHT/202604/4260416-insight.pdf"
+    },
+    "zero60": {
+      "na": "No figure from Honda"
+    },
+    "top": {
+      "na": "No figure from Honda"
+    },
+    "mpg": {
+      "na": "Not sold in the US, so no EPA rating; 535 km (332 miles) of range on Japan's WLTC cycle"
+    },
+    "built": {
+      "count": 3000,
+      "approx": false,
+      "note": "Honda's planned limited run for Japan",
+      "src": "https://global.honda/en/newsroom/news/2026/4260416eng-insight.html"
+    },
+    "predecessor": {
+      "name": "Honda Insight (third generation)",
+      "id": "honda-insight-3rd-gen"
+    },
+    "successor": null,
+    "quick": "The fourth Insight is an electric crossover built in China for Japan: 201 hp, a 68.8 kWh battery, 535 km (332 miles) of WLTC range and a limited run of 3,000.",
+    "story": [
+      "Honda revived the Insight name in March 2026, launched the car on April 16 and kept almost nothing else. The first Insight, in 1999, was Honda's first mass-production hybrid, and the next 2 stayed hybrids; the fourth is a battery-electric crossover, made in China and a near twin of the e:NS2 that Honda sells there. A 150-kW (201-hp) motor drives the front wheels, the 68.8 kWh battery is rated at 535 km (332 miles) on Japan's WLTC cycle, and it weighs 3,902 lb (1,770 kg), about 825 lb more than a 2019 Insight Touring.",
+      "It went on sale in Japan on April 17 at ¥5,500,000, in a limited run of 3,000 cars, and a DC fast charger takes it from the low-battery warning to 80% in about 40 minutes. Honda gave it 12 Bose speakers, radiant heater panels whose automatic mode notices when someone is sitting in the back, and an optional connector that runs appliances at up to 1,500 W. It is not sold in the US, where the Insight story ended with the hybrid sedan in 2022."
+    ],
+    "articles": [],
+    "photo": null,
+    "match": [
+      "Honda Insight"
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/honda-insight/",
+      "title": "The Honda Insight Buyer's Guide",
+      "blurb": "The 2019–2022 hybrid sedan trim by trim, and the used checklist with the recalls and hybrid checks, in 2 chapters."
+    }
+  },
+  {
+    "id": "gmc-sierra-6th-gen",
+    "family": {"id": "gmc-sierra", "name": "GMC Sierra"},
+    "name": "GMC Sierra (sixth generation)",
+    "aka": [
+      "2027 Sierra 1500",
+      "Next-generation Sierra 1500",
+      "2027 Sierra Denali Ultimate",
+      "2027 Sierra AT4X"
+    ],
+    "make": "GMC",
+    "maker": "General Motors",
+    "country": "United States",
+    "years": "2027–present",
+    "start": 2027,
+    "end": null,
+    "shop": {"cargurus": "d116"},
+    "body": "Full-size pickup",
+    "engine": "2.7-liter TurboMax 4-cylinder, 5.7- or 6.6-liter V8, or 3.0-liter Duramax turbo-diesel inline-6",
+    "drive": "Rear-wheel drive or 4-wheel drive",
+    "gearbox": "10-speed automatic",
+    "specsFor": "2027 GMC Sierra 1500 Denali Ultimate, 6.6-liter V8, US market (GMC's figures)",
+    "power": {"hp": 481, "note": "6.6-liter V8, 501 lb-ft", "src": "https://www.gmc.com/future-vehicles/2027-next-generation-sierra-1500"},
+    "weight": {"kg": 2295, "lb": 5060, "note": "Curb weight, double cab 4x4; no Denali Ultimate figure published yet", "src": "https://www.edmunds.com/gmc/sierra-1500/2027/double-cab/features-specs/"},
+    "zero60": {"na": "No independent road test yet"},
+    "top": {"na": "No figure from GMC"},
+    "mpg": {"combined": 15, "unit": "mpg", "kind": "epa", "note": "EPA combined, 6.6 V8 4WD — 14 city, 18 highway", "src": "https://www.fueleconomy.gov/"},
+    "versions": [
+      {
+        "name": "6.6-liter V8",
+        "detail": "Standard on the Denali Ultimate",
+        "mpg": {
+          "combined": 15,
+          "unit": "mpg",
+          "kind": "epa",
+          "src": "https://www.fueleconomy.gov/"
+        }
+      },
+      {
+        "name": "5.7-liter V8",
+        "detail": "Standard on the AT4 and Denali",
+        "specsFor": "2027 GMC Sierra 1500 with the 5.7-liter V8, US market (GMC's figures)",
+        "power": {
+          "hp": 402,
+          "note": "5.7-liter V8, 428 lb-ft; tows up to 13,500 lb",
+          "src": "https://www.gmc.com/future-vehicles/2027-next-generation-sierra-1500"
+        },
+        "weight": {
+          "na": "No published curb weight found yet"
+        },
+        "zero60": {
+          "na": "No figure from GMC and no road test yet"
+        },
+        "top": {
+          "na": "No figure from GMC"
+        },
+        "mpg": {
+          "combined": 16,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "4WD; 17 combined with 2WD",
+          "src": "https://www.fueleconomy.gov/"
+        }
+      },
+      {
+        "name": "2.7-liter TurboMax",
+        "detail": "Turbo 4-cylinder, standard on the Pro and Elevation",
+        "specsFor": "2027 GMC Sierra 1500 with the 2.7-liter TurboMax, US market (GMC's figures)",
+        "power": {
+          "hp": 350,
+          "note": "2.7-liter turbo 4-cylinder, 455 lb-ft",
+          "src": "https://www.gmc.com/future-vehicles/2027-next-generation-sierra-1500"
+        },
+        "weight": {
+          "na": "No published curb weight found yet"
+        },
+        "zero60": {
+          "na": "No figure from GMC and no road test yet"
+        },
+        "top": {
+          "na": "No figure from GMC"
+        },
+        "mpg": {
+          "na": "No EPA rating announced yet"
+        }
+      },
+      {
+        "name": "3.0-liter Duramax diesel",
+        "detail": "Turbo-diesel inline-6, standard on the AT4X",
+        "specsFor": "2027 GMC Sierra 1500 with the 3.0-liter Duramax, US market (GMC's figures)",
+        "power": {
+          "hp": 305,
+          "note": "3.0-liter turbo-diesel inline-6, 495 lb-ft; tows up to 12,100 lb",
+          "src": "https://www.gmc.com/future-vehicles/2027-next-generation-sierra-1500"
+        },
+        "weight": {
+          "na": "No published curb weight found yet"
+        },
+        "zero60": {
+          "na": "No figure from GMC and no road test yet"
+        },
+        "top": {
+          "na": "No figure from GMC"
+        },
+        "mpg": {
+          "combined": 21,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "4WD; 24 combined with 2WD",
+          "src": "https://www.fueleconomy.gov/"
+        }
+      }
+    ],
+    "built": {"na": "Just launched"},
+    "predecessor": {"name": "GMC Sierra (T1XX)", "id": "gmc-sierra-t1xx"},
+    "successor": null,
+    "quick": "GMC's next-generation Sierra 1500 for 2027, with new 402-hp 5.7-liter and 481-hp 6.6-liter V8s, a 350-hp TurboMax, a 305-hp Duramax diesel and up to 13,500 lb of towing.",
+    "story": [
+      "GMC revealed the next-generation Sierra 1500 on June 25, 2026, alongside a redesigned Chevrolet Silverado, and promised the first trucks at dealers before the end of the year. It is the sixth Sierra since GMC put the one name on its full-size pickup in 1988, and the news is under the hood: GM's new small-block V8s replace the 5.3 and 6.2 with a 402-hp 5.7 and a 481-hp 6.6, which GMC calls the most powerful naturally aspirated V8 in the class. The 2.7-liter TurboMax 4-cylinder grows from 310 to 350 hp, the 3.0-liter Duramax inline-6 makes 305 hp, every engine uses a 10-speed automatic, and the 5.7 tows up to 13,500 lb.",
+      "Otherwise the plan is the one that gave the Sierra its best year in 2025: more screens, more tricks and more Denali. The Denali Ultimate has more than 60 inches of displays, among them a 16.3-inch center screen that tilts to reveal a hidden storage space and a 15-inch head-up display, and the MultiPro tailgate gains 4 more tie-downs for 16 in all. The AT4X rides 2 inches higher on 35-inch Goodyear mud-terrain tires and Multimatic dampers, and an optional 34-gallon tank gives the diesel more than 900 miles of highway range. Prices start at $39,300 for the Pro and reach $85,100 for the Denali Ultimate."
+    ],
+    "articles": [],
+    "photo": {"credit": "Carveyance", "caption": "The next-generation Sierra 1500 on the GMC stand at the 2026 LA Auto Show"},
+    "match": [
+      "GMC Sierra"
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/gmc-sierra/",
+      "title": "The GMC Sierra Buyer's Guide",
+      "blurb": "Both 1500 generations, beds and payload, trims and towing, the HD and EV extremes, old against new, and the used checklist with the full recall file, in 7 chapters."
+    }
   }
 ];

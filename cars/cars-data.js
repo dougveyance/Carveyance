@@ -10233,7 +10233,10 @@ const CARS_INDEX = [
    "id": "toyota-highlander-xu50",
    "name": "Toyota Highlander (XU50)"
   },
-  "next": null,
+  "next": {
+   "id": "toyota-highlander-5th-gen",
+   "name": "Toyota Highlander (fifth generation)"
+  },
   "photo": {
    "card": "/assets/images/cars/toyota-highlander-xu70.jpg?v=5199292e",
    "pos": "",
@@ -17324,7 +17327,7 @@ const CARS_INDEX = [
   ],
   "make": "Honda",
   "maker": "Honda",
-  "years": "2025–present",
+  "years": "2025–2026",
   "start": 2025,
   "body": "Compact SUV, plug-in hydrogen fuel cell",
   "engine": "92.2 kW fuel cell, 17.7 kWh battery and an electric motor",
@@ -18087,7 +18090,10 @@ const CARS_INDEX = [
    "id": "honda-insight-2nd-gen",
    "name": "Honda Insight (second generation)"
   },
-  "next": null,
+  "next": {
+   "id": "honda-insight-4th-gen",
+   "name": "Honda Insight (fourth generation)"
+  },
   "photo": {
    "card": "/assets/images/cars/honda-insight-3rd-gen.jpg?v=e76baab3",
    "pos": "",
@@ -36747,7 +36753,10 @@ const CARS_INDEX = [
    "id": "gmc-sierra-k2xx",
    "name": "GMC Sierra (K2XX)"
   },
-  "next": null,
+  "next": {
+   "id": "gmc-sierra-6th-gen",
+   "name": "GMC Sierra (sixth generation)"
+  },
   "photo": {
    "card": "/assets/images/cars/gmc-sierra-t1xx.jpg?v=a9cb49be",
    "pos": "",
@@ -44220,6 +44229,183 @@ const CARS_INDEX = [
   "next": null,
   "photo": {
    "card": "/assets/images/cars/ferrari-purosangue.jpg?v=50888f68",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "toyota-highlander-5th-gen",
+  "name": "Toyota Highlander (fifth generation)",
+  "aka": [
+   "Highlander EV",
+   "Highlander BEV",
+   "2028 Highlander",
+   "Highlander XLE",
+   "Highlander Limited"
+  ],
+  "make": "Toyota",
+  "maker": "Toyota",
+  "years": "2028–present",
+  "start": 2028,
+  "body": "3-row midsize electric SUV",
+  "engine": "Battery-electric: 1 motor and a 77.0 kWh battery, or 2 motors and a 77.0 or 95.8 kWh battery",
+  "country": "United States",
+  "quick": "The fifth Highlander drops the engine entirely: a 7-seat electric SUV built in Kentucky, with as much as 338 hp and an estimated 315 miles of range, due in early 2027.",
+  "articles": [
+   "the-generator-car",
+   "the-camry-goes-home"
+  ],
+  "latest": "2026-11-30",
+  "ownDates": [],
+  "dates": [
+   "2026-11-30"
+  ],
+  "drive": "Front-wheel drive (XLE) or all-wheel drive",
+  "gearbox": "Single-speed reduction gear",
+  "specsFor": "2028 Toyota Highlander Limited AWD, 95.8 kWh battery, US market (Toyota's figures)",
+  "guide": {
+   "url": "/fitdrive/guides/toyota-highlander/",
+   "title": "The Toyota Highlander Buyer's Guide"
+  },
+  "shop": {
+   "cargurus": "d298"
+  },
+  "hp": 338,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": "toyota-highlander-xu70",
+   "name": "Toyota Highlander (XU70)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/toyota-highlander-5th-gen.jpg?v=35516889",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "honda-insight-4th-gen",
+  "name": "Honda Insight (fourth generation)",
+  "aka": [
+   "2026 Insight",
+   "Insight EV"
+  ],
+  "make": "Honda",
+  "maker": "Honda",
+  "years": "2026–present",
+  "start": 2026,
+  "body": "Compact electric crossover SUV, sold in Japan",
+  "engine": "Electric motor, 68.8 kWh battery",
+  "country": "China",
+  "quick": "The fourth Insight is an electric crossover built in China for Japan: 201 hp, a 68.8 kWh battery, 535 km (332 miles) of WLTC range and a limited run of 3,000.",
+  "articles": [
+   "honda-hybrid-not-a-bridge"
+  ],
+  "latest": "2026-10-12",
+  "ownDates": [],
+  "dates": [
+   "2026-10-12"
+  ],
+  "drive": "Front-wheel drive",
+  "gearbox": "Single-speed reduction gear",
+  "specsFor": "2026 Honda Insight, Japan market (Honda's figures)",
+  "guide": {
+   "url": "/fitdrive/guides/honda-insight/",
+   "title": "The Honda Insight Buyer's Guide"
+  },
+  "shop": {
+   "cargurus": "d591"
+  },
+  "hp": 201,
+  "kg": 1770,
+  "kgNote": "Curb weight, Honda's figure",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": {
+   "count": 3000,
+   "approx": false,
+   "note": "Honda's planned limited run for Japan"
+  },
+  "alongside": [],
+  "prev": {
+   "id": "honda-insight-3rd-gen",
+   "name": "Honda Insight (third generation)"
+  },
+  "next": null,
+  "photo": null
+ },
+ {
+  "id": "gmc-sierra-6th-gen",
+  "name": "GMC Sierra (sixth generation)",
+  "aka": [
+   "2027 Sierra 1500",
+   "Next-generation Sierra 1500",
+   "2027 Sierra Denali Ultimate",
+   "2027 Sierra AT4X"
+  ],
+  "make": "GMC",
+  "maker": "General Motors",
+  "years": "2027–present",
+  "start": 2027,
+  "body": "Full-size pickup",
+  "engine": "2.7-liter TurboMax 4-cylinder, 5.7- or 6.6-liter V8, or 3.0-liter Duramax turbo-diesel inline-6",
+  "country": "United States",
+  "quick": "GMC's next-generation Sierra 1500 for 2027, with new 402-hp 5.7-liter and 481-hp 6.6-liter V8s, a 350-hp TurboMax, a 305-hp Duramax diesel and up to 13,500 lb of towing.",
+  "articles": [
+   "trucks-paying-for-the-future",
+   "diesel-hybrid-or-generator",
+   "industry-brief-2026-09-21",
+   "diesels-lost-advantage"
+  ],
+  "latest": "2026-10-26",
+  "ownDates": [],
+  "dates": [
+   "2026-10-26",
+   "2026-09-24",
+   "2026-09-22"
+  ],
+  "drive": "Rear-wheel drive or 4-wheel drive",
+  "gearbox": "10-speed automatic",
+  "specsFor": "2027 GMC Sierra 1500 Denali Ultimate, 6.6-liter V8, US market (GMC's figures)",
+  "guide": {
+   "url": "/fitdrive/guides/gmc-sierra/",
+   "title": "The GMC Sierra Buyer's Guide"
+  },
+  "shop": {
+   "cargurus": "d116"
+  },
+  "hp": 481,
+  "kg": 2295,
+  "kgNote": "Curb weight, double cab 4x4; no Denali Ultimate figure published yet",
+  "lbs": 5060,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 15,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 6.6 V8 4WD — 14 city, 18 highway"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": "gmc-sierra-t1xx",
+   "name": "GMC Sierra (T1XX)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/gmc-sierra-6th-gen.jpg?v=d277e9b2",
    "pos": "",
    "fit": ""
   }

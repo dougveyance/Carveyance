@@ -1,170 +1,170 @@
 {
- "id": "gmc-hummer-ev",
- "make": "GMC",
- "model": "Hummer EV",
- "years": "2022–2026",
- "byline": "Douglas James",
- "published": "2026-12-03",
- "updated": "2026-12-03",
- "cars": [
-  "gmc-hummer-ev-pickup",
-  "gmc-hummer-ev-suv"
- ],
- "shop": null,
- "chapters": [
-  "pickup",
-  "suv",
-  "range-and-charging",
-  "trims-and-editions",
-  "used-checklist"
- ],
- "series": {
-  "hp": {
-   "name": "Pickup 3X / Edition 1",
-   "color": "#e05c2a"
-  },
-  "hs": {
-   "name": "SUV 3X",
-   "color": "#2E6E96"
-  },
-  "h2": {
-   "name": "2X (both bodies)",
-   "color": "#9aa5b1"
-  }
- },
- "charts": {
-  "power": {
-   "n": 1,
-   "title": "The horsepower menu",
-   "sub": "Peak output by trim — the 2X is the 'base' model at 570 hp.",
-   "source": "Kelley Blue Book; GM",
-   "bars": [
-    [
-     "hp",
-     1000,
-     "Pickup 3X / Edition 1 - 1,000 hp"
-    ],
-    [
-     "hs",
-     830,
-     "SUV 3X - 830 hp"
-    ],
-    [
-     "h2",
-     570,
-     "2X, pickup or SUV - 570 hp"
-    ]
-   ]
-  },
-  "range": {
-   "n": 2,
-   "title": "Range, honestly",
-   "sub": "EPA and GM-estimated miles by configuration.",
-   "source": "GM; Kelley Blue Book",
-   "bars": [
-    [
-     "hp",
-     350,
-     "Pickup 3X, 24-module - 350 (GM est.)"
-    ],
-    [
-     "h2",
-     316,
-     "Pickup 2X - 316"
-    ],
-    [
-     "h2",
-     315,
-     "SUV 2X - 315"
-    ],
-    [
-     "hs",
-     312,
-     "SUV 3X - 312"
-    ],
-    [
-     "hs",
-     282,
-     "SUV 2X, Extreme Off-Road - 282"
-    ]
-   ]
-  }
- },
- "photos": {
-  "hub-hero": {
-   "credit": "GMC",
-   "alt": "The 2026 GMC Hummer EV Pickup Carbon Fiber Edition parked by a concrete wall"
-  },
-  "ch1-hero": {
-   "credit": "GMC",
-   "alt": "The Hummer EV Pickup's interior with the Infinity Roof panels removed"
-  },
-  "ch2-hero": {
-   "credit": "GMC",
-   "alt": "A 2026 Hummer EV SUV Carbon Fiber Edition in profile"
-  },
-  "ch3-hero": {
-   "credit": "GMC",
-   "alt": "The Hummer EV SUV's dashboard and screens from the back seat"
-  },
-  "ch4-hero": {
-   "credit": "GMC",
-   "alt": "A 2026 Hummer EV SUV in Granite Drift from above"
-  },
-  "ch5-hero": {
-   "credit": "GMC",
-   "alt": "The Hummer EV Pickup's stance and 35-inch tires"
-  }
- },
- "find": {
-  "picker": [
-   {
-    "model": "Hummer EV Pickup",
-    "years": "2022–",
-    "ch": "pickup"
-   },
-   {
-    "model": "Hummer EV SUV",
-    "years": "2024–",
-    "ch": "suv"
-   },
-   {
-    "model": "Range, charging and trims",
-    "years": "2022–",
-    "ch": "range-and-charging"
-   }
+  "id": "gmc-hummer-ev",
+  "make": "GMC",
+  "model": "Hummer EV",
+  "years": "2022–2026",
+  "byline": "Douglas James",
+  "published": "2026-12-03",
+  "updated": "2026-12-03",
+  "cars": [
+    "gmc-hummer-ev-pickup",
+    "gmc-hummer-ev-suv"
   ],
-  "terms": {
-   "": [
-    "Hummer EV buying guide",
-    "used Hummer EV"
-   ],
-   "pickup": [
-    "Hummer EV pickup",
-    "Edition 1",
-    "CrabWalk",
-    "Watts to Freedom"
-   ],
-   "suv": [
-    "Hummer EV SUV",
-    "830 hp"
-   ],
-   "range-and-charging": [
-    "Hummer EV range",
-    "199 kWh",
-    "800V charging",
-    "350 kW"
-   ],
-   "trims-and-editions": [
-    "2X vs 3X",
-    "Carbon Fiber Edition",
-    "Omega Edition"
-   ],
-   "used-checklist": [
-    "used Hummer EV checklist",
-    "Hummer EV recalls",
-    "battery warranty"
-   ]
+  "shop": null,
+  "chapters": [
+    "pickup",
+    "suv",
+    "range-and-charging",
+    "trims-and-editions",
+    "used-checklist"
+  ],
+  "series": {
+    "hp": {
+      "name": "Pickup 3X / Edition 1",
+      "color": "#e05c2a"
+    },
+    "hs": {
+      "name": "SUV 3X",
+      "color": "#2E6E96"
+    },
+    "h2": {
+      "name": "2X (both bodies)",
+      "color": "#9aa5b1"
+    }
+  },
+  "charts": {
+    "power": {
+      "n": 1,
+      "title": "The horsepower menu",
+      "sub": "Peak output by trim — the 2X is the 'base' model at 570 hp.",
+      "source": "Kelley Blue Book; GM",
+      "bars": [
+        [
+          "hp",
+          1000,
+          "Pickup 3X / Edition 1 - 1,000 hp"
+        ],
+        [
+          "hs",
+          830,
+          "SUV 3X - 830 hp"
+        ],
+        [
+          "h2",
+          570,
+          "2X, pickup or SUV - 570 hp"
+        ]
+      ]
+    },
+    "range": {
+      "n": 2,
+      "title": "Range, honestly",
+      "sub": "EPA and GM-estimated miles by configuration.",
+      "source": "GM; Kelley Blue Book",
+      "bars": [
+        [
+          "hp",
+          350,
+          "Pickup 3X, 24-module - 350 (GM est.)"
+        ],
+        [
+          "h2",
+          316,
+          "Pickup 2X - 316"
+        ],
+        [
+          "h2",
+          315,
+          "SUV 2X - 315"
+        ],
+        [
+          "hs",
+          312,
+          "SUV 3X - 312"
+        ],
+        [
+          "hs",
+          282,
+          "SUV 2X, Extreme Off-Road - 282"
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hub-hero": {
+      "credit": "GMC",
+      "alt": "The 2026 GMC Hummer EV Pickup Carbon Fiber Edition parked by a concrete wall"
+    },
+    "ch1-hero": {
+      "credit": "GMC",
+      "alt": "The Hummer EV Pickup's interior with the Infinity Roof panels removed"
+    },
+    "ch2-hero": {
+      "credit": "GMC",
+      "alt": "A 2026 Hummer EV SUV Carbon Fiber Edition in profile"
+    },
+    "ch3-hero": {
+      "credit": "GMC",
+      "alt": "The Hummer EV SUV's dashboard and screens from the back seat"
+    },
+    "ch4-hero": {
+      "credit": "GMC",
+      "alt": "A 2026 Hummer EV SUV in Granite Drift from above"
+    },
+    "ch5-hero": {
+      "credit": "GMC",
+      "alt": "The Hummer EV Pickup's stance and 35-inch tires"
+    }
+  },
+  "find": {
+    "picker": [
+      {
+        "model": "Hummer EV Pickup",
+        "years": "2022–2026",
+        "ch": "pickup"
+      },
+      {
+        "model": "Hummer EV SUV",
+        "years": "2024–2026",
+        "ch": "suv"
+      },
+      {
+        "model": "Range, charging and trims",
+        "years": "2022–2026",
+        "ch": "range-and-charging"
+      }
+    ],
+    "terms": {
+      "": [
+        "Hummer EV buying guide",
+        "used Hummer EV"
+      ],
+      "pickup": [
+        "Hummer EV pickup",
+        "Edition 1",
+        "CrabWalk",
+        "Watts to Freedom"
+      ],
+      "suv": [
+        "Hummer EV SUV",
+        "830 hp"
+      ],
+      "range-and-charging": [
+        "Hummer EV range",
+        "199 kWh",
+        "800V charging",
+        "350 kW"
+      ],
+      "trims-and-editions": [
+        "2X vs 3X",
+        "Carbon Fiber Edition",
+        "Omega Edition"
+      ],
+      "used-checklist": [
+        "used Hummer EV checklist",
+        "Hummer EV recalls",
+        "battery warranty"
+      ]
+    }
   }
- }
 }

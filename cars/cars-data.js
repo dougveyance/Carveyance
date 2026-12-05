@@ -40862,5 +40862,331 @@ const CARS_INDEX = [
    "pos": "",
    "fit": ""
   }
+ },
+ {
+  "id": "jeep-cherokee-km",
+  "name": "Jeep Cherokee (KM)",
+  "aka": [
+   "2026 Jeep Cherokee",
+   "Cherokee Hybrid"
+  ],
+  "make": "Jeep",
+  "maker": "Stellantis (Toluca, Mexico)",
+  "years": "2026–present",
+  "start": 2026,
+  "body": "4-door compact SUV",
+  "engine": "1.6-liter turbo inline-4 hybrid",
+  "country": "United States / Mexico",
+  "quick": "The Cherokee name came back for 2026 after a 2-year break, on a boxier compact SUV that is hybrid-only at launch and rated at 37 mpg combined.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive",
+  "gearbox": "Electric CVT",
+  "specsFor": "2026 Cherokee Limited",
+  "guide": null,
+  "shop": null,
+  "hp": 210,
+  "kg": 1948,
+  "kgNote": "Curb, Limited",
+  "lbs": 4295,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 37,
+   "city": 39,
+   "hwy": 35,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Limited (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Jeep Cherokee (KL)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/jeep-cherokee-km.jpg?v=2034308e",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "jeep-wagoneer-ws",
+  "name": "Jeep Wagoneer and Grand Wagoneer (WS)",
+  "aka": [
+   "Wagoneer (2022)",
+   "Grand Wagoneer (2022)",
+   "Wagoneer L",
+   "Grand Wagoneer L",
+   "Grand Wagoneer REV"
+  ],
+  "make": "Jeep",
+  "maker": "Stellantis (Warren, Michigan)",
+  "years": "2022–present",
+  "start": 2022,
+  "body": "4-door full-size SUV, standard and long wheelbase",
+  "engine": "3.0-liter twin-turbo inline-6 (earlier 5.7 V8); range-extended EV",
+  "country": "United States",
+  "quick": "Jeep's revival of the Wagoneer name, launched for 2022 as a big, luxurious rival to the Tahoe and Escalade. For 2026 every version became a Grand Wagoneer, with a new face and a range-extended electric option.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or four-wheel drive",
+  "gearbox": "8-speed automatic",
+  "specsFor": "2025 Wagoneer, 3.0 twin-turbo, RWD",
+  "guide": null,
+  "shop": null,
+  "hp": 420,
+  "kg": 2703,
+  "kgNote": "Curb",
+  "lbs": 5960,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 20,
+   "city": 17,
+   "hwy": 24,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2025 Wagoneer (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": "jeep-grand-wagoneer-sj",
+   "name": "Jeep Grand Wagoneer (SJ)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/jeep-wagoneer-ws.jpg?v=75b7e753",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "jeep-grand-cherokee-wl",
+  "name": "Jeep Grand Cherokee (WL)",
+  "aka": [
+   "Grand Cherokee (fifth generation)",
+   "Grand Cherokee L",
+   "Grand Cherokee 4xe",
+   "Grand Cherokee Trailhawk"
+  ],
+  "make": "Jeep",
+  "maker": "Stellantis (Detroit, Michigan)",
+  "years": "2021–present",
+  "start": 2021,
+  "body": "4-door midsize SUV; 3-row L version",
+  "engine": "2.0-liter turbo inline-4, 3.6-liter V6, 5.7-liter V8 or 4xe plug-in hybrid",
+  "country": "United States",
+  "quick": "The fifth Grand Cherokee arrived in 2021, first as the 3-row Grand Cherokee L and then as the familiar 2-row SUV, with a plug-in 4xe hybrid among its engines. It is one of Jeep's best sellers.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or four-wheel drive",
+  "gearbox": "8-speed automatic",
+  "specsFor": "2026 Grand Cherokee Limited 4WD, 2.0 turbo",
+  "guide": null,
+  "shop": null,
+  "hp": 324,
+  "kg": 1935,
+  "kgNote": "Curb, Limited 4WD",
+  "lbs": 4266,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 22,
+   "city": 20,
+   "hwy": 25,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Limited 4WD (via Edmunds)"
+  },
+  "built": {
+   "count": 894169,
+   "approx": true,
+   "note": "US Grand Cherokee sales, 2022–2025"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Jeep Grand Cherokee (WK2)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/jeep-grand-cherokee-wl.jpg?v=df228972",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "jeep-recon",
+  "name": "Jeep Recon",
+  "aka": [
+   "Recon Moab",
+   "2026 Jeep Recon"
+  ],
+  "make": "Jeep",
+  "maker": "Stellantis (Toluca, Mexico)",
+  "years": "2026–present",
+  "start": 2026,
+  "body": "4-door electric SUV with removable doors",
+  "engine": "2 electric motors",
+  "country": "United States / Mexico",
+  "quick": "Jeep's electric answer to the Wrangler: a 650-hp, dual-motor SUV with removable doors and a locking rear differential on the Moab. It reached dealers in June 2026.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive",
+  "gearbox": "Single-speed",
+  "specsFor": "2026 Recon Moab",
+  "guide": null,
+  "shop": null,
+  "hp": 650,
+  "kg": 2772,
+  "kgNote": "Curb, as listed by Edmunds",
+  "lbs": 6112,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 71,
+   "city": null,
+   "hwy": null,
+   "unit": "MPGe",
+   "kind": "epa",
+   "note": "EPA, Moab; 222-mile range (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/jeep-recon.jpg?v=6ca2328e",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "jeep-wrangler-jl",
+  "name": "Jeep Wrangler (JL)",
+  "aka": [
+   "Wrangler Unlimited (JL)",
+   "Wrangler 4xe",
+   "Wrangler Rubicon 392",
+   "Wrangler Rubicon"
+  ],
+  "make": "Jeep",
+  "maker": "Stellantis (Toledo, Ohio)",
+  "years": "2018–present",
+  "start": 2018,
+  "body": "2- and 4-door SUV with removable top and doors",
+  "engine": "3.6-liter V6, 2.0-liter turbo inline-4, 6.4-liter V8; earlier 4xe and diesel",
+  "country": "United States",
+  "quick": "The fourth Wrangler, launched in 2017, kept the removable doors, fold-down windshield and solid axles, and added a turbo 4-cylinder, a plug-in hybrid and a 470-hp V8.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Four-wheel drive",
+  "gearbox": "6-speed manual or 8-speed automatic",
+  "specsFor": "2026 Wrangler Sport S 4-door, 3.6 V6",
+  "guide": null,
+  "shop": null,
+  "hp": 285,
+  "kg": 1944,
+  "kgNote": "Curb, Sport S 4-door",
+  "lbs": 4285,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 19,
+   "city": 16,
+   "hwy": 22,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Sport S 4-door (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "jeep-gladiator-jt",
+    "name": "Jeep Gladiator (JT)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Jeep Wrangler (JK)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/jeep-wrangler-jl.jpg?v=8befd640",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "jeep-gladiator-jt",
+  "name": "Jeep Gladiator (JT)",
+  "aka": [
+   "Gladiator Rubicon",
+   "Gladiator Mojave",
+   "2020 Gladiator"
+  ],
+  "make": "Jeep",
+  "maker": "Stellantis (Toledo, Ohio)",
+  "years": "2020–present",
+  "start": 2020,
+  "body": "4-door crew cab pickup with removable top and doors",
+  "engine": "3.6-liter V6; earlier 3.0 diesel V6",
+  "country": "United States",
+  "quick": "A Wrangler with a pickup bed. It keeps the removable top and doors and the fold-down windshield, and adds a 5-foot bed.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Four-wheel drive",
+  "gearbox": "8-speed automatic",
+  "specsFor": "2026 Gladiator Sport S",
+  "guide": null,
+  "shop": null,
+  "hp": 285,
+  "kg": 2130,
+  "kgNote": "Curb, Sport S",
+  "lbs": 4695,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 19,
+   "city": 17,
+   "hwy": 22,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Sport S (via Edmunds)"
+  },
+  "built": {
+   "count": 439247,
+   "approx": true,
+   "note": "US sales, 2019–2025"
+  },
+  "alongside": [
+   {
+    "id": "jeep-wrangler-jl",
+    "name": "Jeep Wrangler (JL)"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/jeep-gladiator-jt.jpg?v=99bedcfe",
+   "pos": "",
+   "fit": ""
+  }
  }
 ];

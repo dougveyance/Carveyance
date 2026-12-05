@@ -8485,6 +8485,12 @@
     <priority>0.6</priority>
   </url>
   <url>
+    <loc>https://carveyance.com/cars/supercars/</loc>
+    <lastmod>2026-12-05</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
     <loc>https://carveyance.com/cars/suzuki-swift-gt/</loc>
     <lastmod>2026-12-05</lastmod>
     <changefreq>weekly</changefreq>

@@ -924,6 +924,7 @@ const CARS = [
   },
   {
     "id": "lotus-esprit-v8",
+    "supercar": true,
     "family": {"id": "lotus-esprit", "name": "Lotus Esprit"},
     "name": "Lotus Esprit V8",
     "aka": [],
@@ -3177,6 +3178,7 @@ const CARS = [
   },
   {
     "id": "bmw-507",
+    "supercar": true,
     "name": "BMW 507",
     "aka": [],
     "make": "BMW",
@@ -3251,6 +3253,7 @@ const CARS = [
   },
   {
     "id": "bmw-i8",
+    "supercar": true,
     "name": "BMW i8",
     "aka": [
       "BMW i8 Roadster"
@@ -3777,6 +3780,7 @@ const CARS = [
   },
   {
     "id": "jaguar-e-type",
+    "supercar": true,
     "name": "Jaguar E-Type",
     "aka": [
       "Jaguar XK-E",
@@ -4989,6 +4993,7 @@ const CARS = [
   },
   {
     "id": "mclaren-12c",
+    "supercar": true,
     "name": "McLaren 12C",
     "aka": [
       "McLaren MP4-12C"
@@ -5069,6 +5074,7 @@ const CARS = [
   },
   {
     "id": "dodge-viper-gts-acr",
+    "supercar": true,
     "name": "Dodge Viper GTS ACR",
     "aka": [],
     "make": "Dodge",
@@ -7227,6 +7233,7 @@ const CARS = [
   },
   {
     "id": "lamborghini-diablo-sv",
+    "supercar": true,
     "family": {"id": "lamborghini-v12", "name": "Lamborghini V12 flagships"},
     "name": "Lamborghini Diablo SV",
     "aka": [],
@@ -7307,6 +7314,7 @@ const CARS = [
   },
   {
     "id": "sbarro-super-twelve",
+    "supercar": true,
     "name": "Sbarro Super Twelve",
     "aka": [],
     "make": "Sbarro",
@@ -7373,6 +7381,7 @@ const CARS = [
   },
   {
     "id": "sbarro-super-eight",
+    "supercar": true,
     "name": "Sbarro Super Eight",
     "aka": [],
     "make": "Sbarro",
@@ -30830,6 +30839,7 @@ const CARS = [
   },
   {
     "id": "ford-mustang-gtd",
+    "supercar": true,
     "family": {"id": "ford-mustang", "name": "Ford Mustang"},
     "name": "Ford Mustang GTD",
     "aka": [
@@ -31607,6 +31617,7 @@ const CARS = [
   },
   {
     "id": "porsche-911-930",
+    "supercar": true,
     "family": {"id": "porsche-911", "name": "Porsche 911"},
     "name": "Porsche 911 Turbo (930)",
     "aka": [
@@ -32237,6 +32248,7 @@ const CARS = [
   },
   {
     "id": "porsche-959",
+    "supercar": true,
     "family": {"id": "porsche-911", "name": "Porsche 911"},
     "name": "Porsche 959",
     "aka": [
@@ -32684,6 +32696,7 @@ const CARS = [
   },
   {
     "id": "porsche-carrera-gt",
+    "supercar": true,
     "name": "Porsche Carrera GT",
     "aka": [
       "CGT",
@@ -33361,6 +33374,7 @@ const CARS = [
   },
   {
     "id": "mercedes-benz-540k",
+    "supercar": true,
     "name": "Mercedes-Benz 540 K",
     "aka": [
       "500 K",
@@ -33585,6 +33599,7 @@ const CARS = [
   },
   {
     "id": "mercedes-benz-c111",
+    "supercar": true,
     "name": "Mercedes-Benz C 111",
     "aka": [
       "C111",
@@ -34390,6 +34405,7 @@ const CARS = [
   },
   {
     "id": "bugatti-type-57",
+    "supercar": true,
     "name": "Bugatti Type 57",
     "aka": [
       "57 C",
@@ -34984,6 +35000,7 @@ const CARS = [
   },
   {
     "id": "lamborghini-countach",
+    "supercar": true,
     "family": {"id": "lamborghini-v12", "name": "Lamborghini V12 flagships"},
     "name": "Lamborghini Countach",
     "aka": [
@@ -35109,6 +35126,7 @@ const CARS = [
   },
   {
     "id": "jaguar-xj220",
+    "supercar": true,
     "name": "Jaguar XJ220",
     "aka": [
       "XJ220 S"
@@ -35183,6 +35201,7 @@ const CARS = [
   },
   {
     "id": "bugatti-eb110",
+    "supercar": true,
     "name": "Bugatti EB110",
     "aka": [
       "EB 110 GT",
@@ -35275,6 +35294,7 @@ const CARS = [
   },
   {
     "id": "honda-nsx",
+    "supercar": true,
     "family": {"id": "honda-nsx", "name": "Honda NSX"},
     "name": "Honda NSX (first generation)",
     "aka": [
@@ -35522,6 +35542,7 @@ const CARS = [
   },
   {
     "id": "aston-martin-dbr22",
+    "supercar": true,
     "name": "Aston Martin DBR22",
     "aka": [
       "DBR22 Speedster"
@@ -35588,6 +35609,7 @@ const CARS = [
   },
   {
     "id": "gma-t50",
+    "supercar": true,
     "name": "Gordon Murray Automotive T.50",
     "aka": [
       "GMA T.50",
@@ -36057,6 +36079,7 @@ const CARS = [
   },
   {
     "id": "chevrolet-corvette-zr1-c4",
+    "supercar": true,
     "family": {"id": "chevrolet-corvette", "name": "Chevrolet Corvette"},
     "name": "Chevrolet Corvette ZR-1 (C4)",
     "aka": [
@@ -38995,6 +39018,7 @@ const CARS = [
   },
   {
     "id": "vector-w8",
+    "supercar": true,
     "name": "Vector W8",
     "aka": [
       "W8 TwinTurbo",
@@ -50829,6 +50853,7 @@ const CARS = [
   },
   {
     "id": "ford-gt-2005",
+    "supercar": true,
     "family": {
       "id": "ford-gt",
       "name": "Ford GT"
@@ -50965,6 +50990,7 @@ const CARS = [
   },
   {
     "id": "ford-gt-2017",
+    "supercar": true,
     "family": {
       "id": "ford-gt",
       "name": "Ford GT"
@@ -53479,6 +53505,7 @@ const CARS = [
   },
   {
     "id": "porsche-550-spyder",
+    "supercar": true,
     "family": null,
     "name": "Porsche 550 Spyder",
     "aka": [
@@ -53538,6 +53565,7 @@ const CARS = [
   },
   {
     "id": "ford-gt40",
+    "supercar": true,
     "family": {
       "id": "ford-gt",
       "name": "Ford GT"
@@ -53645,6 +53673,7 @@ const CARS = [
   },
   {
     "id": "ferrari-512-tr",
+    "supercar": true,
     "family": null,
     "name": "Ferrari 512 TR",
     "aka": [
@@ -53823,6 +53852,7 @@ const CARS = [
   },
   {
     "id": "cizeta-v16t",
+    "supercar": true,
     "family": null,
     "name": "Cizeta-Moroder V16T",
     "aka": [
@@ -61588,6 +61618,7 @@ const CARS = [
   },
   {
     "id": "ferrari-f355",
+    "supercar": true,
     "family": null,
     "name": "Ferrari F355",
     "aka": [
@@ -61689,6 +61720,7 @@ const CARS = [
   },
   {
     "id": "ferrari-308-gtb-gts",
+    "supercar": true,
     "family": null,
     "name": "Ferrari 308 GTB/GTS",
     "aka": [
@@ -61873,6 +61905,7 @@ const CARS = [
   },
   {
     "id": "maserati-ghibli-am115",
+    "supercar": true,
     "family": null,
     "name": "Maserati Ghibli (AM115)",
     "aka": [
@@ -63173,6 +63206,7 @@ const CARS = [
   },
   {
     "id": "chevrolet-corvette-zr1-c8",
+    "supercar": true,
     "family": {
       "id": "chevrolet-corvette",
       "name": "Chevrolet Corvette"
@@ -63257,6 +63291,7 @@ const CARS = [
   },
   {
     "id": "chevrolet-corvette-zr1x",
+    "supercar": true,
     "family": {
       "id": "chevrolet-corvette",
       "name": "Chevrolet Corvette"
@@ -69841,6 +69876,7 @@ const CARS = [
   },
   {
     "id": "mercedes-benz-300-sl",
+    "supercar": true,
     "family": {"id": "mercedes-benz-300-sl", "name": "Mercedes-Benz 300 SL"},
     "name": "Mercedes-Benz 300 SL",
     "aka": [
@@ -69973,6 +70009,7 @@ const CARS = [
   },
   {
     "id": "porsche-918-spyder",
+    "supercar": true,
     "family": {"id": "porsche-918-spyder", "name": "Porsche 918 Spyder"},
     "name": "Porsche 918 Spyder",
     "aka": [
@@ -70031,6 +70068,7 @@ const CARS = [
   },
   {
     "id": "shelby-cobra",
+    "supercar": true,
     "family": {"id": "shelby-cobra", "name": "Shelby Cobra"},
     "name": "Shelby Cobra",
     "aka": [
@@ -70096,6 +70134,7 @@ const CARS = [
   },
   {
     "id": "bizzarrini-5300-gt",
+    "supercar": true,
     "family": {"id": "bizzarrini-5300-gt", "name": "Bizzarrini 5300 GT"},
     "name": "Bizzarrini 5300 GT",
     "aka": [
@@ -70155,6 +70194,7 @@ const CARS = [
   },
   {
     "id": "bugatti-chiron",
+    "supercar": true,
     "family": {"id": "bugatti-chiron", "name": "Bugatti Chiron"},
     "name": "Bugatti Chiron",
     "aka": [
@@ -70231,6 +70271,7 @@ const CARS = [
   },
   {
     "id": "mclaren-720s",
+    "supercar": true,
     "family": {"id": "mclaren-720s", "name": "McLaren 720S"},
     "name": "McLaren 720S",
     "aka": [
@@ -70294,6 +70335,7 @@ const CARS = [
   },
   {
     "id": "mclaren-600lt",
+    "supercar": true,
     "family": {"id": "mclaren-600lt", "name": "McLaren 600LT"},
     "name": "McLaren 600LT",
     "aka": [
@@ -70357,6 +70399,7 @@ const CARS = [
   },
   {
     "id": "nissan-r390-gt1",
+    "supercar": true,
     "family": {"id": "nissan-r390-gt1", "name": "Nissan R390 GT1"},
     "name": "Nissan R390 GT1",
     "aka": [
@@ -70420,6 +70463,7 @@ const CARS = [
   },
   {
     "id": "delorean-alpha5",
+    "supercar": true,
     "family": {"id": "delorean-alpha5", "name": "DeLorean Alpha5"},
     "name": "DeLorean Alpha5",
     "aka": [

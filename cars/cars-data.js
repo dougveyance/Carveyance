@@ -36709,22 +36709,26 @@ const CARS_INDEX = [
    "cargurus": "d116"
   },
   "hp": 420,
-  "kg": 2295,
-  "kgNote": "Curb weight, double cab 4x4; no Denali Ultimate figure published yet",
-  "lbs": 5060,
-  "z60": null,
+  "kg": 2359,
+  "kgNote": "Approximate; Denali crew 4WD",
+  "lbs": 5200,
+  "z60": {
+   "sec": 6.2,
+   "kind": "tested",
+   "note": "Edmunds; Car and Driver saw 5.4 from the twin Silverado High Country"
+  },
   "top": {
    "mph": 112,
    "kind": "estimated",
    "note": "Governed"
   },
   "mpg": {
-   "combined": 15,
+   "combined": 17,
    "city": null,
    "hwy": null,
    "unit": "mpg",
    "kind": "epa",
-   "note": "EPA combined, 6.6 V8 4WD — 14 city, 18 highway"
+   "note": "5.3 crew 4WD; the 6.2 rates 17 as well"
   },
   "built": {
    "count": 1949602,
@@ -44380,12 +44384,19 @@ const CARS_INDEX = [
    "cargurus": "d116"
   },
   "hp": 481,
-  "kg": null,
-  "kgNote": "",
-  "lbs": null,
+  "kg": 2295,
+  "kgNote": "Curb weight, double cab 4x4; no Denali Ultimate figure published yet",
+  "lbs": 5060,
   "z60": null,
   "top": null,
-  "mpg": null,
+  "mpg": {
+   "combined": 15,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 6.6 V8 4WD — 14 city, 18 highway"
+  },
   "built": null,
   "alongside": [],
   "prev": {

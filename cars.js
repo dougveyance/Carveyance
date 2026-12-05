@@ -66601,5 +66601,632 @@ const CARS = [
       "caption": "An orange GV60 Magma at the 2026 Los Angeles Auto Show"
     },
     "match": []
+  },
+  {
+    "id": "kia-telluride-2nd-gen",
+    "family": null,
+    "name": "Kia Telluride (second generation)",
+    "aka": [
+      "Telluride Hybrid",
+      "Telluride X-Pro",
+      "Telluride X-Line"
+    ],
+    "make": "Kia",
+    "maker": "Kia Corporation (West Point, Georgia)",
+    "country": "South Korea / United States",
+    "years": "2026–present",
+    "start": 2026,
+    "end": null,
+    "shop": null,
+    "body": "4-door 3-row SUV",
+    "engine": "2.5-liter turbo inline-4, gas or hybrid",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "8-speed automatic",
+    "specsFor": "2027 Telluride X-Line EX AWD",
+    "power": {
+      "hp": 274,
+      "note": "2.5 turbo, with 311 lb-ft",
+      "src": "https://www.edmunds.com/kia/telluride/2027/features-specs/"
+    },
+    "weight": {
+      "kg": 2152,
+      "lb": 4744,
+      "note": "Curb, X-Line EX AWD",
+      "src": "https://www.edmunds.com/kia/telluride/2027/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Kia hasn't published one"
+    },
+    "mpg": {
+      "combined": 20,
+      "city": 18,
+      "hwy": 24,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2027 X-Line EX AWD (via Edmunds)",
+      "src": "https://www.edmunds.com/kia/telluride/2027/features-specs/"
+    },
+    "built": {
+      "na": "Deliveries began in early 2026; Kia reports Telluride sales as one total"
+    },
+    "versions": [
+      {
+        "name": "2.5 turbo",
+        "detail": "Replaced the old 3.8 V6; tows up to 5,000 lb"
+      },
+      {
+        "name": "Hybrid",
+        "detail": "The same turbo 4-cylinder hybrid as the Hyundai Palisade",
+        "power": {
+          "hp": 329,
+          "note": "With 339 lb-ft",
+          "src": "https://en.wikipedia.org/wiki/Kia_Telluride"
+        }
+      },
+      {
+        "name": "X-Pro",
+        "detail": "Off-road package with 9.1 inches of ground clearance; not offered on the hybrid"
+      }
+    ],
+    "predecessor": {
+      "name": "Kia Telluride (first generation)",
+      "id": null
+    },
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Hyundai Palisade (LX3)",
+        "id": "hyundai-palisade-lx3"
+      }
+    ],
+    "quick": "The second-generation Telluride, Kia's American-built 3-row SUV, revealed at the 2025 Los Angeles Auto Show with a turbo 4-cylinder in place of the V6 and its first hybrid.",
+    "story": [
+      "The first Telluride was revealed at the Detroit auto show in January 2019 as a 2020 model, and it was named both World Car of the Year and MotorTrend's SUV of the Year for 2020. Kia sold 123,281 in the US in 2025, its best year yet. The second generation was revealed online on November 10, 2025, and shown in public at the Los Angeles Auto Show 10 days later. Kia skipped the 2026 model year, and deliveries of the 2027 model began in early 2026.",
+      "Like the first, it is built in West Point, Georgia; the first Telluride Hybrid off the line, on February 24, 2026, was the plant's 5,000,000th vehicle. A 274-hp, 2.5-liter turbo 4-cylinder replaces the old 3.8 V6, and the hybrid version of the same engine makes 329 hp and 339 lb-ft, the same figures as the hybrid in its Hyundai cousin, the Palisade. The X-Pro package adds 9.1 inches of ground clearance. A 2027 Telluride LX starts at $39,190. The sand-colored Telluride in the photo sat on Kia's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A sand-colored 2027 Telluride at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "kia-ev9",
+    "family": null,
+    "name": "Kia EV9",
+    "aka": [
+      "EV9 GT",
+      "EV9 GT-Line"
+    ],
+    "make": "Kia",
+    "maker": "Kia Corporation (Gwangmyeong, South Korea; West Point, Georgia)",
+    "country": "South Korea / United States",
+    "years": "2023–present",
+    "start": 2023,
+    "end": null,
+    "shop": null,
+    "body": "4-door 3-row electric SUV",
+    "engine": "1 or 2 electric motors",
+    "drive": "Rear-wheel drive or all-wheel drive",
+    "gearbox": "Single-speed",
+    "specsFor": "2026 EV9 GT-Line AWD, 99.8-kWh battery",
+    "power": {
+      "hp": 379,
+      "note": "With 516 lb-ft",
+      "src": "https://www.edmunds.com/kia/ev9/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2636,
+      "lb": 5811,
+      "note": "Curb, GT-Line AWD",
+      "src": "https://www.edmunds.com/kia/ev9/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Kia hasn't published one"
+    },
+    "mpg": {
+      "combined": 82,
+      "city": 92,
+      "hwy": 72,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "EPA, 2026 GT-Line, with 280 miles of range (via Edmunds)",
+      "src": "https://www.edmunds.com/kia/ev9/2026/features-specs/"
+    },
+    "built": {
+      "count": 38186,
+      "approx": false,
+      "note": "US sales, 2023–2025",
+      "src": "https://en.wikipedia.org/wiki/Kia_EV9"
+    },
+    "versions": [
+      {
+        "name": "GT-Line AWD",
+        "detail": "Dual motors and the 99.8-kWh battery"
+      },
+      {
+        "name": "Standard Range RWD",
+        "detail": "Single motor and a 76.1-kWh battery",
+        "power": {
+          "hp": 215,
+          "note": "",
+          "src": "https://en.wikipedia.org/wiki/Kia_EV9"
+        }
+      },
+      {
+        "name": "GT",
+        "detail": "The high-performance version, released in November 2024"
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "quick": "Kia's 3-row electric SUV, shown as a concept at the 2021 Los Angeles Auto Show, built in Georgia since 2024 and named World Car of the Year for 2024.",
+    "story": [
+      "Kia showed the EV9 as a concept at the Los Angeles Auto Show in November 2021 and presented the production SUV on March 14, 2023. It was the second Kia on the E-GMP electric platform, after the EV6. Batteries are 76.1 kWh or 99.8 kWh, and dual-motor versions make about 380 hp. It was named World Car of the Year for 2024.",
+      "Production began in Gwangmyeong, South Korea, and US assembly started at Kia's plant in West Point, Georgia, in May 2024. A high-performance EV9 GT followed in November 2024. US sales were 22,017 in 2024 and 15,051 in 2025, and a 2026 EV9 GT-Line starts at $71,900. The silver EV9 in the photo sat on Kia's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A silver EV9 at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "kia-ev6",
+    "family": null,
+    "name": "Kia EV6",
+    "aka": [
+      "EV6 GT",
+      "EV6 GT-Line"
+    ],
+    "make": "Kia",
+    "maker": "Kia Corporation (Hwaseong, South Korea; West Point, Georgia)",
+    "country": "South Korea / United States",
+    "years": "2021–present",
+    "start": 2021,
+    "end": null,
+    "shop": null,
+    "body": "4-door electric crossover",
+    "engine": "1 or 2 electric motors",
+    "drive": "Rear-wheel drive or all-wheel drive",
+    "gearbox": "Single-speed",
+    "specsFor": "2026 EV6 Light Long Range RWD, 84.0-kWh battery",
+    "power": {
+      "hp": 225,
+      "note": "With 258 lb-ft",
+      "src": "https://www.edmunds.com/kia/ev6/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2050,
+      "lb": 4520,
+      "note": "Curb, Light Long Range",
+      "src": "https://www.edmunds.com/kia/ev6/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced figure for this version"
+    },
+    "top": {
+      "na": "No sourced figure for this version"
+    },
+    "mpg": {
+      "combined": 114,
+      "city": 128,
+      "hwy": 101,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "EPA, 2026 Light Long Range, with 319 miles of range (via Edmunds)",
+      "src": "https://www.edmunds.com/kia/ev6/2026/features-specs/"
+    },
+    "built": {
+      "count": 74025,
+      "approx": false,
+      "note": "US sales, 2022–2025",
+      "src": "https://en.wikipedia.org/wiki/Kia_EV6"
+    },
+    "versions": [
+      {
+        "name": "Light Long Range RWD",
+        "detail": "Single motor and the 84.0-kWh battery"
+      },
+      {
+        "name": "Long Range AWD",
+        "detail": "Dual motors, before the facelift",
+        "power": {
+          "hp": 321,
+          "note": "",
+          "src": "https://en.wikipedia.org/wiki/Kia_EV6"
+        }
+      },
+      {
+        "name": "GT",
+        "detail": "Built only in Korea",
+        "power": {
+          "hp": 577,
+          "note": "",
+          "src": "https://en.wikipedia.org/wiki/Kia_EV6"
+        },
+        "top": {
+          "mph": 162,
+          "kind": "claimed",
+          "note": "260 km/h",
+          "src": "https://en.wikipedia.org/wiki/Kia_EV6"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Hyundai Ioniq 5",
+        "id": "hyundai-ioniq-5"
+      },
+      {
+        "name": "Genesis GV60",
+        "id": "genesis-gv60"
+      }
+    ],
+    "quick": "Kia's first car on the E-GMP electric platform it shares with the Hyundai Ioniq 5, a low, sleek crossover that won European Car of the Year for 2022 and spawned a 577-hp GT.",
+    "story": [
+      "Kia released the first photos of the EV6 on March 15, 2021, and launched it that August as its first car on E-GMP, the electric platform it shares with the Hyundai Ioniq 5 and Genesis GV60. It is built in Hwaseong, South Korea, and was named European Car of the Year for 2022. Batteries have ranged from 58 kWh to 84 kWh, and the twin-motor GT makes 577 hp and reaches 162 mph (260 km/h).",
+      "A facelift was revealed on May 14, 2024, and brought the 84.0-kWh battery in place of the 77.4-kWh one. From the 2025 model year, US EV6s are built in West Point, Georgia, though the GT still comes from Korea. US sales were 12,933 in 2025, and a 2026 EV6 Light starts at $37,900. The white EV6 in the photo sat on Kia's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A white EV6 at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "kia-ev3",
+    "family": null,
+    "name": "Kia EV3",
+    "aka": [
+      "EV3 GT",
+      "EV3 GT-Line"
+    ],
+    "make": "Kia",
+    "maker": "Kia Corporation (Gwangmyeong, South Korea; Monterrey, Mexico)",
+    "country": "South Korea / Mexico",
+    "years": "2024–present",
+    "start": 2024,
+    "end": null,
+    "shop": null,
+    "body": "4-door small electric SUV",
+    "engine": "1 or 2 electric motors",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "Single-speed",
+    "specsFor": "2027 EV3 Wind FWD, 81.4-kWh battery, US figures",
+    "power": {
+      "hp": 201,
+      "note": "With 209 lb-ft",
+      "src": "https://motorweek.org/this-just-in/2027-kia-ev3-starts-at-31385-top-trim-gt-at-47385/"
+    },
+    "weight": {
+      "na": "No sourced US curb weight"
+    },
+    "zero60": {
+      "na": "No sourced figure"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "na": "No sourced EPA efficiency figure; Kia quotes 321 miles of range for this version"
+    },
+    "built": {
+      "count": 118335,
+      "approx": false,
+      "note": "Global sales, 2024–2025",
+      "src": "https://en.wikipedia.org/wiki/Kia_EV3"
+    },
+    "versions": [
+      {
+        "name": "Wind FWD",
+        "detail": "The 81.4-kWh battery; 321 miles of range, per Kia"
+      },
+      {
+        "name": "Light",
+        "detail": "A 58.3-kWh battery and 221 miles of range; $31,385 with delivery"
+      },
+      {
+        "name": "AWD",
+        "detail": "Dual motors on Wind, Land and GT-Line",
+        "power": {
+          "hp": 261,
+          "note": "With 284 lb-ft",
+          "src": "https://motorweek.org/this-just-in/2027-kia-ev3-starts-at-31385-top-trim-gt-at-47385/"
+        }
+      },
+      {
+        "name": "GT",
+        "detail": "The top version, at $47,385 with delivery",
+        "power": {
+          "hp": 288,
+          "note": "With 345 lb-ft",
+          "src": "https://motorweek.org/this-just-in/2027-kia-ev3-starts-at-31385-top-trim-gt-at-47385/"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "quick": "Kia's most affordable electric vehicle in the US, a small SUV that was World Car of the Year for 2025 and reached American showrooms as a 2027 model from $31,385.",
+    "story": [
+      "Kia unveiled the EV3 on May 23, 2024, and Korean sales began that July. It uses a 400-volt version of Kia's E-GMP electric architecture, with batteries of 58.3 kWh or 81.4 kWh and up to 373 miles (600 km) of range on the European WLTP test. It was named World Car of the Year for 2025 and sold 97,649 worldwide that year.",
+      "The US version was shown at the New York auto show in April 2026 as a 2027 model, and pricing announced that August runs from $31,385 with delivery for the 201-hp Light to $47,385 for the 288-hp, all-wheel-drive GT. Kia quotes 221 miles of range for the Light and 321 miles for the long-range front-drive versions. Production in Monterrey, Mexico, began on August 4, 2026, alongside Gwangmyeong, South Korea. The white EV3 in the photo sat on Kia's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A white EV3 at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "kia-k4",
+    "family": null,
+    "name": "Kia K4",
+    "aka": [
+      "K4 Hatchback",
+      "K4 GT-Line"
+    ],
+    "make": "Kia",
+    "maker": "Kia Corporation (Monterrey, Mexico)",
+    "country": "South Korea / Mexico",
+    "years": "2024–present",
+    "start": 2024,
+    "end": null,
+    "shop": null,
+    "body": "4-door compact sedan or 5-door hatchback",
+    "engine": "2.0-liter inline-4 or 1.6-liter turbo inline-4",
+    "drive": "Front-wheel drive",
+    "gearbox": "CVT; 8-speed automatic with the turbo",
+    "specsFor": "2026 K4 LXS sedan, 2.0",
+    "power": {
+      "hp": 147,
+      "note": "With 132 lb-ft",
+      "src": "https://www.edmunds.com/kia/k4/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1341,
+      "lb": 2956,
+      "note": "Curb, LXS sedan",
+      "src": "https://www.edmunds.com/kia/k4/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Kia hasn't published one"
+    },
+    "mpg": {
+      "combined": 33,
+      "city": 29,
+      "hwy": 39,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 LXS sedan (via Edmunds)",
+      "src": "https://www.edmunds.com/kia/k4/2026/features-specs/"
+    },
+    "built": {
+      "count": 280292,
+      "approx": false,
+      "note": "US sales, 2024–2025",
+      "src": "https://en.wikipedia.org/wiki/Kia_K4"
+    },
+    "versions": [
+      {
+        "name": "2.0",
+        "detail": "With a CVT"
+      },
+      {
+        "name": "1.6 turbo",
+        "detail": "GT-Line Turbo sedan and hatchback, with an 8-speed automatic",
+        "power": {
+          "hp": 190,
+          "note": "",
+          "src": "https://en.wikipedia.org/wiki/Kia_K4"
+        }
+      },
+      {
+        "name": "Hatchback",
+        "detail": "Sold in North America from the 2026 model year"
+      }
+    ],
+    "predecessor": {
+      "name": "Kia Forte",
+      "id": null
+    },
+    "successor": null,
+    "quick": "Kia's compact sedan since 2024, the replacement for the Forte, built in Mexico and joined by a hatchback for 2026.",
+    "story": [
+      "Kia revealed the K4 at the New York auto show on March 27, 2024, as the replacement for the Forte, and surprised the crowd with a hatchback version at the same show. It is built in Monterrey, Mexico. US K4s use a 147-hp, 2.0-liter 4-cylinder with a CVT or a 190-hp, 1.6-liter turbo with an 8-speed automatic.",
+      "The K4 caught on quickly: Kia sold 139,778 in the US in 2024 and 140,514 in 2025. The hatchback went on sale in North America for the 2026 model year. A 2026 K4 LX starts at $22,290, and a GT-Line Turbo sedan at $28,390. The red K4 in the photo sat on Kia's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A red K4 at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "kia-carnival-ka4",
+    "family": null,
+    "name": "Kia Carnival (KA4)",
+    "aka": [
+      "Kia Carnival MPV",
+      "Carnival Hybrid"
+    ],
+    "make": "Kia",
+    "maker": "Kia Corporation (Gwangmyeong, South Korea)",
+    "country": "South Korea",
+    "years": "2020–present",
+    "start": 2020,
+    "end": null,
+    "shop": null,
+    "body": "4-door minivan",
+    "engine": "3.5-liter V6 or 1.6-liter turbo inline-4 hybrid",
+    "drive": "Front-wheel drive",
+    "gearbox": "8-speed automatic; 6-speed in the hybrid",
+    "specsFor": "2027 Carnival EX, 3.5 V6",
+    "power": {
+      "hp": 287,
+      "note": "3.5 V6, with 260 lb-ft",
+      "src": "https://www.edmunds.com/kia/carnival/2027/features-specs/"
+    },
+    "weight": {
+      "kg": 2143,
+      "lb": 4725,
+      "note": "Curb, EX",
+      "src": "https://www.edmunds.com/kia/carnival/2027/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Kia hasn't published one"
+    },
+    "mpg": {
+      "combined": 21,
+      "city": 18,
+      "hwy": 26,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2027 EX, V6 (via Edmunds)",
+      "src": "https://www.edmunds.com/kia/carnival/2027/features-specs/"
+    },
+    "built": {
+      "count": 210191,
+      "approx": false,
+      "note": "US sales, 2021–2025",
+      "src": "https://en.wikipedia.org/wiki/Kia_Carnival"
+    },
+    "versions": [
+      {
+        "name": "3.5 V6",
+        "detail": "From $37,490 for the LX"
+      },
+      {
+        "name": "Hybrid",
+        "detail": "From the 2025 model year; from $41,490",
+        "power": {
+          "hp": 242,
+          "note": "Combined",
+          "src": "https://www.autoevolution.com/news/2027-kia-carnival-arrives-soon-in-america-with-minor-changes-and-an-even-subtler-price-increase-272476.html"
+        },
+        "mpg": {
+          "combined": 32,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA combined",
+          "src": "https://www.autoevolution.com/news/2027-kia-carnival-arrives-soon-in-america-with-minor-changes-and-an-even-subtler-price-increase-272476.html"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Kia Sedona",
+      "id": null
+    },
+    "successor": null,
+    "quick": "Kia's fourth-generation minivan, which Kia calls an MPV, sold in the US since 2021 under the Carnival name in place of the Sedona and offered as a hybrid since 2025.",
+    "story": [
+      "Kia launched the fourth-generation Carnival in South Korea in September 2020. In the US, where the 3 earlier generations had been sold as the Sedona from 2001, it went on sale in March 2021 as a 2022 model under the global name, and Kia markets it as an MPV rather than a minivan. US Carnivals are built in Gwangmyeong, South Korea. A facelift was revealed in Korea on October 27, 2023, and for the 2025 model year the US got a 1.6-liter turbo hybrid alongside the V6.",
+      "For 2027, the V6 makes 287 hp and the hybrid 242 hp, rated at 32 mpg combined, and prices run from $37,490 for a V6 LX to $53,590 for a Hybrid SX Prestige. Sales have climbed every year since 2022, to 71,917 in the US in 2025. The Carnival in the photo is a Hybrid SX Prestige in Iceberg Green, a new color for 2027; its window sticker at the 2026 Los Angeles Auto Show showed $57,920 with options and delivery, and a 32-mpg EPA rating."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A Carnival Hybrid SX Prestige in Iceberg Green at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "kia-seltos-sp3",
+    "family": null,
+    "name": "Kia Seltos (second generation)",
+    "aka": [
+      "Seltos X-Line",
+      "Seltos Hybrid"
+    ],
+    "make": "Kia",
+    "maker": "Kia Corporation",
+    "country": "South Korea",
+    "years": "2026–present",
+    "start": 2026,
+    "end": null,
+    "shop": null,
+    "body": "4-door small SUV",
+    "engine": "2.0-liter inline-4, 1.6-liter turbo inline-4 or 1.6-liter hybrid",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "CVT; 8-speed automatic with the turbo",
+    "specsFor": "2027 Seltos X-Line S AWD, 2.0",
+    "power": {
+      "hp": 147,
+      "note": "2.0, with 132 lb-ft",
+      "src": "https://www.edmunds.com/kia/seltos/2027/features-specs/"
+    },
+    "weight": {
+      "kg": 1625,
+      "lb": 3583,
+      "note": "Curb, X-Line S AWD",
+      "src": "https://www.edmunds.com/kia/seltos/2027/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "Kia hasn't published one"
+    },
+    "mpg": {
+      "combined": 28,
+      "city": 26,
+      "hwy": 30,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2027 X-Line S AWD (via Edmunds)",
+      "src": "https://www.edmunds.com/kia/seltos/2027/features-specs/"
+    },
+    "built": {
+      "na": "Just launched; Kia hasn't published totals"
+    },
+    "versions": [
+      {
+        "name": "2.0",
+        "detail": "With a CVT; from $24,990"
+      },
+      {
+        "name": "1.6 turbo",
+        "detail": "X-Line SX AWD, with an 8-speed automatic"
+      },
+      {
+        "name": "Hybrid",
+        "detail": "A 1.6 hybrid with a 6-speed dual-clutch, due in North America from late 2026"
+      }
+    ],
+    "predecessor": {
+      "name": "Kia Seltos (first generation)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The second-generation Seltos, Kia's small SUV, unveiled in December 2025 and sold in the US as a 2027 model, with a hybrid on the way.",
+    "story": [
+      "Kia unveiled the second-generation Seltos on December 10, 2025, in South Korea, India, Europe and America at the same time, and showed the US version at the New York auto show in April 2026 as a 2027 model. Its squared-off look echoes the EV9. North American Seltos use a 147-hp, 2.0-liter 4-cylinder with a CVT or a 1.6-liter turbo with an 8-speed automatic, and a hybrid with a 6-speed dual-clutch and electric all-wheel drive is due from late 2026.",
+      "The first Seltos sold steadily in the US, from 46,280 in 2020 to 56,798 in 2025. A 2027 Seltos LX starts at $24,990. The white Seltos in the photo sat on Kia's stand at the 2026 Los Angeles Auto Show, near a red one dressed as an outdoor-gear prototype, with a kayak on the roof and bikes on the back."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A white Seltos at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
   }
 ];

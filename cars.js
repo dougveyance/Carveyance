@@ -64942,5 +64942,680 @@ const CARS = [
       "caption": "A yellow Gladiator Rubicon at the 2026 Los Angeles Auto Show"
     },
     "match": []
+  },
+  {
+    "id": "ram-1500-dt",
+    "family": null,
+    "name": "Ram 1500 (DT)",
+    "aka": [
+      "Ram 1500 (fifth generation)",
+      "Ram 1500 RHO",
+      "Ram 1500 TRX",
+      "Ram 1500 Rebel"
+    ],
+    "make": "Ram",
+    "maker": "Stellantis (Sterling Heights, Michigan)",
+    "country": "United States",
+    "years": "2019–present",
+    "start": 2019,
+    "end": null,
+    "shop": null,
+    "body": "2- and 4-door pickup",
+    "engine": "3.6-liter V6 mild hybrid, 3.0-liter twin-turbo inline-6 or 5.7-liter V8",
+    "drive": "Rear-wheel drive or four-wheel drive",
+    "gearbox": "8-speed automatic",
+    "specsFor": "2026 Ram 1500 Big Horn Crew Cab 4WD, 3.6 V6",
+    "power": {
+      "hp": 305,
+      "note": "3.6 V6 mild hybrid, with 269 lb-ft",
+      "src": "https://www.edmunds.com/ram/1500/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2260,
+      "lb": 4982,
+      "note": "Curb, Big Horn Crew Cab 4WD",
+      "src": "https://www.edmunds.com/ram/1500/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 21,
+      "city": 19,
+      "hwy": 24,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Big Horn 4WD, 3.6 V6 (via Edmunds)",
+      "src": "https://www.edmunds.com/ram/1500/2026/features-specs/"
+    },
+    "built": {
+      "na": "Ram reports 1500 and heavy-duty sales together"
+    },
+    "versions": [
+      {
+        "name": "3.6 V6",
+        "detail": "The base engine, with mild-hybrid eTorque"
+      },
+      {
+        "name": "3.0 Hurricane",
+        "detail": "Twin-turbo inline-6 from 2025, in 420- and 540-hp forms",
+        "power": {
+          "hp": 540,
+          "note": "High-output version",
+          "src": "https://en.wikipedia.org/wiki/Ram_1500_(DT)"
+        }
+      },
+      {
+        "name": "5.7 Hemi V8",
+        "detail": "Dropped for 2025, back for 2026"
+      }
+    ],
+    "predecessor": {
+      "name": "Ram 1500 (DS)",
+      "id": null
+    },
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Ram Heavy Duty (2019–present)",
+        "id": "ram-heavy-duty-dj"
+      }
+    ],
+    "quick": "The fifth-generation Ram 1500, launched for 2019. For 2025 it swapped its Hemi V8 for a twin-turbo inline-6 of up to 540 hp, and for 2026 the Hemi came back.",
+    "story": [
+      "Ram introduced this 1500 at the Detroit auto show in January 2018 as a 2019 model, built at Sterling Heights, Michigan. Its engines started with a 3.6-liter V6 and the 5.7-liter Hemi V8, both with mild-hybrid eTorque assistance. The big change came for 2025, when Ram dropped the Hemi in favor of the 3.0-liter Hurricane twin-turbo inline-6, rated at 420 hp or, in high-output form, 540 hp. Ram put the V8 back for 2026.",
+      "In February 2026 Stellantis also began building Ram 1500 Crew Cabs at Saltillo, Mexico. A 2026 Tradesman starts at $42,025, and a high-performance RHO at $73,795. The red Ram in the photo, with a hood scoop and big off-road tires, sat on Ram's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A red Ram 1500 at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "ram-heavy-duty-dj",
+    "family": null,
+    "name": "Ram Heavy Duty (2019–present)",
+    "aka": [
+      "Ram 2500",
+      "Ram 3500",
+      "Ram Power Wagon"
+    ],
+    "make": "Ram",
+    "maker": "Stellantis (Saltillo, Mexico)",
+    "country": "United States / Mexico",
+    "years": "2019–present",
+    "start": 2019,
+    "end": null,
+    "shop": null,
+    "body": "2- and 4-door heavy-duty pickup",
+    "engine": "6.4-liter V8 or 6.7-liter Cummins turbodiesel inline-6",
+    "drive": "Rear-wheel drive or four-wheel drive",
+    "gearbox": "8-speed automatic",
+    "specsFor": "2026 Ram 2500 Big Horn Crew Cab 4WD, 6.4 V8",
+    "power": {
+      "hp": 405,
+      "note": "6.4 V8, with 429 lb-ft",
+      "src": "https://www.edmunds.com/ram/2500/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 3058,
+      "lb": 6742,
+      "note": "Curb, Big Horn Crew Cab 4WD",
+      "src": "https://www.edmunds.com/ram/2500/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "na": "Above 8,500 lb GVWR, heavy-duty pickups are exempt from EPA ratings"
+    },
+    "built": {
+      "na": "Ram reports 1500 and heavy-duty sales together"
+    },
+    "versions": [
+      {
+        "name": "6.4 Hemi V8",
+        "detail": "The standard gas engine"
+      },
+      {
+        "name": "6.7 Cummins",
+        "detail": "Standard- and high-output turbodiesel; ZF 8-speed from 2025"
+      },
+      {
+        "name": "Power Wagon",
+        "detail": "The off-road 2500, from $73,250 in 2026"
+      }
+    ],
+    "predecessor": {
+      "name": "Ram Heavy Duty (2010–2018)",
+      "id": null
+    },
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Ram 1500 (DT)",
+        "id": "ram-1500-dt"
+      }
+    ],
+    "quick": "Ram's 2500 and 3500 pickups, built in Saltillo, Mexico, since 2019 with a 6.4-liter Hemi V8 or the 6.7-liter Cummins diesel.",
+    "story": [
+      "Ram showed the current heavy-duty trucks at the Detroit auto show on January 14, 2019, a year after the 1500. They share the 1500's look and much of its cabin, but underneath they are built for work, with the 6.4-liter Hemi V8 as the base engine and the 6.7-liter Cummins turbodiesel inline-6, in standard and high-output forms, as the upgrade. For 2025 Cummins trucks gained a ZF 8-speed automatic.",
+      "The range runs from the plain Tradesman, at $46,855 for a 2026 regular cab, to the Limited and the off-road Power Wagon, at $73,250. A 2500 Big Horn Crew Cab 4WD weighs 3,058 kg (6,742 lb), and like all heavy-duty pickups it is too heavy for an EPA fuel-economy rating. The blue Ram HD in the photo sat on Ram's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A blue Ram heavy-duty at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "dodge-charger-2024",
+    "family": null,
+    "name": "Dodge Charger (2024–present)",
+    "aka": [
+      "Charger Daytona",
+      "Charger Sixpack",
+      "Charger Scat Pack",
+      "Charger R/T"
+    ],
+    "make": "Dodge",
+    "maker": "Stellantis (Windsor, Ontario)",
+    "country": "United States / Canada",
+    "years": "2024–present",
+    "start": 2024,
+    "end": null,
+    "shop": null,
+    "body": "2-door coupe and 4-door liftback sedan",
+    "engine": "3.0-liter twin-turbo inline-6, or 2 electric motors (Daytona)",
+    "drive": "All-wheel drive",
+    "gearbox": "8-speed automatic; single-speed (Daytona)",
+    "specsFor": "2026 Charger Scat Pack, 3.0 twin-turbo",
+    "power": {
+      "hp": 550,
+      "note": "High-output Hurricane inline-6",
+      "src": "https://www.edmunds.com/dodge/charger/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2184,
+      "lb": 4816,
+      "note": "Curb, as listed by Edmunds",
+      "src": "https://www.edmunds.com/dodge/charger/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced figure for this version"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 19,
+      "city": 16,
+      "hwy": 23,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 gas Charger (via Edmunds)",
+      "src": "https://www.edmunds.com/dodge/charger/2026/features-specs/"
+    },
+    "built": {
+      "count": 7421,
+      "approx": false,
+      "note": "US sales in 2025, the first full year",
+      "src": "https://en.wikipedia.org/wiki/Dodge_Charger_(2024)"
+    },
+    "versions": [
+      {
+        "name": "Scat Pack (gas)",
+        "detail": "550-hp high-output Hurricane"
+      },
+      {
+        "name": "R/T (gas)",
+        "detail": "Standard-output Hurricane",
+        "power": {
+          "hp": 420,
+          "note": "",
+          "src": "https://en.wikipedia.org/wiki/Dodge_Charger_(2024)"
+        }
+      },
+      {
+        "name": "Daytona Scat Pack (electric)",
+        "detail": "Dual motors and the Fratzonic exhaust",
+        "power": {
+          "hp": 670,
+          "note": "",
+          "src": "https://en.wikipedia.org/wiki/Dodge_Charger_(2024)"
+        }
+      },
+      {
+        "name": "Daytona R/T (electric)",
+        "detail": "",
+        "power": {
+          "hp": 496,
+          "note": "",
+          "src": "https://en.wikipedia.org/wiki/Dodge_Charger_(2024)"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Dodge Charger (LD)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "Dodge replaced its Hemi muscle cars with an all-wheel-drive Charger, sold as a coupe or a 4-door liftback, first as the electric Daytona and then with a twin-turbo inline-6 of up to 550 hp.",
+    "story": [
+      "Dodge previewed the new Charger on March 5, 2024, in 2-door and 4-door forms, built in Windsor, Ontario, on the STLA Large platform. It came first as the electric Charger Daytona, with 496 hp in R/T form or 670 hp as a Scat Pack, and a Fratzonic Chambered exhaust that pipes an artificial roar of up to 126 decibels. Gas versions followed with the 3.0-liter Hurricane twin-turbo inline-6, at 420 hp in the R/T and 550 hp in the Scat Pack, and every Charger drives all 4 wheels.",
+      "It was a big leap for a brand built on V8 Challengers and Chargers. Dodge sold 7,421 in the US in 2025. A 2026 gas R/T coupe starts at $49,995 and an electric Daytona Scat Pack at $59,995. The dark blue Charger in the photo sat on Dodge's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A dark blue Charger at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "chrysler-pacifica-ru",
+    "family": null,
+    "name": "Chrysler Pacifica (RU)",
+    "aka": [
+      "Pacifica Hybrid",
+      "Chrysler Voyager (2020)",
+      "Pacifica minivan"
+    ],
+    "make": "Chrysler",
+    "maker": "Stellantis (Windsor, Ontario)",
+    "country": "United States / Canada",
+    "years": "2017–present",
+    "start": 2017,
+    "end": null,
+    "shop": null,
+    "body": "4-door minivan",
+    "engine": "3.6-liter V6, or 3.6-liter V6 plug-in hybrid",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "9-speed automatic; eCVT (hybrid)",
+    "specsFor": "2026 Pacifica Select, 3.6 V6",
+    "power": {
+      "hp": 287,
+      "note": "With 262 lb-ft",
+      "src": "https://www.edmunds.com/chrysler/pacifica/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2051,
+      "lb": 4521,
+      "note": "Curb, Select",
+      "src": "https://www.edmunds.com/chrysler/pacifica/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 22,
+      "city": 19,
+      "hwy": 28,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Select (via Edmunds)",
+      "src": "https://www.edmunds.com/chrysler/pacifica/2026/features-specs/"
+    },
+    "built": {
+      "count": 365741,
+      "approx": true,
+      "note": "US sales of Pacifica and Voyager, 2023–2025",
+      "src": "https://en.wikipedia.org/wiki/Chrysler_Pacifica_(RU)"
+    },
+    "versions": [
+      {
+        "name": "3.6 V6",
+        "detail": "Front- or all-wheel drive, with Stow 'n Go seats"
+      },
+      {
+        "name": "Plug-in hybrid",
+        "detail": "The first of its kind among US minivans; no Stow 'n Go"
+      }
+    ],
+    "predecessor": {
+      "name": "Chrysler Town & Country",
+      "id": null
+    },
+    "successor": null,
+    "quick": "Chrysler's minivan since 2016, the successor to the Town & Country, and the first plug-in hybrid minivan sold in the US. A second facelift arrived in 2026.",
+    "story": [
+      "Chrysler revealed the Pacifica at the Detroit auto show on January 11, 2016, as the replacement for the Town & Country, and it went on sale that summer, built in Windsor, Ontario. A plug-in hybrid followed for 2017, the first in its class in the US. The gas model uses a 287-hp, 3.6-liter V6 with a 9-speed automatic, and the Stow 'n Go seats that fold into the floor carried over; the hybrid gives them up to make room for its battery.",
+      "A 2021 refresh added all-wheel drive and a new infotainment system, and a second facelift, with a new front end and logo, was announced on February 25, 2026. Sales of the Pacifica and its cheaper Voyager twin were 125,798 in the US in 2025. A 2026 Pacifica Select starts at $44,445. The black Pacifica in the photo, wearing the new front end, sat on Chrysler's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A black Pacifica with the 2026 front end at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "fiat-topolino-2023",
+    "family": null,
+    "name": "Fiat Topolino (2023–present)",
+    "aka": [
+      "Fiat Topolino EV"
+    ],
+    "make": "Fiat",
+    "maker": "Stellantis (Kenitra, Morocco)",
+    "country": "Italy / Morocco",
+    "years": "2023–present",
+    "start": 2023,
+    "end": null,
+    "shop": null,
+    "body": "2-seat electric quadricycle",
+    "engine": "Single electric motor",
+    "drive": "Front-wheel drive",
+    "gearbox": "Single-speed",
+    "specsFor": "Topolino (same hardware as the Citroën Ami)",
+    "power": {
+      "hp": 8,
+      "note": "6 kW",
+      "src": "https://en.wikipedia.org/wiki/Fiat_Topolino_(2023)"
+    },
+    "weight": {
+      "kg": 485,
+      "lb": 1069,
+      "note": "Including battery",
+      "src": "https://en.wikipedia.org/wiki/Fiat_Topolino_(2023)"
+    },
+    "zero60": {
+      "na": "Tops out at 28 mph"
+    },
+    "top": {
+      "mph": 28,
+      "kind": "claimed",
+      "note": "45 km/h, the limit for its class in Europe",
+      "src": "https://en.wikipedia.org/wiki/Fiat_Topolino_(2023)"
+    },
+    "mpg": {
+      "na": "Not rated by the EPA"
+    },
+    "built": {
+      "na": "Fiat doesn't publish a separate total"
+    },
+    "predecessor": {
+      "name": "Fiat 500 Topolino",
+      "id": "fiat-500-topolino"
+    },
+    "successor": null,
+    "quick": "A tiny electric 2-seater that revives the Topolino name. It is a rebadged Citroën Ami, with an 8-hp motor, a 47-mile range and a 28-mph top speed, and Stellantis plans to sell it in the US.",
+    "story": [
+      "The modern Topolino borrows its name from Fiat's 1936 baby car and its hardware from the Citroën Ami. Built in Kenitra, Morocco, it is a quadricycle under European rules, which keeps it light and simple: a 5.5-kWh battery, a 6-kW (8-hp) motor driving the front wheels, a top speed of 45 km/h (28 mph) and a range of up to 75 km (47 miles). The whole car weighs 485 kg (1,069 lb).",
+      "It is meant for short city trips, and Fiat gives it its own face and colors. On December 8, 2025, Stellantis said it would bring the Topolino to the United States. The mint-green Topolino in the photo sat on Fiat's stand at the 2026 Los Angeles Auto Show, near a classic Fiat 500."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A mint-green Topolino at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "alfa-romeo-giulia-952",
+    "family": null,
+    "name": "Alfa Romeo Giulia (952)",
+    "aka": [
+      "Giulia Quadrifoglio",
+      "Giulia (2016)"
+    ],
+    "make": "Alfa Romeo",
+    "maker": "Stellantis (Cassino, Italy)",
+    "country": "Italy",
+    "years": "2016–present",
+    "start": 2016,
+    "end": null,
+    "shop": null,
+    "body": "4-door sedan",
+    "engine": "2.0-liter turbo inline-4; 2.9-liter twin-turbo V6 (Quadrifoglio)",
+    "drive": "Rear-wheel drive or all-wheel drive",
+    "gearbox": "8-speed automatic",
+    "specsFor": "2026 Giulia AWD, 2.0 turbo",
+    "power": {
+      "hp": 280,
+      "note": "With 306 lb-ft",
+      "src": "https://www.edmunds.com/alfa-romeo/giulia/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1647,
+      "lb": 3632,
+      "note": "Curb",
+      "src": "https://www.edmunds.com/alfa-romeo/giulia/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test of this version"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 26,
+      "city": 23,
+      "hwy": 31,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Giulia (via Edmunds)",
+      "src": "https://www.edmunds.com/alfa-romeo/giulia/2026/features-specs/"
+    },
+    "built": {
+      "na": "Sales figures on record are incomplete"
+    },
+    "versions": [
+      {
+        "name": "2.0 turbo",
+        "detail": "The volume engine"
+      },
+      {
+        "name": "Quadrifoglio",
+        "detail": "2.9-liter twin-turbo V6; lapped the Nürburgring in 7:32 in 2016",
+        "power": {
+          "hp": 505,
+          "note": "US rating",
+          "src": "https://en.wikipedia.org/wiki/Alfa_Romeo_Giulia_(952)"
+        },
+        "zero60": {
+          "sec": 3.6,
+          "kind": "tested",
+          "note": "Car and Driver test",
+          "src": "https://en.wikipedia.org/wiki/Alfa_Romeo_Giulia_(952)"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Alfa Romeo Stelvio (949)",
+        "id": "alfa-romeo-stelvio-949"
+      }
+    ],
+    "quick": "The sedan that brought Alfa Romeo back to rear-wheel drive and back to America, on a new platform built for it. The 505-hp Quadrifoglio set a Nürburgring record for 4-door sedans.",
+    "story": [
+      "Alfa Romeo unveiled the Giulia at its museum in Arese on June 24, 2015, and production started at Cassino, Italy, in April 2016. It sits on the Giorgio platform, a rear-drive design Alfa developed for itself, and it drives with the kind of quick, light steering and balance the brand had been promising for decades. The 2.0-liter turbo 4-cylinder makes 280 hp in US form.",
+      "The headline version is the Quadrifoglio, with a 2.9-liter twin-turbo V6 rated at 505 hp in the US. Car and Driver ran one to 60 mph in 3.6 seconds, and in September 2016 a Quadrifoglio with an automatic lapped the Nürburgring in 7 minutes 32 seconds. A 2026 Giulia starts at $44,995. The blue Giulia in the photo sat on Alfa Romeo's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A blue Giulia at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "alfa-romeo-stelvio-949",
+    "family": null,
+    "name": "Alfa Romeo Stelvio (949)",
+    "aka": [
+      "Stelvio Quadrifoglio",
+      "Stelvio (2017)"
+    ],
+    "make": "Alfa Romeo",
+    "maker": "Stellantis (Cassino, Italy)",
+    "country": "Italy",
+    "years": "2017–present",
+    "start": 2017,
+    "end": null,
+    "shop": null,
+    "body": "4-door compact SUV",
+    "engine": "2.0-liter turbo inline-4; 2.9-liter twin-turbo V6 (Quadrifoglio)",
+    "drive": "All-wheel drive",
+    "gearbox": "8-speed automatic",
+    "specsFor": "2026 Stelvio, 2.0 turbo",
+    "power": {
+      "hp": 280,
+      "note": "With 306 lb-ft",
+      "src": "https://www.edmunds.com/alfa-romeo/stelvio/2026/features-specs/"
+    },
+    "weight": {
+      "na": "Edmunds lists only gross weight"
+    },
+    "zero60": {
+      "na": "No sourced test of this version"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 24,
+      "city": 22,
+      "hwy": 28,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Stelvio (via Edmunds)",
+      "src": "https://www.edmunds.com/alfa-romeo/stelvio/2026/features-specs/"
+    },
+    "built": {
+      "na": "No sourced total"
+    },
+    "versions": [
+      {
+        "name": "2.0 turbo",
+        "detail": "The volume engine"
+      },
+      {
+        "name": "Quadrifoglio",
+        "detail": "Lapped the Nürburgring in 7:51.7 in 2017, a record for a production SUV",
+        "power": {
+          "hp": 505,
+          "note": "US rating",
+          "src": "https://en.wikipedia.org/wiki/Alfa_Romeo_Stelvio"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Alfa Romeo Giulia (952)",
+        "id": "alfa-romeo-giulia-952"
+      }
+    ],
+    "quick": "Alfa Romeo's first SUV, built on the Giulia's rear-drive-based platform and named after one of Europe's great mountain passes. The Quadrifoglio once held the Nürburgring record for production SUVs.",
+    "story": [
+      "Alfa Romeo revealed the Stelvio at the Los Angeles Auto Show in November 2016 and began building it at Cassino at the end of that year. It shares the Giorgio platform with the Giulia sedan, which gives it unusually sharp handling for an SUV, and in the US it comes with all-wheel drive and a 280-hp, 2.0-liter turbo 4-cylinder.",
+      "The Quadrifoglio adds the Giulia Q's 2.9-liter twin-turbo V6, rated at 505 hp, and on September 29, 2017, one lapped the Nürburgring in 7 minutes 51.7 seconds, the fastest production SUV at the time. A 2026 Stelvio starts at $49,995, and the EPA rates it at 24 mpg combined. The red Stelvio in the photo sat on Alfa Romeo's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A red Stelvio at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "alfa-romeo-tonale",
+    "family": null,
+    "name": "Alfa Romeo Tonale",
+    "aka": [
+      "Tonale Veloce",
+      "Tonale plug-in hybrid"
+    ],
+    "make": "Alfa Romeo",
+    "maker": "Stellantis (Pomigliano d'Arco, Italy)",
+    "country": "Italy",
+    "years": "2022–present",
+    "start": 2022,
+    "end": null,
+    "shop": null,
+    "body": "4-door compact crossover SUV",
+    "engine": "2.0-liter turbo inline-4; earlier plug-in hybrid",
+    "drive": "All-wheel drive",
+    "gearbox": "9-speed automatic",
+    "specsFor": "2026 Tonale (US), 2.0 turbo",
+    "power": {
+      "hp": 268,
+      "note": "With 295 lb-ft",
+      "src": "https://www.edmunds.com/alfa-romeo/tonale/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1685,
+      "lb": 3715,
+      "note": "Curb",
+      "src": "https://www.edmunds.com/alfa-romeo/tonale/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 24,
+      "city": 21,
+      "hwy": 29,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Tonale (via Edmunds)",
+      "src": "https://www.edmunds.com/alfa-romeo/tonale/2026/features-specs/"
+    },
+    "built": {
+      "na": "No sourced total"
+    },
+    "versions": [
+      {
+        "name": "2.0 turbo",
+        "detail": "The 2026 US engine"
+      },
+      {
+        "name": "Plug-in hybrid",
+        "detail": "Combined output",
+        "power": {
+          "hp": 285,
+          "note": "Combined",
+          "src": "https://en.wikipedia.org/wiki/Alfa_Romeo_Tonale"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Dodge Hornet",
+        "id": null
+      }
+    ],
+    "quick": "Alfa Romeo's small SUV, built near Naples since 2022 and sold in America alongside its Dodge Hornet twin. Alfa withdrew it from North America after the 2026 model year.",
+    "story": [
+      "The Tonale went into production in February 2022 at Pomigliano d'Arco, near Naples, as Alfa Romeo's entry-level SUV. In August 2022 Stellantis showed a restyled, cheaper version for North America only, the Dodge Hornet. In the US the Tonale was sold as a plug-in hybrid with 285 hp combined, and for 2026 Edmunds lists a 268-hp, 2.0-liter turbo with a 9-speed automatic and all-wheel drive.",
+      "Its run in North America was short: the Tonale was withdrawn from the market after the 2026 model year. A 2026 Tonale Sprint starts at $37,495. The green Tonale in the photo, in a deep metallic shade, sat on Alfa Romeo's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A green Tonale at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
   }
 ];

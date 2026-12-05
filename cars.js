@@ -12892,41 +12892,17 @@ const CARS = [
     "years": "2020–2026",
     "start": 2020,
     "end": 2026,
-    "shop": {
-      "cargurus": "d298"
-    },
+    "shop": {"cargurus": "d298"},
     "body": "3-row midsize crossover SUV",
     "engine": "3.5-liter V6 (2020–2022), 2.4-liter turbo 4-cylinder (2023–2026) or 2.5-liter hybrid",
     "drive": "Front-wheel drive or all-wheel drive (standard on hybrids from 2025 and on every model for 2026)",
     "gearbox": "8-speed automatic (hybrid: CVT)",
     "specsFor": "2020 Toyota Highlander Platinum V6 AWD, US market (CarPro test car, with Car and Driver's 0–60 time)",
-    "power": {
-      "hp": 295,
-      "note": "V6, 2020–2022 (turbo 265 hp from 2023, hybrid 243 hp)",
-      "src": "https://www.carpro.com/vehicle-reviews/2020-toyota-highlander-platinum-review"
-    },
-    "weight": {
-      "kg": 1982,
-      "note": "Curb weight, as listed by CarPro",
-      "src": "https://www.carpro.com/vehicle-reviews/2020-toyota-highlander-platinum-review"
-    },
-    "zero60": {
-      "sec": 6.8,
-      "kind": "tested",
-      "note": "Car and Driver test",
-      "src": "https://www.carpro.com/vehicle-reviews/2020-toyota-highlander-platinum-review"
-    },
-    "top": {
-      "na": "No US figure from Toyota"
-    },
-    "mpg": {
-      "combined": 23,
-      "city": 20,
-      "hwy": 27,
-      "unit": "mpg",
-      "kind": "epa",
-      "src": "https://www.fueleconomy.gov/feg/noframes/42381.shtml"
-    },
+    "power": {"hp": 295, "note": "V6, 2020–2022 (turbo 265 hp from 2023, hybrid 243 hp)", "src": "https://www.carpro.com/vehicle-reviews/2020-toyota-highlander-platinum-review"},
+    "weight": {"kg": 1982, "note": "Curb weight, as listed by CarPro", "src": "https://www.carpro.com/vehicle-reviews/2020-toyota-highlander-platinum-review"},
+    "zero60": {"sec": 6.8, "kind": "tested", "note": "Car and Driver test", "src": "https://www.carpro.com/vehicle-reviews/2020-toyota-highlander-platinum-review"},
+    "top": {"na": "No US figure from Toyota"},
+    "mpg": {"combined": 23, "city": 20, "hwy": 27, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/feg/noframes/42381.shtml"},
     "versions": [
       {
         "name": "3.5-liter V6",
@@ -13001,27 +12977,16 @@ const CARS = [
         }
       }
     ],
-    "built": {
-      "count": 1061295,
-      "approx": true,
-      "note": "Sold in the US so far, 2020 to October 2026",
-      "src": "https://www.goodcarbadcar.net/toyota-highlander-sales-figures/"
-    },
-    "predecessor": {
-      "name": "Toyota Highlander (XU50)",
-      "id": "toyota-highlander-xu50"
-    },
-    "successor": {
-      "name": "Toyota Highlander (fifth generation)",
-      "id": "toyota-highlander-5th-gen"
-    },
+    "built": {"count": 1061295, "approx": true, "note": "Sold in the US so far, 2020 to October 2026", "src": "https://www.goodcarbadcar.net/toyota-highlander-sales-figures/"},
+    "predecessor": {"name": "Toyota Highlander (XU50)", "id": "toyota-highlander-xu50"},
+    "successor": {"name": "Toyota Highlander (fifth generation)", "id": "toyota-highlander-5th-gen"},
     "quick": "The fourth-generation Highlander: a 295-hp V6 until 2022, a 265-hp turbo 4-cylinder from 2023 and a 243-hp hybrid rated at up to 36 mpg. The 2026 is the last gas and hybrid Highlander.",
     "story": [
       "Built on Toyota's TNGA-K platform, the 2020 Highlander grew to 194.9 inches long and finally gained Apple CarPlay and Android Auto. It kept the 295-hp V6 and switched the hybrid to a 2.5-liter 4-cylinder rated at 36 mpg combined with front-wheel drive. The XSE arrived for 2021, and for 2023 a 2.4-liter turbo with 310 lb-ft replaced the V6. All-wheel drive became standard on hybrids for 2025 and on every model for 2026.",
       "Toyota recalled about 751,000 2020–2023 Highlanders for front bumper cover tabs and, in 2026, about 690,000 2021–2025 Highlanders for second-row seat recliners that may not lock. It unveiled an all-electric 2027 Highlander in February 2026, which makes the 2026 the last Highlander with an engine."
     ],
     "articles": [],
-    "photo": {"credit": "Toyota"},
+    "photo": {"credit": "Carveyance", "caption": "The 2028 Highlander, electric and Kentucky-built, at the 2026 LA Auto Show"},
     "match": [
       "Toyota Highlander"
     ],
@@ -57277,10 +57242,7 @@ const CARS = [
   },
   {
     "id": "gmc-sierra-t1xx",
-    "family": {
-      "id": "gmc-sierra",
-      "name": "GMC Sierra"
-    },
+    "family": {"id": "gmc-sierra", "name": "GMC Sierra"},
     "name": "GMC Sierra (T1XX)",
     "aka": [
       "Sierra 1500",
@@ -57296,48 +57258,18 @@ const CARS = [
     "years": "2019–present",
     "start": 2019,
     "end": null,
-    "shop": {
-      "cargurus": "d116"
-    },
+    "shop": {"cargurus": "d116"},
     "body": "Full-size pickup with the industry's first carbon-fiber bed option and a tailgate that folds 6 ways",
     "engine": "2.7 turbo 4; 5.3 and 6.2 V8s; 3.0 Duramax diesel inline-6",
     "drive": "Rear-wheel drive; 4-wheel drive",
     "gearbox": "8- and 10-speed automatics",
     "specsFor": "2019 Sierra Denali 6.2",
-    "power": {
-      "hp": 420,
-      "note": "6.2 V8, 460 lb-ft, 10-speed automatic",
-      "src": "https://www.edmunds.com/gmc/sierra-1500/2019/review/"
-    },
-    "weight": {
-      "kg": 2359,
-      "lb": 5200,
-      "note": "Approximate; Denali crew 4WD"
-    },
-    "zero60": {
-      "sec": 6.2,
-      "kind": "tested",
-      "note": "Edmunds; Car and Driver saw 5.4 from the twin Silverado High Country",
-      "src": "https://www.edmunds.com/gmc/sierra-1500/2019/review/"
-    },
-    "top": {
-      "mph": 112,
-      "kind": "estimated",
-      "note": "Governed"
-    },
-    "mpg": {
-      "combined": 17,
-      "unit": "mpg",
-      "kind": "epa",
-      "src": "https://www.consumerreports.org/cars/gmc/sierra-1500/2019/overview/",
-      "note": "5.3 crew 4WD; the 6.2 rates 17 as well"
-    },
-    "built": {
-      "count": 1949602,
-      "approx": true,
-      "note": "US Sierra sales, 2019–2025 calendar years, HD and EV included; 353,347 in 2025 was the nameplate's best year ever",
-      "src": "https://www.goodcarbadcar.net/gmc-sierra-sales-figures/"
-    },
+    "power": {"hp": 420, "note": "6.2 V8, 460 lb-ft, 10-speed automatic", "src": "https://www.edmunds.com/gmc/sierra-1500/2019/review/"},
+    "weight": {"kg": 2295, "lb": 5060, "note": "Curb weight, double cab 4x4; no Denali Ultimate figure published yet", "src": "https://www.edmunds.com/gmc/sierra-1500/2027/double-cab/features-specs/"},
+    "zero60": {"na": "No independent road test yet"},
+    "top": {"mph": 112, "kind": "estimated", "note": "Governed"},
+    "mpg": {"combined": 15, "unit": "mpg", "kind": "epa", "note": "EPA combined, 6.6 V8 4WD — 14 city, 18 highway", "src": "https://www.fueleconomy.gov/"},
+    "built": {"count": 1949602, "approx": true, "note": "US Sierra sales, 2019–2025 calendar years, HD and EV included; 353,347 in 2025 was the nameplate's best year ever", "src": "https://www.goodcarbadcar.net/gmc-sierra-sales-figures/"},
     "versions": [
       {
         "name": "2.7 Turbo",
@@ -57394,11 +57326,11 @@ const CARS = [
           "note": "Governed"
         },
         "mpg": {
-          "combined": 26,
+          "combined": 21,
           "unit": "mpg",
           "kind": "epa",
-          "src": "https://vincheck.info/report/gmc/sierra-1500/2019",
-          "note": "23 city / 30 highway, 2WD — hybrid-sedan numbers from a full-size truck"
+          "note": "4WD; 24 combined with 2WD",
+          "src": "https://www.fueleconomy.gov/"
         }
       },
       {
@@ -57430,14 +57362,8 @@ const CARS = [
         }
       }
     ],
-    "predecessor": {
-      "name": "GMC Sierra (K2XX)",
-      "id": "gmc-sierra-k2xx"
-    },
-    "successor": {
-      "name": "GMC Sierra (sixth generation)",
-      "id": "gmc-sierra-6th-gen"
-    },
+    "predecessor": {"name": "GMC Sierra (K2XX)", "id": "gmc-sierra-k2xx"},
+    "successor": {"name": "GMC Sierra (sixth generation)", "id": "gmc-sierra-6th-gen"},
     "alongside": [
       {
         "name": "GMC Sierra EV",
@@ -57458,9 +57384,7 @@ const CARS = [
       "The strategy worked beyond argument. Sierra sales climbed nearly every year of the T1XX run — 232,325 in 2019 to 324,734 in 2024 and a record 353,347 in 2025, almost 2 million trucks across the generation counting the HDs and the new EV. Somewhere in those years the Sierra stopped being the junior partner; GMC now routinely outsells its own history, and roughly 1 in 5 Sierras leaves the lot as a Denali. Used, the math is simple: the 5.3 SLT is the value, the Duramax is the long-hauler, and the early 2019 trucks carry the usual first-year software grumbles the checklist covers."
     ],
     "articles": [],
-    "photo": {
-      "credit": "GMC"
-    },
+    "photo": {"credit": "Carveyance", "caption": "The next-generation Sierra 1500 on the GMC stand at the 2026 LA Auto Show"},
     "match": [
       "GMC Sierra T1XX",
       "Sierra AT4",

@@ -36709,26 +36709,22 @@ const CARS_INDEX = [
    "cargurus": "d116"
   },
   "hp": 420,
-  "kg": 2359,
-  "kgNote": "Approximate; Denali crew 4WD",
-  "lbs": 5200,
-  "z60": {
-   "sec": 6.2,
-   "kind": "tested",
-   "note": "Edmunds; Car and Driver saw 5.4 from the twin Silverado High Country"
-  },
+  "kg": 2295,
+  "kgNote": "Curb weight, double cab 4x4; no Denali Ultimate figure published yet",
+  "lbs": 5060,
+  "z60": null,
   "top": {
    "mph": 112,
    "kind": "estimated",
    "note": "Governed"
   },
   "mpg": {
-   "combined": 17,
+   "combined": 15,
    "city": null,
    "hwy": null,
    "unit": "mpg",
    "kind": "epa",
-   "note": "5.3 crew 4WD; the 6.2 rates 17 as well"
+   "note": "EPA combined, 6.6 V8 4WD — 14 city, 18 highway"
   },
   "built": {
    "count": 1949602,
@@ -44284,7 +44280,11 @@ const CARS_INDEX = [
    "name": "Toyota Highlander (XU70)"
   },
   "next": null,
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/toyota-highlander-5th-gen.jpg?v=35516889",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "honda-insight-4th-gen",
@@ -44393,6 +44393,10 @@ const CARS_INDEX = [
    "name": "GMC Sierra (T1XX)"
   },
   "next": null,
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/gmc-sierra-6th-gen.jpg?v=d277e9b2",
+   "pos": "",
+   "fit": ""
+  }
  }
 ];

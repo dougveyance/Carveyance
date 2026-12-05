@@ -5738,49 +5738,14 @@ const CARS = [
     "drive": "Front-wheel drive",
     "gearbox": "4-speed hydraulic semi-automatic, no clutch pedal",
     "specsFor": "1955 Citroën DS 19 sedan, French market",
-    "power": {
-      "hp": 74,
-      "note": "",
-      "src": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/citroen/ds/1generation/350645/"
-    },
-    "weight": {
-      "kg": 1170,
-      "note": "",
-      "src": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/citroen/ds/1generation/350645/"
-    },
-    "zero60": {
-      "sec": 23.2,
-      "kind": "tested",
-      "note": "Motor test",
-      "src": "https://www.motorsportmagazine.com/archive/article/april-1958/35/4000-mile-test-of-the-citroen-ds19/"
-    },
-    "top": {
-      "mph": 87,
-      "kind": "claimed",
-      "note": "Maker's claim",
-      "src": "https://citroenet.org.uk/passenger-cars/michelin/ds/06.html"
-    },
-    "mpg": {
-      "combined": 24.3,
-      "unit": "mpg",
-      "kind": "tested",
-      "note": "Road & Track road test, 1956 DS 19, overall",
-      "src": "https://www.citroenet.org.uk/foreign/usa/56-10.html"
-    },
-    "built": {
-      "count": 1455746,
-      "approx": false,
-      "note": "",
-      "src": "article:goddess-of-serenity"
-    },
-    "predecessor": {
-      "name": "Citroën Traction Avant",
-      "id": "citroen-traction-avant"
-    },
-    "successor": {
-      "name": "Citroën CX",
-      "id": null
-    },
+    "power": {"hp": 74, "note": "", "src": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/citroen/ds/1generation/350645/"},
+    "weight": {"kg": 1170, "note": "", "src": "https://www.adac.de/rund-ums-fahrzeug/autokatalog/marken-modelle/citroen/ds/1generation/350645/"},
+    "zero60": {"sec": 23.2, "kind": "tested", "note": "Motor test", "src": "https://www.motorsportmagazine.com/archive/article/april-1958/35/4000-mile-test-of-the-citroen-ds19/"},
+    "top": {"mph": 87, "kind": "claimed", "note": "Maker's claim", "src": "https://citroenet.org.uk/passenger-cars/michelin/ds/06.html"},
+    "mpg": {"combined": 24.3, "unit": "mpg", "kind": "tested", "note": "Road & Track road test, 1956 DS 19, overall", "src": "https://www.citroenet.org.uk/foreign/usa/56-10.html"},
+    "built": {"count": 1455746, "approx": false, "note": "", "src": "article:goddess-of-serenity"},
+    "predecessor": {"name": "Citroën Traction Avant", "id": "citroen-traction-avant"},
+    "successor": {"name": "Citroën CX", "id": null},
     "quick": "A sedan that looked as if it had arrived from the future and rode as if the road had been paved in silk, floating on pressurized oil and nitrogen instead of steel springs. Paris took 80,000 orders in 10 days, production ran for 20 years, and in 1962 the car carried a French president out of an ambush on ruined tires.",
     "story": [
       "The DS is what happens when a car company lets an aircraft engineer and a sculptor finish their thoughts. Flaminio Bertoni gave it a smooth, tapering body with skirted rear wheels, and André Lefèbvre's team filled it with ideas the industry would spend decades copying: self-leveling hydropneumatic suspension, inboard front disc brakes, power steering, a clutchless hydraulic gearshift and, from 1967, swiveling headlights that followed the steering. Start it and the body rises off its haunches before it moves. Then it glides, treating cobbles and potholes as rumors.",
@@ -5791,10 +5756,7 @@ const CARS = [
       "ds-assassination",
       "herringbone"
     ],
-    "photo": {
-      "credit": "Carveyance",
-      "caption": "A gold DS with directional headlights at the 2026 Los Angeles Auto Show"
-    },
+    "photo": {"credit": "Carveyance", "caption": "A DS at home in European city traffic"},
     "match": [
       "Citroën DS"
     ],
@@ -14616,49 +14578,18 @@ const CARS = [
     "years": "1990–1997",
     "start": 1990,
     "end": 1997,
-    "shop": {
-      "cargurus": "d299"
-    },
+    "shop": {"cargurus": "d299"},
     "body": "4-door station wagon",
     "engine": "4.0-liter 6-cylinder (1991–1992 US); 4.5-liter twin-cam 6-cylinder from 1993",
     "drive": "Full-time 4-wheel drive",
     "gearbox": "4-speed automatic (US)",
     "specsFor": "1991 Toyota Land Cruiser, 4.0-liter, US market (Car and Driver test)",
-    "power": {
-      "hp": 155,
-      "note": "4.0-liter 6-cylinder",
-      "src": "https://www.0-60specs.com/toyota/land-cruiser-0-60-times"
-    },
-    "weight": {
-      "kg": 2087,
-      "lb": 4600,
-      "note": "Curb weight, 1991",
-      "src": "https://www.0-60specs.com/toyota/land-cruiser-0-60-times"
-    },
-    "zero60": {
-      "sec": 14.1,
-      "kind": "tested",
-      "note": "Car and Driver test, 1991",
-      "src": "https://www.0-60specs.com/toyota/land-cruiser-0-60-times"
-    },
-    "top": {
-      "na": "No US figure from Toyota"
-    },
-    "mpg": {
-      "combined": 12,
-      "city": 11,
-      "hwy": 13,
-      "unit": "mpg",
-      "kind": "epa",
-      "src": "https://www.fueleconomy.gov/feg/noframes/8540.shtml",
-      "note": "EPA combined, 1991"
-    },
-    "built": {
-      "count": 74796,
-      "approx": true,
-      "note": "Sold in the US, 1991–1997",
-      "src": "https://motorandwheels.com/toyota-land-cruiser-statistics/"
-    },
+    "power": {"hp": 155, "note": "4.0-liter 6-cylinder", "src": "https://www.0-60specs.com/toyota/land-cruiser-0-60-times"},
+    "weight": {"kg": 2087, "lb": 4600, "note": "Curb weight, 1991", "src": "https://www.0-60specs.com/toyota/land-cruiser-0-60-times"},
+    "zero60": {"sec": 14.1, "kind": "tested", "note": "Car and Driver test, 1991", "src": "https://www.0-60specs.com/toyota/land-cruiser-0-60-times"},
+    "top": {"na": "No US figure from Toyota"},
+    "mpg": {"combined": 12, "city": 11, "hwy": 13, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/feg/noframes/8540.shtml", "note": "EPA combined, 1991"},
+    "built": {"count": 74796, "approx": true, "note": "Sold in the US, 1991–1997", "src": "https://motorandwheels.com/toyota-land-cruiser-statistics/"},
     "versions": [
       {
         "name": "4.0-liter",
@@ -14699,21 +14630,15 @@ const CARS = [
         }
       }
     ],
-    "predecessor": {
-      "name": "Toyota Land Cruiser (60 Series)",
-      "id": "toyota-land-cruiser-j60"
-    },
-    "successor": {
-      "name": "Toyota Land Cruiser (100 Series)",
-      "id": "toyota-land-cruiser-j100"
-    },
+    "predecessor": {"name": "Toyota Land Cruiser (60 Series)", "id": "toyota-land-cruiser-j60"},
+    "successor": {"name": "Toyota Land Cruiser (100 Series)", "id": "toyota-land-cruiser-j100"},
     "quick": "The 80 Series Land Cruiser, 1990–1997: full-time 4-wheel drive, available locking differentials front and rear, and a 212-hp 4.5-liter from 1993.",
     "story": [
       "Unveiled at the Tokyo Motor Show in October 1989 and launched in early 1990, the 80 Series replaced the 60. Every 80 sold in North America and Europe had full-time 4-wheel drive, and buyers could order locking differentials front and rear. Early US trucks used a 155-hp 4.0-liter 6-cylinder, and Car and Driver timed a 1991 to 60 mph in 14.1 seconds.",
       "For 1993 a 4.5-liter twin-cam 6-cylinder with 212 hp arrived, and MotorWeek ran a 1993 to 60 in 11.9 seconds. A new family of diesel engines served other markets. The 80 stayed in production until the 100 Series replaced it in January 1998."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {"credit": "Carveyance", "caption": "An 80 Series built for the dirt — mud tires, winch bar, roof basket"},
     "match": [
       "Toyota Land Cruiser"
     ]
@@ -32660,49 +32585,20 @@ const CARS = [
     "years": "1976–1981",
     "start": 1976,
     "end": 1981,
-    "shop": {
-      "list": "collector"
-    },
+    "shop": {"list": "collector"},
     "body": "Two-door race coupe (Group 5)",
     "engine": "Turbocharged flat-6, 2.8 to 3.3 liters",
     "drive": "Rear-wheel drive (rear engine)",
     "gearbox": "4-speed manual",
     "specsFor": "Porsche 935, Group 5 rules",
-    "power": {
-      "na": "Varied by year and team"
-    },
-    "weight": {
-      "kg": 970,
-      "lb": 2138,
-      "note": "Minimum weight under the rules",
-      "src": "https://en.wikipedia.org/wiki/Porsche_935"
-    },
-    "zero60": {
-      "sec": 2.6,
-      "kind": "claimed",
-      "note": "Reported for the 1978 935/78 Moby Dick; not an instrumented test",
-      "src": null
-    },
-    "top": {
-      "mph": 227,
-      "kind": "claimed",
-      "note": "The 935/78 Moby Dick at Le Mans; the 1976 935 was reported at 211 mph",
-      "src": null
-    },
-    "mpg": {
-      "na": "A race car; never rated by the EPA"
-    },
-    "built": {
-      "na": "No total published for factory and customer cars; Kremer Racing built 13 complete K3s"
-    },
-    "predecessor": {
-      "name": "Porsche 911 Carrera RSR (1973–1974)",
-      "id": "porsche-911-carrera-rsr"
-    },
-    "successor": {
-      "name": "Porsche 961",
-      "id": null
-    },
+    "power": {"na": "Varied by year and team"},
+    "weight": {"kg": 970, "lb": 2138, "note": "Minimum weight under the rules", "src": "https://en.wikipedia.org/wiki/Porsche_935"},
+    "zero60": {"sec": 2.6, "kind": "claimed", "note": "Reported for the 1978 935/78 Moby Dick; not an instrumented test", "src": null},
+    "top": {"mph": 227, "kind": "claimed", "note": "The 935/78 Moby Dick at Le Mans; the 1976 935 was reported at 211 mph", "src": null},
+    "mpg": {"na": "A race car; never rated by the EPA"},
+    "built": {"na": "No total published for factory and customer cars; Kremer Racing built 13 complete K3s"},
+    "predecessor": {"name": "Porsche 911 Carrera RSR (1973–1974)", "id": "porsche-911-carrera-rsr"},
+    "successor": {"name": "Porsche 961", "id": null},
     "alongside": [
       {
         "name": "Porsche 911 Turbo (930)",
@@ -32715,10 +32611,7 @@ const CARS = [
       "In America it became the car to have. In 1980 Dick Barbour Racing ran a K3 with backing from Apple Computer, rainbow stripes and all, driven by Bob Garretson and Bobby Rahal; it finished seventh at Sebring and retired at Le Mans with a failed piston. The same car, chassis 009 0030, won the 1981 Daytona 24 Hours for Garretson, Rahal and Brian Redman by 13 laps. With customers in nearly every race, 935s won 123 of the 370 they entered. Later 911 race cars, and the 2018 Porsche 935 tribute, all go back to it."
     ],
     "articles": [],
-    "photo": {
-      "credit": "Carveyance",
-      "caption": "A 935 K3 in the Apple Computer colors Dick Barbour Racing ran in 1980, at the Porsche Experience Center Los Angeles, October 18, 2026"
-    },
+    "photo": {"credit": "Carveyance", "caption": "A Kremer 935 K3 in Le Mans-winning livery, on museum display"},
     "match": []
   },
   {
@@ -52950,44 +52843,12 @@ const CARS = [
     "drive": "Rear-wheel drive; all-wheel drive (525iX)",
     "gearbox": "5- and 6-speed manual; 4- and 5-speed automatic",
     "specsFor": "535i sedan, 5-speed manual, 3.4-liter M30 inline-6 (208 hp / 211 PS)",
-    "power": {
-      "hp": 208,
-      "note": "US rating; 211 PS in Europe",
-      "src": "https://www.auto123.com/en/news/1989-1995-bmw-5-series-sedan-pre-owned/44219/?page=2"
-    },
-    "weight": {
-      "kg": 1601,
-      "lb": 3530,
-      "note": "Curb",
-      "src": "https://www.auto123.com/en/news/1989-1995-bmw-5-series-sedan-pre-owned/44219/?page=2"
-    },
-    "zero60": {
-      "sec": 7.4,
-      "kind": "tested",
-      "note": "Autocar test, 1988 UK car",
-      "src": "https://www.autocar.co.uk/node/84883"
-    },
-    "top": {
-      "mph": 141,
-      "kind": "tested",
-      "note": "Autocar mean maximum, 1988",
-      "src": "https://www.autocar.co.uk/node/84883"
-    },
-    "mpg": {
-      "combined": 16,
-      "city": 14,
-      "hwy": 21,
-      "unit": "mpg",
-      "kind": "epa",
-      "note": "EPA combined, 1989 535i manual",
-      "src": "https://www.fueleconomy.gov/feg/noframes/6643.shtml"
-    },
-    "built": {
-      "count": 1333412,
-      "approx": false,
-      "note": "All E34 sedans and Tourings",
-      "src": "https://en.wikipedia.org/wiki/BMW_5_Series_(E34)"
-    },
+    "power": {"hp": 208, "note": "US rating; 211 PS in Europe", "src": "https://www.auto123.com/en/news/1989-1995-bmw-5-series-sedan-pre-owned/44219/?page=2"},
+    "weight": {"kg": 1601, "lb": 3530, "note": "Curb", "src": "https://www.auto123.com/en/news/1989-1995-bmw-5-series-sedan-pre-owned/44219/?page=2"},
+    "zero60": {"sec": 7.4, "kind": "tested", "note": "Autocar test, 1988 UK car", "src": "https://www.autocar.co.uk/node/84883"},
+    "top": {"mph": 141, "kind": "tested", "note": "Autocar mean maximum, 1988", "src": "https://www.autocar.co.uk/node/84883"},
+    "mpg": {"combined": 16, "city": 14, "hwy": 21, "unit": "mpg", "kind": "epa", "note": "EPA combined, 1989 535i manual", "src": "https://www.fueleconomy.gov/feg/noframes/6643.shtml"},
+    "built": {"count": 1333412, "approx": false, "note": "All E34 sedans and Tourings", "src": "https://en.wikipedia.org/wiki/BMW_5_Series_(E34)"},
     "versions": [
       {
         "name": "535i",
@@ -53014,14 +52875,8 @@ const CARS = [
         "detail": "3.6-liter then 3.8-liter inline-6, up to 340 PS (335 hp)"
       }
     ],
-    "predecessor": {
-      "name": "BMW 5 Series (E28)",
-      "id": null
-    },
-    "successor": {
-      "name": "BMW 5 Series (E39)",
-      "id": null
-    },
+    "predecessor": {"name": "BMW 5 Series (E28)", "id": null},
+    "successor": {"name": "BMW 5 Series (E39)", "id": null},
     "quick": "The third-generation BMW 5 Series, built from 1988 to 1996 as a sedan and a Touring wagon. With inline-6 and V8 engines and a calm, modern shape, it became the benchmark midsize sport sedan of its era.",
     "story": [
       "The E34 arrived in 1988 looking like a smaller 7 Series, and that was the idea. Its shape, finalized by J Mays under chief designer Claus Luthe, was low, wide and composed, with a nose that no longer leaned forward the way older BMWs had, and it made its rivals look fussy. The 535i carried BMW's long-serving 3.4-liter inline-6, rated at 208 hp, and it was less about speed than about refinement. Autocar's testers admitted the car did not feel especially quick, then measured 7.4 seconds to 60 mph and 141 mph flat out, and called it “one of the finest BMWs we have ever driven.” Inside, the center console angled toward the driver, and the whole car felt engineered rather than styled.",
@@ -53031,14 +52886,7 @@ const CARS = [
     "seeAlso": [
       "the-fastest-argument-in-the-room"
     ],
-    "photo": {
-      "file": "BMW 535i E34 (7200160506).jpg",
-      "credit": "nakhon100",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-      "pos": "",
-      "caption": "A 535i"
-    },
+    "photo": {"credit": "Carveyance", "caption": "An E34 540i Touring — the rare V8 wagon"},
     "match": []
   },
   {
@@ -53651,35 +53499,12 @@ const CARS = [
     "drive": "Rear-wheel drive (mid-engine)",
     "gearbox": "4-speed manual; 5-speed from 1956",
     "specsFor": "550 Spyder, Type 547 engine, first version",
-    "power": {
-      "hp": 108,
-      "note": "110 PS at 6,200 rpm, converted; 1,498 cc",
-      "src": "https://en.wikipedia.org/wiki/Porsche_550"
-    },
-    "weight": {
-      "kg": 550,
-      "lb": 1213,
-      "note": "Approximate curb weight",
-      "src": "https://en.wikipedia.org/wiki/Porsche_550"
-    },
-    "zero60": {
-      "na": "No reliable period test found"
-    },
-    "top": {
-      "mph": 137,
-      "kind": "claimed",
-      "note": "220 km/h, Porsche Museum figure",
-      "src": "https://media.porsche.com/mediakit/porsche-museum/05-downloads/02-1954-550-spyder-panamericana-2000.pdf"
-    },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
-    "built": {
-      "count": 90,
-      "approx": false,
-      "note": "550s, prototypes included; about 40 550As followed",
-      "src": "https://en.wikipedia.org/wiki/Porsche_550"
-    },
+    "power": {"hp": 108, "note": "110 PS at 6,200 rpm, converted; 1,498 cc", "src": "https://en.wikipedia.org/wiki/Porsche_550"},
+    "weight": {"kg": 550, "lb": 1213, "note": "Approximate curb weight", "src": "https://en.wikipedia.org/wiki/Porsche_550"},
+    "zero60": {"na": "No reliable period test found"},
+    "top": {"mph": 137, "kind": "claimed", "note": "220 km/h, Porsche Museum figure", "src": "https://media.porsche.com/mediakit/porsche-museum/05-downloads/02-1954-550-spyder-panamericana-2000.pdf"},
+    "mpg": {"na": "fueleconomy.gov starts with 1984 models"},
+    "built": {"count": 90, "approx": false, "note": "550s, prototypes included; about 40 550As followed", "src": "https://en.wikipedia.org/wiki/Porsche_550"},
     "versions": [
       {
         "name": "550 Spyder",
@@ -53694,14 +53519,8 @@ const CARS = [
         "detail": "1956; spaceframe chassis, 5-speed, about 135 hp; won the 1956 Targa Florio"
       }
     ],
-    "predecessor": {
-      "name": "Porsche 356 SL",
-      "id": "porsche-356-sl"
-    },
-    "successor": {
-      "name": "Porsche 718 (RSK, RS 60 and RS 61)",
-      "id": "porsche-718-rs"
-    },
+    "predecessor": {"name": "Porsche 356 SL", "id": "porsche-356-sl"},
+    "successor": {"name": "Porsche 718 (RSK, RS 60 and RS 61)", "id": "porsche-718-rs"},
     "alongside": [
       {
         "name": "Porsche 356",
@@ -53714,13 +53533,7 @@ const CARS = [
       "Customer Spyders cost $6,800, about $85,000 in 2026 dollars, and Sports Car Market later called them \"demanding little jellybean buggies\" that paid back only the drivers who took the trouble to learn them. James Dean took delivery of chassis 550-0055, the car known as \"Little Bastard,\" on September 21, 1955. On September 30, driving to a race at Salinas, he died in a collision at Cholame, California; his mechanic, Rolf Wütherich, survived. The 550A of 1956 brought a spaceframe chassis, a 5-speed gearbox and about 135 hp, and it gave Porsche its first overall win in a major sports car race, the 1956 Targa Florio. Porsche built 90 of the original 550s, prototypes included, and about 40 550As before the 718 RSK took over in 1957."
     ],
     "articles": [],
-    "photo": {
-      "file": "Porsche 550 Spyder from 1957 in the Porsche-Museum (2009) 1X7A0325.jpg",
-      "credit": "Alexander Migl",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "pos": ""
-    },
+    "photo": {"credit": "Carveyance", "caption": "The 550 Spyder on museum display"},
     "match": []
   },
   {
@@ -62220,35 +62033,12 @@ const CARS = [
     "drive": "Rear-wheel drive",
     "gearbox": "4-speed manual; 3-speed automatic (1969 on)",
     "specsFor": "1968 2002, single carburetor",
-    "power": {
-      "hp": 100,
-      "note": "Motor Sport's figure for the 1968 car",
-      "src": "https://www.motorsportmagazine.com/archive/article/september-1968/42/road-impressions-of-the-bmw-2002/"
-    },
-    "weight": {
-      "na": "No sourced curb weight"
-    },
-    "zero60": {
-      "sec": 9.2,
-      "kind": "tested",
-      "note": "Motor Sport test, September 1968",
-      "src": "https://www.motorsportmagazine.com/archive/article/september-1968/42/road-impressions-of-the-bmw-2002/"
-    },
-    "top": {
-      "mph": 110,
-      "kind": "tested",
-      "note": "Motor Sport test, September 1968",
-      "src": "https://www.motorsportmagazine.com/archive/article/september-1968/42/road-impressions-of-the-bmw-2002/"
-    },
-    "mpg": {
-      "na": "Sold before the EPA's current ratings began"
-    },
-    "built": {
-      "count": 339092,
-      "approx": false,
-      "note": "Standard 2002 sedans; tii, Turbo and Touring counted separately",
-      "src": "https://en.wikipedia.org/wiki/BMW_02_Series"
-    },
+    "power": {"hp": 100, "note": "Motor Sport's figure for the 1968 car", "src": "https://www.motorsportmagazine.com/archive/article/september-1968/42/road-impressions-of-the-bmw-2002/"},
+    "weight": {"na": "No sourced curb weight"},
+    "zero60": {"sec": 9.2, "kind": "tested", "note": "Motor Sport test, September 1968", "src": "https://www.motorsportmagazine.com/archive/article/september-1968/42/road-impressions-of-the-bmw-2002/"},
+    "top": {"mph": 110, "kind": "tested", "note": "Motor Sport test, September 1968", "src": "https://www.motorsportmagazine.com/archive/article/september-1968/42/road-impressions-of-the-bmw-2002/"},
+    "mpg": {"na": "Sold before the EPA's current ratings began"},
+    "built": {"count": 339092, "approx": false, "note": "Standard 2002 sedans; tii, Turbo and Touring counted separately", "src": "https://en.wikipedia.org/wiki/BMW_02_Series"},
     "versions": [
       {
         "name": "2002 (1968)",
@@ -62267,14 +62057,8 @@ const CARS = [
         "detail": "170 PS; 1,672 built"
       }
     ],
-    "predecessor": {
-      "name": "BMW 1600-2",
-      "id": null
-    },
-    "successor": {
-      "name": "BMW 3 Series (E21)",
-      "id": null
-    },
+    "predecessor": {"name": "BMW 1600-2", "id": null},
+    "successor": {"name": "BMW 3 Series (E21)", "id": null},
     "quick": "A pair of BMW engineers each fitted a 2.0-liter engine to their own 1600-2, and the production car that followed in 1968 became the one that made BMW's name in America. Light, quick and practical, the 2002 is the ancestor of every 3 Series.",
     "story": [
       "The 2002 started as a private experiment. Helmut Werner Bönsch, BMW's head of product planning, and Alex von Falkenhausen, who designed the engine, each fitted the 2.0-liter 4-cylinder from BMW's bigger sedans to their own 2-door 1600-2, found they had done the same thing, and took the idea to the board together. At the same time BMW's US importer, Max Hoffman, was asking for something sportier to sell in America. The result, launched in 1968, put 100 hp into a small, light sedan, and Motor Sport's road test that year recorded 0 to 60 mph in 9.2 seconds and 110 mph flat out.",
@@ -62284,10 +62068,7 @@ const CARS = [
     "seeAlso": [
       "homage-by-accident"
     ],
-    "photo": {
-      "credit": "Carveyance",
-      "caption": "A green 2002 with yellow driving lamps at the 2026 Los Angeles Auto Show"
-    },
+    "photo": {"credit": "Carveyance", "caption": "A 2002 in white with Alpina stripes, photographed streetside"},
     "match": [
       "BMW 2002"
     ]
@@ -70057,5 +69838,1155 @@ const CARS = [
       "title": "The GMC Sierra Buyer's Guide",
       "blurb": "Both 1500 generations, beds and payload, trims and towing, the HD and EV extremes, old against new, and the used checklist with the full recall file, in 7 chapters."
     }
+  },
+  {
+    "id": "mercedes-benz-300-sl",
+    "family": {"id": "mercedes-benz-300-sl", "name": "Mercedes-Benz 300 SL"},
+    "name": "Mercedes-Benz 300 SL",
+    "aka": [
+      "Gullwing",
+      "W198",
+      "300 SL Roadster"
+    ],
+    "make": "Mercedes-Benz",
+    "maker": "Daimler-Benz (Stuttgart, Germany)",
+    "country": "Germany",
+    "years": "1954–1963",
+    "start": 1954,
+    "end": 1963,
+    "shop": {"list": "collector"},
+    "body": "2-door gullwing coupe (1954–57) and roadster (1957–63)",
+    "engine": "3.0 inline-6, mechanical fuel injection",
+    "drive": "Rear-wheel drive",
+    "gearbox": "4-speed manual",
+    "specsFor": "1955 300 SL Gullwing",
+    "power": {"hp": 215, "note": "M198 straight-6, the first production car with direct fuel injection", "src": "https://en.wikipedia.org/wiki/Mercedes-Benz_300_SL"},
+    "weight": {"kg": 1295, "lb": 2855, "note": "Curb weight, coupe, approximate"},
+    "zero60": {"sec": 8.8, "kind": "estimated", "note": "Period tests varied with the axle ratio"},
+    "top": {"mph": 155, "kind": "estimated", "note": "Up to about 161 mph with the tallest axle — the fastest production car of its day"},
+    "mpg": {"na": "Predates EPA ratings"},
+    "built": {"count": 3258, "kind": "official", "note": "1,400 Gullwing coupes and 1,858 Roadsters", "src": "https://en.wikipedia.org/wiki/Mercedes-Benz_300_SL"},
+    "versions": [
+      {
+        "name": "Gullwing coupe, 1954–57",
+        "power": {
+          "hp": 215,
+          "note": "3.0 inline-6"
+        },
+        "detail": "The doors that named the car — the spaceframe's deep sills made normal doors impossible"
+      },
+      {
+        "name": "Roadster, 1957–63",
+        "power": {
+          "hp": 215,
+          "note": "3.0 inline-6"
+        },
+        "detail": "Conventional doors, revised rear axle, disc brakes from 1961"
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Mercedes-Benz 540K",
+        "id": "mercedes-benz-540k"
+      },
+      {
+        "name": "Mercedes-Benz 280 SL (R107)",
+        "id": "mercedes-benz-280-sl-r107"
+      }
+    ],
+    "quick": "The fastest production car of the 1950s and the first with fuel injection, 1954–63: a racing spaceframe civilized just enough to sell, with doors that opened to the sky.",
+    "story": [
+      "The 300 SL exists because New York importer Max Hoffman told Stuttgart that America would buy a road version of its Le Mans-winning racer, and ordered 1,000 before one existed. The spaceframe that made the racer stiff also made normal doors impossible, so the engineers hinged them at the roof — and accidentally created the most famous silhouette of the decade. Underneath the theater sat real substance: the first direct fuel injection on a production car, 215 hp from 3.0 liters, and up to about 161 mph when geared for it, making it the fastest thing money could buy at $6,820 (about $85,600 in 2026 dollars).",
+      "The Roadster that followed in 1957 traded the gullwing doors for usability and most buyers said thank you — it outsold the coupe 1,858 to 1,400. Today the 300 SL is permanent automotive royalty: an 8-figure car at auction in rare specifications, the anchor of every serious collection, and still startling in traffic, which is exactly where this one was photographed — being driven, as Stuttgart intended."
+    ],
+    "articles": [],
+    "photo": {"credit": "Carveyance", "caption": "A 300 SL Gullwing out in Los Angeles traffic, doing what museum pieces rarely do"},
+    "match": [
+      "Mercedes-Benz 300 SL"
+    ]
+  },
+  {
+    "id": "nissan-300zx-z31",
+    "family": {"id": "nissan-300zx-z31", "name": "Nissan 300ZX (Z31)"},
+    "name": "Nissan 300ZX (Z31)",
+    "aka": [
+      "Z31",
+      "Fairlady Z",
+      "300ZX Turbo"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan (Hiratsuka, Japan)",
+    "country": "Japan",
+    "years": "1984–1989",
+    "start": 1984,
+    "end": 1989,
+    "shop": {"list": "collector"},
+    "body": "3-door hatchback coupe, 2-seat or 2+2, pop-up headlights and T-tops",
+    "engine": "3.0 V6, natural or turbocharged",
+    "drive": "Rear-wheel drive",
+    "gearbox": "5-speed manual or 4-speed automatic",
+    "specsFor": "1984 300ZX Turbo",
+    "power": {"hp": 200, "note": "VG30ET turbo V6; the base VG30E made 160", "src": "https://en.wikipedia.org/wiki/Nissan_300ZX"},
+    "weight": {"kg": 1420, "lb": 3130, "note": "Curb weight, Turbo, approximate"},
+    "zero60": {"sec": 7.4, "kind": "estimated", "note": "Period tests of the Turbo"},
+    "top": {"mph": 133, "kind": "estimated", "note": "Period figures, Turbo"},
+    "mpg": {"combined": 19, "unit": "mpg", "kind": "estimated", "note": "Roughly, on the revised EPA scale"},
+    "built": {"count": 329000, "kind": "approximate", "note": "The best-selling Z generation worldwide", "src": "https://en.wikipedia.org/wiki/Nissan_300ZX"},
+    "versions": [
+      {
+        "name": "300ZX, 1984–89",
+        "power": {
+          "hp": 160,
+          "note": "VG30E V6"
+        },
+        "detail": "Nissan's first V6 Z; digital-dash GL and 2+2 bodies on the menu"
+      },
+      {
+        "name": "300ZX Turbo, 1984–89",
+        "power": {
+          "hp": 200,
+          "note": "VG30ET"
+        },
+        "detail": "3-way adjustable shocks from 1984, a 50th Anniversary edition for 1984's birthday"
+      }
+    ],
+    "predecessor": {"name": "Datsun 280ZX", "id": null},
+    "successor": {"name": "Nissan 300ZX (Z32)", "id": null},
+    "alongside": [
+      {
+        "name": "Datsun 240Z",
+        "id": "datsun-240z"
+      }
+    ],
+    "quick": "The Z that traded the straight-6 for a V6 and sold like a Camry, 1984–89: pop-up lights, T-tops, a digital dash, and the best production run any Z ever had.",
+    "story": [
+      "The Z31 is the Z car at maximum 1980s: pop-up headlights, available digital instruments that looked beamed in from a flight simulator, T-tops, and Nissan's first production V6 under the hood — 160 hp naturally aspirated or 200 with the turbo, back when 200 was a serious number. Purists grumbled that the bloodline's straight-6 was gone, and buyers answered by making the Z31 the best-selling Z generation ever, at roughly 329,000 cars worldwide.",
+      "For years it was the overlooked Z — cheaper than a 240Z, less exotic than the twin-turbo Z32 that followed — which is exactly why clean ones keep surfacing as smart buys. The maroon car photographed here wears the look that is aging best: unmodified, original wheels, the 80s fully intact."
+    ],
+    "articles": [],
+    "photo": {"credit": "Carveyance", "caption": "A maroon Z31 at dusk, pop-ups down, 1980s fully intact"},
+    "match": [
+      "Nissan 300ZX Z31"
+    ]
+  },
+  {
+    "id": "porsche-918-spyder",
+    "family": {"id": "porsche-918-spyder", "name": "Porsche 918 Spyder"},
+    "name": "Porsche 918 Spyder",
+    "aka": [
+      "918",
+      "Weissach Package"
+    ],
+    "make": "Porsche",
+    "maker": "Porsche (Stuttgart-Zuffenhausen, Germany)",
+    "country": "Germany",
+    "years": "2013–2015",
+    "start": 2013,
+    "end": 2015,
+    "shop": {"list": "collector"},
+    "body": "2-door targa-roof hybrid hypercar",
+    "engine": "4.6 V8 plus 2 electric motors, 887 hp combined",
+    "drive": "All-wheel drive",
+    "gearbox": "7-speed PDK",
+    "specsFor": "2015 918 Spyder",
+    "power": {"hp": 887, "note": "608-hp racing-derived V8 plus front and rear motors", "src": "https://en.wikipedia.org/wiki/Porsche_918_Spyder"},
+    "weight": {"kg": 1634, "lb": 3602, "note": "Curb weight; the Weissach Package cut about 90 lb"},
+    "zero60": {"sec": 2.2, "kind": "tested", "note": "Car and Driver — the quickest car it had ever tested at the time", "src": "https://www.caranddriver.com/reviews/a15107929/2015-porsche-918-spyder-tested/"},
+    "top": {"mph": 214, "kind": "official", "note": "Factory figure"},
+    "mpg": {"combined": 22, "unit": "mpg", "kind": "epa", "note": "Gas only; 67 MPGe combined as a plug-in", "src": "https://www.fueleconomy.gov/"},
+    "built": {"count": 918, "kind": "official", "note": "Sold out by December 2014", "src": "https://en.wikipedia.org/wiki/Porsche_918_Spyder"},
+    "versions": [
+      {
+        "name": "918 Spyder",
+        "power": {
+          "hp": 887,
+          "note": "Hybrid total"
+        },
+        "detail": "From $845,000 (about $1.2 million in 2026 dollars)"
+      },
+      {
+        "name": "Weissach Package",
+        "power": {
+          "hp": 887,
+          "note": "Hybrid total"
+        },
+        "detail": "Magnesium wheels and stripped trim; the 6:57 Nürburgring car"
+      }
+    ],
+    "predecessor": {"name": "Porsche Carrera GT", "id": null},
+    "successor": null,
+    "alongside": [],
+    "quick": "One of the hybrid-hypercar holy trinity, 2013–15: 887 hp, a 6:57 Nürburgring lap, 918 built, and the car that taught enthusiasts to stop fearing batteries.",
+    "story": [
+      "The 918 arrived in the same breath as the McLaren P1 and Ferrari LaFerrari, and of the holy trinity it was the practical one — the hybrid you could commute in silently, then uncork a racing-derived 4.6 V8 that revved to 9,150 rpm. The numbers stunned even jaded testers: Car and Driver recorded 0–60 in 2.2 seconds, the quickest it had ever measured, and the Weissach Package car lapped the Nürburgring in 6:57 when that number sounded like science fiction.",
+      "Porsche built exactly 918 of them at $845,000 apiece (about $1.2 million in 2026 dollars) and sold out before production ended. Values have roughly tripled since, and the car's real legacy is everywhere in today's lineup: every hybrid 911 and electric Porsche traces its argument back to this silver wedge."
+    ],
+    "articles": [],
+    "photo": {"credit": "Carveyance", "caption": "The 918 Spyder on museum display, targa panels in place"},
+    "match": [
+      "Porsche 918 Spyder"
+    ]
+  },
+  {
+    "id": "shelby-cobra",
+    "family": {"id": "shelby-cobra", "name": "Shelby Cobra"},
+    "name": "Shelby Cobra",
+    "aka": [
+      "AC Cobra",
+      "289 Cobra",
+      "427 Cobra"
+    ],
+    "make": "Shelby",
+    "maker": "AC Cars (Thames Ditton, England) and Shelby American (Los Angeles)",
+    "country": "United States",
+    "years": "1962–1967",
+    "start": 1962,
+    "end": 1967,
+    "shop": {"list": "collector"},
+    "body": "2-seat aluminum-bodied roadster",
+    "engine": "Ford 260, 289 or 427 V8",
+    "drive": "Rear-wheel drive",
+    "gearbox": "4-speed manual",
+    "specsFor": "1965 289 Cobra",
+    "power": {"hp": 271, "note": "Ford 289 K-code; the 427 made 425 in street tune", "src": "https://en.wikipedia.org/wiki/AC_Cobra"},
+    "weight": {"kg": 1068, "lb": 2355, "note": "Curb weight, 289, approximate"},
+    "zero60": {"sec": 5.7, "kind": "estimated", "note": "Period tests; the 427 dipped into the 4s"},
+    "top": {"mph": 138, "kind": "estimated", "note": "289 street car, period figures"},
+    "mpg": {"na": "Predates EPA ratings"},
+    "built": {"count": 998, "kind": "approximate", "note": "About 655 small-block and 343 big-block cars in period", "src": "https://en.wikipedia.org/wiki/AC_Cobra"},
+    "versions": [
+      {
+        "name": "260 / 289 Cobra, 1962–65",
+        "power": {
+          "hp": 271,
+          "note": "289 K-code"
+        },
+        "detail": "AC's Ace body, Carroll Shelby's Ford V8, leaf springs and legend"
+      },
+      {
+        "name": "427 Cobra, 1965–67",
+        "power": {
+          "hp": 425,
+          "note": "427 side-oiler"
+        },
+        "detail": "Coil springs, wide hips, and the power-to-weight of a fighter jet"
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Ford Mustang (first generation)",
+        "id": "ford-mustang-1st-gen"
+      }
+    ],
+    "quick": "A British roadster with a Texan's Ford V8, 1962–67: about 998 built in period, copied a hundred thousand times since, and still the shape every kit car wants to be.",
+    "story": [
+      "Carroll Shelby's pitch was almost insultingly simple: take AC's pretty, aging Ace roadster from England, throw out the 6, and install Ford's new small-block V8. The result weighed about 2,355 lb (1,068 kg) and embarrassed Ferraris on both coasts, won the 1965 FIA World Sportscar Championship in Daytona Coupe form, and spawned the 427 — a 425-hp big-block in a car lighter than a modern Miata, still spoken of in garages the way sailors speak of storms.",
+      "Period production was tiny — roughly 998 cars across all engines — which is why genuine Cobras trade for 7 figures and why the Cobra became the most replicated car on Earth. The blue 289 photographed here wears the classic Guardsman-over-white-stripes look; the black car beside it in the museum is a period competition machine. Original or honest tribute, the recipe still works 60 years on."
+    ],
+    "articles": [],
+    "photo": {"credit": "Carveyance", "caption": "A 289 Cobra in blue over white stripes, photographed on the street where it belongs"},
+    "match": [
+      "Shelby Cobra",
+      "AC Cobra"
+    ]
+  },
+  {
+    "id": "bizzarrini-5300-gt",
+    "family": {"id": "bizzarrini-5300-gt", "name": "Bizzarrini 5300 GT"},
+    "name": "Bizzarrini 5300 GT",
+    "aka": [
+      "5300 GT Strada",
+      "A3C",
+      "Grifo A3"
+    ],
+    "make": "Bizzarrini",
+    "maker": "Bizzarrini S.p.A. (Livorno, Italy)",
+    "country": "Italy",
+    "years": "1964–1968",
+    "start": 1964,
+    "end": 1968,
+    "shop": {"list": "collector"},
+    "body": "2-door berlinetta, body by Drogo in riveted aluminum",
+    "engine": "Chevrolet 327 V8",
+    "drive": "Rear-wheel drive",
+    "gearbox": "4-speed manual",
+    "specsFor": "1966 5300 GT Strada",
+    "power": {"hp": 365, "note": "Corvette 327 with Weber carburetors, mounted far behind the front axle", "src": "https://en.wikipedia.org/wiki/Bizzarrini_5300_GT"},
+    "weight": {"kg": 1250, "lb": 2756, "note": "Curb weight, approximate"},
+    "zero60": {"sec": 6.4, "kind": "estimated", "note": "Period figures"},
+    "top": {"mph": 158, "kind": "estimated", "note": "Strada gearing; race cars saw more at Le Mans"},
+    "mpg": {"na": "Predates EPA ratings"},
+    "built": {"count": 133, "kind": "approximate", "note": "Strada and Corsa together; counts vary by source", "src": "https://en.wikipedia.org/wiki/Bizzarrini_5300_GT"},
+    "versions": [
+      {
+        "name": "5300 GT Strada",
+        "power": {
+          "hp": 365,
+          "note": "Chevrolet 327"
+        },
+        "detail": "The road car — barely; the driver sits almost on the rear axle"
+      },
+      {
+        "name": "5300 GT Corsa / A3C",
+        "power": {
+          "hp": 400,
+          "note": "Race tune"
+        },
+        "detail": "Won its class at Le Mans in 1965"
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [],
+    "quick": "What the 250 GTO's engineer built when he went his own way, 1964–68: a Chevy V8 pushed to the middle of an Italian racer, about 133 made, class winner at Le Mans.",
+    "story": [
+      "Giotto Bizzarrini engineered the Ferrari 250 GTO, walked out in Maranello's great 1961 mutiny, and spent the rest of the decade proving the point under his own name. The 5300 GT was his thesis: a Corvette 327 V8 — chosen because it was cheap, strong and tunable — mounted so far back it is practically a mid-engined car, under a riveted aluminum body barely 43 inches tall. The race version won its class at Le Mans in 1965; the Strada road car was the same animal with carpet.",
+      "Only around 133 were built before the money ran out, which is the eternal Bizzarrini story — genius engineering, heartbreaking accounting. Today they bring 7 figures and sit in museums next to the Ferraris their creator built first, which is exactly where this red one was photographed."
+    ],
+    "articles": [],
+    "photo": {"credit": "Carveyance", "caption": "A 5300 GT on museum display, 43 inches of riveted aluminum"},
+    "match": [
+      "Bizzarrini 5300 GT"
+    ]
+  },
+  {
+    "id": "bugatti-chiron",
+    "family": {"id": "bugatti-chiron", "name": "Bugatti Chiron"},
+    "name": "Bugatti Chiron",
+    "aka": [
+      "Chiron Sport",
+      "Chiron Super Sport 300+",
+      "Pur Sport"
+    ],
+    "make": "Bugatti",
+    "maker": "Bugatti (Molsheim, France)",
+    "country": "France",
+    "years": "2016–2024",
+    "start": 2016,
+    "end": 2024,
+    "shop": {"list": "collector"},
+    "body": "2-door carbon-tub hypercar",
+    "engine": "8.0 quad-turbo W16, 1,479 hp",
+    "drive": "All-wheel drive",
+    "gearbox": "7-speed dual-clutch",
+    "specsFor": "2018 Chiron",
+    "power": {"hp": 1479, "note": "1,578 hp in the Super Sport 300+", "src": "https://en.wikipedia.org/wiki/Bugatti_Chiron"},
+    "weight": {"kg": 1996, "lb": 4400, "note": "Curb weight, approximate"},
+    "zero60": {"sec": 2.4, "kind": "tested", "note": "Independent tests ran 2.3–2.5"},
+    "top": {"mph": 261, "kind": "official", "note": "Electronically limited; a modified Super Sport ran 304.77 in 2019"},
+    "mpg": {"combined": 11, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/"},
+    "built": {"count": 500, "kind": "official", "note": "The 500th and last, 'L'Ultime,' was delivered in 2024", "src": "https://en.wikipedia.org/wiki/Bugatti_Chiron"},
+    "versions": [
+      {
+        "name": "Chiron / Chiron Sport",
+        "power": {
+          "hp": 1479,
+          "note": "8.0 W16"
+        },
+        "detail": "From about $3 million; 261-mph limiter"
+      },
+      {
+        "name": "Super Sport 300+",
+        "power": {
+          "hp": 1578,
+          "note": "Long-tail body"
+        },
+        "detail": "Celebrates the 304.77-mph run — the first production-based car past 300"
+      },
+      {
+        "name": "Pur Sport",
+        "power": {
+          "hp": 1479,
+          "note": "Shorter gearing"
+        },
+        "detail": "The corner-hunting Chiron, 110 lb lighter with a giant fixed wing"
+      }
+    ],
+    "predecessor": {"name": "Bugatti Veyron", "id": null},
+    "successor": {"name": "Bugatti Tourbillon", "id": null},
+    "alongside": [
+      {
+        "name": "Bugatti EB110",
+        "id": "bugatti-eb110"
+      },
+      {
+        "name": "Bugatti Type 57",
+        "id": "bugatti-type-57"
+      }
+    ],
+    "quick": "The last pure W16 Bugatti, 2016–24: 1,479 hp, 500 built, the first production-based car past 300 mph, and the end of the 16-cylinder era.",
+    "story": [
+      "The Chiron took the Veyron's impossible brief — a luxury car that happens to run with fighter jets — and made it look routine: 1,479 hp from the 8.0-liter quad-turbo W16, 0–60 in the low 2s, and a limiter at 261 mph because no tire maker would warranty more. In 2019 a long-tail prototype removed the limiter and ran 304.77 mph, making the Super Sport 300+ the first production-based car past 300 and settling a bar bet that had run since the McLaren F1.",
+      "Exactly 500 were built at roughly $3 million each before 'L'Ultime,' the final car, left Molsheim in 2024 — and with it went the W16 itself, replaced by the hybrid V16 Tourbillon. The red-over-carbon car photographed here was simply parked on a Los Angeles street, which may be the most Chiron fact of all: 500 exist, and LA still treats them as traffic."
+    ],
+    "articles": [],
+    "photo": {"credit": "Carveyance", "caption": "A Chiron street-parked in Los Angeles, one of 500"},
+    "match": [
+      "Bugatti Chiron"
+    ]
+  },
+  {
+    "id": "mclaren-720s",
+    "family": {"id": "mclaren-720s", "name": "McLaren 720S"},
+    "name": "McLaren 720S",
+    "aka": [
+      "720S Spider",
+      "Super Series"
+    ],
+    "make": "McLaren",
+    "maker": "McLaren Automotive (Woking, England)",
+    "country": "United Kingdom",
+    "years": "2017–2023",
+    "start": 2017,
+    "end": 2023,
+    "shop": {"list": "collector"},
+    "body": "2-door carbon-tub supercar, coupe or Spider",
+    "engine": "4.0 twin-turbo V8, 710 hp",
+    "drive": "Rear-wheel drive",
+    "gearbox": "7-speed dual-clutch",
+    "specsFor": "2018 720S",
+    "power": {"hp": 710, "note": "M840T V8", "src": "https://en.wikipedia.org/wiki/McLaren_720S"},
+    "weight": {"kg": 1468, "lb": 3236, "note": "Curb weight, approximate"},
+    "zero60": {"sec": 2.5, "kind": "tested", "note": "Magazine tests beat the factory claim"},
+    "top": {"mph": 212, "kind": "official"},
+    "mpg": {"combined": 18, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/"},
+    "built": {"na": "McLaren does not publish per-model totals"},
+    "versions": [
+      {
+        "name": "720S coupe, 2017–23",
+        "power": {
+          "hp": 710,
+          "note": "4.0 TT V8"
+        },
+        "detail": "From about $285,000 new; air brakes and eyeless 'socket' headlights"
+      },
+      {
+        "name": "720S Spider, 2019–23",
+        "power": {
+          "hp": 710,
+          "note": "4.0 TT V8"
+        },
+        "detail": "Same chassis, 108 lb of folding roof, same violence"
+      }
+    ],
+    "predecessor": {"name": "McLaren 650S", "id": null},
+    "successor": {"name": "McLaren 750S", "id": null},
+    "alongside": [
+      {
+        "name": "McLaren MP4-12C",
+        "id": "mclaren-12c"
+      }
+    ],
+    "quick": "The supercar that embarrassed hypercars, 2017–23: 710 hp, low-2s to 60 in independent tests, and the fastest real-world McLaren of its era for a third of a Senna's price.",
+    "story": [
+      "The 720S was the car that made testers check their equipment: a 710-hp twin-turbo V8 in a carbon tub so light and a shape so slippery that magazine numbers kept landing closer to hypercar territory than its price had any business visiting — low 2s to 60, quarter-miles in the 9s, braking that bordered on rude. The eyeless headlight 'sockets' fed the radiators, the whole tail became an air brake, and somehow it also rode like a sedan.",
+      "McLaren replaced it with the 90-percent-identical 750S in 2023, which quietly confirmed what owners already knew: the formula was right the first time. Depreciation has made used 720S coupes one of the great speed bargains of the decade — the yellow one photographed here at night is exactly how most of them live, out and driven."
+    ],
+    "articles": [],
+    "photo": {"credit": "Carveyance", "caption": "A 720S out at night, air intakes where its eyes should be"},
+    "match": [
+      "McLaren 720S"
+    ]
+  },
+  {
+    "id": "mclaren-600lt",
+    "family": {"id": "mclaren-600lt", "name": "McLaren 600LT"},
+    "name": "McLaren 600LT",
+    "aka": [
+      "Longtail",
+      "600LT Spider"
+    ],
+    "make": "McLaren",
+    "maker": "McLaren Automotive (Woking, England)",
+    "country": "United Kingdom",
+    "years": "2018–2021",
+    "start": 2018,
+    "end": 2021,
+    "shop": {"list": "collector"},
+    "body": "2-door carbon-tub sports car, coupe or Spider, top-exit exhausts",
+    "engine": "3.8 twin-turbo V8, 592 hp",
+    "drive": "Rear-wheel drive",
+    "gearbox": "7-speed dual-clutch",
+    "specsFor": "2019 600LT",
+    "power": {"hp": 592, "note": "M838TE V8", "src": "https://en.wikipedia.org/wiki/McLaren_600LT"},
+    "weight": {"kg": 1386, "lb": 3056, "note": "Curb weight, approximate; 211 lb lighter than a 570S"},
+    "zero60": {"sec": 2.8, "kind": "tested", "note": "Magazine tests"},
+    "top": {"mph": 204, "kind": "official"},
+    "mpg": {"combined": 18, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/"},
+    "built": {"na": "A limited run McLaren never broke out by number"},
+    "versions": [
+      {
+        "name": "600LT coupe, 2018–19",
+        "power": {
+          "hp": 592,
+          "note": "3.8 TT V8"
+        },
+        "detail": "2.9 inches longer than a 570S — the 'Longtail' is mostly attitude and aero"
+      },
+      {
+        "name": "600LT Spider, 2019–21",
+        "power": {
+          "hp": 592,
+          "note": "3.8 TT V8"
+        },
+        "detail": "Same wick, open sky, exhausts still aimed at the heavens"
+      }
+    ],
+    "predecessor": {"name": "McLaren 570S", "id": null},
+    "successor": {"name": "McLaren 765LT", "id": null},
+    "alongside": [
+      {
+        "name": "McLaren 720S",
+        "id": "mclaren-720s"
+      }
+    ],
+    "quick": "The Sports Series with the Longtail treatment, 2018–21: 592 hp, 211 lb gone, exhausts that exit through the deck and spit flame over your shoulder.",
+    "story": [
+      "LT is McLaren's most sacred suffix — born on the long-tail F1 GTR Le Mans cars — and the 600LT earned it by subtraction: 211 lb cut from the 570S through thinner glass, carbon seats from the Senna, and famously, exhausts so short they exit upward through the rear deck, crackling blue over the driver's shoulders at night. 592 hp in a 3,056-lb (1,386-kg) car meant the junior McLaren ran with cars a class above, and reviewers kept using the same word: perfect.",
+      "Production ran barely 3 years across coupe and Spider, and the car instantly became the collectible of the Sports Series — the one McLaren people tell each other to buy and never sell. The black coupe photographed here in a showroom wears the signature look: no wing theatrics, just the long rear deck hiding its party trick."
+    ],
+    "articles": [],
+    "photo": {"credit": "Carveyance", "caption": "A 600LT coupe indoors, top-exit exhausts hidden in the deck"},
+    "match": [
+      "McLaren 600LT"
+    ]
+  },
+  {
+    "id": "nissan-r390-gt1",
+    "family": {"id": "nissan-r390-gt1", "name": "Nissan R390 GT1"},
+    "name": "Nissan R390 GT1",
+    "aka": [
+      "R390",
+      "R390 road car"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan and TWR (Atsugi, Japan)",
+    "country": "Japan",
+    "years": "1997–1998",
+    "start": 1997,
+    "end": 1998,
+    "shop": {"list": "collector"},
+    "body": "2-door mid-engined Le Mans homologation car, designed by Ian Callum",
+    "engine": "3.5 twin-turbo V8",
+    "drive": "Rear-wheel drive",
+    "gearbox": "6-speed sequential",
+    "specsFor": "1998 R390 GT1 road car",
+    "power": {"hp": 550, "note": "VRH35L twin-turbo V8, detuned from race trim", "src": "https://en.wikipedia.org/wiki/Nissan_R390"},
+    "weight": {"kg": 1100, "lb": 2420, "note": "Claimed curb weight", "src": "https://www.motor1.com/features/263184/nissan-r390-gt1-concept-we-forgot/"},
+    "zero60": {"sec": 3.9, "kind": "estimated", "note": "Under 4 seconds, claimed"},
+    "top": {"mph": 220, "kind": "claimed", "note": "Never independently verified — which only adds to the legend"},
+    "mpg": {"na": "Never EPA-rated; never sold at all"},
+    "built": {"count": 1, "kind": "official", "note": "1 factory road car, plus 8 race chassis across 1997–98; a race car was privately street-converted decades later", "src": "https://en.wikipedia.org/wiki/Nissan_R390"},
+    "versions": [
+      {
+        "name": "Road car, 1997–98",
+        "power": {
+          "hp": 550,
+          "note": "3.5 TT V8"
+        },
+        "detail": "Built first to satisfy Le Mans GT1 rules; red in 1997, rebuilt blue with the long tail in 1998"
+      },
+      {
+        "name": "Race car, 1997–98",
+        "power": {
+          "hp": 641,
+          "note": "Race trim"
+        },
+        "detail": "3rd overall at Le Mans in 1998 — Nissan's best finish there"
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Jaguar XJ220",
+        "id": "jaguar-xj220"
+      }
+    ],
+    "quick": "The fastest Nissan ever made and the rarest, 1997–98: 1 road car built for the Le Mans rulebook, 550 hp, a claimed 220 mph, offered at $1 million and never sold.",
+    "story": [
+      "GT1 racing's rulebook said a road version must exist, so Nissan — unlike Porsche, which built the race car first and apologized later — had Ian Callum and TWR design a genuine road car, then went racing with it. The racers took 3rd overall at Le Mans in 1998, still Nissan's best. The road car made 550 hp from the race engine's 3.5 twin-turbo V8, weighed a claimed 2,420 lb (1,100 kg), and was said to touch 220 mph. Nissan offered to build copies at $1 million each (about $2.1 million in 2026 dollars). Nobody ordered one.",
+      "So exactly 1 factory road car exists — built red in 1997, rebuilt in 1998 with the long tail and the blue paint it wears today, and normally kept at Nissan's Zama heritage collection in Japan. Seeing it loose in a Los Angeles museum, as photographed here, is rarer than seeing most Ferraris from the 1960s. It remains the fastest road car Nissan has ever built, GT-R included."
+    ],
+    "articles": [],
+    "photo": {"credit": "Carveyance", "caption": "The one factory R390 road car, blue long-tail form, on rare loan from Japan"},
+    "match": [
+      "Nissan R390 GT1"
+    ]
+  },
+  {
+    "id": "delorean-alpha5",
+    "family": {"id": "delorean-alpha5", "name": "DeLorean Alpha5"},
+    "name": "DeLorean Alpha5",
+    "aka": [
+      "Alpha5",
+      "DMC Alpha5"
+    ],
+    "make": "DeLorean",
+    "maker": "DeLorean Motor Company (San Antonio, Texas); design by Italdesign",
+    "country": "United States",
+    "years": "2022–present",
+    "start": 2022,
+    "end": null,
+    "shop": null,
+    "body": "2-door, 4-seat electric grand tourer with gullwing doors",
+    "engine": "Dual-motor electric, battery over 100 kWh",
+    "drive": "Rear-wheel drive",
+    "gearbox": "Single-speed",
+    "specsFor": "Alpha5 launch targets (company figures)",
+    "power": {"na": "No certified output published; performance stated only as targets"},
+    "weight": {"na": "No curb weight published"},
+    "zero60": {"sec": 2.9, "kind": "claimed", "note": "Company target, 0-60; not independently tested", "src": "https://en.wikipedia.org/wiki/DeLorean_Alpha5"},
+    "top": {"mph": 155, "kind": "claimed", "note": "Company target"},
+    "mpg": {"na": "Not EPA-rated; the company targets over 300 miles of range"},
+    "built": {"na": "Not in series production as of late 2026; the plan of 9,531 cars was cut to about 4,000 in 2023", "src": "https://en.wikipedia.org/wiki/DeLorean_Alpha5"},
+    "versions": [
+      {
+        "name": "Alpha5 concept, 2022",
+        "power": {
+          "hp": null,
+          "note": "Targets only"
+        },
+        "detail": "Revealed at Monterey; gullwing doors and a louvered rear window in knowing tribute"
+      }
+    ],
+    "predecessor": {"name": "DMC DeLorean", "id": null},
+    "successor": null,
+    "alongside": [],
+    "quick": "The DeLorean name's electric comeback attempt, 2022–present: an Italdesign-penned gullwing EV with a claimed 2.9-second 0-60 — still not in production 4 years after the reveal.",
+    "story": [
+      "The Alpha5 is what happened when a new DeLorean Motor Company — a Texas operation with rights to the name, not John Z.'s original — asked Italdesign, the house that drew the DMC-12, to imagine the sequel 40 years later. The homage is fluent: gullwing doors large enough to serve both seat rows, a louvered rear window, and a planned production number of 9,531 — exactly 1 more than the original car's run. The targets read 0-60 in 2.9 seconds, 155 mph, and over 300 miles of range.",
+      "Reality has moved slower than the renderings. The planned run was cut to about 4,000 cars in 2023, and as of late 2026 series production has still not started, while the company's claims stay filed under aspiration. The copper car photographed here is the real Alpha5 shown at the Petersen — which, for now, remains the most reliable place to see one."
+    ],
+    "articles": [],
+    "photo": {"credit": "Carveyance", "caption": "The Alpha5 at the Petersen, gullwings closed, future pending"},
+    "match": [
+      "DeLorean Alpha5"
+    ]
+  },
+  {
+    "id": "pontiac-gto-1st-gen",
+    "family": {"id": "pontiac-gto-1st-gen", "name": "Pontiac GTO (first generation)"},
+    "name": "Pontiac GTO (first generation)",
+    "aka": [
+      "GTO",
+      "The Goat",
+      "Tri-Power"
+    ],
+    "make": "Pontiac",
+    "maker": "Pontiac (Pontiac, Michigan)",
+    "country": "United States",
+    "years": "1964–1967",
+    "start": 1964,
+    "end": 1967,
+    "shop": {"list": "collector"},
+    "body": "2-door coupe, hardtop or convertible on the A-body",
+    "engine": "389 V8, then 400 V8 for 1967",
+    "drive": "Rear-wheel drive",
+    "gearbox": "3- or 4-speed manual, 2-speed automatic",
+    "specsFor": "1966 GTO 389 Tri-Power",
+    "power": {"hp": 360, "note": "389 with 3 2-barrel carburetors; base 4-barrel made 335", "src": "https://en.wikipedia.org/wiki/Pontiac_GTO"},
+    "weight": {"kg": 1660, "lb": 3660, "note": "Curb weight, hardtop, approximate"},
+    "zero60": {"sec": 6.2, "kind": "estimated", "note": "Honest period tests; the famous 4.6 came from a ringer"},
+    "top": {"mph": 122, "kind": "estimated", "note": "Period figures"},
+    "mpg": {"na": "Predates EPA ratings"},
+    "built": {"count": 286470, "kind": "official", "note": "1964–67 combined; 96,946 in 1966 alone, the muscle era's high-water mark", "src": "https://en.wikipedia.org/wiki/Pontiac_GTO"},
+    "versions": [
+      {
+        "name": "1964–65",
+        "power": {
+          "hp": 348,
+          "note": "389 Tri-Power"
+        },
+        "detail": "A $295 option package that dodged GM's engine-size rules (about $3,100 in 2026 dollars)"
+      },
+      {
+        "name": "1966–67",
+        "power": {
+          "hp": 360,
+          "note": "389, then the 400"
+        },
+        "detail": "Its own model line now, with the Coke-bottle body everyone pictures"
+      }
+    ],
+    "predecessor": null,
+    "successor": {"name": "Pontiac GTO (second generation)", "id": null},
+    "alongside": [
+      {
+        "name": "Pontiac Firebird (second generation)",
+        "id": "pontiac-firebird-2nd-gen"
+      }
+    ],
+    "quick": "The car that started the muscle-car era, 1964–67: a 389 stuffed into a midsize Tempest against GM's own rules, 286,470 sold, and an argument Detroit spent a decade finishing.",
+    "story": [
+      "The GTO began as a loophole: GM banned big engines in midsize cars, so John DeLorean's Pontiac crew made the 389 a $295 option package (about $3,100 in 2026 dollars) on the Tempest and let the order books do the arguing — 32,450 the first year, 96,946 by 1966. The name was lifted from Ferrari with a straight face, and the marketing was pure Jim Wangers, including a famous Car and Driver test 'won' by a secretly hot-rodded ringer. Honest cars ran 0-60 in the low 6s, which in 1966 was volcanic.",
+      "Every muscle car that followed — Chevelle SS, Road Runner, 442 — exists because the GTO sold first and asked permission never. The black 1967 photographed here wears the last and best of the first-generation bodies, the year the 400 replaced the 389 and the legend was already secure."
+    ],
+    "articles": [],
+    "photo": {"credit": "Carveyance", "caption": "A first-generation GTO in black, photographed where muscle cars still roam"},
+    "match": [
+      "Pontiac GTO"
+    ]
+  },
+  {
+    "id": "toyota-cressida",
+    "family": {"id": "toyota-cressida", "name": "Toyota Cressida"},
+    "name": "Toyota Cressida",
+    "aka": [
+      "Cressida wagon",
+      "X70",
+      "Mark II"
+    ],
+    "make": "Toyota",
+    "maker": "Toyota (Aichi, Japan)",
+    "country": "Japan",
+    "years": "1977–1992",
+    "start": 1977,
+    "end": 1992,
+    "shop": {"list": "collector"},
+    "body": "4-door sedan and, through 1987, a 5-door wagon",
+    "engine": "Inline-6, carbureted then injected; the Supra's engines in a suit",
+    "drive": "Rear-wheel drive",
+    "gearbox": "4- and 5-speed manual, 4-speed automatic",
+    "specsFor": "1989 Cressida (X80), 3.0",
+    "power": {"hp": 190, "note": "7M-GE straight-6, shared with the Supra", "src": "https://en.wikipedia.org/wiki/Toyota_Cressida"},
+    "weight": {"kg": 1500, "lb": 3307, "note": "Curb weight, X80, approximate"},
+    "zero60": {"sec": 8.5, "kind": "estimated", "note": "Period tests, X80 automatic"},
+    "top": {"mph": 124, "kind": "estimated", "note": "Period figures"},
+    "mpg": {"combined": 21, "unit": "mpg", "kind": "estimated", "note": "Roughly, on the revised EPA scale"},
+    "built": {"na": "US sales ran 4 generations; Toyota folded the line into Lexus rather than publish a farewell count"},
+    "versions": [
+      {
+        "name": "X30 / X60, 1977–84",
+        "power": {
+          "hp": 116,
+          "note": "4M and 5M sixes"
+        },
+        "detail": "Velour, power everything, and Toyota's first US flagship"
+      },
+      {
+        "name": "X70, 1985–88",
+        "power": {
+          "hp": 156,
+          "note": "5M-GE"
+        },
+        "detail": "The last Cressida wagon — the body photographed here"
+      },
+      {
+        "name": "X80, 1989–92",
+        "power": {
+          "hp": 190,
+          "note": "7M-GE"
+        },
+        "detail": "Supra engine, chauffeur manners; retired to make room for Lexus"
+      }
+    ],
+    "predecessor": null,
+    "successor": {"name": "Lexus ES / GS", "id": null},
+    "alongside": [],
+    "quick": "Toyota's rear-drive luxury flagship before Lexus existed, 1977–92: Supra straight-sixes in a velour suit, and a wagon body that JDM kids now fight over.",
+    "story": [
+      "Before there was a Lexus, the Cressida was how Toyota said 'Mercedes money, Toyota sense': rear-wheel drive, a silken straight-6 shared with the Supra, and equipment lists that embarrassed cars costing half again as much. It built the reputation for bulletproof luxury that made the 1989 Lexus LS launch believable — then politely stepped aside for it.",
+      "The enthusiast secret is the drivetrain: a 7M-GE Cressida is a Supra with a sofa, and the 1985–88 X70 wagon is the unicorn — the last Cressida longroof, now a fixture of JDM meets in exactly the white-over-steelies form photographed here. Clean ones have quietly tripled while nobody official was counting."
+    ],
+    "articles": [],
+    "photo": {"credit": "Carveyance", "caption": "An X70 Cressida wagon, the last of the longroofs"},
+    "match": [
+      "Toyota Cressida"
+    ]
+  },
+  {
+    "id": "jaguar-xf-x250",
+    "family": {"id": "jaguar-xf-x250", "name": "Jaguar XF (X250)"},
+    "name": "Jaguar XF (X250)",
+    "aka": [
+      "XF",
+      "XFR",
+      "XF Supercharged"
+    ],
+    "make": "Jaguar",
+    "maker": "Jaguar (Castle Bromwich, England)",
+    "country": "United Kingdom",
+    "years": "2008–2015",
+    "start": 2008,
+    "end": 2015,
+    "shop": null,
+    "body": "4-door sport sedan; a Sportbrake wagon abroad",
+    "engine": "V6 and V8, supercharged up top; a 2.0 turbo late in life",
+    "drive": "Rear-wheel drive",
+    "gearbox": "6- then 8-speed automatic",
+    "specsFor": "2013 XF Supercharged, 5.0 V8",
+    "power": {"hp": 470, "note": "5.0 supercharged; the XFR made 510", "src": "https://en.wikipedia.org/wiki/Jaguar_XF_(X250)"},
+    "weight": {"kg": 1820, "lb": 4012, "note": "Curb weight, V8, approximate"},
+    "zero60": {"sec": 4.9, "kind": "estimated", "note": "Period tests; the XFR ran 4.4"},
+    "top": {"mph": 155, "kind": "official", "note": "Limited"},
+    "mpg": {"combined": 18, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/"},
+    "built": {"na": "Jaguar reported the XF as its best seller through the era without a generation total"},
+    "versions": [
+      {
+        "name": "XF 4.2 / 5.0",
+        "power": {
+          "hp": 385,
+          "note": "Naturally aspirated V8s"
+        },
+        "detail": "Rotary shifter rising from the console — 2008's favorite party trick"
+      },
+      {
+        "name": "XF Supercharged / XFR",
+        "power": {
+          "hp": 510,
+          "note": "5.0 supercharged"
+        },
+        "detail": "The M5 fighter with better manners"
+      },
+      {
+        "name": "2012 facelift",
+        "power": {
+          "hp": 340,
+          "note": "3.0 supercharged V6 arrives"
+        },
+        "detail": "Slimmer lamps — the face on the car photographed here"
+      }
+    ],
+    "predecessor": {"name": "Jaguar S-Type", "id": null},
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Jaguar XJR (X350)",
+        "id": "jaguar-xjr-x350"
+      }
+    ],
+    "quick": "The sedan that saved Jaguar's nerve, 2008–15: Ian Callum tears up the retro playbook, the gear selector rises from the console, and the brand feels young for the first time in decades.",
+    "story": [
+      "The XF was Jaguar's leap of faith: Ian Callum — the same hand behind the R390 elsewhere in this index — binned the pipe-and-slippers S-Type and drew a fastback sedan with no chrome nostalgia at all. The theater started at the push of a button, with the rotary shifter rising from the console and the vents rolling open like a concept car; the substance ran from honest V6s to the 510-hp supercharged XFR that chased M5s with a leather-lined growl.",
+      "It became the brand's best seller and proved buyers wanted a modern Jaguar more than a nostalgic one — the lesson every Jag since has lived on. Used, the X250 is a velvet bargain with known homework: the white 2012-facelift car photographed here represents the sweet spot, newer face, 8-speed gearbox, deep depreciation already absorbed."
+    ],
+    "articles": [],
+    "photo": {"credit": "Carveyance", "caption": "A facelift XF in white, Callum's clean break aging well"},
+    "match": [
+      "Jaguar XF"
+    ]
+  },
+  {
+    "id": "hyundai-i10",
+    "family": {"id": "hyundai-i10", "name": "Hyundai i10"},
+    "name": "Hyundai i10",
+    "aka": [
+      "i10",
+      "Grand i10"
+    ],
+    "make": "Hyundai",
+    "maker": "Hyundai (Chennai, India and Izmit, Turkey)",
+    "country": "South Korea",
+    "years": "2007–present",
+    "start": 2007,
+    "end": null,
+    "shop": null,
+    "body": "5-door city-car hatchback, never sold in the US",
+    "engine": "1.0 3-cylinder and 1.1–1.2 4-cylinder gas",
+    "drive": "Front-wheel drive",
+    "gearbox": "5-speed manual or automated options",
+    "specsFor": "2009 i10 1.1 (first generation)",
+    "power": {"hp": 66, "note": "1.1 4-cylinder", "src": "https://en.wikipedia.org/wiki/Hyundai_i10"},
+    "weight": {"kg": 860, "lb": 1896, "note": "Curb weight, approximate"},
+    "zero60": {"sec": 15.0, "kind": "estimated", "note": "Patience required"},
+    "top": {"mph": 96, "kind": "estimated"},
+    "mpg": {"na": "Never EPA-rated — the i10 has never been sold in the US"},
+    "built": {"na": "Millions across 3 generations, built mainly in India and Turkey; Hyundai does not publish a running total"},
+    "versions": [
+      {
+        "name": "First generation, 2007–13",
+        "power": {
+          "hp": 66,
+          "note": "1.1"
+        },
+        "detail": "India's default first car for a decade — the body photographed here"
+      },
+      {
+        "name": "Second generation, 2013–19",
+        "power": {
+          "hp": 87,
+          "note": "1.2"
+        },
+        "detail": "European Car of the Year finalist; grew up without growing much"
+      },
+      {
+        "name": "Third generation, 2019–",
+        "power": {
+          "hp": 100,
+          "note": "1.0 turbo in N Line form"
+        },
+        "detail": "Yes, there is a hot one"
+      }
+    ],
+    "predecessor": {"name": "Hyundai Atos", "id": null},
+    "successor": null,
+    "alongside": [],
+    "quick": "The Hyundai America never got, 2007–present: a city car the size of a parking space that put half of India and much of Europe on wheels.",
+    "story": [
+      "While Hyundai conquered America with Sonatas and Santa Fes, the i10 did the quieter, bigger job everywhere else: a sub-$10,000, sub-1,900-lb (860-kg) city car built in Chennai and Izmit that became India's default first car and a European city staple. The recipe never changed across 3 generations — tiny footprint, tall roof, bulletproof simplicity, and a warranty long enough to outlast most marriages.",
+      "Americans meet the i10 only while traveling, usually as a rental or a taxi, which is roughly how the yellow first-generation car photographed here was earning its living. It belongs in this index for scale: cars like this, not crossovers, are what most of the world actually drives."
+    ],
+    "articles": [],
+    "photo": {"credit": "Carveyance", "caption": "A first-generation i10 in working yellow, spotted abroad"},
+    "match": [
+      "Hyundai i10"
+    ]
+  },
+  {
+    "id": "citroen-c3-aircross",
+    "family": {"id": "citroen-c3-aircross", "name": "Citroën C3 Aircross"},
+    "name": "Citroën C3 Aircross",
+    "aka": [
+      "C3 Aircross",
+      "Aircross"
+    ],
+    "make": "Citroen",
+    "maker": "Citroën (Zaragoza, Spain)",
+    "country": "France",
+    "years": "2017–present",
+    "start": 2017,
+    "end": null,
+    "shop": null,
+    "body": "5-door subcompact crossover, Euro-market",
+    "engine": "1.2 PureTech turbo 3-cylinder; diesel and electric options by market",
+    "drive": "Front-wheel drive",
+    "gearbox": "6-speed manual or automatic",
+    "specsFor": "2021 C3 Aircross PureTech 110",
+    "power": {"hp": 110, "note": "1.2 turbo 3-cylinder", "src": "https://en.wikipedia.org/wiki/Citro%C3%ABn_C3_Aircross"},
+    "weight": {"kg": 1203, "lb": 2652, "note": "Curb weight, approximate"},
+    "zero60": {"sec": 10.5, "kind": "claimed", "note": "Factory figure, 0-62 mph"},
+    "top": {"mph": 114, "kind": "claimed"},
+    "mpg": {"na": "Never EPA-rated — not sold in the US"},
+    "built": {"na": "A steady European seller; over a million C3-family cars, not broken out by body"},
+    "versions": [
+      {
+        "name": "First generation, 2017–24",
+        "power": {
+          "hp": 110,
+          "note": "PureTech 110"
+        },
+        "detail": "Airbump-era styling; the 2021 facelift face photographed here"
+      },
+      {
+        "name": "Second generation, 2024–",
+        "power": {
+          "hp": 113,
+          "note": "Hybrid and electric ë-C3 versions"
+        },
+        "detail": "Squared off and cheapened upward, Citroën's modern specialty"
+      }
+    ],
+    "predecessor": {"name": "Citroën C3 Picasso", "id": null},
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Citroën 2CV",
+        "id": "citroen-2cv"
+      }
+    ],
+    "quick": "France's cheerful small crossover, 2017–present: soft seats, soft springs and zero sporting pretension — the most Citroën thing on sale in its class.",
+    "story": [
+      "The C3 Aircross is the modern keeper of Citroën's oldest promise — comfort as the whole point. While rivals chased fake sportiness, it offered marshmallow 'Advanced Comfort' seats, long-travel springs, and styling that looks drawn with crayons in the best way. A 110-hp turbo 3-cylinder does the work; nothing about it is in a hurry, which is the charm.",
+      "It matters in this index the way the i10 beside it does: as the honest texture of European roads. The silver facelift car photographed at a filling station is pure habitat — a cheerful box doing family duty, descended in spirit if not hardware from the 2CV a few cards away."
+    ],
+    "articles": [],
+    "photo": {"credit": "Carveyance", "caption": "A C3 Aircross at the pumps, comfort-first and unhurried"},
+    "match": [
+      "Citroen C3 Aircross",
+      "Citroën C3 Aircross"
+    ]
+  },
+  {
+    "id": "dacia-duster",
+    "family": {"id": "dacia-duster", "name": "Dacia Duster"},
+    "name": "Dacia Duster",
+    "aka": [
+      "Duster",
+      "Renault Duster"
+    ],
+    "make": "Dacia",
+    "maker": "Dacia (Mioveni, Romania); sold as a Renault across much of the world",
+    "country": "Romania",
+    "years": "2010–present",
+    "start": 2010,
+    "end": null,
+    "shop": null,
+    "body": "5-door compact SUV, front- or all-wheel drive",
+    "engine": "Small gas and diesel fours and threes, Renault-sourced",
+    "drive": "Front- or all-wheel drive",
+    "gearbox": "5- and 6-speed manual, automatics later",
+    "specsFor": "2013 Duster dCi 110 4x4 (first generation)",
+    "power": {"hp": 110, "note": "Renault 1.5 dCi diesel", "src": "https://en.wikipedia.org/wiki/Dacia_Duster"},
+    "weight": {"kg": 1294, "lb": 2853, "note": "Curb weight, 4x4 diesel, approximate"},
+    "zero60": {"sec": 12.5, "kind": "claimed", "note": "Factory 0-62 figure"},
+    "top": {"mph": 104, "kind": "claimed"},
+    "mpg": {"na": "Never EPA-rated — never sold in the US"},
+    "built": {"count": 2000000, "kind": "approximate", "note": "Past 2 million across 3 generations by the early 2020s", "src": "https://en.wikipedia.org/wiki/Dacia_Duster"},
+    "versions": [
+      {
+        "name": "First generation, 2010–17",
+        "power": {
+          "hp": 110,
+          "note": "dCi diesel the pick"
+        },
+        "detail": "From about £8,995 in the UK at launch — roughly $14,200 then, $20,400 in 2026 dollars"
+      },
+      {
+        "name": "Second generation, 2017–24",
+        "power": {
+          "hp": 115,
+          "note": "Gas 3-cylinders arrive"
+        },
+        "detail": "Same price promise, nicer plastics"
+      },
+      {
+        "name": "Third generation, 2024–",
+        "power": {
+          "hp": 140,
+          "note": "Hybrid available"
+        },
+        "detail": "Still the cheapest real SUV in most of Europe"
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [],
+    "quick": "Europe's great automotive bargain, 2010–present: a real SUV at a used-car price, 2 million sold, and proof that cheap doesn't have to mean cynical.",
+    "story": [
+      "The Duster is the car industry's most successful counterargument: while everyone else added screens and price, Renault's Romanian brand built an honest SUV for the cost of a used hatchback — from £8,995 at UK launch (about $14,200 then, $20,400 in 2026 dollars) — and watched 2 million buyers call the bluff. Simple engines, available true 4x4, steel wheels without shame.",
+      "It became a quiet cult: farmers, overlanders on budgets, and engineers who admire anything without pretense. The white first-generation car photographed mid-desert, dust to the sills, is the Duster exactly as intended — somewhere far from pavement, owing nobody money."
+    ],
+    "articles": [],
+    "photo": {"credit": "Carveyance", "caption": "A first-generation Duster earning its name, deep in the dust"},
+    "match": [
+      "Dacia Duster"
+    ]
+  },
+  {
+    "id": "subaru-legacy",
+    "family": {"id": "subaru-legacy", "name": "Subaru Legacy"},
+    "name": "Subaru Legacy",
+    "aka": [
+      "Legacy wagon",
+      "Legacy GT",
+      "Legacy Outback"
+    ],
+    "make": "Subaru",
+    "maker": "Subaru (Gunma, Japan and Lafayette, Indiana)",
+    "country": "Japan",
+    "years": "1989–2025",
+    "start": 1989,
+    "end": 2025,
+    "shop": null,
+    "body": "Midsize sedan and, through 2007 in the US, the wagon that made the brand",
+    "engine": "Flat-4s, turbocharged in the good ones; a flat-6 up top",
+    "drive": "All-wheel drive standard from 1996 in the US",
+    "gearbox": "5-speed manual or automatic; CVT in late life",
+    "specsFor": "2000 Legacy GT wagon, 2.5",
+    "power": {"hp": 165, "note": "EJ25 flat-4; the later GT turbos made 250", "src": "https://en.wikipedia.org/wiki/Subaru_Legacy"},
+    "weight": {"kg": 1455, "lb": 3208, "note": "Curb weight, wagon, approximate"},
+    "zero60": {"sec": 8.9, "kind": "estimated", "note": "Period tests, automatic"},
+    "top": {"mph": 127, "kind": "estimated"},
+    "mpg": {"combined": 21, "unit": "mpg", "kind": "estimated", "note": "Roughly, revised EPA scale"},
+    "built": {"na": "7 generations over 36 years; Subaru retired the nameplate after 2025"},
+    "versions": [
+      {
+        "name": "Wagon years, 1989–2007 (US)",
+        "power": {
+          "hp": 165,
+          "note": "Flat-4s"
+        },
+        "detail": "The body that spawned the Outback and built the brand's America"
+      },
+      {
+        "name": "Legacy GT, 2005–09",
+        "power": {
+          "hp": 250,
+          "note": "2.5 turbo"
+        },
+        "detail": "A WRX in a suit; manual wagons are the collector call"
+      },
+      {
+        "name": "Sedan-only era, 2010–25",
+        "power": {
+          "hp": 260,
+          "note": "2.4 turbo XT at the end"
+        },
+        "detail": "Ended quietly in 2025 after 7 generations"
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Subaru BRAT",
+        "id": "subaru-brat"
+      }
+    ],
+    "quick": "The car that built modern Subaru, 1989–2025: all-wheel drive for everyone, the wagon that spawned the Outback, and a nameplate retired after 36 years.",
+    "story": [
+      "The Legacy was Subaru's bid to be taken seriously, and it worked so well it eventually erased itself: the rugged-wagon trim it spawned in 1995 — the Outback — slowly became the whole brand, while the Legacy that started it all faded to a sedan and was retired after 2025, 36 years and 7 generations in. In between came the move that defined the company: making all-wheel drive standard on every US car from 1996.",
+      "Enthusiasts keep two flames burning: the turbocharged Legacy GT wagons, which are WRXs wearing office clothes, and the honest 1990s-2000s wagons like the white example photographed at dusk here — increasingly rare, increasingly loved, and the reason half of Vermont exists in its current form."
+    ],
+    "articles": [],
+    "photo": {"credit": "Carveyance", "caption": "A Legacy wagon at dusk — the body style that built the brand"},
+    "match": [
+      "Subaru Legacy"
+    ]
+  },
+  {
+    "id": "halo-warthog",
+    "family": {"id": "halo-warthog", "name": "Halo M12 Warthog (replica)"},
+    "name": "Halo M12 Warthog (replica)",
+    "aka": [
+      "Warthog",
+      "M12 FAV"
+    ],
+    "make": "Halo",
+    "maker": "the Halo franchise's prop builders, for Microsoft and 343 Industries",
+    "country": "United States",
+    "years": "2019",
+    "start": 2019,
+    "end": 2019,
+    "shop": null,
+    "body": "Full-size drivable replica of the games' M12 Force Application Vehicle",
+    "engine": "Working drivetrain under fictional bodywork",
+    "drive": "4-wheel drive",
+    "gearbox": "Automatic",
+    "specsFor": "The Petersen display Warthog",
+    "power": {"na": "In the games it runs a 12.0-liter hydrogen V12; no real figure applies"},
+    "weight": {"na": "Not published"},
+    "zero60": {"na": "Nobody timed it, wisely"},
+    "top": {"na": "Fictional on paper, modest in person"},
+    "mpg": {"na": "Not applicable"},
+    "built": {"na": "A handful of drivable Warthogs exist for the franchise — this is the one the Petersen showed"},
+    "versions": [
+      {
+        "name": "Petersen display replica",
+        "power": {
+          "hp": null,
+          "note": "Prop"
+        },
+        "detail": "Centerpiece of Hollywood Dream Machines, 2019–20, with a HoloLens mixed-reality exhibit alongside"
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [],
+    "quick": "The video-game truck made real: a full-size drivable Warthog replica, centerpiece of the Petersen's 2019 Hollywood Dream Machines exhibit — on a card because the Index believes in fun.",
+    "story": [
+      "Every Halo player has driven an M12 Warthog off a cliff on purpose, which makes standing next to a real one strangely moving. This full-size, genuinely drivable replica anchored the Petersen's Hollywood Dream Machines — the largest sci-fi vehicle exhibit ever staged, 2019–20, built with Comic-Con and Microsoft — where a HoloLens experience let visitors see the fictional guts inside the very real truck.",
+      "The games say 12.0-liter hydrogen V12; the real one keeps its drivetrain politely unglamorous. It earns its card here the same way the funny car and the show concepts do: because an index of cars people love has room for one they loved with a controller first."
+    ],
+    "articles": [],
+    "photo": {"credit": "Carveyance", "caption": "The drivable Warthog replica at the Petersen, turret and all"},
+    "match": [
+      "Halo Warthog"
+    ]
   }
 ];

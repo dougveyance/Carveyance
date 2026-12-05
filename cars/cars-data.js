@@ -37230,7 +37230,7 @@ const CARS_INDEX = [
     "name": "GMC Sierra (T1XX)"
    },
    {
-    "id": null,
+    "id": "chevrolet-tahoe-t1xx",
     "name": "Chevrolet Tahoe"
    }
   ],
@@ -37441,7 +37441,7 @@ const CARS_INDEX = [
     "name": "GMC Yukon (T1XX)"
    },
    {
-    "id": null,
+    "id": "chevrolet-traverse-3rd-gen",
     "name": "Chevrolet Traverse"
    }
   ],
@@ -37647,7 +37647,7 @@ const CARS_INDEX = [
   "built": null,
   "alongside": [
    {
-    "id": null,
+    "id": "chevrolet-equinox-4th-gen",
     "name": "Chevrolet Equinox"
    },
    {
@@ -37859,7 +37859,7 @@ const CARS_INDEX = [
   "built": null,
   "alongside": [
    {
-    "id": null,
+    "id": "chevrolet-colorado-3rd-gen",
     "name": "Chevrolet Colorado"
    },
    {
@@ -40088,6 +40088,777 @@ const CARS_INDEX = [
   "next": null,
   "photo": {
    "card": "/assets/images/cars/acura-nexera-vision.jpg?v=895537e0",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-corvette-c8",
+  "name": "Chevrolet Corvette Stingray (C8)",
+  "aka": [
+   "C8 Corvette",
+   "Corvette Stingray",
+   "Corvette E-Ray"
+  ],
+  "make": "Chevrolet",
+  "maker": "Chevrolet (Bowling Green, Kentucky)",
+  "years": "2020–present",
+  "start": 2020,
+  "body": "2-door coupe with removable roof panel; hardtop convertible",
+  "engine": "6.2-liter V8, mid-mounted",
+  "country": "United States",
+  "quick": "The Corvette that finally moved its engine behind the seats. The C8 Stingray arrived for 2020 with a 495-hp V8 in the middle, a dual-clutch gearbox and supercar acceleration at a sports-car price.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive (E-Ray: all-wheel drive)",
+  "gearbox": "8-speed dual-clutch automatic",
+  "specsFor": "Stingray coupe with the Z51 package",
+  "guide": null,
+  "shop": null,
+  "hp": 495,
+  "kg": 1654,
+  "kgNote": "Curb",
+  "lbs": 3647,
+  "z60": {
+   "sec": 2.8,
+   "kind": "tested",
+   "note": "Car and Driver test, 2019"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 19,
+   "city": 16,
+   "hwy": 25,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Stingray (via Edmunds)"
+  },
+  "built": {
+   "count": 164369,
+   "approx": true,
+   "note": "Stingray coupes and convertibles, model years 2020–2025"
+  },
+  "alongside": [
+   {
+    "id": "chevrolet-corvette-zr1-c8",
+    "name": "Chevrolet Corvette ZR1 (C8)"
+   },
+   {
+    "id": "chevrolet-corvette-zr1x",
+    "name": "Chevrolet Corvette ZR1X"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Corvette (C7)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-corvette-c8.jpg?v=bca3757c",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-corvette-zr1-c8",
+  "name": "Chevrolet Corvette ZR1 (C8)",
+  "aka": [
+   "2025 Corvette ZR1",
+   "C8 ZR1"
+  ],
+  "make": "Chevrolet",
+  "maker": "Chevrolet (Bowling Green, Kentucky)",
+  "years": "2025–present",
+  "start": 2025,
+  "body": "2-door coupe and hardtop convertible",
+  "engine": "5.5-liter twin-turbocharged V8, mid-mounted",
+  "country": "United States",
+  "quick": "A 1,064-hp, twin-turbocharged mid-engine Corvette that Chevrolet says reaches 60 mph in 2.3 seconds and 233 mph flat out. It costs about as much as a well-equipped exotic and outruns most of them.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "8-speed dual-clutch automatic",
+  "specsFor": "2025 ZR1 coupe with the ZTK package",
+  "guide": null,
+  "shop": {
+   "list": "collector"
+  },
+  "hp": 1064,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": {
+   "sec": 2.3,
+   "kind": "claimed",
+   "note": "Chevrolet's figure; 2.5 without ZTK"
+  },
+  "top": {
+   "mph": 233,
+   "kind": "claimed",
+   "note": "Chevrolet's figure"
+  },
+  "mpg": {
+   "combined": 14,
+   "city": 12,
+   "hwy": 18,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 ZR1 (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "chevrolet-corvette-zr1x",
+    "name": "Chevrolet Corvette ZR1X"
+   },
+   {
+    "id": "chevrolet-corvette-c8",
+    "name": "Chevrolet Corvette Stingray (C8)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Corvette ZR1 (C7)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-corvette-zr1-c8.jpg?v=6aa44d0d",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-corvette-zr1x",
+  "name": "Chevrolet Corvette ZR1X",
+  "aka": [
+   "Corvette ZR1X",
+   "2026 Corvette ZR1X"
+  ],
+  "make": "Chevrolet",
+  "maker": "Chevrolet (Bowling Green, Kentucky)",
+  "years": "2026–present",
+  "start": 2026,
+  "body": "2-door coupe and hardtop convertible",
+  "engine": "5.5-liter twin-turbocharged V8 plus a front electric motor",
+  "country": "United States",
+  "quick": "The ZR1's twin-turbo V8 combined with the E-Ray's electric front axle, for 1,250 hp and all-wheel drive. It is the quickest and most expensive Corvette ever built.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive",
+  "gearbox": "8-speed dual-clutch automatic",
+  "specsFor": "2026 ZR1X",
+  "guide": null,
+  "shop": {
+   "list": "collector"
+  },
+  "hp": 1250,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": {
+   "sec": 1.68,
+   "kind": "claimed",
+   "note": "Chevrolet's run on a prepped surface"
+  },
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": "chevrolet-corvette-zr1-c8",
+    "name": "Chevrolet Corvette ZR1 (C8)"
+   },
+   {
+    "id": "chevrolet-corvette-c8",
+    "name": "Chevrolet Corvette Stingray (C8)"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-corvette-zr1x.jpg?v=8719e371",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-blazer-ev",
+  "name": "Chevrolet Blazer EV",
+  "aka": [
+   "Blazer EV SS",
+   "Blazer EV RS"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Ramos Arizpe, Mexico)",
+  "years": "2024–present",
+  "start": 2024,
+  "body": "4-door crossover SUV",
+  "engine": "1 or 2 electric motors",
+  "country": "United States / Mexico",
+  "quick": "Chevrolet's electric midsize crossover borrows the Blazer name and a sporty shape. After a rocky launch it settled into a range-focused EV, with a 615-hp SS at the top.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-, rear- or all-wheel drive",
+  "gearbox": "Single-speed",
+  "specsFor": "2026 Blazer EV LT, front-wheel drive",
+  "guide": null,
+  "shop": null,
+  "hp": 220,
+  "kg": 2272,
+  "kgNote": "Curb",
+  "lbs": 5009,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 104,
+   "city": null,
+   "hwy": null,
+   "unit": "MPGe",
+   "kind": "epa",
+   "note": "EPA, 2026 LT FWD; 312-mile range (via Edmunds)"
+  },
+  "built": {
+   "count": 46234,
+   "approx": true,
+   "note": "US sales, 2023–2025"
+  },
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-blazer-ev.jpg?v=535facdf",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-silverado-5th-gen",
+  "name": "Chevrolet Silverado 1500 (2027)",
+  "aka": [
+   "2027 Silverado",
+   "next-generation Silverado"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Silao, Mexico; Fort Wayne, Indiana)",
+  "years": "2027–present",
+  "start": 2027,
+  "body": "2- and 4-door pickup",
+  "engine": "2.7-liter turbo inline-4, 5.7- or 6.6-liter V8, 3.0-liter Duramax diesel inline-6",
+  "country": "United States / Mexico",
+  "quick": "The next-generation Silverado 1500, revealed in June 2026 with 2 new V8s, a 481-hp 6.6 and a 402-hp 5.7, and a cabin built around a 16.3-inch screen.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or four-wheel drive",
+  "gearbox": "10-speed automatic",
+  "specsFor": "2027 Silverado 1500 with the 6.6 V8",
+  "guide": null,
+  "shop": null,
+  "hp": 481,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "GMC Sierra (sixth generation)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Silverado 1500 (2019–2026)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-silverado-5th-gen.jpg?v=ed2149ab",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-silverado-hd-t1",
+  "name": "Chevrolet Silverado HD (2020–present)",
+  "aka": [
+   "Silverado 2500HD",
+   "Silverado 3500HD",
+   "Silverado HD ZR2"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Flint, Michigan)",
+  "years": "2020–present",
+  "start": 2020,
+  "body": "2- and 4-door heavy-duty pickup",
+  "engine": "6.6-liter gas V8 or 6.6-liter Duramax turbodiesel V8",
+  "country": "United States",
+  "quick": "Chevrolet's 2500HD and 3500HD pickups, built since 2019 with a 401-hp gas V8 or a Duramax diesel that grew to 470 hp and 975 lb-ft for 2024. A 3500HD dually can tow 36,000 lb.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or four-wheel drive",
+  "gearbox": "10-speed automatic",
+  "specsFor": "2026 Silverado 2500HD LT Crew Cab 4WD, 6.6 gas V8",
+  "guide": null,
+  "shop": null,
+  "hp": 401,
+  "kg": 3033,
+  "kgNote": "Curb, LT Crew Cab 4WD",
+  "lbs": 6686,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": "gmc-sierra-hd-t1",
+    "name": "GMC Sierra HD"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Silverado HD (2015–2019)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-silverado-hd-t1.jpg?v=2491765a",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-colorado-3rd-gen",
+  "name": "Chevrolet Colorado (third generation)",
+  "aka": [
+   "Colorado ZR2",
+   "Colorado Trail Boss",
+   "Colorado Z71"
+  ],
+  "make": "Chevrolet",
+  "maker": "Chevrolet (General Motors)",
+  "years": "2023–present",
+  "start": 2023,
+  "body": "4-door crew cab midsize pickup",
+  "engine": "2.7-liter turbo inline-4",
+  "country": "United States",
+  "quick": "The third Colorado, launched for 2023 as a crew-cab-only truck with a 2.7-liter turbo 4-cylinder of up to 310 hp. It shares its engine with the Silverado, and sales have grown every year since.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or four-wheel drive",
+  "gearbox": "8-speed automatic",
+  "specsFor": "2026 Colorado Trail Boss 4WD",
+  "guide": null,
+  "shop": null,
+  "hp": 310,
+  "kg": 2109,
+  "kgNote": "Curb, Trail Boss 4WD",
+  "lbs": 4650,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 18,
+   "city": 17,
+   "hwy": 20,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Trail Boss 4WD (via Edmunds)"
+  },
+  "built": {
+   "count": 276897,
+   "approx": true,
+   "note": "US sales, 2023–2025"
+  },
+  "alongside": [
+   {
+    "id": "gmc-canyon-3rd-gen",
+    "name": "GMC Canyon (third generation)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Colorado (second generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-colorado-3rd-gen.jpg?v=305ec313",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-equinox-4th-gen",
+  "name": "Chevrolet Equinox (fourth generation)",
+  "aka": [
+   "Equinox ACTIV",
+   "2025 Equinox"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (San Luis Potosí, Mexico)",
+  "years": "2025–present",
+  "start": 2025,
+  "body": "4-door compact crossover SUV",
+  "engine": "1.5-liter turbo inline-4",
+  "country": "United States / Mexico",
+  "quick": "The fourth Equinox, introduced for 2025 with a squarer, tougher look and an ACTIV trim with all-terrain tires. It is still a simple, affordable compact SUV with a 175-hp turbo 4-cylinder.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "CVT (front-drive) or 8-speed automatic (all-wheel drive)",
+  "specsFor": "2026 Equinox LT, front-wheel drive",
+  "guide": null,
+  "shop": null,
+  "hp": 175,
+  "kg": 1555,
+  "kgNote": "Curb",
+  "lbs": 3428,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 27,
+   "city": 26,
+   "hwy": 29,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Equinox (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "gmc-terrain-3rd-gen",
+    "name": "GMC Terrain (third generation)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Equinox (third generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-equinox-4th-gen.jpg?v=b5be0b32",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-trailblazer-2021",
+  "name": "Chevrolet Trailblazer (2021–present)",
+  "aka": [
+   "Trailblazer ACTIV",
+   "Trailblazer RS"
+  ],
+  "make": "Chevrolet",
+  "maker": "GM Korea (Incheon, South Korea)",
+  "years": "2021–present",
+  "start": 2021,
+  "body": "4-door subcompact crossover SUV",
+  "engine": "1.2- or 1.3-liter turbo inline-3",
+  "country": "United States / South Korea",
+  "quick": "A small crossover built in South Korea and sold in the US since 2020. It borrowed a famous name from Chevrolet's old midsize SUV and uses turbocharged 3-cylinder engines.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "CVT (front-drive) or 9-speed automatic (all-wheel drive)",
+  "specsFor": "2026 Trailblazer LT, 1.2 turbo, CVT",
+  "guide": null,
+  "shop": null,
+  "hp": 137,
+  "kg": 1374,
+  "kgNote": "Curb",
+  "lbs": 3029,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 30,
+   "city": 30,
+   "hwy": 31,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Trailblazer 1.2 (via Edmunds)"
+  },
+  "built": {
+   "count": 502118,
+   "approx": true,
+   "note": "US sales, 2020–2025"
+  },
+  "alongside": [
+   {
+    "id": "chevrolet-trax-2nd-gen",
+    "name": "Chevrolet Trax (second generation)"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-trailblazer-2021.jpg?v=1341196e",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-trax-2nd-gen",
+  "name": "Chevrolet Trax (second generation)",
+  "aka": [
+   "2024 Trax",
+   "Trax ACTIV",
+   "Trax RS"
+  ],
+  "make": "Chevrolet",
+  "maker": "GM Korea (South Korea)",
+  "years": "2024–present",
+  "start": 2024,
+  "body": "4-door subcompact crossover SUV",
+  "engine": "1.2-liter turbo inline-3",
+  "country": "United States / South Korea",
+  "quick": "Chevrolet's cheapest SUV became one of its biggest hits. The 2024 Trax grew longer and lower, kept a simple 137-hp 3-cylinder and front-wheel drive, and has sold more than 200,000 a year in the US.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "6-speed automatic",
+  "specsFor": "2026 Trax",
+  "guide": null,
+  "shop": null,
+  "hp": 137,
+  "kg": 1358,
+  "kgNote": "Curb",
+  "lbs": 2994,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 30,
+   "city": 28,
+   "hwy": 32,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Trax (via Edmunds)"
+  },
+  "built": {
+   "count": 516410,
+   "approx": true,
+   "note": "US sales, 2023–2025"
+  },
+  "alongside": [
+   {
+    "id": "chevrolet-trailblazer-2021",
+    "name": "Chevrolet Trailblazer (2021–present)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Trax (first generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-trax-2nd-gen.jpg?v=4ed61431",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-tahoe-t1xx",
+  "name": "Chevrolet Tahoe (T1XX)",
+  "aka": [
+   "Tahoe (fifth generation)",
+   "Tahoe Z71",
+   "Tahoe High Country"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Arlington, Texas)",
+  "years": "2021–present",
+  "start": 2021,
+  "body": "4-door full-size SUV",
+  "engine": "5.3- or 6.2-liter V8, or 3.0-liter Duramax diesel inline-6",
+  "country": "United States",
+  "quick": "The fifth Tahoe was the first with independent rear suspension, which lowered the floor and made the third row usable for adults. With a choice of V8s or a frugal diesel, it is the default big American family SUV.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or four-wheel drive",
+  "gearbox": "10-speed automatic",
+  "specsFor": "2026 Tahoe Z71 4WD, 5.3 V8",
+  "guide": null,
+  "shop": null,
+  "hp": 355,
+  "kg": 2588,
+  "kgNote": "Curb, Z71 4WD",
+  "lbs": 5705,
+  "z60": {
+   "sec": 7.7,
+   "kind": "tested",
+   "note": "Edmunds test, 5.3 V8"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 17,
+   "city": 15,
+   "hwy": 19,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 Z71 4WD (via Edmunds)"
+  },
+  "built": {
+   "count": 541463,
+   "approx": true,
+   "note": "US Tahoe sales, 2021–2025"
+  },
+  "alongside": [
+   {
+    "id": "chevrolet-suburban-t1xx",
+    "name": "Chevrolet Suburban (T1XX)"
+   },
+   {
+    "id": "gmc-yukon-t1xx",
+    "name": "GMC Yukon (T1XX)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Tahoe (K2XX)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-tahoe-t1xx.jpg?v=633b8765",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-suburban-t1xx",
+  "name": "Chevrolet Suburban (T1XX)",
+  "aka": [
+   "Suburban (twelfth generation)",
+   "Suburban High Country"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Arlington, Texas)",
+  "years": "2021–present",
+  "start": 2021,
+  "body": "4-door full-size extended-length SUV",
+  "engine": "5.3- or 6.2-liter V8, or 3.0-liter Duramax diesel inline-6",
+  "country": "United States",
+  "quick": "The long-wheelbase version of the Tahoe, and the latest in a line of Suburbans that goes back to the 1930s. It carries 8 people and their luggage without anyone having to choose.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or four-wheel drive",
+  "gearbox": "10-speed automatic",
+  "specsFor": "2026 Suburban RST 4WD, 5.3 V8",
+  "guide": null,
+  "shop": null,
+  "hp": 355,
+  "kg": 2664,
+  "kgNote": "Curb, RST 4WD",
+  "lbs": 5873,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 16,
+   "city": 14,
+   "hwy": 19,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 RST 4WD (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "chevrolet-tahoe-t1xx",
+    "name": "Chevrolet Tahoe (T1XX)"
+   },
+   {
+    "id": "gmc-yukon-t1xx",
+    "name": "GMC Yukon (T1XX)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Suburban (K2XX)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-suburban-t1xx.jpg?v=7baa6ee0",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-traverse-3rd-gen",
+  "name": "Chevrolet Traverse (third generation)",
+  "aka": [
+   "Traverse Z71",
+   "Traverse RS",
+   "2024 Traverse"
+  ],
+  "make": "Chevrolet",
+  "maker": "Chevrolet (General Motors)",
+  "years": "2024–present",
+  "start": 2024,
+  "body": "4-door 3-row midsize crossover SUV",
+  "engine": "2.5-liter turbo inline-4",
+  "country": "United States",
+  "quick": "Chevrolet's 3-row family crossover, redesigned for 2024 with a squarer body, a 328-hp turbo 4-cylinder in place of the old V6 and a Z71 off-road trim. Sales have grown fast.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "8-speed automatic",
+  "specsFor": "2026 Traverse LT, front-wheel drive",
+  "guide": null,
+  "shop": null,
+  "hp": 328,
+  "kg": 2043,
+  "kgNote": "Curb, LT FWD",
+  "lbs": 4504,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 22,
+   "city": 20,
+   "hwy": 26,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026 LT FWD (via Edmunds)"
+  },
+  "built": {
+   "count": 254113,
+   "approx": true,
+   "note": "US sales, 2024–2025"
+  },
+  "alongside": [
+   {
+    "id": "gmc-acadia-3rd-gen",
+    "name": "GMC Acadia (third generation)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Traverse (second generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-traverse-3rd-gen.jpg?v=7fafcdce",
    "pos": "",
    "fit": ""
   }

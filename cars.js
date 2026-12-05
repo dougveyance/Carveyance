@@ -58433,7 +58433,7 @@ const CARS = [
       },
       {
         "name": "Chevrolet Tahoe",
-        "id": null
+        "id": "chevrolet-tahoe-t1xx"
       }
     ],
     "quick": "The first Yukon with an independent rear end — which sounds like a spec-sheet footnote and is actually the whole story: more room, better ride, and a third row adults use voluntarily.",
@@ -58913,7 +58913,7 @@ const CARS = [
       },
       {
         "name": "Chevrolet Traverse",
-        "id": null
+        "id": "chevrolet-traverse-3rd-gen"
       }
     ],
     "quick": "The Acadia grew back. Ten inches longer, a 328-hp turbo 4 in place of the V6, and a Denali Ultimate crown — GMC admitting the 2017 diet was a mistake.",
@@ -59369,7 +59369,7 @@ const CARS = [
     "alongside": [
       {
         "name": "Chevrolet Equinox",
-        "id": null
+        "id": "chevrolet-equinox-4th-gen"
       },
       {
         "name": "GMC Acadia (third generation)",
@@ -59851,7 +59851,7 @@ const CARS = [
     "alongside": [
       {
         "name": "Chevrolet Colorado",
-        "id": null
+        "id": "chevrolet-colorado-3rd-gen"
       },
       {
         "name": "GMC Sierra (T1XX)",
@@ -63272,6 +63272,1159 @@ const CARS = [
     "photo": {
       "credit": "Carveyance",
       "caption": "The NEXERA Vision, doors raised, at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "chevrolet-corvette-c8",
+    "family": {
+      "id": "chevrolet-corvette",
+      "name": "Chevrolet Corvette"
+    },
+    "name": "Chevrolet Corvette Stingray (C8)",
+    "aka": [
+      "C8 Corvette",
+      "Corvette Stingray",
+      "Corvette E-Ray"
+    ],
+    "make": "Chevrolet",
+    "maker": "Chevrolet (Bowling Green, Kentucky)",
+    "country": "United States",
+    "years": "2020–present",
+    "start": 2020,
+    "end": null,
+    "shop": null,
+    "body": "2-door coupe with removable roof panel; hardtop convertible",
+    "engine": "6.2-liter V8, mid-mounted",
+    "drive": "Rear-wheel drive (E-Ray: all-wheel drive)",
+    "gearbox": "8-speed dual-clutch automatic",
+    "specsFor": "Stingray coupe with the Z51 package",
+    "power": {
+      "hp": 495,
+      "note": "LT2 V8 with the performance exhaust",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C8)"
+    },
+    "weight": {
+      "kg": 1654,
+      "lb": 3647,
+      "note": "Curb",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C8)"
+    },
+    "zero60": {
+      "sec": 2.8,
+      "kind": "tested",
+      "note": "Car and Driver test, 2019",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C8)"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 19,
+      "city": 16,
+      "hwy": 25,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Stingray (via Edmunds)",
+      "src": "https://www.edmunds.com/chevrolet/corvette/2026/features-specs/"
+    },
+    "built": {
+      "count": 164369,
+      "approx": true,
+      "note": "Stingray coupes and convertibles, model years 2020–2025",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C8)"
+    },
+    "versions": [
+      {
+        "name": "Stingray Z51",
+        "detail": "The standard car with the performance package"
+      },
+      {
+        "name": "E-Ray (2024)",
+        "detail": "Hybrid with an electric front axle, all-wheel drive",
+        "power": {
+          "hp": 655,
+          "note": "Combined"
+        },
+        "zero60": {
+          "sec": 2.5,
+          "kind": "claimed",
+          "note": "Chevrolet's figure"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Chevrolet Corvette (C7)",
+      "id": null
+    },
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Chevrolet Corvette ZR1 (C8)",
+        "id": "chevrolet-corvette-zr1-c8"
+      },
+      {
+        "name": "Chevrolet Corvette ZR1X",
+        "id": "chevrolet-corvette-zr1x"
+      }
+    ],
+    "quick": "The Corvette that finally moved its engine behind the seats. The C8 Stingray arrived for 2020 with a 495-hp V8 in the middle, a dual-clutch gearbox and supercar acceleration at a sports-car price.",
+    "story": [
+      "Corvette engineers had talked about a mid-engine car for decades, and the C8 is the one that finally made it to the showroom. Chevrolet revealed it in Tustin, California, on July 18, 2019, and production began at Bowling Green, Kentucky, on February 3, 2020. Moving the 6.2-liter V8 behind the cabin put more weight over the rear wheels, which is where a car this powerful needs it, and Car and Driver's Z51 test car reached 60 mph in 2.8 seconds. It also changed the shape: a short nose, a cab-forward cabin and a removable roof panel that stows in the trunk.",
+      "The formula worked. Chevrolet built more than 164,000 Stingray coupes and convertibles in the first 6 model years, with a peak of 47,372 for 2023, and the C8 has since grown into a family that includes the E-Ray hybrid, the Z06, the ZR1, the ZR1X and the Grand Sport. A 2026 Stingray coupe starts at $70,000, a lot more than a Corvette used to cost, but still a fraction of anything else that accelerates like it. The red Stingray in the photo sat on Chevrolet's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A red Stingray coupe at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "chevrolet-corvette-zr1-c8",
+    "family": {
+      "id": "chevrolet-corvette",
+      "name": "Chevrolet Corvette"
+    },
+    "name": "Chevrolet Corvette ZR1 (C8)",
+    "aka": [
+      "2025 Corvette ZR1",
+      "C8 ZR1"
+    ],
+    "make": "Chevrolet",
+    "maker": "Chevrolet (Bowling Green, Kentucky)",
+    "country": "United States",
+    "years": "2025–present",
+    "start": 2025,
+    "end": null,
+    "shop": {
+      "list": "collector"
+    },
+    "body": "2-door coupe and hardtop convertible",
+    "engine": "5.5-liter twin-turbocharged V8, mid-mounted",
+    "drive": "Rear-wheel drive",
+    "gearbox": "8-speed dual-clutch automatic",
+    "specsFor": "2025 ZR1 coupe with the ZTK package",
+    "power": {
+      "hp": 1064,
+      "note": "At 7,000 rpm, Chevrolet's figure",
+      "src": "https://news.gm.com/home.detail.html/Pages/news/us/en/2024/dec/1218-zr1.html"
+    },
+    "weight": {
+      "na": "Chevrolet hasn't published one"
+    },
+    "zero60": {
+      "sec": 2.3,
+      "kind": "claimed",
+      "note": "Chevrolet's figure; 2.5 without ZTK",
+      "src": "https://news.gm.com/home.detail.html/Pages/news/us/en/2024/dec/1218-zr1.html"
+    },
+    "top": {
+      "mph": 233,
+      "kind": "claimed",
+      "note": "Chevrolet's figure",
+      "src": "https://news.gm.com/home.detail.html/Pages/news/us/en/2024/dec/1218-zr1.html"
+    },
+    "mpg": {
+      "combined": 14,
+      "city": 12,
+      "hwy": 18,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 ZR1 (via Edmunds)",
+      "src": "https://www.edmunds.com/chevrolet/corvette/2026/zr1/features-specs/"
+    },
+    "built": {
+      "na": "Chevrolet hasn't published totals"
+    },
+    "predecessor": {
+      "name": "Chevrolet Corvette ZR1 (C7)",
+      "id": null
+    },
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Chevrolet Corvette ZR1X",
+        "id": "chevrolet-corvette-zr1x"
+      },
+      {
+        "name": "Chevrolet Corvette Stingray (C8)",
+        "id": "chevrolet-corvette-c8"
+      }
+    ],
+    "quick": "A 1,064-hp, twin-turbocharged mid-engine Corvette that Chevrolet says reaches 60 mph in 2.3 seconds and 233 mph flat out. It costs about as much as a well-equipped exotic and outruns most of them.",
+    "story": [
+      "Chevrolet revealed the C8 ZR1 in July 2024 and put a twin-turbocharged 5.5-liter V8 behind the seats, rated at 1,064 hp at 7,000 rpm and 828 lb-ft of torque. Those figures put it in hypercar territory. With the ZTK Performance Package and its big rear wing, Chevrolet timed it to 60 mph in 2.3 seconds and through the quarter mile in 9.6 seconds on an unprepared drag strip using pump fuel, and the company says the car is capable of 233 mph.",
+      "On the Nürburgring Nordschleife, a ZR1 lapped in 6 minutes 50.763 seconds in July 2025, the kind of time that used to belong to cars costing several times as much. A 2026 ZR1 coupe starts at $182,000, which makes it the second most expensive Corvette after the hybrid ZR1X, and the EPA rates it at 14 mpg combined. The yellow ZR1 in the photo, wing and all, sat on Chevrolet's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A yellow ZR1 with the big rear wing at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "chevrolet-corvette-zr1x",
+    "family": {
+      "id": "chevrolet-corvette",
+      "name": "Chevrolet Corvette"
+    },
+    "name": "Chevrolet Corvette ZR1X",
+    "aka": [
+      "Corvette ZR1X",
+      "2026 Corvette ZR1X"
+    ],
+    "make": "Chevrolet",
+    "maker": "Chevrolet (Bowling Green, Kentucky)",
+    "country": "United States",
+    "years": "2026–present",
+    "start": 2026,
+    "end": null,
+    "shop": {
+      "list": "collector"
+    },
+    "body": "2-door coupe and hardtop convertible",
+    "engine": "5.5-liter twin-turbocharged V8 plus a front electric motor",
+    "drive": "All-wheel drive",
+    "gearbox": "8-speed dual-clutch automatic",
+    "specsFor": "2026 ZR1X",
+    "power": {
+      "hp": 1250,
+      "note": "Combined, Chevrolet's figure",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C8)"
+    },
+    "weight": {
+      "na": "Chevrolet hasn't published one"
+    },
+    "zero60": {
+      "sec": 1.68,
+      "kind": "claimed",
+      "note": "Chevrolet's run on a prepped surface",
+      "src": "https://www.kbb.com/car-news/chevrolet-corvette-zr1x-sets-1-68-second-0-60-time"
+    },
+    "top": {
+      "na": "Chevrolet hasn't published one"
+    },
+    "mpg": {
+      "na": "No EPA figure found yet"
+    },
+    "built": {
+      "na": "Chevrolet hasn't published totals"
+    },
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Chevrolet Corvette ZR1 (C8)",
+        "id": "chevrolet-corvette-zr1-c8"
+      },
+      {
+        "name": "Chevrolet Corvette Stingray (C8)",
+        "id": "chevrolet-corvette-c8"
+      }
+    ],
+    "quick": "The ZR1's twin-turbo V8 combined with the E-Ray's electric front axle, for 1,250 hp and all-wheel drive. It is the quickest and most expensive Corvette ever built.",
+    "story": [
+      "Chevrolet revealed the ZR1X in June 2025 by combining 2 cars it had already built: the 1,064-hp twin-turbo V8 of the ZR1 driving the rear wheels, and an electric motor on the front axle from the E-Ray hybrid. Together they make 1,250 hp. All-wheel drive changes how that power reaches the road, and in January 2026 Chevrolet said a development engineer had taken a ZR1X to 60 mph in 1.68 seconds on a prepped surface, which would put it among the quickest-accelerating production cars ever.",
+      "It also proved itself on a race track. In July 2025 a ZR1X lapped the Nürburgring Nordschleife in 6 minutes 49.275 seconds, faster than the ZR1 and, at the time, the quickest lap by an American production car. With destination, it costs $211,395, which makes it the most expensive Corvette Chevrolet has ever sold, and it is still a bargain next to the European hypercars it can run with. The white ZR1X in the photo, with blue stripes over the hood and roof, sat on Chevrolet's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A white ZR1X with blue stripes at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "chevrolet-blazer-ev",
+    "family": null,
+    "name": "Chevrolet Blazer EV",
+    "aka": [
+      "Blazer EV SS",
+      "Blazer EV RS"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Ramos Arizpe, Mexico)",
+    "country": "United States / Mexico",
+    "years": "2024–present",
+    "start": 2024,
+    "end": null,
+    "shop": null,
+    "body": "4-door crossover SUV",
+    "engine": "1 or 2 electric motors",
+    "drive": "Front-, rear- or all-wheel drive",
+    "gearbox": "Single-speed",
+    "specsFor": "2026 Blazer EV LT, front-wheel drive",
+    "power": {
+      "hp": 220,
+      "note": "Edmunds' listing",
+      "src": "https://www.edmunds.com/chevrolet/blazer-ev/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2272,
+      "lb": 5009,
+      "note": "Curb",
+      "src": "https://www.edmunds.com/chevrolet/blazer-ev/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No test of this version"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 104,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "EPA, 2026 LT FWD; 312-mile range (via Edmunds)",
+      "src": "https://www.edmunds.com/chevrolet/blazer-ev/2026/features-specs/"
+    },
+    "built": {
+      "count": 46234,
+      "approx": true,
+      "note": "US sales, 2023–2025",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Blazer_EV"
+    },
+    "versions": [
+      {
+        "name": "LT",
+        "detail": "The volume version; 85-kWh battery"
+      },
+      {
+        "name": "RS AWD",
+        "detail": "Dual motors; Edmunds drove one 320 miles on a charge",
+        "zero60": {
+          "sec": 6.2,
+          "kind": "tested",
+          "note": "Edmunds test",
+          "src": "https://www.edmunds.com/chevrolet/blazer-ev/2025/review/"
+        }
+      },
+      {
+        "name": "SS",
+        "detail": "The first electric Chevrolet to wear the SS badge",
+        "power": {
+          "hp": 615,
+          "note": "With 650 lb-ft",
+          "src": "https://en.wikipedia.org/wiki/Chevrolet_Blazer_EV"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "quick": "Chevrolet's electric midsize crossover borrows the Blazer name and a sporty shape. After a rocky launch it settled into a range-focused EV, with a 615-hp SS at the top.",
+    "story": [
+      "The Blazer EV was revealed in 2022 and reached buyers in late 2023, built in Ramos Arizpe, Mexico, on GM's dedicated electric platform with Ultium battery packs of 85 or 102 kWh. The launch was rough. Chevrolet dropped the planned $44,995 base version (about $49,800 in 2026 dollars) in August 2023, then paused production in December 2023 over software, charging and battery problems, and sales didn't resume until March 2024.",
+      "Once fixed, it turned out to be good at the thing that matters most in an EV, going a long way. Edmunds drove a dual-motor RS 320 miles on a charge, well beyond its 283-mile EPA rating, while calling its acceleration only middling, with a 6.2-second run to 60 mph. The SS, with 615 hp, answers that complaint. Chevrolet sold more than 22,000 in the US in both 2024 and 2025, and a 2026 LT starts at $44,700. The red Blazer EV in the photo sat on Chevrolet's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A red Blazer EV at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "chevrolet-silverado-5th-gen",
+    "family": null,
+    "name": "Chevrolet Silverado 1500 (2027)",
+    "aka": [
+      "2027 Silverado",
+      "next-generation Silverado"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Silao, Mexico; Fort Wayne, Indiana)",
+    "country": "United States / Mexico",
+    "years": "2027–present",
+    "start": 2027,
+    "end": null,
+    "shop": null,
+    "body": "2- and 4-door pickup",
+    "engine": "2.7-liter turbo inline-4, 5.7- or 6.6-liter V8, 3.0-liter Duramax diesel inline-6",
+    "drive": "Rear-wheel drive or four-wheel drive",
+    "gearbox": "10-speed automatic",
+    "specsFor": "2027 Silverado 1500 with the 6.6 V8",
+    "power": {
+      "hp": 481,
+      "note": "L78 6.6 V8, Chevrolet's figure",
+      "src": "https://news.gm.com/home.detail.html/Pages/news/us/en/2026/jun/0516-chevrolet-next-generation-2027-silverado.html"
+    },
+    "weight": {
+      "na": "No published curb weight yet"
+    },
+    "zero60": {
+      "na": "No road test yet"
+    },
+    "top": {
+      "na": "Chevrolet hasn't published one"
+    },
+    "mpg": {
+      "na": "EPA figures not reachable from here yet"
+    },
+    "built": {
+      "na": "Production began in October 2026"
+    },
+    "versions": [
+      {
+        "name": "6.6 V8",
+        "detail": "The most powerful Silverado 1500 engine ever"
+      },
+      {
+        "name": "5.7 V8",
+        "detail": "Best towing: up to 13,700 lb",
+        "power": {
+          "hp": 402,
+          "note": "With 428 lb-ft",
+          "src": "https://news.gm.com/home.detail.html/Pages/news/us/en/2026/jun/0516-chevrolet-next-generation-2027-silverado.html"
+        }
+      },
+      {
+        "name": "2.7 TurboMax",
+        "detail": "The 4-cylinder, up from 310 hp",
+        "power": {
+          "hp": 350,
+          "note": "With 455 lb-ft",
+          "src": "https://news.gm.com/home.detail.html/Pages/news/us/en/2026/jun/0516-chevrolet-next-generation-2027-silverado.html"
+        }
+      },
+      {
+        "name": "3.0 Duramax",
+        "detail": "The diesel inline-6",
+        "power": {
+          "hp": 305,
+          "note": "With 495 lb-ft",
+          "src": "https://news.gm.com/home.detail.html/Pages/news/us/en/2026/jun/0516-chevrolet-next-generation-2027-silverado.html"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Chevrolet Silverado 1500 (2019–2026)",
+      "id": null
+    },
+    "successor": null,
+    "alongside": [
+      {
+        "name": "GMC Sierra (sixth generation)",
+        "id": null
+      }
+    ],
+    "quick": "The next-generation Silverado 1500, revealed in June 2026 with 2 new V8s, a 481-hp 6.6 and a 402-hp 5.7, and a cabin built around a 16.3-inch screen.",
+    "story": [
+      "Chevrolet revealed the 2027 Silverado 1500 on June 16, 2026, and the big news is that it doubles down on V8s while rivals move to turbo 6-cylinders and hybrids. The new L78 6.6-liter V8 makes 481 hp and the L76 5.7 makes 402 hp, alongside a 350-hp version of the 2.7-liter TurboMax 4-cylinder and the 305-hp, 3.0-liter Duramax diesel, all with a 10-speed automatic. The 5.7 tows the most, up to 13,700 lb. Inside, every version gets a 16.3-inch center screen and a 12.2-inch driver display, and the ZR2 and High Country add an 11.5-inch screen for the passenger.",
+      "Prices with destination run from $41,395 for a Work Truck to $79,995 for the ZR2, which gets 35-inch tires, a 2-inch lift and locking differentials front and rear. Production started at Silao, Mexico, on October 12, 2026, with Fort Wayne, Indiana, to follow. The stakes are high: Chevrolet sold 577,434 Silverados in the US in 2025. The green 2027 Silverado in the photo sat on Chevrolet's stand at the 2026 Los Angeles Auto Show, one of the first chances for the public to see the new truck up close."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A green 2027 Silverado at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "chevrolet-silverado-hd-t1",
+    "family": null,
+    "name": "Chevrolet Silverado HD (2020–present)",
+    "aka": [
+      "Silverado 2500HD",
+      "Silverado 3500HD",
+      "Silverado HD ZR2"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Flint, Michigan)",
+    "country": "United States",
+    "years": "2020–present",
+    "start": 2020,
+    "end": null,
+    "shop": null,
+    "body": "2- and 4-door heavy-duty pickup",
+    "engine": "6.6-liter gas V8 or 6.6-liter Duramax turbodiesel V8",
+    "drive": "Rear-wheel drive or four-wheel drive",
+    "gearbox": "10-speed automatic",
+    "specsFor": "2026 Silverado 2500HD LT Crew Cab 4WD, 6.6 gas V8",
+    "power": {
+      "hp": 401,
+      "note": "6.6 gas V8, with 464 lb-ft",
+      "src": "https://www.edmunds.com/chevrolet/silverado-2500hd/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 3033,
+      "lb": 6686,
+      "note": "Curb, LT Crew Cab 4WD",
+      "src": "https://www.edmunds.com/chevrolet/silverado-2500hd/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "na": "Above 8,500 lb GVWR, heavy-duty pickups are exempt from EPA ratings"
+    },
+    "built": {
+      "na": "Chevrolet folds HD sales into the Silverado total"
+    },
+    "versions": [
+      {
+        "name": "6.6 gas V8",
+        "detail": "The standard engine"
+      },
+      {
+        "name": "6.6 Duramax diesel",
+        "detail": "470 hp and 975 lb-ft from 2024",
+        "power": {
+          "hp": 470,
+          "note": "445 hp before 2024",
+          "src": "https://en.wikipedia.org/wiki/Chevrolet_Silverado"
+        }
+      },
+      {
+        "name": "ZR2 (2024)",
+        "detail": "The off-road heavy-duty, announced in April 2023"
+      },
+      {
+        "name": "3500HD dually",
+        "detail": "Tows up to 36,000 lb with the diesel"
+      }
+    ],
+    "predecessor": {
+      "name": "Chevrolet Silverado HD (2015–2019)",
+      "id": null
+    },
+    "successor": null,
+    "alongside": [
+      {
+        "name": "GMC Sierra HD",
+        "id": "gmc-sierra-hd-t1"
+      }
+    ],
+    "quick": "Chevrolet's 2500HD and 3500HD pickups, built since 2019 with a 401-hp gas V8 or a Duramax diesel that grew to 470 hp and 975 lb-ft for 2024. A 3500HD dually can tow 36,000 lb.",
+    "story": [
+      "The current heavy-duty Silverado debuted at GM's Flint Truck Assembly in February 2019 and reached dealers that summer as a 2020 model. Its engines are both 6.6 liters: a 401-hp gas V8, and the Duramax turbodiesel V8, which made 445 hp and 910 lb-ft at launch and was raised to 470 hp and 975 lb-ft in the 2024 update. Both run through a 10-speed automatic. These trucks are built for weight, and a 3500HD dually with the diesel is rated to tow 36,000 lb.",
+      "The 2024 refresh also brought the 2500HD ZR2, an off-road heavy-duty with a lifted suspension and all-terrain tires, plus a ZR2 Bison version. A 2026 2500HD starts at $45,900 for a Work Truck and runs past $73,000 for a ZR2 or High Country. Heavy-duty trucks weigh too much for EPA fuel-economy ratings, so there isn't one to quote. The blue 2500HD in the photo sat on Chevrolet's stand at the 2026 Los Angeles Auto Show, with tow mirrors and a hood scoop."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A blue Silverado 2500HD at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "chevrolet-colorado-3rd-gen",
+    "family": null,
+    "name": "Chevrolet Colorado (third generation)",
+    "aka": [
+      "Colorado ZR2",
+      "Colorado Trail Boss",
+      "Colorado Z71"
+    ],
+    "make": "Chevrolet",
+    "maker": "Chevrolet (General Motors)",
+    "country": "United States",
+    "years": "2023–present",
+    "start": 2023,
+    "end": null,
+    "shop": null,
+    "body": "4-door crew cab midsize pickup",
+    "engine": "2.7-liter turbo inline-4",
+    "drive": "Rear-wheel drive or four-wheel drive",
+    "gearbox": "8-speed automatic",
+    "specsFor": "2026 Colorado Trail Boss 4WD",
+    "power": {
+      "hp": 310,
+      "note": "With 430 lb-ft",
+      "src": "https://www.edmunds.com/chevrolet/colorado/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2109,
+      "lb": 4650,
+      "note": "Curb, Trail Boss 4WD",
+      "src": "https://www.edmunds.com/chevrolet/colorado/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 18,
+      "city": 17,
+      "hwy": 20,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Trail Boss 4WD (via Edmunds)",
+      "src": "https://www.edmunds.com/chevrolet/colorado/2026/features-specs/"
+    },
+    "built": {
+      "count": 276897,
+      "approx": true,
+      "note": "US sales, 2023–2025",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Colorado"
+    },
+    "versions": [
+      {
+        "name": "Trail Boss",
+        "detail": "Lifted, with all-terrain tires"
+      },
+      {
+        "name": "ZR2",
+        "detail": "The serious off-roader, from $50,700 in 2026"
+      },
+      {
+        "name": "Work Truck",
+        "detail": "The base truck, from $32,400 in 2026"
+      }
+    ],
+    "predecessor": {
+      "name": "Chevrolet Colorado (second generation)",
+      "id": null
+    },
+    "successor": null,
+    "alongside": [
+      {
+        "name": "GMC Canyon (third generation)",
+        "id": "gmc-canyon-3rd-gen"
+      }
+    ],
+    "quick": "The third Colorado, launched for 2023 as a crew-cab-only truck with a 2.7-liter turbo 4-cylinder of up to 310 hp. It shares its engine with the Silverado, and sales have grown every year since.",
+    "story": [
+      "Chevrolet revealed the third-generation Colorado in July 2022 and simplified it: every truck is a crew cab with one bed length, and every engine is a version of the 2.7-liter turbocharged 4-cylinder from the full-size Silverado, with the strongest making 310 hp and 430 lb-ft through an 8-speed automatic. Edmunds praised its quick acceleration and towing with the stronger engines, its personality and its off-road ability, while finding the base engine coarse and the cabin tighter than some rivals.",
+      "The range runs from the plain Work Truck to the lifted Trail Boss, the Z71 and the ZR2, the off-road flagship. Buyers have responded: US sales climbed from 71,018 in 2023 to 98,012 in 2024 and 107,867 in 2025. A 2026 Colorado starts at $32,400, and a ZR2 at $50,700. The white Colorado in the photo sat on Chevrolet's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A white Colorado at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "chevrolet-equinox-4th-gen",
+    "family": null,
+    "name": "Chevrolet Equinox (fourth generation)",
+    "aka": [
+      "Equinox ACTIV",
+      "2025 Equinox"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (San Luis Potosí, Mexico)",
+    "country": "United States / Mexico",
+    "years": "2025–present",
+    "start": 2025,
+    "end": null,
+    "shop": null,
+    "body": "4-door compact crossover SUV",
+    "engine": "1.5-liter turbo inline-4",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "CVT (front-drive) or 8-speed automatic (all-wheel drive)",
+    "specsFor": "2026 Equinox LT, front-wheel drive",
+    "power": {
+      "hp": 175,
+      "note": "With 184 lb-ft",
+      "src": "https://www.edmunds.com/chevrolet/equinox/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1555,
+      "lb": 3428,
+      "note": "Curb",
+      "src": "https://www.edmunds.com/chevrolet/equinox/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 27,
+      "city": 26,
+      "hwy": 29,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Equinox (via Edmunds)",
+      "src": "https://www.edmunds.com/chevrolet/equinox/2026/features-specs/"
+    },
+    "built": {
+      "na": "Chevrolet reports sales for all Equinox models together"
+    },
+    "versions": [
+      {
+        "name": "LT",
+        "detail": "From $28,800 in 2026"
+      },
+      {
+        "name": "ACTIV",
+        "detail": "All-terrain tires and its own front end"
+      },
+      {
+        "name": "RS",
+        "detail": "The sporty-looking trim"
+      }
+    ],
+    "predecessor": {
+      "name": "Chevrolet Equinox (third generation)",
+      "id": null
+    },
+    "successor": null,
+    "alongside": [
+      {
+        "name": "GMC Terrain (third generation)",
+        "id": "gmc-terrain-3rd-gen"
+      }
+    ],
+    "quick": "The fourth Equinox, introduced for 2025 with a squarer, tougher look and an ACTIV trim with all-terrain tires. It is still a simple, affordable compact SUV with a 175-hp turbo 4-cylinder.",
+    "story": [
+      "Chevrolet unveiled this Equinox on January 23, 2024, and the change is mostly in the styling: the softer shape of the old car gave way to a boxy body, a wide grille and, on the ACTIV, a unique front end and all-terrain tires. Under the hood is the familiar 1.5-liter turbocharged 4-cylinder, rated at 175 hp, with a CVT on front-drive models and an 8-speed automatic on all-wheel drive ones. For 2027 Chevrolet drops the CVT and gives every Equinox the 8-speed.",
+      "It is built in San Luis Potosí, Mexico, alongside the GMC Terrain, and the trim range is short: LT, RS and ACTIV. The EPA rates the 2026 car at 27 mpg combined, and an LT starts at $28,800. It remains one of Chevrolet's best sellers, with Equinox sales of 274,356 in the US in 2025. The blue Equinox in the photo sat on Chevrolet's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A blue Equinox at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "chevrolet-trailblazer-2021",
+    "family": null,
+    "name": "Chevrolet Trailblazer (2021–present)",
+    "aka": [
+      "Trailblazer ACTIV",
+      "Trailblazer RS"
+    ],
+    "make": "Chevrolet",
+    "maker": "GM Korea (Incheon, South Korea)",
+    "country": "United States / South Korea",
+    "years": "2021–present",
+    "start": 2021,
+    "end": null,
+    "shop": null,
+    "body": "4-door subcompact crossover SUV",
+    "engine": "1.2- or 1.3-liter turbo inline-3",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "CVT (front-drive) or 9-speed automatic (all-wheel drive)",
+    "specsFor": "2026 Trailblazer LT, 1.2 turbo, CVT",
+    "power": {
+      "hp": 137,
+      "note": "1.2 turbo; the 1.3 makes 155",
+      "src": "https://www.edmunds.com/chevrolet/trailblazer/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1374,
+      "lb": 3029,
+      "note": "Curb",
+      "src": "https://www.edmunds.com/chevrolet/trailblazer/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 30,
+      "city": 30,
+      "hwy": 31,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Trailblazer 1.2 (via Edmunds)",
+      "src": "https://www.edmunds.com/chevrolet/trailblazer/2026/features-specs/"
+    },
+    "built": {
+      "count": 502118,
+      "approx": true,
+      "note": "US sales, 2020–2025",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Trailblazer_(2020)"
+    },
+    "versions": [
+      {
+        "name": "1.2 turbo",
+        "detail": "Front-drive LS and LT"
+      },
+      {
+        "name": "1.3 turbo",
+        "detail": "All-wheel drive, RS and ACTIV",
+        "power": {
+          "hp": 155,
+          "note": "1.3-liter 3-cylinder",
+          "src": "https://en.wikipedia.org/wiki/Chevrolet_Trailblazer_(2020)"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Chevrolet Trax (second generation)",
+        "id": "chevrolet-trax-2nd-gen"
+      }
+    ],
+    "quick": "A small crossover built in South Korea and sold in the US since 2020. It borrowed a famous name from Chevrolet's old midsize SUV and uses turbocharged 3-cylinder engines.",
+    "story": [
+      "The new Trailblazer was shown in Shanghai in April 2019, made its North American debut at the Los Angeles Auto Show that November, and went on sale early in 2020 as a 2021 model. It took its name from the much bigger body-on-frame Trailblazer of the 2000s, but has almost nothing in common with it: this one is a compact, car-based crossover built in Incheon, South Korea, with a 137-hp 1.2-liter or 155-hp 1.3-liter 3-cylinder turbo, and a 9-speed automatic on all-wheel-drive models.",
+      "A 2024 facelift brought a new front end, new lights and an 11-inch touchscreen, and the Trailblazer has settled in as a steady seller, with more than 100,000 US sales in each of 2023, 2024 and 2025. A 2026 LS starts at $23,300, and the EPA rates the 1.2 at 30 mpg combined. The white Trailblazer in the photo sat on Chevrolet's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A white Trailblazer at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "chevrolet-trax-2nd-gen",
+    "family": null,
+    "name": "Chevrolet Trax (second generation)",
+    "aka": [
+      "2024 Trax",
+      "Trax ACTIV",
+      "Trax RS"
+    ],
+    "make": "Chevrolet",
+    "maker": "GM Korea (South Korea)",
+    "country": "United States / South Korea",
+    "years": "2024–present",
+    "start": 2024,
+    "end": null,
+    "shop": null,
+    "body": "4-door subcompact crossover SUV",
+    "engine": "1.2-liter turbo inline-3",
+    "drive": "Front-wheel drive",
+    "gearbox": "6-speed automatic",
+    "specsFor": "2026 Trax",
+    "power": {
+      "hp": 137,
+      "note": "With 162 lb-ft",
+      "src": "https://www.edmunds.com/chevrolet/trax/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 1358,
+      "lb": 2994,
+      "note": "Curb",
+      "src": "https://www.edmunds.com/chevrolet/trax/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 30,
+      "city": 28,
+      "hwy": 32,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Trax (via Edmunds)",
+      "src": "https://www.edmunds.com/chevrolet/trax/2026/features-specs/"
+    },
+    "built": {
+      "count": 516410,
+      "approx": true,
+      "note": "US sales, 2023–2025",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Trax"
+    },
+    "predecessor": {
+      "name": "Chevrolet Trax (first generation)",
+      "id": null
+    },
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Chevrolet Trailblazer (2021–present)",
+        "id": "chevrolet-trailblazer-2021"
+      }
+    ],
+    "quick": "Chevrolet's cheapest SUV became one of its biggest hits. The 2024 Trax grew longer and lower, kept a simple 137-hp 3-cylinder and front-wheel drive, and has sold more than 200,000 a year in the US.",
+    "story": [
+      "The second-generation Trax was unveiled for North America in October 2022 and went on sale in the spring of 2023 as a 2024 model. It was a very different car from the tall, narrow first Trax: larger, lower and more car-like, with a 1.2-liter turbocharged 3-cylinder of 137 hp, a 6-speed automatic and front-wheel drive only. Built in South Korea, it was priced below the Trailblazer, and its cargo space of 25.6 cubic feet behind the rear seat is generous for its size.",
+      "The formula of plenty of space for not much money worked better than almost anyone expected. US sales jumped from 109,382 in 2023 to 200,689 in 2024 and 206,339 in 2025. A 2026 Trax starts at $21,700, and Chevrolet revealed a facelift in October 2026 with a new face and larger screens running on Google software. The silver Trax in the photo sat on Chevrolet's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A silver Trax at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "chevrolet-tahoe-t1xx",
+    "family": null,
+    "name": "Chevrolet Tahoe (T1XX)",
+    "aka": [
+      "Tahoe (fifth generation)",
+      "Tahoe Z71",
+      "Tahoe High Country"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Arlington, Texas)",
+    "country": "United States",
+    "years": "2021–present",
+    "start": 2021,
+    "end": null,
+    "shop": null,
+    "body": "4-door full-size SUV",
+    "engine": "5.3- or 6.2-liter V8, or 3.0-liter Duramax diesel inline-6",
+    "drive": "Rear-wheel drive or four-wheel drive",
+    "gearbox": "10-speed automatic",
+    "specsFor": "2026 Tahoe Z71 4WD, 5.3 V8",
+    "power": {
+      "hp": 355,
+      "note": "5.3 V8, with 383 lb-ft",
+      "src": "https://www.edmunds.com/chevrolet/tahoe/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2588,
+      "lb": 5705,
+      "note": "Curb, Z71 4WD",
+      "src": "https://www.edmunds.com/chevrolet/tahoe/2026/features-specs/"
+    },
+    "zero60": {
+      "sec": 7.7,
+      "kind": "tested",
+      "note": "Edmunds test, 5.3 V8",
+      "src": "https://www.edmunds.com/chevrolet/tahoe/2025/review/"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 17,
+      "city": 15,
+      "hwy": 19,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 Z71 4WD (via Edmunds)",
+      "src": "https://www.edmunds.com/chevrolet/tahoe/2026/features-specs/"
+    },
+    "built": {
+      "count": 541463,
+      "approx": true,
+      "note": "US Tahoe sales, 2021–2025",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Tahoe"
+    },
+    "versions": [
+      {
+        "name": "5.3 V8",
+        "detail": "The standard engine"
+      },
+      {
+        "name": "3.0 Duramax",
+        "detail": "305 hp and 495 lb-ft from 2025",
+        "power": {
+          "hp": 305,
+          "note": "277 hp before 2025",
+          "src": "https://en.wikipedia.org/wiki/Chevrolet_Tahoe"
+        },
+        "zero60": {
+          "sec": 7.5,
+          "kind": "tested",
+          "note": "Edmunds test",
+          "src": "https://www.edmunds.com/chevrolet/tahoe/2025/review/"
+        }
+      },
+      {
+        "name": "6.2 V8",
+        "detail": "Standard on the High Country"
+      }
+    ],
+    "predecessor": {
+      "name": "Chevrolet Tahoe (K2XX)",
+      "id": null
+    },
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Chevrolet Suburban (T1XX)",
+        "id": "chevrolet-suburban-t1xx"
+      },
+      {
+        "name": "GMC Yukon (T1XX)",
+        "id": "gmc-yukon-t1xx"
+      }
+    ],
+    "quick": "The fifth Tahoe was the first with independent rear suspension, which lowered the floor and made the third row usable for adults. With a choice of V8s or a frugal diesel, it is the default big American family SUV.",
+    "story": [
+      "Chevrolet revealed this Tahoe on December 10, 2019, at Little Caesars Arena in Detroit, and production began at Arlington, Texas, in May 2020. The big change was underneath: an independent multilink rear suspension in place of a solid axle, which lowered the cargo floor and added 10 inches of third-row legroom and 11 cubic feet of cargo space behind the third row. Engines are a 5.3 or 6.2-liter V8 or a 3.0-liter Duramax diesel inline-6, all with a 10-speed automatic.",
+      "The 2025 refresh added a 17.7-inch touchscreen, a new console and a stronger diesel with 305 hp and 495 lb-ft. Edmunds timed a 5.3 Tahoe to 60 mph in 7.7 seconds and the diesel in 7.5, with the 6.2 about a second quicker. Chevrolet sold 114,202 Tahoes in the US in 2025, its best year of this generation so far, and a 2026 Tahoe LS starts at $60,700. The white Tahoe Z71 in the photo sat on Chevrolet's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A white Tahoe Z71 at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "chevrolet-suburban-t1xx",
+    "family": null,
+    "name": "Chevrolet Suburban (T1XX)",
+    "aka": [
+      "Suburban (twelfth generation)",
+      "Suburban High Country"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Arlington, Texas)",
+    "country": "United States",
+    "years": "2021–present",
+    "start": 2021,
+    "end": null,
+    "shop": null,
+    "body": "4-door full-size extended-length SUV",
+    "engine": "5.3- or 6.2-liter V8, or 3.0-liter Duramax diesel inline-6",
+    "drive": "Rear-wheel drive or four-wheel drive",
+    "gearbox": "10-speed automatic",
+    "specsFor": "2026 Suburban RST 4WD, 5.3 V8",
+    "power": {
+      "hp": 355,
+      "note": "5.3 V8, with 383 lb-ft",
+      "src": "https://www.edmunds.com/chevrolet/suburban/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2664,
+      "lb": 5873,
+      "note": "Curb, RST 4WD",
+      "src": "https://www.edmunds.com/chevrolet/suburban/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 16,
+      "city": 14,
+      "hwy": 19,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 RST 4WD (via Edmunds)",
+      "src": "https://www.edmunds.com/chevrolet/suburban/2026/features-specs/"
+    },
+    "built": {
+      "na": "No sourced sales split"
+    },
+    "predecessor": {
+      "name": "Chevrolet Suburban (K2XX)",
+      "id": null
+    },
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Chevrolet Tahoe (T1XX)",
+        "id": "chevrolet-tahoe-t1xx"
+      },
+      {
+        "name": "GMC Yukon (T1XX)",
+        "id": "gmc-yukon-t1xx"
+      }
+    ],
+    "quick": "The long-wheelbase version of the Tahoe, and the latest in a line of Suburbans that goes back to the 1930s. It carries 8 people and their luggage without anyone having to choose.",
+    "story": [
+      "The Suburban is the Tahoe stretched, and since the 2021 model year that has meant the same independent rear suspension, lower floor and big third row, plus far more space behind it. Engines are shared with the Tahoe: a 355-hp 5.3-liter V8, a 6.2-liter V8 on the High Country, and the 3.0-liter Duramax diesel, all through a 10-speed automatic. It is a big vehicle by any measure, and a 4WD RST weighs 2,664 kg (5,873 lb).",
+      "Chevrolet introduced the refreshed 2025 Suburban alongside the Tahoe, with the same 17.7-inch screen and the stronger 305-hp diesel. The EPA rates a 5.3 RST 4WD at 16 mpg combined, and a 2026 Suburban LS starts at $63,700. The Suburban name has been on Chevrolets since the 1930s, and its job has never really changed: carry the most people and things the farthest. The dark blue Suburban High Country in the photo sat on Chevrolet's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A dark blue Suburban High Country at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "chevrolet-traverse-3rd-gen",
+    "family": null,
+    "name": "Chevrolet Traverse (third generation)",
+    "aka": [
+      "Traverse Z71",
+      "Traverse RS",
+      "2024 Traverse"
+    ],
+    "make": "Chevrolet",
+    "maker": "Chevrolet (General Motors)",
+    "country": "United States",
+    "years": "2024–present",
+    "start": 2024,
+    "end": null,
+    "shop": null,
+    "body": "4-door 3-row midsize crossover SUV",
+    "engine": "2.5-liter turbo inline-4",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "8-speed automatic",
+    "specsFor": "2026 Traverse LT, front-wheel drive",
+    "power": {
+      "hp": 328,
+      "note": "With 326 lb-ft",
+      "src": "https://www.edmunds.com/chevrolet/traverse/2026/features-specs/"
+    },
+    "weight": {
+      "kg": 2043,
+      "lb": 4504,
+      "note": "Curb, LT FWD",
+      "src": "https://www.edmunds.com/chevrolet/traverse/2026/features-specs/"
+    },
+    "zero60": {
+      "na": "No sourced test"
+    },
+    "top": {
+      "na": "No sourced figure"
+    },
+    "mpg": {
+      "combined": 22,
+      "city": 20,
+      "hwy": 26,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026 LT FWD (via Edmunds)",
+      "src": "https://www.edmunds.com/chevrolet/traverse/2026/features-specs/"
+    },
+    "built": {
+      "count": 254113,
+      "approx": true,
+      "note": "US sales, 2024–2025",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Traverse"
+    },
+    "versions": [
+      {
+        "name": "LT",
+        "detail": "From $40,800 in 2026"
+      },
+      {
+        "name": "Z71",
+        "detail": "All-wheel drive, all-terrain tires and off-road suspension"
+      },
+      {
+        "name": "RS",
+        "detail": "The sportiest-looking trim"
+      },
+      {
+        "name": "High Country",
+        "detail": "The luxury trim"
+      }
+    ],
+    "predecessor": {
+      "name": "Chevrolet Traverse (second generation)",
+      "id": null
+    },
+    "successor": null,
+    "alongside": [
+      {
+        "name": "GMC Acadia (third generation)",
+        "id": "gmc-acadia-3rd-gen"
+      }
+    ],
+    "quick": "Chevrolet's 3-row family crossover, redesigned for 2024 with a squarer body, a 328-hp turbo 4-cylinder in place of the old V6 and a Z71 off-road trim. Sales have grown fast.",
+    "story": [
+      "Chevrolet unveiled the third Traverse on July 17, 2023, and deliveries began in April 2024. The V6 was gone, replaced by a 2.5-liter turbocharged 4-cylinder making 328 hp and 326 lb-ft through an 8-speed automatic, and the soft, rounded body gave way to a squarer shape with an upright nose. The range now includes an all-wheel-drive Z71 with all-terrain tires and off-road-tuned suspension, alongside the RS and High Country, and Super Cruise hands-free driver assistance is available.",
+      "Edmunds liked the strong engine and Super Cruise, and found the 4-cylinder loud when worked hard and too much plastic in the cabin. Buyers weren't put off: US sales rose from 105,835 in 2024 to 148,278 in 2025. A 2026 Traverse LT starts at $40,800, and the EPA rates it at 22 mpg combined with front-wheel drive. The green Traverse Z71 in the photo sat on Chevrolet's stand at the 2026 Los Angeles Auto Show."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Carveyance",
+      "caption": "A green Traverse Z71 at the 2026 Los Angeles Auto Show"
     },
     "match": []
   }

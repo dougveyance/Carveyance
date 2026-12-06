@@ -5,7 +5,7 @@ title: A Little Bed Can Hide a Big Repair Bill
 seo: Used Ford Maverick Buying Checklist (2022–2026): Hybrid or EcoBoost, Recalls, 12-Volt Battery, Towing and What to Pay
 kicker: 2022–2026 · The used Maverick checklist
 dek: The Maverick has had a long list of recalls, many of them repeat repairs. Decide which truck you need, then check the VIN, the battery, the bed and the paperwork.
-photo: ch4-hero
+photo: ch6-hero
 ---
 Start with 3 questions. Do you want the best fuel economy? Do you need all-wheel drive? Will you tow regularly? For 2022–2024, the hybrid means front-wheel drive, and the EcoBoost is the way to get all-wheel drive. From 2025, the hybrid can have all-wheel drive and, with it, the 4K Tow Package. Don't assume a truck advertised as all-wheel drive has the 4K Tow Package: read its original equipment list, look at the hitch and check the owner's manual limits. Payload and towing ratings vary with the engine, drive, options and passengers.
 

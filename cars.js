@@ -27467,7 +27467,7 @@ const CARS = [
     "guide": {
       "url": "/fitdrive/guides/ford-maverick/",
       "title": "The Ford Maverick Buyer's Guide",
-      "blurb": "Hybrid or EcoBoost, the 2022–2024 and 2025–2026 trucks, the Tremor and Lobo, and the used checklist with the recalls, in 4 chapters."
+      "blurb": "Hybrid or EcoBoost, both eras, the trim and towing ladder, the Tremor and Lobo, old against new, and the used checklist with the recalls, in 7 chapters."
     }
   },
   {
@@ -27552,7 +27552,7 @@ const CARS = [
     "guide": {
       "url": "/fitdrive/guides/ford-maverick/",
       "title": "The Ford Maverick Buyer's Guide",
-      "blurb": "Hybrid or EcoBoost, the 2022–2024 and 2025–2026 trucks, the Tremor and Lobo, and the used checklist with the recalls, in 4 chapters."
+      "blurb": "Hybrid or EcoBoost, both eras, the trim and towing ladder, the Tremor and Lobo, old against new, and the used checklist with the recalls, in 7 chapters."
     }
   },
   {
@@ -27637,7 +27637,7 @@ const CARS = [
     "guide": {
       "url": "/fitdrive/guides/ford-maverick/",
       "title": "The Ford Maverick Buyer's Guide",
-      "blurb": "Hybrid or EcoBoost, the 2022–2024 and 2025–2026 trucks, the Tremor and Lobo, and the used checklist with the recalls, in 4 chapters."
+      "blurb": "Hybrid or EcoBoost, both eras, the trim and towing ladder, the Tremor and Lobo, old against new, and the used checklist with the recalls, in 7 chapters."
     }
   },
   {

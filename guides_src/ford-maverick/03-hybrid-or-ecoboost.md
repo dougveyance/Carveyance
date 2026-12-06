@@ -24,6 +24,10 @@ At 12,000 miles a year and $3.20 a gallon, the hybrid costs roughly $1,010–1,0
 
 Buy the **hybrid** if the truck's life is commuting, errands and weekend hauls under 2,000 lb (907 kg) — or, from 2025, up to 4,000 lb (1,814 kg) with all-wheel drive and the 4K Tow Package. City-heavy drivers see the biggest savings, and the hybrid system has a long Escape-family service history behind it. Buy the **EcoBoost** if you tow near the 4,000-lb ceiling regularly, drive mountain grades loaded, want the 2022–2024 trucks' only all-wheel-drive path, or simply value the extra 59 hp every day. It's also the only route to the Tremor and the Lobo, which are EcoBoost-only.
 
+## The battery question, answered calmly
+
+The hesitation every hybrid shopper carries — "what about the battery?" — has a boring answer here: the Maverick's hybrid system descends from 2 decades of Escape-family hybrids, and its high-voltage components carry Ford's 8-year, 100,000-mile hybrid warranty from the original in-service date, which transfers with the truck. On a 2022, that coverage runs into 2030. Degradation on these liquid-cooled packs has not been a pattern; the actual weak point of early trucks was the ordinary 12-volt battery and its monitoring software, both recall subjects, both free fixes. Verify the hybrid warranty's start date against the VIN, have the pack scanned at a pre-purchase inspection, and spend your worry somewhere useful.
+
 ## The fine print on both
 
 The hybrid's caution list is electrical: the 12-volt battery and monitoring campaigns on early trucks, and the engine-failure recalls on 2022–2023 hybrids, all covered with VIN numbers in the [checklist chapter](/fitdrive/guides/ford-maverick/used-checklist/). The EcoBoost's list is conventional: turbo plumbing, cooling under sustained load, and the usual direct-injection housekeeping. Neither is a reason to avoid the truck; both are reasons to buy the documented one. And if the decision is still tied after the 3 questions, buy the hybrid — in this truck, efficiency is the personality, and the EcoBoost is the exception you should have to talk yourself into.

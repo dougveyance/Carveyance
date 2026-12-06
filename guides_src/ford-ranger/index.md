@@ -1,13 +1,13 @@
 ---
 title: Ford Ranger Buyer's Guide
-seo: Ford Ranger Buyer's Guide (2019–2026): Which Year, Engine, Cab and Raptor to Buy
-kicker: FitDrive Buyer's Guide · Ford · 2019–2026
-dek: 2 generations, 3 engines and the first Ranger Raptor sold in America. What to know before you buy a Ranger, new or used.
+seo: Ford Ranger Buyer's Guide (1983–2026): Classic or Modern, Which Year, Engine, Cab and Raptor to Buy
+kicker: FitDrive Buyer's Guide · Ford · 1983–2026
+dek: 43 years, 5 generations, and the first Ranger Raptor sold in America. From $3,000 classics to the $58,965 Raptor — what to know before you buy any Ranger.
 photo: hub-hero
 ---
 The Ranger was America's best-selling compact pickup from 1987 to 2004, and the last of the old line was built in St. Paul, Minnesota, in December 2011. After 7 years away, Ford brought the name back for 2019 with the midsize Ranger it had been selling around the world, now built in Wayne, Michigan. For a shopper looking at 2019 to 2026 models, there are 2 different trucks under the name. The 2019–2023 truck has a 2.3-liter turbo 4-cylinder and comes as a SuperCab or a SuperCrew. The 2024 redesign added a twin-turbo V6, a Raptor and a modern cabin, but in America it comes only as a SuperCrew.
 
-This guide has 4 chapters. Start with the generation you're shopping, or go straight to the checklist if you're about to look at one.
+This guide has 7 chapters: the modern eras, the 1983–2011 classics, the trim and towing ladder, the Raptor, the checklist and old against new. Start with the generation you're shopping, or go straight to the checklist if you're about to look at one.
 
 ## Quick picks
 
@@ -15,6 +15,7 @@ This guide has 4 chapters. Start with the generation you're shopping, or go stra
 - **Best for long loads:** a 2019–2023 SuperCab, the last Ranger sold with a 6-foot bed.
 - **Best all-rounder:** a 2024 or later XLT or Lariat. The 2.7-liter V6 is quicker, and the cabin is a decade newer.
 - **Fastest off-road:** the Ranger Raptor. Car and Driver ran a 2024 to 60 mph in 5.3 seconds.
+- **Cheapest honest truck on this site:** a classic 1998–2011 Ranger or its Mazda B-Series twin — $5,000 buys a good one, and the [classic chapter](/fitdrive/guides/ford-ranger/1983-2011/) says which.
 - **Think twice if** you tow near the limit every weekend or need a big back seat. An F-150 will do both better.
 
 ## At a glance
@@ -31,7 +32,7 @@ This guide has 4 chapters. Start with the generation you're shopping, or go stra
 
 ## The rivals
 
-The midsize rivals have guides here: the [Toyota Tacoma guide](/fitdrive/guides/toyota-tacoma/) and the [GMC Canyon guide](/fitdrive/guides/gmc-canyon/). [See the current generations side by side](/cars/compare/?ids=ford-ranger-5th-gen,toyota-tacoma-n400,gmc-canyon-3rd-gen) with live Index data.
+The midsize rivals have guides here: the [Toyota Tacoma guide](/fitdrive/guides/toyota-tacoma/) and the [GMC Canyon guide](/fitdrive/guides/gmc-canyon/) — and the rest of the class lives in the Index, with cards for the [Chevrolet Colorado](/cars/chevrolet-colorado-3rd-gen/), the [Nissan Frontier](/cars/nissan-frontier-d41/) and the [Jeep Gladiator](/cars/jeep-gladiator-jt/). [See the current generations side by side](/cars/compare/?ids=ford-ranger-5th-gen,toyota-tacoma-n400,gmc-canyon-3rd-gen) with live Index data.
 
 ## Sources
 

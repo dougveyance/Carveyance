@@ -5,14 +5,15 @@ title: The Midsize-Truck Reality Check
 seo: Used Ford Ranger Buying Checklist (2019–2026): Years, Recalls, 10-Speed, 4x4 and Towing Checks and What to Pay
 kicker: 2019–2026 · The used Ranger checklist
 dek: Decide which Ranger you need, then put it on a lift. What to test, what to look for underneath and the recalls to check.
-photo: ch4-hero
+photo: ch6-hero
 ---
-A Ranger's first decision isn't the color or the trim. It's whether you need the 2019–2023 SuperCab's 6-foot bed, the newer truck's cabin, the stronger 2.7-liter V6 or the specialized Raptor. Write down the heaviest loaded trailer you'll pull and how many people will regularly ride in the back. If the numbers don't work, moving up to an F-150 may cost less than modifying the wrong truck. On the other hand, a Ranger is easier to live with in parking garages and tight driveways than a full-size pickup.
+A Ranger's first decision isn't the color or the trim — and for a 1983–2011 classic, the whole checklist starts and mostly ends underneath, with the frame; the [classic chapter](/fitdrive/guides/ford-ranger/1983-2011/) carries that era's specifics. For the modern trucks, the first decision is whether you need the 2019–2023 SuperCab's 6-foot bed, the newer truck's cabin, the stronger 2.7-liter V6 or the specialized Raptor. Write down the heaviest loaded trailer you'll pull and how many people will regularly ride in the back. If the numbers don't work, moving up to an F-150 may cost less than modifying the wrong truck. On the other hand, a Ranger is easier to live with in parking garages and tight driveways than a full-size pickup.
 
 ## The years at a glance
 
 | Model years | What they are | Watch for |
 |---|---|---|
+| 1983–2011 | The classic compacts | Frame and cab-mount rust above all. 4.0 SOHC timing-chain history. See the [classic chapter](/fitdrive/guides/ford-ranger/1983-2011/) |
 | 2019 | Return of the Ranger | Shifter can leave Park without the brake (19V071). Shifter cable bracket (19V366). Blower motor (19V726, 20V137). Rear light connectors (19V839) |
 | 2020 | Carryover | Shift cable clip (20V197). SuperCab seat belts and head restraints (21V811, 21V765) |
 | 2021 | Tremor package | Cruise-control radar alignment (21V982). SuperCab seat belts (21V811) |

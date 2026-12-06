@@ -5,7 +5,7 @@ title: Raptor Is a Different Animal
 seo: Ford Ranger Raptor Review (2024–2026): 405 hp, FOX Shocks, 0–60, Towing, Price and What to Check Used
 kicker: 2024–2026 · Ranger Raptor · 3.0-liter twin-turbo V6
 dek: The first Ranger Raptor sold in America is built to cross rough ground fast. What it adds, what it gives up and who should buy one.
-photo: ch3-hero
+photo: ch5-hero
 stats: 405 hp = Power | 5.3 sec = 0–60 mph, 2024, Car and Driver | 5,510 lb = Tows up to (2,499 kg) | 17 mpg = EPA combined
 ---
 Ford had sold a Ranger Raptor in other countries for years. The 2024 redesign finally brought one to America, built alongside the other Rangers in Wayne, Michigan. It isn't a Ranger with bigger tires. Its suspension, engine, ride height and off-road hardware are designed to absorb rough terrain quickly and with control, and the trade-offs are real.

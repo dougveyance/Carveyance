@@ -27658,49 +27658,18 @@ const CARS = [
     "years": "1983–1992",
     "start": 1983,
     "end": 1992,
-    "shop": {
-      "list": "collector"
-    },
+    "shop": {"list": "collector"},
     "body": "Compact pickup: regular cab, SuperCab from 1986",
     "engine": "2.0 or 2.3-liter 4-cylinder, V6 of 2.8 to 4.0 liters, or diesel",
     "drive": "Rear-wheel drive or part-time 4-wheel drive",
     "gearbox": "4-speed or 5-speed manual, 3-speed or 4-speed automatic",
     "specsFor": "1983 Ford Ranger XLS, 2.0-liter 4-cylinder, manual, US market (Motor Trend test)",
-    "power": {
-      "hp": 73,
-      "note": "2.0-liter 4-cylinder",
-      "src": "https://en.wikipedia.org/wiki/Ford_Ranger_(Americas)"
-    },
-    "weight": {
-      "kg": 1315,
-      "lb": 2900,
-      "note": "Test weight, 1983 XLS",
-      "src": "https://www.0-60specs.com/ford/ranger-0-60-times"
-    },
-    "zero60": {
-      "sec": 14.8,
-      "kind": "tested",
-      "note": "Motor Trend test, 1983 XLS (no Car and Driver test on record)",
-      "src": "https://www.0-60specs.com/ford/ranger-0-60-times"
-    },
-    "top": {
-      "na": "No figure published by Ford"
-    },
-    "mpg": {
-      "combined": 21,
-      "city": 19,
-      "hwy": 24,
-      "unit": "mpg",
-      "kind": "epa",
-      "src": "https://www.fueleconomy.gov/feg/noframes/4786.shtml",
-      "note": "EPA combined, 1988, 2.0-liter, 5-speed manual (fueleconomy.gov starts with 1984 models)"
-    },
-    "built": {
-      "count": 2066421,
-      "approx": true,
-      "note": "Sold in the US, 1985–1992 calendar years; the 1983 and 1984 totals aren't listed, so the real figure is higher",
-      "src": "https://en.wikipedia.org/wiki/Ford_Ranger_(Americas)"
-    },
+    "power": {"hp": 73, "note": "2.0-liter 4-cylinder", "src": "https://en.wikipedia.org/wiki/Ford_Ranger_(Americas)"},
+    "weight": {"kg": 1315, "lb": 2900, "note": "Test weight, 1983 XLS", "src": "https://www.0-60specs.com/ford/ranger-0-60-times"},
+    "zero60": {"sec": 14.8, "kind": "tested", "note": "Motor Trend test, 1983 XLS (no Car and Driver test on record)", "src": "https://www.0-60specs.com/ford/ranger-0-60-times"},
+    "top": {"na": "No figure published by Ford"},
+    "mpg": {"combined": 21, "city": 19, "hwy": 24, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/feg/noframes/4786.shtml", "note": "EPA combined, 1988, 2.0-liter, 5-speed manual (fueleconomy.gov starts with 1984 models)"},
+    "built": {"count": 2066421, "approx": true, "note": "Sold in the US, 1985–1992 calendar years; the 1983 and 1984 totals aren't listed, so the real figure is higher", "src": "https://en.wikipedia.org/wiki/Ford_Ranger_(Americas)"},
     "versions": [
       {
         "name": "2.0-liter 4-cylinder, manual",
@@ -27764,22 +27733,18 @@ const CARS = [
       }
     ],
     "predecessor": null,
-    "successor": {
-      "name": "Ford Ranger (second generation)",
-      "id": "ford-ranger-2nd-gen"
-    },
+    "successor": {"name": "Ford Ranger (second generation)", "id": "ford-ranger-2nd-gen"},
     "quick": "The first Ranger, 1983–1992: Ford's first compact pickup of its own design, and from 1987 the best-selling compact truck in America.",
     "story": [
       "The Ranger replaced the Mazda-built Courier as the first compact pickup Ford designed itself. The first one left the Louisville, Kentucky, plant on January 18, 1982, and it was in showrooms by March as a 1983 model, at $6,203, or $20,900 in 2026 dollars. It looked like a scaled-down F-Series, with 4-cylinder, V6 and diesel engines, rear-wheel drive or part-time 4-wheel drive, and, from 1986, a SuperCab with extra room behind the seats.",
       "Motor Trend timed a 1983 XLS with the 73-hp 2.0-liter at 14.8 seconds to 60 mph. The V6s grew from 2.8 to 2.9 liters and, from 1990, 4.0 liters with 160 hp, and a sporty Ranger GT ran from 1987 to 1989. From 1987 it was America's best-selling compact pickup, a title it held until 2004."
     ],
     "articles": [],
-    "photo": {
-      "credit": "Ford"
-    },
+    "photo": {"credit": "Ford"},
     "match": [
       "Ford Ranger"
-    ]
+    ],
+    "guide": {"url": "/fitdrive/guides/ford-ranger/", "title": "The Ford Ranger Buyer's Guide", "blurb": "43 years in 7 chapters: the 1983–2011 classics, both modern generations, trims and towing, the Raptor, old against new, and the used checklist with the recalls."}
   },
   {
     "id": "ford-ranger-2nd-gen",
@@ -27797,49 +27762,18 @@ const CARS = [
     "years": "1993–1997",
     "start": 1993,
     "end": 1997,
-    "shop": {
-      "list": "collector"
-    },
+    "shop": {"list": "collector"},
     "body": "Compact pickup: regular cab or SuperCab",
     "engine": "2.3-liter 4-cylinder, 3.0-liter or 4.0-liter V6",
     "drive": "Rear-wheel drive or part-time 4-wheel drive",
     "gearbox": "5-speed manual, 4-speed or 5-speed automatic",
     "specsFor": "1993 Ford Ranger XLT regular cab, 4.0-liter V6, automatic, rear-wheel drive, US market (Car and Driver test)",
-    "power": {
-      "hp": 160,
-      "note": "4.0-liter V6, 225 lb-ft",
-      "src": "https://en.wikipedia.org/wiki/Ford_Ranger_(Americas)"
-    },
-    "weight": {
-      "kg": 1529,
-      "lb": 3370,
-      "note": "Test weight, 1993 XLT",
-      "src": "https://www.0-60specs.com/ford/ranger-0-60-times"
-    },
-    "zero60": {
-      "sec": 8.9,
-      "kind": "tested",
-      "note": "Car and Driver test, 1993 XLT",
-      "src": "https://www.0-60specs.com/ford/ranger-0-60-times"
-    },
-    "top": {
-      "na": "No figure published by Ford"
-    },
-    "mpg": {
-      "combined": 17,
-      "city": 15,
-      "hwy": 20,
-      "unit": "mpg",
-      "kind": "epa",
-      "src": "https://www.fueleconomy.gov/feg/noframes/12205.shtml",
-      "note": "EPA combined, 1995, 4.0-liter V6, 4-speed automatic, rear-wheel drive"
-    },
-    "built": {
-      "count": 1581202,
-      "approx": true,
-      "note": "Sold in the US, 1993–1997 calendar years",
-      "src": "https://en.wikipedia.org/wiki/Ford_Ranger_(Americas)"
-    },
+    "power": {"hp": 160, "note": "4.0-liter V6, 225 lb-ft", "src": "https://en.wikipedia.org/wiki/Ford_Ranger_(Americas)"},
+    "weight": {"kg": 1529, "lb": 3370, "note": "Test weight, 1993 XLT", "src": "https://www.0-60specs.com/ford/ranger-0-60-times"},
+    "zero60": {"sec": 8.9, "kind": "tested", "note": "Car and Driver test, 1993 XLT", "src": "https://www.0-60specs.com/ford/ranger-0-60-times"},
+    "top": {"na": "No figure published by Ford"},
+    "mpg": {"combined": 17, "city": 15, "hwy": 20, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/feg/noframes/12205.shtml", "note": "EPA combined, 1995, 4.0-liter V6, 4-speed automatic, rear-wheel drive"},
+    "built": {"count": 1581202, "approx": true, "note": "Sold in the US, 1993–1997 calendar years", "src": "https://en.wikipedia.org/wiki/Ford_Ranger_(Americas)"},
     "versions": [
       {
         "name": "4.0-liter V6",
@@ -27902,26 +27836,19 @@ const CARS = [
         }
       }
     ],
-    "predecessor": {
-      "name": "Ford Ranger (first generation)",
-      "id": "ford-ranger-1st-gen"
-    },
-    "successor": {
-      "name": "Ford Ranger (third generation)",
-      "id": "ford-ranger-3rd-gen"
-    },
+    "predecessor": {"name": "Ford Ranger (first generation)", "id": "ford-ranger-1st-gen"},
+    "successor": {"name": "Ford Ranger (third generation)", "id": "ford-ranger-3rd-gen"},
     "quick": "The second Ranger, 1993–1997: smoother styling on the proven chassis, the Splash with its flared bed, and America's best-selling compact pickup throughout.",
     "story": [
       "The 1993 Ranger kept its predecessor's chassis under smoother, rounder styling that echoed the F-150. It had a 2.3-liter 4-cylinder, a 3.0-liter V6 or a 160-hp 4.0-liter V6, a driver's air bag that became standard during this generation and, from 1996, an optional passenger air bag with a key switch to turn it off for a child seat. The Splash added a FlareSide bed with flared rear fenders, and from 1994 Mazda sold rebadged Rangers as its B-Series.",
       "Car and Driver timed a 1993 XLT with the 4.0-liter V6 at 8.9 seconds to 60 mph. US sales passed 300,000 a year for most of this generation, peaking at 344,744 in 1994."
     ],
     "articles": [],
-    "photo": {
-      "credit": "Ford"
-    },
+    "photo": {"credit": "Ford"},
     "match": [
       "Ford Ranger"
-    ]
+    ],
+    "guide": {"url": "/fitdrive/guides/ford-ranger/", "title": "The Ford Ranger Buyer's Guide", "blurb": "43 years in 7 chapters: the 1983–2011 classics, both modern generations, trims and towing, the Raptor, old against new, and the used checklist with the recalls."}
   },
   {
     "id": "ford-ranger-3rd-gen",
@@ -27941,49 +27868,18 @@ const CARS = [
     "years": "1998–2011",
     "start": 1998,
     "end": 2011,
-    "shop": {
-      "cargurus": "d354"
-    },
+    "shop": {"cargurus": "d354"},
     "body": "Compact pickup: regular cab or SuperCab, with 4 doors from 1999",
     "engine": "2.5 or 2.3-liter 4-cylinder, 3.0-liter or 4.0-liter V6",
     "drive": "Rear-wheel drive or part-time 4-wheel drive",
     "gearbox": "5-speed manual, 4-speed or 5-speed automatic",
     "specsFor": "2001 Ford Ranger Edge Plus SuperCab, 4.0-liter V6, automatic, 4-wheel drive, US market (Car and Driver test)",
-    "power": {
-      "hp": 207,
-      "note": "4.0-liter SOHC V6, 238 lb-ft, 2001–2011",
-      "src": "https://en.wikipedia.org/wiki/Ford_Ranger_(Americas)"
-    },
-    "weight": {
-      "kg": 1774,
-      "lb": 3910,
-      "note": "Test weight, 2001 Edge Plus SuperCab",
-      "src": "https://www.0-60specs.com/ford/ranger-0-60-times"
-    },
-    "zero60": {
-      "sec": 8.1,
-      "kind": "tested",
-      "note": "Car and Driver test, 2001 Edge Plus SuperCab",
-      "src": "https://www.0-60specs.com/ford/ranger-0-60-times"
-    },
-    "top": {
-      "na": "No figure published by Ford"
-    },
-    "mpg": {
-      "combined": 16,
-      "city": 15,
-      "hwy": 18,
-      "unit": "mpg",
-      "kind": "epa",
-      "src": "https://www.fueleconomy.gov/feg/noframes/30712.shtml",
-      "note": "EPA combined, 2011, 4.0-liter V6, automatic, 4-wheel drive"
-    },
-    "built": {
-      "count": 2423735,
-      "approx": true,
-      "note": "Sold in the US, 1998–2012 calendar years; the last were fleet-only 2012 models",
-      "src": "https://en.wikipedia.org/wiki/Ford_Ranger_(Americas)"
-    },
+    "power": {"hp": 207, "note": "4.0-liter SOHC V6, 238 lb-ft, 2001–2011", "src": "https://en.wikipedia.org/wiki/Ford_Ranger_(Americas)"},
+    "weight": {"kg": 1774, "lb": 3910, "note": "Test weight, 2001 Edge Plus SuperCab", "src": "https://www.0-60specs.com/ford/ranger-0-60-times"},
+    "zero60": {"sec": 8.1, "kind": "tested", "note": "Car and Driver test, 2001 Edge Plus SuperCab", "src": "https://www.0-60specs.com/ford/ranger-0-60-times"},
+    "top": {"na": "No figure published by Ford"},
+    "mpg": {"combined": 16, "city": 15, "hwy": 18, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/feg/noframes/30712.shtml", "note": "EPA combined, 2011, 4.0-liter V6, automatic, 4-wheel drive"},
+    "built": {"count": 2423735, "approx": true, "note": "Sold in the US, 1998–2012 calendar years; the last were fleet-only 2012 models", "src": "https://en.wikipedia.org/wiki/Ford_Ranger_(Americas)"},
     "versions": [
       {
         "name": "4.0-liter V6, automatic, 4x4",
@@ -28018,26 +27914,19 @@ const CARS = [
         }
       }
     ],
-    "predecessor": {
-      "name": "Ford Ranger (second generation)",
-      "id": "ford-ranger-2nd-gen"
-    },
-    "successor": {
-      "name": "Ford Ranger (fourth generation)",
-      "id": "ford-ranger-4th-gen"
-    },
+    "predecessor": {"name": "Ford Ranger (second generation)", "id": "ford-ranger-2nd-gen"},
+    "successor": {"name": "Ford Ranger (fourth generation)", "id": "ford-ranger-4th-gen"},
     "quick": "The last of the compact Rangers, 1998–2011: a longer cab, new front suspension, a 4-door SuperCab, and production that ended in St. Paul in December 2011.",
     "story": [
       "The 1998 Ranger had a longer cab, new front suspension in place of the Twin I-Beam, which let Ford lower the hood, and new styling. A 4-door SuperCab, with small rear-hinged back doors, followed for 1999, and Ford built a Ranger EV, its first electric vehicle made in the US, from 1998 to 2002. From 2001 the 4-cylinder was a 2.3-liter and the top engine a 4.0-liter overhead-cam V6 with 207 hp; a 3.0-liter V6 was offered until 2008. A 1998 XL regular cab started at $11,385, or $23,500 in 2026 dollars.",
       "Car and Driver timed a 2001 Edge Plus SuperCab 4x4 at 8.1 seconds to 60 mph. 2011 was the last model year for retail sales; a short run of 2012 trucks for fleets ended production at the Twin Cities Assembly Plant in St. Paul, Minnesota, in December 2011, closing the plant after 86 years."
     ],
     "articles": [],
-    "photo": {
-      "credit": "Ford"
-    },
+    "photo": {"credit": "Ford"},
     "match": [
       "Ford Ranger"
-    ]
+    ],
+    "guide": {"url": "/fitdrive/guides/ford-ranger/", "title": "The Ford Ranger Buyer's Guide", "blurb": "43 years in 7 chapters: the 1983–2011 classics, both modern generations, trims and towing, the Raptor, old against new, and the used checklist with the recalls."}
   },
   {
     "id": "ford-ranger-4th-gen",
@@ -28059,49 +27948,18 @@ const CARS = [
     "years": "2019–2023",
     "start": 2019,
     "end": 2023,
-    "shop": {
-      "cargurus": "d354"
-    },
+    "shop": {"cargurus": "d354"},
     "body": "Midsize body-on-frame pickup: SuperCab or SuperCrew",
     "engine": "2.3-liter turbo 4-cylinder",
     "drive": "Rear-wheel drive or part-time 4-wheel drive",
     "gearbox": "10-speed automatic",
     "specsFor": "2019 Ford Ranger XL SuperCab, rear-wheel drive, US market (Car and Driver test)",
-    "power": {
-      "hp": 270,
-      "note": "2.3-liter turbo 4-cylinder, 310 lb-ft",
-      "src": "https://en.wikipedia.org/wiki/Ford_Ranger_(Americas)"
-    },
-    "weight": {
-      "kg": 1779,
-      "lb": 3922,
-      "note": "Test weight, 2019 XL SuperCab, rear-wheel drive",
-      "src": "https://www.0-60specs.com/ford/ranger-0-60-times"
-    },
-    "zero60": {
-      "sec": 6.0,
-      "kind": "tested",
-      "note": "Car and Driver test, 2019 XL SuperCab",
-      "src": "https://www.0-60specs.com/ford/ranger-0-60-times"
-    },
-    "top": {
-      "na": "No figure published by Ford"
-    },
-    "mpg": {
-      "combined": 23,
-      "city": 21,
-      "hwy": 26,
-      "unit": "mpg",
-      "kind": "epa",
-      "src": "https://www.fueleconomy.gov/feg/noframes/41168.shtml",
-      "note": "EPA combined, 2019, rear-wheel drive (4-wheel drive: 22)"
-    },
-    "built": {
-      "count": 375151,
-      "approx": true,
-      "note": "Sold in the US, 2019–2023 calendar years; the last months include early 2024 models",
-      "src": "https://en.wikipedia.org/wiki/Ford_Ranger_(Americas)"
-    },
+    "power": {"hp": 270, "note": "2.3-liter turbo 4-cylinder, 310 lb-ft", "src": "https://en.wikipedia.org/wiki/Ford_Ranger_(Americas)"},
+    "weight": {"kg": 1779, "lb": 3922, "note": "Test weight, 2019 XL SuperCab, rear-wheel drive", "src": "https://www.0-60specs.com/ford/ranger-0-60-times"},
+    "zero60": {"sec": 6.0, "kind": "tested", "note": "Car and Driver test, 2019 XL SuperCab", "src": "https://www.0-60specs.com/ford/ranger-0-60-times"},
+    "top": {"na": "No figure published by Ford"},
+    "mpg": {"combined": 23, "city": 21, "hwy": 26, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/feg/noframes/41168.shtml", "note": "EPA combined, 2019, rear-wheel drive (4-wheel drive: 22)"},
+    "built": {"count": 375151, "approx": true, "note": "Sold in the US, 2019–2023 calendar years; the last months include early 2024 models", "src": "https://en.wikipedia.org/wiki/Ford_Ranger_(Americas)"},
     "versions": [
       {
         "name": "SuperCab, rear-wheel drive",
@@ -28170,31 +28028,19 @@ const CARS = [
         }
       }
     ],
-    "predecessor": {
-      "name": "Ford Ranger (third generation)",
-      "id": "ford-ranger-3rd-gen"
-    },
-    "successor": {
-      "name": "Ford Ranger (fifth generation)",
-      "id": "ford-ranger-5th-gen"
-    },
+    "predecessor": {"name": "Ford Ranger (third generation)", "id": "ford-ranger-3rd-gen"},
+    "successor": {"name": "Ford Ranger (fifth generation)", "id": "ford-ranger-5th-gen"},
     "quick": "The Ranger's return, 2019–2023: the global midsize Ranger, built in Michigan, with a 270-hp turbo 4, a 10-speed and a 3,402-kg (7,500-lb) tow rating.",
     "story": [
       "After 7 years without one, Ford brought the Ranger back for 2019 with the midsize truck it had been selling around the world, adapted for the US and built at the Michigan Assembly Plant in Wayne. Every one has a 2.3-liter turbo 4-cylinder with 270 hp and a 10-speed automatic, rear-wheel drive or part-time 4-wheel drive, and either a SuperCab with a 6-foot bed or a SuperCrew with a 5-foot bed. Properly equipped, it tows 7,500 lb (3,402 kg). It started at $24,300 for an XL SuperCab, or $32,000 in 2026 dollars.",
       "Car and Driver ran a rear-drive XL SuperCab to 60 mph in 6.0 seconds and an FX4 SuperCrew 4x4 in 6.5. A Tremor off-road package arrived for 2021. US sales peaked at 101,486 in 2020, and this was the last Ranger sold in America with an extended cab."
     ],
     "articles": [],
-    "photo": {
-      "credit": "Ford"
-    },
+    "photo": {"credit": "Ford"},
     "match": [
       "Ford Ranger"
     ],
-    "guide": {
-      "url": "/fitdrive/guides/ford-ranger/",
-      "title": "The Ford Ranger Buyer's Guide",
-      "blurb": "The 2019–2023 Ranger, the 2024–2026 redesign, the Ranger Raptor and the used-truck checklist with the recalls, in 4 chapters."
-    }
+    "guide": {"url": "/fitdrive/guides/ford-ranger/", "title": "The Ford Ranger Buyer's Guide", "blurb": "43 years in 7 chapters: the 1983–2011 classics, both modern generations, trims and towing, the Raptor, old against new, and the used checklist with the recalls."}
   },
   {
     "id": "ford-ranger-5th-gen",
@@ -28214,49 +28060,18 @@ const CARS = [
     "years": "2024–present",
     "start": 2024,
     "end": null,
-    "shop": {
-      "cargurus": "d354"
-    },
+    "shop": {"cargurus": "d354"},
     "body": "Midsize body-on-frame pickup: SuperCrew",
     "engine": "2.3-liter turbo 4-cylinder or 2.7-liter twin-turbo V6",
     "drive": "Rear-wheel drive or 4-wheel drive",
     "gearbox": "10-speed automatic",
     "specsFor": "2024 Ford Ranger Lariat SuperCrew, 2.3-liter, 4-wheel drive, US market (Car and Driver test)",
-    "power": {
-      "hp": 270,
-      "note": "2.3-liter turbo 4-cylinder, 310 lb-ft",
-      "src": "https://www.motorauthority.com/news/1139607_2024-ford-ranger-raptor-price"
-    },
-    "weight": {
-      "kg": 2055,
-      "lb": 4530,
-      "note": "Test weight, 2024 Lariat",
-      "src": "https://www.0-60specs.com/ford/ranger-0-60-times"
-    },
-    "zero60": {
-      "sec": 6.2,
-      "kind": "tested",
-      "note": "Car and Driver test, 2024 Lariat",
-      "src": "https://www.0-60specs.com/ford/ranger-0-60-times"
-    },
-    "top": {
-      "na": "No figure published by Ford"
-    },
-    "mpg": {
-      "combined": 22,
-      "city": 20,
-      "hwy": 24,
-      "unit": "mpg",
-      "kind": "epa",
-      "src": "https://www.fueleconomy.gov/feg/noframes/47370.shtml",
-      "note": "EPA combined, 2024, 2.3-liter, 4-wheel drive"
-    },
-    "built": {
-      "count": 117165,
-      "approx": true,
-      "note": "Sold in the US, 2024–2025 calendar years; the first months include the last 2023 models",
-      "src": "https://www.fromtheroad.ford.com/us/en/articles/2026/ford-2025-full-year-us-sales-results"
-    },
+    "power": {"hp": 270, "note": "2.3-liter turbo 4-cylinder, 310 lb-ft", "src": "https://www.motorauthority.com/news/1139607_2024-ford-ranger-raptor-price"},
+    "weight": {"kg": 2055, "lb": 4530, "note": "Test weight, 2024 Lariat", "src": "https://www.0-60specs.com/ford/ranger-0-60-times"},
+    "zero60": {"sec": 6.2, "kind": "tested", "note": "Car and Driver test, 2024 Lariat", "src": "https://www.0-60specs.com/ford/ranger-0-60-times"},
+    "top": {"na": "No figure published by Ford"},
+    "mpg": {"combined": 22, "city": 20, "hwy": 24, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/feg/noframes/47370.shtml", "note": "EPA combined, 2024, 2.3-liter, 4-wheel drive"},
+    "built": {"count": 117165, "approx": true, "note": "Sold in the US, 2024–2025 calendar years; the first months include the last 2023 models", "src": "https://www.fromtheroad.ford.com/us/en/articles/2026/ford-2025-full-year-us-sales-results"},
     "versions": [
       {
         "name": "2.3-liter turbo 4-cylinder",
@@ -28297,10 +28112,7 @@ const CARS = [
         }
       }
     ],
-    "predecessor": {
-      "name": "Ford Ranger (fourth generation)",
-      "id": "ford-ranger-4th-gen"
-    },
+    "predecessor": {"name": "Ford Ranger (fourth generation)", "id": "ford-ranger-4th-gen"},
     "successor": null,
     "alongside": [
       {
@@ -28314,17 +28126,11 @@ const CARS = [
       "Car and Driver ran a 2.3-liter Lariat 4x4 to 60 mph in 6.2 seconds and a 2.7-liter XLT FX4 in 5.6. Its recalls include 25V541, side curtain air bags on 2024–2026 trucks. For 2027, Ford Authority reports that the 3.0-liter V6 replaces the 2.7 on the XLT and Lariat."
     ],
     "articles": [],
-    "photo": {
-      "credit": "Ford"
-    },
+    "photo": {"credit": "Ford"},
     "match": [
       "Ford Ranger"
     ],
-    "guide": {
-      "url": "/fitdrive/guides/ford-ranger/",
-      "title": "The Ford Ranger Buyer's Guide",
-      "blurb": "The 2019–2023 Ranger, the 2024–2026 redesign, the Ranger Raptor and the used-truck checklist with the recalls, in 4 chapters."
-    }
+    "guide": {"url": "/fitdrive/guides/ford-ranger/", "title": "The Ford Ranger Buyer's Guide", "blurb": "43 years in 7 chapters: the 1983–2011 classics, both modern generations, trims and towing, the Raptor, old against new, and the used checklist with the recalls."}
   },
   {
     "id": "ford-ranger-raptor",
@@ -28340,46 +28146,18 @@ const CARS = [
     "years": "2024–present",
     "start": 2024,
     "end": null,
-    "shop": {
-      "cargurus": "d354"
-    },
+    "shop": {"cargurus": "d354"},
     "body": "Midsize body-on-frame pickup: SuperCrew",
     "engine": "3.0-liter twin-turbo V6",
     "drive": "4-wheel drive",
     "gearbox": "10-speed automatic",
     "specsFor": "2024 Ford Ranger Raptor, US market (Car and Driver test)",
-    "power": {
-      "hp": 405,
-      "note": "3.0-liter twin-turbo V6, 430 lb-ft",
-      "src": "https://www.0-60specs.com/ford/ranger-0-60-times"
-    },
-    "weight": {
-      "kg": 2415,
-      "lb": 5325,
-      "note": "Test weight, 2024 Raptor",
-      "src": "https://www.0-60specs.com/ford/ranger-0-60-times"
-    },
-    "zero60": {
-      "sec": 5.3,
-      "kind": "tested",
-      "note": "Car and Driver test, 2024 Raptor",
-      "src": "https://www.0-60specs.com/ford/ranger-0-60-times"
-    },
-    "top": {
-      "na": "No figure published by Ford"
-    },
-    "mpg": {
-      "combined": 17,
-      "city": 16,
-      "hwy": 18,
-      "unit": "mpg",
-      "kind": "epa",
-      "src": "https://www.fueleconomy.gov/feg/noframes/47371.shtml",
-      "note": "EPA combined, 2024 (the same for 2025–2026)"
-    },
-    "built": {
-      "na": "Ford doesn't publish Raptor sales separately; they're included in the Ranger's"
-    },
+    "power": {"hp": 405, "note": "3.0-liter twin-turbo V6, 430 lb-ft", "src": "https://www.0-60specs.com/ford/ranger-0-60-times"},
+    "weight": {"kg": 2415, "lb": 5325, "note": "Test weight, 2024 Raptor", "src": "https://www.0-60specs.com/ford/ranger-0-60-times"},
+    "zero60": {"sec": 5.3, "kind": "tested", "note": "Car and Driver test, 2024 Raptor", "src": "https://www.0-60specs.com/ford/ranger-0-60-times"},
+    "top": {"na": "No figure published by Ford"},
+    "mpg": {"combined": 17, "city": 16, "hwy": 18, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/feg/noframes/47371.shtml", "note": "EPA combined, 2024 (the same for 2025–2026)"},
+    "built": {"na": "Ford doesn't publish Raptor sales separately; they're included in the Ranger's"},
     "predecessor": null,
     "successor": null,
     "alongside": [
@@ -28394,18 +28172,12 @@ const CARS = [
       "Car and Driver ran a 2024 to 60 mph in 5.3 seconds and a 2026 in 5.2, the quickest Rangers on record. It tows less than a regular Ranger, 5,510 lb (2,499 kg), and the EPA rates it at 17 mpg combined."
     ],
     "articles": [],
-    "photo": {
-      "credit": "Ford"
-    },
+    "photo": {"credit": "Ford"},
     "match": [
       "Ford Ranger Raptor",
       "Ranger Raptor"
     ],
-    "guide": {
-      "url": "/fitdrive/guides/ford-ranger/",
-      "title": "The Ford Ranger Buyer's Guide",
-      "blurb": "The 2019–2023 Ranger, the 2024–2026 redesign, the Ranger Raptor and the used-truck checklist with the recalls, in 4 chapters."
-    }
+    "guide": {"url": "/fitdrive/guides/ford-ranger/", "title": "The Ford Ranger Buyer's Guide", "blurb": "43 years in 7 chapters: the 1983–2011 classics, both modern generations, trims and towing, the Raptor, old against new, and the used checklist with the recalls."}
   },
   {
     "id": "ford-mustang-1st-gen",

@@ -33,6 +33,16 @@ Run every VIN at NHTSA.gov/recalls before money moves; here is what the search w
 
 None of these is disqualifying. All of them are free, and a seller who hasn't bothered tells you something about the rest of the maintenance.
 
+## Hours against miles
+
+| The ratio | What it means |
+|---|---|
+| Under 30 hours per 1,000 miles | Highway truck; miles mean what they say |
+| 30–50 per 1,000 | Normal mixed work |
+| Over 50 per 1,000 | An idling life — job sites, plowing, PTO work. Price the wear, not the odometer |
+
+A diesel that idled 3,000 hours wore its engine like 150,000 miles whatever the dash says, which is why the cluster's hour readout is the first screen worth photographing at any lot.
+
 ## The forensic file
 
 - **Hours vs miles:** many clusters show engine hours. 3,000 hours on a 60,000-mile truck means a life spent idling — price it like the 150,000-mile truck it mechanically is.
@@ -44,4 +54,4 @@ None of these is disqualifying. All of them are free, and a seller who hasn't bo
 
 ## Reading the market
 
-The used Super Duty market is its own economy. CarGurus' running averages put a 5-year-old 2021 at about $47,500, a 3-year-old 2023 at $60,200 and a year-old 2025 near $69,800 — and the averages run far above base MSRPs because the listings skew toward loaded diesel crew cabs, which is also why a clean gas XLT is so often the sleeper deal on the lot. Values move slower than the broader used market, diesels hold a premium measured in 5 figures, and the 7.3 and bulletproofed-6.0 classics trade on reputation as much as condition. The right Super Duty is out there wearing honest wear and a folder of receipts. The wrong one costs more than any truck on this site. Buy the folder.
+The used Super Duty market is its own economy. CarGurus' running averages put a 5-year-old 2021 at about $47,500, a 3-year-old 2023 at $60,200 and a year-old 2025 near $69,800 — and the averages run far above base MSRPs because the listings skew toward loaded diesel crew cabs, which is also why a clean gas XLT is so often the sleeper deal on the lot. Values move slower than the broader used market, diesels hold a premium measured in 5 figures, and the 7.3 and bulletproofed-6.0 classics trade on reputation as much as condition. Two more market habits worth knowing: diesel option money survives resale better than any luxury content — a used diesel XLT routinely out-asks a gas Lariat of the same year — and regional history is priced in, with dry-state Southwest trucks commanding a visible premium over Rust Belt twins. The right Super Duty is out there wearing honest wear and a folder of receipts. The wrong one costs more than any truck on this site. Buy the folder.

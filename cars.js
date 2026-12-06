@@ -70879,5 +70879,84 @@ const CARS = [
     "match": [
       "Halo Warthog"
     ]
+  },
+  {
+    "id": "hyundai-santa-cruz",
+    "family": {"id": "hyundai-santa-cruz", "name": "Hyundai Santa Cruz"},
+    "name": "Hyundai Santa Cruz",
+    "aka": [
+      "Santa Cruz",
+      "Sport Adventure Vehicle"
+    ],
+    "make": "Hyundai",
+    "maker": "Hyundai (Montgomery, Alabama)",
+    "country": "United States",
+    "years": "2022–present",
+    "start": 2022,
+    "end": null,
+    "shop": null,
+    "body": "4-door unibody compact pickup with a 52.1-inch composite bed and a lockable in-bed trunk",
+    "engine": "2.5 4-cylinder, natural or turbocharged",
+    "drive": "Front- or all-wheel drive",
+    "gearbox": "8-speed automatic",
+    "specsFor": "2026 Santa Cruz XRT, 2.5 turbo",
+    "power": {"hp": 281, "note": "2.5 turbo, 311 lb-ft; the base 2.5 makes 191", "src": "https://en.wikipedia.org/wiki/Hyundai_Santa_Cruz"},
+    "weight": {"kg": 1878, "lb": 4140, "note": "Curb weight, XRT"},
+    "zero60": {"sec": 6.1, "kind": "estimated", "note": "Independent tests of the 2.5 turbo run the low 6s"},
+    "top": {"na": "No verified figure published"},
+    "mpg": {"combined": 20, "unit": "mpg", "kind": "epa", "note": "Turbo AWD; the base front-driver rates 25", "src": "https://www.fueleconomy.gov/"},
+    "built": {"na": "Built in Montgomery alongside the Tucson; sales run at roughly a quarter of the Maverick's pace"},
+    "versions": [
+      {
+        "name": "XRT / Limited, 2.5 turbo",
+        "power": {
+          "hp": 281,
+          "note": "AWD, 311 lb-ft"
+        },
+        "detail": "Tows 5,000 lb (2,268 kg); the Limited tops the range at $45,300"
+      },
+      {
+        "name": "SE / SEL, 2.5",
+        "power": {
+          "hp": 191,
+          "note": "8-speed automatic"
+        },
+        "weight": {
+          "kg": 1779,
+          "lb": 3922,
+          "note": "Curb weight, SE"
+        },
+        "mpg": {
+          "combined": 25,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "Front-drive base engine",
+          "src": "https://www.fueleconomy.gov/"
+        },
+        "detail": "From about $31,100 with destination for 2026; tows 3,500 lb (1,588 kg)"
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Ford Maverick",
+        "id": "ford-maverick-pickup"
+      },
+      {
+        "name": "Honda Ridgeline (second generation)",
+        "id": "honda-ridgeline-2nd-gen"
+      }
+    ],
+    "quick": "Hyundai's answer to the question Ford asked, 2022–present: a compact unibody pickup that calls itself a Sport Adventure Vehicle, with a trick bed and the segment's most refined cabin — and no hybrid to answer the Maverick's.",
+    "story": [
+      "Hyundai revealed the Santa Cruz in April 2021, days before Ford showed the Maverick, and the two have defined the compact-pickup revival in opposite accents ever since. The Santa Cruz is the lifestyle reading: a Tucson in hiking clothes, with a composite bed hiding a lockable trunk under its floor, an available factory tonneau, and a cabin that reads a class above its rival's. The 2.5 turbo gives it the segment's strongest acceleration and a 5,000-lb (2,268-kg) tow rating, and the 2025 facelift brought bigger screens and the rugged-styled XRT.",
+      "What it lacks is the Maverick's 2 aces — no hybrid, and no sub-$30,000 story once the turbo gets involved — which is roughly why it sells at a quarter of the Ford's pace and why used supply is thinner. As a used buy it rewards the shopper who values refinement over mpg: the turbo is quick, the warranty is long, and depreciation has been kinder to buyers than to first owners."
+    ],
+    "articles": [],
+    "photo": null,
+    "match": [
+      "Hyundai Santa Cruz"
+    ]
   }
 ];

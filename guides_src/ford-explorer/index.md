@@ -31,6 +31,10 @@ This guide has 7 chapters — the 2 generations, space and the third row, trims 
 
 To see the generations head to head on one screen, [compare them side by side](/cars/compare/?ids=ford-explorer-5th-gen,ford-explorer-6th-gen).
 
+## The rivals
+
+The 3-row rivals have guides of their own: the [Toyota Highlander guide](/fitdrive/guides/toyota-highlander/), the [Honda Pilot guide](/fitdrive/guides/honda-pilot/), and the [GMC Acadia guide](/fitdrive/guides/gmc-acadia/). [See the current generations side by side](/cars/compare/?ids=ford-explorer-6th-gen,toyota-highlander-xu70,honda-pilot-4th-gen) with live Index data.
+
 ## Sources
 
 - [Wikipedia: Ford Explorer, generations, engines and US sales by year](https://en.wikipedia.org/wiki/Ford_Explorer)

@@ -29,6 +29,10 @@ The new truck is stronger, more efficient and far more modern. It also comes wit
 | EPA combined, 4x4 | 14 mpg (5.7) | 19 mpg | 20 mpg |
 | Tows up to | 10,500 lb (4,763 kg) | 12,000 lb (5,443 kg) | Varies by grade. A 2022 Capstone: 10,340 lb (4,690 kg) |
 
+## The rivals
+
+The half-ton rivals have guides here: the [Ford F-150 guide](/fitdrive/guides/ford-f-150/) and the [GMC Sierra guide](/fitdrive/guides/gmc-sierra/). [See the current generations side by side](/cars/compare/?ids=toyota-tundra-xk70,ford-f-series-14th-gen,gmc-sierra-t1xx) with live Index data.
+
 ## Sources
 
 - [Toyota: the 2017 Tundra's 2 V8s and 10,500-lb tow rating](https://pressroom.toyota.com/2017-toyota-tundra-brawny-brainy-comfortable/)

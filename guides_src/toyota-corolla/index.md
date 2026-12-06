@@ -27,6 +27,10 @@ What's changed is the range. Between 2017 and 2026 the Corolla name covered a pl
 | Drive | Front | Front | Front; AWD available from 2023 | Front | All-wheel drive |
 | EPA combined, best version | 32 mpg (LE Eco 34) | 35 mpg | 52 mpg | 36 mpg | 24 mpg |
 
+## The rivals
+
+The eternal rival has a guide here: the [Honda Civic guide](/fitdrive/guides/honda-civic/). [See the current generations side by side](/cars/compare/?ids=toyota-corolla-e210,honda-civic-11th-gen) with live Index data.
+
 ## Sources
 
 - [ABC News 4: Toyota had sold more than 46 million Corollas](https://abcnews4.com/news/auto-matters/2020-toyota-corolla-toyota-knocks-entry-level-to-the-next-level-first-look)

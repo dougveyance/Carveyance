@@ -28,6 +28,10 @@ Between 2017 and 2026 the story splits 3 ways. The 2017–2018 RAV4 is the last 
 | Drive | Front or AWD (hybrid: AWD) | Front or AWD | AWD | AWD | Front or AWD (plug-in: AWD) |
 | EPA combined, best version | 26 mpg, hybrid 32 | 30 mpg | 39 to 40 mpg | 38 mpg on gas, 42 miles on electricity | 43 mpg |
 
+## The rivals
+
+The compact-crossover rivals have guides here: the [Honda CR-V guide](/fitdrive/guides/honda-cr-v/), the [Ford Escape guide](/fitdrive/guides/ford-escape/), and the [GMC Terrain guide](/fitdrive/guides/gmc-terrain/). [See the current generations side by side](/cars/compare/?ids=toyota-rav4-xa50,honda-cr-v-6th-gen,ford-escape-4th-gen) with live Index data.
+
 ## Sources
 
 - [Toyota: the 2019 RAV4 is Toyota's best-selling vehicle and the best-selling non-pickup in the US](https://pressroom.toyota.com/all-new-2019-toyota-rav4-breaks-the-mold-for-the-segment-it-created/)

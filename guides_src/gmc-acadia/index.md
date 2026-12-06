@@ -35,6 +35,10 @@ Which one is better depends on what your third row does for a living. This guide
 
 To see the generations head to head on one screen, [compare them side by side](/cars/compare/?ids=gmc-acadia-1st-gen,gmc-acadia-2nd-gen,gmc-acadia-3rd-gen).
 
+## The rivals
+
+The 3-row rivals have guides here: the [Ford Explorer guide](/fitdrive/guides/ford-explorer/) and the [Toyota Highlander guide](/fitdrive/guides/toyota-highlander/). [See the current generations side by side](/cars/compare/?ids=gmc-acadia-3rd-gen,ford-explorer-6th-gen,toyota-highlander-xu70) with live Index data.
+
 ## Sources
 
 - [GMC: the 2024 Acadia's cargo volumes, third-row legroom and seating](https://www.gmc.com/gmc-life/3-row-suvs)

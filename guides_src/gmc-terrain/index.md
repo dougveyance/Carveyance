@@ -36,6 +36,10 @@ Which one is better depends on what you were going to pay extra for anyway. This
 
 To see the generations head to head on one screen, [compare them side by side](/cars/compare/?ids=gmc-terrain-1st-gen,gmc-terrain-2nd-gen,gmc-terrain-3rd-gen).
 
+## The rivals
+
+The compact-crossover rivals have guides here: the [Ford Escape guide](/fitdrive/guides/ford-escape/), the [Toyota RAV4 guide](/fitdrive/guides/toyota-rav4/), and the [Honda CR-V guide](/fitdrive/guides/honda-cr-v/). [See the current generations side by side](/cars/compare/?ids=gmc-terrain-3rd-gen,ford-escape-4th-gen,toyota-rav4-xa50) with live Index data.
+
 ## Sources
 
 - [JD Power: the 2025 Terrain's drivetrains, cargo and safety suite](https://www.jdpower.com/cars/2025/gmc/terrain)

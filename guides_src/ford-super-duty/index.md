@@ -34,6 +34,10 @@ Heavy-duty pickups are exempt from EPA fuel-economy ratings, so no window-sticke
 
 Put the eras side by side with live data: [compare the 3 modern generations](/cars/compare/?ids=ford-super-duty-3rd-gen,ford-super-duty-4th-gen,ford-super-duty-5th-gen) in the Car Index.
 
+## The rivals
+
+Before committing to heavy duty, read the [F-150 guide](/fitdrive/guides/ford-f-150/) — a properly equipped half-ton covers more trailers than the lot will admit. [See the current generations side by side](/cars/compare/?ids=ford-super-duty-5th-gen,ford-f-series-14th-gen) with live Index data.
+
 ## Sources
 
 - [Wikipedia: Ford Super Duty, generations and engine ratings](https://en.wikipedia.org/wiki/Ford_Super_Duty)

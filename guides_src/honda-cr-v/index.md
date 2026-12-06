@@ -28,6 +28,10 @@ For a used buyer, the choices are the generation, gas or hybrid, and front- or a
 | Sixth-generation Hybrid | 2023–2026 | 204 hp | 35 to 40 mpg | Sport $32,450 for 2023 ($35,800 in 2026 dollars) |
 | CR-V e:FCEV | 2025–2026 | 174 hp | 29 miles on electricity; 270 miles in all | Lease only, at $459 a month for 2025 ($479 in 2026 dollars) |
 
+## The rivals
+
+The compact-crossover rivals have guides here: the [Toyota RAV4 guide](/fitdrive/guides/toyota-rav4/), the [Ford Escape guide](/fitdrive/guides/ford-escape/), and the [GMC Terrain guide](/fitdrive/guides/gmc-terrain/). [See the current generations side by side](/cars/compare/?ids=honda-cr-v-6th-gen,toyota-rav4-xa50,ford-escape-4th-gen) with live Index data.
+
 ## Sources
 
 - [Honda, via PR Newswire: the 2017 CR-V's prices, engines and cargo space](https://prnewswire.com/news-releases/bold-new-and-unexpectedly-upscale-2017-honda-cr-v-hits-showrooms-with-premium-design-big-versatility-and-fun-to-drive-persona-300382563.html)

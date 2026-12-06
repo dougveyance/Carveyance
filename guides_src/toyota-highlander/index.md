@@ -28,6 +28,10 @@ For a shopper, the story splits 3 ways. The 2017–2019 Highlander is the refres
 | EPA combined, best version | 22 mpg, V6 23 | 29 mpg | 24 mpg | 25 mpg | 36 mpg |
 | Towing | V6 5,000 lb (2,268 kg) | 3,500 lb (1,588 kg) | 5,000 lb (2,268 kg) | 5,000 lb (2,268 kg) | 3,500 lb (1,588 kg) |
 
+## The rivals
+
+The 3-row rivals have guides here: the [Honda Pilot guide](/fitdrive/guides/honda-pilot/), the [Ford Explorer guide](/fitdrive/guides/ford-explorer/), and the [GMC Acadia guide](/fitdrive/guides/gmc-acadia/). [See the current generations side by side](/cars/compare/?ids=toyota-highlander-xu70,honda-pilot-4th-gen,ford-explorer-6th-gen) with live Index data.
+
 ## Sources
 
 - [J.D. Power: the Highlander was Toyota's first midsize crossover, based on the Camry](https://www.jdpower.com/cars/2025/toyota/highlander)

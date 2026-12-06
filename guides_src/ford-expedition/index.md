@@ -32,6 +32,10 @@ For a shopper the Expedition splits cleanly into 3 eras. The 2025–2026 trucks 
 
 Put the eras side by side with live data: [compare the 3 modern generations](/cars/compare/?ids=ford-expedition-3rd-gen,ford-expedition-4th-gen,ford-expedition-5th-gen) in the Car Index.
 
+## The rivals
+
+The full-size rivals have guides here: the [Toyota Sequoia guide](/fitdrive/guides/toyota-sequoia/) and the [GMC Yukon guide](/fitdrive/guides/gmc-yukon/). [See the current generations side by side](/cars/compare/?ids=ford-expedition-5th-gen,toyota-sequoia-xk80,gmc-yukon-t1xx) with live Index data.
+
 ## Sources
 
 - [Wikipedia: Ford Expedition — generations, engines and US sales by year](https://en.wikipedia.org/wiki/Ford_Expedition)

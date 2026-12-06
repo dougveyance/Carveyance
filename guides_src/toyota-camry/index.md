@@ -27,6 +27,10 @@ For a shopper, the story splits 3 ways. The 2017 car is the last of the seventh 
 | Drive | Front | Front; AWD on 4-cylinders, 2020–2024 | Front | Front or AWD |
 | EPA combined, best version | 27 mpg | 32 mpg (V6 26) | 52 mpg | 51 mpg |
 
+## The rivals
+
+The eternal rival has a guide here: the [Honda Accord guide](/fitdrive/guides/honda-accord/). [See the current generations side by side](/cars/compare/?ids=toyota-camry-xv80,honda-accord-11th-gen) with live Index data.
+
 ## Sources
 
 - [Toyota: the 2020 Camry adds a TRD model and Android Auto, and marks 17 years as America's best-selling car](https://pressroom.toyota.com/?p=57500)

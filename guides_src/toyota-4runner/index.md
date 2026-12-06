@@ -27,3 +27,7 @@ This guide has 6 chapters. Start with the generation you're shopping, or go stra
 | Torque | 278 lb-ft | 317 lb-ft | 465 lb-ft |
 | EPA combined, 4WD | 17 mpg | 21 mpg | 23 mpg |
 | Tows up to | 5,000 lb (2,268 kg) | 6,000 lb (2,722 kg) | 6,000 lb (2,722 kg) |
+
+## The rivals
+
+The trail rivals: the [Ford Bronco guide](/fitdrive/guides/ford-bronco/) is here, and the Jeep Wrangler lives in the Index. [See the current generations side by side](/cars/compare/?ids=toyota-4runner-n500,ford-bronco-6th-gen,jeep-wrangler-jl) with live Index data.

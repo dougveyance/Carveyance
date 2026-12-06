@@ -36,6 +36,10 @@ This guide has 7 chapters — the 2 generations of 1500, beds and payload, the t
 
 To see the generations head to head on one screen, [compare them side by side](/cars/compare/?ids=gmc-sierra-k2xx,gmc-sierra-t1xx).
 
+## The rivals
+
+The half-ton rivals have guides here: the [Ford F-150 guide](/fitdrive/guides/ford-f-150/) and the [Toyota Tundra guide](/fitdrive/guides/toyota-tundra/). [See the current generations side by side](/cars/compare/?ids=gmc-sierra-t1xx,ford-f-series-14th-gen,toyota-tundra-xk70) with live Index data.
+
 ## Sources
 
 - [Edmunds: 2016 Sierra 1500 specs — beds, payload and towing](https://www.edmunds.com/gmc/sierra-1500/2016/regular-cab/features-specs/)

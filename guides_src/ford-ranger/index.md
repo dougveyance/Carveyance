@@ -29,6 +29,10 @@ This guide has 4 chapters. Start with the generation you're shopping, or go stra
 | EPA combined, 4x4 | 22 mpg | 21 or 22 mpg | 20 mpg | 17 mpg |
 | Tows up to | 7,500 lb (3,402 kg) | 7,500 lb (3,402 kg) | 7,500 lb (3,402 kg) | 5,510 lb (2,499 kg) |
 
+## The rivals
+
+The midsize rivals have guides here: the [Toyota Tacoma guide](/fitdrive/guides/toyota-tacoma/) and the [GMC Canyon guide](/fitdrive/guides/gmc-canyon/). [See the current generations side by side](/cars/compare/?ids=ford-ranger-5th-gen,toyota-tacoma-n400,gmc-canyon-3rd-gen) with live Index data.
+
 ## Sources
 
 - [Wikipedia: Ford Ranger (Americas), its sales record, plants and the 2019 return](https://en.wikipedia.org/wiki/Ford_Ranger_(Americas))

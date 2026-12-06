@@ -36,6 +36,10 @@ This guide has 6 chapters — the 2 generations, the space-and-third-row math (i
 
 To see the generations head to head on one screen, [compare them side by side](/cars/compare/?ids=gmc-yukon-k2xx,gmc-yukon-t1xx).
 
+## The rivals
+
+The full-size rivals have guides here: the [Ford Expedition guide](/fitdrive/guides/ford-expedition/) and the [Toyota Sequoia guide](/fitdrive/guides/toyota-sequoia/). [See the current generations side by side](/cars/compare/?ids=gmc-yukon-t1xx,ford-expedition-5th-gen,toyota-sequoia-xk80) with live Index data.
+
 ## Sources
 
 - [Car and Driver's K2XX Yukon Denali testing (5.5 s to 60)](https://www.caranddriver.com/reviews/a15104028/2015-gmc-yukon-denali-62l-v-8-4wd-test-review/)

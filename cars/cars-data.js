@@ -45561,5 +45561,62 @@ const CARS_INDEX = [
    "pos": "",
    "fit": ""
   }
+ },
+ {
+  "id": "hyundai-santa-cruz",
+  "name": "Hyundai Santa Cruz",
+  "aka": [
+   "Santa Cruz",
+   "Sport Adventure Vehicle"
+  ],
+  "make": "Hyundai",
+  "maker": "Hyundai (Montgomery, Alabama)",
+  "years": "2022–present",
+  "start": 2022,
+  "body": "4-door unibody compact pickup with a 52.1-inch composite bed and a lockable in-bed trunk",
+  "engine": "2.5 4-cylinder, natural or turbocharged",
+  "country": "South Korea",
+  "quick": "Hyundai's answer to the question Ford asked, 2022–present: a compact unibody pickup that calls itself a Sport Adventure Vehicle, with a trick bed and the segment's most refined cabin — and no hybrid to answer the Maverick's.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front- or all-wheel drive",
+  "gearbox": "8-speed automatic",
+  "specsFor": "2026 Santa Cruz XRT, 2.5 turbo",
+  "guide": null,
+  "shop": null,
+  "hp": 281,
+  "kg": 1878,
+  "kgNote": "Curb weight, XRT",
+  "lbs": 4140,
+  "z60": {
+   "sec": 6.1,
+   "kind": "estimated",
+   "note": "Independent tests of the 2.5 turbo run the low 6s"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 20,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "Turbo AWD; the base front-driver rates 25"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "ford-maverick-pickup",
+    "name": "Ford Maverick"
+   },
+   {
+    "id": "honda-ridgeline-2nd-gen",
+    "name": "Honda Ridgeline (second generation)"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": null
  }
 ];

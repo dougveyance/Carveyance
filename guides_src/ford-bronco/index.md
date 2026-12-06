@@ -31,6 +31,10 @@ Every 2021–2026 Bronco belongs to the same sixth generation, so choosing one i
 
 Ford rates the power with premium fuel. For 2027, Ford's order guide drops the 2.7-liter V6 and offers a 380-hp version of the Raptor's 3.0-liter on some trims instead.
 
+## The rivals
+
+The trail rivals: the [Toyota 4Runner guide](/fitdrive/guides/toyota-4runner/) has a guide here, and the Jeep Wrangler lives in the Index. [See the current generations side by side](/cars/compare/?ids=ford-bronco-6th-gen,jeep-wrangler-jl,toyota-4runner-n500) with live Index data.
+
 ## Sources
 
 - [Wikipedia: Ford Bronco, the sixth generation's launch, engines and Raptor](https://en.wikipedia.org/wiki/Ford_Bronco)

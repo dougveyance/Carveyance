@@ -26,6 +26,10 @@ For a used buyer, the choices are the generation, the engine and how much of the
 | Tenth generation | 2018–2022 | 192 hp (1.5T); 252 hp (2.0T); 212 hp (Hybrid) | 33 mpg (1.5T); 26 to 27 (2.0T); 43 to 48 (Hybrid) | LX $23,570 for 2018 ($31,600 in 2026 dollars) |
 | Eleventh generation | 2023–2026 | 192 hp (1.5T); 204 hp (Hybrid) | 31 to 32 mpg (1.5T); 44 to 48 (Hybrid) | LX $27,295 for 2023 ($30,100 in 2026 dollars) |
 
+## The rivals
+
+The eternal rival has a guide here: the [Toyota Camry guide](/fitdrive/guides/toyota-camry/). [See the current generations side by side](/cars/compare/?ids=honda-accord-11th-gen,toyota-camry-xv80) with live Index data.
+
 ## Sources
 
 - [Honda: the 2018 Accord press kit, engines, dimensions and the end of the V6](https://hondanews.com/en-US/releases/2018-honda-accord-press-kit-overview)

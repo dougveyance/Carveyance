@@ -30,6 +30,10 @@ For a shopper, the choice is mostly about the engine. The gas Grand Highlander u
 | Towing | 5,000 lb (2,268 kg) | 3,500 lb (1,588 kg) | 5,000 lb (2,268 kg) |
 | 0–60 mph (Toyota) | 7.5 sec (FWD) | 7.8 sec (AWD) | 6.3 sec |
 
+## The rivals
+
+The big-3-row rivals have guides here: the [Honda Pilot guide](/fitdrive/guides/honda-pilot/) and the [Ford Explorer guide](/fitdrive/guides/ford-explorer/). [See the current generations side by side](/cars/compare/?ids=toyota-grand-highlander,honda-pilot-4th-gen,ford-explorer-6th-gen) with live Index data.
+
 ## Sources
 
 - [Toyota: the Grand Highlander makes its world premiere](https://pressroom.toyota.com/?p=82181)

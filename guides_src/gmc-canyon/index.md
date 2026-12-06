@@ -37,6 +37,10 @@ This guide has 6 chapters — the 2 generations, the bed-and-payload math, the t
 
 To see the generations head to head on one screen, [compare them side by side](/cars/compare/?ids=gmc-canyon-1st-gen,gmc-canyon-2nd-gen,gmc-canyon-3rd-gen).
 
+## The rivals
+
+The midsize rivals have guides here: the [Toyota Tacoma guide](/fitdrive/guides/toyota-tacoma/) and the [Ford Ranger guide](/fitdrive/guides/ford-ranger/). [See the current generations side by side](/cars/compare/?ids=gmc-canyon-3rd-gen,toyota-tacoma-n400,ford-ranger-5th-gen) with live Index data.
+
 ## Sources
 
 - [Car and Driver: the second-generation V6 crew cab 4x4 test](https://www.caranddriver.com/reviews/a15102666/2017-gmc-canyon-v-6-4wd-crew-cab-test-review/)

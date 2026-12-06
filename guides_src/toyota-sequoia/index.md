@@ -30,6 +30,10 @@ Which one is better depends on what you carry. This guide has 6 chapters. Start 
 | EPA combined, 4x4 | 14 mpg | 20 mpg |
 | Tows up to | 7,400 lb (3,357 kg) | 9,520 lb (4,318 kg) |
 
+## The rivals
+
+The full-size rivals have guides here: the [Ford Expedition guide](/fitdrive/guides/ford-expedition/) and the [GMC Yukon guide](/fitdrive/guides/gmc-yukon/). [See the current generations side by side](/cars/compare/?ids=toyota-sequoia-xk80,ford-expedition-5th-gen,gmc-yukon-t1xx) with live Index data.
+
 ## Sources
 
 - [Toyota: the 2022 Sequoia, its V8, independent suspension and 7,400-lb towing](https://pressroom.toyota.com/?p=68835)

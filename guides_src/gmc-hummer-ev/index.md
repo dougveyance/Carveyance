@@ -31,6 +31,10 @@ This guide has 5 chapters — the pickup, the SUV, the range-and-charging math, 
 
 To see the pair head to head on one screen, [compare them side by side](/cars/compare/?ids=gmc-hummer-ev-pickup,gmc-hummer-ev-suv).
 
+## The rivals
+
+The electric-truck cross-shop lives in the Index: the Ford F-150 Lightning. [See the current generations side by side](/cars/compare/?ids=gmc-hummer-ev-pickup,ford-f-150-lightning) with live Index data.
+
 ## Sources
 
 - [Kelley Blue Book: 2026 Hummer EV Pickup trims and power](https://www.kbb.com/gmc/hummer-ev-pickup/2026/specs/)

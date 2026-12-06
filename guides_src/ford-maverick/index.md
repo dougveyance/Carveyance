@@ -28,6 +28,10 @@ Every Maverick so far belongs to the same generation, updated for 2025 with a ne
 | EPA combined | 37 mpg (38 for 2025–2026 front-drive) | 23 to 26 mpg |
 | Tows up to | 2,000 lb (907 kg); 4,000 lb (1,814 kg) with all-wheel drive and the 4K Tow Package from 2025 | 4,000 lb (1,814 kg) with all-wheel drive and the 4K Tow Package |
 
+## The rivals
+
+The compact-truck rivals are in the Index — the Hyundai Santa Cruz and the Honda Ridgeline — with the [Ranger guide](/fitdrive/guides/ford-ranger/) covering the step up. [See the current generations side by side](/cars/compare/?ids=ford-maverick-pickup,hyundai-santa-cruz,honda-ridgeline-2nd-gen) with live Index data.
+
 ## Sources
 
 - [Wikipedia: Ford Maverick (2022), the reveal, platform, plant, engines and towing](https://en.wikipedia.org/wiki/Ford_Maverick_(2022))

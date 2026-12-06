@@ -24,6 +24,10 @@ For a used buyer, the choices are the generation, the trim, the seating layout a
 | Third generation | 2016–2022 | 280 hp | 21 to 23 mpg | LX $30,595 for 2017 ($42,000 in 2026 dollars) |
 | Fourth generation | 2023–2026 | 285 hp | 20 to 22 mpg | Sport $39,150 for 2023 ($43,200 in 2026 dollars) |
 
+## The rivals
+
+The 3-row rivals have guides here: the [Toyota Highlander guide](/fitdrive/guides/toyota-highlander/) and the [Ford Explorer guide](/fitdrive/guides/ford-explorer/). [See the current generations side by side](/cars/compare/?ids=honda-pilot-4th-gen,toyota-highlander-xu70,ford-explorer-6th-gen) with live Index data.
+
 ## Sources
 
 - [Honda: 2017 Pilot prices and EPA ratings](https://hondanews.com/en-US/releases/2017-honda-pilot-gets-apple-carplay-and-android-auto)

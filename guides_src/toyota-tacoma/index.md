@@ -28,6 +28,10 @@ This guide has 6 chapters. Start with the generation you're shopping, or go stra
 | EPA combined, best 4x4 automatic | 20 mpg | 20 mpg | 21 mpg | 23 mpg |
 | Tows up to | 3,500 lb (1,588 kg) | 6,800 lb (3,084 kg) | 6,500 lb (2,948 kg) | 6,000 lb (2,722 kg) |
 
+## The rivals
+
+The midsize rivals have guides here: the [Ford Ranger guide](/fitdrive/guides/ford-ranger/) and the [GMC Canyon guide](/fitdrive/guides/gmc-canyon/). [See the current generations side by side](/cars/compare/?ids=toyota-tacoma-n400,ford-ranger-5th-gen,gmc-canyon-3rd-gen) with live Index data.
+
 ## Sources
 
 - [Toyota: the 2017 Tacoma lineup, engines and 6,800-lb towing](https://pressroom.toyota.com/2017-tacoma-welcomes-new-trd-pro-lineup/)

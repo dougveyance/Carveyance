@@ -32,6 +32,10 @@ This guide has 7 chapters: the 2 generations, beds and payload, the trim ladder 
 
 To see the generations head to head on one screen, [compare them side by side](/cars/compare/?ids=ford-f-series-13th-gen,ford-f-series-14th-gen).
 
+## The rivals
+
+The half-ton fight has 3 corners with guides here: this one, the [Toyota Tundra guide](/fitdrive/guides/toyota-tundra/), and the [GMC Sierra guide](/fitdrive/guides/gmc-sierra/). [See the current generations side by side](/cars/compare/?ids=ford-f-series-14th-gen,toyota-tundra-xk70,gmc-sierra-t1xx) with live Index data.
+
 ## Sources
 
 - [Wikipedia: Ford F-Series, its generations and US sales by year](https://en.wikipedia.org/wiki/Ford_F-Series)

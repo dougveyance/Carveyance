@@ -28,6 +28,10 @@ For a used buyer, the choices are the generation, the body, the engine and, for 
 | Civic Si | 2017–2020; 2022–2026 | 205 hp; 200 hp from 2022 | 31 to 32 mpg | $23,900 for 2017 ($32,800 in 2026 dollars) |
 | Civic Type R | 2017–2021; 2023–2026 | 306 hp; 315 hp from 2023 | 24 to 25 mpg | $33,900 for 2017 ($46,500 in 2026 dollars) |
 
+## The rivals
+
+The eternal rival has a guide here: the [Toyota Corolla guide](/fitdrive/guides/toyota-corolla/). [See the current generations side by side](/cars/compare/?ids=honda-civic-11th-gen,toyota-corolla-e210) with live Index data.
+
 ## Sources
 
 - [The Auto Channel: 2017 Civic sedan and coupe prices and engines](https://www.theautochannel.com/news/2016/10/03/290035-2017-civic-lineup-turbocharged-with-extended-availability-manual-transmission.html)

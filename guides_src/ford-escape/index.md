@@ -31,6 +31,10 @@ For a buyer, the ending is the opportunity. The 2026 trucks are the last new one
 
 Put the eras side by side with live data: [compare the 2 modern generations](/cars/compare/?ids=ford-escape-3rd-gen,ford-escape-4th-gen) in the Car Index.
 
+## The rivals
+
+The compact-crossover heavyweights all have guides here: the [Toyota RAV4 guide](/fitdrive/guides/toyota-rav4/), the [Honda CR-V guide](/fitdrive/guides/honda-cr-v/), and the [GMC Terrain guide](/fitdrive/guides/gmc-terrain/). [See the current generations side by side](/cars/compare/?ids=ford-escape-4th-gen,toyota-rav4-xa50,honda-cr-v-6th-gen) with live Index data.
+
 ## Sources
 
 - [Wikipedia: Ford Escape — generations, engines and US sales by year](https://en.wikipedia.org/wiki/Ford_Escape)

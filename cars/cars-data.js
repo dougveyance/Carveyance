@@ -45575,7 +45575,7 @@ const CARS_INDEX = [
   "start": 2022,
   "body": "4-door unibody compact pickup with a 52.1-inch composite bed and a lockable in-bed trunk",
   "engine": "2.5 4-cylinder, natural or turbocharged",
-  "country": "South Korea",
+  "country": "United States",
   "quick": "Hyundai's answer to the question Ford asked, 2022–present: a compact unibody pickup that calls itself a Sport Adventure Vehicle, with a trick bed and the segment's most refined cabin — and no hybrid to answer the Maverick's.",
   "articles": [],
   "latest": "",

@@ -70890,7 +70890,7 @@ const CARS = [
     ],
     "make": "Hyundai",
     "maker": "Hyundai (Montgomery, Alabama)",
-    "country": "South Korea",
+    "country": "United States",
     "years": "2022–present",
     "start": 2022,
     "end": null,
@@ -70908,20 +70908,32 @@ const CARS = [
     "built": {"na": "Built in Montgomery alongside the Tucson; sales run at roughly a quarter of the Maverick's pace"},
     "versions": [
       {
+        "name": "XRT / Limited, 2.5 turbo",
+        "power": {
+          "hp": 281,
+          "note": "AWD, 311 lb-ft"
+        },
+        "detail": "Tows 5,000 lb (2,268 kg); the Limited tops the range at $45,300"
+      },
+      {
         "name": "SE / SEL, 2.5",
         "power": {
           "hp": 191,
           "note": "8-speed automatic"
         },
-        "detail": "From about $31,100 with destination for 2026; tows 3,500 lb (1,588 kg)"
-      },
-      {
-        "name": "XRT / Limited, 2.5 turbo",
-        "power": {
-          "hp": 281,
-          "note": "AWD"
+        "weight": {
+          "kg": 1779,
+          "lb": 3922,
+          "note": "Curb weight, SE"
         },
-        "detail": "Tows 5,000 lb (2,268 kg); the Limited tops the range at $45,300"
+        "mpg": {
+          "combined": 25,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "Front-drive base engine",
+          "src": "https://www.fueleconomy.gov/"
+        },
+        "detail": "From about $31,100 with destination for 2026; tows 3,500 lb (1,588 kg)"
       }
     ],
     "predecessor": null,

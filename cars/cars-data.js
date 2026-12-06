@@ -29417,7 +29417,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive or 4-wheel drive",
   "gearbox": "5- or 6-speed manual, or automatic",
   "specsFor": "2002 F-350 crew cab 4x4, 7.3 Power Stroke",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-super-duty/",
+   "title": "The Ford Super Duty Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d341"
   },
@@ -29487,7 +29490,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive or 4-wheel drive",
   "gearbox": "6-speed manual or 5-speed automatic",
   "specsFor": "2008 F-250 crew cab 4x4, 6.4 Power Stroke",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/ford-super-duty/",
+   "title": "The Ford Super Duty Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d341"
   },

@@ -43103,10 +43103,7 @@ const CARS = [
   },
   {
     "id": "ford-super-duty-1st-gen",
-    "family": {
-      "id": "ford-super-duty",
-      "name": "Ford Super Duty"
-    },
+    "family": {"id": "ford-super-duty", "name": "Ford Super Duty"},
     "name": "Ford Super Duty (first generation)",
     "aka": [
       "F-250",
@@ -43122,40 +43119,18 @@ const CARS = [
     "years": "1999–2007",
     "start": 1999,
     "end": 2007,
-    "shop": {
-      "cargurus": "d341"
-    },
+    "shop": {"cargurus": "d341"},
     "body": "Heavy-duty pickup: F-250 and F-350, single or dual rear wheels, regular, SuperCab or crew cab",
     "engine": "5.4 or 6.8 V10 Triton gas; 7.3, then 6.0 Power Stroke diesel",
     "drive": "Rear-wheel drive or 4-wheel drive",
     "gearbox": "5- or 6-speed manual, or automatic",
     "specsFor": "2002 F-350 crew cab 4x4, 7.3 Power Stroke",
-    "power": {
-      "hp": 275,
-      "note": "7.3 Power Stroke, 2001–03 with the manual, 525 lb-ft; 250 hp with the automatic",
-      "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
-    },
-    "weight": {
-      "kg": 3175,
-      "lb": 7000,
-      "note": "Curb weight, diesel crew cab 4x4, approximate"
-    },
-    "zero60": {
-      "sec": 10.5,
-      "kind": "estimated",
-      "note": "Period tests of 7.3 pickups ran roughly 10–12 seconds"
-    },
-    "top": {
-      "mph": 95,
-      "kind": "estimated",
-      "note": "Electronically limited; period reports"
-    },
-    "mpg": {
-      "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
-    },
-    "built": {
-      "na": "Ford reports Super Duty sales only inside the F-Series total; it marked 1 million Super Duty trucks built by 2001"
-    },
+    "power": {"hp": 275, "note": "7.3 Power Stroke, 2001–03 with the manual, 525 lb-ft; 250 hp with the automatic", "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"},
+    "weight": {"kg": 3175, "lb": 7000, "note": "Curb weight, diesel crew cab 4x4, approximate"},
+    "zero60": {"sec": 10.5, "kind": "estimated", "note": "Period tests of 7.3 pickups ran roughly 10–12 seconds"},
+    "top": {"mph": 95, "kind": "estimated", "note": "Electronically limited; period reports"},
+    "mpg": {"na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"},
+    "built": {"na": "Ford reports Super Duty sales only inside the F-Series total; it marked 1 million Super Duty trucks built by 2001"},
     "versions": [
       {
         "name": "5.4 Triton",
@@ -43213,11 +43188,29 @@ const CARS = [
       },
       {
         "name": "7.3 Power Stroke",
-        "power": {"hp": 275, "note": "525 lb-ft; 250 hp with the automatic, 235 before 2001", "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"},
-        "weight": {"kg": 3175, "lb": 7000, "note": "Curb weight, crew cab 4x4, approximate"},
-        "zero60": {"sec": 10.5, "kind": "estimated", "note": "Period tests ran roughly 10–12 seconds"},
-        "top": {"mph": 95, "kind": "estimated", "note": "Electronically limited; period reports"},
-        "mpg": {"na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"},
+        "power": {
+          "hp": 275,
+          "note": "525 lb-ft; 250 hp with the automatic, 235 before 2001",
+          "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
+        },
+        "weight": {
+          "kg": 3175,
+          "lb": 7000,
+          "note": "Curb weight, crew cab 4x4, approximate"
+        },
+        "zero60": {
+          "sec": 10.5,
+          "kind": "estimated",
+          "note": "Period tests ran roughly 10–12 seconds"
+        },
+        "top": {
+          "mph": 95,
+          "kind": "estimated",
+          "note": "Electronically limited; period reports"
+        },
+        "mpg": {
+          "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
+        },
         "detail": "1999–2003: the legend the generation is remembered for"
       },
       {
@@ -43249,10 +43242,7 @@ const CARS = [
       }
     ],
     "predecessor": null,
-    "successor": {
-      "name": "Ford Super Duty (second generation)",
-      "id": "ford-super-duty-2nd-gen"
-    },
+    "successor": {"name": "Ford Super Duty (second generation)", "id": "ford-super-duty-2nd-gen"},
     "alongside": [
       {
         "name": "Ford F-150 (tenth generation)",
@@ -43265,25 +43255,17 @@ const CARS = [
       "The generation's second act is a cautionary tale diesel people still argue about. Emissions rules retired the 7.3 in 2003 for the 6.0 Power Stroke, 325 hp, more torque, and a reputation-destroying appetite for head gaskets, EGR coolers and oil coolers. The fix industry that grew up around “bulletproofing” the 6.0 says everything. On today's used market the split is absolute: clean 7.3 trucks trade like collectibles, while a 6.0 is priced by its receipts. Either way, this is the truck that proved heavy-duty buyers would pay for a dedicated machine — every HD pickup since is built on that discovery."
     ],
     "articles": [],
-    "photo": {
-      "file": "1999 Ford F-250 Super Duty in Black Clearcoat, front left, 07-22-2022.jpg",
-      "credit": "Cutlass",
-      "license": "CC0",
-      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0",
-      "pos": ""
-    },
+    "photo": {"file": "1999 Ford F-250 Super Duty in Black Clearcoat, front left, 07-22-2022.jpg", "credit": "Cutlass", "license": "CC0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0", "pos": ""},
     "match": [
       "Ford Super Duty",
       "Ford F-250",
       "Ford F-350"
-    ]
+    ],
+    "guide": {"url": "/fitdrive/guides/ford-super-duty/", "title": "The Ford Super Duty Buyer's Guide", "blurb": "All 27 years in 7 chapters: the new trucks, the aluminum generation, the 1999–2016 diesel saga, gas or diesel, trims and towing, and the used checklist with the recall file."}
   },
   {
     "id": "ford-super-duty-2nd-gen",
-    "family": {
-      "id": "ford-super-duty",
-      "name": "Ford Super Duty"
-    },
+    "family": {"id": "ford-super-duty", "name": "Ford Super Duty"},
     "name": "Ford Super Duty (second generation)",
     "aka": [
       "2008–10 F-250",
@@ -43296,40 +43278,18 @@ const CARS = [
     "years": "2008–2010",
     "start": 2008,
     "end": 2010,
-    "shop": {
-      "cargurus": "d341"
-    },
+    "shop": {"cargurus": "d341"},
     "body": "Heavy-duty pickup: F-250, F-350 and F-450 pickup, single or dual rear wheels",
     "engine": "5.4 or 6.8 V10 gas; 6.4 Power Stroke twin-turbo diesel",
     "drive": "Rear-wheel drive or 4-wheel drive",
     "gearbox": "6-speed manual or 5-speed automatic",
     "specsFor": "2008 F-250 crew cab 4x4, 6.4 Power Stroke",
-    "power": {
-      "hp": 350,
-      "note": "6.4 Power Stroke, 650 lb-ft, the first twin-turbo diesel in the class",
-      "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
-    },
-    "weight": {
-      "kg": 3400,
-      "lb": 7496,
-      "note": "Curb weight, diesel crew cab 4x4, approximate"
-    },
-    "zero60": {
-      "sec": 8.5,
-      "kind": "estimated",
-      "note": "Period tests of the 6.4 ran roughly 8–9 seconds"
-    },
-    "top": {
-      "mph": 98,
-      "kind": "estimated",
-      "note": "Electronically limited; commonly reported"
-    },
-    "mpg": {
-      "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
-    },
-    "built": {
-      "na": "Ford reports Super Duty sales only inside the F-Series total"
-    },
+    "power": {"hp": 350, "note": "6.4 Power Stroke, 650 lb-ft, the first twin-turbo diesel in the class", "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"},
+    "weight": {"kg": 3400, "lb": 7496, "note": "Curb weight, diesel crew cab 4x4, approximate"},
+    "zero60": {"sec": 8.5, "kind": "estimated", "note": "Period tests of the 6.4 ran roughly 8–9 seconds"},
+    "top": {"mph": 98, "kind": "estimated", "note": "Electronically limited; commonly reported"},
+    "mpg": {"na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"},
+    "built": {"na": "Ford reports Super Duty sales only inside the F-Series total"},
     "versions": [
       {
         "name": "5.4 Triton",
@@ -43387,22 +43347,34 @@ const CARS = [
       },
       {
         "name": "6.4 Power Stroke",
-        "power": {"hp": 350, "note": "650 lb-ft, twin sequential turbos", "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"},
-        "weight": {"kg": 3400, "lb": 7496, "note": "Curb weight, crew cab 4x4, approximate"},
-        "zero60": {"sec": 8.5, "kind": "estimated", "note": "Period tests ran roughly 8–9 seconds"},
-        "top": {"mph": 98, "kind": "estimated", "note": "Electronically limited; commonly reported"},
-        "mpg": {"na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"},
+        "power": {
+          "hp": 350,
+          "note": "650 lb-ft, twin sequential turbos",
+          "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
+        },
+        "weight": {
+          "kg": 3400,
+          "lb": 7496,
+          "note": "Curb weight, crew cab 4x4, approximate"
+        },
+        "zero60": {
+          "sec": 8.5,
+          "kind": "estimated",
+          "note": "Period tests ran roughly 8–9 seconds"
+        },
+        "top": {
+          "mph": 98,
+          "kind": "estimated",
+          "note": "Electronically limited; commonly reported"
+        },
+        "mpg": {
+          "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
+        },
         "detail": "350 hp, 650 lb-ft; the first Super Duty with a factory exhaust brake"
       }
     ],
-    "predecessor": {
-      "name": "Ford Super Duty (first generation)",
-      "id": "ford-super-duty-1st-gen"
-    },
-    "successor": {
-      "name": "Ford Super Duty (third generation)",
-      "id": "ford-super-duty-3rd-gen"
-    },
+    "predecessor": {"name": "Ford Super Duty (first generation)", "id": "ford-super-duty-1st-gen"},
+    "successor": {"name": "Ford Super Duty (third generation)", "id": "ford-super-duty-3rd-gen"},
     "alongside": [],
     "quick": "3 years, 1 mission: the 2008–10 trucks carried the twin-turbo 6.4 diesel through the emissions squeeze while Ford built its own engine in the background.",
     "story": [
@@ -43410,25 +43382,17 @@ const CARS = [
       "History has been kinder to the 6.4 than the 6.0, but only by degrees: it drinks fuel, its pistons dislike extended idling, and its emissions hardware ages expensively, so the used-market rule of receipts applies in full. The generation's real significance is what it ended. Ford and Navistar's 3-decade diesel partnership dissolved in these years, and when this truck retired in 2010, so did the last outside-sourced engine in a Ford heavy-duty pickup. Everything after is Ford's own — which is exactly why the next generation changed the game."
     ],
     "articles": [],
-    "photo": {
-      "file": "2008 Ford F-250 Super Duty Crew Cab (Montreal).jpg",
-      "credit": "Bull-Doser",
-      "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/File:2008_Ford_F-250_Super_Duty_Crew_Cab_(Montreal).jpg",
-      "pos": ""
-    },
+    "photo": {"file": "2008 Ford F-250 Super Duty Crew Cab (Montreal).jpg", "credit": "Bull-Doser", "license": "Public domain", "licenseUrl": "https://commons.wikimedia.org/wiki/File:2008_Ford_F-250_Super_Duty_Crew_Cab_(Montreal).jpg", "pos": ""},
     "match": [
       "Ford Super Duty",
       "Ford F-250",
       "Ford F-350"
-    ]
+    ],
+    "guide": {"url": "/fitdrive/guides/ford-super-duty/", "title": "The Ford Super Duty Buyer's Guide", "blurb": "All 27 years in 7 chapters: the new trucks, the aluminum generation, the 1999–2016 diesel saga, gas or diesel, trims and towing, and the used checklist with the recall file."}
   },
   {
     "id": "ford-super-duty-3rd-gen",
-    "family": {
-      "id": "ford-super-duty",
-      "name": "Ford Super Duty"
-    },
+    "family": {"id": "ford-super-duty", "name": "Ford Super Duty"},
     "name": "Ford Super Duty (third generation)",
     "aka": [
       "2011–16 F-250",
@@ -43442,40 +43406,18 @@ const CARS = [
     "years": "2011–2016",
     "start": 2011,
     "end": 2016,
-    "shop": {
-      "cargurus": "d341"
-    },
+    "shop": {"cargurus": "d341"},
     "body": "Heavy-duty pickup: F-250, F-350 and F-450 pickup, single or dual rear wheels",
     "engine": "6.2 gas V8; 6.7 Power Stroke diesel, Ford's first in-house diesel",
     "drive": "Rear-wheel drive or 4-wheel drive",
     "gearbox": "6-speed automatic",
     "specsFor": "2015 F-250 crew cab 4x4, 6.7 Power Stroke",
-    "power": {
-      "hp": 440,
-      "note": "6.7 Power Stroke, 860 lb-ft, 2015–16; 400 hp and 800 lb-ft at the 2011 launch",
-      "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
-    },
-    "weight": {
-      "kg": 3580,
-      "lb": 7893,
-      "note": "Curb weight, diesel crew cab 4x4, approximate"
-    },
-    "zero60": {
-      "sec": 7.8,
-      "kind": "estimated",
-      "note": "Instrumented tests of 6.7 pickups ran roughly 7.5–8.2 seconds"
-    },
-    "top": {
-      "mph": 98,
-      "kind": "estimated",
-      "note": "Electronically limited; commonly reported"
-    },
-    "mpg": {
-      "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
-    },
-    "built": {
-      "na": "Ford reports Super Duty sales only inside the F-Series total"
-    },
+    "power": {"hp": 440, "note": "6.7 Power Stroke, 860 lb-ft, 2015–16; 400 hp and 800 lb-ft at the 2011 launch", "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"},
+    "weight": {"kg": 3580, "lb": 7893, "note": "Curb weight, diesel crew cab 4x4, approximate"},
+    "zero60": {"sec": 7.8, "kind": "estimated", "note": "Instrumented tests of 6.7 pickups ran roughly 7.5–8.2 seconds"},
+    "top": {"mph": 98, "kind": "estimated", "note": "Electronically limited; commonly reported"},
+    "mpg": {"na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"},
+    "built": {"na": "Ford reports Super Duty sales only inside the F-Series total"},
     "versions": [
       {
         "name": "6.2 gas V8",
@@ -43559,14 +43501,8 @@ const CARS = [
         "detail": "440 hp and 860 lb-ft after the mid-cycle turbo upgrade"
       }
     ],
-    "predecessor": {
-      "name": "Ford Super Duty (second generation)",
-      "id": "ford-super-duty-2nd-gen"
-    },
-    "successor": {
-      "name": "Ford Super Duty (fourth generation)",
-      "id": "ford-super-duty-4th-gen"
-    },
+    "predecessor": {"name": "Ford Super Duty (second generation)", "id": "ford-super-duty-2nd-gen"},
+    "successor": {"name": "Ford Super Duty (fourth generation)", "id": "ford-super-duty-4th-gen"},
     "alongside": [],
     "quick": "Ford fires Navistar and builds its own diesel: the 6.7 “Scorpion” Power Stroke of 2011 started the torque war that heavy trucks are still fighting.",
     "story": [
@@ -43574,30 +43510,17 @@ const CARS = [
       "The Scorpion settled the question the 6.0 and 6.4 had raised: yes, Ford could build a heavy-duty diesel to match its heavy-duty truck. Reliability recovered, resale followed, and the 2011–16 trucks became the default recommendation for used 3-quarter-ton shoppers — modern enough to tow anything, old enough to cost half what a new one does. The one caution the forums repeat is the CP4 high-pressure fuel pump's intolerance of bad fuel, a receipts-and-fuel-history conversation every used 6.7 deserves. It is a strong candidate for the best used heavy truck of its era."
     ],
     "articles": [],
-    "photo": {
-      "file": "2013 Ford F-250 Platinum diesel (8403002959).jpg",
-      "credit": "Sarah Larson",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-      "pos": ""
-    },
+    "photo": {"file": "2013 Ford F-250 Platinum diesel (8403002959).jpg", "credit": "Sarah Larson", "license": "CC BY 2.0", "licenseUrl": "https://creativecommons.org/licenses/by/2.0", "pos": ""},
     "match": [
       "Ford Super Duty",
       "Ford F-250",
       "Ford F-350"
     ],
-    "guide": {
-      "url": "/fitdrive/guides/ford-super-duty/",
-      "title": "The Ford Super Duty Buyer's Guide",
-      "blurb": "The 2023-on and 2017-2022 trucks, gas or diesel, and the used-truck checklist with the recalls to check, in 4 chapters."
-    }
+    "guide": {"url": "/fitdrive/guides/ford-super-duty/", "title": "The Ford Super Duty Buyer's Guide", "blurb": "All 27 years in 7 chapters: the new trucks, the aluminum generation, the 1999–2016 diesel saga, gas or diesel, trims and towing, and the used checklist with the recall file."}
   },
   {
     "id": "ford-super-duty-4th-gen",
-    "family": {
-      "id": "ford-super-duty",
-      "name": "Ford Super Duty"
-    },
+    "family": {"id": "ford-super-duty", "name": "Ford Super Duty"},
     "name": "Ford Super Duty (fourth generation)",
     "aka": [
       "2017–22 F-250",
@@ -43611,40 +43534,18 @@ const CARS = [
     "years": "2017–2022",
     "start": 2017,
     "end": 2022,
-    "shop": {
-      "cargurus": "d341"
-    },
+    "shop": {"cargurus": "d341"},
     "body": "Heavy-duty pickup: F-250, F-350 and F-450 pickup, aluminum body on a steel frame",
     "engine": "6.2 or 7.3 “Godzilla” gas V8; 6.7 Power Stroke diesel",
     "drive": "Rear-wheel drive or 4-wheel drive",
     "gearbox": "6-speed automatic; 10-speed from 2020",
     "specsFor": "2020 F-250 crew cab 4x4, 6.7 Power Stroke",
-    "power": {
-      "hp": 475,
-      "note": "6.7 Power Stroke, 1,050 lb-ft, 2020–22; 440 hp at the 2017 launch",
-      "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
-    },
-    "weight": {
-      "kg": 3630,
-      "lb": 8003,
-      "note": "Curb weight, diesel crew cab 4x4, approximate"
-    },
-    "zero60": {
-      "sec": 7.0,
-      "kind": "estimated",
-      "note": "Instrumented tests of the 2020-on 475-hp diesel ran roughly 6.8–7.4 seconds"
-    },
-    "top": {
-      "mph": 98,
-      "kind": "estimated",
-      "note": "Electronically limited; commonly reported"
-    },
-    "mpg": {
-      "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
-    },
-    "built": {
-      "na": "Ford reports Super Duty sales only inside the F-Series total"
-    },
+    "power": {"hp": 475, "note": "6.7 Power Stroke, 1,050 lb-ft, 2020–22; 440 hp at the 2017 launch", "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"},
+    "weight": {"kg": 3630, "lb": 8003, "note": "Curb weight, diesel crew cab 4x4, approximate"},
+    "zero60": {"sec": 7.0, "kind": "estimated", "note": "Instrumented tests of the 2020-on 475-hp diesel ran roughly 6.8–7.4 seconds"},
+    "top": {"mph": 98, "kind": "estimated", "note": "Electronically limited; commonly reported"},
+    "mpg": {"na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"},
+    "built": {"na": "Ford reports Super Duty sales only inside the F-Series total"},
     "versions": [
       {
         "name": "6.2 gas V8",
@@ -43755,14 +43656,8 @@ const CARS = [
         "detail": "475 hp, 1,050 lb-ft and the 10-speed: the 4-digit-torque era begins"
       }
     ],
-    "predecessor": {
-      "name": "Ford Super Duty (third generation)",
-      "id": "ford-super-duty-3rd-gen"
-    },
-    "successor": {
-      "name": "Ford Super Duty (fifth generation)",
-      "id": "ford-super-duty-5th-gen"
-    },
+    "predecessor": {"name": "Ford Super Duty (third generation)", "id": "ford-super-duty-3rd-gen"},
+    "successor": {"name": "Ford Super Duty (fifth generation)", "id": "ford-super-duty-5th-gen"},
     "alongside": [],
     "quick": "The aluminum body reaches the heavy trucks, the 7.3 “Godzilla” revives the big gas V8, and the 6.7 crosses 1,000 lb-ft: the 2017–22 Super Duty.",
     "story": [
@@ -43770,30 +43665,17 @@ const CARS = [
       "This is the generation where heavy-duty towing numbers stopped sounding like trucks and started sounding like freight: properly equipped F-450s rated to pull 37,000 lb (16,783 kg) by gooseneck, with cameras and trailer tech that made it almost civilized. For used buyers the 2020–22 trucks are the prize — the 10-speed, the stronger 6.7, Godzilla as the no-DEF alternative — and they are priced accordingly. The quiet story is reliability: the 6.7 and 7.3 both aged well, and the Super Duty's grip on the segment tightened into the next generation."
     ],
     "articles": [],
-    "photo": {
-      "file": "2018 Ford F-250 Super Duty au SIAM 2018.jpg",
-      "credit": "Bull-Doser",
-      "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/File:2018_Ford_F-250_Super_Duty_au_SIAM_2018.jpg",
-      "pos": ""
-    },
+    "photo": {"file": "2018 Ford F-250 Super Duty au SIAM 2018.jpg", "credit": "Bull-Doser", "license": "Public domain", "licenseUrl": "https://commons.wikimedia.org/wiki/File:2018_Ford_F-250_Super_Duty_au_SIAM_2018.jpg", "pos": ""},
     "match": [
       "Ford Super Duty",
       "Ford F-250",
       "Ford F-350"
     ],
-    "guide": {
-      "url": "/fitdrive/guides/ford-super-duty/",
-      "title": "The Ford Super Duty Buyer's Guide",
-      "blurb": "The 2023-on and 2017-2022 trucks, gas or diesel, and the used-truck checklist with the recalls to check, in 4 chapters."
-    }
+    "guide": {"url": "/fitdrive/guides/ford-super-duty/", "title": "The Ford Super Duty Buyer's Guide", "blurb": "All 27 years in 7 chapters: the new trucks, the aluminum generation, the 1999–2016 diesel saga, gas or diesel, trims and towing, and the used checklist with the recall file."}
   },
   {
     "id": "ford-super-duty-5th-gen",
-    "family": {
-      "id": "ford-super-duty",
-      "name": "Ford Super Duty"
-    },
+    "family": {"id": "ford-super-duty", "name": "Ford Super Duty"},
     "name": "Ford Super Duty (fifth generation)",
     "aka": [
       "2023–present F-250",
@@ -43807,40 +43689,18 @@ const CARS = [
     "years": "2023–present",
     "start": 2023,
     "end": null,
-    "shop": {
-      "cargurus": "d341"
-    },
+    "shop": {"cargurus": "d341"},
     "body": "Heavy-duty pickup: F-250, F-350 and F-450 pickup, single or dual rear wheels",
     "engine": "6.8 or 7.3 gas V8; 6.7 Power Stroke, standard or High Output",
     "drive": "Rear-wheel drive or 4-wheel drive",
     "gearbox": "10-speed automatic",
     "specsFor": "2024 F-250 crew cab 4x4, 6.7 High Output Power Stroke",
-    "power": {
-      "hp": 500,
-      "note": "High Output 6.7, 1,200 lb-ft; the standard 6.7 makes 475, the 7.3 gas 430, the 6.8 gas 405",
-      "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
-    },
-    "weight": {
-      "kg": 3900,
-      "lb": 8598,
-      "note": "Curb weight, High Output crew cab 4x4, approximate"
-    },
-    "zero60": {
-      "sec": 6.4,
-      "kind": "estimated",
-      "note": "Instrumented tests of the 500-hp High Output ran in the low-to-mid 6s"
-    },
-    "top": {
-      "mph": 98,
-      "kind": "estimated",
-      "note": "Electronically limited; commonly reported"
-    },
-    "mpg": {
-      "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
-    },
-    "built": {
-      "na": "Ford reports Super Duty sales only inside the F-Series total"
-    },
+    "power": {"hp": 500, "note": "High Output 6.7, 1,200 lb-ft; the standard 6.7 makes 475, the 7.3 gas 430, the 6.8 gas 405", "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"},
+    "weight": {"kg": 3900, "lb": 8598, "note": "Curb weight, High Output crew cab 4x4, approximate"},
+    "zero60": {"sec": 6.4, "kind": "estimated", "note": "Instrumented tests of the 500-hp High Output ran in the low-to-mid 6s"},
+    "top": {"mph": 98, "kind": "estimated", "note": "Electronically limited; commonly reported"},
+    "mpg": {"na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"},
+    "built": {"na": "Ford reports Super Duty sales only inside the F-Series total"},
     "versions": [
       {
         "name": "6.8 gas V8",
@@ -43951,10 +43811,7 @@ const CARS = [
         "detail": "500 hp and 1,200 lb-ft — the strongest pickup engine Ford has ever sold"
       }
     ],
-    "predecessor": {
-      "name": "Ford Super Duty (fourth generation)",
-      "id": "ford-super-duty-4th-gen"
-    },
+    "predecessor": {"name": "Ford Super Duty (fourth generation)", "id": "ford-super-duty-4th-gen"},
     "successor": null,
     "alongside": [
       {
@@ -43968,24 +43825,14 @@ const CARS = [
       "For 2026 the lineup runs 5 trims, XL to Platinum, with the F-250 XL SuperCrew opening at $48,890 and loaded High Output Platinums listing near $100,000 — money that would have bought a house when the first Super Duty shipped. The buyers keep coming because nothing else tows like it and because the work never stopped: the Super Duty is the quiet majority of those 800,000-plus F-Series sales every year, the truck under America's horse trailers, boat ramps and utility fleets. The half-ton gets the headlines; this is the one doing the lifting."
     ],
     "articles": [],
-    "photo": {
-      "file": "2023 Ford F-250 Super Duty Crew Cab.jpg",
-      "credit": "Bull-Doser",
-      "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/File:2023_Ford_F-250_Super_Duty_Crew_Cab.jpg",
-      "pos": ""
-    },
+    "photo": {"file": "2023 Ford F-250 Super Duty Crew Cab.jpg", "credit": "Bull-Doser", "license": "Public domain", "licenseUrl": "https://commons.wikimedia.org/wiki/File:2023_Ford_F-250_Super_Duty_Crew_Cab.jpg", "pos": ""},
     "match": [
       "Ford Super Duty",
       "Ford F-250",
       "Ford F-350",
       "Ford F-450"
     ],
-    "guide": {
-      "url": "/fitdrive/guides/ford-super-duty/",
-      "title": "The Ford Super Duty Buyer's Guide",
-      "blurb": "The 2023-on and 2017-2022 trucks, gas or diesel, and the used-truck checklist with the recalls to check, in 4 chapters."
-    }
+    "guide": {"url": "/fitdrive/guides/ford-super-duty/", "title": "The Ford Super Duty Buyer's Guide", "blurb": "All 27 years in 7 chapters: the new trucks, the aluminum generation, the 1999–2016 diesel saga, gas or diesel, trims and towing, and the used checklist with the recall file."}
   },
   {
     "id": "ford-f-650-750",

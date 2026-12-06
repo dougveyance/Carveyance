@@ -183,7 +183,7 @@
     "tow": {
       "n": 4,
       "title": "How much it can tow, 2026",
-      "sub": "Ford's maximum towing ratings, in kilograms, with pounds in parentheses. Each applies only to specific configurations.",
+      "sub": "Ford's maximum towing ratings, in pounds, with kilograms in parentheses. Each applies only to specific configurations.",
       "source": "Ford 2026 Ranger towing guide",
       "bars": [
         [

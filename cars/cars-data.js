@@ -20472,10 +20472,7 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive or part-time 4-wheel drive",
   "gearbox": "4-speed or 5-speed manual, 3-speed or 4-speed automatic",
   "specsFor": "1983 Ford Ranger XLS, 2.0-liter 4-cylinder, manual, US market (Motor Trend test)",
-  "guide": {
-   "url": "/fitdrive/guides/ford-ranger/",
-   "title": "The Ford Ranger Buyer's Guide"
-  },
+  "guide": null,
   "shop": {
    "list": "collector"
   },
@@ -20545,10 +20542,7 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive or part-time 4-wheel drive",
   "gearbox": "5-speed manual, 4-speed or 5-speed automatic",
   "specsFor": "1993 Ford Ranger XLT regular cab, 4.0-liter V6, automatic, rear-wheel drive, US market (Car and Driver test)",
-  "guide": {
-   "url": "/fitdrive/guides/ford-ranger/",
-   "title": "The Ford Ranger Buyer's Guide"
-  },
+  "guide": null,
   "shop": {
    "list": "collector"
   },
@@ -20623,10 +20617,7 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive or part-time 4-wheel drive",
   "gearbox": "5-speed manual, 4-speed or 5-speed automatic",
   "specsFor": "2001 Ford Ranger Edge Plus SuperCab, 4.0-liter V6, automatic, 4-wheel drive, US market (Car and Driver test)",
-  "guide": {
-   "url": "/fitdrive/guides/ford-ranger/",
-   "title": "The Ford Ranger Buyer's Guide"
-  },
+  "guide": null,
   "shop": {
    "cargurus": "d354"
   },

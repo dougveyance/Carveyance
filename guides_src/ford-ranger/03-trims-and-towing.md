@@ -5,7 +5,7 @@ title: 4 Rungs and a Door-Jamb Label
 seo: Ford Ranger Trims and Towing: XL vs XLT vs Lariat vs Raptor, 2026 Prices, FX4, Payload
 kicker: The ladder · XL to Raptor · $35,245 to $58,965
 dek: 3 trims, 1 specialist, 2 packages that matter, and a 7,500-lb tow rating every Ranger but the Raptor shares. What each step buys, and where the payload math bites.
-photo: ch4-hero
+photo: ch3-hero
 stats: $35,245 = 2026 XL, with delivery | $58,965 = 2026 Raptor | 7,500 lb = max towing, 2.3 or 2.7 (3,402 kg) | 1,805 lb = best payload (819 kg)
 ---
 The Ranger's ladder is the shortest in the Ford truck catalog: 3 regular rungs and the Raptor, every one a SuperCrew with the 5-foot bed. For 2026 it runs XL at $35,245 with delivery, XLT at $37,770, Lariat at $45,650 and Raptor at $58,965 — a $23,700 spread in which the interesting decisions are the engine box and 2 option packages, not the badges.

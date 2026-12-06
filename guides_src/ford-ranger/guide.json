@@ -2,14 +2,11 @@
   "id": "ford-ranger",
   "make": "Ford",
   "model": "Ranger",
-  "years": "1983–2026",
+  "years": "2019–2026",
   "byline": "Diana Chambers",
   "published": "2026-11-18",
   "updated": "2026-12-05",
   "cars": [
-    "ford-ranger-1st-gen",
-    "ford-ranger-2nd-gen",
-    "ford-ranger-3rd-gen",
     "ford-ranger-4th-gen",
     "ford-ranger-5th-gen",
     "ford-ranger-raptor"
@@ -20,7 +17,6 @@
   "chapters": [
     "2019-2023",
     "2024-2026",
-    "1983-2011",
     "trims-and-towing",
     "raptor",
     "used-checklist",
@@ -252,28 +248,20 @@
       "credit": "Ford",
       "alt": "The dashboard and center touchscreen of a 2025 Ford Ranger Lariat"
     },
-    "ch5-hero": {
+    "ch3-hero": {
+      "credit": "Ford",
+      "alt": "A 2025 Ford Ranger Lariat with the FX4 package"
+    },
+    "ch4-hero": {
       "want": "A Ranger Raptor",
       "credit": "Ford",
       "alt": "A green 2026 Ford Ranger Raptor kicking up dust on a hillside"
     },
-    "ch6-hero": {
+    "ch5-hero": {
       "credit": "Ford",
       "alt": "A mid-1990s Ford Ranger XLT SuperCab in the hills, period press photo"
     },
-    "ch3-hero": {
-      "credit": "Ford",
-      "alt": "A first-generation Ford Ranger in two-tone blue and white, 1980s press photo"
-    },
-    "ch3-splash": {
-      "credit": "Ford",
-      "alt": "A 1990s Ford Ranger SuperCab in the hills, period press photo"
-    },
-    "ch4-hero": {
-      "credit": "Ford",
-      "alt": "A 2025 Ford Ranger Lariat with the FX4 package"
-    },
-    "ch7-hero": {
+    "ch6-hero": {
       "credit": "Ford",
       "alt": "A 2026 Ford Ranger Lariat in Desert Sand"
     }
@@ -294,11 +282,6 @@
         "model": "Ranger Raptor",
         "years": "2024–2026",
         "ch": "raptor"
-      },
-      {
-        "model": "Ranger",
-        "years": "1983–2011",
-        "ch": "1983-2011"
       }
     ],
     "terms": {
@@ -346,16 +329,6 @@
         "shifter",
         "towing",
         "4x4"
-      ],
-      "1983-2011": [
-        "classic Ranger",
-        "old Ranger",
-        "4.0",
-        "FX4 Level II",
-        "Mazda B-Series",
-        "B4000",
-        "compact pickup",
-        "cheap truck"
       ],
       "trims-and-towing": [
         "XL",

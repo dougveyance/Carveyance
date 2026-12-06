@@ -27737,14 +27737,14 @@ const CARS = [
     "quick": "The first Ranger, 1983–1992: Ford's first compact pickup of its own design, and from 1987 the best-selling compact truck in America.",
     "story": [
       "The Ranger replaced the Mazda-built Courier as the first compact pickup Ford designed itself. The first one left the Louisville, Kentucky, plant on January 18, 1982, and it was in showrooms by March as a 1983 model, at $6,203, or $20,900 in 2026 dollars. It looked like a scaled-down F-Series, with 4-cylinder, V6 and diesel engines, rear-wheel drive or part-time 4-wheel drive, and, from 1986, a SuperCab with extra room behind the seats.",
-      "Motor Trend timed a 1983 XLS with the 73-hp 2.0-liter at 14.8 seconds to 60 mph. The V6s grew from 2.8 to 2.9 liters and, from 1990, 4.0 liters with 160 hp, and a sporty Ranger GT ran from 1987 to 1989. From 1987 it was America's best-selling compact pickup, a title it held until 2004."
+      "Motor Trend timed a 1983 XLS with the 73-hp 2.0-liter at 14.8 seconds to 60 mph. The V6s grew from 2.8 to 2.9 liters and, from 1990, 4.0 liters with 160 hp, and a sporty Ranger GT ran from 1987 to 1989. From 1987 it was America's best-selling compact pickup, a title it held until 2004.",
+      "A good one today is a $2,500–5,000 truck, with clean 4x4s and the GT commanding more. The buying advice is simple and unchanged in 40 years: the frame and cab mounts decide everything, and a straight, documented 2-owner truck beats a pretty mystery."
     ],
     "articles": [],
     "photo": {"credit": "Ford"},
     "match": [
       "Ford Ranger"
-    ],
-    "guide": {"url": "/fitdrive/guides/ford-ranger/", "title": "The Ford Ranger Buyer's Guide", "blurb": "43 years in 7 chapters: the 1983–2011 classics, both modern generations, trims and towing, the Raptor, old against new, and the used checklist with the recalls."}
+    ]
   },
   {
     "id": "ford-ranger-2nd-gen",
@@ -27841,14 +27841,14 @@ const CARS = [
     "quick": "The second Ranger, 1993–1997: smoother styling on the proven chassis, the Splash with its flared bed, and America's best-selling compact pickup throughout.",
     "story": [
       "The 1993 Ranger kept its predecessor's chassis under smoother, rounder styling that echoed the F-150. It had a 2.3-liter 4-cylinder, a 3.0-liter V6 or a 160-hp 4.0-liter V6, a driver's air bag that became standard during this generation and, from 1996, an optional passenger air bag with a key switch to turn it off for a child seat. The Splash added a FlareSide bed with flared rear fenders, and from 1994 Mazda sold rebadged Rangers as its B-Series.",
-      "Car and Driver timed a 1993 XLT with the 4.0-liter V6 at 8.9 seconds to 60 mph. US sales passed 300,000 a year for most of this generation, peaking at 344,744 in 1994."
+      "Car and Driver timed a 1993 XLT with the 4.0-liter V6 at 8.9 seconds to 60 mph. US sales passed 300,000 a year for most of this generation, peaking at 344,744 in 1994.",
+      "This generation also began the badge trick worth knowing: from 1994 the Mazda B-Series was this truck with a different grille, built on the same lines — a B2300 or B4000 is a Ranger in disguise, and it usually sells for less because nobody searches for it. Splash FlareSides have a small following; everything else trades on condition alone, mostly between $2,500 and $5,000."
     ],
     "articles": [],
     "photo": {"credit": "Ford"},
     "match": [
       "Ford Ranger"
-    ],
-    "guide": {"url": "/fitdrive/guides/ford-ranger/", "title": "The Ford Ranger Buyer's Guide", "blurb": "43 years in 7 chapters: the 1983–2011 classics, both modern generations, trims and towing, the Raptor, old against new, and the used checklist with the recalls."}
+    ]
   },
   {
     "id": "ford-ranger-3rd-gen",
@@ -27919,14 +27919,14 @@ const CARS = [
     "quick": "The last of the compact Rangers, 1998–2011: a longer cab, new front suspension, a 4-door SuperCab, and production that ended in St. Paul in December 2011.",
     "story": [
       "The 1998 Ranger had a longer cab, new front suspension in place of the Twin I-Beam, which let Ford lower the hood, and new styling. A 4-door SuperCab, with small rear-hinged back doors, followed for 1999, and Ford built a Ranger EV, its first electric vehicle made in the US, from 1998 to 2002. From 2001 the 4-cylinder was a 2.3-liter and the top engine a 4.0-liter overhead-cam V6 with 207 hp; a 3.0-liter V6 was offered until 2008. A 1998 XL regular cab started at $11,385, or $23,500 in 2026 dollars.",
-      "Car and Driver timed a 2001 Edge Plus SuperCab 4x4 at 8.1 seconds to 60 mph. 2011 was the last model year for retail sales; a short run of 2012 trucks for fleets ended production at the Twin Cities Assembly Plant in St. Paul, Minnesota, in December 2011, closing the plant after 86 years."
+      "Car and Driver timed a 2001 Edge Plus SuperCab 4x4 at 8.1 seconds to 60 mph. 2011 was the last model year for retail sales; a short run of 2012 trucks for fleets ended production at the Twin Cities Assembly Plant in St. Paul, Minnesota, in December 2011, closing the plant after 86 years.",
+      "Shopping one today starts with 2 conversations: the frame-rust inspection every classic compact gets, and the 4.0 SOHC's timing-chain history — the cassettes and tensioners are this engine's known weakness, so listen cold and ask for receipts. About $5,000 buys a clean 2WD; the FX4 Level II, with its Torsen differential and Bilsteins, is the collector call of the era and has pulled into the teens. The Mazda B-Series twin remains the same truck for less money."
     ],
     "articles": [],
     "photo": {"credit": "Ford"},
     "match": [
       "Ford Ranger"
-    ],
-    "guide": {"url": "/fitdrive/guides/ford-ranger/", "title": "The Ford Ranger Buyer's Guide", "blurb": "43 years in 7 chapters: the 1983–2011 classics, both modern generations, trims and towing, the Raptor, old against new, and the used checklist with the recalls."}
+    ]
   },
   {
     "id": "ford-ranger-4th-gen",
@@ -28040,7 +28040,7 @@ const CARS = [
     "match": [
       "Ford Ranger"
     ],
-    "guide": {"url": "/fitdrive/guides/ford-ranger/", "title": "The Ford Ranger Buyer's Guide", "blurb": "43 years in 7 chapters: the 1983–2011 classics, both modern generations, trims and towing, the Raptor, old against new, and the used checklist with the recalls."}
+    "guide": {"url": "/fitdrive/guides/ford-ranger/", "title": "The Ford Ranger Buyer's Guide", "blurb": "The modern Ranger, 2019–2026, in 6 chapters: both eras, the trim and towing ladder, the Raptor, the used checklist with the recalls, and old against new."}
   },
   {
     "id": "ford-ranger-5th-gen",
@@ -28130,7 +28130,7 @@ const CARS = [
     "match": [
       "Ford Ranger"
     ],
-    "guide": {"url": "/fitdrive/guides/ford-ranger/", "title": "The Ford Ranger Buyer's Guide", "blurb": "43 years in 7 chapters: the 1983–2011 classics, both modern generations, trims and towing, the Raptor, old against new, and the used checklist with the recalls."}
+    "guide": {"url": "/fitdrive/guides/ford-ranger/", "title": "The Ford Ranger Buyer's Guide", "blurb": "The modern Ranger, 2019–2026, in 6 chapters: both eras, the trim and towing ladder, the Raptor, the used checklist with the recalls, and old against new."}
   },
   {
     "id": "ford-ranger-raptor",
@@ -28177,7 +28177,7 @@ const CARS = [
       "Ford Ranger Raptor",
       "Ranger Raptor"
     ],
-    "guide": {"url": "/fitdrive/guides/ford-ranger/", "title": "The Ford Ranger Buyer's Guide", "blurb": "43 years in 7 chapters: the 1983–2011 classics, both modern generations, trims and towing, the Raptor, old against new, and the used checklist with the recalls."}
+    "guide": {"url": "/fitdrive/guides/ford-ranger/", "title": "The Ford Ranger Buyer's Guide", "blurb": "The modern Ranger, 2019–2026, in 6 chapters: both eras, the trim and towing ladder, the Raptor, the used checklist with the recalls, and old against new."}
   },
   {
     "id": "ford-mustang-1st-gen",

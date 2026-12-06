@@ -5,7 +5,7 @@ title: The $10,000 Generation Gap
 seo: Ford Ranger 2019–2023 vs 2024–2026: Old or New, Safety Ratings, Recalls, Which to Buy
 kicker: 2019–2023 vs 2024–2026 · Same name, different trucks
 dek: The old truck has the 6-foot bed and the depreciation curve; the new one has the V6, the cabin and the Raptor. The honest ledger, safety ratings included.
-photo: ch7-hero
+photo: ch6-hero
 stats: $35,245 = 2026 XL, new | 6-foot = the bed only the old SuperCab offers | 315 hp = 2.7 V6, new only | 4 = NHTSA overall stars, both generations
 ---
 The 2024 redesign split the Ranger story cleanly, and the used market prices the split at roughly $10,000 between comparable trucks on either side of it. Unusually, this isn't a case of new-does-everything-better: each generation holds something the other simply cannot offer, which makes the ledger worth reading before the test drives.

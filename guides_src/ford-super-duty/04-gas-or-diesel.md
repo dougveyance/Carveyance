@@ -22,6 +22,10 @@ Below that threshold, the 7.3 Godzilla makes a devastating case. It costs 5 figu
 
 Diesel ownership is a relationship: DEF by the gallon, fuel filters on schedule, and the CP4 high-pressure pump's known intolerance of water or bad fuel, which is why disciplined owners buy from busy stations and keep receipts — and why the pump has drawn owner lawsuits and, in late 2024, a biodiesel-deposit recall campaign across roughly 300,000 recent diesel trucks. Emissions-system repairs out of warranty are the big-ticket risk on any modern diesel, Ford's included. Gas ownership is a transaction: fuel, oil, plugs. Neither is wrong; they are different bills on different schedules. Price both over your real ownership horizon, then let the trailer cast the deciding vote.
 
+## 5 years, with real numbers
+
+Run the decision over an ownership horizon and the shape gets clearer. Take 15,000 miles a year, a third of it towing. The diesel burns less fuel per mile — call it 15 mpg blended against the gas truck's 12 — but diesel fuel usually costs more per gallon, so the annual fuel gap lands near $400–700 in the diesel's favor, not the thousands people assume. Against that, the diesel adds DEF (roughly $150–300 a year at working mileage), pricier oil changes, a fuel-filter habit, and the out-of-warranty emissions-repair risk that can erase years of fuel savings in one visit. Over 5 years the diesel's running-cost advantage is real but modest; what actually repays the $12,000 premium is the work itself — the grades, the exhaust brake, the composure at max weight — plus the resale rebate: heavy-duty diesels consistently return a 5-figure slice of their premium at sale, where the gas truck returns convenience you already spent. Tow heavy weekly and the diesel pencils. Tow monthly and it mostly doesn't, however good it sounds.
+
 [[chart:power26]]
 
 One more asymmetry worth naming: on the used market the gas trucks are usually the ones that led easy lives — plows and boat-haulers, not max-weight gooseneck rigs. When two trucks are priced the same, the Godzilla with light duty behind it is often the mechanically younger machine, whatever the odometers say.

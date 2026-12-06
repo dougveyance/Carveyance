@@ -14,7 +14,19 @@ Super Duty trim-shopping is simpler than it looks, because the ladder has kept t
 
 **XL** is vinyl floors, an 8-inch screen and steel wheels: the fleet truck, and the right answer more often than retail buyers admit, because every engine and tow package is available on it. The **STX Appearance Package** dresses one for private money. **XLT** adds the convenience layer — alloys, carpet, keyless entry — and is the volume private-buyer trim. **Lariat** is the comfort line: leather, the 12-inch screen, the B&O stereo, and most of the technology people actually use. **King Ranch** wraps it in saddle leather and standard 4-wheel drive; **Platinum** is the same money pointed at a more metropolitan look. Above all of it, the **Tremor package** (XLT and up) brings 35-inch tires and trail hardware, and **FX4** is the lighter-duty off-road kit available across the range.
 
+| Rung | 2026 start | What the step actually buys |
+|---|---|---|
+| XL | $45,975 | Vinyl floor, 8-inch screen, every engine and tow package on the order sheet |
+| XLT | $49,175 | Alloys, carpet, keyless entry, trailer brake controller — the convenience layer |
+| Lariat | $62,735 crew | Leather, the 12-inch screen, B&O audio, most of the camera and assist tech |
+| King Ranch | $78,075 | Saddle leather, standard 4x4, the ranch-office interior |
+| Platinum | $78,665 | Same money as King Ranch, pointed at chrome and the city |
+
 [[chart:price]]
+
+## Spec one like an owner
+
+A worked example makes the method concrete. Say the trailer is a 14,000-lb (6,350-kg) gooseneck stock trailer, loaded. Pin weight at 15 percent is about 2,100 lb (953 kg); add 4 adults and a hitch and the bed is carrying roughly 2,900 lb (1,315 kg) before the first bale goes in. A crew-cab diesel F-250's payload usually sits near 2,500–3,000 lb — meaning this buyer is an F-350 single-rear-wheel customer whatever the towing chart says, because the pin runs out the payload first. That single calculation, done in a parking lot with the door-jamb sticker, is worth more than every brochure Ford prints.
 
 ## F-250, F-350 or F-450
 

@@ -7,7 +7,7 @@ photo: hub-hero
 ---
 For decades, pickup buyers were offered the same bargain: more size, more engine, more capability and more money. The Maverick, unveiled on June 8, 2021, asked a less fashionable question: what if the truck were only as big as the job? It's a compact, 4-door pickup built on the same unibody platform as the Escape and the Bronco Sport, at the same plant in Hermosillo, Mexico, with a 4.5-foot bed and, at launch, a standard hybrid. It became America's most affordable pickup and, in 2025, a record seller, with 155,051 sold.
 
-Every Maverick so far belongs to the same generation, updated for 2025 with a new face, a 13.2-inch screen and hybrid all-wheel drive. This guide has 4 chapters. Start with the years you're shopping, or go straight to the checklist if you're about to look at one.
+Every Maverick so far belongs to the same generation, updated for 2025 with a new face, a 13.2-inch screen and hybrid all-wheel drive. This guide has 7 chapters: the 2 eras, the engine decision, the trim and towing ladder, the 2 specialists, the checklist and old against new. Start with the years you're shopping, or go straight to the checklist if you're about to look at one.
 
 ## Quick picks
 

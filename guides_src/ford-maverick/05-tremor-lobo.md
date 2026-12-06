@@ -5,7 +5,7 @@ title: Tremor and Lobo Take Separate Roads
 seo: Ford Maverick Tremor vs Lobo: Off-Road Package, Street Truck, 0–60, MPG, Prices and What to Check Used
 kicker: 2023–2026 · Maverick Tremor and Lobo
 dek: One is lifted for trails, the other lowered for corners. Both turn the Maverick into a specialist. Here's what each one gets and who should buy it.
-photo: ch3-hero
+photo: ch5-hero
 stats: 6.0 sec = 0–60 mph, 2023 Tremor, Car and Driver | 5.8 sec = 0–60 mph, 2025 Lobo, Car and Driver | 23 mpg = EPA combined, 2025 Tremor | 24 mpg = EPA combined, Lobo
 ---
 The Tremor and the Lobo point in opposite directions. The Tremor is for owners who value off-road geometry, traction hardware and underbody protection. The Lobo is a street truck: lower, firmer and quicker on a back road. Both make the Maverick a more specialized choice, and neither should be bought just because the badge sounds adventurous.
@@ -20,7 +20,7 @@ It isn't a substitute for a body-on-frame Bronco or Ranger, and a used one deser
 
 The Lobo arrived for 2025 as a performance street truck. It has the 2.0-liter EcoBoost with a 7-speed automatic and paddle shifters, in place of the other EcoBoosts' 8-speed, all-wheel drive with a twin-clutch rear drive unit, a lower ride height, retuned springs, shocks and steering, bigger brakes and 19-inch wheels. It also has a Lobo drive mode, meant for closed courses, that sharpens its cornering. Car and Driver ran a 2025 Lobo to 60 mph in 5.8 seconds, the quickest Maverick it has tested, and the EPA rates it at 24 mpg combined.
 
-[[photo:ch3-lobo]]
+[[photo:ch5-lobo]]
 
 ## Which one?
 

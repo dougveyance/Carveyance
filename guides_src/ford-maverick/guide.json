@@ -278,8 +278,14 @@
       "credit": "Ford",
       "alt": "A blue 2025 Ford Maverick Lobo parked in a dark warehouse"
     },
-    "ch6-hero": {},
-    "ch3-hero": {},
+    "ch6-hero": {
+      "credit": "Ford",
+      "alt": "A Maverick's open bed with the tailgate down, loaded with gear, FX4 badge on the fender"
+    },
+    "ch3-hero": {
+      "credit": "Ford",
+      "alt": "A Maverick XLT FX4 in Desert Sand on a forest trail"
+    },
     "ch4-hero": {
       "want": "A Maverick towing",
       "credit": "Ford",
@@ -288,6 +294,10 @@
     "ch7-hero": {
       "credit": "Ford",
       "alt": "A red 2026 Ford Maverick Lariat, the updated face, studio view"
+    },
+    "ch5-sv300t": {
+      "credit": "Ford",
+      "alt": "Two Maverick SV300T trucks on a racetrack, blue leading gray"
     }
   },
   "find": {
@@ -344,7 +354,11 @@
         "street truck",
         "off-road package",
         "7-speed",
-        "twin-clutch"
+        "twin-clutch",
+        "SV300T",
+        "Custom Garage",
+        "300 hp",
+        "street truck package"
       ],
       "used-checklist": [
         "used",

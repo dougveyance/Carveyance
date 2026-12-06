@@ -14,6 +14,14 @@ The Maverick's ladder is short and legible: 3 regular trims, 2 specialists, ever
 
 **XL** is the honest work truck: steel wheels, the full 13.2-inch screen anyway, and every powertrain available. It's the FitDrive value pick for anyone who buys the Maverick for what it does. **XLT** adds alloys, cruise refinements and the small conveniences for about $2,500, and it's the volume choice. **Lariat** brings heated seats, nicer trim and standard all-wheel drive, but at $38,090 it crosses the line where a Ranger XLT enters the conversation — buy it for the equipment, not the badge. On XL and XLT, Ford's annual engine shuffle matters: for 2026 the hybrid is standard and the EcoBoost is a $1,000 discount, so identical-looking trucks can hide different window stickers.
 
+| Rung | 2026 start | What the step actually buys |
+|---|---|---|
+| XL | $28,145 | Steel wheels, the full 13.2-inch screen, every powertrain — the honest truck |
+| XLT | $30,645 | Alloys, cruise refinements, the small conveniences; the volume pick |
+| Lariat | $38,090 | Heated seats, nicer trim, standard all-wheel drive — equipment, not badge |
+| Lobo | $35,930 | The street truck: lowered, 7-speed with paddles, bigger brakes |
+| Tremor | $40,645 | The trail truck: twin-clutch rear drive unit, clearance, skid plates |
+
 [[chart:price]]
 
 ## The 2 specialists

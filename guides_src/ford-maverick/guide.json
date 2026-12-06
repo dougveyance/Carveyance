@@ -270,31 +270,24 @@
       "alt": "The front seats and dashboard of a 2025 Ford Maverick Lariat"
     },
     "ch5-hero": {
-      "want": "Maverick Tremors",
       "credit": "Ford",
-      "alt": "A Ford Maverick Tremor lined up with Ranger, F-150 and Super Duty Tremor pickups on a dirt hillside"
+      "alt": "A 2026 Ford Maverick Tremor in black with gold accents"
     },
     "ch5-lobo": {
       "want": "A Maverick Lobo",
       "credit": "Ford",
       "alt": "A blue 2025 Ford Maverick Lobo parked in a dark warehouse"
     },
-    "ch6-hero": {
+    "ch6-hero": {},
+    "ch3-hero": {},
+    "ch4-hero": {
       "want": "A Maverick towing",
       "credit": "Ford",
       "alt": "A green 2025 Ford Maverick towing an Airstream trailer"
     },
-    "ch3-hero": {
-      "credit": "Ford",
-      "alt": "A Ford Maverick Hybrid XLT parked at a trailhead"
-    },
-    "ch4-hero": {
-      "credit": "Ford",
-      "alt": "A 2026 Ford Maverick Lariat parked in the city"
-    },
     "ch7-hero": {
       "credit": "Ford",
-      "alt": "A 2026 Ford Maverick Lariat from the rear, tailgate in view"
+      "alt": "A red 2026 Ford Maverick Lariat, the updated face, studio view"
     }
   },
   "find": {

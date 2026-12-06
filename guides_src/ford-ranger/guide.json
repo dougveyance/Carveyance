@@ -5,7 +5,7 @@
   "years": "2019–2026",
   "byline": "Diana Chambers",
   "published": "2026-11-18",
-  "updated": "2026-11-18",
+  "updated": "2026-12-05",
   "cars": [
     "ford-ranger-4th-gen",
     "ford-ranger-5th-gen",
@@ -17,8 +17,10 @@
   "chapters": [
     "2019-2023",
     "2024-2026",
+    "trims-and-towing",
     "raptor",
-    "used-checklist"
+    "used-checklist",
+    "old-or-new"
   ],
   "series": {
     "a19s": {
@@ -177,7 +179,7 @@
     "tow": {
       "n": 4,
       "title": "How much it can tow, 2026",
-      "sub": "Ford's maximum towing ratings, in kilograms, with pounds in parentheses. Each applies only to specific configurations.",
+      "sub": "Ford's maximum towing ratings, in pounds, with kilograms in parentheses. Each applies only to specific configurations.",
       "source": "Ford 2026 Ranger towing guide",
       "bars": [
         [
@@ -247,14 +249,21 @@
       "alt": "The dashboard and center touchscreen of a 2025 Ford Ranger Lariat"
     },
     "ch3-hero": {
+      "credit": "Ford",
+      "alt": "A 2025 Ford Ranger Lariat with the FX4 package"
+    },
+    "ch4-hero": {
       "want": "A Ranger Raptor",
       "credit": "Ford",
       "alt": "A green 2026 Ford Ranger Raptor kicking up dust on a hillside"
     },
-    "ch4-hero": {
-      "want": "A Ranger towing",
+    "ch5-hero": {
       "credit": "Ford",
-      "alt": "A 2025 Ford Ranger Lariat FX4 towing a camper trailer"
+      "alt": "A mid-1990s Ford Ranger XLT SuperCab in the hills, period press photo"
+    },
+    "ch6-hero": {
+      "credit": "Ford",
+      "alt": "A 2026 Ford Ranger Lariat in Desert Sand"
     }
   },
   "find": {
@@ -320,6 +329,23 @@
         "shifter",
         "towing",
         "4x4"
+      ],
+      "trims-and-towing": [
+        "XL",
+        "XLT",
+        "Lariat",
+        "trims",
+        "FX4",
+        "towing",
+        "payload",
+        "7500"
+      ],
+      "old-or-new": [
+        "old or new",
+        "2023 vs 2024",
+        "safety",
+        "which year",
+        "SuperCab or SuperCrew"
       ]
     }
   }

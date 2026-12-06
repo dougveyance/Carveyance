@@ -5,7 +5,7 @@ title: Raptor Is a Different Animal
 seo: Ford Ranger Raptor Review (2024–2026): 405 hp, FOX Shocks, 0–60, Towing, Price and What to Check Used
 kicker: 2024–2026 · Ranger Raptor · 3.0-liter twin-turbo V6
 dek: The first Ranger Raptor sold in America is built to cross rough ground fast. What it adds, what it gives up and who should buy one.
-photo: ch3-hero
+photo: ch4-hero
 stats: 405 hp = Power | 5.3 sec = 0–60 mph, 2024, Car and Driver | 5,510 lb = Tows up to (2,499 kg) | 17 mpg = EPA combined
 ---
 Ford had sold a Ranger Raptor in other countries for years. The 2024 redesign finally brought one to America, built alongside the other Rangers in Wayne, Michigan. It isn't a Ranger with bigger tires. Its suspension, engine, ride height and off-road hardware are designed to absorb rough terrain quickly and with control, and the trade-offs are real.
@@ -13,6 +13,10 @@ Ford had sold a Ranger Raptor in other countries for years. The 2024 redesign fi
 ## What the Raptor adds
 
 The Raptor has a 3.0-liter twin-turbo V6 rated at 405 hp and 430 lb-ft, with the 10-speed automatic and 4-wheel drive. It rides on FOX Live Valve internal-bypass shocks, 2.5 inches in diameter, and Ford reinforced the front frame rails, the front shock towers, the rear shock brackets and the suspension mounting points to take the punishment. It has its own body with a "FORD" grille and flared fenders, and its own interior with sport seats and orange accents. Trail Control, an off-road cruise control, is standard.
+
+## The hardware under the shriek
+
+The money is in the parts list. The Raptor rides on Fox Live Valve dampers that read the terrain and adjust in milliseconds, long-travel suspension at both ends, locking differentials front and rear, and 33-inch BFGoodrich all-terrains on reinforced mounts — hardware the regular Ranger's frame was redesigned to accept rather than bolt-on garnish. Trail Turn Assist drags the inside rear brake to pivot the truck around switchbacks, and the drive modes run from quiet street settings to Baja, which holds the turbos spooled between corners. None of it is subtle, and none of it is for show.
 
 ## Performance
 

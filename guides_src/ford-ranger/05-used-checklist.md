@@ -5,7 +5,7 @@ title: The Midsize-Truck Reality Check
 seo: Used Ford Ranger Buying Checklist (2019–2026): Years, Recalls, 10-Speed, 4x4 and Towing Checks and What to Pay
 kicker: 2019–2026 · The used Ranger checklist
 dek: Decide which Ranger you need, then put it on a lift. What to test, what to look for underneath and the recalls to check.
-photo: ch4-hero
+photo: ch5-hero
 ---
 A Ranger's first decision isn't the color or the trim. It's whether you need the 2019–2023 SuperCab's 6-foot bed, the newer truck's cabin, the stronger 2.7-liter V6 or the specialized Raptor. Write down the heaviest loaded trailer you'll pull and how many people will regularly ride in the back. If the numbers don't work, moving up to an F-150 may cost less than modifying the wrong truck. On the other hand, a Ranger is easier to live with in parking garages and tight driveways than a full-size pickup.
 
@@ -13,6 +13,7 @@ A Ranger's first decision isn't the color or the trim. It's whether you need the
 
 | Model years | What they are | Watch for |
 |---|---|---|
+| 1983–2011 | The classic compacts — outside this guide's window | Frame and cab-mount rust above all, and the 4.0 SOHC timing-chain history. Their [Index cards](/cars/ford-ranger-3rd-gen/) carry the era |
 | 2019 | Return of the Ranger | Shifter can leave Park without the brake (19V071). Shifter cable bracket (19V366). Blower motor (19V726, 20V137). Rear light connectors (19V839) |
 | 2020 | Carryover | Shift cable clip (20V197). SuperCab seat belts and head restraints (21V811, 21V765) |
 | 2021 | Tremor package | Cruise-control radar alignment (21V982). SuperCab seat belts (21V811) |
@@ -51,6 +52,10 @@ Ask for the maintenance history with dates and mileage, the original window stic
 ## Walk away if
 
 The truck has a branded title, flood damage, a bent or patched frame, a transmission that slips or bangs into gear, a 4x4 system that won't engage, or towing wiring nobody can explain. Walk away from any seller who won't allow an independent inspection.
+
+## What ownership actually costs
+
+The purchase price is the headline; the running costs are the fine print worth reading first. Fuel is arithmetic: at 12,000 miles a year and $3.20 a gallon, a 22-mpg 2.3 truck burns about $1,745 a year, the 20-mpg 2.7 V6 about $1,920, and the 17-mpg Raptor about $2,260 — a $500-a-year spread between the gentlest and wildest Rangers, all on regular fuel. Insurance sits in the cheap midsize-truck band for XL through Lariat and steps up for the Raptor, as anything with a 405-hp badge does. Tires are the quiet one: ordinary Rangers wear ordinary 17- or 18-inch rubber, while the Raptor's 33-inch BFGoodrich all-terrains run several hundred dollars more a set and wear faster driven the way the truck invites. Budget the 10-speed's fluid service when the maintenance schedule calls for it, and treat it as a point of negotiation when the seller can't show it was done.
 
 ## What is it worth?
 

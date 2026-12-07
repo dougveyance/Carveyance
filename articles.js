@@ -60,6 +60,162 @@ const MOST_READ = [];
 
 const ARTICLES = [
   {
+    "slug": "industry-brief-2026-12-07",
+    "seoTitle": "Car News: Ford's Carbon Monoxide Recall, Ford Leaves Cologne, Europe Caps Hybrid Imports",
+    "title": "The Industry Brief: A Recall Without a Fix, Ford Leaves Cologne and Europe Caps Hybrid Imports",
+    "subtitle": "8 stories that mattered from November 30 to December 6, ranked and weighed",
+    "category": "News",
+    "date": "2026-12-07",
+    "readTime": "23 min",
+    "blurb": "Ford recalls 704,152 Escapes and Bronco Sports over carbon monoxide leaks with no fix until August 2027, and says it will stop building cars in Cologne in 2028 as Mercedes keeps its German plants open with longer hours. Europe's quotas on imported hybrids take effect, Tesla switches on its self-driving software in China under a new name, Motional goes driverless on Uber in Las Vegas, November sales slip as hybrids climb, Hyundai opens an EV plant on its old test track and Kia prices the Seltos Hybrid under $30,000. Every story carries a status line.",
+    "image": "/assets/images/industry-brief-2026-12-07.jpg",
+    "vehicles": [
+      "Ford Bronco Sport",
+      "Ford Escape",
+      "Ford Explorer EV",
+      "Ford Capri",
+      "Jaecoo 7",
+      "Tesla Model Y",
+      "Tesla Model 3",
+      "Tesla Cybercab",
+      "Hyundai Ioniq 5",
+      "Ford F-150 Lightning",
+      "Honda CR-V Hybrid",
+      "Genesis GV90",
+      "Kia Seltos Hybrid",
+      "Kia Niro",
+      "Toyota Corolla Cross Hybrid",
+      "Jeep Compass",
+      "Porsche Panamera",
+      "Porsche 911",
+      "Ford Explorer",
+      "Rivian R1S",
+      "Rivian R1T",
+      "Skoda Octavia",
+      "Volvo EX60",
+      "Toyota Camry",
+      "Gordon Murray S1",
+      "Ford F-250"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "no-fix-yet",
+    "seoTitle": "Ford Escape and Bronco Sport Carbon Monoxide Recall: What Owners Should Do",
+    "title": "There's No Fix Yet for Ford's Carbon Monoxide Recall. Here's What to Do Until There Is.",
+    "subtitle": "Ford is recalling 704,152 Escapes and Bronco Sports because a crack in the exhaust can let carbon monoxide into the cabin, and the repair isn't expected until August 2027. What the defect is, which SUVs are affected, what the timeline in Ford's filing shows and how to stay safe in the meantime.",
+    "category": "Advice & Tips",
+    "date": "2026-12-07",
+    "readTime": "6 min",
+    "blurb": "Ford is recalling 433,973 Bronco Sports and 270,179 Escapes with the 1.5-liter engine because a cracked catalytic converter can let carbon monoxide into the cabin, and it doesn't expect a fix until August 2027. What the defect is, what Ford knew and when, and what to do until there's a fix.",
+    "image": "/assets/images/no-fix-yet.jpg",
+    "vehicles": [
+      "Ford Bronco Sport",
+      "Ford Escape"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "two-ev-factories",
+    "seoTitle": "Ford Closes Its Cologne EV Plant as Hyundai Opens One in Ulsan",
+    "title": "Ford Is Closing an EV Factory. Hyundai Just Opened One.",
+    "subtitle": "On December 1, Ford said its Cologne plant, rebuilt for electric cars in 2023, will stop building cars in 2028. 2 days later, Hyundai opened a new EV plant in Ulsan, South Korea. Read together, the 2 decisions say less about whether EVs are working than about what it takes to build them profitably.",
+    "category": "Opinions",
+    "date": "2026-12-07",
+    "readTime": "5 min",
+    "blurb": "Ford will end car production at its Cologne EV plant, rebuilt for $2 billion in 2023, in June 2028. 2 days later, Hyundai opened a 200,000-car EV plant in Ulsan that starts with the Genesis GV90. What each company bet on, and why the lesson isn't that EVs failed in one place and worked in the other.",
+    "image": "/assets/images/two-ev-factories.jpg",
+    "vehicles": [
+      "Ford Explorer EV",
+      "Ford Capri",
+      "Volkswagen ID.4",
+      "Skoda Enyaq",
+      "Genesis GV90"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "the-hybrid-quota",
+    "seoTitle": "EU Hybrid Import Quotas Explained: Who's Capped and Who Builds Around It",
+    "title": "Europe Capped Imported Hybrids. Here's Who It Hits and Who Builds Around It.",
+    "subtitle": "Since December 1, every hybrid imported into the European Union counts against a quota, whether it's built in China, Japan, Britain, Türkiye or the United States. How the limits work, why they cover far more than Chinese cars, and why the factories inside the EU just became more valuable.",
+    "category": "How It Works",
+    "date": "2026-12-07",
+    "readTime": "6 min",
+    "blurb": "Europe's provisional quotas on imported hybrids took effect December 1 and cover full, plug-in and mild hybrids from every country. China gets 191,780 cars through June 18, 2027, Japan 170,889 and Britain 105,402. Who the quota hits, including European brands that build outside the EU, and who's building around it.",
+    "image": "/assets/images/the-hybrid-quota.jpg",
+    "vehicles": [
+      "Jaecoo 7",
+      "Fiat Grande Panda",
+      "Dacia Jogger",
+      "Peugeot 208",
+      "Renault Clio",
+      "Toyota C-HR",
+      "Toyota Corolla",
+      "Toyota Prius"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "tesla-catches-up-in-china",
+    "seoTitle": "Tesla Assisted Driving in China vs. BYD God's Eye and Huawei ADS",
+    "title": "Tesla's Self-Driving Software Reaches China, Where It Has to Catch Up",
+    "subtitle": "On December 4, Tesla began switching on Tesla Assisted Driving, its renamed FSD, for city streets in China. In America, Tesla's software is the system others are measured against. In China, BYD made its own system standard on cheap cars nearly 2 years ago, and Huawei's runs on a whole alliance of brands. How they compare, and what China's rules changed.",
+    "category": "Comparisons",
+    "date": "2026-12-07",
+    "readTime": "5 min",
+    "blurb": "Tesla switched on Tesla Assisted Driving, its renamed FSD, for city streets in China on December 4, at 64,000 yuan (about $9,600) with a driver supervising. BYD made its God's Eye system standard on 21 models in 2025, and Huawei's ADS runs on 5 brands. How Tesla compares, and where it stands.",
+    "image": "/assets/images/tesla-catches-up-in-china.jpg",
+    "vehicles": [
+      "Tesla Model Y",
+      "Tesla Model 3",
+      "BYD Seagull",
+      "Yangwang U8"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "not-all-hybrids-are-alike",
+    "seoTitle": "How Hybrids Work: Toyota, Honda, Nissan e-Power, Hyundai and Kia Compared",
+    "title": "Not All Hybrids Work the Same Way",
+    "subtitle": "Hybrids made up 15.8% of US sales through November, and the badge covers at least 4 different machines. How Toyota's, Honda's, Nissan's and Hyundai and Kia's systems split the work between engine and motor, where Škoda's new one fits, and what the difference means when you drive one.",
+    "category": "How It Works",
+    "date": "2026-12-07",
+    "readTime": "6 min",
+    "blurb": "Hybrids were 15.8% of US sales through November, and the badge covers 4 different machines. How Hyundai and Kia's parallel hybrids, Toyota's power-split system, Honda's and Škoda's clutched series hybrids and Nissan's e-Power split the work, and how each one feels to drive.",
+    "image": "/assets/images/not-all-hybrids-are-alike.jpg",
+    "vehicles": [
+      "Toyota Prius",
+      "Kia Seltos Hybrid",
+      "Kia Niro",
+      "Subaru Crosstrek Hybrid",
+      "Toyota Corolla Cross Hybrid",
+      "Nissan Rogue Hybrid",
+      "Nissan Note e-Power",
+      "Skoda Octavia",
+      "Fiat Grande Panda"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "the-30000-hybrid-suv",
+    "seoTitle": "Kia Seltos Hybrid vs. Niro, Corolla Cross Hybrid and Crosstrek Hybrid",
+    "title": "The $30,000 Hybrid SUV Is Back. Which One Should You Buy?",
+    "subtitle": "Kia priced the 2027 Seltos Hybrid on December 4 at $28,390 before destination, with 43 mpg. Here's how it stacks up against the 3 small hybrid SUVs it will be shopped against, the Kia Niro, the Toyota Corolla Cross Hybrid and the Subaru Crosstrek Hybrid, and which one fits which driver.",
+    "category": "Comparisons",
+    "date": "2026-12-07",
+    "readTime": "5 min",
+    "blurb": "Kia's 2027 Seltos Hybrid starts at $28,390 before destination and gets 43 mpg with front-wheel drive. We compare it with the Kia Niro, the Toyota Corolla Cross Hybrid and the Subaru Crosstrek Hybrid on price, power, mileage and all-wheel drive, and say which one fits which driver.",
+    "image": "/assets/images/the-30000-hybrid-suv.jpg",
+    "vehicles": [
+      "Kia Seltos Hybrid",
+      "Kia Niro",
+      "Toyota Corolla Cross Hybrid",
+      "Subaru Crosstrek Hybrid"
+    ],
+    "featured": false
+  },
+  {
     "slug": "industry-brief-2026-11-30",
     "seoTitle": "Car News: Waymo Off the Freeway, a Proposed Braking-Rule Delay, Europe's Plug-In Hybrid Plan",
     "title": "The Industry Brief: Waymo Pulls Off the Freeway, NHTSA Proposes a Braking Delay and Europe Moves to Freeze Its Plug-In Hybrid Rule",

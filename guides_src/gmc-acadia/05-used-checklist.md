@@ -12,6 +12,10 @@ Start with whichever engine you are buying. The 3.6 V6 (2017–2023) is a strong
 
 Transmissions next. The 6-speed (2017–2019) occasionally thumps on low-speed downshifts — annoying, rarely terminal. The 9-speed (2020–2023) launched with software that made it lurch in traffic; GM issued updates, and a test drive tells you in 10 minutes whether this car got them. The 8-speed behind the 2.5 turbo has been quiet so far.
 
+## The hour, in order
+
+Cold start with a listen for chain rattle on a V6, then the dipstick and the service file — on the 3.6, oil-change intervals are the whole timing-chain story, and a stretched chain announces itself as a cold-start rattle and a check-engine light long before it's a disaster. Then the warm drive: 6-speed or 9-speed manners, every mode on AWD. Then the shift-to-park wiggle test below, the VIN at NHTSA — the 23V334 air-bag recall first — and the paper.
+
 ## Shift to park, the generation's signature nuisance
 
 On 2017–2019 cars, the dash may demand "Shift to Park" when the lever is already in park, refusing to shut the car down until the lever is wiggled — sometimes for minutes. It is a worn shifter microswitch and harness, not a transmission fault. GM's service bulletin 19-NA-206 (which replaced 18-NA-297) covers the fix — a jumper harness or a replacement shift control assembly, about 1.4 hours of labor — and the 2017–2018 cars drew a class-action lawsuit over it. The 2020 refresh retired the lever for push-buttons and ended the saga. On any 2017–2019 car: trigger it yourself by shifting to park and switching off a few times, and ask for the repair order showing the bulletin was done. Unfixed, it is a cheap repair to negotiate with; undisclosed, it tells you how the car was maintained.

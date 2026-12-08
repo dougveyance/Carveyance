@@ -35,9 +35,13 @@ Which one is better depends on what your third row does for a living. This guide
 
 To see the generations head to head on one screen, [compare them side by side](/cars/compare/?ids=gmc-acadia-1st-gen,gmc-acadia-2nd-gen,gmc-acadia-3rd-gen).
 
+## The classics, 2007–2016
+
+The original Acadia lives in the Index: the [2007–2016 first generation](/cars/gmc-acadia-1st-gen/), the full-size crossover that carried 3 rows before the nameplate's 2017 shrink — and the reason the 2024 car growing back felt like a homecoming. FitDrive's shop links cover roughly the last decade of vehicles, so the early cars are a private-market hunt — the card carries the era.
+
 ## The rivals
 
-The 3-row rivals have guides here: the [Ford Explorer guide](/fitdrive/guides/ford-explorer/) and the [Toyota Highlander guide](/fitdrive/guides/toyota-highlander/). [See the current generations side by side](/cars/compare/?ids=gmc-acadia-3rd-gen,ford-explorer-6th-gen,toyota-highlander-xu70) with live Index data.
+The 3-row rivals have guides here: the [Ford Explorer guide](/fitdrive/guides/ford-explorer/) and the [Toyota Highlander guide](/fitdrive/guides/toyota-highlander/). The mechanical twin wears a bowtie — the [Chevrolet Traverse](/cars/chevrolet-traverse-3rd-gen/) card carries the same bones at friendlier stickers. [See the current generations side by side](/cars/compare/?ids=gmc-acadia-3rd-gen,ford-explorer-6th-gen,toyota-highlander-xu70) with live Index data.
 
 ## Sources
 

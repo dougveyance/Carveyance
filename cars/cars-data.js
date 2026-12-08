@@ -20809,7 +20809,11 @@ const CARS_INDEX = [
    "id": "ford-ranger-5th-gen",
    "name": "Ford Ranger (fifth generation)"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/ford-ranger-4th-gen.jpg?v=dc968afd",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "ford-ranger-5th-gen",

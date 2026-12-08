@@ -28036,7 +28036,7 @@ const CARS = [
       "Car and Driver ran a rear-drive XL SuperCab to 60 mph in 6.0 seconds and an FX4 SuperCrew 4x4 in 6.5. A Tremor off-road package arrived for 2021. US sales peaked at 101,486 in 2020, and this was the last Ranger sold in America with an extended cab."
     ],
     "articles": [],
-    "photo": {"credit": "Ford"},
+    "photo": {"credit": "Carveyance", "caption": "A 2019–2023 Ranger XLT FX4 crew cab in Lightning Blue"},
     "match": [
       "Ford Ranger"
     ],

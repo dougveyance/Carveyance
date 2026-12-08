@@ -70845,7 +70845,7 @@ const CARS = [
     "shop": null,
     "body": "2-door muscle coupe, the only one of its era with a usable back seat and trunk",
     "engine": "3.6 V6, 5.7 and 6.4 Hemi V8s, supercharged 6.2s to 1,025 hp",
-    "drive": "Rear-wheel drive; AWD on the V6 GT",
+    "drive": "Rear- or all-wheel drive",
     "gearbox": "8-speed automatic or 6-speed manual",
     "specsFor": "2023 Challenger R/T Scat Pack, 6.4 Hemi",
     "power": {"hp": 485, "note": "392 Hemi, 475 lb-ft; Hellcats ran 707–807, the 2023 Demon 170 made 1,025 on E85", "src": "https://en.wikipedia.org/wiki/Dodge_Challenger"},
@@ -70894,7 +70894,7 @@ const CARS = [
         "name": "SRT Hellcat / Demon",
         "power": {
           "hp": 807,
-          "note": "Supercharged 6.2; 707 in 2015, 1,025 for the 2023 Demon 170 on E85"
+          "note": "Supercharged 6.2, Redeye spec; the 2015 original made 707, the 2023 Demon 170 1,025 on E85"
         },
         "mpg": {
           "combined": 15,

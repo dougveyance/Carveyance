@@ -45920,7 +45920,7 @@ const CARS_INDEX = [
   "latest": "",
   "ownDates": [],
   "dates": [],
-  "drive": "Rear-wheel drive; AWD on the V6 GT",
+  "drive": "Rear- or all-wheel drive",
   "gearbox": "8-speed automatic or 6-speed manual",
   "specsFor": "2023 Challenger R/T Scat Pack, 6.4 Hemi",
   "guide": null,

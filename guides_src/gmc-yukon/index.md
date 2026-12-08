@@ -36,9 +36,13 @@ This guide has 6 chapters — the 2 generations, the space-and-third-row math (i
 
 To see the generations head to head on one screen, [compare them side by side](/cars/compare/?ids=gmc-yukon-k2xx,gmc-yukon-t1xx).
 
+## The classics, 1992–2014
+
+Three earlier Yukons live in the Index, card by card: the [1992–1999 GMT400](/cars/gmc-yukon-gmt400/) that put the name on its own truck, the [2000–2006 GMT800](/cars/gmc-yukon-gmt800/) that invented the Denali economy, and the [2007–2014 GMT900](/cars/gmc-yukon-gmt900/). FitDrive's shop links cover roughly the last decade of trucks, so the early ones are a private-market hunt — the cards carry each era.
+
 ## The rivals
 
-The full-size rivals have guides here: the [Ford Expedition guide](/fitdrive/guides/ford-expedition/) and the [Toyota Sequoia guide](/fitdrive/guides/toyota-sequoia/). [See the current generations side by side](/cars/compare/?ids=gmc-yukon-t1xx,ford-expedition-5th-gen,toyota-sequoia-xk80) with live Index data.
+The full-size rivals have guides here: the [Ford Expedition guide](/fitdrive/guides/ford-expedition/) and the [Toyota Sequoia guide](/fitdrive/guides/toyota-sequoia/). The mechanical twins wear bowties — the [Chevrolet Tahoe](/cars/chevrolet-tahoe-t1xx/) and [Suburban](/cars/chevrolet-suburban-t1xx/) cards carry the same bones at friendlier stickers — and the [Jeep Wagoneer](/cars/jeep-wagoneer-ws/) card rounds out the class. [See the current generations side by side](/cars/compare/?ids=gmc-yukon-t1xx,ford-expedition-5th-gen,toyota-sequoia-xk80) with live Index data.
 
 ## Sources
 

@@ -60,6 +60,58 @@ const MOST_READ = [];
 
 const ARTICLES = [
   {
+    "slug": "the-brick-that-learned-to-fly",
+    "seoTitle": "Volvo 242 Turbo: The Flying Brick That Won Europe in 1985",
+    "title": "Volvo 242 Turbo: The Brick That Learned to Fly",
+    "subtitle": "In 1985, a turbocharged Volvo 2-door beat V8s and straight sixes to become champion of Europe, a year after Volvo stopped building it and with a homologation batch that mostly didn't exist",
+    "category": "Reviews",
+    "date": "2026-12-08",
+    "readTime": "16 min",
+    "blurb": "The most sensible car company in the world won the 1985 European Touring Car Championship with a square 2-door family sedan, a 2.1-liter turbocharged 4-cylinder and a very creative reading of the rulebook. What the 242 Turbo was like to drive, how 500 Evolution cars mostly didn't exist, and why it deserved better.",
+    "image": "/assets/images/the-brick-that-learned-to-fly.jpg",
+    "vehicles": [
+      "Volvo 242 Turbo",
+      "Volvo 242",
+      "Volvo 240",
+      "Volvo 245 Turbo",
+      "Volvo 240 Turbo Evolution",
+      "Saab 99 Turbo",
+      "Saab 900 Turbo",
+      "BMW 528i",
+      "Audi 5000 Turbo",
+      "Jaguar XJ-S",
+      "Rover Vitesse",
+      "BMW 6 Series (E24)",
+      "Ford Sierra RS Cosworth"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "one-win-was-enough",
+    "seoTitle": "Talbot Sunbeam Lotus: The 1981 Rally Champion With One Win",
+    "title": "Talbot Sunbeam Lotus: One Win Was Enough",
+    "subtitle": "In 1981, a little British hatchback became world rally champion with a single victory, months after the factory that built it had shut its doors",
+    "category": "Reviews",
+    "date": "2026-12-08",
+    "readTime": "19 min",
+    "blurb": "Talbot won the 1981 World Rally Championship for manufacturers with exactly 1 victory, and by the time the trophy arrived, the Linwood plant that built the Sunbeam Lotus had closed. A Lotus twin-cam in a family hatchback, a 520-mile assembly line, and why it deserved better.",
+    "image": "/assets/images/one-win-was-enough.jpg",
+    "vehicles": [
+      "Talbot Sunbeam Lotus",
+      "Chrysler Sunbeam",
+      "Talbot Horizon",
+      "Volkswagen Golf GTI (Mk1)",
+      "Ford Escort RS1800",
+      "Ford Escort RS2000",
+      "Vauxhall Chevette HS",
+      "Lancia Delta HF 4WD",
+      "Renault 5 Alpine",
+      "Audi Quattro",
+      "Peugeot 205 Turbo 16"
+    ],
+    "featured": false
+  },
+  {
     "slug": "industry-brief-2026-12-07",
     "seoTitle": "Car News: Ford's Carbon Monoxide Recall, Ford Leaves Cologne, Europe Caps Hybrid Imports",
     "title": "The Industry Brief: A Recall Without a Fix, Ford Leaves Cologne and Europe Caps Hybrid Imports",

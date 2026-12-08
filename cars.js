@@ -70732,5 +70732,200 @@ const CARS = [
     "match": [
       "Chevrolet Silverado"
     ]
+  },
+  {
+    "id": "chevrolet-camaro-6th-gen",
+    "family": {"id": "chevrolet-camaro-6th-gen", "name": "Chevrolet Camaro (sixth generation)"},
+    "name": "Chevrolet Camaro (sixth generation)",
+    "aka": [
+      "Camaro",
+      "SS",
+      "ZL1",
+      "1LE"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Lansing, Michigan)",
+    "country": "United States",
+    "years": "2016–2024",
+    "start": 2016,
+    "end": 2024,
+    "shop": null,
+    "body": "2-door muscle coupe or convertible on GM's Alpha platform",
+    "engine": "2.0 turbo 4, 3.6 V6, 6.2 V8, supercharged 6.2 V8",
+    "drive": "Rear-wheel drive",
+    "gearbox": "6-speed manual or 8- and 10-speed automatics",
+    "specsFor": "2024 Camaro SS coupe, 6.2 V8",
+    "power": {"hp": 455, "note": "LT1 6.2 V8, 455 lb-ft; the ZL1's supercharged LT4 makes 650", "src": "https://en.wikipedia.org/wiki/Chevrolet_Camaro_(sixth_generation)"},
+    "weight": {"kg": 1671, "lb": 3685, "note": "Curb weight, SS manual coupe, approximate"},
+    "zero60": {"sec": 4.0, "kind": "estimated", "note": "Independent tests of the 10-speed SS cluster around 4.0; the ZL1 runs the mid 3s"},
+    "top": {"na": "No verified figure published for the SS; GM claimed 198 mph for the ZL1"},
+    "mpg": {"combined": 19, "unit": "mpg", "kind": "epa", "note": "SS automatic; the 2.0 turbo rates 25", "src": "https://www.fueleconomy.gov/"},
+    "built": {"na": "Built at Lansing Grand River through December 2024; GM doesn't publish a generation total"},
+    "versions": [
+      {
+        "name": "SS / LT1",
+        "power": {
+          "hp": 455,
+          "note": "6.2 LT1 V8"
+        },
+        "detail": "The volume V8; the 2021-on LT1 trim brought it to a lower sticker"
+      },
+      {
+        "name": "1LS / LT",
+        "power": {
+          "hp": 275,
+          "note": "2.0 turbo; the 3.6 V6 makes 335"
+        },
+        "mpg": {
+          "combined": 25,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "2.0 turbo automatic"
+        },
+        "detail": "The handling-first entry on the same chassis"
+      },
+      {
+        "name": "ZL1",
+        "power": {
+          "hp": 650,
+          "note": "Supercharged 6.2 LT4, 650 lb-ft"
+        },
+        "mpg": {
+          "combined": 16,
+          "unit": "mpg",
+          "kind": "epa"
+        },
+        "detail": "With the 1LE package, one of the great track cars of its era"
+      }
+    ],
+    "predecessor": {"name": "Chevrolet Camaro (fifth generation)", "id": null},
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Ford Mustang (sixth generation)",
+        "id": "ford-mustang-6th-gen"
+      },
+      {
+        "name": "Ford Mustang (seventh generation)",
+        "id": "ford-mustang-7th-gen"
+      },
+      {
+        "name": "Dodge Challenger (LC)",
+        "id": "dodge-challenger-lc"
+      }
+    ],
+    "quick": "The best-handling pony car of its era, 2016–2024: GM's Alpha chassis under 4 engines from a 275-hp turbo 4 to the 650-hp ZL1 — retired without a successor, which the used market has started pricing in.",
+    "story": [
+      "The sixth Camaro moved onto the Alpha platform the Cadillac ATS introduced, shed real weight, and promptly out-handled everything in the segment; the knock was never the chassis but the gun-slit glass and a cabin that punished daily use. The ladder ran from the 275-hp 2.0 turbo and 335-hp 3.6 V6 through the 455-hp LT1 V8 to the ZL1's 650-hp supercharged LT4, with the 1LE packages turning each rung into a track special. A 2019 facelift softened the styling mid-run, and the 2021 LT1 trim put the V8 at its cheapest sticker of the generation.",
+      "Chevrolet ended production at Lansing Grand River in December 2024 with a Collector's Edition and no successor, and the nameplate's retirement changed the used math: this is now a closed catalog. Shopping one starts with the engine and the 8-speed caveat — early automatics drew shudder complaints the 10-speed escaped — and ends with originality, because 1LEs and manuals already trade firm while clean V6 coupes stay the quiet bargain of the breed. The cross-shop argument lives in the [Mustang guide](/fitdrive/guides/ford-mustang/)."
+    ],
+    "articles": [],
+    "photo": null,
+    "match": [
+      "Chevrolet Camaro"
+    ]
+  },
+  {
+    "id": "dodge-challenger-lc",
+    "family": {"id": "dodge-challenger-lc", "name": "Dodge Challenger (LC)"},
+    "name": "Dodge Challenger (LC)",
+    "aka": [
+      "Challenger",
+      "Scat Pack",
+      "Hellcat",
+      "Demon",
+      "Last Call"
+    ],
+    "make": "Dodge",
+    "maker": "Stellantis (Brampton, Ontario)",
+    "country": "Canada",
+    "years": "2008–2023",
+    "start": 2008,
+    "end": 2023,
+    "shop": null,
+    "body": "2-door muscle coupe, the only one of its era with a usable back seat and trunk",
+    "engine": "3.6 V6, 5.7 and 6.4 Hemi V8s, supercharged 6.2s to 1,025 hp",
+    "drive": "Rear- or all-wheel drive",
+    "gearbox": "8-speed automatic or 6-speed manual",
+    "specsFor": "2023 Challenger R/T Scat Pack, 6.4 Hemi",
+    "power": {"hp": 485, "note": "392 Hemi, 475 lb-ft; Hellcats ran 707–807, the 2023 Demon 170 made 1,025 on E85", "src": "https://en.wikipedia.org/wiki/Dodge_Challenger"},
+    "weight": {"kg": 1920, "lb": 4233, "note": "Curb weight, Scat Pack automatic, approximate"},
+    "zero60": {"sec": 4.2, "kind": "estimated", "note": "Independent Scat Pack tests cluster in the low 4s; Hellcats in the mid 3s"},
+    "top": {"na": "No verified figure published for the Scat Pack; Dodge claimed 203 mph for the Hellcat"},
+    "mpg": {"combined": 17, "unit": "mpg", "kind": "epa", "note": "6.4 automatic; the 3.6 rates 23", "src": "https://www.fueleconomy.gov/"},
+    "built": {"na": "Built at Brampton, Ontario, through December 2023; Stellantis doesn't publish a generation total"},
+    "versions": [
+      {
+        "name": "R/T Scat Pack",
+        "power": {
+          "hp": 485,
+          "note": "6.4 (392) Hemi"
+        },
+        "detail": "The value king of modern muscle: Hellcat theater at Mustang GT money"
+      },
+      {
+        "name": "SXT / GT",
+        "power": {
+          "hp": 305,
+          "note": "3.6 Pentastar V6"
+        },
+        "mpg": {
+          "combined": 23,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "Rear-wheel drive"
+        },
+        "detail": "The only all-wheel-drive muscle coupe of its era, as the GT AWD"
+      },
+      {
+        "name": "R/T",
+        "power": {
+          "hp": 375,
+          "note": "5.7 Hemi"
+        },
+        "mpg": {
+          "combined": 19,
+          "unit": "mpg",
+          "kind": "epa"
+        },
+        "detail": "The entry V8, manual available to the end"
+      },
+      {
+        "name": "SRT Hellcat / Demon",
+        "power": {
+          "hp": 807,
+          "note": "Supercharged 6.2, Redeye spec; the 2015 original made 707, the 2023 Demon 170 1,025 on E85"
+        },
+        "mpg": {
+          "combined": 15,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "Hellcat automatic"
+        },
+        "detail": "The horsepower war's artillery, ended by the 2023 Last Call editions"
+      }
+    ],
+    "predecessor": {"name": "Dodge Challenger (1970–1974)", "id": null},
+    "successor": {"name": "Dodge Charger (2024 on)", "id": "dodge-charger-2024"},
+    "alongside": [
+      {
+        "name": "Ford Mustang (sixth generation)",
+        "id": "ford-mustang-6th-gen"
+      },
+      {
+        "name": "Chevrolet Camaro (sixth generation)",
+        "id": "chevrolet-camaro-6th-gen"
+      }
+    ],
+    "quick": "Modern muscle's longest-running act, 2008–2023: 1 body, 16 years, engines from a 305-hp V6 to the 1,025-hp Demon 170 — retired with the Last Call editions and replaced by an electric Charger.",
+    "story": [
+      "The Challenger outlived every plan made for it. Launched in 2008 on a shortened Mercedes-derived platform and barely changed in silhouette for 16 years, it won by being the honest one: a big coupe with a real back seat and trunk that never pretended to be a sports car. Then came the escalation — the 485-hp Scat Pack as the value play, the 707-hp Hellcat that reset the segment in 2015, the drag-strip Demons, and finally the 2023 Demon 170, whose 1,025 hp on E85 made it the most powerful factory muscle car ever sold.",
+      "Production ended at Brampton in December 2023 with the Last Call editions, and the catalog closed exactly as collectors like one: finite, documented and full of stories. Used, the hierarchy is settled — Hellcats and Demons trade as held cars, Scat Packs as the sweet spot, V6s as cheap theater — and the checks are consistent across all of them: tires and driveline for launch abuse, paperwork for the power claimed, and a VIN history clean of the brand's well-known theft problem. Its successor is the [2024-on Charger](/cars/dodge-charger-2024/); its cross-shop argument lives in the [Mustang guide](/fitdrive/guides/ford-mustang/)."
+    ],
+    "articles": [],
+    "photo": null,
+    "match": [
+      "Dodge Challenger"
+    ]
   }
 ];

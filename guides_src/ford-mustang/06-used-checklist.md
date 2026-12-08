@@ -9,6 +9,10 @@ photo: ch6-hero
 ---
 Start with the car's identity, not its stripes. Decode the VIN and ask for the original window sticker or build sheet. A GT badge and an appearance package don't tell you whether the car has the Performance Pack, the bigger brakes, MagneRide or the active exhaust. On a Bullitt, Mach 1, Shelby, Dark Horse or GTD, confirm it's genuine through Ford's documentation. Modifications, especially superchargers, tunes, removed emissions parts and lowered suspension, change both the risk and the value.
 
+## The hour, in order
+
+Cold start and 2 minutes of listening, V8 or turbo alike. Then the walk-around: tires for age and matching brands, wheels for curb and track scars, underbody for scrapes and tow-hook evidence. Then the warm drive — gearbox manners, brake feel, a full-throttle pull where it's legal. Then the VIN at NHTSA and the window-sticker decode. Then the paper. The order matters because this is the most tracked, tuned and photographed-at-car-meets vehicle in the country, and each step catches what the next would have missed.
+
 ## The years at a glance
 
 | Model years | What they are | Watch for |

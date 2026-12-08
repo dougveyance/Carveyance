@@ -42,6 +42,10 @@ The Mach 1 replaced the Bullitt for 2021. It kept the 480-hp V8 but borrowed par
 
 The Dark Horse took the Mach 1's place on the seventh-generation car, with 500 hp from a modified 5.0-liter V8 and the Tremec manual. For 2026 the 10-speed automatic became standard and the manual optional. It's the most capable Mustang you can buy for less than $100,000.
 
+## The 60th Anniversary, 2025 only
+
+The 2025-only 60th Anniversary Package — Wimbledon White over GT Premium hardware, badges and trim nodding to April 1964 — left the order books after a single year, which is the shortest run of any package in this chapter. One-year packages on volume Mustangs have a mixed collecting record, but this one has the anniversary math on its side; new leftovers were still listing under sticker as the year closed, which is how the patient ones get bought.
+
 ## Dark Horse SC and GTD
 
 At the top of the range, both use a 5.2-liter supercharged cross-plane V8. In the 2026 Dark Horse SC it makes 795 hp, at $106,090, and in August 2026 Ford added a Dark Horse SC convertible, tuned more for fast touring than for lap times. The GTD makes 815 hp and 664 lb-ft. Its body starts at the Flat Rock plant, and Multimatic finishes the car by hand in Markham, Ontario. Ford took applications rather than ordinary orders. In December 2024, a GTD lapped the Nürburgring in 6:57.685, the first time a Mustang had gone under 7 minutes there. Ford quotes a top speed of 202 mph.

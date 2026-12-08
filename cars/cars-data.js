@@ -45827,5 +45827,141 @@ const CARS_INDEX = [
    "name": "Chevrolet Silverado 1500 (fifth generation)"
   },
   "photo": null
+ },
+ {
+  "id": "chevrolet-camaro-6th-gen",
+  "name": "Chevrolet Camaro (sixth generation)",
+  "aka": [
+   "Camaro",
+   "SS",
+   "ZL1",
+   "1LE"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Lansing, Michigan)",
+  "years": "2016–2024",
+  "start": 2016,
+  "body": "2-door muscle coupe or convertible on GM's Alpha platform",
+  "engine": "2.0 turbo 4, 3.6 V6, 6.2 V8, supercharged 6.2 V8",
+  "country": "United States",
+  "quick": "The best-handling pony car of its era, 2016–2024: GM's Alpha chassis under 4 engines from a 275-hp turbo 4 to the 650-hp ZL1 — retired without a successor, which the used market has started pricing in.",
+  "articles": [
+   "it-died-so-you-could-live"
+  ],
+  "latest": "2026-09-01",
+  "ownDates": [],
+  "dates": [
+   "2026-09-01"
+  ],
+  "drive": "Rear-wheel drive",
+  "gearbox": "6-speed manual or 8- and 10-speed automatics",
+  "specsFor": "2024 Camaro SS coupe, 6.2 V8",
+  "guide": null,
+  "shop": null,
+  "hp": 455,
+  "kg": 1671,
+  "kgNote": "Curb weight, SS manual coupe, approximate",
+  "lbs": 3685,
+  "z60": {
+   "sec": 4.0,
+   "kind": "estimated",
+   "note": "Independent tests of the 10-speed SS cluster around 4.0; the ZL1 runs the mid 3s"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 19,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "SS automatic; the 2.0 turbo rates 25"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "ford-mustang-6th-gen",
+    "name": "Ford Mustang (sixth generation)"
+   },
+   {
+    "id": "ford-mustang-7th-gen",
+    "name": "Ford Mustang (seventh generation)"
+   },
+   {
+    "id": "dodge-challenger-lc",
+    "name": "Dodge Challenger (LC)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Camaro (fifth generation)"
+  },
+  "next": null,
+  "photo": null
+ },
+ {
+  "id": "dodge-challenger-lc",
+  "name": "Dodge Challenger (LC)",
+  "aka": [
+   "Challenger",
+   "Scat Pack",
+   "Hellcat",
+   "Demon",
+   "Last Call"
+  ],
+  "make": "Dodge",
+  "maker": "Stellantis (Brampton, Ontario)",
+  "years": "2008–2023",
+  "start": 2008,
+  "body": "2-door muscle coupe, the only one of its era with a usable back seat and trunk",
+  "engine": "3.6 V6, 5.7 and 6.4 Hemi V8s, supercharged 6.2s to 1,025 hp",
+  "country": "Canada",
+  "quick": "Modern muscle's longest-running act, 2008–2023: 1 body, 16 years, engines from a 305-hp V6 to the 1,025-hp Demon 170 — retired with the Last Call editions and replaced by an electric Charger.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear- or all-wheel drive",
+  "gearbox": "8-speed automatic or 6-speed manual",
+  "specsFor": "2023 Challenger R/T Scat Pack, 6.4 Hemi",
+  "guide": null,
+  "shop": null,
+  "hp": 485,
+  "kg": 1920,
+  "kgNote": "Curb weight, Scat Pack automatic, approximate",
+  "lbs": 4233,
+  "z60": {
+   "sec": 4.2,
+   "kind": "estimated",
+   "note": "Independent Scat Pack tests cluster in the low 4s; Hellcats in the mid 3s"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 17,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "6.4 automatic; the 3.6 rates 23"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "ford-mustang-6th-gen",
+    "name": "Ford Mustang (sixth generation)"
+   },
+   {
+    "id": "chevrolet-camaro-6th-gen",
+    "name": "Chevrolet Camaro (sixth generation)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Dodge Challenger (1970–1974)"
+  },
+  "next": {
+   "id": "dodge-charger-2024",
+   "name": "Dodge Charger (2024 on)"
+  },
+  "photo": null
  }
 ];

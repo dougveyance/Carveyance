@@ -6120,13 +6120,15 @@ const CARS_INDEX = [
   "country": "Sweden",
   "quick": "Sweden's rolling brick: a boxy, rear-wheel-drive sedan and wagon built for nearly 20 years and close to 2.7 million units. Slow, square and stubbornly durable, it became the default car for families, students and anyone who put safety ahead of style.",
   "articles": [
-   "one-wheel-drive"
+   "one-wheel-drive",
+   "the-brick-that-learned-to-fly"
   ],
-  "latest": "2026-07-23",
+  "latest": "2026-12-08",
   "ownDates": [
    "2026-07-23"
   ],
   "dates": [
+   "2026-12-08",
    "2026-07-23"
   ],
   "drive": "Rear-wheel drive",

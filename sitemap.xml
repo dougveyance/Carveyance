@@ -127,6 +127,18 @@
     <priority>0.7</priority>
   </url>
   <url>
+    <loc>https://carveyance.com/articles/the-brick-that-learned-to-fly/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://carveyance.com/articles/one-win-was-enough/</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://carveyance.com/articles/industry-brief-2026-12-07/</loc>
     <lastmod>2026-12-07</lastmod>
     <changefreq>monthly</changefreq>

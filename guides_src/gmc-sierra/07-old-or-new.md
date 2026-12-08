@@ -22,6 +22,10 @@ The K2XX era treated driver aids as options throughout — forward collision ale
 
 The new truck's advantages are the ones you touch daily: the MultiPro tailgate (measured in [the beds chapter](../beds-and-payload/)), the trailer-camera suite, CarPlay on a screen that doesn't look borrowed from 2014, and Super Cruise at the top. The old truck's advantages are the ones you feel monthly: insurance, parts, and a purchase price in the middle $20,000s for a clean SLT — against new-truck money, or high-$30,000s-plus for early T1XX trucks. Mechanically the old truck's simplicity is real but oversold; both generations share the AFM/DFM lifter question, so neither side of the line escapes the oil-change sermon.
 
+## The 5-year math
+
+Fuel: every gas Sierra lives at 16–19 mpg combined — call it $2,200 a year at 12,000 miles — and only the 26-mpg Duramax rewrites the line, saving roughly $700 a year against the V8s. Insurance tracks price. The rest is the full-size ledger this site keeps finding: the new truck charges unfinished depreciation, the K2XX charges a lifter-and-shudder reserve when the file can't prove the work, and the curves cross at a documented 3-to-4-year-old truck — the same conclusion as the Yukon and the Expedition, reached by the same arithmetic, which is reassuring or damning depending on how much you wanted the new one.
+
 ## The verdict pattern
 
 Buy the 2014–2018 truck if the budget leads, the option sheet shows the safety packages, and the folder shows the lifter and 8-speed paper trail — the value core of the full-size market lives here. Buy the 2019-on truck if the diesel, the tailgate or the towing tech is the point — ideally a 2020–2022, past the first-year software and priced below the refresh. And buy a 2022-or-newer if the standard safety floor decides it. To put them head to head on one screen: [compare the Sierra generations](/cars/compare/?ids=gmc-sierra-k2xx,gmc-sierra-t1xx).

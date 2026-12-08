@@ -14,6 +14,21 @@ No truck line climbed the luxury ladder more profitably than the Sierra. The K2X
 
 The pattern repeats across generations: SLT is the value rung — most of the Denali's equipment, none of its price premium — and the center of the used bullseye. The Denali depreciates hardest in year 1 and 2, because the market prices it as a truck rather than the luxury product GMC billed, which makes a 2-year-old Denali the smart way in. The AT4 holds value stubbornly (dirt cred always does), the AT4X is for buyers whose weekends involve rocks, and Elevation is the blacked-out appearance play on the double cab. On K2XX trucks, an SLE or SLT with the All Terrain package delivers 90% of the later AT4 experience at a fraction of the sticker.
 
+## The 2026 ladder, priced
+
+| Trim | 2026 start, with delivery |
+|---|---|
+| Pro | $41,095 |
+| SLE | $51,495 |
+| Elevation | $53,295 |
+| SLT | $57,895 |
+| Denali | $69,390 |
+| AT4 | $69,795 |
+| AT4X | $82,395 |
+| Denali Ultimate | $86,190 |
+
+Eight rungs, and the shape tells the strategy: the Pro holds the advertised price near $41,000 as the only regular-cab, 8-foot-box Sierra, a $10,000 gap separates work from retail, and the ladder forks at the top — Denali and AT4 within $400 of each other, luxury against lift, before the AT4X and Denali Ultimate push past $82,000. Prices rose across the board for 2026 alongside new colors and a value package; nothing mechanical changed, which keeps the used math simple.
+
 ## Towing: the real spread
 
 [[chart:tow]]

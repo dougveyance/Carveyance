@@ -16,12 +16,12 @@ Cold start first, with the coolant reservoir open to the flashlight before the e
 
 ## The big one: 3.5 V6 water pump
 
-On the 3.5-liter V6s — Duratec and EcoBoost alike, 2011 through 2019 — the water pump lives inside the engine, driven by the timing chain, and its weep hole drains... into the oil pan. When the pump seal fails, coolant contaminates the oil, and an unnoticed failure can take the engine with it. The repair is a timing-cover-off job that commonly quotes in the $2,000–$3,000 range even caught early. So: service records showing the pump done is a selling point worth paying for; a high-mileage 3.5 with no pump history prices the job into your offer; and on any test drive, check the oil for a milky tint and the coolant level against the marks. The 2.3 and 2.0 EcoBoost fours and the 2020-on 3.0 use conventional external pumps — one more quiet argument for the 4-cylinder trucks.
+On the 3.5-liter V6s — Duratec and EcoBoost alike, 2011 through 2019 — the water pump lives inside the engine, driven by the timing chain, and its weep hole drains... into the oil pan. When the pump seal fails, coolant contaminates the oil, and an unnoticed failure can take the engine with it. The repair is a timing-cover-off job: independent shops quote from about $2,000, and dealer quotes commonly run $3,100–5,200. So: service records showing the pump done is a selling point worth paying for; a high-mileage 3.5 with no pump history prices the job into your offer; and on any test drive, check the oil for a milky tint and the coolant level against the marks. The 2.3 and 2.0 EcoBoost fours and the 2020-on 3.0 use conventional external pumps — one more quiet argument for the 4-cylinder trucks.
 
 ## Driveline and recalls
 
 - **6-speed (2011–19):** firm 1–2 shifts when warm are common; flaring, slipping or hard clunks are not. Budget a fluid service if there's no record of one.
-- **10-speed (2020 on):** smoother story, but confirm the early-build recalls — including the 2020–21 **rear-axle-bolt campaign** — are closed by VIN at the dealer or NHTSA.
+- **10-speed (2020 on):** smoother story, but confirm the early-build recalls — including the 2020–2022 **rear-axle-bolt campaign** — are closed by VIN at the dealer or NHTSA.
 - **PTU on AWD trucks:** the power transfer unit runs hot and holds little fluid; a service receipt is gold, a whine on throttle is a quote waiting to happen.
 - **2011–17 trucks:** ask whether the **exhaust-odor TSBs** (the Police Interceptor carbon-monoxide complaints made national news in 2017) were addressed; Ford issued repairs for affected vehicles.
 

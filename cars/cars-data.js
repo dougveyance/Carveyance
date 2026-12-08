@@ -20811,7 +20811,11 @@ const CARS_INDEX = [
    "id": "ford-ranger-5th-gen",
    "name": "Ford Ranger (fifth generation)"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/ford-ranger-4th-gen.jpg?v=dc968afd",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "ford-ranger-5th-gen",
@@ -30863,10 +30867,7 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive or all-wheel drive",
   "gearbox": "5-speed manual or 4-speed automatic; CVT for the Hybrid",
   "specsFor": "2001 Escape XLT 3.0 V6 4WD",
-  "guide": {
-   "url": "/fitdrive/guides/ford-escape/",
-   "title": "The Ford Escape Buyer's Guide"
-  },
+  "guide": null,
   "shop": {
    "cargurus": "d330"
   },
@@ -30945,10 +30946,7 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive or all-wheel drive",
   "gearbox": "6-speed automatic from 2009; CVT for the Hybrid",
   "specsFor": "2010 Escape XLT 2.5",
-  "guide": {
-   "url": "/fitdrive/guides/ford-escape/",
-   "title": "The Ford Escape Buyer's Guide"
-  },
+  "guide": null,
   "shop": {
    "cargurus": "d330"
   },
@@ -40513,8 +40511,8 @@ const CARS_INDEX = [
    }
   ],
   "prev": {
-   "id": null,
-   "name": "Chevrolet Silverado 1500 (2019–2026)"
+   "id": "chevrolet-silverado-4th-gen",
+   "name": "Chevrolet Silverado 1500 (fourth generation)"
   },
   "next": null,
   "photo": {
@@ -41369,6 +41367,14 @@ const CARS_INDEX = [
    {
     "id": "ram-heavy-duty-dj",
     "name": "Ram Heavy Duty (2019–present)"
+   },
+   {
+    "id": "ford-f-series-14th-gen",
+    "name": "Ford F-150 (fourteenth generation)"
+   },
+   {
+    "id": "chevrolet-silverado-4th-gen",
+    "name": "Chevrolet Silverado 1500 (fourth generation)"
    }
   ],
   "prev": {
@@ -45733,6 +45739,225 @@ const CARS_INDEX = [
   ],
   "prev": null,
   "next": null,
+  "photo": null
+ },
+ {
+  "id": "chevrolet-silverado-4th-gen",
+  "name": "Chevrolet Silverado 1500 (fourth generation)",
+  "aka": [
+   "Silverado",
+   "T1",
+   "Trail Boss",
+   "ZR2"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Fort Wayne, Indiana; Silao, Mexico)",
+  "years": "2019–2026",
+  "start": 2019,
+  "body": "Full-size half-ton pickup; regular, double or crew cab, 3 bed lengths",
+  "engine": "2.7 turbo 4, 5.3 and 6.2 V8s, 3.0 Duramax diesel",
+  "country": "United States / Mexico",
+  "quick": "Chevrolet's half of the half-ton war, 2019–2026: a turbo 4 that tows 9,500 lb, 2 V8s, a 26-mpg diesel, and a 2022 refresh that fixed the cabin and added the Multimatic-dampered ZR2.",
+  "articles": [
+   "industry-brief-2026-11-30",
+   "industry-brief-2026-10-26",
+   "trucks-paying-for-the-future",
+   "losing-at-home",
+   "diesel-hybrid-or-generator",
+   "industry-brief-2026-09-21",
+   "diesels-lost-advantage"
+  ],
+  "latest": "2026-11-30",
+  "ownDates": [],
+  "dates": [
+   "2026-11-30",
+   "2026-10-26",
+   "2026-10-05",
+   "2026-09-24",
+   "2026-09-22"
+  ],
+  "drive": "Rear- or 4-wheel drive",
+  "gearbox": "8- or 10-speed automatic",
+  "specsFor": "2024 Silverado 1500 LTZ crew cab, 5.3 V8",
+  "guide": null,
+  "shop": null,
+  "hp": 355,
+  "kg": 2268,
+  "kgNote": "Curb weight, crew-cab 4x4, approximate",
+  "lbs": 5000,
+  "z60": {
+   "sec": 6.2,
+   "kind": "estimated",
+   "note": "5.3 V8 crew cab; the 6.2 has tested in the low 5s"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 17,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "5.3 4x4; the Duramax diesel rates up to 26"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "gmc-sierra-t1xx",
+    "name": "GMC Sierra (T1XX)"
+   },
+   {
+    "id": "ford-f-series-14th-gen",
+    "name": "Ford F-150 (fourteenth generation)"
+   },
+   {
+    "id": "ram-1500-dt",
+    "name": "Ram 1500 (DT)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Silverado 1500 (K2XX)"
+  },
+  "next": {
+   "id": "chevrolet-silverado-5th-gen",
+   "name": "Chevrolet Silverado 1500 (fifth generation)"
+  },
+  "photo": null
+ },
+ {
+  "id": "chevrolet-camaro-6th-gen",
+  "name": "Chevrolet Camaro (sixth generation)",
+  "aka": [
+   "Camaro",
+   "SS",
+   "ZL1",
+   "1LE"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Lansing, Michigan)",
+  "years": "2016–2024",
+  "start": 2016,
+  "body": "2-door muscle coupe or convertible on GM's Alpha platform",
+  "engine": "2.0 turbo 4, 3.6 V6, 6.2 V8, supercharged 6.2 V8",
+  "country": "United States",
+  "quick": "The best-handling pony car of its era, 2016–2024: GM's Alpha chassis under 4 engines from a 275-hp turbo 4 to the 650-hp ZL1 — retired without a successor, which the used market has started pricing in.",
+  "articles": [
+   "it-died-so-you-could-live"
+  ],
+  "latest": "2026-09-01",
+  "ownDates": [],
+  "dates": [
+   "2026-09-01"
+  ],
+  "drive": "Rear-wheel drive",
+  "gearbox": "6-speed manual or 8- and 10-speed automatics",
+  "specsFor": "2024 Camaro SS coupe, 6.2 V8",
+  "guide": null,
+  "shop": null,
+  "hp": 455,
+  "kg": 1671,
+  "kgNote": "Curb weight, SS manual coupe, approximate",
+  "lbs": 3685,
+  "z60": {
+   "sec": 4.0,
+   "kind": "estimated",
+   "note": "Independent tests of the 10-speed SS cluster around 4.0; the ZL1 runs the mid 3s"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 19,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "SS automatic; the 2.0 turbo rates 25"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "ford-mustang-6th-gen",
+    "name": "Ford Mustang (sixth generation)"
+   },
+   {
+    "id": "ford-mustang-7th-gen",
+    "name": "Ford Mustang (seventh generation)"
+   },
+   {
+    "id": "dodge-challenger-lc",
+    "name": "Dodge Challenger (LC)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Camaro (fifth generation)"
+  },
+  "next": null,
+  "photo": null
+ },
+ {
+  "id": "dodge-challenger-lc",
+  "name": "Dodge Challenger (LC)",
+  "aka": [
+   "Challenger",
+   "Scat Pack",
+   "Hellcat",
+   "Demon",
+   "Last Call"
+  ],
+  "make": "Dodge",
+  "maker": "Stellantis (Brampton, Ontario)",
+  "years": "2008–2023",
+  "start": 2008,
+  "body": "2-door muscle coupe, the only one of its era with a usable back seat and trunk",
+  "engine": "3.6 V6, 5.7 and 6.4 Hemi V8s, supercharged 6.2s to 1,025 hp",
+  "country": "Canada",
+  "quick": "Modern muscle's longest-running act, 2008–2023: 1 body, 16 years, engines from a 305-hp V6 to the 1,025-hp Demon 170 — retired with the Last Call editions and replaced by an electric Charger.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear- or all-wheel drive",
+  "gearbox": "8-speed automatic or 6-speed manual",
+  "specsFor": "2023 Challenger R/T Scat Pack, 6.4 Hemi",
+  "guide": null,
+  "shop": null,
+  "hp": 485,
+  "kg": 1920,
+  "kgNote": "Curb weight, Scat Pack automatic, approximate",
+  "lbs": 4233,
+  "z60": {
+   "sec": 4.2,
+   "kind": "estimated",
+   "note": "Independent Scat Pack tests cluster in the low 4s; Hellcats in the mid 3s"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 17,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "6.4 automatic; the 3.6 rates 23"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "ford-mustang-6th-gen",
+    "name": "Ford Mustang (sixth generation)"
+   },
+   {
+    "id": "chevrolet-camaro-6th-gen",
+    "name": "Chevrolet Camaro (sixth generation)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Dodge Challenger (1970–1974)"
+  },
+  "next": {
+   "id": "dodge-charger-2024",
+   "name": "Dodge Charger (2024 on)"
+  },
   "photo": null
  }
 ];

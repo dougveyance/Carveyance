@@ -5,7 +5,7 @@ title: Built for Speed Where There Are No Roads
 seo: Ford Bronco Raptor Review (2022–2026): 418 hp, 37-Inch Tires, Price, Towing and What to Check Used
 kicker: 2022–2026 · Bronco Raptor · 3.0-liter twin-turbo V6
 dek: Wider, taller and much faster off-road than any other Bronco. What the Raptor adds, what it costs and who should buy one.
-photo: ch2-hero
+photo: ch4-hero
 stats: 418 hp = Power | 5.6 sec = 0–60 mph, Car and Driver | 4,500 lb = Tows up to (2,041 kg) | 15 mpg = EPA combined
 ---
 The Bronco Raptor isn't just a Bronco with bigger tires. Ford Performance built it for high-speed desert running as much as slow rock crawling, and almost everything that touches the ground is different. That makes it spectacularly capable. It also makes it wider, thirstier and much harder to justify as a commuter.
@@ -19,6 +19,10 @@ It's also 85.7 inches wide, so it carries the extra marker lights that the law r
 ## Performance
 
 Car and Driver ran a 2022 Bronco Raptor, at 5,733 lb (2,600 kg), to 60 mph in 5.6 seconds, the quickest of the Bronco tests on record. The EPA rates it at 15 mpg combined, every year from 2022 to 2026.
+
+## The market note
+
+Ford cut the Raptor's sticker by about $10,000 in the middle of the 2025 model year — a public repricing that reset the used math overnight. A used Raptor now has to clear a cheaper new one, which is pressure on every 2022–2024 asking price and leverage for any buyer holding this guide. The sensible shopping window is exactly there: a documented earlier truck priced against today's $81,990 sticker, not against what its first owner paid.
 
 ## Towing
 

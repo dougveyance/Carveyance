@@ -16,6 +16,10 @@ The durability question hanging over every early hybrid — what happens when th
 
 [[chart:mpg]]
 
+## The money math
+
+At 12,000 miles a year and $3.20 a gallon, the EPA's combined numbers say a 40-mpg hybrid burns about $960 a year against roughly $1,370 for a 28-mpg gas Escape — a $400-a-year annuity that compounds over a long hold, which is how these cars are best owned. The Plug-In goes further for the right driver: 37 electric miles covers most American commutes, so a home-charging owner buys gas mostly for road trips. The battery question answers itself twice — federal rules put hybrid components under warranty for 8 years or 100,000 miles, and the 2-decade taxi record is the field test no warranty can match.
+
 ## The return, and the plug
 
 The 2020 generation brought it back properly: 200 hp combined (restated as 192 from 2023 under new SAE measurement), 40 mpg combined with all-wheel drive available, and MotorWeek's test clocking 8.0 seconds to 60 — brisker than any base-engine Escape before it. The first Escape Plug-In Hybrid joined it: a 14.4-kWh battery, about 37 miles of electric range, 101 MPGe combined, front-drive only. For a 2-car household that can charge at home, the PHEV does school runs on electrons and road trips at 40 mpg.

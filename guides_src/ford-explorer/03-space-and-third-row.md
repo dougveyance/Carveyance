@@ -22,6 +22,10 @@ Call the current figure 18.2 cubic feet and the Explorer sits mid-pack: Autoblog
 
 Numbers first: 32.2 inches of third-row legroom in the current truck, down from 33.3 in the old one, with more headroom (38.9 against 37.8) and much more shoulder room. In practice both generations seat kids and short-hop adults back there; neither is the cross-country row a Grand Highlander offers, and climbing in past the sliding second row takes agility. The useful current-truck details: a no-cost second-row bench takes capacity to 7 (captain's chairs seat 6), the third row power-folds flat into the floor on most trims, and the 2025 refresh's cabin redesign didn't move a single seat dimension — so space never decides between a 2024 and a 2025.
 
+## Living with the box
+
+The configuration choices outlast the spec sheet: the second row comes as a bench for 7 or captain's chairs for 6, and the captain's chairs are the ones families re-buy — the aisle to the third row is the feature, not the seat count. Upper trims power-fold the third row flat into the floor, which turns the weekly flip between people-hauler and cargo van into a button instead of a wrestle. And the 2020-on liftgate opening is wider and squarer than the old car's, which matters exactly once a month and completely.
+
 ## When the answer is a different Ford
 
 An Explorer whose third row never rises is an [Edge-sized decision](/fitdrive/guides/ford-edge/) wearing a bigger body, and one whose third row works daily — teenagers, carpools, luggage on top — is bumping against the class ceiling. One size up, the [Expedition](/fitdrive/guides/ford-expedition/) turns the 18.2 into 36-plus and the third row into real estate; that guide is next on this shelf, and the step costs less used than the badge math suggests.

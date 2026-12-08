@@ -10,6 +10,10 @@ stats: 2 = Minutes of cold-start listening | 741,000 = Trucks in the 2026 park-s
 ---
 Ask the seller not to start the truck before you arrive. Most of what an F-150 will confess, it confesses cold.
 
+## The hour, in order
+
+Cold start and 2 minutes of listening. Then the lift, or at least a crawl: frame, suspension mounts, bed floor from below. Then the warm test drive — shifts, 4x4 modes, a hard pull. Then the VIN: recalls at NHTSA, the window sticker decoded for packages and axle code. Then the paper. An hour spent in that order catches what each later step would have hidden if done first; a seller who hurries any step is answering a question you hadn't asked yet.
+
 ## Engine, cold start
 
 - **Cam-phaser rattle (3.5 EcoBoost, mainly 2017–2021):** listen for a 1–2 second rattle at cold start. Ford extended coverage and issued a repair for many model years; a truck with the rattle and no paperwork is a negotiation, not a dealbreaker, but price the job in thousands.
@@ -21,6 +25,10 @@ Ask the seller not to start the truck before you arrive. Most of what an F-150 w
 
 - **10-speed (2017 on):** warm, it should shift without clunks or shudder. Harsh 1–2 engagements, slipping, or a delay into reverse means a transmission scan before any money moves. Confirm the big **2026 park-system recall**, over 741,000 trucks, is closed by VIN.
 - **4x4:** engage 4A, 4H and 4L on the test drive, listening for grinding at the transfer case. On Raptors, assume off-road use and inspect accordingly.
+
+## PowerBoost, specifically
+
+The hybrid adds 3 items to the hour. Have the high-voltage battery scanned with the rest of the truck — federal rules put hybrid components under warranty for 8 years or 100,000 miles, so a 2021 truck is aging out of exactly the coverage you'd want. Test the gas-electric handoff in a quiet parking lot, where early-software trucks shunt noticeably. And run a real load on the Pro Power outlets — a saw or a space heater, not a phone charger — because the generator capability is most of the reason the truck commands its premium.
 
 ## Body and bed
 

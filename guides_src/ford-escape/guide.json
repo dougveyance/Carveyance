@@ -2,13 +2,11 @@
   "id": "ford-escape",
   "make": "Ford",
   "model": "Escape",
-  "years": "2001–2026",
+  "years": "2013–2026",
   "byline": "Margot Devries",
   "published": "2026-11-19",
   "updated": "2026-11-19",
   "cars": [
-    "ford-escape-1st-gen",
-    "ford-escape-2nd-gen",
     "ford-escape-3rd-gen",
     "ford-escape-4th-gen"
   ],

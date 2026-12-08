@@ -28,6 +28,10 @@ On the 2024–2026 car there's another difference: the EcoBoost comes only with 
 
 At 15,000 miles a year and $4 a gallon, a 2024–2026 EcoBoost uses about $2,300 of fuel, against about $3,200 for a GT automatic and $3,500 for a Dark Horse. Fuel isn't the only difference. V8 cars tend to wear wider, more expensive tires, and a Performance Pack adds bigger brakes that cost more to service.
 
+## The 5-year math
+
+Fuel first, by the EPA's combined numbers at 12,000 miles a year and $3.20 a gallon: an EcoBoost at 26 mpg burns about $1,480 a year, a GT automatic at 19 about $2,020 — call it $540 a year, $2,700 over 5 years, for the V8's company. Insurance is the bigger spread and the one shoppers underestimate: pony-car V8s are among the costliest mainstream cars in America to insure, young drivers doubly so, and a quote on the exact VIN belongs in the budget before the test drive, not after. Tires close the ledger — the GT's wider, stickier rubber costs more and lasts less — and the EcoBoost pays none of these taxes while doing 90% of the daily job. Whether the missing 10% is the entire point is the only question this chapter can't answer for you.
+
 ## Which to choose
 
 | If you… | Choose |

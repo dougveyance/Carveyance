@@ -30,6 +30,10 @@ Prices are before delivery and, on the GT500, before the gas-guzzler tax. For 20
 
 Car and Driver ran a 2016 GT350 to 60 mph in 4.3 seconds and a GT350R in 3.9. The 2020 GT500 with the Carbon Fiber Track Pack took 3.6 seconds, and 3.4 on Michelin Pilot Sport 4S tires. On a road course the gap narrows, because the GT350's appeal was always its steering, its brakes and an engine that loves to rev, not its straight-line pace.
 
+## The market, honestly
+
+Both Shelbys have crossed from used cars to held ones. The GT350's flat-plane V8 has no successor and the market has noticed: clean, stock, low-mile cars stopped depreciating and the 2020 GT350R has pulled clear as the collector call. The 2020–2022 GT500 absorbed a different shock — the Dark Horse SC now sells a supercharged 795-hp Mustang new with a warranty — which caps what used GT500s can ask and makes a documented car at the right money a better buy than it was a year ago. The rule for both: originality is the asset. A Shelby on its factory wheels with its window sticker and both keys is a different object from the same VIN with a tune, and the gap widens every year.
+
 ## Which one is for you
 
 The GT350 is the purist's car: a manual gearbox, an engine with a howl unlike any other Mustang, and a chassis that rewards a committed driver. It's also the one that needs the most careful history check, because a high-revving engine that's been tracked hard and serviced lazily is an expensive gamble. The GT500 is the fastest Mustang of its generation by a wide margin and easier to drive quickly, thanks to the dual-clutch gearbox, but it's heavier, thirstier and dearer to maintain.

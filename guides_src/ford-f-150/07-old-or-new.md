@@ -22,6 +22,10 @@ Two lines divide the decade. Before the **2018** refresh, the driver aids were o
 
 The 14th generation's advantages are daily ones: Pro Power Onboard (the hub's blackout-proofing party trick), the work-surface and Pro Access tailgates, the 12-inch screens, and towing tech measured in [the trims chapter](../trims-and-towing/). The 13th generation's advantage is arithmetic: clean XLTs in the middle $20,000s, Lariats under $35,000, and the identical no-rust aluminum body — plus the known-issue map (cam phasers, the 10-speed's early manners, the recall file in [the checklist](../used-checklist/)) priced in by a market that has watched these trucks for a decade.
 
+## The 5-year math
+
+Fuel is the quiet decider. At 12,000 miles a year and $3.20 a gallon, the EPA's combined ratings say a PowerBoost at 24 mpg burns about $1,600 a year, an EcoBoost at 19–20 about $1,960, and a 5.0 at 16–17 about $2,330 — so the hybrid hands back roughly $400–700 a year, which over a 5-year hold quietly refunds most of its used premium. Insurance barely splits the generations; tires and brakes are commodity items on everything below the Raptor. What the newer truck really costs is depreciation it hasn't finished, and what the older truck really costs is the repair file it may be carrying — which is why the thick folder beats the shiny bed liner every time.
+
 ## The verdict pattern
 
 Buy the 2015–2020 truck when budget leads and the folder is thick — ideally a 2018–2020 for the standard safety line, the 10-speed everywhere and the power bumps. Buy the 2021-on truck for the hybrid, the outlets, BlueCruise or the standard safety floor — ideally 2021–2022, now through their steepest depreciation, or a 2024-refresh truck for the new screens and tailgate. To put the generations head to head on one screen: [compare them side by side](/cars/compare/?ids=ford-f-series-13th-gen,ford-f-series-14th-gen).

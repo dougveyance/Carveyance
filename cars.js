@@ -26887,49 +26887,18 @@ const CARS = [
     "years": "2021–present",
     "start": 2021,
     "end": null,
-    "shop": {
-      "cargurus": "d320"
-    },
+    "shop": {"cargurus": "d320"},
     "body": "Midsize body-on-frame SUV, 2-door or 4-door, removable doors and roof",
     "engine": "2.3-liter turbo 4-cylinder or 2.7-liter twin-turbo V6",
     "drive": "4-wheel drive",
     "gearbox": "10-speed automatic or 7-speed manual",
     "specsFor": "2021 Ford Bronco Wildtrak 4-door, 2.7-liter V6, US market (Car and Driver test)",
-    "power": {
-      "hp": 330,
-      "note": "2.7-liter twin-turbo V6, 415 lb-ft, on premium fuel",
-      "src": "https://en.wikipedia.org/wiki/Ford_Bronco"
-    },
-    "weight": {
-      "kg": 2231,
-      "lb": 4919,
-      "note": "Test weight, 2021 Wildtrak 4-door",
-      "src": "https://www.0-60specs.com/ford/bronco-0-60-times"
-    },
-    "zero60": {
-      "sec": 6.2,
-      "kind": "tested",
-      "note": "Car and Driver test, 2021 Wildtrak 4-door",
-      "src": "https://www.0-60specs.com/ford/bronco-0-60-times"
-    },
-    "top": {
-      "na": "No figure published by Ford"
-    },
-    "mpg": {
-      "combined": 19,
-      "city": 18,
-      "hwy": 20,
-      "unit": "mpg",
-      "kind": "epa",
-      "src": "https://www.fueleconomy.gov/feg/noframes/43997.shtml",
-      "note": "EPA combined, 2021, 2.7-liter V6 (2.3-liter: 21)"
-    },
-    "built": {
-      "count": 512924,
-      "approx": true,
-      "note": "Sold in the US, 2021–2025 calendar years, Raptor included",
-      "src": "https://www.fromtheroad.ford.com/us/en/articles/2026/ford-2025-full-year-us-sales-results"
-    },
+    "power": {"hp": 330, "note": "2.7-liter twin-turbo V6, 415 lb-ft, on premium fuel", "src": "https://en.wikipedia.org/wiki/Ford_Bronco"},
+    "weight": {"kg": 2231, "lb": 4919, "note": "Test weight, 2021 Wildtrak 4-door", "src": "https://www.0-60specs.com/ford/bronco-0-60-times"},
+    "zero60": {"sec": 6.2, "kind": "tested", "note": "Car and Driver test, 2021 Wildtrak 4-door", "src": "https://www.0-60specs.com/ford/bronco-0-60-times"},
+    "top": {"na": "No figure published by Ford"},
+    "mpg": {"combined": 19, "city": 18, "hwy": 20, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/feg/noframes/43997.shtml", "note": "EPA combined, 2021, 2.7-liter V6 (2.3-liter: 21)"},
+    "built": {"count": 512924, "approx": true, "note": "Sold in the US, 2021–2025 calendar years, Raptor included", "src": "https://www.fromtheroad.ford.com/us/en/articles/2026/ford-2025-full-year-us-sales-results"},
     "versions": [
       {
         "name": "2.7-liter V6, 10-speed automatic",
@@ -27004,10 +26973,7 @@ const CARS = [
         }
       }
     ],
-    "predecessor": {
-      "name": "Ford Bronco (fifth generation)",
-      "id": "ford-bronco-5th-gen"
-    },
+    "predecessor": {"name": "Ford Bronco (fifth generation)", "id": "ford-bronco-5th-gen"},
     "successor": null,
     "alongside": [
       {
@@ -27021,17 +26987,11 @@ const CARS = [
       "Car and Driver ran a 2.7-liter Wildtrak 4-door to 60 mph in 6.2 seconds and a manual Black Diamond 2-door in 7.0. Its recalls include 24V635, intake valves on 2021–2022 V6 engines, and 25V025, rear shocks on 2021–2024 trucks. Sales reached a record 146,007 in 2025, and for 2027 Ford's order guide drops the 2.7-liter in favor of a 380-hp version of the Raptor's 3.0-liter on some trims."
     ],
     "articles": [],
-    "photo": {
-      "credit": "Ford"
-    },
+    "photo": {"credit": "Ford"},
     "match": [
       "Ford Bronco"
     ],
-    "guide": {
-      "url": "/fitdrive/guides/ford-bronco/",
-      "title": "The Ford Bronco Buyer's Guide",
-      "blurb": "The 2021–2026 Bronco, 2.3 or 2.7, manual or automatic, the Raptor, the trims and the used checklist with the recalls, in 4 chapters."
-    }
+    "guide": {"url": "/fitdrive/guides/ford-bronco/", "title": "The Ford Bronco Buyer's Guide", "blurb": "The modern Bronco, 2021–2026, in 5 chapters: the era, the tops and doors, the trim ladder, the Raptor, and the used checklist with the valve and roof history."}
   },
   {
     "id": "ford-bronco-raptor",
@@ -27047,46 +27007,18 @@ const CARS = [
     "years": "2022–present",
     "start": 2022,
     "end": null,
-    "shop": {
-      "cargurus": "d320"
-    },
+    "shop": {"cargurus": "d320"},
     "body": "Midsize body-on-frame 4-door SUV",
     "engine": "3.0-liter twin-turbo V6",
     "drive": "4-wheel drive",
     "gearbox": "10-speed automatic",
     "specsFor": "2022 Ford Bronco Raptor, US market (Car and Driver test)",
-    "power": {
-      "hp": 418,
-      "note": "3.0-liter twin-turbo V6, 440 lb-ft, on premium fuel",
-      "src": "https://en.wikipedia.org/wiki/Ford_Bronco"
-    },
-    "weight": {
-      "kg": 2600,
-      "lb": 5733,
-      "note": "Test weight, 2022 Raptor",
-      "src": "https://www.0-60specs.com/ford/bronco-0-60-times"
-    },
-    "zero60": {
-      "sec": 5.6,
-      "kind": "tested",
-      "note": "Car and Driver test, 2022 Raptor",
-      "src": "https://www.0-60specs.com/ford/bronco-0-60-times"
-    },
-    "top": {
-      "na": "No figure published by Ford"
-    },
-    "mpg": {
-      "combined": 15,
-      "city": 15,
-      "hwy": 16,
-      "unit": "mpg",
-      "kind": "epa",
-      "src": "https://www.fueleconomy.gov/feg/noframes/45332.shtml",
-      "note": "EPA combined, 2022 (the same every year to 2026)"
-    },
-    "built": {
-      "na": "Ford doesn't publish Raptor sales separately; they're included in the Bronco's"
-    },
+    "power": {"hp": 418, "note": "3.0-liter twin-turbo V6, 440 lb-ft, on premium fuel", "src": "https://en.wikipedia.org/wiki/Ford_Bronco"},
+    "weight": {"kg": 2600, "lb": 5733, "note": "Test weight, 2022 Raptor", "src": "https://www.0-60specs.com/ford/bronco-0-60-times"},
+    "zero60": {"sec": 5.6, "kind": "tested", "note": "Car and Driver test, 2022 Raptor", "src": "https://www.0-60specs.com/ford/bronco-0-60-times"},
+    "top": {"na": "No figure published by Ford"},
+    "mpg": {"combined": 15, "city": 15, "hwy": 16, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/feg/noframes/45332.shtml", "note": "EPA combined, 2022 (the same every year to 2026)"},
+    "built": {"na": "Ford doesn't publish Raptor sales separately; they're included in the Bronco's"},
     "predecessor": null,
     "successor": null,
     "alongside": [
@@ -27101,18 +27033,12 @@ const CARS = [
       "It started at $68,500 for 2022, or $78,700 in 2026 dollars; for 2025 Ford cut the price by more than $10,000, to $79,995. Car and Driver ran a 2022 to 60 mph in 5.6 seconds. 2022 Raptors are covered by recall 24V635, for 3.0-liter intake valves, and 23V155, for the steering gear."
     ],
     "articles": [],
-    "photo": {
-      "credit": "Ford"
-    },
+    "photo": {"credit": "Ford"},
     "match": [
       "Ford Bronco Raptor",
       "Bronco Raptor"
     ],
-    "guide": {
-      "url": "/fitdrive/guides/ford-bronco/",
-      "title": "The Ford Bronco Buyer's Guide",
-      "blurb": "The 2021–2026 Bronco, 2.3 or 2.7, manual or automatic, the Raptor, the trims and the used checklist with the recalls, in 4 chapters."
-    }
+    "guide": {"url": "/fitdrive/guides/ford-bronco/", "title": "The Ford Bronco Buyer's Guide", "blurb": "The modern Bronco, 2021–2026, in 5 chapters: the era, the tops and doors, the trim ladder, the Raptor, and the used checklist with the valve and roof history."}
   },
   {
     "id": "ford-bronco-sport",
@@ -28036,7 +27962,7 @@ const CARS = [
       "Car and Driver ran a rear-drive XL SuperCab to 60 mph in 6.0 seconds and an FX4 SuperCrew 4x4 in 6.5. A Tremor off-road package arrived for 2021. US sales peaked at 101,486 in 2020, and this was the last Ranger sold in America with an extended cab."
     ],
     "articles": [],
-    "photo": {"credit": "Ford"},
+    "photo": {"credit": "Carveyance", "caption": "A 2019–2023 Ranger XLT FX4 crew cab in Lightning Blue"},
     "match": [
       "Ford Ranger"
     ],
@@ -45997,10 +45923,7 @@ const CARS = [
   },
   {
     "id": "ford-escape-1st-gen",
-    "family": {
-      "id": "ford-escape",
-      "name": "Ford Escape"
-    },
+    "family": {"id": "ford-escape", "name": "Ford Escape"},
     "name": "Ford Escape (first generation)",
     "aka": [
       "CD2",
@@ -46015,48 +45938,18 @@ const CARS = [
     "years": "2001–2007",
     "start": 2001,
     "end": 2007,
-    "shop": {
-      "cargurus": "d330"
-    },
+    "shop": {"cargurus": "d330"},
     "body": "Compact unibody SUV on the Ford-Mazda CD2 platform; the Mazda Tribute and Mercury Mariner were rebadged twins",
     "engine": "2.0 Zetec; 2.3 Duratec from 2005; 3.0 Duratec V6; 2.3 Atkinson hybrid from 2005",
     "drive": "Front-wheel drive or all-wheel drive",
     "gearbox": "5-speed manual or 4-speed automatic; CVT for the Hybrid",
     "specsFor": "2001 Escape XLT 3.0 V6 4WD",
-    "power": {
-      "hp": 200,
-      "note": "3.0 Duratec V6; the base 2.0 Zetec made 127",
-      "src": "https://en.wikipedia.org/wiki/Ford_Escape"
-    },
-    "weight": {
-      "kg": 1568,
-      "lb": 3457,
-      "note": "Curb weight, 4WD",
-      "src": "https://en.wikipedia.org/wiki/Ford_Escape"
-    },
-    "zero60": {
-      "sec": 8.9,
-      "kind": "estimated",
-      "note": "Period tests of the V6 ran high 8s to mid 9s"
-    },
-    "top": {
-      "mph": 105,
-      "kind": "estimated",
-      "note": "Speed-limited, approximate"
-    },
-    "mpg": {
-      "combined": 18,
-      "unit": "mpg",
-      "kind": "epa",
-      "src": "https://www.fueleconomy.gov/",
-      "note": "EPA combined, 2001, 3.0 V6 4WD"
-    },
-    "built": {
-      "count": 1191511,
-      "approx": true,
-      "note": "Sold in the US, 2000–2007 calendar years",
-      "src": "https://en.wikipedia.org/wiki/Ford_Escape"
-    },
+    "power": {"hp": 200, "note": "3.0 Duratec V6; the base 2.0 Zetec made 127", "src": "https://en.wikipedia.org/wiki/Ford_Escape"},
+    "weight": {"kg": 1568, "lb": 3457, "note": "Curb weight, 4WD", "src": "https://en.wikipedia.org/wiki/Ford_Escape"},
+    "zero60": {"sec": 8.9, "kind": "estimated", "note": "Period tests of the V6 ran high 8s to mid 9s"},
+    "top": {"mph": 105, "kind": "estimated", "note": "Speed-limited, approximate"},
+    "mpg": {"combined": 18, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/", "note": "EPA combined, 2001, 3.0 V6 4WD"},
+    "built": {"count": 1191511, "approx": true, "note": "Sold in the US, 2000–2007 calendar years", "src": "https://en.wikipedia.org/wiki/Ford_Escape"},
     "versions": [
       {
         "name": "3.0 Duratec V6",
@@ -46128,10 +46021,7 @@ const CARS = [
       }
     ],
     "predecessor": null,
-    "successor": {
-      "name": "Ford Escape (second generation)",
-      "id": "ford-escape-2nd-gen"
-    },
+    "successor": {"name": "Ford Escape (second generation)", "id": "ford-escape-2nd-gen"},
     "alongside": [
       {
         "name": "Ford Explorer (third generation)",
@@ -46144,28 +46034,14 @@ const CARS = [
       "The historic moment came in 2004, when the 2005 Escape Hybrid became Ford's first hybrid-electric vehicle and the first hybrid SUV sold in the US by any manufacturer — a 2.3 Atkinson-cycle engine, a CVT, 155 hp combined, and 27 mpg in a shape that returned 18 as a V6. New York taxi fleets would run them past 300,000 miles and prove the battery tech in the harshest duty there is. A 2005 refresh also swapped the old 2.0 for a 2.3 and added an intelligent all-wheel-drive system."
     ],
     "articles": [],
-    "photo": {
-      "file": "2001-2004 Ford Escape -- 04-26-2012.JPG",
-      "credit": "IFCAR",
-      "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/File:2001-2004_Ford_Escape_--_04-26-2012.JPG",
-      "pos": ""
-    },
+    "photo": {"file": "2001-2004 Ford Escape -- 04-26-2012.JPG", "credit": "IFCAR", "license": "Public domain", "licenseUrl": "https://commons.wikimedia.org/wiki/File:2001-2004_Ford_Escape_--_04-26-2012.JPG", "pos": ""},
     "match": [
       "Ford Escape"
-    ],
-    "guide": {
-      "url": "/fitdrive/guides/ford-escape/",
-      "title": "The Ford Escape Buyer's Guide",
-      "blurb": "Every era from first to last, the hybrid story, space and the sliding seat, trims and towing, old against new, and the checklist with the full recall file, in 7 chapters."
-    }
+    ]
   },
   {
     "id": "ford-escape-2nd-gen",
-    "family": {
-      "id": "ford-escape",
-      "name": "Ford Escape"
-    },
+    "family": {"id": "ford-escape", "name": "Ford Escape"},
     "name": "Ford Escape (second generation)",
     "aka": [
       "XLT",
@@ -46179,47 +46055,18 @@ const CARS = [
     "years": "2008–2012",
     "start": 2008,
     "end": 2012,
-    "shop": {
-      "cargurus": "d330"
-    },
+    "shop": {"cargurus": "d330"},
     "body": "Compact unibody SUV — a deep reskin of the CD2 platform with a squared-off, baby-Explorer look",
     "engine": "2.5 Duratec from 2009; 3.0 Duratec V6; 2.5 Atkinson hybrid",
     "drive": "Front-wheel drive or all-wheel drive",
     "gearbox": "6-speed automatic from 2009; CVT for the Hybrid",
     "specsFor": "2010 Escape XLT 2.5",
-    "power": {
-      "hp": 171,
-      "note": "2.5 Duratec, from 2009; the carryover 2.3 served 2008 only",
-      "src": "https://en.wikipedia.org/wiki/Ford_Escape"
-    },
-    "weight": {
-      "kg": 1500,
-      "lb": 3308,
-      "note": "Curb weight, 2.5 FWD, approximate"
-    },
-    "zero60": {
-      "sec": 9.5,
-      "kind": "estimated",
-      "note": "Period tests"
-    },
-    "top": {
-      "mph": 105,
-      "kind": "estimated",
-      "note": "Speed-limited, approximate"
-    },
-    "mpg": {
-      "combined": 23,
-      "unit": "mpg",
-      "kind": "epa",
-      "src": "https://www.fueleconomy.gov/",
-      "note": "EPA combined, 2010, 2.5 FWD; 22 with all-wheel drive"
-    },
-    "built": {
-      "count": 1035915,
-      "approx": true,
-      "note": "Sold in the US, 2008–2012 calendar years",
-      "src": "https://en.wikipedia.org/wiki/Ford_Escape"
-    },
+    "power": {"hp": 171, "note": "2.5 Duratec, from 2009; the carryover 2.3 served 2008 only", "src": "https://en.wikipedia.org/wiki/Ford_Escape"},
+    "weight": {"kg": 1500, "lb": 3308, "note": "Curb weight, 2.5 FWD, approximate"},
+    "zero60": {"sec": 9.5, "kind": "estimated", "note": "Period tests"},
+    "top": {"mph": 105, "kind": "estimated", "note": "Speed-limited, approximate"},
+    "mpg": {"combined": 23, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/", "note": "EPA combined, 2010, 2.5 FWD; 22 with all-wheel drive"},
+    "built": {"count": 1035915, "approx": true, "note": "Sold in the US, 2008–2012 calendar years", "src": "https://en.wikipedia.org/wiki/Ford_Escape"},
     "versions": [
       {
         "name": "2.5 Duratec (2009–12)",
@@ -46288,14 +46135,8 @@ const CARS = [
         }
       }
     ],
-    "predecessor": {
-      "name": "Ford Escape (first generation)",
-      "id": "ford-escape-1st-gen"
-    },
-    "successor": {
-      "name": "Ford Escape (third generation)",
-      "id": "ford-escape-3rd-gen"
-    },
+    "predecessor": {"name": "Ford Escape (first generation)", "id": "ford-escape-1st-gen"},
+    "successor": {"name": "Ford Escape (third generation)", "id": "ford-escape-3rd-gen"},
     "alongside": [
       {
         "name": "Ford Explorer (fourth generation)",
@@ -46308,21 +46149,10 @@ const CARS = [
       "The hybrid kept doing quiet hero work. New York, San Francisco and other cities put Escape Hybrids into taxi service, where they shrugged off 300,000-mile lives and made the best durability case for hybrid batteries anyone had yet seen; Ford sold 122,850 of them through 2012. Mercury's Mariner twin died with the brand in 2010, and when production ended in 2012 the tooling's job — proving Americans would buy compact crossovers in volume — was thoroughly done."
     ],
     "articles": [],
-    "photo": {
-      "file": "2010 Ford Escape XLT, Front Left, 02-18-2021.jpg",
-      "credit": "SsmIntrigue",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "pos": ""
-    },
+    "photo": {"file": "2010 Ford Escape XLT, Front Left, 02-18-2021.jpg", "credit": "SsmIntrigue", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "pos": ""},
     "match": [
       "Ford Escape"
-    ],
-    "guide": {
-      "url": "/fitdrive/guides/ford-escape/",
-      "title": "The Ford Escape Buyer's Guide",
-      "blurb": "Every era from first to last, the hybrid story, space and the sliding seat, trims and towing, old against new, and the checklist with the full recall file, in 7 chapters."
-    }
+    ]
   },
   {
     "id": "ford-escape-3rd-gen",
@@ -63090,26 +62920,12 @@ const CARS = [
     "drive": "Rear-wheel drive or four-wheel drive",
     "gearbox": "10-speed automatic",
     "specsFor": "2027 Silverado 1500 with the 6.6 V8",
-    "power": {
-      "hp": 481,
-      "note": "L78 6.6 V8, Chevrolet's figure",
-      "src": "https://news.gm.com/home.detail.html/Pages/news/us/en/2026/jun/0516-chevrolet-next-generation-2027-silverado.html"
-    },
-    "weight": {
-      "na": "No published curb weight yet"
-    },
-    "zero60": {
-      "na": "No road test yet"
-    },
-    "top": {
-      "na": "Chevrolet hasn't published one"
-    },
-    "mpg": {
-      "na": "EPA figures not reachable from here yet"
-    },
-    "built": {
-      "na": "Production began in October 2026"
-    },
+    "power": {"hp": 481, "note": "L78 6.6 V8, Chevrolet's figure", "src": "https://news.gm.com/home.detail.html/Pages/news/us/en/2026/jun/0516-chevrolet-next-generation-2027-silverado.html"},
+    "weight": {"na": "No published curb weight yet"},
+    "zero60": {"na": "No road test yet"},
+    "top": {"na": "Chevrolet hasn't published one"},
+    "mpg": {"na": "EPA figures not reachable from here yet"},
+    "built": {"na": "Production began in October 2026"},
     "versions": [
       {
         "name": "6.6 V8",
@@ -63143,10 +62959,7 @@ const CARS = [
         }
       }
     ],
-    "predecessor": {
-      "name": "Chevrolet Silverado 1500 (2019–2026)",
-      "id": null
-    },
+    "predecessor": {"name": "Chevrolet Silverado 1500 (fourth generation)", "id": "chevrolet-silverado-4th-gen"},
     "successor": null,
     "alongside": [
       {
@@ -63160,10 +62973,7 @@ const CARS = [
       "Prices with destination run from $41,395 for a Work Truck to $79,995 for the ZR2, which gets 35-inch tires, a 2-inch lift and locking differentials front and rear. Production started at Silao, Mexico, on October 12, 2026, with Fort Wayne, Indiana, to follow. The stakes are high: Chevrolet sold 577,434 Silverados in the US in 2025. The green 2027 Silverado in the photo sat on Chevrolet's stand at the 2026 Los Angeles Auto Show, one of the first chances for the public to see the new truck up close."
     ],
     "articles": [],
-    "photo": {
-      "credit": "Carveyance",
-      "caption": "A green 2027 Silverado at the 2026 Los Angeles Auto Show"
-    },
+    "photo": {"credit": "Carveyance", "caption": "A green 2027 Silverado at the 2026 Los Angeles Auto Show"},
     "match": []
   },
   {
@@ -64410,35 +64220,12 @@ const CARS = [
     "drive": "Rear-wheel drive or four-wheel drive",
     "gearbox": "8-speed automatic",
     "specsFor": "2026 Ram 1500 Big Horn Crew Cab 4WD, 3.6 V6",
-    "power": {
-      "hp": 305,
-      "note": "3.6 V6 mild hybrid, with 269 lb-ft",
-      "src": "https://www.edmunds.com/ram/1500/2026/features-specs/"
-    },
-    "weight": {
-      "kg": 2260,
-      "lb": 4982,
-      "note": "Curb, Big Horn Crew Cab 4WD",
-      "src": "https://www.edmunds.com/ram/1500/2026/features-specs/"
-    },
-    "zero60": {
-      "na": "No sourced test"
-    },
-    "top": {
-      "na": "No sourced figure"
-    },
-    "mpg": {
-      "combined": 21,
-      "city": 19,
-      "hwy": 24,
-      "unit": "mpg",
-      "kind": "epa",
-      "note": "EPA, 2026 Big Horn 4WD, 3.6 V6 (via Edmunds)",
-      "src": "https://www.edmunds.com/ram/1500/2026/features-specs/"
-    },
-    "built": {
-      "na": "Ram reports 1500 and heavy-duty sales together"
-    },
+    "power": {"hp": 305, "note": "3.6 V6 mild hybrid, with 269 lb-ft", "src": "https://www.edmunds.com/ram/1500/2026/features-specs/"},
+    "weight": {"kg": 2260, "lb": 4982, "note": "Curb, Big Horn Crew Cab 4WD", "src": "https://www.edmunds.com/ram/1500/2026/features-specs/"},
+    "zero60": {"na": "No sourced test"},
+    "top": {"na": "No sourced figure"},
+    "mpg": {"combined": 21, "city": 19, "hwy": 24, "unit": "mpg", "kind": "epa", "note": "EPA, 2026 Big Horn 4WD, 3.6 V6 (via Edmunds)", "src": "https://www.edmunds.com/ram/1500/2026/features-specs/"},
+    "built": {"na": "Ram reports 1500 and heavy-duty sales together"},
     "versions": [
       {
         "name": "3.6 V6",
@@ -64458,15 +64245,20 @@ const CARS = [
         "detail": "Dropped for 2025, back for 2026"
       }
     ],
-    "predecessor": {
-      "name": "Ram 1500 (DS)",
-      "id": null
-    },
+    "predecessor": {"name": "Ram 1500 (DS)", "id": null},
     "successor": null,
     "alongside": [
       {
         "name": "Ram Heavy Duty (2019–present)",
         "id": "ram-heavy-duty-dj"
+      },
+      {
+        "name": "Ford F-150 (fourteenth generation)",
+        "id": "ford-f-series-14th-gen"
+      },
+      {
+        "name": "Chevrolet Silverado 1500 (fourth generation)",
+        "id": "chevrolet-silverado-4th-gen"
       }
     ],
     "quick": "The fifth-generation Ram 1500, launched for 2019. For 2025 it swapped its Hemi V8 for a twin-turbo inline-6 of up to 540 hp, and for 2026 the Hemi came back.",
@@ -64475,10 +64267,7 @@ const CARS = [
       "In February 2026 Stellantis also began building Ram 1500 Crew Cabs at Saltillo, Mexico. A 2026 Tradesman starts at $42,025, and a high-performance RHO at $73,795. The red Ram in the photo, with a hood scoop and big off-road tires, sat on Ram's stand at the 2026 Los Angeles Auto Show."
     ],
     "articles": [],
-    "photo": {
-      "credit": "Carveyance",
-      "caption": "A red Ram 1500 at the 2026 Los Angeles Auto Show"
-    },
+    "photo": {"credit": "Carveyance", "caption": "A red Ram 1500 at the 2026 Los Angeles Auto Show"},
     "match": []
   },
   {
@@ -70729,6 +70518,318 @@ const CARS = [
     "photo": null,
     "match": [
       "Hyundai Santa Cruz"
+    ]
+  },
+  {
+    "id": "chevrolet-silverado-4th-gen",
+    "family": {"id": "chevrolet-silverado-4th-gen", "name": "Chevrolet Silverado 1500 (fourth generation)"},
+    "name": "Chevrolet Silverado 1500 (fourth generation)",
+    "aka": [
+      "Silverado",
+      "T1",
+      "Trail Boss",
+      "ZR2"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Fort Wayne, Indiana; Silao, Mexico)",
+    "country": "United States / Mexico",
+    "years": "2019–2026",
+    "start": 2019,
+    "end": 2026,
+    "shop": null,
+    "body": "Full-size half-ton pickup; regular, double or crew cab, 3 bed lengths",
+    "engine": "2.7 turbo 4, 5.3 and 6.2 V8s, 3.0 Duramax diesel",
+    "drive": "Rear- or 4-wheel drive",
+    "gearbox": "8- or 10-speed automatic",
+    "specsFor": "2024 Silverado 1500 LTZ crew cab, 5.3 V8",
+    "power": {"hp": 355, "note": "5.3 EcoTec3 V8; the 6.2 makes 420 hp, the 2.7 turbo 310, the 3.0 Duramax 305", "src": "https://en.wikipedia.org/wiki/Chevrolet_Silverado"},
+    "weight": {"kg": 2268, "lb": 5000, "note": "Curb weight, crew-cab 4x4, approximate"},
+    "zero60": {"sec": 6.2, "kind": "estimated", "note": "5.3 V8 crew cab; the 6.2 has tested in the low 5s"},
+    "top": {"na": "No verified figure published"},
+    "mpg": {"combined": 17, "unit": "mpg", "kind": "epa", "note": "5.3 4x4; the Duramax diesel rates up to 26"},
+    "built": {"na": "Built in Fort Wayne and Silao; GM reports F-Series-chasing volumes but no generation total"},
+    "versions": [
+      {
+        "name": "LT / RST / LTZ / High Country",
+        "power": {
+          "hp": 355,
+          "note": "5.3 EcoTec3 V8"
+        },
+        "detail": "The volume middle; the optional 420-hp 6.2 tows up to 13,300 lb (6,033 kg) and the 3.0 Duramax diesel rates up to 26 mpg"
+      },
+      {
+        "name": "WT / Custom",
+        "power": {
+          "hp": 310,
+          "note": "2.7 Turbo High-Output, 430 lb-ft from 2022"
+        },
+        "detail": "The work end; the turbo 4 tows up to 9,500 lb (4,309 kg)",
+        "mpg": {
+          "combined": 20,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "2.7 Turbo, 2WD; 19 with 4x4"
+        },
+        "weight": {
+          "kg": 2132,
+          "lb": 4700,
+          "note": "Curb weight, double cab 2WD, approximate"
+        }
+      },
+      {
+        "name": "Trail Boss",
+        "power": {
+          "hp": 355,
+          "note": "2-inch factory lift"
+        },
+        "detail": "The lifted LT, from 2019",
+        "mpg": {
+          "combined": 16,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "5.3 4x4 on the off-road tires"
+        }
+      },
+      {
+        "name": "ZR2, 2022 on",
+        "power": {
+          "hp": 420,
+          "note": "6.2 V8, Multimatic DSSV dampers, lockers both ends"
+        },
+        "detail": "The desert flagship, answering the Raptor",
+        "mpg": {
+          "combined": 15,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "6.2 on mud-terrain tires"
+        },
+        "zero60": {
+          "sec": 5.8,
+          "kind": "estimated",
+          "note": "The lighter 6.2 RST has tested at 5.4"
+        }
+      }
+    ],
+    "predecessor": {"name": "Chevrolet Silverado 1500 (K2XX)", "id": null},
+    "successor": {"name": "Chevrolet Silverado 1500 (fifth generation)", "id": "chevrolet-silverado-5th-gen"},
+    "alongside": [
+      {
+        "name": "GMC Sierra (T1XX)",
+        "id": "gmc-sierra-t1xx"
+      },
+      {
+        "name": "Ford F-150 (fourteenth generation)",
+        "id": "ford-f-series-14th-gen"
+      },
+      {
+        "name": "Ram 1500 (DT)",
+        "id": "ram-1500-dt"
+      }
+    ],
+    "quick": "Chevrolet's half of the half-ton war, 2019–2026: a turbo 4 that tows 9,500 lb, 2 V8s, a 26-mpg diesel, and a 2022 refresh that fixed the cabin and added the Multimatic-dampered ZR2.",
+    "story": [
+      "The fourth Silverado arrived for 2019 with the segment's widest engine bet: a 310-hp 2.7 turbo 4-cylinder at the work end — heresy in a full-size truck, then quietly vindicated — the 5.3 and 6.2 V8s with cylinder-deactivation trickery, and from 2020 the 3.0 Duramax inline-6 diesel, the mileage champion of the class. The launch truck's weakness was its cabin, and the market said so; the 2022 refresh answered with a redesigned interior, a bigger screen, Super Cruise on the High Country, a torque bump to 430 lb-ft for the 2.7, and the first Silverado ZR2, with Multimatic spool-valve dampers and locking differentials at both ends.",
+      "Used, the split is clean and worth knowing: 2019–2021 trucks are the value play with the old cabin priced in, 2022–2026 trucks carry the interior and the ZR2 halo, and the Duramax is the long-haul tower's quiet pick. The 6.2's 13,300-lb (6,033-kg) max tow rating kept it in the fight with the F-150 it chased all generation — a fight the [F-150 guide](/fitdrive/guides/ford-f-150/) scores in detail — and the fifth generation replaced it for 2027."
+    ],
+    "articles": [],
+    "photo": null,
+    "match": [
+      "Chevrolet Silverado"
+    ]
+  },
+  {
+    "id": "chevrolet-camaro-6th-gen",
+    "family": {"id": "chevrolet-camaro-6th-gen", "name": "Chevrolet Camaro (sixth generation)"},
+    "name": "Chevrolet Camaro (sixth generation)",
+    "aka": [
+      "Camaro",
+      "SS",
+      "ZL1",
+      "1LE"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Lansing, Michigan)",
+    "country": "United States",
+    "years": "2016–2024",
+    "start": 2016,
+    "end": 2024,
+    "shop": null,
+    "body": "2-door muscle coupe or convertible on GM's Alpha platform",
+    "engine": "2.0 turbo 4, 3.6 V6, 6.2 V8, supercharged 6.2 V8",
+    "drive": "Rear-wheel drive",
+    "gearbox": "6-speed manual or 8- and 10-speed automatics",
+    "specsFor": "2024 Camaro SS coupe, 6.2 V8",
+    "power": {"hp": 455, "note": "LT1 6.2 V8, 455 lb-ft; the ZL1's supercharged LT4 makes 650", "src": "https://en.wikipedia.org/wiki/Chevrolet_Camaro_(sixth_generation)"},
+    "weight": {"kg": 1671, "lb": 3685, "note": "Curb weight, SS manual coupe, approximate"},
+    "zero60": {"sec": 4.0, "kind": "estimated", "note": "Independent tests of the 10-speed SS cluster around 4.0; the ZL1 runs the mid 3s"},
+    "top": {"na": "No verified figure published for the SS; GM claimed 198 mph for the ZL1"},
+    "mpg": {"combined": 19, "unit": "mpg", "kind": "epa", "note": "SS automatic; the 2.0 turbo rates 25", "src": "https://www.fueleconomy.gov/"},
+    "built": {"na": "Built at Lansing Grand River through December 2024; GM doesn't publish a generation total"},
+    "versions": [
+      {
+        "name": "SS / LT1",
+        "power": {
+          "hp": 455,
+          "note": "6.2 LT1 V8"
+        },
+        "detail": "The volume V8; the 2021-on LT1 trim brought it to a lower sticker"
+      },
+      {
+        "name": "1LS / LT",
+        "power": {
+          "hp": 275,
+          "note": "2.0 turbo; the 3.6 V6 makes 335"
+        },
+        "mpg": {
+          "combined": 25,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "2.0 turbo automatic"
+        },
+        "detail": "The handling-first entry on the same chassis"
+      },
+      {
+        "name": "ZL1",
+        "power": {
+          "hp": 650,
+          "note": "Supercharged 6.2 LT4, 650 lb-ft"
+        },
+        "mpg": {
+          "combined": 16,
+          "unit": "mpg",
+          "kind": "epa"
+        },
+        "detail": "With the 1LE package, one of the great track cars of its era"
+      }
+    ],
+    "predecessor": {"name": "Chevrolet Camaro (fifth generation)", "id": null},
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Ford Mustang (sixth generation)",
+        "id": "ford-mustang-6th-gen"
+      },
+      {
+        "name": "Ford Mustang (seventh generation)",
+        "id": "ford-mustang-7th-gen"
+      },
+      {
+        "name": "Dodge Challenger (LC)",
+        "id": "dodge-challenger-lc"
+      }
+    ],
+    "quick": "The best-handling pony car of its era, 2016–2024: GM's Alpha chassis under 4 engines from a 275-hp turbo 4 to the 650-hp ZL1 — retired without a successor, which the used market has started pricing in.",
+    "story": [
+      "The sixth Camaro moved onto the Alpha platform the Cadillac ATS introduced, shed real weight, and promptly out-handled everything in the segment; the knock was never the chassis but the gun-slit glass and a cabin that punished daily use. The ladder ran from the 275-hp 2.0 turbo and 335-hp 3.6 V6 through the 455-hp LT1 V8 to the ZL1's 650-hp supercharged LT4, with the 1LE packages turning each rung into a track special. A 2019 facelift softened the styling mid-run, and the 2021 LT1 trim put the V8 at its cheapest sticker of the generation.",
+      "Chevrolet ended production at Lansing Grand River in December 2024 with a Collector's Edition and no successor, and the nameplate's retirement changed the used math: this is now a closed catalog. Shopping one starts with the engine and the 8-speed caveat — early automatics drew shudder complaints the 10-speed escaped — and ends with originality, because 1LEs and manuals already trade firm while clean V6 coupes stay the quiet bargain of the breed. The cross-shop argument lives in the [Mustang guide](/fitdrive/guides/ford-mustang/)."
+    ],
+    "articles": [],
+    "photo": null,
+    "match": [
+      "Chevrolet Camaro"
+    ]
+  },
+  {
+    "id": "dodge-challenger-lc",
+    "family": {"id": "dodge-challenger-lc", "name": "Dodge Challenger (LC)"},
+    "name": "Dodge Challenger (LC)",
+    "aka": [
+      "Challenger",
+      "Scat Pack",
+      "Hellcat",
+      "Demon",
+      "Last Call"
+    ],
+    "make": "Dodge",
+    "maker": "Stellantis (Brampton, Ontario)",
+    "country": "Canada",
+    "years": "2008–2023",
+    "start": 2008,
+    "end": 2023,
+    "shop": null,
+    "body": "2-door muscle coupe, the only one of its era with a usable back seat and trunk",
+    "engine": "3.6 V6, 5.7 and 6.4 Hemi V8s, supercharged 6.2s to 1,025 hp",
+    "drive": "Rear- or all-wheel drive",
+    "gearbox": "8-speed automatic or 6-speed manual",
+    "specsFor": "2023 Challenger R/T Scat Pack, 6.4 Hemi",
+    "power": {"hp": 485, "note": "392 Hemi, 475 lb-ft; Hellcats ran 707–807, the 2023 Demon 170 made 1,025 on E85", "src": "https://en.wikipedia.org/wiki/Dodge_Challenger"},
+    "weight": {"kg": 1920, "lb": 4233, "note": "Curb weight, Scat Pack automatic, approximate"},
+    "zero60": {"sec": 4.2, "kind": "estimated", "note": "Independent Scat Pack tests cluster in the low 4s; Hellcats in the mid 3s"},
+    "top": {"na": "No verified figure published for the Scat Pack; Dodge claimed 203 mph for the Hellcat"},
+    "mpg": {"combined": 17, "unit": "mpg", "kind": "epa", "note": "6.4 automatic; the 3.6 rates 23", "src": "https://www.fueleconomy.gov/"},
+    "built": {"na": "Built at Brampton, Ontario, through December 2023; Stellantis doesn't publish a generation total"},
+    "versions": [
+      {
+        "name": "R/T Scat Pack",
+        "power": {
+          "hp": 485,
+          "note": "6.4 (392) Hemi"
+        },
+        "detail": "The value king of modern muscle: Hellcat theater at Mustang GT money"
+      },
+      {
+        "name": "SXT / GT",
+        "power": {
+          "hp": 305,
+          "note": "3.6 Pentastar V6"
+        },
+        "mpg": {
+          "combined": 23,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "Rear-wheel drive"
+        },
+        "detail": "The only all-wheel-drive muscle coupe of its era, as the GT AWD"
+      },
+      {
+        "name": "R/T",
+        "power": {
+          "hp": 375,
+          "note": "5.7 Hemi"
+        },
+        "mpg": {
+          "combined": 19,
+          "unit": "mpg",
+          "kind": "epa"
+        },
+        "detail": "The entry V8, manual available to the end"
+      },
+      {
+        "name": "SRT Hellcat / Demon",
+        "power": {
+          "hp": 807,
+          "note": "Supercharged 6.2, Redeye spec; the 2015 original made 707, the 2023 Demon 170 1,025 on E85"
+        },
+        "mpg": {
+          "combined": 15,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "Hellcat automatic"
+        },
+        "detail": "The horsepower war's artillery, ended by the 2023 Last Call editions"
+      }
+    ],
+    "predecessor": {"name": "Dodge Challenger (1970–1974)", "id": null},
+    "successor": {"name": "Dodge Charger (2024 on)", "id": "dodge-charger-2024"},
+    "alongside": [
+      {
+        "name": "Ford Mustang (sixth generation)",
+        "id": "ford-mustang-6th-gen"
+      },
+      {
+        "name": "Chevrolet Camaro (sixth generation)",
+        "id": "chevrolet-camaro-6th-gen"
+      }
+    ],
+    "quick": "Modern muscle's longest-running act, 2008–2023: 1 body, 16 years, engines from a 305-hp V6 to the 1,025-hp Demon 170 — retired with the Last Call editions and replaced by an electric Charger.",
+    "story": [
+      "The Challenger outlived every plan made for it. Launched in 2008 on a shortened Mercedes-derived platform and barely changed in silhouette for 16 years, it won by being the honest one: a big coupe with a real back seat and trunk that never pretended to be a sports car. Then came the escalation — the 485-hp Scat Pack as the value play, the 707-hp Hellcat that reset the segment in 2015, the drag-strip Demons, and finally the 2023 Demon 170, whose 1,025 hp on E85 made it the most powerful factory muscle car ever sold.",
+      "Production ended at Brampton in December 2023 with the Last Call editions, and the catalog closed exactly as collectors like one: finite, documented and full of stories. Used, the hierarchy is settled — Hellcats and Demons trade as held cars, Scat Packs as the sweet spot, V6s as cheap theater — and the checks are consistent across all of them: tires and driveline for launch abuse, paperwork for the power claimed, and a VIN history clean of the brand's well-known theft problem. Its successor is the [2024-on Charger](/cars/dodge-charger-2024/); its cross-shop argument lives in the [Mustang guide](/fitdrive/guides/ford-mustang/)."
+    ],
+    "articles": [],
+    "photo": null,
+    "match": [
+      "Dodge Challenger"
     ]
   }
 ];

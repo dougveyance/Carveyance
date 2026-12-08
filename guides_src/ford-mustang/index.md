@@ -27,6 +27,14 @@ In between sit some of the most specialized Mustangs Ford has built: the high-re
 | EPA combined | 24 mpg (2017), 25 mpg (2018) | 18 mpg (2017), 19 mpg (2018, automatic) | 26 mpg | 19 mpg automatic, 18 mpg manual | 17 mpg |
 | Body styles | Fastback or convertible | Fastback or convertible | Fastback or convertible | Fastback or convertible | Fastback |
 
+## The classics, 1964½–2014
+
+This guide covers the cars you can shop today; 5 decades of Mustang live in the Index, card by card: the [1964½–1973 original](/cars/ford-mustang-1st-gen/), the [1974–1978 Mustang II](/cars/ford-mustang-2nd-gen/), the [1979–1993 Fox body](/cars/ford-mustang-3rd-gen/), the [1994–2004 SN95](/cars/ford-mustang-4th-gen/) and the [2005–2014 retro car](/cars/ford-mustang-5th-gen/) — with the specials carded too, from the [1965 Shelby GT350](/cars/ford-mustang-shelby-gt350-1965/) and the [Boss 302s](/cars/ford-mustang-boss-302-1969/) to the [SVO](/cars/ford-mustang-svo/) and the [2000 Cobra R](/cars/ford-svt-mustang-cobra-r/). FitDrive's shop links cover roughly the last decade of cars, so the classics are a private-market hunt — the cards carry each era's story. Early 2015–2016 S550s sit on the [sixth-generation card](/cars/ford-mustang-6th-gen/).
+
+## The rivals
+
+The pony wars ended with the Mustang as the last one standing — the Camaro retired after 2024 and the Challenger after 2023 — which makes the rivals used-market questions, and good ones: the [Chevrolet Camaro](/cars/chevrolet-camaro-6th-gen/) and [Dodge Challenger](/cars/dodge-challenger-lc/) cards carry their numbers, and Dodge's replacement, the [electric-and-six Charger](/cars/dodge-charger-2024/), is carded too. [Put the last of the pony wars side by side](/cars/compare/?ids=ford-mustang-7th-gen,chevrolet-camaro-6th-gen,dodge-challenger-lc) with live Index data.
+
 ## Sources
 
 - [Ford: the Mustang's launch at the 1964 New York World's Fair](https://www.fromtheroad.ford.com/us/en/articles/2021/mustang-launch--the-grand-introduction)

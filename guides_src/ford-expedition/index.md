@@ -1,13 +1,13 @@
 ---
 title: Ford Expedition Buyer's Guide
-seo: Ford Expedition Buyer's Guide (1997–2026): Which Year, Engine, Max, Tremor and Trim to Buy
-kicker: FitDrive Buyer's Guide · Ford · 1997–2026
+seo: Ford Expedition Buyer's Guide (2007–2026): Which Year, Engine, Max, Tremor and Trim to Buy
+kicker: FitDrive Buyer's Guide · Ford · 2007–2026
 dek: The truck that replaced the Bronco and invented the full-size family SUV. Which generation, which engine and which trim make sense, new or used — and the famous problems to check first.
 photo: hub-hero
 ---
 The Expedition is what Ford built when America outgrew the 2-door Bronco: an F-150 with 4 doors, 3 rows and, at the 1999 peak, 233,125 buyers a year. The arc since is the whole big-SUV story in one model — down to 31,655 sales in 2009 when gas hit $4, back to 86,422 by 2019 on the strength of an aluminum-bodied reinvention, and now a 5th generation whose party trick is a tailgate that opens like a pickup's.
 
-For a shopper the Expedition splits cleanly into 3 eras. The 2025–2026 trucks are the new ones, 400 or 440 hp with the Split Gate. The 2018–2024 generation is the used sweet spot — aluminum body, 10-speed, and the only full-size SUV of its day that could run 4.9 to 60. The 2007–2017 trucks are the budget 3-row play, especially the 2015–17 EcoBoost cars. 7 chapters from here: the new truck, the aluminum one, the 11-year truck, space and the third row, trims and towing, the used checklist with the full recall file year by year, and old against new.
+For a shopper the Expedition splits cleanly into 3 eras. The 2025–2026 trucks are the new ones, 400 or 440 hp with the Split Gate. The 2018–2024 generation is the used sweet spot — aluminum body, 10-speed, and with the Stealth package one of the quickest full-size SUVs of its day: 4.9 to 60, as tested. The 2007–2017 trucks are the budget 3-row play, especially the 2015–17 EcoBoost cars. 7 chapters from here: the new truck, the aluminum one, the 11-year truck, space and the third row, trims and towing, the used checklist with the full recall file year by year, and old against new.
 
 ## Quick picks
 
@@ -32,9 +32,13 @@ For a shopper the Expedition splits cleanly into 3 eras. The 2025–2026 trucks 
 
 Put the eras side by side with live data: [compare the 3 modern generations](/cars/compare/?ids=ford-expedition-3rd-gen,ford-expedition-4th-gen,ford-expedition-5th-gen) in the Car Index.
 
+## The classics, 1997–2006
+
+This guide covers the trucks you can shop today; the Expeditions that replaced the Bronco and invented the segment live in the Index, card by card: the [1997–2002 original](/cars/ford-expedition-1st-gen/) — the 9-seat, 233,000-a-year phenomenon — and the [2003–2006 second generation](/cars/ford-expedition-2nd-gen/). FitDrive's shop links cover roughly the last decade of vehicles, so the early trucks are a private-market hunt — the cards carry their stories.
+
 ## The rivals
 
-The full-size rivals have guides here: the [Toyota Sequoia guide](/fitdrive/guides/toyota-sequoia/) and the [GMC Yukon guide](/fitdrive/guides/gmc-yukon/). [See the current generations side by side](/cars/compare/?ids=ford-expedition-5th-gen,toyota-sequoia-xk80,gmc-yukon-t1xx) with live Index data.
+The full-size rivals have guides here: the [Toyota Sequoia guide](/fitdrive/guides/toyota-sequoia/) and the [GMC Yukon guide](/fitdrive/guides/gmc-yukon/). The rest of the class lives in the Index, with cards for the [Chevrolet Tahoe](/cars/chevrolet-tahoe-t1xx/), the [Chevrolet Suburban](/cars/chevrolet-suburban-t1xx/) and the [Jeep Wagoneer](/cars/jeep-wagoneer-ws/). [See the current generations side by side](/cars/compare/?ids=ford-expedition-5th-gen,toyota-sequoia-xk80,gmc-yukon-t1xx) with live Index data.
 
 ## Sources
 

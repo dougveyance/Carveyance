@@ -34,7 +34,7 @@ To see the generations head to head on one screen, [compare them side by side](/
 
 ## The rivals
 
-The half-ton fight has 3 corners with guides here: this one, the [Toyota Tundra guide](/fitdrive/guides/toyota-tundra/), and the [GMC Sierra guide](/fitdrive/guides/gmc-sierra/). [See the current generations side by side](/cars/compare/?ids=ford-f-series-14th-gen,toyota-tundra-xk70,gmc-sierra-t1xx) with live Index data.
+The half-ton fight has 3 corners with guides here: this one, the [Toyota Tundra guide](/fitdrive/guides/toyota-tundra/), and the [GMC Sierra guide](/fitdrive/guides/gmc-sierra/). [See the current generations side by side](/cars/compare/?ids=ford-f-series-14th-gen,toyota-tundra-xk70,gmc-sierra-t1xx) with live Index data. The other 2 of the Detroit 3 live in the Index — the [Ram 1500](/cars/ram-1500-dt/) and the [Chevrolet Silverado](/cars/chevrolet-silverado-4th-gen/) — or [put the Detroit 3 side by side](/cars/compare/?ids=ford-f-series-14th-gen,ram-1500-dt,chevrolet-silverado-4th-gen).
 
 ## Sources
 
@@ -47,3 +47,6 @@ The half-ton fight has 3 corners with guides here: this one, the [Toyota Tundra 
 - [Edmunds: 2024 F-150 beds and payload by configuration](https://www.edmunds.com/ford/f-150/2024/regular-cab/features-specs/)
 - [Road & Track: why the 2024 max payload fell to 2,455 lb](https://autos.yahoo.com/why-ford-f-150-lower-001500144.html)
 - [Ford F-150 recall campaigns — NHTSA data via Cars.com](https://www.cars.com/research/ford-f_150/recalls/)
+- [KBB: used F-150 listings and starting prices by year](https://www.kbb.com/cars-for-sale/used/truck/ford/f150)
+- [Visor: used 2026 F-150 asking prices, December 2026](https://visor.vin/research/used-car-prices/ford/f-150/2026)
+- [2026 F-150 prices and lineup changes by trim](https://www.buildpriceoption.com/2026-ford-f-150-price-msrp/)

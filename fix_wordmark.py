@@ -124,11 +124,42 @@ def fix_split(html: str):
     return html, notes
 
 
+# The Industry Brief signup box that seo_inject.py puts at the foot of every
+# article carries its own <style>. seo_inject.py rewrites that whole block on
+# every run, so anything added inside it is deleted the next time it runs.
+SUB_BLOCK = re.compile(r'<!-- carveyance-subscribe -->.*?<!-- /carveyance-subscribe -->', re.S)
+OLD_RULE = re.compile(r'\n/\* canonical wordmark — Carveyance house style \*/\n[^\n]*\n[^\n]*\n')
+
+
+def _style_end(html: str) -> int:
+    """Where the wordmark rule goes: the last </style> inside <head>.
+    Falls back to the last </style> that is NOT inside the signup block."""
+    head = html.find('</head>')
+    if head != -1:
+        i = html.rfind('</style>', 0, head)
+        if i != -1:
+            return i
+    i = html.rfind('</style>')
+    sub = SUB_BLOCK.search(html)
+    if sub and sub.start() <= i < sub.end():
+        i = html.rfind('</style>', 0, sub.start())
+    return i
+
+
 def fix_colour(html: str):
     """Force the wordmark blue to canonical, without touching other CSS."""
     if '.wordmark' not in html and '.cv-brand' not in html:
         return html, None
     marker = '/* canonical wordmark — Carveyance house style */'
+    moved = False
+    sub = SUB_BLOCK.search(html)
+    if sub and marker in sub.group(0):
+        # An older version of this script put the rule inside the signup
+        # block, where seo_inject.py deletes it. Take it out; it goes back
+        # in <head> below.
+        block = OLD_RULE.sub('\n', sub.group(0), count=1)
+        html = html[:sub.start()] + block + html[sub.end():]
+        moved = True
     if marker in html:
         return html, None
     sel  = '.wordmark,.cv-brand,.cv-fbrand,.nav-brand,.f-wordmark'
@@ -142,10 +173,11 @@ def fix_colour(html: str):
             f'line-height:1 !important;'
             f'color:{CANON_WHITE} !important}}\n'
             f'{seln}{{color:{CANON_BLUE} !important}}\n')
-    i = html.rfind('</style>')
+    i = _style_end(html)
     if i == -1:
         return html, 'no </style> — skipped colour'
     return (html[:i] + rule + html[i:],
+            ('moved out of the signup block and ' if moved else '') +
             f'pinned to Bebas Neue / {CANON_SIZE} / {CANON_TRACK} / {CANON_WHITE}+{CANON_BLUE}')
 
 

@@ -22,6 +22,10 @@ Payload is where the trim ladder quietly runs backward. The current truck's best
 
 The short box swallows the mid-size standards: a dirt bike with the tailgate down, a pallet (48 inches wide, between the arches it's tight — measure your load), mulch and gravel runs, a camping kit for 4. The long-box second-gen truck adds the honest contractor loads — full-length lumber, a ladder inside the bed rather than on a rack. Both generations take GM's corner-step bumpers and tie-down ecosystem, and the new truck counters its shorter box with a standard tailgate storage system and available bed-rail power.
 
+## The box in practice
+
+The numbers translate simply: the old long box carried a dirt bike with the gate up and sheet goods flat with it down; the single 5-foot box since 2023 does neither without arithmetic, which is the trade the whole segment made for crew cabs. The compensations are real — the tailgate's mid-position holds longer loads level, the corner steps and bed rails are genuinely useful, and the EZ-lift gate spoils you — but a weekly lumber hauler should read the [Ranger SuperCab's 6-foot argument](/fitdrive/guides/ford-ranger/old-or-new/) before deciding the class has what they need.
+
 ## When the answer is a different truck
 
 A buyer who keeps bumping the payload ceiling or needs the long box new has 2 honest paths: a used 2015–2022 long-box Canyon — the configuration the market still has in quantity — or a half-ton, where a [Sierra 1500](/fitdrive/guides/gmc-sierra/) starts around the money a loaded Canyon ends at and roughly doubles the working numbers. The Canyon's case is the parking-garage-sized footprint; the moment the use case outgrows the footprint argument, the bigger truck is usually the cheaper tool.

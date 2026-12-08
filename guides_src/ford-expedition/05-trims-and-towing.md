@@ -18,6 +18,17 @@ The 4th-generation ladder ran XLT, Limited, King Ranch (from 2020) and Platinum,
 
 The 5th generation renamed everything. For 2025 it ran Active from $62,400 ($65,400 with 4-wheel drive), Platinum at $74,850, the new Tremor at $81,350 and King Ranch at $84,000 — plus a quiet XL 4x4 at $57,400, the 5-seat fleet-spec truck that occasionally reaches retail lots and is the cheapest way into the new body. The Tremor replaces the Timberline as the dirt trim and brings the 440-hp high-output engine standard, a locking rear differential and Trail Turn Assist, which Ford notes is class-exclusive among gas trucks. The high-output engine is optional on the Platinum but — oddly — unavailable on the King Ranch, whose $84,000 buys adaptive dampers, bronze 22-inch wheels and a 22-speaker B&O system instead of horsepower. Our read matches the hub's: Active with the tow package is the money move, Platinum if you want the 440.
 
+## The 2026 ladder, priced
+
+| Trim | 2026 start, before the $2,795 delivery charge |
+|---|---|
+| Active | $62,700 |
+| Platinum | $74,250 |
+| Tremor | $81,700 |
+| King Ranch | $84,360 |
+
+Max long bodies add about $3,000 at each rung, the fleet-only XL undercuts everything at $57,700, and the Tremor — new for 2026, 4x4 only, the High-Output engine standard — slots its hardware between Platinum comfort and King Ranch money. The old XLT-Limited-Platinum alphabet is gone; a used shopper crossing between generations is really choosing between 2 different ladders, which is why the used section above keeps its own map.
+
 ## The hitch is the superpower
 
 Towing is where the Expedition beats its rivals on paper and in the driveway. Properly equipped with the Heavy-Duty Trailer Tow Package, a 2025–26 4x4 pulls 9,600 lb (4,354 kg); the 2018–24 truck is rated to 9,300 lb (4,218 kg). The Chevrolet Tahoe tops out at 8,400 lb (3,810 kg). That gap is a real-world boat.

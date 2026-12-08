@@ -26,6 +26,19 @@ Bronco trims read like a list of places to go, but they're really a menu of hard
 | Stroppe Edition | 2025–2026 | Honors Bill Stroppe's Baja racers. 2.7-liter V6. 4-door only for 2026 |
 | Raptor | 2022–2026 | The fastest, widest Bronco. See the Raptor chapter |
 
+## The 2026 ladder, priced
+
+| Trim | 2026 start, with delivery |
+|---|---|
+| Base | $42,490 |
+| Big Bend | $42,990 |
+| Heritage Edition | $50,085 |
+| Outer Banks | $50,885 |
+| Badlands | $53,620 |
+| Raptor | $81,990 |
+
+The ladder has been pruned hard. Wildtrak, Everglades and Black Diamond are gone as trims for 2026 — Wildtrak survives as a package on the Badlands, a build that lands around $71,990 — and the Stroppe Edition, the Baja tribute, runs about $70,000 before delivery as a 4-door only. The recent history matters to used shoppers: Ford dropped the Base trim for 2024, brought it back, and then publicly reshuffled prices mid-2025, cutting the Raptor by about $10,000 while nudging lesser trims up. Translation: stickers on this truck are softer than Ford stickers usually are, and the used market reprices with them.
+
 ## The Sasquatch Package
 
 Sasquatch means 35-inch tires on beadlock-capable wheels, a suspension lift and different axle gearing, and it was standard on some trims, like the Wildtrak and First Edition, and optional on others. It raises ground clearance to 11.6 inches and makes the Bronco look the part. It also raises the step-in height, replacement-tire costs and road noise, and it costs fuel economy: Sasquatch Broncos are rated at 17 or 18 mpg combined. For 2021, it couldn't be combined with the manual gearbox.

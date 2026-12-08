@@ -26887,49 +26887,18 @@ const CARS = [
     "years": "2021–present",
     "start": 2021,
     "end": null,
-    "shop": {
-      "cargurus": "d320"
-    },
+    "shop": {"cargurus": "d320"},
     "body": "Midsize body-on-frame SUV, 2-door or 4-door, removable doors and roof",
     "engine": "2.3-liter turbo 4-cylinder or 2.7-liter twin-turbo V6",
     "drive": "4-wheel drive",
     "gearbox": "10-speed automatic or 7-speed manual",
     "specsFor": "2021 Ford Bronco Wildtrak 4-door, 2.7-liter V6, US market (Car and Driver test)",
-    "power": {
-      "hp": 330,
-      "note": "2.7-liter twin-turbo V6, 415 lb-ft, on premium fuel",
-      "src": "https://en.wikipedia.org/wiki/Ford_Bronco"
-    },
-    "weight": {
-      "kg": 2231,
-      "lb": 4919,
-      "note": "Test weight, 2021 Wildtrak 4-door",
-      "src": "https://www.0-60specs.com/ford/bronco-0-60-times"
-    },
-    "zero60": {
-      "sec": 6.2,
-      "kind": "tested",
-      "note": "Car and Driver test, 2021 Wildtrak 4-door",
-      "src": "https://www.0-60specs.com/ford/bronco-0-60-times"
-    },
-    "top": {
-      "na": "No figure published by Ford"
-    },
-    "mpg": {
-      "combined": 19,
-      "city": 18,
-      "hwy": 20,
-      "unit": "mpg",
-      "kind": "epa",
-      "src": "https://www.fueleconomy.gov/feg/noframes/43997.shtml",
-      "note": "EPA combined, 2021, 2.7-liter V6 (2.3-liter: 21)"
-    },
-    "built": {
-      "count": 512924,
-      "approx": true,
-      "note": "Sold in the US, 2021–2025 calendar years, Raptor included",
-      "src": "https://www.fromtheroad.ford.com/us/en/articles/2026/ford-2025-full-year-us-sales-results"
-    },
+    "power": {"hp": 330, "note": "2.7-liter twin-turbo V6, 415 lb-ft, on premium fuel", "src": "https://en.wikipedia.org/wiki/Ford_Bronco"},
+    "weight": {"kg": 2231, "lb": 4919, "note": "Test weight, 2021 Wildtrak 4-door", "src": "https://www.0-60specs.com/ford/bronco-0-60-times"},
+    "zero60": {"sec": 6.2, "kind": "tested", "note": "Car and Driver test, 2021 Wildtrak 4-door", "src": "https://www.0-60specs.com/ford/bronco-0-60-times"},
+    "top": {"na": "No figure published by Ford"},
+    "mpg": {"combined": 19, "city": 18, "hwy": 20, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/feg/noframes/43997.shtml", "note": "EPA combined, 2021, 2.7-liter V6 (2.3-liter: 21)"},
+    "built": {"count": 512924, "approx": true, "note": "Sold in the US, 2021–2025 calendar years, Raptor included", "src": "https://www.fromtheroad.ford.com/us/en/articles/2026/ford-2025-full-year-us-sales-results"},
     "versions": [
       {
         "name": "2.7-liter V6, 10-speed automatic",
@@ -27004,10 +26973,7 @@ const CARS = [
         }
       }
     ],
-    "predecessor": {
-      "name": "Ford Bronco (fifth generation)",
-      "id": "ford-bronco-5th-gen"
-    },
+    "predecessor": {"name": "Ford Bronco (fifth generation)", "id": "ford-bronco-5th-gen"},
     "successor": null,
     "alongside": [
       {
@@ -27021,17 +26987,11 @@ const CARS = [
       "Car and Driver ran a 2.7-liter Wildtrak 4-door to 60 mph in 6.2 seconds and a manual Black Diamond 2-door in 7.0. Its recalls include 24V635, intake valves on 2021–2022 V6 engines, and 25V025, rear shocks on 2021–2024 trucks. Sales reached a record 146,007 in 2025, and for 2027 Ford's order guide drops the 2.7-liter in favor of a 380-hp version of the Raptor's 3.0-liter on some trims."
     ],
     "articles": [],
-    "photo": {
-      "credit": "Ford"
-    },
+    "photo": {"credit": "Ford"},
     "match": [
       "Ford Bronco"
     ],
-    "guide": {
-      "url": "/fitdrive/guides/ford-bronco/",
-      "title": "The Ford Bronco Buyer's Guide",
-      "blurb": "The 2021–2026 Bronco, 2.3 or 2.7, manual or automatic, the Raptor, the trims and the used checklist with the recalls, in 4 chapters."
-    }
+    "guide": {"url": "/fitdrive/guides/ford-bronco/", "title": "The Ford Bronco Buyer's Guide", "blurb": "The modern Bronco, 2021–2026, in 5 chapters: the era, the tops and doors, the trim ladder, the Raptor, and the used checklist with the valve and roof history."}
   },
   {
     "id": "ford-bronco-raptor",
@@ -27047,46 +27007,18 @@ const CARS = [
     "years": "2022–present",
     "start": 2022,
     "end": null,
-    "shop": {
-      "cargurus": "d320"
-    },
+    "shop": {"cargurus": "d320"},
     "body": "Midsize body-on-frame 4-door SUV",
     "engine": "3.0-liter twin-turbo V6",
     "drive": "4-wheel drive",
     "gearbox": "10-speed automatic",
     "specsFor": "2022 Ford Bronco Raptor, US market (Car and Driver test)",
-    "power": {
-      "hp": 418,
-      "note": "3.0-liter twin-turbo V6, 440 lb-ft, on premium fuel",
-      "src": "https://en.wikipedia.org/wiki/Ford_Bronco"
-    },
-    "weight": {
-      "kg": 2600,
-      "lb": 5733,
-      "note": "Test weight, 2022 Raptor",
-      "src": "https://www.0-60specs.com/ford/bronco-0-60-times"
-    },
-    "zero60": {
-      "sec": 5.6,
-      "kind": "tested",
-      "note": "Car and Driver test, 2022 Raptor",
-      "src": "https://www.0-60specs.com/ford/bronco-0-60-times"
-    },
-    "top": {
-      "na": "No figure published by Ford"
-    },
-    "mpg": {
-      "combined": 15,
-      "city": 15,
-      "hwy": 16,
-      "unit": "mpg",
-      "kind": "epa",
-      "src": "https://www.fueleconomy.gov/feg/noframes/45332.shtml",
-      "note": "EPA combined, 2022 (the same every year to 2026)"
-    },
-    "built": {
-      "na": "Ford doesn't publish Raptor sales separately; they're included in the Bronco's"
-    },
+    "power": {"hp": 418, "note": "3.0-liter twin-turbo V6, 440 lb-ft, on premium fuel", "src": "https://en.wikipedia.org/wiki/Ford_Bronco"},
+    "weight": {"kg": 2600, "lb": 5733, "note": "Test weight, 2022 Raptor", "src": "https://www.0-60specs.com/ford/bronco-0-60-times"},
+    "zero60": {"sec": 5.6, "kind": "tested", "note": "Car and Driver test, 2022 Raptor", "src": "https://www.0-60specs.com/ford/bronco-0-60-times"},
+    "top": {"na": "No figure published by Ford"},
+    "mpg": {"combined": 15, "city": 15, "hwy": 16, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/feg/noframes/45332.shtml", "note": "EPA combined, 2022 (the same every year to 2026)"},
+    "built": {"na": "Ford doesn't publish Raptor sales separately; they're included in the Bronco's"},
     "predecessor": null,
     "successor": null,
     "alongside": [
@@ -27101,18 +27033,12 @@ const CARS = [
       "It started at $68,500 for 2022, or $78,700 in 2026 dollars; for 2025 Ford cut the price by more than $10,000, to $79,995. Car and Driver ran a 2022 to 60 mph in 5.6 seconds. 2022 Raptors are covered by recall 24V635, for 3.0-liter intake valves, and 23V155, for the steering gear."
     ],
     "articles": [],
-    "photo": {
-      "credit": "Ford"
-    },
+    "photo": {"credit": "Ford"},
     "match": [
       "Ford Bronco Raptor",
       "Bronco Raptor"
     ],
-    "guide": {
-      "url": "/fitdrive/guides/ford-bronco/",
-      "title": "The Ford Bronco Buyer's Guide",
-      "blurb": "The 2021–2026 Bronco, 2.3 or 2.7, manual or automatic, the Raptor, the trims and the used checklist with the recalls, in 4 chapters."
-    }
+    "guide": {"url": "/fitdrive/guides/ford-bronco/", "title": "The Ford Bronco Buyer's Guide", "blurb": "The modern Bronco, 2021–2026, in 5 chapters: the era, the tops and doors, the trim ladder, the Raptor, and the used checklist with the valve and roof history."}
   },
   {
     "id": "ford-bronco-sport",

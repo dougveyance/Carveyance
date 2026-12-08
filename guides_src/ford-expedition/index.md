@@ -1,7 +1,7 @@
 ---
 title: Ford Expedition Buyer's Guide
 seo: Ford Expedition Buyer's Guide (1997–2026): Which Year, Engine, Max, Tremor and Trim to Buy
-kicker: FitDrive Buyer's Guide · Ford · 1997–2026
+kicker: FitDrive Buyer's Guide · Ford · 2007–2026
 dek: The truck that replaced the Bronco and invented the full-size family SUV. Which generation, which engine and which trim make sense, new or used — and the famous problems to check first.
 photo: hub-hero
 ---
@@ -32,9 +32,13 @@ For a shopper the Expedition splits cleanly into 3 eras. The 2025–2026 trucks 
 
 Put the eras side by side with live data: [compare the 3 modern generations](/cars/compare/?ids=ford-expedition-3rd-gen,ford-expedition-4th-gen,ford-expedition-5th-gen) in the Car Index.
 
+## The classics, 1997–2006
+
+This guide covers the trucks you can shop today; the Expeditions that replaced the Bronco and invented the segment live in the Index, card by card: the [1997–2002 original](/cars/ford-expedition-1st-gen/) — the 9-seat, 233,000-a-year phenomenon — and the [2003–2006 second generation](/cars/ford-expedition-2nd-gen/). FitDrive's shop links cover roughly the last decade of vehicles, so the early trucks are a private-market hunt — the cards carry their stories.
+
 ## The rivals
 
-The full-size rivals have guides here: the [Toyota Sequoia guide](/fitdrive/guides/toyota-sequoia/) and the [GMC Yukon guide](/fitdrive/guides/gmc-yukon/). [See the current generations side by side](/cars/compare/?ids=ford-expedition-5th-gen,toyota-sequoia-xk80,gmc-yukon-t1xx) with live Index data.
+The full-size rivals have guides here: the [Toyota Sequoia guide](/fitdrive/guides/toyota-sequoia/) and the [GMC Yukon guide](/fitdrive/guides/gmc-yukon/). The rest of the class lives in the Index, with cards for the [Chevrolet Tahoe](/cars/chevrolet-tahoe-t1xx/), the [Chevrolet Suburban](/cars/chevrolet-suburban-t1xx/) and the [Jeep Wagoneer](/cars/jeep-wagoneer-ws/). [See the current generations side by side](/cars/compare/?ids=ford-expedition-5th-gen,toyota-sequoia-xk80,gmc-yukon-t1xx) with live Index data.
 
 ## Sources
 

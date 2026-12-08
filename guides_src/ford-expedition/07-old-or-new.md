@@ -22,6 +22,10 @@ Both generations carry Ford's Co-Pilot360 bundle — automatic emergency braking
 
 The records deserve plain language. The 4th generation's blot is the 2021-model-year fire recall: battery junction boxes that could short and burn, 66,221 Expeditions and Navigators recalled with a park-outside warning after 21 under-hood fires, most in parked, switched-off trucks. The fix is long since available — but a 2021 truck must show the completed remedy by VIN before any money moves. The 5th generation's first 2 years show 6 campaigns so far — an engine cup plug that can cause a rapid oil leak, a passenger airbag that can deploy with excessive force, brake-software and trailer-brake-control updates — the teething pattern of a first-year Ford in an era when Ford set an industry record with 138 recalls in 2025 alone. Neither record is disqualifying; both are VIN checks, and the full year-by-year file is in the [checklist chapter](/fitdrive/guides/ford-expedition/used-checklist/).
 
+## The 5-year math
+
+Fuel barely splits the generations — every modern Expedition is a 3.5 EcoBoost drinking at 17–19 mpg combined, so 12,000 miles a year costs about $2,100–2,250 whichever you buy. The real ledger is depreciation against repair reserve: the 2025-on truck charges its remaining depreciation, steepest in exactly the years you'd own it; the 2018–2021 truck charges a repair fund for the phaser-and-transmission file if the paperwork can't prove it's been spent already; and the 2022–2024 refresh truck, having shed its first fall and shipped after the worst of the fixes, is where the 2 curves cross. That's the quiet reason this guide keeps pointing mid-window: the best Expedition per dollar is usually 3 years old.
+
 ## The verdict
 
 Buy new for the cabin, the Split Gate, the Tremor, or because you tow at the ragged edge where 9,600 beats 9,300. Buy a 2018–24 — ideally a 2022–24 with BlueCruise, or a 2018–21 XLT for maximum value — if the mission is seats, miles and money. And decide with the data side by side: [compare all 3 modern generations](/cars/compare/?ids=ford-expedition-3rd-gen,ford-expedition-4th-gen,ford-expedition-5th-gen) in the Car Index.

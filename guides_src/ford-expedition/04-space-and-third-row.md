@@ -26,6 +26,10 @@ Cargo numbers measure the trunk; legroom measures whether your 14-year-old speak
 
 The practical read: in a standard Expedition, 3 adult rows and a grocery run coexist. In most rivals, you choose.
 
+## The family arithmetic
+
+The daily questions are seats and stuff, and the Expedition answers both without the usual trade: 3 car seats fit across the second row, the third row takes adults rather than apologies, and even behind 8 occupied seats there's a real 22.9 cubic feet — the airport run with everyone's luggage, the whole point of the class. The Max adds its cargo advantage behind row 3, which is why families who tow nothing still pay for the long truck. The pattern worth knowing used: second-row captain's chairs dominate the listings and the bench is the rare find, so 9-across families should search patiently or look at the fleet XL's bench-everywhere spec.
+
 ## The Split Gate, and who should skip all this
 
 The 2025–26 truck adds the Split Gate — the lower half of the tailgate folds flat like a pickup's, rated for sitting, loading long items, or the full stadium-lot setup with Ford's cushion-and-cupholder package. It turns the cargo opening into furniture, and after a season of soccer tournaments it may be the feature owners defend hardest.

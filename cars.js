@@ -70714,11 +70714,19 @@ const CARS = [
     "specsFor": "2024 Silverado 1500 LTZ crew cab, 5.3 V8",
     "power": {"hp": 355, "note": "5.3 EcoTec3 V8; the 6.2 makes 420 hp, the 2.7 turbo 310, the 3.0 Duramax 305", "src": "https://en.wikipedia.org/wiki/Chevrolet_Silverado"},
     "weight": {"kg": 2268, "lb": 5000, "note": "Curb weight, crew-cab 4x4, approximate"},
-    "zero60": {"sec": 5.4, "kind": "tested", "note": "6.2 V8, MotorTrend; the 5.3 runs the mid 6s"},
+    "zero60": {"sec": 6.2, "kind": "estimated", "note": "5.3 V8 crew cab; the 6.2 has tested in the low 5s"},
     "top": {"na": "No verified figure published"},
     "mpg": {"combined": 17, "unit": "mpg", "kind": "epa", "note": "5.3 4x4; the Duramax diesel rates up to 26"},
     "built": {"na": "Built in Fort Wayne and Silao; GM reports F-Series-chasing volumes but no generation total"},
     "versions": [
+      {
+        "name": "LT / RST / LTZ / High Country",
+        "power": {
+          "hp": 355,
+          "note": "5.3 EcoTec3 V8"
+        },
+        "detail": "The volume middle; the optional 420-hp 6.2 tows up to 13,300 lb (6,033 kg) and the 3.0 Duramax diesel rates up to 26 mpg"
+      },
       {
         "name": "WT / Custom",
         "power": {
@@ -70726,14 +70734,6 @@ const CARS = [
           "note": "2.7 Turbo High-Output, 430 lb-ft from 2022"
         },
         "detail": "The work end; the turbo 4 tows up to 9,500 lb (4,309 kg)"
-      },
-      {
-        "name": "LT / RST / LTZ / High Country",
-        "power": {
-          "hp": 355,
-          "note": "5.3 V8; 6.2 and Duramax optional up the ladder"
-        },
-        "detail": "The volume middle; the 6.2 tows up to 13,300 lb (6,033 kg)"
       },
       {
         "name": "Trail Boss",

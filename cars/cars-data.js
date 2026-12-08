@@ -45786,9 +45786,9 @@ const CARS_INDEX = [
   "kgNote": "Curb weight, crew-cab 4x4, approximate",
   "lbs": 5000,
   "z60": {
-   "sec": 5.4,
-   "kind": "tested",
-   "note": "6.2 V8, MotorTrend; the 5.3 runs the mid 6s"
+   "sec": 6.2,
+   "kind": "estimated",
+   "note": "5.3 V8 crew cab; the 6.2 has tested in the low 5s"
   },
   "top": null,
   "mpg": {

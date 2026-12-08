@@ -36,9 +36,13 @@ Which one is better depends on what you were going to pay extra for anyway. This
 
 To see the generations head to head on one screen, [compare them side by side](/cars/compare/?ids=gmc-terrain-1st-gen,gmc-terrain-2nd-gen,gmc-terrain-3rd-gen).
 
+## The classics, 2010–2017
+
+The first Terrain lives in the Index: the [2010–2017 original](/cars/gmc-terrain-1st-gen/), the square-shouldered car that launched the nameplate and whose 2.4's oil appetite taught a generation of owners to check dipsticks. FitDrive's shop links cover roughly the last decade of vehicles, so the early cars are a private-market hunt — the card carries the era.
+
 ## The rivals
 
-The compact-crossover rivals have guides here: the [Ford Escape guide](/fitdrive/guides/ford-escape/), the [Toyota RAV4 guide](/fitdrive/guides/toyota-rav4/), and the [Honda CR-V guide](/fitdrive/guides/honda-cr-v/). [See the current generations side by side](/cars/compare/?ids=gmc-terrain-3rd-gen,ford-escape-4th-gen,toyota-rav4-xa50) with live Index data.
+The compact-crossover rivals have guides here: the [Ford Escape guide](/fitdrive/guides/ford-escape/), the [Toyota RAV4 guide](/fitdrive/guides/toyota-rav4/), and the [Honda CR-V guide](/fitdrive/guides/honda-cr-v/). The mechanical twin wears a bowtie — the [Chevrolet Equinox](/cars/chevrolet-equinox-4th-gen/) card carries the same bones at friendlier stickers. [See the current generations side by side](/cars/compare/?ids=gmc-terrain-3rd-gen,ford-escape-4th-gen,toyota-rav4-xa50) with live Index data.
 
 ## Sources
 

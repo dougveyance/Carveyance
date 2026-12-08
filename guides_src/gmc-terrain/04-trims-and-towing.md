@@ -18,6 +18,17 @@ The range ran SL and SLE at the bottom (cloth, the 170-hp 1.5, the essentials), 
 
 The 2025 launch year sold a single trim — Elevation, from $31,395 — with the 15-inch screen, the full safety suite and most of the kit standard, FWD with a CVT or AWD with an 8-speed. The 2026 year built the ladder: the AT4 at $39,995 adds standard AWD, all-terrain tires, red tow hooks and the dirt-mode drive software; the $42,395 Denali — the first in Terrain history — adds the Vader Chrome grille, a camera rearview mirror and the full luxury dress. No Terrain offers Super Cruise; that line starts at the [Acadia](/fitdrive/guides/gmc-acadia/). The 2027 car opens at $30,400, so GMC is holding the entry price while the upper rungs do the earning.
 
+## The 2026 ladder, priced
+
+| Trim | 2026 start, with delivery |
+|---|---|
+| Elevation FWD | $31,295 |
+| Elevation AWD | $33,295 |
+| AT4 | $39,995 |
+| Denali | $42,395 |
+
+The 2026 story is the ladder itself: the Terrain went from 1 trim to 3, gaining its first-ever AT4 — lifted, on all-terrains, with its own Terrain drive mode — and its first Denali. The drivetrain fine print rides along: front-drive Elevations run the CVT, while AWD brings the 8-speed automatic, so the $2,000 AWD step changes the transmission, not just the traction. Every rung runs the same 175-hp 1.5; as with the Canyon, the money buys suspension and leather, never speed.
+
 ## Towing: 1 honest number and 1 asterisk
 
 The honest number is 1,500 lb (680 kg). That is the rating on every 1.5-liter Terrain of both generations, every diesel, and every current car — enough for a pair of dirt bikes, a small utility trailer or a micro-camper, and not a pound of ambition more. The asterisk is the 2018–2019 2.0T, which rated 3,500 lb (1,588 kg) properly equipped — the same as the first generation's V6 — and remains the only modern Terrain that tows like it means it. Payload runs about 450–460 kg (995–1,015 lb) on second-generation cars and up to 1,252 lb (568 kg) on the current one.

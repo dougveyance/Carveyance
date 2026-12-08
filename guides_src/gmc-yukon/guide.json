@@ -1,317 +1,317 @@
 {
- "id": "gmc-yukon",
- "make": "GMC",
- "model": "Yukon",
- "years": "2015–2026",
- "byline": "Douglas James",
- "published": "2026-12-02",
- "updated": "2026-12-03",
- "cars": [
-  "gmc-yukon-k2xx",
-  "gmc-yukon-t1xx"
- ],
- "shop": {
-  "cargurus": "d130"
- },
- "chapters": [
-  "2021-2026",
-  "2015-2020",
-  "space-and-third-row",
-  "trims-and-towing",
-  "used-checklist",
-  "old-or-new"
- ],
- "series": {
-  "p30": {
-   "name": "3.0 Duramax",
-   "color": "#1d7f6e"
-  },
-  "p53": {
-   "name": "5.3 V8",
-   "color": "#9aa5b1"
-  },
-  "p62": {
-   "name": "6.2 V8",
-   "color": "#2E6E96"
-  },
-  "s19": {
-   "name": "2019",
-   "color": "#9aa5b1"
-  },
-  "s20": {
-   "name": "2020, sell-down",
-   "color": "#9aa5b1"
-  },
-  "s21": {
-   "name": "2021, new truck",
-   "color": "#2E6E96"
-  },
-  "s22": {
-   "name": "2022",
-   "color": "#9aa5b1"
-  },
-  "s23": {
-   "name": "2023",
-   "color": "#9aa5b1"
-  },
-  "s24": {
-   "name": "2024, the peak",
-   "color": "#e05c2a"
-  },
-  "m62": {
-   "name": "6.2 V8, 4WD",
-   "color": "#2E6E96"
-  },
-  "m53": {
-   "name": "5.3 V8, 4WD",
-   "color": "#9aa5b1"
-  },
-  "m30": {
-   "name": "3.0 Duramax, 4WD",
-   "color": "#1d7f6e"
-  },
-  "g2": {
-   "name": "K2XX (2015-20)",
-   "color": "#9aa5b1"
-  },
-  "g3": {
-   "name": "T1XX (2021-)",
-   "color": "#2E6E96"
-  },
-  "gx": {
-   "name": "Yukon XL",
-   "color": "#e05c2a"
-  }
- },
- "charts": {
-  "power": {
-   "n": 1,
-   "title": "The engine menu, 2021–2026",
-   "sub": "Peak output by engine — the diesel closed the gap in 2025.",
-   "source": "GM specifications",
-   "bars": [
-    [
-     "p30",
-     305,
-     "305 hp"
-    ],
-    [
-     "p53",
-     355,
-     "355 hp"
-    ],
-    [
-     "p62",
-     420,
-     "420 hp"
-    ]
-   ]
-  },
-  "sales": {
-   "n": 2,
-   "title": "The family hauler that keeps growing",
-   "sub": "US Yukon and Yukon XL sales by calendar year — 2024 was the nameplate's best since 2004.",
-   "source": "GM sales reports via GoodCarBadCar",
-   "bars": [
-    [
-     "s19",
-     74672,
-     "74,672"
-    ],
-    [
-     "s20",
-     63442,
-     "63,442"
-    ],
-    [
-     "s21",
-     84243,
-     "84,243"
-    ],
-    [
-     "s22",
-     82305,
-     "82,305"
-    ],
-    [
-     "s23",
-     82270,
-     "82,270"
-    ],
-    [
-     "s24",
-     87402,
-     "87,402"
-    ]
-   ]
-  },
-  "mpg": {
-   "n": 3,
-   "title": "EPA combined, by engine",
-   "sub": "Current-generation 4WD figures — the Duramax is 6 mpg clear of the big V8.",
-   "source": "US EPA figures",
-   "bars": [
-    [
-     "m62",
-     16,
-     "16 mpg"
-    ],
-    [
-     "m53",
-     18,
-     "18 mpg"
-    ],
-    [
-     "m30",
-     22,
-     "22 mpg"
-    ]
-   ]
-  },
-  "cargo3": {
-   "n": 4,
-   "title": "The 10 cubic feet the suspension bought",
-   "sub": "Cargo behind the third row, cubic feet.",
-   "source": "GM specifications; Cars.com; Consumer Reports",
-   "bars": [
-    [
-     "g2",
-     15.3,
-     "2015-20 Yukon - 15.3"
-    ],
-    [
-     "g3",
-     25.5,
-     "2021-on Yukon - 25.5"
-    ],
-    [
-     "gx",
-     41.5,
-     "2021-on Yukon XL - 41.5"
-    ]
-   ]
-  },
-  "cargomax": {
-   "n": 5,
-   "title": "Everything folded",
-   "sub": "Maximum cargo, cubic feet.",
-   "source": "GM specifications; CarGurus",
-   "bars": [
-    [
-     "g2",
-     94.7,
-     "2015-20 Yukon - 94.7"
-    ],
-    [
-     "g3",
-     122.9,
-     "2021-on Yukon - 122.9"
-    ],
-    [
-     "gx",
-     144.7,
-     "2021-on Yukon XL - 144.7"
-    ]
-   ]
-  }
- },
- "photos": {
-  "hub-hero": {
-   "credit": "GMC",
-   "alt": "The 2025 GMC Yukon Denali Ultimate and AT4 Ultimate parked together in a desert canyon"
-  },
-  "ch1-hero": {
-   "credit": "GMC",
-   "alt": "A black 2025 GMC Yukon Denali Ultimate parked on desert rock"
-  },
-  "ch2-hero": {
-   "credit": "Mr.choppers",
-   "page": "https://commons.wikimedia.org/wiki/File:2020_GMC_Yukon_XL_Denali_4WD_in_Satin_Steel_Metallic,_front_left.jpg",
-   "license": "CC BY-SA 3.0",
-   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
-   "alt": "A 2020 GMC Yukon XL Denali in Satin Steel Metallic parked in front of a gray house"
-  },
-  "ch3-hero": {
-   "credit": "GMC",
-   "alt": "The second-row captain's chairs of a 2025 GMC Yukon Denali Ultimate"
-  },
-  "ch5-hero": {
-   "credit": "GMC",
-   "alt": "The 2025 GMC Yukon Denali Ultimate dashboard and center screen"
-  },
-  "ch4-hero": {
-   "credit": "GMC",
-   "alt": "A 2025 GMC Yukon AT4 Ultimate and Denali Ultimate parked face to face in the desert"
-  },
-  "ch6-hero": {
-   "credit": "GMC",
-   "alt": "A white 2021 GMC Yukon AT4 parked beside a pond"
-  }
- },
- "find": {
-  "picker": [
-   {
-    "model": "Yukon / Yukon XL",
-    "years": "2021–2026",
-    "ch": "2021-2026"
-   },
-   {
-    "model": "Yukon / Yukon XL",
-    "years": "2015–2020",
-    "ch": "2015-2020"
-   },
-   {
-    "model": "Denali, AT4, XL or diesel",
-    "years": "2015–2026",
-    "ch": "trims-and-towing"
-   }
+  "id": "gmc-yukon",
+  "make": "GMC",
+  "model": "Yukon",
+  "years": "2015–2026",
+  "byline": "Douglas James",
+  "published": "2026-12-02",
+  "updated": "2026-12-03",
+  "cars": [
+    "gmc-yukon-k2xx",
+    "gmc-yukon-t1xx"
   ],
-  "terms": {
-   "": [
-    "Yukon",
-    "GMC Yukon",
-    "Yukon XL",
-    "full-size SUV",
-    "3-row SUV"
-   ],
-   "2021-2026": [
-    "T1XX",
-    "independent rear suspension",
-    "Yukon AT4",
-    "Denali Ultimate",
-    "3.0 Duramax",
-    "Super Cruise"
-   ],
-   "2015-2020": [
-    "K2XX",
-    "EcoTec3",
-    "Yukon Denali 6.2",
-    "8-speed shudder"
-   ],
-   "used-checklist": [
-    "used Yukon",
-    "Yukon problems",
-    "AFM lifter",
-    "condenser",
-    "magnetic ride"
-   ],
-   "space-and-third-row": [
-    "Yukon cargo space",
-    "third row legroom",
-    "Yukon vs Yukon XL",
-    "41.5 cubic feet"
-   ],
-   "trims-and-towing": [
-    "Yukon Denali Ultimate",
-    "Yukon AT4",
-    "Yukon towing",
-    "8,400 lb"
-   ],
-   "old-or-new": [
-    "2020 vs 2021 Yukon",
-    "K2XX vs T1XX",
-    "old vs new Yukon"
-   ]
+  "shop": {
+    "cargurus": "d130"
+  },
+  "chapters": [
+    "2021-2026",
+    "2015-2020",
+    "space-and-third-row",
+    "trims-and-towing",
+    "used-checklist",
+    "old-or-new"
+  ],
+  "series": {
+    "p30": {
+      "name": "3.0 Duramax",
+      "color": "#1d7f6e"
+    },
+    "p53": {
+      "name": "5.3 V8",
+      "color": "#9aa5b1"
+    },
+    "p62": {
+      "name": "6.2 V8",
+      "color": "#2E6E96"
+    },
+    "s19": {
+      "name": "2019",
+      "color": "#9aa5b1"
+    },
+    "s20": {
+      "name": "2020, sell-down",
+      "color": "#9aa5b1"
+    },
+    "s21": {
+      "name": "2021, new truck",
+      "color": "#2E6E96"
+    },
+    "s22": {
+      "name": "2022",
+      "color": "#9aa5b1"
+    },
+    "s23": {
+      "name": "2023",
+      "color": "#9aa5b1"
+    },
+    "s24": {
+      "name": "2024, the peak",
+      "color": "#e05c2a"
+    },
+    "m62": {
+      "name": "6.2 V8, 4WD",
+      "color": "#2E6E96"
+    },
+    "m53": {
+      "name": "5.3 V8, 4WD",
+      "color": "#9aa5b1"
+    },
+    "m30": {
+      "name": "3.0 Duramax, 4WD",
+      "color": "#1d7f6e"
+    },
+    "g2": {
+      "name": "K2XX (2015-20)",
+      "color": "#9aa5b1"
+    },
+    "g3": {
+      "name": "T1XX (2021-)",
+      "color": "#2E6E96"
+    },
+    "gx": {
+      "name": "Yukon XL",
+      "color": "#e05c2a"
+    }
+  },
+  "charts": {
+    "power": {
+      "n": 1,
+      "title": "The engine menu, 2021–2026",
+      "sub": "Peak output by engine — the diesel closed the gap in 2025.",
+      "source": "GM specifications",
+      "bars": [
+        [
+          "p30",
+          305,
+          "305 hp"
+        ],
+        [
+          "p53",
+          355,
+          "355 hp"
+        ],
+        [
+          "p62",
+          420,
+          "420 hp"
+        ]
+      ]
+    },
+    "sales": {
+      "n": 2,
+      "title": "The family hauler that keeps growing",
+      "sub": "US Yukon and Yukon XL sales by calendar year — 2024 was the nameplate's best since 2004.",
+      "source": "GM sales reports via GoodCarBadCar",
+      "bars": [
+        [
+          "s19",
+          74672,
+          "74,672"
+        ],
+        [
+          "s20",
+          63442,
+          "63,442"
+        ],
+        [
+          "s21",
+          84243,
+          "84,243"
+        ],
+        [
+          "s22",
+          82305,
+          "82,305"
+        ],
+        [
+          "s23",
+          82270,
+          "82,270"
+        ],
+        [
+          "s24",
+          87402,
+          "87,402"
+        ]
+      ]
+    },
+    "mpg": {
+      "n": 3,
+      "title": "EPA combined, by engine",
+      "sub": "Current-generation 4WD figures — the Duramax is 6 mpg clear of the big V8.",
+      "source": "US EPA figures",
+      "bars": [
+        [
+          "m62",
+          16,
+          "16 mpg"
+        ],
+        [
+          "m53",
+          18,
+          "18 mpg"
+        ],
+        [
+          "m30",
+          22,
+          "22 mpg"
+        ]
+      ]
+    },
+    "cargo3": {
+      "n": 4,
+      "title": "The 10 cubic feet the suspension bought",
+      "sub": "Cargo behind the third row, cubic feet.",
+      "source": "GM specifications; Cars.com; Consumer Reports",
+      "bars": [
+        [
+          "g2",
+          15.3,
+          "2015-20 Yukon - 15.3"
+        ],
+        [
+          "g3",
+          25.5,
+          "2021-on Yukon - 25.5"
+        ],
+        [
+          "gx",
+          41.5,
+          "2021-on Yukon XL - 41.5"
+        ]
+      ]
+    },
+    "cargomax": {
+      "n": 5,
+      "title": "Everything folded",
+      "sub": "Maximum cargo, cubic feet.",
+      "source": "GM specifications; CarGurus",
+      "bars": [
+        [
+          "g2",
+          94.7,
+          "2015-20 Yukon - 94.7"
+        ],
+        [
+          "g3",
+          122.9,
+          "2021-on Yukon - 122.9"
+        ],
+        [
+          "gx",
+          144.7,
+          "2021-on Yukon XL - 144.7"
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hub-hero": {
+      "credit": "GMC",
+      "alt": "The 2025 GMC Yukon Denali Ultimate and AT4 Ultimate parked together in a desert canyon"
+    },
+    "ch1-hero": {
+      "credit": "GMC",
+      "alt": "A black 2025 GMC Yukon Denali Ultimate parked on desert rock"
+    },
+    "ch2-hero": {
+      "credit": "Mr.choppers",
+      "page": "https://commons.wikimedia.org/wiki/File:2020_GMC_Yukon_XL_Denali_4WD_in_Satin_Steel_Metallic,_front_left.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "alt": "A 2020 GMC Yukon XL Denali in Satin Steel Metallic parked in front of a gray house"
+    },
+    "ch3-hero": {
+      "credit": "GMC",
+      "alt": "The second-row captain's chairs of a 2025 GMC Yukon Denali Ultimate"
+    },
+    "ch5-hero": {
+      "credit": "GMC",
+      "alt": "The 2025 GMC Yukon Denali Ultimate dashboard and center screen"
+    },
+    "ch4-hero": {
+      "credit": "GMC",
+      "alt": "A black 2021 GMC Yukon Denali driving on a snow-covered road"
+    },
+    "ch6-hero": {
+      "credit": "GMC",
+      "alt": "A white 2021 GMC Yukon AT4 parked beside a pond"
+    }
+  },
+  "find": {
+    "picker": [
+      {
+        "model": "Yukon / Yukon XL",
+        "years": "2021–2026",
+        "ch": "2021-2026"
+      },
+      {
+        "model": "Yukon / Yukon XL",
+        "years": "2015–2020",
+        "ch": "2015-2020"
+      },
+      {
+        "model": "Denali, AT4, XL or diesel",
+        "years": "2015–2026",
+        "ch": "trims-and-towing"
+      }
+    ],
+    "terms": {
+      "": [
+        "Yukon",
+        "GMC Yukon",
+        "Yukon XL",
+        "full-size SUV",
+        "3-row SUV"
+      ],
+      "2021-2026": [
+        "T1XX",
+        "independent rear suspension",
+        "Yukon AT4",
+        "Denali Ultimate",
+        "3.0 Duramax",
+        "Super Cruise"
+      ],
+      "2015-2020": [
+        "K2XX",
+        "EcoTec3",
+        "Yukon Denali 6.2",
+        "8-speed shudder"
+      ],
+      "used-checklist": [
+        "used Yukon",
+        "Yukon problems",
+        "AFM lifter",
+        "condenser",
+        "magnetic ride"
+      ],
+      "space-and-third-row": [
+        "Yukon cargo space",
+        "third row legroom",
+        "Yukon vs Yukon XL",
+        "41.5 cubic feet"
+      ],
+      "trims-and-towing": [
+        "Yukon Denali Ultimate",
+        "Yukon AT4",
+        "Yukon towing",
+        "8,400 lb"
+      ],
+      "old-or-new": [
+        "2020 vs 2021 Yukon",
+        "K2XX vs T1XX",
+        "old vs new Yukon"
+      ]
+    }
   }
- }
 }

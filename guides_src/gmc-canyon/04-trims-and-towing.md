@@ -18,6 +18,18 @@ The range ran base/SL (fleet-spec, vinyl floors, the 200-hp 2.5), SLE (the retai
 
 Four rungs, all crew cab, all TurboMax. The Elevation is the volume truck and the value play — after the 2024 price cut it opened at $36,300 ($38,900 in 2026 dollars), undercutting the 2023 launch price by $2,590. The AT4 ($43,300 / $46,400) adds standard 4WD, all-terrain tires and the trail software. The Denali ($51,300 / $55,000) does the open-pore wood and 16-way seats. The AT4X ($54,300 / $58,200) is the one with actual new engineering: Multimatic DSSV spool-valve dampers, front and rear lockers, 33-inch tires, 10.7 inches of clearance — and, from 2024, the AEV package above it for the full overland costume. Every trim carries the 11.3-inch screen and the standard Canyon Pro Safety suite, so the base truck gives up presentation, not function.
 
+## The 2026 ladder, priced
+
+| Trim | 2026 start, with delivery |
+|---|---|
+| Elevation 2WD | $40,995 |
+| Elevation 4WD | $44,295 |
+| AT4 | $47,495 |
+| Denali | $55,095 |
+| AT4X | $59,295 |
+
+The 2026 fine print: the AT4X graduated from package to proper standalone trim, gained an optional factory lift with Multimatic Jounce Control dampers, and the AEV Edition rides on top as a $10,100 package for the full bumpers-and-boron-steel treatment. The Nightfall Essentials package puts the blacked-out look on lower trims without the trim-level jump, and prices rose $200–1,400 across the board for the year. The ladder's logic is unchanged — every rung runs the same 310-hp TurboMax, so the money buys suspension and leather, never speed.
+
 ## Towing: flat by design
 
 The Canyon's tow ratings are a flat line with one dip. The second generation's V6 pulled 7,000 lb (3,175 kg); its 2.8 Duramax diesel raised that to 7,700 lb (3,493 kg) and added an exhaust brake and a trailering-friendly torque curve that made it the segment's quiet champion. The new TurboMax truck matches the diesel's 7,700 lb (3,493 kg) on every trim, with a 13,250-lb combined rating — the difference is it does the work with boost and gearing rather than compression, and pays at the pump when loaded. The 2.5 four of the old base trucks (1,588 kg / 3,500 lb) is the only rating to avoid if towing is the point. For a 7,000-lb boat or a pair of side-by-sides, any V6, diesel or TurboMax Canyon is honestly rated; for a trailer that *starts* at 7,000 lb, the margin says [Sierra](/fitdrive/guides/gmc-sierra/).

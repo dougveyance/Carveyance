@@ -28,7 +28,7 @@ Four rungs, all crew cab, all TurboMax. The Elevation is the volume truck and th
 | Denali | $55,095 |
 | AT4X | $59,295 |
 
-The 2026 fine print: the AT4X graduated from package to proper standalone trim, gained an optional factory lift with Multimatic Jounce Control dampers, and the AEV Edition rides on top as a $10,100 package for the full bumpers-and-boron-steel treatment. The Nightfall Essentials package puts the blacked-out look on lower trims without the trim-level jump, and prices rose $200–1,400 across the board for the year. The ladder's logic is unchanged — every rung runs the same 310-hp TurboMax, so the money buys suspension and leather, never speed.
+Five rows, because the Elevation is the only rung sold both ways. The 2026 fine print: the AT4X graduated from package to proper standalone trim and gained an optional factory lift that adds Multimatic Jounce Control dampers to its standard DSSV set, and the AEV Edition rides on top as a $10,100 package for the full bumpers-and-boron-steel treatment. The Nightfall Essentials package puts the blacked-out look on lower trims without the trim-level jump, and prices rose $200–1,400 across the board for the year. The ladder's logic is unchanged — every rung runs the same 310-hp TurboMax, so the money buys suspension and leather, never speed.
 
 ## Towing: flat by design
 

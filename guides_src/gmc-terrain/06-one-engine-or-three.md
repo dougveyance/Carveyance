@@ -24,6 +24,10 @@ Space is a wash — 29.6 against 29.8 cubic feet, the flattest line in the class
 
 To put any 2 head to head on one screen, use the side-by-side view: [compare the Terrain generations](/cars/compare/?ids=gmc-terrain-2nd-gen,gmc-terrain-3rd-gen).
 
+## The 5-year math
+
+Fuel nearly cancels out: the old 1.5 and the new car both live in the mid-to-high 20s combined, the 2.0T pays a 2–3 mpg tax for its speed, and only the diesel's 34-mpg cruise changes the line — worth a few hundred dollars a year against the gas cars at 12,000 miles. Insurance is compact-crossover cheap across the board. So the 5-year choice is the one this chapter has been circling: the new car charges fresh depreciation for the screen and the safety floor, the old 2.0T charges a maintenance file for its speed, and the documented 1.5T in the middle charges almost nothing for anything — which is exactly why it keeps winning the value column.
+
 ## The verdict pattern
 
 Buy the 2018–2024 car if the budget leads and the records are clean — ideally a 2.0T Denali, the quickest Terrain ever sold, at 1.5 money. Buy a 2020-or-later one specifically if the standard safety suite matters and the budget stays used. Buy the 2025-on car if the cabin tech and full safety kit are the point, you drive gently enough that 175 hp is academic, and the badge-new warranty earns its premium. And if what you actually wrote down was "more power *and* more space," the honest answer is neither Terrain — it is the [Acadia](/fitdrive/guides/gmc-acadia/), one rung up and reviewed the same way.

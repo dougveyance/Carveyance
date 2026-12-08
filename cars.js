@@ -63090,26 +63090,12 @@ const CARS = [
     "drive": "Rear-wheel drive or four-wheel drive",
     "gearbox": "10-speed automatic",
     "specsFor": "2027 Silverado 1500 with the 6.6 V8",
-    "power": {
-      "hp": 481,
-      "note": "L78 6.6 V8, Chevrolet's figure",
-      "src": "https://news.gm.com/home.detail.html/Pages/news/us/en/2026/jun/0516-chevrolet-next-generation-2027-silverado.html"
-    },
-    "weight": {
-      "na": "No published curb weight yet"
-    },
-    "zero60": {
-      "na": "No road test yet"
-    },
-    "top": {
-      "na": "Chevrolet hasn't published one"
-    },
-    "mpg": {
-      "na": "EPA figures not reachable from here yet"
-    },
-    "built": {
-      "na": "Production began in October 2026"
-    },
+    "power": {"hp": 481, "note": "L78 6.6 V8, Chevrolet's figure", "src": "https://news.gm.com/home.detail.html/Pages/news/us/en/2026/jun/0516-chevrolet-next-generation-2027-silverado.html"},
+    "weight": {"na": "No published curb weight yet"},
+    "zero60": {"na": "No road test yet"},
+    "top": {"na": "Chevrolet hasn't published one"},
+    "mpg": {"na": "EPA figures not reachable from here yet"},
+    "built": {"na": "Production began in October 2026"},
     "versions": [
       {
         "name": "6.6 V8",
@@ -63143,10 +63129,7 @@ const CARS = [
         }
       }
     ],
-    "predecessor": {
-      "name": "Chevrolet Silverado 1500 (2019–2026)",
-      "id": null
-    },
+    "predecessor": {"name": "Chevrolet Silverado 1500 (fourth generation)", "id": "chevrolet-silverado-4th-gen"},
     "successor": null,
     "alongside": [
       {
@@ -63160,10 +63143,7 @@ const CARS = [
       "Prices with destination run from $41,395 for a Work Truck to $79,995 for the ZR2, which gets 35-inch tires, a 2-inch lift and locking differentials front and rear. Production started at Silao, Mexico, on October 12, 2026, with Fort Wayne, Indiana, to follow. The stakes are high: Chevrolet sold 577,434 Silverados in the US in 2025. The green 2027 Silverado in the photo sat on Chevrolet's stand at the 2026 Los Angeles Auto Show, one of the first chances for the public to see the new truck up close."
     ],
     "articles": [],
-    "photo": {
-      "credit": "Carveyance",
-      "caption": "A green 2027 Silverado at the 2026 Los Angeles Auto Show"
-    },
+    "photo": {"credit": "Carveyance", "caption": "A green 2027 Silverado at the 2026 Los Angeles Auto Show"},
     "match": []
   },
   {
@@ -64410,35 +64390,12 @@ const CARS = [
     "drive": "Rear-wheel drive or four-wheel drive",
     "gearbox": "8-speed automatic",
     "specsFor": "2026 Ram 1500 Big Horn Crew Cab 4WD, 3.6 V6",
-    "power": {
-      "hp": 305,
-      "note": "3.6 V6 mild hybrid, with 269 lb-ft",
-      "src": "https://www.edmunds.com/ram/1500/2026/features-specs/"
-    },
-    "weight": {
-      "kg": 2260,
-      "lb": 4982,
-      "note": "Curb, Big Horn Crew Cab 4WD",
-      "src": "https://www.edmunds.com/ram/1500/2026/features-specs/"
-    },
-    "zero60": {
-      "na": "No sourced test"
-    },
-    "top": {
-      "na": "No sourced figure"
-    },
-    "mpg": {
-      "combined": 21,
-      "city": 19,
-      "hwy": 24,
-      "unit": "mpg",
-      "kind": "epa",
-      "note": "EPA, 2026 Big Horn 4WD, 3.6 V6 (via Edmunds)",
-      "src": "https://www.edmunds.com/ram/1500/2026/features-specs/"
-    },
-    "built": {
-      "na": "Ram reports 1500 and heavy-duty sales together"
-    },
+    "power": {"hp": 305, "note": "3.6 V6 mild hybrid, with 269 lb-ft", "src": "https://www.edmunds.com/ram/1500/2026/features-specs/"},
+    "weight": {"kg": 2260, "lb": 4982, "note": "Curb, Big Horn Crew Cab 4WD", "src": "https://www.edmunds.com/ram/1500/2026/features-specs/"},
+    "zero60": {"na": "No sourced test"},
+    "top": {"na": "No sourced figure"},
+    "mpg": {"combined": 21, "city": 19, "hwy": 24, "unit": "mpg", "kind": "epa", "note": "EPA, 2026 Big Horn 4WD, 3.6 V6 (via Edmunds)", "src": "https://www.edmunds.com/ram/1500/2026/features-specs/"},
+    "built": {"na": "Ram reports 1500 and heavy-duty sales together"},
     "versions": [
       {
         "name": "3.6 V6",
@@ -64458,15 +64415,20 @@ const CARS = [
         "detail": "Dropped for 2025, back for 2026"
       }
     ],
-    "predecessor": {
-      "name": "Ram 1500 (DS)",
-      "id": null
-    },
+    "predecessor": {"name": "Ram 1500 (DS)", "id": null},
     "successor": null,
     "alongside": [
       {
         "name": "Ram Heavy Duty (2019–present)",
         "id": "ram-heavy-duty-dj"
+      },
+      {
+        "name": "Ford F-150 (fourteenth generation)",
+        "id": "ford-f-series-14th-gen"
+      },
+      {
+        "name": "Chevrolet Silverado 1500 (fourth generation)",
+        "id": "chevrolet-silverado-4th-gen"
       }
     ],
     "quick": "The fifth-generation Ram 1500, launched for 2019. For 2025 it swapped its Hemi V8 for a twin-turbo inline-6 of up to 540 hp, and for 2026 the Hemi came back.",
@@ -64475,10 +64437,7 @@ const CARS = [
       "In February 2026 Stellantis also began building Ram 1500 Crew Cabs at Saltillo, Mexico. A 2026 Tradesman starts at $42,025, and a high-performance RHO at $73,795. The red Ram in the photo, with a hood scoop and big off-road tires, sat on Ram's stand at the 2026 Los Angeles Auto Show."
     ],
     "articles": [],
-    "photo": {
-      "credit": "Carveyance",
-      "caption": "A red Ram 1500 at the 2026 Los Angeles Auto Show"
-    },
+    "photo": {"credit": "Carveyance", "caption": "A red Ram 1500 at the 2026 Los Angeles Auto Show"},
     "match": []
   },
   {
@@ -70729,6 +70688,95 @@ const CARS = [
     "photo": null,
     "match": [
       "Hyundai Santa Cruz"
+    ]
+  },
+  {
+    "id": "chevrolet-silverado-4th-gen",
+    "family": {"id": "chevrolet-silverado-4th-gen", "name": "Chevrolet Silverado 1500 (fourth generation)"},
+    "name": "Chevrolet Silverado 1500 (fourth generation)",
+    "aka": [
+      "Silverado",
+      "T1",
+      "Trail Boss",
+      "ZR2"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Fort Wayne, Indiana; Silao, Mexico)",
+    "country": "United States / Mexico",
+    "years": "2019–2026",
+    "start": 2019,
+    "end": 2026,
+    "shop": null,
+    "body": "Full-size half-ton pickup; regular, double or crew cab, 3 bed lengths",
+    "engine": "2.7 turbo 4, 5.3 and 6.2 V8s, 3.0 Duramax diesel",
+    "drive": "Rear- or 4-wheel drive",
+    "gearbox": "8- or 10-speed automatic",
+    "specsFor": "2024 Silverado 1500 LTZ crew cab, 5.3 V8",
+    "power": {"hp": 355, "note": "5.3 EcoTec3 V8; the 6.2 makes 420 hp, the 2.7 turbo 310, the 3.0 Duramax 305", "src": "https://en.wikipedia.org/wiki/Chevrolet_Silverado"},
+    "weight": {"kg": 2268, "lb": 5000, "note": "Curb weight, crew-cab 4x4, approximate"},
+    "zero60": {"sec": 5.4, "kind": "tested", "note": "6.2 V8, MotorTrend; the 5.3 runs the mid 6s"},
+    "top": {"na": "No verified figure published"},
+    "mpg": {"combined": 17, "unit": "mpg", "kind": "epa", "note": "5.3 4x4; the Duramax diesel rates up to 26"},
+    "built": {"na": "Built in Fort Wayne and Silao; GM reports F-Series-chasing volumes but no generation total"},
+    "versions": [
+      {
+        "name": "WT / Custom",
+        "power": {
+          "hp": 310,
+          "note": "2.7 Turbo High-Output, 430 lb-ft from 2022"
+        },
+        "detail": "The work end; the turbo 4 tows up to 9,500 lb (4,309 kg)"
+      },
+      {
+        "name": "LT / RST / LTZ / High Country",
+        "power": {
+          "hp": 355,
+          "note": "5.3 V8; 6.2 and Duramax optional up the ladder"
+        },
+        "detail": "The volume middle; the 6.2 tows up to 13,300 lb (6,033 kg)"
+      },
+      {
+        "name": "Trail Boss",
+        "power": {
+          "hp": 355,
+          "note": "2-inch factory lift"
+        },
+        "detail": "The lifted LT, from 2019"
+      },
+      {
+        "name": "ZR2, 2022 on",
+        "power": {
+          "hp": 420,
+          "note": "6.2 V8, Multimatic DSSV dampers, lockers both ends"
+        },
+        "detail": "The desert flagship, answering the Raptor"
+      }
+    ],
+    "predecessor": {"name": "Chevrolet Silverado 1500 (K2XX)", "id": null},
+    "successor": {"name": "Chevrolet Silverado 1500 (fifth generation)", "id": "chevrolet-silverado-5th-gen"},
+    "alongside": [
+      {
+        "name": "GMC Sierra (T1XX)",
+        "id": "gmc-sierra-t1xx"
+      },
+      {
+        "name": "Ford F-150 (fourteenth generation)",
+        "id": "ford-f-series-14th-gen"
+      },
+      {
+        "name": "Ram 1500 (DT)",
+        "id": "ram-1500-dt"
+      }
+    ],
+    "quick": "Chevrolet's half of the half-ton war, 2019–2026: a turbo 4 that tows 9,500 lb, 2 V8s, a 26-mpg diesel, and a 2022 refresh that fixed the cabin and added the Multimatic-dampered ZR2.",
+    "story": [
+      "The fourth Silverado arrived for 2019 with the segment's widest engine bet: a 310-hp 2.7 turbo 4-cylinder at the work end — heresy in a full-size truck, then quietly vindicated — the 5.3 and 6.2 V8s with cylinder-deactivation trickery, and from 2020 the 3.0 Duramax inline-6 diesel, the mileage champion of the class. The launch truck's weakness was its cabin, and the market said so; the 2022 refresh answered with a redesigned interior, a bigger screen, Super Cruise on the High Country, a torque bump to 430 lb-ft for the 2.7, and the first Silverado ZR2, with Multimatic spool-valve dampers and locking differentials at both ends.",
+      "Used, the split is clean and worth knowing: 2019–2021 trucks are the value play with the old cabin priced in, 2022–2026 trucks carry the interior and the ZR2 halo, and the Duramax is the long-haul tower's quiet pick. The 6.2's 13,300-lb (6,033-kg) max tow rating kept it in the fight with the F-150 it chased all generation — a fight the [F-150 guide](/fitdrive/guides/ford-f-150/) scores in detail — and the fifth generation replaced it for 2027."
+    ],
+    "articles": [],
+    "photo": null,
+    "match": [
+      "Chevrolet Silverado"
     ]
   }
 ];

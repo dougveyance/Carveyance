@@ -22,6 +22,10 @@ Length is the first question of every Yukon purchase, and the arithmetic is plai
 
 All current Yukons seat 7 with second-row captain's chairs or 8 with the bench, and the third row power-folds flat into the floor well the suspension made possible. The second row slides and tilts with a child seat left buckled in, LATCH points are visible rather than buried, and the flat floor makes the center-row middle seat usable. The 2025 refresh added the 16.8-inch portrait screen up front and available executive-grade second-row comfort on the Ultimates — but the structural story is the same on a $70,000 Elevation as on a $110,000 Denali Ultimate, which is the quiet case for the cheap one.
 
+## The family arithmetic
+
+The daily reality behind the cubic feet: the 2021-on truck's independent rear suspension lowered the floor, which is why its third row went from punishment to adult-usable and its behind-row-3 space grew by 10 cubic feet without the body growing an inch. Car seats fit 3-across in the second row of either generation; the power-fold rows on upper trims turn the weekly cargo flip into a button; and the XL's extra foot lives entirely behind the third row, which is why airport-run families buy it even with nothing to tow.
+
 ## What fits
 
 25.5 cubic feet swallows a family's full airport load or a week of camping gear with the third row up; 41.5 adds the stroller, the cooler and the dog. Fold everything and either body moves apartment-sized objects — a washing machine rides upright in an XL. The one thing no Yukon does is small: at 210 to 225 inches long, this is a truck you buy because the space problem is chronic. If it's occasional, an [Acadia](/fitdrive/guides/gmc-acadia/) does the 3-row job a size down, for Denali-Yukon money less.

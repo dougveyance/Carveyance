@@ -22,6 +22,10 @@ The line is 2020, and it is bright. On the 2011–2019 truck the driver aids liv
 
 Neither generation is the saint. The old truck's file runs through the rear toe-link saga and the 1.9-million-truck A-pillar trim recall; the new truck opened with the rear-axle-bolt campaign and a long first-year list, and Consumer Reports scored the 2020 well below average before the scores recovered. The difference is maturity: the 5th generation's faults are fully mapped and mostly fixed on any surviving truck, while the 6th's are recent enough that the recall printout is the first document to ask for. Both files live year by year in [the checklist](../used-checklist/).
 
+## The 5-year math
+
+The 5th generation's price advantage is real and so is its asterisk: on a 3.5 with no pump receipts, the honest budget sets aside the cost of the job — do that arithmetic and a cheap 2015 and a mid-priced 2018 2.3 often land in the same place, with the newer cabin thrown in. Fuel splits the generations modestly: the modern 2.3 at 23–24 mpg combined against the old 3.5's 19–20 is worth about $350 a year at 12,000 miles and $3.20 a gallon, and the dropped hybrid's 25 beats them all. Insurance is a wash across the decade. What the 2020-on car really charges for is remaining depreciation; what the old one charges is the repair file — which is why, on this nameplate more than most, the thick folder is the spec that matters.
+
 ## The verdict pattern
 
 Buy the 2011–2019 truck when the budget leads: a 2016–2019 XLT or Limited with the 2.3 and records is the value center of the entire 3-row used market, and the toe-link and water-pump homework is a VIN check and a stethoscope away. Buy the 2020-on truck for the standard safety suite, the drive, or the ST itch — ideally a 2022-or-later past the launch-year list, or a 2025 refresh for the new cabin. And if the deciding factor is space rather than years, [the cargo flip](../space-and-third-row/) may surprise you: the old truck is the one with more behind the third row. To put them head to head on one screen: [compare the generations](/cars/compare/?ids=ford-explorer-5th-gen,ford-explorer-6th-gen).

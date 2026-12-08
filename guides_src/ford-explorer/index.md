@@ -31,9 +31,13 @@ This guide has 7 chapters — the 2 generations, space and the third row, trims 
 
 To see the generations head to head on one screen, [compare them side by side](/cars/compare/?ids=ford-explorer-5th-gen,ford-explorer-6th-gen).
 
+## The classics, 1991–2010
+
+This guide covers the unibody era; the trucks that made Explorer a household name live in the Index, card by card: the [1991–1994 original](/cars/ford-explorer-1st-gen/) that invented the family SUV, the [1995–2001](/cars/ford-explorer-2nd-gen/) best-seller of the Firestone years, the [2002–2005](/cars/ford-explorer-3rd-gen/) and [2006–2010](/cars/ford-explorer-4th-gen/) body-on-frame finales, and the [Sport Trac pickup](/cars/ford-explorer-sport-trac/) footnote. FitDrive's shop links cover roughly the last decade of vehicles, so the classics are a private-market hunt — the cards carry each era's story.
+
 ## The rivals
 
-The 3-row rivals have guides of their own: the [Toyota Highlander guide](/fitdrive/guides/toyota-highlander/), the [Honda Pilot guide](/fitdrive/guides/honda-pilot/), and the [GMC Acadia guide](/fitdrive/guides/gmc-acadia/). [See the current generations side by side](/cars/compare/?ids=ford-explorer-6th-gen,toyota-highlander-xu70,honda-pilot-4th-gen) with live Index data.
+The 3-row rivals have guides of their own: the [Toyota Highlander guide](/fitdrive/guides/toyota-highlander/), the [Honda Pilot guide](/fitdrive/guides/honda-pilot/), and the [GMC Acadia guide](/fitdrive/guides/gmc-acadia/). The rest of the class lives in the Index, with cards for the [Jeep Grand Cherokee](/cars/jeep-grand-cherokee-wl/), the [Hyundai Palisade](/cars/hyundai-palisade-lx3/) and the [Kia Telluride](/cars/kia-telluride-2nd-gen/). [See the current generations side by side](/cars/compare/?ids=ford-explorer-6th-gen,toyota-highlander-xu70,honda-pilot-4th-gen) with live Index data.
 
 ## Sources
 

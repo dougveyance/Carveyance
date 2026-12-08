@@ -45857,9 +45857,7 @@ const CARS_INDEX = [
   "gearbox": "6-speed manual or 8- and 10-speed automatics",
   "specsFor": "2024 Camaro SS coupe, 6.2 V8",
   "guide": null,
-  "shop": {
-   "cargurus": "d320"
-  },
+  "shop": null,
   "hp": 455,
   "kg": 1671,
   "kgNote": "Curb weight, SS manual coupe, approximate",
@@ -45926,9 +45924,7 @@ const CARS_INDEX = [
   "gearbox": "8-speed automatic or 6-speed manual",
   "specsFor": "2023 Challenger R/T Scat Pack, 6.4 Hemi",
   "guide": null,
-  "shop": {
-   "cargurus": "d208"
-  },
+  "shop": null,
   "hp": 485,
   "kg": 1920,
   "kgNote": "Curb weight, Scat Pack automatic, approximate",

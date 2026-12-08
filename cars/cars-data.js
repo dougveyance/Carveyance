@@ -30865,10 +30865,7 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive or all-wheel drive",
   "gearbox": "5-speed manual or 4-speed automatic; CVT for the Hybrid",
   "specsFor": "2001 Escape XLT 3.0 V6 4WD",
-  "guide": {
-   "url": "/fitdrive/guides/ford-escape/",
-   "title": "The Ford Escape Buyer's Guide"
-  },
+  "guide": null,
   "shop": {
    "cargurus": "d330"
   },
@@ -30947,10 +30944,7 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive or all-wheel drive",
   "gearbox": "6-speed automatic from 2009; CVT for the Hybrid",
   "specsFor": "2010 Escape XLT 2.5",
-  "guide": {
-   "url": "/fitdrive/guides/ford-escape/",
-   "title": "The Ford Escape Buyer's Guide"
-  },
+  "guide": null,
   "shop": {
    "cargurus": "d330"
   },

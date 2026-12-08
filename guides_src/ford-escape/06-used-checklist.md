@@ -10,6 +10,10 @@ stats: 2013–16 = the 1.6 EcoBoost recall years | 2022 = 1.5 fuel-injector reca
 ---
 5 million Escapes mean the used market has every condition and price imaginable. The checks below sort them fast, and most take a VIN report and a cold start rather than a lift.
 
+## The hour, in order
+
+Cold start with the coolant reservoir open to a flashlight first — level, color, any oily film — because on the 1.5 and 1.6 cars that 30-second look screens for both of the generation's famous problems. Then the walk-around and a look underneath for leaks. Then the warm drive: shift quality, a full-throttle merge, the hybrid's gas-electric handoff where it applies. Then the VIN at NHTSA, which on an Escape is non-negotiable, and the dealer's program-history check for 19N02. Then the paper. Skip a step and this car's history has a place to hide; run the order and it doesn't.
+
 ## The 5 checks
 
 **1. Recalls, by VIN, before anything else.** The 1.6 EcoBoost (2013–16) drew repeated campaigns for overheating and fire risk; 2014 cars added door latches; a 2022 campaign covered cracked fuel injectors on 2020-generation 1.5s, shared with the Bronco Sport. All are free dealer fixes — an open one on the report is either a condition of sale or a reason to leave.
@@ -20,9 +24,13 @@ stats: 2013–16 = the 1.6 EcoBoost recall years | 2022 = 1.5 fuel-injector reca
 
 **4. Turbo oil history.** Every EcoBoost — 1.6, 1.5 or 2.0 — forgives little oil neglect. Receipts showing regular changes are the difference between a bargain and a gamble; a dark dipstick and no paperwork on a small turbo is the classic trap.
 
-**5. Hybrid pack health.** On 2005–2012 hybrids, watch the battery gauge behave through a full warm-up drive and confirm the cooling fan area behind the rear seat is clean and unblocked. The packs are taxi-proven, but age is age. 2020-onward hybrids: just confirm recalls and drive it — they have been the most trouble-free Escapes of all.
+**5. Hybrid pack health.** On 2005–2012 hybrids, watch the battery gauge behave through a full warm-up drive and confirm the cooling fan area behind the rear seat is clean and unblocked. The packs are taxi-proven, but age is age. Once their recalls are closed — including the 2020–2023 engine campaign in the file below — the hybrids are the most trouble-free Escapes of all.
 
 [[chart:sales]]
+
+## The famous problems, priced
+
+The 1.6 EcoBoost's story, 2013–2016, is the fire-recall file — overheating that could ignite, fixed under campaigns that are free, VIN-checkable and non-negotiable before purchase. The 1.5's story, 2017–2019, is coolant intrusion: coolant seeping into the cylinders, which can kill the engine if untreated. Ford's program 19N02 — a customer-satisfaction action, which is why it won't appear in the NHTSA recall file — covered inspection and repair, and class-action settlements extended coverage on many covered VINs to as long as 15 years or 150,000 miles — so the move isn't avoiding these cars, it's having a dealer run the VIN for completed program work and remaining coverage before money moves. The 2.0 EcoBoost and the 2.5 hybrids sit outside both stories, which is half the reason this guide keeps steering toward them.
 
 ## The recall file, year by year
 

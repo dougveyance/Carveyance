@@ -45923,10 +45923,7 @@ const CARS = [
   },
   {
     "id": "ford-escape-1st-gen",
-    "family": {
-      "id": "ford-escape",
-      "name": "Ford Escape"
-    },
+    "family": {"id": "ford-escape", "name": "Ford Escape"},
     "name": "Ford Escape (first generation)",
     "aka": [
       "CD2",
@@ -45941,48 +45938,18 @@ const CARS = [
     "years": "2001–2007",
     "start": 2001,
     "end": 2007,
-    "shop": {
-      "cargurus": "d330"
-    },
+    "shop": {"cargurus": "d330"},
     "body": "Compact unibody SUV on the Ford-Mazda CD2 platform; the Mazda Tribute and Mercury Mariner were rebadged twins",
     "engine": "2.0 Zetec; 2.3 Duratec from 2005; 3.0 Duratec V6; 2.3 Atkinson hybrid from 2005",
     "drive": "Front-wheel drive or all-wheel drive",
     "gearbox": "5-speed manual or 4-speed automatic; CVT for the Hybrid",
     "specsFor": "2001 Escape XLT 3.0 V6 4WD",
-    "power": {
-      "hp": 200,
-      "note": "3.0 Duratec V6; the base 2.0 Zetec made 127",
-      "src": "https://en.wikipedia.org/wiki/Ford_Escape"
-    },
-    "weight": {
-      "kg": 1568,
-      "lb": 3457,
-      "note": "Curb weight, 4WD",
-      "src": "https://en.wikipedia.org/wiki/Ford_Escape"
-    },
-    "zero60": {
-      "sec": 8.9,
-      "kind": "estimated",
-      "note": "Period tests of the V6 ran high 8s to mid 9s"
-    },
-    "top": {
-      "mph": 105,
-      "kind": "estimated",
-      "note": "Speed-limited, approximate"
-    },
-    "mpg": {
-      "combined": 18,
-      "unit": "mpg",
-      "kind": "epa",
-      "src": "https://www.fueleconomy.gov/",
-      "note": "EPA combined, 2001, 3.0 V6 4WD"
-    },
-    "built": {
-      "count": 1191511,
-      "approx": true,
-      "note": "Sold in the US, 2000–2007 calendar years",
-      "src": "https://en.wikipedia.org/wiki/Ford_Escape"
-    },
+    "power": {"hp": 200, "note": "3.0 Duratec V6; the base 2.0 Zetec made 127", "src": "https://en.wikipedia.org/wiki/Ford_Escape"},
+    "weight": {"kg": 1568, "lb": 3457, "note": "Curb weight, 4WD", "src": "https://en.wikipedia.org/wiki/Ford_Escape"},
+    "zero60": {"sec": 8.9, "kind": "estimated", "note": "Period tests of the V6 ran high 8s to mid 9s"},
+    "top": {"mph": 105, "kind": "estimated", "note": "Speed-limited, approximate"},
+    "mpg": {"combined": 18, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/", "note": "EPA combined, 2001, 3.0 V6 4WD"},
+    "built": {"count": 1191511, "approx": true, "note": "Sold in the US, 2000–2007 calendar years", "src": "https://en.wikipedia.org/wiki/Ford_Escape"},
     "versions": [
       {
         "name": "3.0 Duratec V6",
@@ -46054,10 +46021,7 @@ const CARS = [
       }
     ],
     "predecessor": null,
-    "successor": {
-      "name": "Ford Escape (second generation)",
-      "id": "ford-escape-2nd-gen"
-    },
+    "successor": {"name": "Ford Escape (second generation)", "id": "ford-escape-2nd-gen"},
     "alongside": [
       {
         "name": "Ford Explorer (third generation)",
@@ -46070,28 +46034,14 @@ const CARS = [
       "The historic moment came in 2004, when the 2005 Escape Hybrid became Ford's first hybrid-electric vehicle and the first hybrid SUV sold in the US by any manufacturer — a 2.3 Atkinson-cycle engine, a CVT, 155 hp combined, and 27 mpg in a shape that returned 18 as a V6. New York taxi fleets would run them past 300,000 miles and prove the battery tech in the harshest duty there is. A 2005 refresh also swapped the old 2.0 for a 2.3 and added an intelligent all-wheel-drive system."
     ],
     "articles": [],
-    "photo": {
-      "file": "2001-2004 Ford Escape -- 04-26-2012.JPG",
-      "credit": "IFCAR",
-      "license": "Public domain",
-      "licenseUrl": "https://commons.wikimedia.org/wiki/File:2001-2004_Ford_Escape_--_04-26-2012.JPG",
-      "pos": ""
-    },
+    "photo": {"file": "2001-2004 Ford Escape -- 04-26-2012.JPG", "credit": "IFCAR", "license": "Public domain", "licenseUrl": "https://commons.wikimedia.org/wiki/File:2001-2004_Ford_Escape_--_04-26-2012.JPG", "pos": ""},
     "match": [
       "Ford Escape"
-    ],
-    "guide": {
-      "url": "/fitdrive/guides/ford-escape/",
-      "title": "The Ford Escape Buyer's Guide",
-      "blurb": "Every era from first to last, the hybrid story, space and the sliding seat, trims and towing, old against new, and the checklist with the full recall file, in 7 chapters."
-    }
+    ]
   },
   {
     "id": "ford-escape-2nd-gen",
-    "family": {
-      "id": "ford-escape",
-      "name": "Ford Escape"
-    },
+    "family": {"id": "ford-escape", "name": "Ford Escape"},
     "name": "Ford Escape (second generation)",
     "aka": [
       "XLT",
@@ -46105,47 +46055,18 @@ const CARS = [
     "years": "2008–2012",
     "start": 2008,
     "end": 2012,
-    "shop": {
-      "cargurus": "d330"
-    },
+    "shop": {"cargurus": "d330"},
     "body": "Compact unibody SUV — a deep reskin of the CD2 platform with a squared-off, baby-Explorer look",
     "engine": "2.5 Duratec from 2009; 3.0 Duratec V6; 2.5 Atkinson hybrid",
     "drive": "Front-wheel drive or all-wheel drive",
     "gearbox": "6-speed automatic from 2009; CVT for the Hybrid",
     "specsFor": "2010 Escape XLT 2.5",
-    "power": {
-      "hp": 171,
-      "note": "2.5 Duratec, from 2009; the carryover 2.3 served 2008 only",
-      "src": "https://en.wikipedia.org/wiki/Ford_Escape"
-    },
-    "weight": {
-      "kg": 1500,
-      "lb": 3308,
-      "note": "Curb weight, 2.5 FWD, approximate"
-    },
-    "zero60": {
-      "sec": 9.5,
-      "kind": "estimated",
-      "note": "Period tests"
-    },
-    "top": {
-      "mph": 105,
-      "kind": "estimated",
-      "note": "Speed-limited, approximate"
-    },
-    "mpg": {
-      "combined": 23,
-      "unit": "mpg",
-      "kind": "epa",
-      "src": "https://www.fueleconomy.gov/",
-      "note": "EPA combined, 2010, 2.5 FWD; 22 with all-wheel drive"
-    },
-    "built": {
-      "count": 1035915,
-      "approx": true,
-      "note": "Sold in the US, 2008–2012 calendar years",
-      "src": "https://en.wikipedia.org/wiki/Ford_Escape"
-    },
+    "power": {"hp": 171, "note": "2.5 Duratec, from 2009; the carryover 2.3 served 2008 only", "src": "https://en.wikipedia.org/wiki/Ford_Escape"},
+    "weight": {"kg": 1500, "lb": 3308, "note": "Curb weight, 2.5 FWD, approximate"},
+    "zero60": {"sec": 9.5, "kind": "estimated", "note": "Period tests"},
+    "top": {"mph": 105, "kind": "estimated", "note": "Speed-limited, approximate"},
+    "mpg": {"combined": 23, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/", "note": "EPA combined, 2010, 2.5 FWD; 22 with all-wheel drive"},
+    "built": {"count": 1035915, "approx": true, "note": "Sold in the US, 2008–2012 calendar years", "src": "https://en.wikipedia.org/wiki/Ford_Escape"},
     "versions": [
       {
         "name": "2.5 Duratec (2009–12)",
@@ -46214,14 +46135,8 @@ const CARS = [
         }
       }
     ],
-    "predecessor": {
-      "name": "Ford Escape (first generation)",
-      "id": "ford-escape-1st-gen"
-    },
-    "successor": {
-      "name": "Ford Escape (third generation)",
-      "id": "ford-escape-3rd-gen"
-    },
+    "predecessor": {"name": "Ford Escape (first generation)", "id": "ford-escape-1st-gen"},
+    "successor": {"name": "Ford Escape (third generation)", "id": "ford-escape-3rd-gen"},
     "alongside": [
       {
         "name": "Ford Explorer (fourth generation)",
@@ -46234,21 +46149,10 @@ const CARS = [
       "The hybrid kept doing quiet hero work. New York, San Francisco and other cities put Escape Hybrids into taxi service, where they shrugged off 300,000-mile lives and made the best durability case for hybrid batteries anyone had yet seen; Ford sold 122,850 of them through 2012. Mercury's Mariner twin died with the brand in 2010, and when production ended in 2012 the tooling's job — proving Americans would buy compact crossovers in volume — was thoroughly done."
     ],
     "articles": [],
-    "photo": {
-      "file": "2010 Ford Escape XLT, Front Left, 02-18-2021.jpg",
-      "credit": "SsmIntrigue",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "pos": ""
-    },
+    "photo": {"file": "2010 Ford Escape XLT, Front Left, 02-18-2021.jpg", "credit": "SsmIntrigue", "license": "CC BY-SA 4.0", "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0", "pos": ""},
     "match": [
       "Ford Escape"
-    ],
-    "guide": {
-      "url": "/fitdrive/guides/ford-escape/",
-      "title": "The Ford Escape Buyer's Guide",
-      "blurb": "Every era from first to last, the hybrid story, space and the sliding seat, trims and towing, old against new, and the checklist with the full recall file, in 7 chapters."
-    }
+    ]
   },
   {
     "id": "ford-escape-3rd-gen",

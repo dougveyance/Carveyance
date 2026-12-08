@@ -7,7 +7,7 @@ photo: hub-hero
 ---
 Ford built the Bronco from 1966 to 1996 and brought the name back for 2021 as a body-on-frame 4x4 with removable doors and a removable roof, built in Wayne, Michigan, like the 5 generations before it. It shares its basic platform with the Ranger pickup, but it's a different vehicle: shorter, more upright and built first for trails, with 4-wheel drive on every version. The modern Bronco has sold strongly from the start, and 2025 was its best year yet.
 
-Every 2021–2026 Bronco belongs to the same sixth generation, so choosing one is less about the year than about the body, the engine, the gearbox and the off-road hardware. This guide has 4 chapters. Start with the Bronco itself, or go straight to the checklist if you're about to look at one.
+Every 2021–2026 Bronco belongs to the same sixth generation, so choosing one is less about the year than about the body, the engine, the gearbox and the off-road hardware. This guide has 5 chapters: the modern era, the tops and doors, the trims, the Raptor and the used checklist. Start with the Bronco itself, or go straight to the checklist if you're about to look at one.
 
 ## Quick picks
 
@@ -30,6 +30,10 @@ Every 2021–2026 Bronco belongs to the same sixth generation, so choosing one i
 | Tows up to | 3,500 lb (1,588 kg) | 3,500 lb (1,588 kg) | 4,500 lb (2,041 kg) |
 
 Ford rates the power with premium fuel. For 2027, Ford's order guide drops the 2.7-liter V6 and offers a 380-hp version of the Raptor's 3.0-liter on some trims instead.
+
+## The classics, 1966–1996
+
+This guide covers the modern truck; the Broncos that built the legend live in the Index, card by card: the [1966–1977 original](/cars/ford-bronco-1st-gen/), the [1978–1979 big one](/cars/ford-bronco-2nd-gen/), the [1980–1986](/cars/ford-bronco-3rd-gen/) and [1987–1991](/cars/ford-bronco-4th-gen/) full-sizers, and the [1992–1996 final generation](/cars/ford-bronco-5th-gen/). One honest note: FitDrive's shop links cover roughly the last decade of trucks, so a classic Bronco is a private-market hunt — and early trucks have become real money. The cards carry each era's story.
 
 ## The rivals
 

@@ -5,7 +5,7 @@ title: Buy the Trail. Inspect the Evidence.
 seo: Used Ford Bronco Buying Checklist (2021–2026): Years, Recalls, Roof Leaks, Manual Gearbox, V6 Engine and What to Pay
 kicker: 2021–2026 · The used Bronco checklist
 dek: Some Broncos have done nothing harder than the school run, and some have dragged their differentials across rocks every weekend. How to tell, what to test and the recalls to check.
-photo: ch4-hero
+photo: ch5-hero
 ---
 Shopping for a used Bronco means judging the last owner's ambitions as much as the odometer. A pavement-only Big Bend with tidy service records can be a better buy than an immaculate-looking lifted truck that spent every weekend on the rocks. Ask about off-road use plainly, then look for the evidence: fresh skid plates, damaged recovery points, bent brackets, scarred axle parts and mismatched tires all tell part of the story.
 
@@ -39,7 +39,7 @@ Get it on a lift. Look for dented fuel-tank protection, scraped crossmembers, le
 
 ## Recalls: check by VIN
 
-- **2021–2022:** 24V635, intake valves on the 2.7-liter and 3.0-liter V6 that can break and cause engine failure. Dealers run an engine test and replace the engine if needed. 26V299, molded-in-color hardtop roof panels that can separate. 22V411, a rear door that can open from inside with the child lock on (4-doors). 22V825, a rearview camera on the 8-inch screen that may not display, with follow-up recalls 23V165, 25V312 and 25V888 for trucks repaired incorrectly.
+- **2021–2022:** 24V635, intake valves on the 2.7-liter and 3.0-liter V6 that can break and cause engine failure — the brittle-alloy valves ride mainly in engines built from May to October 2021. Dealers run an engine test and replace the engine if needed, and completed trucks carry a 10-year/150,000-mile extended engine warranty, paperwork worth asking for by name. 26V299, molded-in-color hardtop roof panels that can separate. 22V411, a rear door that can open from inside with the child lock on (4-doors). 22V825, a rearview camera on the 8-inch screen that may not display, with follow-up recalls 23V165, 25V312 and 25V888 for trucks repaired incorrectly.
 - **2021–2023:** 25V721, a front seat height-adjust bolt that can come loose.
 - **2021–2024:** 25V025, rear shock absorbers that can corrode until the external reservoir detaches.
 - **2021–2025:** 26V236, a transmission-to-transfer-case joint that may have been misaligned during an earlier repair, wearing the splines and risking a loss of drive or a rollaway.

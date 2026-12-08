@@ -12,7 +12,7 @@ Every Bronco is a convertible with homework. The doors come off, the roof comes 
 
 ## 3 roofs, and the saga
 
-The menu: a molded-in-color (MIC) plastic hardtop with removable panels, a body-color painted hardtop, and a fabric soft top. The MIC top is also the generation's most famous headache. Early tops on 2021 trucks delaminated and marked in the weather badly enough that Ford replaced them wholesale — a cleared backlog the company spoke about publicly — and an improved MIC 2.0 followed from 2022. The painted hardtop had the opposite problem: production trouble delayed it until the 2023 model year. Years later the file is still open; a 2026 recall covers hardtop panels that can separate from the truck. None of this is a reason to avoid a hardtop Bronco. It is a reason to know which roof you're looking at, and what's been done to it, before money moves — [the checklist](/fitdrive/guides/ford-bronco/used-checklist/) carries the specifics.
+The menu: a molded-in-color (MIC) plastic hardtop with removable panels, a body-color painted hardtop, and a fabric soft top. The MIC top is also the generation's most famous headache. Early tops on 2021 trucks delaminated and marked in the weather badly enough that Ford replaced them wholesale — a cleared backlog the company spoke about publicly — and an improved MIC 2.0 followed from 2022. The painted hardtop had the opposite problem: production trouble delayed it until the 2023 model year. Years later the file is still open; recall 26V299, issued in 2026, covers hardtop panels that can separate from the truck. None of this is a reason to avoid a hardtop Bronco. It is a reason to know which roof you're looking at, and what's been done to it, before money moves — [the checklist](/fitdrive/guides/ford-bronco/used-checklist/) carries the specifics.
 
 The soft top is the quiet overachiever: standard equipment on many 4-doors, faster to open than the panel dance, and immune to the MIC saga. Its costs are the usual fabric ones — highway noise, less security than glass and latches, and a rear window you should never fold while it's cold.
 
@@ -31,5 +31,5 @@ For a daily that trails on weekends, the sweet spot is a 4-door with the soft to
 ## Sources
 
 - [KBB: Ford's Bronco hardtop replacement program and the cleared backlog](https://www.kbb.com/archive/update-ford-speeding-up-bronco-roof-replacements)
-- [NHTSA: 2026 hardtop panel recall](https://www.nhtsa.gov/recalls)
+- [NHTSA: recall 26V299, hardtop roof panels](https://www.nhtsa.gov/recalls)
 - [Ford: Bronco Sasquatch Package equipment](https://www.ford.com/suvs/bronco/)

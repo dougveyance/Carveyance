@@ -70733,7 +70733,18 @@ const CARS = [
           "hp": 310,
           "note": "2.7 Turbo High-Output, 430 lb-ft from 2022"
         },
-        "detail": "The work end; the turbo 4 tows up to 9,500 lb (4,309 kg)"
+        "detail": "The work end; the turbo 4 tows up to 9,500 lb (4,309 kg)",
+        "mpg": {
+          "combined": 20,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "2.7 Turbo, 2WD; 19 with 4x4"
+        },
+        "weight": {
+          "kg": 2132,
+          "lb": 4700,
+          "note": "Curb weight, double cab 2WD, approximate"
+        }
       },
       {
         "name": "Trail Boss",
@@ -70741,7 +70752,13 @@ const CARS = [
           "hp": 355,
           "note": "2-inch factory lift"
         },
-        "detail": "The lifted LT, from 2019"
+        "detail": "The lifted LT, from 2019",
+        "mpg": {
+          "combined": 16,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "5.3 4x4 on the off-road tires"
+        }
       },
       {
         "name": "ZR2, 2022 on",
@@ -70749,7 +70766,18 @@ const CARS = [
           "hp": 420,
           "note": "6.2 V8, Multimatic DSSV dampers, lockers both ends"
         },
-        "detail": "The desert flagship, answering the Raptor"
+        "detail": "The desert flagship, answering the Raptor",
+        "mpg": {
+          "combined": 15,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "6.2 on mud-terrain tires"
+        },
+        "zero60": {
+          "sec": 5.8,
+          "kind": "estimated",
+          "note": "The lighter 6.2 RST has tested at 5.4"
+        }
       }
     ],
     "predecessor": {"name": "Chevrolet Silverado 1500 (K2XX)", "id": null},

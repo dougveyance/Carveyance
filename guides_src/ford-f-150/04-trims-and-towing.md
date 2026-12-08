@@ -6,7 +6,7 @@ seo: Ford F-150 Trims Compared: XL, STX, XLT, Lariat, Tremor, King Ranch, Platin
 kicker: 2015–2026 · Grades and the hitch
 dek: Ford builds the widest trim ladder in trucks, and the used market has a favorite rung it rarely says out loud. Here is what every badge buys — and the tow numbers that depend on the engine, not the chrome.
 photo: ch4-hero
-stats: $40,085 = the 2026 XL | 13,500 lb = max towing (6,123 kg) | 8 = trims below the Raptors | 2 years = when a Lariat's price finally softens
+stats: $40,085 = the 2026 XL | 13,500 lb = max towing (6,123 kg) | 7 = trims below the Raptors | 2 years = when a Lariat's price finally softens
 ---
 No truck spreads wider than the F-150: a steel-wheeled XL at $40,085, then STX, XLT, Lariat, Tremor, King Ranch and Platinum before the [Raptor chapter](../raptor/) takes over, with the Lobo street package the newest wrinkle. The 13th-generation ladder ran the same shape — XL, XLT, Lariat, King Ranch, Platinum, Limited — which means a decade of used inventory sorts by the same rules.
 
@@ -25,7 +25,7 @@ The open secret of F-150 shopping is the **XLT with the 302A package**: power se
 | Raptor | $81,800 |
 | Raptor R | $113,725 |
 
-The STX, XLT and Tremor fill the gaps between XL and Lariat money. The 2026 fine print rewards readers: rear-wheel drive became standard on Lariat, King Ranch and Platinum, cutting those stickers by roughly $3,860 against 2025 with 4-wheel drive now a $3,800 box; the 5.0 V8 left King Ranch and Platinum, which now run EcoBoost or hybrid only; new stripped-down base equipment groups (King Ranch 600A, Platinum 700A, Tremor 402B) create lower advertised prices with less inside, so compare window stickers, not badges; and BlueCruise moved from subscription to a 1-time purchase good for 7 years.
+The STX, XLT and Tremor fill the gaps between XL and Lariat money. The 2026 fine print rewards readers: rear-wheel drive became standard on Lariat, King Ranch and Platinum — those stickers now start roughly $3,860 lower than 2025, and adding 4-wheel drive back costs about $3,800; the 5.0 V8 left King Ranch and Platinum, which now run EcoBoost or hybrid only; new stripped-down base equipment groups (King Ranch 600A, Platinum 700A, Tremor 402B) create lower advertised prices with less inside, so compare window stickers, not badges; and BlueCruise moved from subscription to a 1-time purchase good for 7 years.
 
 ## Towing: the engine writes the number
 

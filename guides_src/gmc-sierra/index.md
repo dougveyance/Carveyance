@@ -36,9 +36,13 @@ This guide has 7 chapters — the 2 generations of 1500, beds and payload, the t
 
 To see the generations head to head on one screen, [compare them side by side](/cars/compare/?ids=gmc-sierra-k2xx,gmc-sierra-t1xx).
 
+## The classics, 1988–2013
+
+Three earlier Sierras live in the Index, card by card: the [1988–1998 GMT400](/cars/gmc-sierra-gmt400/), the [1999–2007 GMT800](/cars/gmc-sierra-gmt800/) that introduced the Denali idea to pickups, and the [2007–2013 GMT900](/cars/gmc-sierra-gmt900/). FitDrive's shop links cover roughly the last decade of trucks, so the early ones are a private-market hunt — the cards carry each era.
+
 ## The rivals
 
-The half-ton rivals have guides here: the [Ford F-150 guide](/fitdrive/guides/ford-f-150/) and the [Toyota Tundra guide](/fitdrive/guides/toyota-tundra/). [See the current generations side by side](/cars/compare/?ids=gmc-sierra-t1xx,ford-f-series-14th-gen,toyota-tundra-xk70) with live Index data.
+The half-ton rivals have guides here: the [Ford F-150 guide](/fitdrive/guides/ford-f-150/) and the [Toyota Tundra guide](/fitdrive/guides/toyota-tundra/). The mechanical twin wears a bowtie — the [Chevrolet Silverado](/cars/chevrolet-silverado-4th-gen/) card carries the same bones at friendlier stickers — and the [Ram 1500](/cars/ram-1500-dt/) card completes the half-ton set. [See the current generations side by side](/cars/compare/?ids=gmc-sierra-t1xx,ford-f-series-14th-gen,toyota-tundra-xk70) with live Index data.
 
 ## Sources
 

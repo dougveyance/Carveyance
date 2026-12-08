@@ -27,7 +27,7 @@ The pattern repeats across generations: SLT is the value rung — most of the De
 | AT4X | $82,395 |
 | Denali Ultimate | $86,190 |
 
-Eight rungs, and the shape tells the strategy: the Pro holds the advertised price near $41,000 as the only regular-cab, 8-foot-box Sierra, a $10,000 gap separates work from retail, and the ladder forks at the top — Denali and AT4 within $400 of each other, luxury against lift, before the AT4X and Denali Ultimate push past $82,000. Prices rose across the board for 2026 alongside new colors and a value package; nothing mechanical changed, which keeps the used math simple.
+Eight rungs, and the shape tells the strategy: the Pro holds the advertised price near $41,000 as the only regular-cab, 8-foot-box Sierra, a $10,000 gap separates work from retail, and the ladder forks at the top — Denali and AT4 just $405 apart, luxury against lift, before the AT4X and Denali Ultimate push past $82,000. Prices rose across the board for 2026 alongside new colors and a value package; nothing mechanical changed, which keeps the used math simple.
 
 ## Towing: the real spread
 

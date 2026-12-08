@@ -7739,15 +7739,17 @@ const CARS_INDEX = [
   "country": "Japan",
   "quick": "The Celica Camry, 1980–1982: a rear-wheel-drive Japanese sedan dressed to look like a Celica, and the car that gave the Camry its name.",
   "articles": [
+   "industry-brief-2026-12-07",
    "industry-brief-2026-11-30",
    "the-camry-goes-home",
    "industry-brief-2026-10-05",
    "losing-at-home",
    "the-prius-paradox"
   ],
-  "latest": "2026-11-30",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-11-30",
    "2026-10-05"
   ],
@@ -7806,15 +7808,17 @@ const CARS_INDEX = [
   "country": "Japan",
   "quick": "The first Camry, 1983–1986: Toyota's first front-wheel-drive car with a sideways-mounted engine, built to take on the Honda Accord.",
   "articles": [
+   "industry-brief-2026-12-07",
    "industry-brief-2026-11-30",
    "the-camry-goes-home",
    "industry-brief-2026-10-05",
    "losing-at-home",
    "the-prius-paradox"
   ],
-  "latest": "2026-11-30",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-11-30",
    "2026-10-05"
   ],
@@ -7878,15 +7882,17 @@ const CARS_INDEX = [
   "country": "Japan and United States",
   "quick": "The second Camry, 1987–1991: softer, sleeker and better built, the first Camry made in Kentucky, with a V6 and All-Trac all-wheel drive from 1988.",
   "articles": [
+   "industry-brief-2026-12-07",
    "industry-brief-2026-11-30",
    "the-camry-goes-home",
    "industry-brief-2026-10-05",
    "losing-at-home",
    "the-prius-paradox"
   ],
-  "latest": "2026-11-30",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-11-30",
    "2026-10-05"
   ],
@@ -7950,15 +7956,17 @@ const CARS_INDEX = [
   "country": "Japan and United States",
   "quick": "The third Camry, 1992–1996: the first wide-body, American-sized Camry, reshaped at the urging of Toyota's US executives and twice on Car and Driver's 10Best list.",
   "articles": [
+   "industry-brief-2026-12-07",
    "industry-brief-2026-11-30",
    "the-camry-goes-home",
    "industry-brief-2026-10-05",
    "losing-at-home",
    "the-prius-paradox"
   ],
-  "latest": "2026-11-30",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-11-30",
    "2026-10-05"
   ],
@@ -8021,15 +8029,17 @@ const CARS_INDEX = [
   "country": "Japan and United States",
   "quick": "The fourth Camry, 1997–2001: a sedan-only Camry in America, with a 133-hp 4-cylinder or a 194-hp V6, and the country's best-selling car from 1997 to 2000.",
   "articles": [
+   "industry-brief-2026-12-07",
    "industry-brief-2026-11-30",
    "the-camry-goes-home",
    "industry-brief-2026-10-05",
    "losing-at-home",
    "the-prius-paradox"
   ],
-  "latest": "2026-11-30",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-11-30",
    "2026-10-05"
   ],
@@ -8092,15 +8102,17 @@ const CARS_INDEX = [
   "country": "Japan and United States",
   "quick": "The fifth Camry, 2002–2006: bigger and taller, sedan only, with a sporty SE back in the lineup, and the start of the Camry's long run as America's best-selling car.",
   "articles": [
+   "industry-brief-2026-12-07",
    "industry-brief-2026-11-30",
    "the-camry-goes-home",
    "industry-brief-2026-10-05",
    "losing-at-home",
    "the-prius-paradox"
   ],
-  "latest": "2026-11-30",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-11-30",
    "2026-10-05"
   ],
@@ -8163,15 +8175,17 @@ const CARS_INDEX = [
   "country": "Japan and United States",
   "quick": "The sixth Camry, 2007–2011: the first Camry Hybrid, a 268-hp V6 that ran to 60 in under 6 seconds, and the Camry's best US sales year, 2007.",
   "articles": [
+   "industry-brief-2026-12-07",
    "industry-brief-2026-11-30",
    "the-camry-goes-home",
    "industry-brief-2026-10-05",
    "losing-at-home",
    "the-prius-paradox"
   ],
-  "latest": "2026-11-30",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-11-30",
    "2026-10-05"
   ],
@@ -8229,15 +8243,17 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "The last of the older Camrys: a roomy, quiet front-drive sedan with a choice of 4-cylinder, V6 or hybrid power. Comfortable and sensible rather than exciting, and a generation behind the 2018 car in cabin and safety tech.",
   "articles": [
+   "industry-brief-2026-12-07",
    "industry-brief-2026-11-30",
    "the-camry-goes-home",
    "industry-brief-2026-10-05",
    "losing-at-home",
    "the-prius-paradox"
   ],
-  "latest": "2026-11-30",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-11-30",
    "2026-10-05"
   ],
@@ -8306,15 +8322,17 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "The Camry that shook off its dull image: lower, sharper and better to drive, with a 203-hp 4-cylinder, a 301-hp V6 and a 52-mpg hybrid. All-wheel drive arrived for 2020, and so did a TRD version with a rear wing.",
   "articles": [
+   "industry-brief-2026-12-07",
    "industry-brief-2026-11-30",
    "the-camry-goes-home",
    "industry-brief-2026-10-05",
    "losing-at-home",
    "the-prius-paradox"
   ],
-  "latest": "2026-11-30",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-11-30",
    "2026-10-05"
   ],
@@ -8383,15 +8401,17 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "The first Camry sold only as a hybrid: 225 hp with front-wheel drive or 232 hp with all-wheel drive, which is available on every grade, and up to 51 mpg. Built in Kentucky, it's also the most powerful base Camry yet.",
   "articles": [
+   "industry-brief-2026-12-07",
    "industry-brief-2026-11-30",
    "the-camry-goes-home",
    "industry-brief-2026-10-05",
    "losing-at-home",
    "the-prius-paradox"
   ],
-  "latest": "2026-11-30",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-11-30",
    "2026-10-05"
   ],
@@ -8458,13 +8478,15 @@ const CARS_INDEX = [
   "country": "Japan",
   "quick": "The first Corolla, sold in America from 1968 to 1970: a small, simple rear-wheel-drive car, launched in Japan in 1966, that started the best-selling nameplate in history.",
   "articles": [
+   "the-hybrid-quota",
    "industry-brief-2026-11-02",
    "the-car-that-carried-the-world",
    "the-prius-paradox"
   ],
-  "latest": "2026-11-02",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-11-02",
    "2026-10-05"
   ],
@@ -8524,13 +8546,15 @@ const CARS_INDEX = [
   "country": "Japan",
   "quick": "The second Corolla, 1971–1974: bigger and curvier, with an optional 1.6-liter and, from 1972, 5-speed SR-5 coupes.",
   "articles": [
+   "the-hybrid-quota",
    "industry-brief-2026-11-02",
    "the-car-that-carried-the-world",
    "the-prius-paradox"
   ],
-  "latest": "2026-11-02",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-11-02",
    "2026-10-05"
   ],
@@ -8594,13 +8618,15 @@ const CARS_INDEX = [
   "country": "Japan",
   "quick": "The third Corolla, 1975–1979: the generation behind Toyota's biggest growth in America after the fuel crisis, with SR5 coupes and liftbacks.",
   "articles": [
+   "the-hybrid-quota",
    "industry-brief-2026-11-02",
    "the-car-that-carried-the-world",
    "the-prius-paradox"
   ],
-  "latest": "2026-11-02",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-11-02",
    "2026-10-05"
   ],
@@ -8663,13 +8689,15 @@ const CARS_INDEX = [
   "country": "Japan",
   "quick": "The fourth Corolla, 1980–1983: the last all-rear-wheel-drive Corolla, with a 1.8-liter engine and some of the last true pillarless hardtops sold in America.",
   "articles": [
+   "the-hybrid-quota",
    "industry-brief-2026-11-02",
    "the-car-that-carried-the-world",
    "the-prius-paradox"
   ],
-  "latest": "2026-11-02",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-11-02",
    "2026-10-05"
   ],
@@ -8734,13 +8762,15 @@ const CARS_INDEX = [
   "country": "Japan and United States",
   "quick": "The fifth Corolla, 1984–1987: front-wheel drive at last for the sedans, with a rear-drive GT-S coupe whose twin-cam AE86 later became a drifting legend.",
   "articles": [
+   "the-hybrid-quota",
    "industry-brief-2026-11-02",
    "the-car-that-carried-the-world",
    "the-prius-paradox"
   ],
-  "latest": "2026-11-02",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-11-02",
    "2026-10-05"
   ],
@@ -8807,13 +8837,15 @@ const CARS_INDEX = [
   "country": "Japan, United States and Canada",
   "quick": "The sixth Corolla, 1988–1992: rounder and sleeker, built in California and Ontario, with an All-Trac 4-wheel-drive wagon and a sporty GT-S coupe.",
   "articles": [
+   "the-hybrid-quota",
    "industry-brief-2026-11-02",
    "the-car-that-carried-the-world",
    "the-prius-paradox"
   ],
-  "latest": "2026-11-02",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-11-02",
    "2026-10-05"
   ],
@@ -8877,13 +8909,15 @@ const CARS_INDEX = [
   "country": "Japan, United States and Canada",
   "quick": "The seventh Corolla, 1993–1997: a bigger, more refined sedan and wagon with a 1.8-liter, and no coupe.",
   "articles": [
+   "the-hybrid-quota",
    "industry-brief-2026-11-02",
    "the-car-that-carried-the-world",
    "the-prius-paradox"
   ],
-  "latest": "2026-11-02",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-11-02",
    "2026-10-05"
   ],
@@ -8946,13 +8980,15 @@ const CARS_INDEX = [
   "country": "United States and Canada",
   "quick": "The eighth Corolla, 1998–2002: sedan only in America, built in North America, with a new all-aluminum 1.8-liter.",
   "articles": [
+   "the-hybrid-quota",
    "industry-brief-2026-11-02",
    "the-car-that-carried-the-world",
    "the-prius-paradox"
   ],
-  "latest": "2026-11-02",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-11-02",
    "2026-10-05"
   ],
@@ -9016,13 +9052,15 @@ const CARS_INDEX = [
   "country": "Japan, United States and Canada",
   "quick": "The ninth Corolla, 2003–2008: bigger than the Japanese version, with a 170-hp XRS, and the first Corolla to sell more than 300,000 a year in America.",
   "articles": [
+   "the-hybrid-quota",
    "industry-brief-2026-11-02",
    "the-car-that-carried-the-world",
    "the-prius-paradox"
   ],
-  "latest": "2026-11-02",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-11-02",
    "2026-10-05"
   ],
@@ -9086,13 +9124,15 @@ const CARS_INDEX = [
   "country": "Japan, United States and Canada",
   "quick": "The tenth Corolla, 2009–2013: a sedan styled like a small Camry, with electric power steering and a 158-hp 2.4-liter XRS.",
   "articles": [
+   "the-hybrid-quota",
    "industry-brief-2026-11-02",
    "the-car-that-carried-the-world",
    "the-prius-paradox"
   ],
-  "latest": "2026-11-02",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-11-02",
    "2026-10-05"
   ],
@@ -9150,13 +9190,15 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "The 11th-generation Corolla sedan: roomy, frugal and famously slow, with a 132-hp 1.8-liter. From 2017, every one came with automatic emergency braking and radar cruise control as standard.",
   "articles": [
+   "the-hybrid-quota",
    "industry-brief-2026-11-02",
    "the-car-that-carried-the-world",
    "the-prius-paradox"
   ],
-  "latest": "2026-11-02",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-11-02",
    "2026-10-05"
   ],
@@ -9293,13 +9335,15 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "The 12th-generation Corolla: a sharper, better-made car in sedan, hatchback and hybrid form. The 2.0-liter is the engine to have, standard on every gas sedan from 2023, the year the hybrid added all-wheel drive.",
   "articles": [
+   "the-hybrid-quota",
    "industry-brief-2026-11-02",
    "the-car-that-carried-the-world",
    "the-prius-paradox"
   ],
-  "latest": "2026-11-02",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-11-02",
    "2026-10-05"
   ],
@@ -9439,11 +9483,15 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "The Corolla as a small SUV: practical, efficient and built in Alabama. The gas model is slow; the hybrid, added for 2023, has 196 hp, standard all-wheel drive and 42 mpg.",
   "articles": [
+   "industry-brief-2026-12-07",
+   "not-all-hybrids-are-alike",
+   "the-30000-hybrid-suv",
    "the-car-that-carried-the-world"
   ],
-  "latest": "2026-11-02",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-11-02"
   ],
   "drive": "Front-wheel drive or all-wheel drive (hybrid: all-wheel drive)",
@@ -12605,14 +12653,17 @@ const CARS_INDEX = [
   "country": "Japan",
   "quick": "The first Prius, sold in America from 2001 to 2003: the world's first mass-produced hybrid car, launched in Japan in 1997.",
   "articles": [
+   "the-hybrid-quota",
+   "not-all-hybrids-are-alike",
    "the-generator-car",
    "industry-brief-2026-10-05",
    "the-prius-paradox",
    "natural-selection"
   ],
-  "latest": "2026-11-30",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-11-30",
    "2026-10-05",
    "2026-09-28"
@@ -12673,14 +12724,17 @@ const CARS_INDEX = [
   "country": "Japan",
   "quick": "The second Prius, 2004–2009: the liftback that made the hybrid mainstream, Motor Trend's 2004 Car of the Year and European Car of the Year for 2005.",
   "articles": [
+   "the-hybrid-quota",
+   "not-all-hybrids-are-alike",
    "the-generator-car",
    "industry-brief-2026-10-05",
    "the-prius-paradox",
    "natural-selection"
   ],
-  "latest": "2026-11-30",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-11-30",
    "2026-10-05",
    "2026-09-28"
@@ -12745,14 +12799,17 @@ const CARS_INDEX = [
   "country": "Japan",
   "quick": "The third Prius, 2010–2015: a bigger 1.8-liter engine that used less fuel, plant-based plastics inside, and 50 mpg on the EPA's combined scale.",
   "articles": [
+   "the-hybrid-quota",
+   "not-all-hybrids-are-alike",
    "the-generator-car",
    "industry-brief-2026-10-05",
    "the-prius-paradox",
    "natural-selection"
   ],
-  "latest": "2026-11-30",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-11-30",
    "2026-10-05",
    "2026-09-28"
@@ -12818,14 +12875,17 @@ const CARS_INDEX = [
   "country": "Japan",
   "quick": "The fourth-generation Prius, sold in the US for 2016–2022: a 121-hp hybrid hatchback rated at 52 mpg combined, or 56 in the Eco grades, with Toyota Safety Sense P standard from 2017 and electric all-wheel drive from 2019.",
   "articles": [
+   "the-hybrid-quota",
+   "not-all-hybrids-are-alike",
    "the-generator-car",
    "industry-brief-2026-10-05",
    "the-prius-paradox",
    "natural-selection"
   ],
-  "latest": "2026-11-30",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-11-30",
    "2026-10-05",
    "2026-09-28"
@@ -12902,14 +12962,17 @@ const CARS_INDEX = [
   "country": "Japan",
   "quick": "The fifth-generation Prius, from 2023: low, sleek and much quicker than before, with a 194-hp 2.0-liter hybrid, available all-wheel drive and an EPA rating of up to 57 mpg combined.",
   "articles": [
+   "the-hybrid-quota",
+   "not-all-hybrids-are-alike",
    "the-generator-car",
    "industry-brief-2026-10-05",
    "the-prius-paradox",
    "natural-selection"
   ],
-  "latest": "2026-11-30",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-11-30",
    "2026-10-05",
    "2026-09-28"
@@ -14610,10 +14673,14 @@ const CARS_INDEX = [
   "engine": "2.0-liter 4-cylinder",
   "country": "Turkey (2018–2020 US cars)",
   "quick": "The gas C-HR, sold in the US for 2018–2022: a sharply styled, front-drive small crossover with a 144-hp 2.0-liter and a CVT, rated at 29 mpg. It was meant to be a Scion.",
-  "articles": [],
-  "latest": "",
+  "articles": [
+   "the-hybrid-quota"
+  ],
+  "latest": "2026-12-07",
   "ownDates": [],
-  "dates": [],
+  "dates": [
+   "2026-12-07"
+  ],
   "drive": "Front-wheel drive",
   "gearbox": "CVT",
   "specsFor": "2018 Toyota C-HR XLE Premium, US market (Car and Driver test car)",
@@ -14682,10 +14749,14 @@ const CARS_INDEX = [
   "engine": "Battery-electric, 2 motors, 74.7 kWh battery",
   "country": "Japan",
   "quick": "The C-HR name's return as an electric crossover: 338 hp from 2 motors, standard all-wheel drive, a NACS port and up to 287 miles of EPA range, from $37,000 for 2026.",
-  "articles": [],
-  "latest": "",
+  "articles": [
+   "the-hybrid-quota"
+  ],
+  "latest": "2026-12-07",
   "ownDates": [],
-  "dates": [],
+  "dates": [
+   "2026-12-07"
+  ],
   "drive": "All-wheel drive",
   "gearbox": "Single-speed reduction gear",
   "specsFor": "2026 Toyota C-HR, US market",
@@ -20130,10 +20201,15 @@ const CARS_INDEX = [
   "engine": "1.5-liter turbo 3-cylinder or 2.0-liter turbo 4-cylinder",
   "country": "Mexico",
   "quick": "The smaller Bronco, 2021 on: an Escape-based crossover with an upright body, standard 4-wheel drive and, in the Badlands, real trail hardware.",
-  "articles": [],
-  "latest": "",
+  "articles": [
+   "industry-brief-2026-12-07",
+   "no-fix-yet"
+  ],
+  "latest": "2026-12-07",
   "ownDates": [],
-  "dates": [],
+  "dates": [
+   "2026-12-07"
+  ],
   "drive": "4-wheel drive (marketed as 4x4); Advanced 4x4 with a twin-clutch rear drive unit on the Badlands",
   "gearbox": "8-speed automatic",
   "specsFor": "2021 Ford Bronco Sport Outer Banks, 1.5-liter, US market (Car and Driver test)",
@@ -20733,7 +20809,11 @@ const CARS_INDEX = [
    "id": "ford-ranger-5th-gen",
    "name": "Ford Ranger (fifth generation)"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/ford-ranger-4th-gen.jpg?v=dc968afd",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "ford-ranger-5th-gen",
@@ -29306,6 +29386,7 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "The electric F-150, 2022–2025: 580 hp, 4.0 seconds to 60, a front trunk and a house-powering battery — killed after 4 model years and about 100,000 trucks.",
   "articles": [
+   "industry-brief-2026-12-07",
    "industry-brief-2026-11-09",
    "the-cybertruck-is-ending",
    "replace-your-generator",
@@ -29316,9 +29397,10 @@ const CARS_INDEX = [
    "industry-brief-2026-09-21",
    "diesels-lost-advantage"
   ],
-  "latest": "2026-11-09",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-11-09",
    "2026-11-02",
    "2026-10-05",
@@ -29401,14 +29483,16 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "The 1999 split that created the modern heavy-duty truck: its own frame, its own face, the 7.3 Power Stroke — and 1 million built inside 3 years.",
   "articles": [
+   "industry-brief-2026-12-07",
    "industry-brief-2026-11-02",
    "industry-brief-2026-10-12",
    "industry-brief-2026-10-05",
    "no-replacement-for-displacement"
   ],
-  "latest": "2026-11-02",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-11-02",
    "2026-10-12",
    "2026-10-05",
@@ -29474,14 +29558,16 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "3 years, 1 mission: the 2008–10 trucks carried the twin-turbo 6.4 diesel through the emissions squeeze while Ford built its own engine in the background.",
   "articles": [
+   "industry-brief-2026-12-07",
    "industry-brief-2026-11-02",
    "industry-brief-2026-10-12",
    "industry-brief-2026-10-05",
    "no-replacement-for-displacement"
   ],
-  "latest": "2026-11-02",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-11-02",
    "2026-10-12",
    "2026-10-05",
@@ -29546,14 +29632,16 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "Ford fires Navistar and builds its own diesel: the 6.7 “Scorpion” Power Stroke of 2011 started the torque war that heavy trucks are still fighting.",
   "articles": [
+   "industry-brief-2026-12-07",
    "industry-brief-2026-11-02",
    "industry-brief-2026-10-12",
    "industry-brief-2026-10-05",
    "no-replacement-for-displacement"
   ],
-  "latest": "2026-11-02",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-11-02",
    "2026-10-12",
    "2026-10-05",
@@ -29618,14 +29706,16 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "The aluminum body reaches the heavy trucks, the 7.3 “Godzilla” revives the big gas V8, and the 6.7 crosses 1,000 lb-ft: the 2017–22 Super Duty.",
   "articles": [
+   "industry-brief-2026-12-07",
    "industry-brief-2026-11-02",
    "industry-brief-2026-10-12",
    "industry-brief-2026-10-05",
    "no-replacement-for-displacement"
   ],
-  "latest": "2026-11-02",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-11-02",
    "2026-10-12",
    "2026-10-05",
@@ -29690,14 +29780,16 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "The current heavy: 500 hp and 1,200 lb-ft from the High Output 6.7, 4 V8s and nothing smaller, and towing ratings that read like freight class.",
   "articles": [
+   "industry-brief-2026-12-07",
    "industry-brief-2026-11-02",
    "industry-brief-2026-10-12",
    "industry-brief-2026-10-05",
    "no-replacement-for-displacement"
   ],
-  "latest": "2026-11-02",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-11-02",
    "2026-10-12",
    "2026-10-05",
@@ -29824,11 +29916,13 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "The truck that invented the family SUV, March 1990: Bronco II bones, 4 real doors, an Eddie Bauer badge — and 1.15 million sold in 4 years.",
   "articles": [
+   "industry-brief-2026-12-07",
    "the-ford-america-will-not-sell-you"
   ],
-  "latest": "2026-08-18",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-08-18"
   ],
   "drive": "Rear-wheel drive or 4-wheel drive",
@@ -29895,11 +29989,13 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "The best-selling SUV in America every year it existed, peaking at 445,157 in 2000 — and the truck at the center of the Firestone crisis that changed tire law.",
   "articles": [
+   "industry-brief-2026-12-07",
    "the-ford-america-will-not-sell-you"
   ],
-  "latest": "2026-08-18",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-08-18"
   ],
   "drive": "Rear-wheel drive, 4-wheel drive or all-wheel drive",
@@ -29973,11 +30069,13 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "The ground-up answer to the hard years: independent rear suspension, a third row, a modern V8 — still selling 433,847 in its first year.",
   "articles": [
+   "industry-brief-2026-12-07",
    "the-ford-america-will-not-sell-you"
   ],
-  "latest": "2026-08-18",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-08-18"
   ],
   "drive": "Rear-wheel drive or 4-wheel drive",
@@ -30051,11 +30149,13 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "The last body-on-frame Explorer, 2006–10: its best engine and its worst timing, with sales falling from 179,229 to 52,190 as gas and the economy broke the truck-SUV era.",
   "articles": [
+   "industry-brief-2026-12-07",
    "the-ford-america-will-not-sell-you"
   ],
-  "latest": "2026-08-18",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-08-18"
   ],
   "drive": "Rear-wheel drive or 4-wheel drive",
@@ -30129,11 +30229,13 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "The Explorer with a bed, 2001–10: 4 doors, 4 feet of composite cargo box, and a decade head start on the Honda Ridgeline idea.",
   "articles": [
+   "industry-brief-2026-12-07",
    "the-ford-america-will-not-sell-you"
   ],
-  "latest": "2026-08-18",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-08-18"
   ],
   "drive": "Rear-wheel drive or 4-wheel drive",
@@ -30202,11 +30304,13 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "The bet that saved the badge, 2011: unibody, front-drive bones, EcoBoost fours — heresy that put the Explorer back over 200,000 sales a year.",
   "articles": [
+   "industry-brief-2026-12-07",
    "the-ford-america-will-not-sell-you"
   ],
-  "latest": "2026-08-18",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-08-18"
   ],
   "drive": "Front-wheel drive or all-wheel drive",
@@ -30281,11 +30385,13 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "Back on rear-drive bones, 2020: a 400-hp ST, a hybrid, a 2025 refresh — and still, 35 years in, over 200,000 Americans a year buy an Explorer.",
   "articles": [
+   "industry-brief-2026-12-07",
    "the-ford-america-will-not-sell-you"
   ],
-  "latest": "2026-08-18",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-08-18"
   ],
   "drive": "Rear-wheel drive or all-wheel drive",
@@ -30746,11 +30852,14 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "Ford and Mazda built America's compact-SUV template — and then, in 2005, put the first hybrid SUV on the US market wearing an Escape badge.",
   "articles": [
+   "industry-brief-2026-12-07",
+   "no-fix-yet",
    "industry-brief-2026-11-09"
   ],
-  "latest": "2026-11-09",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-11-09"
   ],
   "drive": "Front-wheel drive or all-wheel drive",
@@ -30825,11 +30934,14 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "Same bones, squarer suit: the 2008–12 Escape rode the gas-price panic to a quarter-million sales a year while its hybrid twin racked up taxi miles by the hundreds of thousands.",
   "articles": [
+   "industry-brief-2026-12-07",
+   "no-fix-yet",
    "industry-brief-2026-11-09"
   ],
-  "latest": "2026-11-09",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-11-09"
   ],
   "drive": "Front-wheel drive or all-wheel drive",
@@ -30907,11 +31019,14 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "One Ford made the Escape and Europe's Kuga the same car — and America bought more than 300,000 a year, 4 years running. Over 2 million sold makes this the biggest Escape of all.",
   "articles": [
+   "industry-brief-2026-12-07",
+   "no-fix-yet",
    "industry-brief-2026-11-09"
   ],
-  "latest": "2026-11-09",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-11-09"
   ],
   "drive": "Front-wheel drive or all-wheel drive",
@@ -30990,11 +31105,14 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "Car-like on purpose, hybrid again at last, and retired after 2026: the last Escape is the quickest (5.7 to 60) and the most efficient (101 MPGe) the nameplate ever got.",
   "articles": [
+   "industry-brief-2026-12-07",
+   "no-fix-yet",
    "industry-brief-2026-11-09"
   ],
-  "latest": "2026-11-09",
+  "latest": "2026-12-07",
   "ownDates": [],
   "dates": [
+   "2026-12-07",
    "2026-11-09"
   ],
   "drive": "Front-wheel drive or all-wheel drive; the plug-in is front-drive only",
@@ -40397,8 +40515,8 @@ const CARS_INDEX = [
    }
   ],
   "prev": {
-   "id": null,
-   "name": "Chevrolet Silverado 1500 (2019–2026)"
+   "id": "chevrolet-silverado-4th-gen",
+   "name": "Chevrolet Silverado 1500 (fourth generation)"
   },
   "next": null,
   "photo": {
@@ -41253,6 +41371,14 @@ const CARS_INDEX = [
    {
     "id": "ram-heavy-duty-dj",
     "name": "Ram Heavy Duty (2019–present)"
+   },
+   {
+    "id": "ford-f-series-14th-gen",
+    "name": "Ford F-150 (fourteenth generation)"
+   },
+   {
+    "id": "chevrolet-silverado-4th-gen",
+    "name": "Chevrolet Silverado 1500 (fourth generation)"
    }
   ],
   "prev": {
@@ -45617,6 +45743,89 @@ const CARS_INDEX = [
   ],
   "prev": null,
   "next": null,
+  "photo": null
+ },
+ {
+  "id": "chevrolet-silverado-4th-gen",
+  "name": "Chevrolet Silverado 1500 (fourth generation)",
+  "aka": [
+   "Silverado",
+   "T1",
+   "Trail Boss",
+   "ZR2"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Fort Wayne, Indiana; Silao, Mexico)",
+  "years": "2019–2026",
+  "start": 2019,
+  "body": "Full-size half-ton pickup; regular, double or crew cab, 3 bed lengths",
+  "engine": "2.7 turbo 4, 5.3 and 6.2 V8s, 3.0 Duramax diesel",
+  "country": "United States / Mexico",
+  "quick": "Chevrolet's half of the half-ton war, 2019–2026: a turbo 4 that tows 9,500 lb, 2 V8s, a 26-mpg diesel, and a 2022 refresh that fixed the cabin and added the Multimatic-dampered ZR2.",
+  "articles": [
+   "industry-brief-2026-11-30",
+   "industry-brief-2026-10-26",
+   "trucks-paying-for-the-future",
+   "losing-at-home",
+   "diesel-hybrid-or-generator",
+   "industry-brief-2026-09-21",
+   "diesels-lost-advantage"
+  ],
+  "latest": "2026-11-30",
+  "ownDates": [],
+  "dates": [
+   "2026-11-30",
+   "2026-10-26",
+   "2026-10-05",
+   "2026-09-24",
+   "2026-09-22"
+  ],
+  "drive": "Rear- or 4-wheel drive",
+  "gearbox": "8- or 10-speed automatic",
+  "specsFor": "2024 Silverado 1500 LTZ crew cab, 5.3 V8",
+  "guide": null,
+  "shop": null,
+  "hp": 355,
+  "kg": 2268,
+  "kgNote": "Curb weight, crew-cab 4x4, approximate",
+  "lbs": 5000,
+  "z60": {
+   "sec": 6.2,
+   "kind": "estimated",
+   "note": "5.3 V8 crew cab; the 6.2 has tested in the low 5s"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 17,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "5.3 4x4; the Duramax diesel rates up to 26"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "gmc-sierra-t1xx",
+    "name": "GMC Sierra (T1XX)"
+   },
+   {
+    "id": "ford-f-series-14th-gen",
+    "name": "Ford F-150 (fourteenth generation)"
+   },
+   {
+    "id": "ram-1500-dt",
+    "name": "Ram 1500 (DT)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Silverado 1500 (K2XX)"
+  },
+  "next": {
+   "id": "chevrolet-silverado-5th-gen",
+   "name": "Chevrolet Silverado 1500 (fifth generation)"
+  },
   "photo": null
  }
 ];

@@ -28,9 +28,13 @@ For a used buyer, the choices are the generation, gas or hybrid, and front- or a
 | Sixth-generation Hybrid | 2023–2026 | 204 hp | 35 to 40 mpg | Sport $32,450 for 2023 ($35,800 in 2026 dollars) |
 | CR-V e:FCEV | 2025–2026 | 174 hp | 29 miles on electricity; 270 miles in all | Lease only, at $459 a month for 2025 ($479 in 2026 dollars) |
 
+## The classics, 1997–2016
+
+Four earlier CR-Vs live in the Index, card by card: the [1997–2001 original](/cars/honda-cr-v-1st-gen/) that helped invent the segment, the [2002–2006](/cars/honda-cr-v-2nd-gen/) and [2007–2011](/cars/honda-cr-v-3rd-gen/) generations that made it a family default, and the [2012–2016 fourth generation](/cars/honda-cr-v-4th-gen/) that still fills driveways. FitDrive's shop links cover roughly the last decade of vehicles, so the early cars are a private-market hunt — the cards carry each era.
+
 ## The rivals
 
-The compact-crossover rivals have guides here: the [Toyota RAV4 guide](/fitdrive/guides/toyota-rav4/), the [Ford Escape guide](/fitdrive/guides/ford-escape/), and the [GMC Terrain guide](/fitdrive/guides/gmc-terrain/). [See the current generations side by side](/cars/compare/?ids=honda-cr-v-6th-gen,toyota-rav4-xa50,ford-escape-4th-gen) with live Index data.
+The compact-crossover rivals have guides here: the [Toyota RAV4 guide](/fitdrive/guides/toyota-rav4/), the [Ford Escape guide](/fitdrive/guides/ford-escape/), and the [GMC Terrain guide](/fitdrive/guides/gmc-terrain/). The Index adds cards for the [Hyundai Tucson](/cars/hyundai-tucson-5th-gen/) and the [Nissan Rogue](/cars/nissan-rogue-4th-gen/). [See the current generations side by side](/cars/compare/?ids=honda-cr-v-6th-gen,toyota-rav4-xa50,ford-escape-4th-gen) with live Index data.
 
 ## Sources
 

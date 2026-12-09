@@ -24,6 +24,10 @@ The sixth-generation hybrid has 204 hp and 247 lb-ft, and it's the volume CR-V: 
 
 Have a Honda dealer scan the hybrid system for stored codes, and confirm how much of the hybrid component warranty is left for the VIN. The engine should start and stop without shudders, and there should be no hybrid warnings on the dash. Check the tire repair kit, since there's no spare, and check the recalls: the fuel pump on 2020 Hybrids (23V858) and the front passenger seat weight sensor on 2020–2022 cars (26V332); on 2023–2025 cars, the steering gearbox (24V744) and the high-pressure fuel pump (24V763); and on 2023–2026 Hybrids, the tire repair kit's sealant bottle (26V366), plus 26V663 for cars that got faulty replacement parts. Some 2023 hybrids had a faulty transmission replaced under 23V588. The full list is in [the used checklist](../used-checklist/).
 
+## The money math
+
+At 12,000 miles a year and $3.20 a gallon, the EPA's combined numbers say a 40-mpg hybrid burns about $960 a year against roughly $1,280 for the 30-mpg turbo — $320 a year. Against the Sport Hybrid's roughly $2,500 step over a comparable gas EX, fuel alone repays the premium in about 8 years; what shortens the wait is everything else — hybrids hold value better at trade-in, the brakes last longer on regeneration, and the federal 8-year/100,000-mile hybrid-component floor covers the part buyers worry about. The arithmetic says the hybrid wins for keepers and high-milers and roughly ties for short-term owners, which matches what the used market already decided.
+
 ## The verdict
 
 A 2023 or later Sport Hybrid with front-wheel drive is the best CR-V for most people: 40 mpg, the newer cabin and stronger acceleration than the turbo. A 2020–2022 Hybrid is the bargain if you want standard all-wheel drive and can live with the smaller cargo area. If you need the spare tire, the lower floor or more towing, buy [a gas CR-V](../2023-2026/) instead.

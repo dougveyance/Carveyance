@@ -28,6 +28,10 @@ Decode the VIN to confirm the year, the engine and whether it has all-wheel driv
 | 2025 | e:FCEV arrives | Steering gearbox (24V744). Hybrid fuel pump (24V763). Tire repair kit (26V366). e:FCEV fuel cell stack (25V858) |
 | 2026 | TrailSport Hybrid | Tire repair kit on hybrids (26V366) |
 
+## The hour, in order
+
+On a 2017–2018 turbo, the first 30 seconds are the dipstick: level and smell, before the engine warms. Then the walk-around and the service file — oil-change intervals are this engine's whole story. Then the warm drive: CVT manners, a full-throttle merge, the hybrid's handoffs where they apply. Then the VIN at NHTSA and the hybrid-warranty balance at a Honda dealer. Then the paper. The order matters because the CR-V's few known problems all confess early to exactly these checks, and a car that passes them is as safe a used buy as the segment offers.
+
 ## The test drive
 
 Start the car from cold and listen for rough running and rattles. Accelerate gently and then hard; the CVT should feel smooth, with no shudder or slipping. On a 2023–2025 car, turn the wheel slowly from lock to lock in a parking lot and note any heavy or sticky spots, a symptom of the steering gearbox recall. Run the air conditioning on full cold, test every window and door, and check the rear seat's fold-flat levers in the cargo area. On an all-wheel-drive car, make a few tight, slow turns and listen for groaning or binding.

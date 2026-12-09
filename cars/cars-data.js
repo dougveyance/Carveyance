@@ -17002,7 +17002,11 @@ const CARS_INDEX = [
    "id": "honda-cr-v-2nd-gen",
    "name": "Honda CR-V (second generation)"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/honda-cr-v-1st-gen.jpg?v=1ac885ff",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "honda-cr-v-2nd-gen",
@@ -17077,7 +17081,11 @@ const CARS_INDEX = [
    "id": "honda-cr-v-3rd-gen",
    "name": "Honda CR-V (third generation)"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/honda-cr-v-2nd-gen.jpg?v=e3f2bb7d",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "honda-cr-v-3rd-gen",
@@ -17152,7 +17160,11 @@ const CARS_INDEX = [
    "id": "honda-cr-v-4th-gen",
    "name": "Honda CR-V (fourth generation)"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/honda-cr-v-3rd-gen.jpg?v=b2d5c120",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "honda-cr-v-4th-gen",
@@ -17227,7 +17239,11 @@ const CARS_INDEX = [
    "id": "honda-cr-v-5th-gen",
    "name": "Honda CR-V (fifth generation)"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/honda-cr-v-4th-gen.jpg?v=c3ef6c8a",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "honda-cr-v-5th-gen",

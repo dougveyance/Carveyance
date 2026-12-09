@@ -40,7 +40,7 @@ Properly equipped, a 2016–2022 Pilot can tow 3,500 lb (1,588 kg) with front-wh
 | Elite | $53,695 |
 | Black Edition | $55,195 |
 
-Seven rungs, one engine: every 2026 Pilot runs the same 285-hp V6 and 10-speed, so the $12,800 spread buys equipment, not speed. All-wheel drive adds $2,100 to the Sport and EX-L and comes standard from the TrailSport up. The arithmetic favors the bottom of the ladder: the EX-L's $2,300 step over the Sport buys leather, the stowable middle seat, parking sensors and the wireless charger — the consensus sweet spot of the range — while the $5,900 jump from EX-L to TrailSport is where the money starts chasing the look. The Black Edition is an Elite in gloss black for $1,500 more.
+Seven rungs, one engine: every 2026 Pilot runs the same 285-hp V6 and 10-speed, so the $12,800 spread buys equipment, not speed. All-wheel drive adds $2,100 to the Sport and EX-L — the same sticker Honda asked in 2023 — and comes standard from the TrailSport up. The arithmetic favors the bottom of the ladder: the EX-L's $2,300 step over the Sport buys leather, parking sensors and the wireless charger — the consensus sweet spot of the range — while the $5,900 jump from EX-L to TrailSport is where the money starts chasing the look. The Black Edition is an Elite in gloss black for $1,500 more.
 
 ## The verdict
 

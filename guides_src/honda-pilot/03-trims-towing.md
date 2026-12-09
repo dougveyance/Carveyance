@@ -28,6 +28,20 @@ Every all-wheel-drive Pilot since 2016 uses i-VTM4, which can vary the torque se
 
 Properly equipped, a 2016–2022 Pilot can tow 3,500 lb (1,588 kg) with front-wheel drive and 5,000 lb (2,268 kg) with all-wheel drive. Honda rates the 2023 and later Pilot at up to 5,000 lb (2,268 kg), with a standard tow mode. The rating assumes the right hitch and wiring, and the trailer's tongue weight comes out of the Pilot's payload, along with everyone inside and their luggage. Before you tow, check the rating for the exact year and drivetrain in the owner's manual, and on a used Pilot, look at the hitch, the transmission fluid records and the brakes.
 
+## The 2026 ladder, priced
+
+| Trim | 2026 start, before destination (about $1,500) |
+|---|---|
+| Sport | $42,395 |
+| EX-L | $44,695 |
+| TrailSport | $50,595 |
+| Touring | $51,295 |
+| Touring Blackout | $52,495 |
+| Elite | $53,695 |
+| Black Edition | $55,195 |
+
+Seven rungs, one engine: every 2026 Pilot runs the same 285-hp V6 and 10-speed, so the $12,800 spread buys equipment, not speed. All-wheel drive adds $2,100 to the Sport and EX-L — the same sticker Honda asked in 2023 — and comes standard from the TrailSport up. The arithmetic favors the bottom of the ladder: the EX-L's $2,300 step over the Sport buys leather, parking sensors and the wireless charger — the consensus sweet spot of the range — while the $5,900 jump from EX-L to TrailSport is where the money starts chasing the look. The Black Edition is an Elite in gloss black for $1,500 more.
+
 ## The verdict
 
 On a 2016–2020 Pilot, the trim matters most for the gearbox, so decide whether you want the 6-speed's simplicity or the 9-speed's extra ratios, and check the software updates either way. On a 2023 or later Pilot, decide on the seating first: the Touring's removable middle seat is the most flexible layout, and the EX-L is the value choice. Buy a TrailSport for its hardware, not its badge.

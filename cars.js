@@ -25147,9 +25147,7 @@ const CARS = [
       "Output rose to 255 hp for 2005, along with stability control and tire pressure monitors. For 2006 Honda added a front-drive version with Variable Cylinder Management, and production moved to Lincoln, Alabama, in 2007. US sales peaked at about 152,000 in 2006, about 807,000 in all."
     ],
     "articles": [],
-    "photo": {
-      "credit": "Honda"
-    },
+    "photo": {"credit": "Honda", "caption": "A 2003 Pilot at dusk"},
     "match": [
       "Honda Pilot"
     ]
@@ -25228,9 +25226,7 @@ const CARS = [
       "The 2012 refresh brought a new front end and better fuel economy, up to 20 mpg combined. For 2013 every Pilot got a backup camera, Bluetooth and an 8-inch dashboard screen, and an SE arrived for 2015. US sales came to about 790,000."
     ],
     "articles": [],
-    "photo": {
-      "credit": "Honda"
-    },
+    "photo": {"credit": "Honda", "caption": "A 2012 Pilot Touring"},
     "match": [
       "Honda Pilot"
     ]

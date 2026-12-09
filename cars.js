@@ -20115,7 +20115,7 @@ const CARS = [
       "For 1975 Honda added the CVCC engine, a 1.5-liter whose cylinder head burned fuel cleanly enough to pass US emissions rules without a catalytic converter; in California it was the only Civic engine on sale. A 5-speed manual and a wagon widened the range, and US sales passed 100,000 that year on the way to about 768,000 by 1979. The early cars rusted quickly where roads were salted, and Honda later agreed with the Federal Trade Commission to replace or pay for rusted fenders on 1975–1979 Civics."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {"credit": "Honda", "caption": "The original Civic"},
     "match": [
       "Honda Civic"
     ]
@@ -20310,7 +20310,7 @@ const CARS = [
       "For 1986 the hatchback got the Si treatment, borrowing the CRX Si's fuel-injected 91-hp 1.5-liter along with a removable glass sunroof and a roof spoiler; Motor Trend clocked one at 10.6 seconds. The same year brought flush headlights and an overdrive 4th gear for the automatic, and the wagon could be ordered with part-time 4-wheel drive engaged by a button on the dash. US sales passed 235,000 in 1986 and came to about 850,000 over 4 years."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {"credit": "Honda", "caption": "A 1986 Civic sedan"},
     "match": [
       "Honda Civic"
     ]
@@ -20429,7 +20429,7 @@ const CARS = [
       "The Si hatchback returned for 1989 with a 108-hp 1.6-liter, the same engine as the EX sedan that followed for 1990, and Car and Driver ran a 1990 Si to 60 in 8.5 seconds. The wagon came with front-wheel drive or Real Time 4-wheel drive. In Japan, the late-1989 SiR introduced Honda's VTEC variable valve timing in a 1.6-liter that made 158 hp. US sales peaked at more than 261,000 in 1990, and came to about 955,000 in all."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {"credit": "Honda", "caption": "A 1990 Civic EX sedan"},
     "match": [
       "Honda Civic"
     ]
@@ -20584,7 +20584,7 @@ const CARS = [
       "The VX hatchback was built for mileage, with a lean-burn VTEC-E 1.5-liter that opened only 1 intake valve at low revs, light alloy wheels and trimmed weight. On today's EPA scale it rates 39 mpg city and 49 highway, and hypermilers still seek it out. A 2-door coupe arrived for 1993, built in Canada and the US and exported to Europe and Japan, while the wagon was dropped. Americans bought about 1.03 million."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {"credit": "Honda", "caption": "A 1992 Civic LX sedan"},
     "match": [
       "Honda Civic"
     ]
@@ -20739,7 +20739,7 @@ const CARS = [
       "The Si came back for 1999 as a coupe with a twin-cam 1.6-liter VTEC that made 160 hp at 7,600 rpm; Car and Driver ran one to 60 in 7.1 seconds. A natural-gas GX sedan for fleets joined in 1997, and this was the last Civic with double wishbones at the front. Americans bought more than 300,000 a year from 1997 on, about 1.59 million in all."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {"credit": "Honda", "caption": "A 1997 Civic EX sedan"},
     "match": [
       "Honda Civic"
     ]
@@ -20928,7 +20928,7 @@ const CARS = [
       "The Civic Hybrid arrived in spring 2002 as a 2003 model, pairing a 1.3-liter engine with an electric motor for 93 hp and 41 mpg combined on today's EPA scale. The Si returned as a 3-door hatchback built in Swindon, England, with a 160-hp 2.0-liter from the Acura RSX and a gearshift mounted high on the dashboard. Americans bought about 1.56 million."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {"credit": "Honda", "caption": "A 2003 Civic sedan"},
     "match": [
       "Honda Civic"
     ]
@@ -21083,7 +21083,7 @@ const CARS = [
       "The Si coupe brought a 197-hp 2.0-liter, a 6-speed manual and a helical limited-slip differential, and an Si sedan joined for 2007; Car and Driver timed a 2006 Si coupe at 6.7 seconds. The 110-hp Hybrid rates 42 mpg combined. By 2010 more than 95 percent of the Civics sold in America were built in North America, in Greensburg, Indiana, or Alliston, Ontario, and US sales came to about 1.73 million."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {"credit": "Honda", "caption": "The 2008 Civic sedan and coupe"},
     "match": [
       "Honda Civic"
     ]
@@ -21272,7 +21272,7 @@ const CARS = [
       "Reviewers called out cheap plastics, wind noise and duller handling, and Consumer Reports dropped the Civic from its recommended list. Honda answered fast: the 2013 sedan got a new nose and tail, better materials, a quieter cabin and a standard backup camera, and 2014 brought a CVT, 143 hp and a 205-hp Si. It still sold well, about 1.32 million in the US over 4 years."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {"credit": "Honda", "caption": "A 2014 Civic sedan"},
     "match": [
       "Honda Civic"
     ]
@@ -21578,7 +21578,7 @@ const CARS = [
     "built": {
       "na": "Honda counted Si sales inside total Civic sales for 2017–2021 and never published an Si total"
     },
-    "predecessor": null,
+    "predecessor": {"name": "Honda Civic Si (ninth generation)", "id": "honda-civic-si-9th-gen"},
     "successor": {
       "name": "Honda Civic Si (eleventh generation)",
       "id": "honda-civic-si-11th-gen"
@@ -21891,7 +21891,7 @@ const CARS = [
       "Japan got its own version, also built in Swindon but with a Japanese-built 215-PS (212-hp) engine, the helical limited-slip differential, red Recaro seats and firmer chassis settings; Honda quoted 5.8 seconds to 60. A 2003 update brought quicker steering, revised suspension and a lighter flywheel to answer complaints about understeer and numb steering. Honda built 25,798, of which 24,334 went to Europe and 1,464 to Japan."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {"credit": "Honda", "caption": "The Civic Type R (EP3) in Championship White"},
     "match": [
       "Honda Civic Type R"
     ]
@@ -25510,7 +25510,7 @@ const CARS = [
       "Motor Trend praised its build quality and ran an early car through the quarter mile in 18.8 seconds. A 3-speed automatic replaced the 2-speed Hondamatic in late 1979, and a 1981 facelift swapped the unusual combined speedometer-and-tachometer dial for a conventional dashboard. Toyota had registered the Prelude name first and let Honda have it. Honda built about 313,000, more than 80 percent of them for export, and Americans bought about 172,000."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {"credit": "Honda", "caption": "A 1979 Prelude"},
     "match": [
       "Honda Prelude"
     ]
@@ -25628,7 +25628,7 @@ const CARS = [
       "In Japan a twin-cam 2.0-liter with 160 PS (158 hp) made it one of the quickest cars in its class; American buyers got a fuel-injected 2.0-liter Si with 110 hp from 1985. The car sold well in Britain at a time when other makers were giving up on coupes, and in the US it was the best-selling Prelude of all, at about 337,000."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {"credit": "Honda", "caption": "A 1985 Prelude Si"},
     "match": [
       "Honda Prelude"
     ]
@@ -25707,7 +25707,7 @@ const CARS = [
       "In Road & Track's 1987 testing a 2.0Si 4WS went through the slalom at 65.5 mph, faster than any other car that year, including a C4 Corvette, Porsches and Ferraris. In Japan, 80 percent of first-year buyers chose 4-wheel steering. For 1990 the carbureted S was dropped and a 2.1-liter Si joined the range. US sales fell to about 161,000 as the Accord and Civic began to win the same buyers."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {"credit": "Honda", "caption": "A 1989 Prelude Si 4WS"},
     "match": [
       "Honda Prelude"
     ]
@@ -25827,7 +25827,7 @@ const CARS = [
       "Inside, the gauges kept their blue backlighting, VTEC models came with leather, and the US VTEC's 7-speaker stereo included a subwoofer; the sunroof now slid back over the outside of the roof. The Prelude served as Formula One's safety car at the 1994 Japanese Grand Prix. US sales kept sliding, to about 99,000 over 5 model years."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {"credit": "Honda", "caption": "A 1995 Prelude VTEC"},
     "match": [
       "Honda Prelude"
     ]
@@ -25904,7 +25904,7 @@ const CARS = [
       "The Type SH, manual only, carried Honda's Active Torque Transfer System, which could spin the outside front wheel up to 15 percent faster than the inside one in a turn and send it up to 80 percent of the torque, to fight understeer. Reviewers found the car's 63 percent front weight bias too much for it to hide. Squeezed by the Accord coupe, the Civic Si and the S2000, the Prelude sold about 58,000 in the US before production ended in 2001; the name returned for 2026."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {"credit": "Honda", "caption": "A 1997 Prelude Type SH"},
     "match": [
       "Honda Prelude"
     ]
@@ -55218,14 +55218,8 @@ const CARS = [
         "detail": "B16A DOHC VTEC, 150 PS (148 hp), from 1990"
       }
     ],
-    "predecessor": {
-      "name": "Honda CRX (first generation)",
-      "id": null
-    },
-    "successor": {
-      "name": "Honda CR-X del Sol",
-      "id": null
-    },
+    "predecessor": {"name": "Honda CRX (first generation)", "id": "honda-crx-1st-gen"},
+    "successor": {"name": "Honda Civic del Sol", "id": "honda-civic-del-sol"},
     "alongside": [
       {
         "name": "Honda Civic (fourth generation)",
@@ -71110,5 +71104,407 @@ const CARS = [
     "predecessor": {"name": "Chevrolet C/K (Action Line)", "id": "chevrolet-ck-action-line"},
     "successor": {"name": "Chevrolet C/K (GMT400)", "id": "chevrolet-ck-gmt400"},
     "alongside": []
+  },
+  {
+    "id": "honda-crx-1st-gen",
+    "family": {"id": "honda-civic", "name": "Honda Civic"},
+    "name": "Honda CRX (first generation)",
+    "aka": [
+      "Civic CRX",
+      "CRX Si",
+      "CRX HF",
+      "Ballade Sports CR-X"
+    ],
+    "make": "Honda",
+    "maker": "Honda",
+    "country": "Japan",
+    "years": "1984–1987",
+    "start": 1984,
+    "end": 1987,
+    "shop": null,
+    "quick": "Honda’s 2-seat lightweight on third-gen Civic bones: the 1,840-lb fuel-injected Si taught America the letters, and the HF chased 50-mpg stickers.",
+    "body": "2-seat sport hatchback on third-generation Civic bones",
+    "engine": "1.3- and 1.5-liter 4-cylinders; PGM-FI on the Si",
+    "drive": "Front-wheel drive",
+    "gearbox": "5-speed manual; automatic on base cars",
+    "specsFor": "1985 CRX Si",
+    "power": {"hp": 91, "note": "Fuel-injected 1.5, the US Si from spring 1985", "src": "https://en.wikipedia.org/wiki/Honda_CR-X"},
+    "weight": {"kg": 835, "lb": 1840, "note": "Curb weight, approximate — the whole point"},
+    "zero60": {"sec": 8.5, "kind": "estimated", "note": "Period tests ran mid-8s"},
+    "top": {"na": "No verified figure published"},
+    "mpg": {"na": "Old-method EPA figures don't translate — the HF was the era's mileage champion"},
+    "built": {"na": "Honda published no US generation total"},
+    "versions": [
+      {
+        "name": "Si (1985–)",
+        "detail": "The fuel-injected one — 91 hp, 1,840 lb, and the start of a letter that still matters"
+      },
+      {
+        "name": "HF",
+        "detail": "High Fuel — the economy special that chased 50-mpg stickers on the old EPA method"
+      },
+      {
+        "name": "DX",
+        "detail": "The base 2-seater"
+      }
+    ],
+    "story": [
+      "The CRX was Honda's 2-seat answer to a question nobody had asked: what if an economy car were simply light? Launched for 1984 on third-generation Civic running gear, it weighed well under a ton, and the spring-1985 Si added PGM-FI fuel injection and 91 hp — modest numbers that felt like twice that in a car this small.",
+      "It split into 2 cults that never reconciled: the HF, the mileage champion of its decade, and the Si, the car that taught a generation of Americans the word. Both are now collector pieces, priced by rust and originality rather than miles."
+    ],
+    "photo": {"credit": "Honda", "caption": "A 1987 CRX Si"},
+    "match": [
+      "Honda CRX",
+      "CRX"
+    ],
+    "predecessor": null,
+    "successor": {"name": "Honda CRX (second generation)", "id": "honda-crx-2nd-gen"},
+    "alongside": [
+      {
+        "name": "Honda Civic (third generation)",
+        "id": "honda-civic-3rd-gen"
+      }
+    ]
+  },
+  {
+    "id": "honda-civic-del-sol",
+    "family": {"id": "honda-civic", "name": "Honda Civic"},
+    "name": "Honda Civic del Sol",
+    "aka": [
+      "del Sol",
+      "CR-X del Sol",
+      "del Sol Si",
+      "del Sol VTEC"
+    ],
+    "make": "Honda",
+    "maker": "Honda",
+    "country": "Japan",
+    "years": "1993–1997",
+    "start": 1993,
+    "end": 1997,
+    "shop": null,
+    "quick": "The targa that replaced the CRX — heavier, softer, happier — redeemed from 1994 by the 160-hp B16A3 VTEC with a mandatory 5-speed.",
+    "body": "2-seat targa with a trunk that stores its own roof panel",
+    "engine": "1.5 (S), 1.6 (Si), and the 1.6 DOHC VTEC B16A3 (VTEC)",
+    "drive": "Front-wheel drive",
+    "gearbox": "5-speed manual; 4-speed automatic on S and Si",
+    "specsFor": "1994 del Sol VTEC",
+    "power": {"hp": 160, "note": "B16A3 DOHC VTEC — manual only, with stiffer suspension and bigger front brakes", "src": "https://en.wikipedia.org/wiki/Honda_CR-X_del_Sol"},
+    "weight": {"kg": 1088, "lb": 2400, "note": "Curb weight, approximate"},
+    "zero60": {"sec": 7.3, "kind": "estimated", "note": "Period tests of the VTEC ran low 7s"},
+    "top": {"mph": 125, "kind": "estimated", "note": "Period figure"},
+    "mpg": {"combined": 26, "unit": "mpg", "kind": "estimated", "note": "VTEC, 5-speed — the S and Si rated higher"},
+    "built": {"na": "Honda published no US total; production ended in 1997"},
+    "versions": [
+      {
+        "name": "VTEC (1994–)",
+        "detail": "The 160-hp B16A3 one — the only del Sol the forums argue about"
+      },
+      {
+        "name": "Si",
+        "detail": "125 hp from the Civic Si's 1.6, the sensible middle",
+        "power": {
+          "hp": 125,
+          "note": "D16 SOHC VTEC"
+        }
+      },
+      {
+        "name": "S",
+        "detail": "The 1.5-liter base car"
+      }
+    ],
+    "story": [
+      "The del Sol replaced the CRX for 1993 and committed the one sin the internet never forgave: it was heavier, softer and happier. A targa panel stowed in the trunk lid, the rear window powered down, and Honda aimed it at sunshine rather than lap times — then renamed it simply del Sol from 1995.",
+      "The 1994-on VTEC model is the redemption arc: the 160-hp B16A3, a mandatory 5-speed, stiffer suspension and bigger brakes. Production ended in 1997, closing Honda's 2-seater line until the S2000 picked up the thread — and clean VTECs now trade on CRX-adjacent nostalgia at a friendlier price."
+    ],
+    "photo": {"credit": "Honda", "caption": "A 1993 Civic del Sol Si at sunset"},
+    "match": [
+      "del Sol",
+      "Honda del Sol"
+    ],
+    "predecessor": {"name": "Honda CRX (second generation)", "id": "honda-crx-2nd-gen"},
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Honda Civic (fifth generation)",
+        "id": "honda-civic-5th-gen"
+      }
+    ]
+  },
+  {
+    "id": "honda-civic-si-em1",
+    "family": {"id": "honda-civic", "name": "Honda Civic"},
+    "name": "Honda Civic Si (EM1)",
+    "aka": [
+      "1999 Civic Si",
+      "EM1",
+      "Civic Si coupe B16"
+    ],
+    "make": "Honda",
+    "maker": "Honda",
+    "country": "Canada (Alliston, Ontario)",
+    "years": "1999–2000",
+    "start": 1999,
+    "end": 2000,
+    "shop": null,
+    "quick": "Two model years, one 160-hp B16 screaming to 100 hp per liter — the EM1 is the American Si the faithful canonized, and clean ones now price like it.",
+    "body": "Compact 2-door coupe",
+    "engine": "1.6-liter DOHC VTEC (B16A2)",
+    "drive": "Front-wheel drive",
+    "gearbox": "5-speed manual only",
+    "specsFor": "1999 Civic Si coupe",
+    "power": {"hp": 160, "note": "B16A2 at 7,600 rpm — 100 hp per liter, the EK9 Type R's American cousin", "src": "https://hondanews.com/en-US/honda-automobiles/releases/release-5d911be38cf30e49d54f6cb4520829b7-honda-civic-si-timeline-and-milestones"},
+    "weight": {"kg": 1180, "lb": 2601, "note": "Curb weight, approximate"},
+    "zero60": {"sec": 7.1, "kind": "tested", "note": "Period magazine tests ran low 7s"},
+    "top": {"mph": 127, "kind": "estimated", "note": "Period figure"},
+    "mpg": {"combined": 26, "unit": "mpg", "kind": "estimated", "note": "EPA-era figures, 5-speed"},
+    "built": {"na": "2 model years only — scarcity is the story"},
+    "versions": [
+      {
+        "name": "Si coupe",
+        "detail": "One spec, one gearbox, Electron Blue or Milano Red or black — that's the whole menu"
+      }
+    ],
+    "story": [
+      "The EM1 is the American Si the faithful canonized: 2 model years, one body, one engine — the B16A2 making 160 hp at 7,600 rpm, 100 horsepower per liter, with double wishbones at every corner. It was the closest the US ever got to the EK9 Type R without gray-market paperwork.",
+      "Scarcity did the rest. Two years of production, two decades of teenagers, and attrition turned clean EM1s into blue-chip Hondas: unmodified cars now bring several times their original sticker, and the listings all say the same thing — rare, stock, you know what this is."
+    ],
+    "photo": {"credit": "Honda", "caption": "A 1999 Civic Si coupe"},
+    "match": [
+      "Civic Si",
+      "EM1"
+    ],
+    "predecessor": null,
+    "successor": {"name": "Honda Civic Si (EP3)", "id": "honda-civic-si-ep3"},
+    "alongside": [
+      {
+        "name": "Honda Civic (sixth generation)",
+        "id": "honda-civic-6th-gen"
+      },
+      {
+        "name": "Honda Civic Type R (EK9)",
+        "id": "honda-civic-type-r-ek9"
+      }
+    ]
+  },
+  {
+    "id": "honda-civic-si-ep3",
+    "family": {"id": "honda-civic", "name": "Honda Civic"},
+    "name": "Honda Civic Si (EP3)",
+    "aka": [
+      "2002 Civic Si",
+      "EP3",
+      "Civic Si hatchback"
+    ],
+    "make": "Honda",
+    "maker": "Honda (Swindon, England)",
+    "country": "United Kingdom",
+    "years": "2002–2005",
+    "start": 2002,
+    "end": 2005,
+    "shop": null,
+    "quick": "The only hatchback Si: Swindon-built beside the European Type R, dash shifter, K-series torque — the forum argument history decided in its favor.",
+    "body": "Compact 3-door hatchback — the only hatchback Si",
+    "engine": "2.0-liter DOHC i-VTEC (K20A3)",
+    "drive": "Front-wheel drive",
+    "gearbox": "5-speed manual, shifter on the dash",
+    "specsFor": "2002 Civic Si",
+    "power": {"hp": 160, "note": "K20A3 — same 160 hp as the EM1, but 132 lb-ft arriving at 5,000 rpm instead of near redline", "src": "https://hondanews.com/en-US/honda-automobiles/releases/release-5d911be38cf30e49d54f6cb4520829b7-honda-civic-si-timeline-and-milestones"},
+    "weight": {"kg": 1245, "lb": 2744, "note": "Curb weight, approximate"},
+    "zero60": {"sec": 6.9, "kind": "tested", "note": "Period magazine tests"},
+    "top": {"mph": 127, "kind": "estimated", "note": "Period figure"},
+    "mpg": {"combined": 26, "unit": "mpg", "kind": "estimated", "note": "EPA-era figures"},
+    "built": {"na": "Built alongside the European Type R at Swindon"},
+    "versions": [
+      {
+        "name": "Si hatchback",
+        "detail": "The one body — British-built, dash-mounted shifter, struts up front where wishbones used to be"
+      }
+    ],
+    "story": [
+      "The EP3 is the Si the forums were built to argue about. Built in Swindon alongside the European Type R, it brought the K-series — 160 hp like before, but with real midrange torque — a dash-mounted shifter, and MacPherson struts replacing the sacred front wishbones.",
+      "History has been kinder than the message boards were: it's the only hatchback Si ever sold in America, the chassis takes Type R parts like they were meant for it, and clean ones are climbing as the EM1 prices refugees down-market."
+    ],
+    "photo": {"credit": "Honda", "caption": "A 2002 Civic Si"},
+    "match": [
+      "EP3"
+    ],
+    "predecessor": {"name": "Honda Civic Si (EM1)", "id": "honda-civic-si-em1"},
+    "successor": {"name": "Honda Civic Si (eighth generation)", "id": "honda-civic-si-8th-gen"},
+    "alongside": [
+      {
+        "name": "Honda Civic (seventh generation)",
+        "id": "honda-civic-7th-gen"
+      },
+      {
+        "name": "Honda Civic Type R (EP3)",
+        "id": "honda-civic-type-r-ep3"
+      }
+    ]
+  },
+  {
+    "id": "honda-civic-si-8th-gen",
+    "family": {"id": "honda-civic", "name": "Honda Civic"},
+    "name": "Honda Civic Si (eighth generation)",
+    "aka": [
+      "2006–2011 Civic Si",
+      "FG2",
+      "FA5",
+      "Civic Si sedan"
+    ],
+    "make": "Honda",
+    "maker": "Honda (Alliston, Ontario)",
+    "country": "Canada",
+    "years": "2006–2011",
+    "start": 2006,
+    "end": 2011,
+    "shop": null,
+    "quick": "The Si’s naturally aspirated peak: 197 hp at 7,800 rpm, an 8,000-rpm redline, the first 6-speed and standard LSD — in coupe and, from 2007, sedan form.",
+    "body": "2-door coupe (FG2); 4-door sedan (FA5) from 2007",
+    "engine": "2.0-liter DOHC i-VTEC (K20Z3)",
+    "drive": "Front-wheel drive",
+    "gearbox": "6-speed manual with a standard limited-slip differential — both firsts for the Si",
+    "specsFor": "2006 Civic Si coupe",
+    "power": {"hp": 197, "note": "K20Z3 at 7,800 rpm, 139 lb-ft, 8,000-rpm redline", "src": "https://hondanews.com/en-US/honda-automobiles/releases/release-5d911be38cf30e49d54f6cb4520829b7-honda-civic-si-timeline-and-milestones"},
+    "weight": {"kg": 1305, "lb": 2877, "note": "Curb weight, approximate; the sedan adds about 60 lb"},
+    "zero60": {"sec": 6.7, "kind": "tested", "note": "Period magazine tests"},
+    "top": {"mph": 135, "kind": "estimated", "note": "Period figure"},
+    "mpg": {"combined": 24, "unit": "mpg", "kind": "epa", "note": "21 city / 29 highway"},
+    "built": {"na": "6 model years across coupe and sedan — the longest Si run"},
+    "versions": [
+      {
+        "name": "Si coupe (FG2)",
+        "detail": "The 2006 original — first 6-speed, first standard LSD"
+      },
+      {
+        "name": "Si sedan (FA5, 2007–)",
+        "detail": "The first 4-door Si — same 197 hp, 2 more doors, and eventually the bigger seller"
+      }
+    ],
+    "story": [
+      "The eighth-generation Si is where the badge peaked as a naturally aspirated idea: the K20Z3 making 197 hp at 7,800 rpm with an 8,000-rpm redline, through the Si's first 6-speed manual and first standard limited-slip differential. For 2007 Honda added the first Si sedan, and the formula sold 2 body styles for 6 years.",
+      "It was the last Si that screamed. Everything after chased torque and refinement; this one chased revs, and the used market has noticed — unmolested FG2s and FA5s are the new EM1 trajectory, with the same advice attached: buy the stock one, buy it now."
+    ],
+    "photo": {"credit": "Honda", "caption": "A 2006 Civic Si coupe"},
+    "match": [
+      "FG2",
+      "FA5"
+    ],
+    "predecessor": {"name": "Honda Civic Si (EP3)", "id": "honda-civic-si-ep3"},
+    "successor": {"name": "Honda Civic Si (ninth generation)", "id": "honda-civic-si-9th-gen"},
+    "alongside": [
+      {
+        "name": "Honda Civic (eighth generation)",
+        "id": "honda-civic-8th-gen"
+      },
+      {
+        "name": "Honda Civic Mugen Si",
+        "id": "honda-civic-mugen-si"
+      }
+    ]
+  },
+  {
+    "id": "honda-civic-mugen-si",
+    "family": {"id": "honda-civic", "name": "Honda Civic"},
+    "name": "Honda Civic Mugen Si",
+    "aka": [
+      "Civic MUGEN Si Sedan",
+      "2008 Mugen Si"
+    ],
+    "make": "Honda",
+    "maker": "Honda (Alliston, Ontario); finished by Mugen",
+    "country": "Canada / United States",
+    "years": "2008",
+    "start": 2008,
+    "end": 2008,
+    "shop": null,
+    "quick": "Honda’s rarest American Civic: the 2008 Si sedan finished by Mugen — suspension, forged 18s, full aero, sport exhaust — capped at 1,000 numbered cars.",
+    "body": "4-door sedan — the Si sedan in a Mugen suit",
+    "engine": "2.0-liter DOHC i-VTEC (K20Z3), breathing through a Mugen sport exhaust",
+    "drive": "Front-wheel drive",
+    "gearbox": "6-speed manual",
+    "specsFor": "2008 Civic Mugen Si sedan",
+    "power": {"hp": 197, "note": "Unchanged from the Si — the money went to suspension, wheels, aero and exhaust", "src": "https://hondanews.com/en-US/releases/2008-honda-civic-si-takes-sport-compact-fun-to-8000-rpm-civic-mugen-si-sedan-makes-debut"},
+    "weight": {"kg": 1315, "lb": 2900, "note": "Curb weight, approximate — the forged 18s saved unsprung weight"},
+    "zero60": {"sec": 6.7, "kind": "estimated", "note": "As the standard Si sedan"},
+    "top": {"mph": 135, "kind": "estimated", "note": "Period figure"},
+    "mpg": {"combined": 24, "unit": "mpg", "kind": "epa", "note": "As the Si sedan"},
+    "built": {"count": 1000, "approx": true, "note": "Production capped at 1,000 numbered sedans, 2008 only", "src": "https://hondanews.com/en-US/releases/2008-honda-civic-si-takes-sport-compact-fun-to-8000-rpm-civic-mugen-si-sedan-makes-debut"},
+    "versions": [
+      {
+        "name": "Mugen Si Sedan",
+        "detail": "Fixed-spec: Mugen suspension, forged 18-inch wheels, full aero with adjustable wing and diffuser, sport exhaust, Fiji Blue Pearl paint"
+      }
+    ],
+    "story": [
+      "The Mugen Si was Honda's rarest American Civic experiment: the 2008 Si sedan handed to Mugen — the racing house founded by Hirotoshi Honda, Soichiro's son — for a high-performance suspension, forged 18-inch alloys, a full aero kit with adjustable rear wing and diffuser, and a sport exhaust. The engine stayed untouched at 197 hp; the point was response, not dyno sheets.",
+      "A maximum of 1,000 were built, all sedans, all with the factory warranty, nearly all in Fiji Blue Pearl. It polarized at $29,500 when a standard Si cost thousands less; today the production cap does the talking, and numbered, unmodified cars are the kind of Honda that auction sites write headlines about."
+    ],
+    "photo": {"credit": "Honda", "caption": "The 2008 Civic Mugen Si sedan"},
+    "match": [
+      "Mugen Si"
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Honda Civic Si (eighth generation)",
+        "id": "honda-civic-si-8th-gen"
+      }
+    ]
+  },
+  {
+    "id": "honda-civic-si-9th-gen",
+    "family": {"id": "honda-civic", "name": "Honda Civic"},
+    "name": "Honda Civic Si (ninth generation)",
+    "aka": [
+      "2012–2015 Civic Si",
+      "Civic Si K24"
+    ],
+    "make": "Honda",
+    "maker": "Honda (Alliston, Ontario)",
+    "country": "Canada",
+    "years": "2012–2015",
+    "start": 2012,
+    "end": 2015,
+    "shop": null,
+    "quick": "The K24 era: 201 hp and — the real headline — 170 lb-ft, the torque the K20 cars never had, in the cheapest healthy Si generation on today’s market.",
+    "body": "2-door coupe; 4-door sedan",
+    "engine": "2.4-liter DOHC i-VTEC (K24Z7)",
+    "drive": "Front-wheel drive",
+    "gearbox": "6-speed manual with limited-slip differential",
+    "specsFor": "2012 Civic Si coupe",
+    "power": {"hp": 201, "note": "K24Z7 — 170 lb-ft, the torque the K20 never had, at the cost of the 8,000-rpm theater", "src": "https://hondanews.com/en-US/honda-automobiles/releases/release-5d911be38cf30e49d54f6cb4520829b7-honda-civic-si-timeline-and-milestones"},
+    "weight": {"kg": 1315, "lb": 2899, "note": "Curb weight, approximate"},
+    "zero60": {"sec": 6.3, "kind": "tested", "note": "Period magazine tests"},
+    "top": {"mph": 135, "kind": "estimated", "note": "Period figure"},
+    "mpg": {"combined": 25, "unit": "mpg", "kind": "epa", "note": "22 city / 31 highway"},
+    "built": {"na": "Coupe and sedan, 4 model years; the 2014 refresh sharpened the styling"},
+    "versions": [
+      {
+        "name": "Si coupe",
+        "detail": "The 2.4 era begins — 201 hp, 170 lb-ft, LSD standard"
+      },
+      {
+        "name": "Si sedan",
+        "detail": "Same drivetrain, 4 doors, the commuter's Si"
+      }
+    ],
+    "story": [
+      "The ninth Si traded the scream for the shove: the 2.4-liter K24Z7 made 201 hp and — the real headline — 170 lb-ft, torque the K20 cars never had, with the 6-speed and limited-slip carrying over. The 2014 refresh gave it the sharper nose and a small power-delivery cleanup.",
+      "The enthusiast press called it the sensible one, which the used market translated as the affordable one: it's the cheapest healthy Si generation today, the easiest to daily, and the obvious first Honda for someone who missed the high-rpm church services and doesn't know it yet."
+    ],
+    "photo": {"credit": "Honda", "caption": "A 2012 Civic Si coupe"},
+    "match": [
+      "Civic Si coupe"
+    ],
+    "predecessor": {"name": "Honda Civic Si (eighth generation)", "id": "honda-civic-si-8th-gen"},
+    "successor": {"name": "Honda Civic Si (tenth generation)", "id": "honda-civic-si-10th-gen"},
+    "alongside": [
+      {
+        "name": "Honda Civic (ninth generation)",
+        "id": "honda-civic-9th-gen"
+      }
+    ]
   }
 ];

@@ -55,3 +55,4 @@ The midsize rivals have guides here: the [Toyota Tacoma guide](/fitdrive/guides/
 - [Edmunds: the 2023 redesign and the standard safety package](https://www.edmunds.com/car-news/redesigned-2023-gmc-canyon-adds-off-road-capability-and-upgraded-technology.html)
 - [GMC: Canyon Pro Safety standard equipment](https://www.gmc.com/trucks/canyon/elevation/build-and-price/summary)
 - [GMC Canyon recall campaigns — NHTSA data via Cars.com](https://www.cars.com/research/gmc-canyon/recalls/)
+- [NHTSA: VIN-based safety recall lookup](https://www.nhtsa.gov/recalls)

@@ -55,3 +55,5 @@ The full-size rivals have guides here: the [Ford Expedition guide](/fitdrive/gui
 - [KBB: 2021 Yukon trims and standard driver aids](https://www.kbb.com/gmc/yukon/2021/sle/)
 - [KBB: 2021 Yukon XL pricing (SLE $57,695, Denali $75,395)](https://www.kbb.com/gmc/yukon-xl/2021)
 - [GMC Yukon recall campaigns — NHTSA data via Cars.com](https://www.cars.com/research/gmc-yukon/recalls/)
+- [NHTSA: safety recall 25V-274, certain 2021–2024 L87 6.2L V8 vehicles](https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V274-9575.pdf)
+- [NHTSA: safety recall 24V-797, diesel transmission control valve](https://static.nhtsa.gov/odi/rcl/2024/RCAK-24V797-9684.pdf)

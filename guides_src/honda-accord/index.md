@@ -5,7 +5,7 @@ kicker: FitDrive Buyer's Guide · Honda · 2017–2026
 dek: The last V6, the 252-hp 2.0T and 3 generations of hybrid. Which Accord to buy used, and what to check before you pay.
 photo: hub-hero
 ---
-The Accord has been Honda's midsize sedan since 1976, and between 2017 and 2026 Honda sold it in 3 generations with 6 different powertrains. The 2017 car was the last of the ninth generation and the last Accord with a V6 or a coupe body. The tenth generation, sold for 2018–2022, replaced the V6 with a 252-hp turbocharged 2.0-liter and offered a 6-speed manual until 2020. The eleventh generation, from 2023, dropped the 2.0T and made the hybrid the heart of the range, rated at up to 48 mpg.
+The Accord has been Honda's midsize sedan since 1976, and between 2017 and 2026 Honda sold it in 3 generations with 6 different powertrains: a 2.4-liter four, a V6 and a hybrid in 2017, then the 1.5T, the 2.0T and today’s 2-motor hybrid. The 2017 car was the last of the ninth generation and the last Accord with a V6 or a coupe body. The tenth generation, sold for 2018–2022, replaced the V6 with a 252-hp turbocharged 2.0-liter and offered a 6-speed manual until 2020. The eleventh generation, from 2023, dropped the 2.0T and made the hybrid the heart of the range, rated at up to 48 mpg.
 
 For a used buyer, the choices are the generation, the engine and how much of the car's history you can prove. This guide has 4 chapters: one for each generation, and the checklist to use before you buy.
 

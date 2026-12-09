@@ -63057,7 +63057,7 @@ const CARS = [
   },
   {
     "id": "chevrolet-colorado-3rd-gen",
-    "family": null,
+    "family": {"id": "chevrolet-colorado-3rd-gen", "name": "Chevrolet Colorado"},
     "name": "Chevrolet Colorado (third generation)",
     "aka": [
       "Colorado ZR2",

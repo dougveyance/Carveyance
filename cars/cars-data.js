@@ -29503,10 +29503,7 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive or 4-wheel drive",
   "gearbox": "5- or 6-speed manual, or automatic",
   "specsFor": "2002 F-350 crew cab 4x4, 7.3 Power Stroke",
-  "guide": {
-   "url": "/fitdrive/guides/ford-super-duty/",
-   "title": "The Ford Super Duty Buyer's Guide"
-  },
+  "guide": null,
   "shop": {
    "cargurus": "d341"
   },
@@ -29578,10 +29575,7 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive or 4-wheel drive",
   "gearbox": "6-speed manual or 5-speed automatic",
   "specsFor": "2008 F-250 crew cab 4x4, 6.4 Power Stroke",
-  "guide": {
-   "url": "/fitdrive/guides/ford-super-duty/",
-   "title": "The Ford Super Duty Buyer's Guide"
-  },
+  "guide": null,
   "shop": {
    "cargurus": "d341"
   },
@@ -29611,7 +29605,7 @@ const CARS_INDEX = [
    "name": "Ford Super Duty (third generation)"
   },
   "photo": {
-   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/c/c2/2008_Ford_F-250_Super_Duty_Crew_Cab_(Montreal).jpg/960px-2008_Ford_F-250_Super_Duty_Crew_Cab_(Montreal).jpg",
+   "card": "/assets/images/cars/ford-super-duty-2nd-gen.jpg?v=3df3193e",
    "pos": "",
    "fit": ""
   }

@@ -42950,7 +42950,9 @@ const CARS = [
     "quick": "The 1999 split that created the modern heavy-duty truck: its own frame, its own face, the 7.3 Power Stroke — and 1 million built inside 3 years.",
     "story": [
       "When the F-150 went aero and personal-use for 1997, the trades were left waiting, and Ford answered in early 1999 with something new in the industry: a heavy-duty pickup line engineered apart from the half-ton, on its own frame with its own cab and nose. The Super Duty name covered F-250 through F-550, and the engine that defined it was already a cult object: the 7.3-liter Power Stroke turbodiesel, 235 and eventually 275 hp, 525 lb-ft, and a bottom end that shrugged at 400,000 miles. Buyers took 1 million Super Duty trucks in the first 3 years, and the Excursion SUV rode the same bones.",
-      "The generation's second act is a cautionary tale diesel people still argue about. Emissions rules retired the 7.3 in 2003 for the 6.0 Power Stroke, 325 hp, more torque, and a reputation-destroying appetite for head gaskets, EGR coolers and oil coolers. The fix industry that grew up around “bulletproofing” the 6.0 says everything. On today's used market the split is absolute: clean 7.3 trucks trade like collectibles, while a 6.0 is priced by its receipts. Either way, this is the truck that proved heavy-duty buyers would pay for a dedicated machine — every HD pickup since is built on that discovery."
+      "The generation's second act is a cautionary tale diesel people still argue about. Emissions rules retired the 7.3 in 2003 for the 6.0 Power Stroke, 325 hp, more torque, and a reputation-destroying appetite for head gaskets, EGR coolers and oil coolers. The fix industry that grew up around “bulletproofing” the 6.0 says everything. On today's used market the split is absolute: clean 7.3 trucks trade like collectibles, while a 6.0 is priced by its receipts. Either way, this is the truck that proved heavy-duty buyers would pay for a dedicated machine — every HD pickup since is built on that discovery.",
+      "The used market prices this generation by one question — which diesel — and the answer splits it in two. The International-built 7.3 Power Stroke (1999–2003, 235–275 hp, 500–505 lb-ft) is the legend: simple injection, barely-there emissions gear, and engines that routinely outlast the trucks around them. Clean, documented 7.3 crew cabs ask $25,000–40,000 today — near what they cost new — while rough workhorses trade in the low-to-mid teens. The known small stuff: cam-position sensors, injector o-rings, oil-pan rust. High miles are fine; neglect is not.",
+      "The 6.0 Power Stroke (2003–2007, 325 hp, 560 lb-ft) is the trapdoor: EGR coolers, oil coolers, head gaskets on stretchy factory bolts, and injection electronics that punish deferred maintenance. The aftermarket's 'bulletproofing' answer — head studs, upgraded coolers and related hardware — runs $3,000–12,000 done properly, and the buying rule is binary: a 6.0 with the full invoice file is a capable, fairly priced truck at $8,000–15,000; a stock one with no history is a project wearing a truck's clothes. The gas 5.4 V8 and 6.8 V10 sidestep all of it, with one famous habit — 2-valve engines could eject spark plugs from shallow threads — that is a solved problem with a known procedure."
     ],
     "articles": [],
     "photo": {"file": "1999 Ford F-250 Super Duty in Black Clearcoat, front left, 07-22-2022.jpg", "credit": "Cutlass", "license": "CC0", "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0", "pos": ""},
@@ -42958,8 +42960,7 @@ const CARS = [
       "Ford Super Duty",
       "Ford F-250",
       "Ford F-350"
-    ],
-    "guide": {"url": "/fitdrive/guides/ford-super-duty/", "title": "The Ford Super Duty Buyer's Guide", "blurb": "All 27 years in 7 chapters: the new trucks, the aluminum generation, the 1999–2016 diesel saga, gas or diesel, trims and towing, and the used checklist with the recall file."}
+    ]
   },
   {
     "id": "ford-super-duty-2nd-gen",
@@ -43077,16 +43078,16 @@ const CARS = [
     "quick": "3 years, 1 mission: the 2008–10 trucks carried the twin-turbo 6.4 diesel through the emissions squeeze while Ford built its own engine in the background.",
     "story": [
       "The 2008 Super Duty arrived mid-crisis in Ford's diesel partnership with Navistar, and its 6.4-liter Power Stroke was the stopgap that had to work: twin sequential turbos, 350 hp, 650 lb-ft, and the first diesel particulate filter in a Ford pickup, meeting emissions rules that had strangled the 6.0. The truck around it toughened too, with a bolder grille, a stowable bed extender and the class's first factory exhaust brake. Gas buyers kept the 300-hp 5.4 and the 362-hp V10, but the 6.4 was the headline, and in 3-quarter-ton America the headline is always the diesel.",
-      "History has been kinder to the 6.4 than the 6.0, but only by degrees: it drinks fuel, its pistons dislike extended idling, and its emissions hardware ages expensively, so the used-market rule of receipts applies in full. The generation's real significance is what it ended. Ford and Navistar's 3-decade diesel partnership dissolved in these years, and when this truck retired in 2010, so did the last outside-sourced engine in a Ford heavy-duty pickup. Everything after is Ford's own — which is exactly why the next generation changed the game."
+      "History has been kinder to the 6.4 than the 6.0, but only by degrees: it drinks fuel, its pistons dislike extended idling, and its emissions hardware ages expensively, so the used-market rule of receipts applies in full. The generation's real significance is what it ended. Ford and Navistar's 3-decade diesel partnership dissolved in these years, and when this truck retired in 2010, so did the last outside-sourced engine in a Ford heavy-duty pickup. Everything after is Ford's own — which is exactly why the next generation changed the game.",
+      "Used, the 6.4 era is the discount rack of the Super Duty line, and honestly priced trucks are fine short-term tools: strong, great-sounding, and cheapest of all the diesels for equivalent condition. The buying posture is condition-and-price, never promises — budget as if the early DPF emissions hardware is a wear item, because on these trucks it is, and short-trip lives and tuned examples (fuel-diluted oil, cracked pistons) are the histories to walk away from. The 3-valve gas engines inverted the old spark-plug joke by seizing them in place; ask when the plugs were last done."
     ],
     "articles": [],
-    "photo": {"file": "2008 Ford F-250 Super Duty Crew Cab (Montreal).jpg", "credit": "Bull-Doser", "license": "Public domain", "licenseUrl": "https://commons.wikimedia.org/wiki/File:2008_Ford_F-250_Super_Duty_Crew_Cab_(Montreal).jpg", "pos": ""},
+    "photo": {"credit": "Ford", "caption": "A 2008 F-250 Super Duty King Ranch"},
     "match": [
       "Ford Super Duty",
       "Ford F-250",
       "Ford F-350"
-    ],
-    "guide": {"url": "/fitdrive/guides/ford-super-duty/", "title": "The Ford Super Duty Buyer's Guide", "blurb": "All 27 years in 7 chapters: the new trucks, the aluminum generation, the 1999–2016 diesel saga, gas or diesel, trims and towing, and the used checklist with the recall file."}
+    ]
   },
   {
     "id": "ford-super-duty-3rd-gen",

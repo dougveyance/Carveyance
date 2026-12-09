@@ -1,21 +1,21 @@
 ---
 title: Ford Super Duty Buyer's Guide
-seo: Ford Super Duty Buyer's Guide (F-250, F-350, 1999–2026): Gas vs Diesel, Which Year and Engine to Buy
-kicker: FitDrive Buyer's Guide · Ford · F-250 and F-350, 1999–2026
+seo: Ford Super Duty Buyer's Guide (F-250, F-350, 2011–2026): Gas vs Diesel, Which Year and Engine to Buy
+kicker: FitDrive Buyer's Guide · Ford · F-250 and F-350, 2011–2026
 dek: 27 years, 7 diesels, and the truck under half of America's trailers. How to buy a Super Duty, new or used, without paying for more truck than the job needs — and without buying the wrong diesel.
 photo: hub-hero
 ---
 The Super Duty is the F-Series that does the lifting. Since Ford split its heavy trucks onto their own platform in 1999, the F-250 and F-350 have become the default tool of ranchers, fleets and anyone whose trailer outweighs their house, and the numbers have escalated to freight class: the current High Output diesel makes 500 hp and 1,200 lb-ft, Car and Driver has clocked one at 5.5 seconds to 60 mph, and a properly equipped F-450 tows 40,000 lb (18,144 kg) by gooseneck.
 
-The buying question is almost never trim; it is engine and year, because the Super Duty's 27-year history is really the story of its diesels — one legend, one disaster, one apology and one redemption, in that order. This guide covers the current 2023–2026 trucks, the 2017–2022 aluminum generation that dominates the used market, the full 1999–2016 diesel saga, the gas-or-diesel decision that sets your next decade of running costs, the trim and towing ladder, a checklist with teeth, and old against new. The wrong used diesel is the most expensive mistake in trucks; the right one outlives its owner.
+The buying question is almost never trim; it is engine and year, because the Super Duty's 27-year history is really the story of its diesels — one legend, one disaster, one apology and one redemption, in that order. This guide covers the current 2023–2026 trucks, the 2017–2022 aluminum generation that dominates the used market, the 2011–2016 redemption era that opens the shop window, the gas-or-diesel decision that sets your next decade of running costs, the trim and towing ladder, a checklist with teeth, and old against new — with the 1999–2010 half of the diesel saga on the Index cards where the classics live. The wrong used diesel is the most expensive mistake in trucks; the right one outlives its owner.
 
 ## Quick picks
 
 - **Best all-rounder, new:** a 2026 F-250 XLT or Lariat with the 7.3 gas V8 — unless you tow heavy weekly, in which case the standard 475-hp diesel.
 - **Best used value:** a 2020–2022 F-250 with the 10-speed, either the 7.3 Godzilla or the 1,050-lb-ft diesel, with documented service. About $47,500 buys the average 2021.
 - **Budget workhorse:** a 2011–2016 6.7 Power Stroke with receipts, or a gas truck for lighter duty and cheaper everything.
-- **The legend, priced like one:** a 1999–2003 7.3 Power Stroke. Slow by modern standards, nearly immortal, and clean ones now trade near what they cost new.
-- **The one to research first:** any 2003–2007 6.0 Power Stroke. Bulletproofed with invoices, it's a deal; stock and undocumented, it's a project.
+- **The legend, priced like one:** a 1999–2003 7.3 Power Stroke — outside this guide's window; [its Index card](/cars/ford-super-duty-1st-gen/) carries the era. Slow by modern standards, nearly immortal, and clean ones trade near what they cost new.
+- **The one to research first:** any 2003–2007 6.0 Power Stroke — also on [the first generation's card](/cars/ford-super-duty-1st-gen/). Bulletproofed with invoices, it's a deal; stock and undocumented, it's a project.
 - **Think twice if** your trailer is under 8,000 lb (3,629 kg). A properly equipped F-150 tows that for less money, fuel and ride harshness.
 
 ## At a glance
@@ -33,6 +33,10 @@ The buying question is almost never trim; it is engine and year, because the Sup
 Heavy-duty pickups are exempt from EPA fuel-economy ratings, so no window-sticker mpg exists for any of them; owner-reported figures put the diesels in the mid-to-high teens empty and the gas V8s a few mpg below.
 
 Put the eras side by side with live data: [compare the 3 modern generations](/cars/compare/?ids=ford-super-duty-3rd-gen,ford-super-duty-4th-gen,ford-super-duty-5th-gen) in the Car Index.
+
+## The classics, 1999–2010
+
+The first half of the diesel saga lives in the Index, card by card: the [1999–2007 original](/cars/ford-super-duty-1st-gen/) — the 7.3 legend and the 6.0 trapdoor, with the bulletproofing economy explained — and the [2008–2010 second generation](/cars/ford-super-duty-2nd-gen/) with the 6.4 interlude. FitDrive's shop links cover roughly the last decade of trucks, so these are private-market hunts — the cards carry each engine's rules.
 
 ## The rivals
 

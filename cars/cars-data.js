@@ -46865,13 +46865,83 @@ const CARS_INDEX = [
    }
   ],
   "prev": {
-   "id": null,
+   "id": "chevrolet-colorado-1st-gen",
    "name": "Chevrolet Colorado (first generation)"
   },
   "next": {
    "id": "chevrolet-colorado-3rd-gen",
    "name": "Chevrolet Colorado (third generation)"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-colorado-2nd-gen.jpg?v=480de25f",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-colorado-1st-gen",
+  "name": "Chevrolet Colorado (first generation)",
+  "aka": [
+   "Colorado WT",
+   "Colorado LS",
+   "Colorado Z71",
+   "Colorado Z85",
+   "GMT355"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Shreveport, Louisiana)",
+  "years": "2004–2012",
+  "start": 2004,
+  "body": "Compact pickup — regular, extended and crew cab",
+  "engine": "2.8 and 2.9-liter 4-cylinders; 3.5 and 3.7-liter inline-5s; 5.3-liter V8 from 2009",
+  "country": "United States",
+  "quick": "The S-10's replacement and the only Colorado with an inline-5 — or, from 2009, a 300-hp V8. Co-developed with Isuzu, built in Shreveport, and the last compact one before the nameplate grew up.",
+  "articles": [
+   "everything-is-two-cars"
+  ],
+  "latest": "2026-08-18",
+  "ownDates": [],
+  "dates": [
+   "2026-08-18"
+  ],
+  "drive": "Rear-wheel drive; 4-wheel drive",
+  "gearbox": "5-speed manual; 4-speed automatic",
+  "specsFor": "2009 Colorado LT crew cab, 3.7-liter inline-5",
+  "guide": null,
+  "shop": null,
+  "hp": 242,
+  "kg": 1715,
+  "kgNote": "Curb weight, approximate — crew cab",
+  "lbs": 3782,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 18,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "estimated",
+   "note": "3.7 inline-5; figures vary by cab and drivetrain"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "GMC Canyon (first generation)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet S-10"
+  },
+  "next": {
+   "id": "chevrolet-colorado-2nd-gen",
+   "name": "Chevrolet Colorado (second generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-colorado-1st-gen.jpg?v=4b106dec",
+   "pos": "",
+   "fit": ""
+  }
  }
 ];

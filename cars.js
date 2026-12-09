@@ -71565,18 +71565,93 @@ const CARS = [
       "The second-generation Colorado was the last midsize truck that let the buyer choose nearly everything: 3 engines, extended or crew cab, short or long box. The 3.6 V6 was the sensible middle, the 2.8 Duramax the torque specialist, and the 2017 ZR2 — DSSV dampers, twin lockers, a real lift — proved a factory midsize could go where modified trucks went.",
       "The 2023 redesign deleted most of that menu, which is why this truck still sells. Its known weakness is specific rather than general: V6 trucks with the 8-speed can shudder at light throttle, a symptom GM addressed in bulletin 18-NA-177, and one a deliberate test drive will find."
     ],
-    "photo": null,
+    "photo": {"credit": "Chevrolet", "caption": "A second-generation Colorado Z71 crew cab"},
     "guide": {"url": "/fitdrive/guides/chevrolet-colorado/2017-2022/", "title": "The Chevrolet Colorado Buyer's Guide", "blurb": "The old generation: 3 engines, 2 cabs, 2 boxes, the 8-speed shudder and what to pay."},
     "match": [
       "Chevrolet Colorado",
       "Chevy Colorado"
     ],
-    "predecessor": {"name": "Chevrolet Colorado (first generation)", "id": null},
+    "predecessor": {"name": "Chevrolet Colorado (first generation)", "id": "chevrolet-colorado-1st-gen"},
     "successor": {"name": "Chevrolet Colorado (third generation)", "id": "chevrolet-colorado-3rd-gen"},
     "alongside": [
       {
         "name": "GMC Canyon (second generation)",
         "id": "gmc-canyon-2nd-gen"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-colorado-1st-gen",
+    "family": {"id": "chevrolet-colorado-3rd-gen", "name": "Chevrolet Colorado"},
+    "name": "Chevrolet Colorado (first generation)",
+    "aka": [
+      "Colorado WT",
+      "Colorado LS",
+      "Colorado Z71",
+      "Colorado Z85",
+      "GMT355"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Shreveport, Louisiana)",
+    "country": "United States",
+    "years": "2004–2012",
+    "start": 2004,
+    "end": 2012,
+    "shop": null,
+    "quick": "The S-10's replacement and the only Colorado with an inline-5 — or, from 2009, a 300-hp V8. Co-developed with Isuzu, built in Shreveport, and the last compact one before the nameplate grew up.",
+    "body": "Compact pickup — regular, extended and crew cab",
+    "engine": "2.8 and 2.9-liter 4-cylinders; 3.5 and 3.7-liter inline-5s; 5.3-liter V8 from 2009",
+    "drive": "Rear-wheel drive; 4-wheel drive",
+    "gearbox": "5-speed manual; 4-speed automatic",
+    "specsFor": "2009 Colorado LT crew cab, 3.7-liter inline-5",
+    "power": {"hp": 242, "note": "3.7-liter LLR inline-5, 242 lb-ft at 4,600 rpm", "src": "https://en.wikipedia.org/wiki/Chevrolet_Colorado"},
+    "weight": {"kg": 1715, "lb": 3782, "note": "Curb weight, approximate — crew cab"},
+    "zero60": {"na": "No verified period figure published"},
+    "top": {"na": "No published figure"},
+    "mpg": {"combined": 18, "unit": "mpg", "kind": "estimated", "note": "3.7 inline-5; figures vary by cab and drivetrain"},
+    "built": {"na": "Built at Shreveport from October 2003 to August 2012; GM published no generation total"},
+    "versions": [
+      {
+        "name": "3.7 inline-5 (2007–)",
+        "detail": "242 hp and 242 lb-ft — the volume engine of the later trucks, replacing the 220-hp 3.5"
+      },
+      {
+        "name": "5.3 V8 (2009–)",
+        "detail": "300 hp and 320 lb-ft — the LH8, and the only V8 ever fitted to a Colorado",
+        "power": {
+          "hp": 300,
+          "note": "5.3-liter LH8 V8, 320 lb-ft",
+          "src": "https://en.wikipedia.org/wiki/Chevrolet_Colorado"
+        }
+      },
+      {
+        "name": "2.9 four (2007–)",
+        "detail": "185 hp — the base engine after the 175-hp 2.8",
+        "power": {
+          "hp": 185,
+          "note": "2.9-liter LLV 4-cylinder"
+        }
+      },
+      {
+        "name": "Z71 / Z85",
+        "detail": "The off-road and suspension packages of the era, long before the ZR2 existed"
+      }
+    ],
+    "story": [
+      "The first Colorado replaced the S-10 for 2004, co-developed by GM's North American and Brazilian operations with Isuzu and built in Shreveport, Louisiana. It is the only Colorado to use inline-5 engines — a 220-hp 3.5 at launch, a 242-hp 3.7 from 2007 — and the only one ever offered with a V8, the 300-hp 5.3 added in 2009.",
+      "It was a compact truck in the old sense, which is exactly why it reads well now. The known weakness is specific: the inline-5s, especially the 2004–2006 3.5, were prone to premature cylinder-head valve-guide wear, and a noisy top end on one of those is a real negotiation item rather than a quirk."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A first-generation Colorado extended cab"},
+    "match": [
+      "Chevrolet Colorado",
+      "Chevy Colorado"
+    ],
+    "predecessor": {"name": "Chevrolet S-10", "id": null},
+    "successor": {"name": "Chevrolet Colorado (second generation)", "id": "chevrolet-colorado-2nd-gen"},
+    "alongside": [
+      {
+        "name": "GMC Canyon (first generation)",
+        "id": null
       }
     ]
   }

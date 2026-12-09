@@ -35,6 +35,10 @@ There is no universal winner here, and this guide doesn't pretend otherwise. A 2
 
 To see the generations head to head on one screen, [compare them side by side](/cars/compare/?ids=chevrolet-colorado-2nd-gen,chevrolet-colorado-3rd-gen).
 
+## The classics, 2004–2012
+
+The truck that started the nameplate lives in the Index: the [2004–2012 first generation](/cars/chevrolet-colorado-1st-gen/), the S-10's replacement and the only Colorado ever built with an inline-5 — or, from 2009, a 300-hp V8. FitDrive's shop links cover roughly the last decade of vehicles, so it's a private-market hunt; the card carries the era.
+
 ## The rivals
 
 The midsize rivals have guides here: the [Toyota Tacoma guide](/fitdrive/guides/toyota-tacoma/), the [Ford Ranger guide](/fitdrive/guides/ford-ranger/) and the mechanical twin, the [GMC Canyon guide](/fitdrive/guides/gmc-canyon/) — same truck, more chrome, higher sticker. [See the current generations side by side](/cars/compare/?ids=chevrolet-colorado-3rd-gen,toyota-tacoma-4th-gen,ford-ranger-4th-gen) with live Index data.

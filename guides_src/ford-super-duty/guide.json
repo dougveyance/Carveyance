@@ -2,13 +2,11 @@
   "id": "ford-super-duty",
   "make": "Ford",
   "model": "Super Duty",
-  "years": "1999–2026",
+  "years": "2011–2026",
   "byline": "Grayson Kollen",
   "published": "2026-11-19",
   "updated": "2026-12-05",
   "cars": [
-    "ford-super-duty-1st-gen",
-    "ford-super-duty-2nd-gen",
     "ford-super-duty-3rd-gen",
     "ford-super-duty-4th-gen",
     "ford-super-duty-5th-gen"
@@ -19,7 +17,7 @@
   "chapters": [
     "2023-2026",
     "2017-2022",
-    "1999-2016",
+    "2011-2016",
     "gas-or-diesel",
     "trims-and-towing",
     "used-checklist",
@@ -299,8 +297,11 @@
       "alt": "2021 Ford F-Series Super Duty on the road"
     },
     "ch3-hero": {
-      "credit": "Ford",
-      "alt": "A 2008 Ford F-250 Super Duty King Ranch crew cab on a gravel ranch road"
+      "credit": "Sarah Larson",
+      "page": "https://commons.wikimedia.org/wiki/File:2013_Ford_F-250_Platinum_diesel_(8403002959).jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "alt": "A white 2013 F-250 Super Duty Platinum diesel"
     },
     "ch4-hero": {
       "credit": "Sarah Larson",
@@ -339,8 +340,8 @@
       },
       {
         "model": "F-250 / F-350",
-        "years": "1999–2016",
-        "ch": "1999-2016"
+        "years": "2011–2016",
+        "ch": "2011-2016"
       }
     ],
     "terms": {
@@ -369,15 +370,6 @@
         "10-speed",
         "1050 lb-ft",
         "used Super Duty"
-      ],
-      "1999-2016": [
-        "7.3 Power Stroke",
-        "6.0 Power Stroke",
-        "6.4",
-        "bulletproofed",
-        "Scorpion",
-        "V10",
-        "cheap diesel"
       ],
       "gas-or-diesel": [
         "gas or diesel",
@@ -420,6 +412,15 @@
         "AEB",
         "recall record",
         "which year"
+      ],
+      "2011-2016": [
+        "7.3 Power Stroke",
+        "6.0 Power Stroke",
+        "6.4",
+        "bulletproofed",
+        "Scorpion",
+        "V10",
+        "cheap diesel"
       ]
     }
   }

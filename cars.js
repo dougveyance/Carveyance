@@ -18812,7 +18812,7 @@ const CARS = [
       "An LX hatchback added air conditioning, power steering and a digital clock for 1978, and a 4-door sedan arrived for 1979 with a 1.8-liter engine of 72 hp. A leather-trimmed SE sedan with power windows followed in 1981. Americans bought about 730,000 first-generation Accords, and the next one would be built in Ohio."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {"credit": "Honda", "caption": "The 1976 Accord hatchback that started it all"},
     "match": [
       "Honda Accord"
     ]
@@ -18890,7 +18890,7 @@ const CARS = [
       "A facelift for 1984 brought a sloping nose and a 12-valve 1.8-liter with 86 hp in US form, and the leather-lined SE sedan carried on. In Japan, Honda offered the Electro Gyrocator, an early navigation system that tracked the car's position with a gyroscope instead of satellites. Supply was tight in the eastern US, where buyers waited months for popular colors, and Americans bought about 943,000 in all."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {"credit": "Honda", "caption": "A 1985 Accord SEi sedan"},
     "match": [
       "Honda Accord"
     ]
@@ -18968,7 +18968,7 @@ const CARS = [
       "For 1988 Honda added a 2-door coupe that was built only in Marysville and exported to Japan, an American-made Honda sold in Honda's home market. By 1989 the fuel-injected engine made 120 hp, and the leather-trimmed SE-i returned for that final year. US sales passed 360,000 a year by the end of the run, about 1.39 million in all."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {"credit": "Honda", "caption": "A 1988 Accord LXi sedan"},
     "match": [
       "Honda Accord"
     ]
@@ -19046,7 +19046,7 @@ const CARS = [
       "A wagon joined the sedan and coupe for 1991, built in Marysville, and the Ohio plant shipped right-hand-drive wagons and coupes to Japan and Europe. Early cars wore motorized front seatbelts to meet passive-restraint rules. This was the Accord at its American peak: more than 417,000 sold in 1990 alone, and about 1.54 million over 4 years."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {"credit": "Honda", "caption": "A 1991 Accord EX sedan"},
     "match": [
       "Honda Accord"
     ]
@@ -19164,7 +19164,7 @@ const CARS = [
       "For 1995 Honda added a 170-hp 2.7-liter V6 with an automatic, and Motor Trend timed an LX V6 to 60 mph in 8.5 seconds. Sedan, coupe and wagon all carried on, and in Japan the car was also sold as the Isuzu Aska. Americans bought about 1.48 million over 4 years."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {"credit": "Honda", "caption": "The 1994 Accord coupe and sedan"},
     "match": [
       "Honda Accord"
     ]
@@ -19282,7 +19282,7 @@ const CARS = [
       "The DX had a 135-hp 2.3-liter, the LX and EX a 150-hp VTEC version, and every V6 car a 3.0-liter VTEC V6 with 200 hp and an automatic. Car and Driver ran an LX V6 sedan to 60 mph in 7.7 seconds. Americans bought more than 400,000 a year, about 2.02 million in all, more than any other Accord generation."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {"credit": "Honda", "caption": "A sixth-generation Accord EX V6 sedan"},
     "match": [
       "Honda Accord"
     ]
@@ -19434,7 +19434,7 @@ const CARS = [
       "For 2005 Honda added the Accord Hybrid, which teamed the V6 with an electric motor for 255 hp and shut off 3 cylinders when cruising; Car and Driver timed one at 6.7 seconds. It was quick rather than frugal by hybrid standards and left after 2007. Over the generation, Americans bought about 1.9 million Accords."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {"credit": "Honda", "caption": "A 2003 Accord sedan"},
     "match": [
       "Honda Accord"
     ]
@@ -19552,7 +19552,7 @@ const CARS = [
       "Car and Driver timed a 2008 EX automatic to 60 mph in 8.2 seconds and a 2011 EX-L V6 sedan in 6.6. The V6 coupe could still be ordered with a 6-speed manual, and the Crosstour fastback joined the family for 2010. US sales dipped through the recession but still came to about 1.54 million."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {"credit": "Honda", "caption": "A 2008 Accord LX-P sedan"},
     "match": [
       "Honda Accord"
     ]

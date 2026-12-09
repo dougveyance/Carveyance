@@ -5,7 +5,7 @@ kicker: FitDrive Buyer's Guide · Honda · 2017–2026
 dek: The last V6, the 252-hp 2.0T and 3 generations of hybrid. Which Accord to buy used, and what to check before you pay.
 photo: hub-hero
 ---
-The Accord has been Honda's midsize sedan since 1976, and between 2017 and 2026 Honda sold it in 3 generations with 6 different powertrains. The 2017 car was the last of the ninth generation and the last Accord with a V6 or a coupe body. The tenth generation, sold for 2018–2022, replaced the V6 with a 252-hp turbocharged 2.0-liter and offered a 6-speed manual until 2020. The eleventh generation, from 2023, dropped the 2.0T and made the hybrid the heart of the range, rated at up to 48 mpg.
+The Accord has been Honda's midsize sedan since 1976, and between 2017 and 2026 Honda sold it in 3 generations with 6 different powertrains: a 2.4-liter four, a V6 and a hybrid in 2017, then the 1.5T, the 2.0T and today’s 2-motor hybrid. The 2017 car was the last of the ninth generation and the last Accord with a V6 or a coupe body. The tenth generation, sold for 2018–2022, replaced the V6 with a 252-hp turbocharged 2.0-liter and offered a 6-speed manual until 2020. The eleventh generation, from 2023, dropped the 2.0T and made the hybrid the heart of the range, rated at up to 48 mpg.
 
 For a used buyer, the choices are the generation, the engine and how much of the car's history you can prove. This guide has 4 chapters: one for each generation, and the checklist to use before you buy.
 
@@ -25,6 +25,10 @@ For a used buyer, the choices are the generation, the engine and how much of the
 | Ninth generation, final year | 2017 | 185 hp (2.4-liter); 278 hp (V6); 212 hp (Hybrid) | 30 mpg (2.4, CVT); 25 (V6 sedan); 48 (Hybrid) | LX $22,355 ($30,700 in 2026 dollars) |
 | Tenth generation | 2018–2022 | 192 hp (1.5T); 252 hp (2.0T); 212 hp (Hybrid) | 33 mpg (1.5T); 26 to 27 (2.0T); 43 to 48 (Hybrid) | LX $23,570 for 2018 ($31,600 in 2026 dollars) |
 | Eleventh generation | 2023–2026 | 192 hp (1.5T); 204 hp (Hybrid) | 31 to 32 mpg (1.5T); 44 to 48 (Hybrid) | LX $27,295 for 2023 ($30,100 in 2026 dollars) |
+
+## The classics, 1976–2012
+
+Eight earlier Accords live in the Index, card by card: [the 1976–1981 original generation](/cars/honda-accord-1st-gen/), [the 1982–1985 second generation](/cars/honda-accord-2nd-gen/), [the 1986–1989 third generation](/cars/honda-accord-3rd-gen/), [the 1990–1993 fourth generation](/cars/honda-accord-4th-gen/), [the 1994–1997 fifth generation](/cars/honda-accord-5th-gen/), [the 1998–2002 sixth generation](/cars/honda-accord-6th-gen/), [the 2003–2007 seventh generation](/cars/honda-accord-7th-gen/), [the 2008–2012 eighth generation](/cars/honda-accord-8th-gen/). FitDrive's shop links cover roughly the last decade of vehicles, so the early cars are a private-market hunt — the cards carry each era, from the Hondamatic hatchback to the final V6 generations.
 
 ## The rivals
 

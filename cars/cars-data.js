@@ -47715,6 +47715,10 @@ const CARS_INDEX = [
    "id": "chevrolet-traverse-3rd-gen",
    "name": "Chevrolet Traverse (third generation)"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-traverse-2nd-gen.jpg?v=b473b582",
+   "pos": "",
+   "fit": ""
+  }
  }
 ];

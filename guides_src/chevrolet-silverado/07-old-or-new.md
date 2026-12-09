@@ -14,7 +14,7 @@ The case for the new truck is everything that isn't arithmetic. The T1XX rides b
 
 ## The decision
 
-Tow heavy and often, or drive daily miles: the new truck, ideally 2022+, diesel if the miles are long. Work truck, second truck, first truck on a budget: the K2XX, bought on records. The one spec where old beats new outright is simplicity — a 6-speed 5.3 K2XX has fewer failure modes than anything Chevy has built since, which is why clean ones keep finding buyers at prices that surprise their sellers.
+Tow heavy and often, or drive daily miles: the new truck, ideally 2022+, diesel if the miles are long. Work truck, second truck, first truck on a budget: the K2XX, bought on records. Mind the 2 trap years when comparing: a **2019 LD** is the old truck in new-year clothes, and a **2022 LTD** is the new truck without the refreshed cabin — both price like what they are, once you know. The one spec where old beats new outright is simplicity — a 6-speed 5.3 K2XX has fewer failure modes than anything Chevy has built since, which is why clean ones keep finding buyers at prices that surprise their sellers.
 
 ## The verdict
 

@@ -40936,8 +40936,13 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive or four-wheel drive",
   "gearbox": "10-speed automatic",
   "specsFor": "2026 Tahoe Z71 4WD, 5.3 V8",
-  "guide": null,
-  "shop": null,
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-tahoe/",
+   "title": "The Chevrolet Tahoe Buyer's Guide"
+  },
+  "shop": {
+   "cargurus": "d639"
+  },
   "hp": 355,
   "kg": 2588,
   "kgNote": "Curb, Z71 4WD",
@@ -40972,7 +40977,7 @@ const CARS_INDEX = [
    }
   ],
   "prev": {
-   "id": null,
+   "id": "chevrolet-tahoe-k2xx",
    "name": "Chevrolet Tahoe (K2XX)"
   },
   "next": null,
@@ -46940,6 +46945,263 @@ const CARS_INDEX = [
   },
   "photo": {
    "card": "/assets/images/cars/chevrolet-colorado-1st-gen.jpg?v=4b106dec",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-tahoe-gmt400",
+  "name": "Chevrolet Tahoe (GMT400)",
+  "aka": [
+   "GMT410",
+   "GMT420",
+   "Tahoe 2-door",
+   "first-generation Tahoe"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Janesville, Wisconsin)",
+  "years": "1995–2000",
+  "start": 1995,
+  "body": "2-door and 4-door full-size SUV",
+  "engine": "5.7-liter V8; 6.5-liter turbo-diesel V8",
+  "country": "United States",
+  "quick": "The first vehicle to wear the name — a renamed full-size Blazer, sold as a 2-door before the 4-door took over. The Vortec 5.7 is the engine to find; a 6.5 turbo-diesel was the curiosity.",
+  "articles": [
+   "trucks-paying-for-the-future"
+  ],
+  "latest": "2026-10-26",
+  "ownDates": [],
+  "dates": [
+   "2026-10-26"
+  ],
+  "drive": "Rear-wheel drive or 4-wheel drive",
+  "gearbox": "4-speed automatic; 5-speed manual with the diesel",
+  "specsFor": "1997 Tahoe LT 4-door, 5.7 Vortec V8",
+  "guide": null,
+  "shop": null,
+  "hp": 255,
+  "kg": 2200,
+  "kgNote": "Curb weight, approximate — 4-door 4WD",
+  "lbs": 4850,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": "gmc-yukon-gmt400",
+    "name": "GMC Yukon (GMT400)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet K5 Blazer"
+  },
+  "next": {
+   "id": "chevrolet-tahoe-gmt800",
+   "name": "Chevrolet Tahoe (GMT800)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-tahoe-gmt400.jpg?v=95fe31b3",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-tahoe-gmt800",
+  "name": "Chevrolet Tahoe (GMT800)",
+  "aka": [
+   "GMT840",
+   "second-generation Tahoe",
+   "Tahoe Z71"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Janesville, Wisconsin)",
+  "years": "2000–2006",
+  "start": 2000,
+  "body": "4-door full-size SUV",
+  "engine": "4.8- or 5.3-liter Vortec V8",
+  "country": "United States",
+  "quick": "The 4-door-only Tahoe, and the first with GM's modern small-block V8s. Smoother, quieter and better riding than the truck it replaced — the generation that turned the Tahoe into a default family car.",
+  "articles": [
+   "trucks-paying-for-the-future"
+  ],
+  "latest": "2026-10-26",
+  "ownDates": [],
+  "dates": [
+   "2026-10-26"
+  ],
+  "drive": "Rear-wheel drive or 4-wheel drive",
+  "gearbox": "4-speed automatic",
+  "specsFor": "2003 Tahoe LT 4WD, 5.3 Vortec V8",
+  "guide": null,
+  "shop": null,
+  "hp": 285,
+  "kg": 2400,
+  "kgNote": "Curb weight, approximate — 4WD",
+  "lbs": 5290,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": "gmc-yukon-gmt800",
+    "name": "GMC Yukon (GMT800)"
+   }
+  ],
+  "prev": {
+   "id": "chevrolet-tahoe-gmt400",
+   "name": "Chevrolet Tahoe (GMT400)"
+  },
+  "next": {
+   "id": "chevrolet-tahoe-gmt900",
+   "name": "Chevrolet Tahoe (GMT900)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-tahoe-gmt800.jpg?v=2db8216a",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-tahoe-gmt900",
+  "name": "Chevrolet Tahoe (GMT900)",
+  "aka": [
+   "third-generation Tahoe",
+   "Tahoe LTZ",
+   "Tahoe Hybrid"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Janesville, Wisconsin; later Arlington, Texas)",
+  "years": "2007–2014",
+  "start": 2007,
+  "body": "4-door full-size SUV",
+  "engine": "4.8-, 5.3- or 6.2-liter V8; 6.0-liter V8 hybrid",
+  "country": "United States",
+  "quick": "The generation that added cylinder deactivation, a 395-hp 6.2 for the LTZ and a genuine 2-mode hybrid. Handsome, long-lived, and now the cheapest way into a modern-feeling full-size Chevrolet SUV.",
+  "articles": [
+   "trucks-paying-for-the-future"
+  ],
+  "latest": "2026-10-26",
+  "ownDates": [],
+  "dates": [
+   "2026-10-26"
+  ],
+  "drive": "Rear-wheel drive or 4-wheel drive",
+  "gearbox": "4- or 6-speed automatic",
+  "specsFor": "2009 Tahoe LT 4WD, 5.3 Vortec V8",
+  "guide": null,
+  "shop": null,
+  "hp": 320,
+  "kg": 2387,
+  "kgNote": "Curb weight, 2009 LTZ 2WD",
+  "lbs": 5262,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 16,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 5.3 4WD"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "gmc-yukon-gmt900",
+    "name": "GMC Yukon (GMT900)"
+   }
+  ],
+  "prev": {
+   "id": "chevrolet-tahoe-gmt800",
+   "name": "Chevrolet Tahoe (GMT800)"
+  },
+  "next": {
+   "id": "chevrolet-tahoe-k2xx",
+   "name": "Chevrolet Tahoe (K2XX)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-tahoe-gmt900.jpg?v=c517cb0e",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-tahoe-k2xx",
+  "name": "Chevrolet Tahoe (K2XX)",
+  "aka": [
+   "K2XX",
+   "fourth-generation Tahoe",
+   "Tahoe RST",
+   "Tahoe Premier"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Arlington, Texas)",
+  "years": "2015–2020",
+  "start": 2015,
+  "body": "4-door full-size SUV",
+  "engine": "5.3- or 6.2-liter EcoTec3 V8",
+  "country": "United States",
+  "quick": "The last Tahoe with a solid rear axle, and the shorter, cheaper, easier-to-park one. Its third row is a compromise rather than a room — which is exactly why the right household should buy it.",
+  "articles": [
+   "trucks-paying-for-the-future"
+  ],
+  "latest": "2026-10-26",
+  "ownDates": [],
+  "dates": [
+   "2026-10-26"
+  ],
+  "drive": "Rear-wheel drive or 4-wheel drive",
+  "gearbox": "6-speed automatic; 10-speed with the 6.2",
+  "specsFor": "2018 Tahoe LT 4WD, 5.3 EcoTec3 V8",
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-tahoe/",
+   "title": "The Chevrolet Tahoe Buyer's Guide"
+  },
+  "shop": {
+   "cargurus": "d639"
+  },
+  "hp": 355,
+  "kg": 2541,
+  "kgNote": "Curb weight, 2018 LT 4WD",
+  "lbs": 5602,
+  "z60": {
+   "sec": 7.1,
+   "kind": "tested",
+   "note": "Car and Driver, 5.3 — the same drivetrain as the Yukon"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 17,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 5.3 4WD"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "gmc-yukon-k2xx",
+    "name": "GMC Yukon (K2XX)"
+   },
+   {
+    "id": null,
+    "name": "Chevrolet Suburban (K2XX)"
+   }
+  ],
+  "prev": {
+   "id": "chevrolet-tahoe-gmt900",
+   "name": "Chevrolet Tahoe (GMT900)"
+  },
+  "next": {
+   "id": "chevrolet-tahoe-t1xx",
+   "name": "Chevrolet Tahoe (T1XX)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-tahoe-k2xx.jpg?v=6f2f70a7",
    "pos": "",
    "fit": ""
   }

@@ -51314,10 +51314,7 @@ const CARS = [
         "detail": "Off-road package for the K1500 from 1989"
       }
     ],
-    "predecessor": {
-      "name": "Chevrolet C/K (third generation)",
-      "id": null
-    },
+    "predecessor": {"name": "Chevrolet C/K (square body)", "id": "chevrolet-ck-square-body"},
     "successor": {
       "name": "Chevrolet Silverado (GMT800)",
       "id": null
@@ -70999,5 +70996,119 @@ const CARS = [
         "id": "ford-f-150-lightning"
       }
     ]
+  },
+  {
+    "id": "chevrolet-ck-action-line",
+    "family": null,
+    "name": "Chevrolet C/K (Action Line)",
+    "aka": [
+      "C10",
+      "K10",
+      "C/K second generation",
+      "Chevrolet Cheyenne",
+      "Action Line"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors",
+    "country": "United States",
+    "years": "1967–1972",
+    "start": 1967,
+    "end": 1972,
+    "shop": null,
+    "quick": "The truck that made pickups pretty: the 1967–1972 Action Line C/K, whose 1971 Cheyenne trim started the comfortable-truck idea — and whose values now embarrass muscle cars.",
+    "body": "Pickups and chassis cabs — the glasshouse cab and coke-bottle bedside line collectors argue about",
+    "engine": "250 and 292 sixes; 307, 327, 350 and 396/402 V8s",
+    "drive": "Rear-wheel drive (C) or 4-wheel drive (K)",
+    "gearbox": "3- and 4-speed manuals; 2- and 3-speed automatics",
+    "specsFor": "1970 C10 350 V8",
+    "power": {"hp": 255, "note": "350 V8, gross rating of the era"},
+    "weight": {"kg": 1724, "lb": 3800, "note": "Curb weight, approximate"},
+    "zero60": {"na": "No period figure worth quoting — nobody timed work trucks in 1970"},
+    "top": {"na": "No published figure"},
+    "mpg": {"na": "Pre-EPA era"},
+    "built": {"na": "GM published no model-line total; survivors are the market"},
+    "versions": [
+      {
+        "name": "C10 / K10",
+        "detail": "Half-ton, 2WD or 4WD — the collector core"
+      },
+      {
+        "name": "CST (1967–)",
+        "detail": "Custom Sport Truck — the first whisper of the comfortable pickup"
+      },
+      {
+        "name": "Cheyenne (1971–)",
+        "detail": "The trim that named the idea: carpet, trim, comfort in a work truck"
+      }
+    ],
+    "story": [
+      "The 1967–1972 C/K — the Action Line — is the truck that made pickups pretty: a lower stance, a glasshouse cab, and bedsides with an actual waistline. Mid-run, Chevrolet discovered the idea that would eventually produce the High Country: the CST package, then the 1971 Cheyenne, put carpet and comfort in a vehicle built for hay.",
+      "Half a century on it is blue-chip Americana. Clean short-bed C10s trade like muscle cars, the aftermarket supports every nut and bolt, and the era's simplicity — straight axles, small-blocks, points ignition — is the whole appeal."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A 1969–1972 C10 in two-tone green"},
+    "match": [
+      "C10",
+      "Action Line"
+    ],
+    "predecessor": null,
+    "successor": {"name": "Chevrolet C/K (square body)", "id": "chevrolet-ck-square-body"},
+    "alongside": []
+  },
+  {
+    "id": "chevrolet-ck-square-body",
+    "family": null,
+    "name": "Chevrolet C/K (square body)",
+    "aka": [
+      "Square body",
+      "C/K third generation",
+      "Rounded Line",
+      "C10 Silverado",
+      "K10 Silverado"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors",
+    "country": "United States",
+    "years": "1973–1987",
+    "start": 1973,
+    "end": 1987,
+    "shop": null,
+    "quick": "Fifteen years of one truck — the 1973–1987 square body, where the Silverado name was born as a trim level in 1975 and the youngest examples are now 40-year-old classics.",
+    "body": "Pickups, chassis cabs, Blazer and Suburban kin — the longest-running C/K shape",
+    "engine": "250 and 292 sixes; 305, 350, 400 and 454 V8s; 6.2 diesel from 1982",
+    "drive": "Rear-wheel drive (C) or 4-wheel drive (K)",
+    "gearbox": "3- and 4-speed manuals; 3-speed and overdrive automatics",
+    "specsFor": "1977 K10 Silverado 350",
+    "power": {"hp": 165, "note": "350 V8, net rating of the era"},
+    "weight": {"kg": 1950, "lb": 4300, "note": "Curb weight, approximate; 4WD"},
+    "zero60": {"na": "No period figure worth quoting"},
+    "top": {"na": "No published figure"},
+    "mpg": {"na": "Figures of the era don't translate to modern method"},
+    "built": {"na": "GM published no model-line total across the 15-year run"},
+    "versions": [
+      {
+        "name": "Silverado (1975–)",
+        "detail": "Where the name began — the top trim before it was the truck"
+      },
+      {
+        "name": "Cheyenne / Scottsdale / Custom Deluxe",
+        "detail": "The ladder below it, in era-correct two-tones"
+      },
+      {
+        "name": "6.2 diesel (1982–)",
+        "detail": "The economy diesel — slow, durable, and the start of a long GM diesel story"
+      }
+    ],
+    "story": [
+      "The square body ran 15 years — 1973 to 1987 — the longest a C/K shape ever lasted, and somewhere in the middle of it the modern truck was invented: in 1975, Chevrolet needed a name for the plushest trim and chose Silverado. The badge spent 24 years as a trim level before becoming the truck itself in 1999.",
+      "Today the square body is the entry ticket to classic-truck ownership: built in the millions, supported by a complete reproduction-parts industry, and priced across the whole spectrum — from ‘5-figure patina farm trucks to restored Silverado-trim K10s that outsell the muscle cars they once hauled."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A square-body K10 in red and white"},
+    "match": [
+      "square body",
+      "Square-body"
+    ],
+    "predecessor": {"name": "Chevrolet C/K (Action Line)", "id": "chevrolet-ck-action-line"},
+    "successor": {"name": "Chevrolet C/K (GMT400)", "id": "chevrolet-ck-gmt400"},
+    "alongside": []
   }
 ];

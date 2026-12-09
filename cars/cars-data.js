@@ -33422,8 +33422,8 @@ const CARS_INDEX = [
    }
   ],
   "prev": {
-   "id": null,
-   "name": "Chevrolet C/K (third generation)"
+   "id": "chevrolet-ck-square-body",
+   "name": "Chevrolet C/K (square body)"
   },
   "next": {
    "id": null,
@@ -46178,5 +46178,102 @@ const CARS_INDEX = [
   "prev": null,
   "next": null,
   "photo": null
+ },
+ {
+  "id": "chevrolet-ck-action-line",
+  "name": "Chevrolet C/K (Action Line)",
+  "aka": [
+   "C10",
+   "K10",
+   "C/K second generation",
+   "Chevrolet Cheyenne",
+   "Action Line"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors",
+  "years": "1967–1972",
+  "start": 1967,
+  "body": "Pickups and chassis cabs — the glasshouse cab and coke-bottle bedside line collectors argue about",
+  "engine": "250 and 292 sixes; 307, 327, 350 and 396/402 V8s",
+  "country": "United States",
+  "quick": "The truck that made pickups pretty: the 1967–1972 Action Line C/K, whose 1971 Cheyenne trim started the comfortable-truck idea — and whose values now embarrass muscle cars.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive (C) or 4-wheel drive (K)",
+  "gearbox": "3- and 4-speed manuals; 2- and 3-speed automatics",
+  "specsFor": "1970 C10 350 V8",
+  "guide": null,
+  "shop": null,
+  "hp": 255,
+  "kg": 1724,
+  "kgNote": "Curb weight, approximate",
+  "lbs": 3800,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": {
+   "id": "chevrolet-ck-square-body",
+   "name": "Chevrolet C/K (square body)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-ck-action-line.jpg?v=a3bd59d1",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-ck-square-body",
+  "name": "Chevrolet C/K (square body)",
+  "aka": [
+   "Square body",
+   "C/K third generation",
+   "Rounded Line",
+   "C10 Silverado",
+   "K10 Silverado"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors",
+  "years": "1973–1987",
+  "start": 1973,
+  "body": "Pickups, chassis cabs, Blazer and Suburban kin — the longest-running C/K shape",
+  "engine": "250 and 292 sixes; 305, 350, 400 and 454 V8s; 6.2 diesel from 1982",
+  "country": "United States",
+  "quick": "Fifteen years of one truck — the 1973–1987 square body, where the Silverado name was born as a trim level in 1975 and the youngest examples are now 40-year-old classics.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive (C) or 4-wheel drive (K)",
+  "gearbox": "3- and 4-speed manuals; 3-speed and overdrive automatics",
+  "specsFor": "1977 K10 Silverado 350",
+  "guide": null,
+  "shop": null,
+  "hp": 165,
+  "kg": 1950,
+  "kgNote": "Curb weight, approximate; 4WD",
+  "lbs": 4300,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": "chevrolet-ck-action-line",
+   "name": "Chevrolet C/K (Action Line)"
+  },
+  "next": {
+   "id": "chevrolet-ck-gmt400",
+   "name": "Chevrolet C/K (GMT400)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-ck-square-body.jpg?v=64e326ba",
+   "pos": "",
+   "fit": ""
+  }
  }
 ];

@@ -36,9 +36,9 @@ This guide has 7 chapters — the 2 generations of 1500, beds and payload, the t
 
 To see the generations head to head on one screen, [compare them side by side](/cars/compare/?ids=chevrolet-silverado-3rd-gen,chevrolet-silverado-4th-gen).
 
-## The classics, 1988–1998
+## The classics, 1967–1998
 
-The earlier trucks live in the Index: the [1988–1998 C/K GMT400](/cars/chevrolet-ck-gmt400/) — the square-body heir the internet calls the OBS Chevy, 454 SS included. The GMT800 and GMT900 eras between it and this guide will join the Index as their cards are built. FitDrive's shop links cover roughly the last decade of trucks, so the early ones are a private-market hunt — the cards carry each era.
+The earlier trucks live in the Index, card by card: the [1967–1972 Action Line](/cars/chevrolet-ck-action-line/) that made pickups pretty, the [1973–1987 square body](/cars/chevrolet-ck-square-body/) where the Silverado name was born as a 1975 trim level, and the [1988–1998 C/K GMT400](/cars/chevrolet-ck-gmt400/) — the OBS Chevy, 454 SS included. The GMT800 and GMT900 eras between it and this guide will join the Index as their cards are built.
 
 ## The rivals
 

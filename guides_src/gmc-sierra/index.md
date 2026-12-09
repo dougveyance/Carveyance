@@ -55,6 +55,7 @@ The half-ton rivals have guides here: the [Ford F-150 guide](/fitdrive/guides/fo
 - [CarGurus: Sierra 1500 vs 2500HD capability](https://www.cargurus.com/research/compare/GMC-Sierra-1500-vs-GMC-Sierra-2500HD-d116-d119)
 - [GMC Sierra 1500 recall campaigns — NHTSA data via Cars.com](https://www.cars.com/research/gmc-sierra_1500/recalls/)
 - [NHTSA: safety recall 25V-274, certain 2021–2024 L87 6.2L V8 vehicles](https://static.nhtsa.gov/odi/rcl/2025/RCLRPT-25V274-9575.pdf)
+- [Reuters: NHTSA widens the L87 engine probe, August 21, 2026](https://www.reuters.com/legal/litigation/nhtsa-opens-probe-into-nearly-1-million-gm-pickups-suvs-over-engine-failure-2026-08-21/)
 - [NHTSA: safety recall 24V-797, diesel transmission control valve](https://static.nhtsa.gov/odi/rcl/2024/RCAK-24V797-9684.pdf)
 - [GM: technical bulletin 18-NA-355, 8-speed transmission shudder](https://static.nhtsa.gov/odi/tsbs/2019/MC-10158827-9999.pdf)
 - [GMC News: the upgraded 2023 3.0L Duramax](https://news.gmc.com/newsroom.detail.html/Pages/news/us/en/2023/apr/0405-sierra.html)

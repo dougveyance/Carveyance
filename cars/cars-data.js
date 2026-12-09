@@ -46110,6 +46110,7 @@ const CARS_INDEX = [
    "Silverado EV WT",
    "Silverado EV RST",
    "Silverado EV LT",
+   "Silverado EV Trail Boss",
    "Silverado Electric"
   ],
   "make": "Chevrolet",
@@ -46157,7 +46158,7 @@ const CARS_INDEX = [
    "hwy": null,
    "unit": "mpge",
    "kind": "epa",
-   "note": "RST Max Range; EPA range 460 miles, and the WT Max Range reaches 492"
+   "note": "RST Max Range; EPA range 460 miles — the 2026 WT Max Range reaches 493"
   },
   "built": {
    "count": 11275,

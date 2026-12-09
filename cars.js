@@ -70927,6 +70927,7 @@ const CARS = [
       "Silverado EV WT",
       "Silverado EV RST",
       "Silverado EV LT",
+      "Silverado EV Trail Boss",
       "Silverado Electric"
     ],
     "make": "Chevrolet",
@@ -70946,7 +70947,7 @@ const CARS = [
     "weight": {"kg": 3992, "lb": 8800, "note": "Curb weight, approximate — RST Max Range"},
     "zero60": {"sec": 4.5, "kind": "claimed", "note": "GM's figure in Wide Open Watts mode", "src": "https://www.cargurus.com/Cars/articles/2025-chevrolet-silverado-ev-pricing-specs-release-date"},
     "top": {"mph": 110, "kind": "estimated", "note": "Governed, as EV trucks are"},
-    "mpg": {"combined": 64, "unit": "mpge", "kind": "epa", "note": "RST Max Range; EPA range 460 miles, and the WT Max Range reaches 492", "src": "https://www.kbb.com/chevrolet/silverado-ev/2025/"},
+    "mpg": {"combined": 64, "unit": "mpge", "kind": "epa", "note": "RST Max Range; EPA range 460 miles — the 2026 WT Max Range reaches 493", "src": "https://www.kbb.com/chevrolet/silverado-ev/2025/"},
     "built": {"count": 11275, "approx": true, "note": "US sales, 2025 calendar year", "src": "https://en.wikipedia.org/wiki/Chevrolet_Silverado_EV"},
     "versions": [
       {
@@ -70969,7 +70970,11 @@ const CARS = [
       },
       {
         "name": "LT (2025–)",
-        "detail": "The family trim — up to 408 miles Extended Range"
+        "detail": "The family trim — up to 410 miles Extended Range"
+      },
+      {
+        "name": "Trail Boss (2026–)",
+        "detail": "The lifted one — it joined as the RST bowed out, up to 725 hp in Max Range form"
       }
     ],
     "story": [

@@ -63602,7 +63602,7 @@ const CARS = [
   },
   {
     "id": "chevrolet-traverse-3rd-gen",
-    "family": null,
+    "family": {"id": "chevrolet-traverse", "name": "Chevrolet Traverse"},
     "name": "Chevrolet Traverse (third generation)",
     "aka": [
       "Traverse Z71",
@@ -63673,7 +63673,7 @@ const CARS = [
     ],
     "predecessor": {
       "name": "Chevrolet Traverse (second generation)",
-      "id": null
+      "id": "chevrolet-traverse-2nd-gen"
     },
     "successor": null,
     "alongside": [
@@ -63688,6 +63688,7 @@ const CARS = [
       "Edmunds liked the strong engine and Super Cruise, and found the 4-cylinder loud when worked hard and too much plastic in the cabin. Buyers weren't put off: US sales rose from 105,835 in 2024 to 148,278 in 2025. A 2026 Traverse LT starts at $40,800, and the EPA rates it at 22 mpg combined with front-wheel drive. The green Traverse Z71 in the photo sat on Chevrolet's stand at the 2026 Los Angeles Auto Show."
     ],
     "articles": [],
+    "guide": {"url": "/fitdrive/guides/chevrolet-traverse/", "title": "The Chevrolet Traverse Buyer's Guide", "blurb": "Three generations, 4 engines, the 2 completely different 2024 Traverses, seating and cargo, and the used checklist with the full campaign file, in 6 chapters."},
     "photo": {
       "credit": "Carveyance",
       "caption": "A green Traverse Z71 at the 2026 Los Angeles Auto Show"
@@ -72334,6 +72335,141 @@ const CARS = [
       {
         "name": "GMC Yukon XL (K2XX)",
         "id": "gmc-yukon-k2xx"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-traverse-1st-gen",
+    "family": {"id": "chevrolet-traverse", "name": "Chevrolet Traverse"},
+    "name": "Chevrolet Traverse (first generation)",
+    "aka": [
+      "Lambda Traverse",
+      "Traverse LS",
+      "Traverse LT",
+      "Traverse LTZ"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Lansing Delta Township, Michigan)",
+    "country": "United States",
+    "years": "2009–2017",
+    "start": 2009,
+    "end": 2017,
+    "shop": null,
+    "quick": "The crossover that let Chevrolet stop selling a truck to families who didn't want one. Three rows, a V6, and enough room that nobody had to argue about the third row.",
+    "body": "4-door, 3-row midsize crossover",
+    "engine": "3.6-liter V6",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "6-speed automatic",
+    "specsFor": "2017 Traverse LT, 3.6 V6",
+    "power": {"hp": 281, "note": "266 lb-ft; 288 hp and 270 lb-ft with the dual-exhaust setup"},
+    "weight": {"kg": 2150, "lb": 4740, "note": "Curb weight, approximate — front-wheel drive"},
+    "zero60": {"na": "No consistent published figure across the run"},
+    "top": {"na": "No published figure"},
+    "mpg": {"combined": 18, "unit": "mpg", "kind": "epa", "note": "EPA combined, 3.6 V6 front-wheel drive"},
+    "built": {"na": "GM published no Traverse-only production total"},
+    "versions": [
+      {
+        "name": "3.6 V6",
+        "detail": "281 hp and 266 lb-ft, or 288 and 270 with dual exhaust — the only engine the generation ever had"
+      },
+      {
+        "name": "2013 refresh",
+        "detail": "A reworked nose and interior, and the point at which these stop feeling like a 2009 car"
+      },
+      {
+        "name": "LTZ",
+        "detail": "The equipment flagship, before High Country existed as a Chevrolet idea"
+      }
+    ],
+    "story": [
+      "The first Traverse arrived for 2009 on GM's Lambda architecture, alongside the GMC Acadia and Buick Enclave, and it did something Chevrolet needed badly: it carried 7 or 8 people without being a truck. The TrailBlazer had asked families to accept body-on-frame manners for 3 rows. The Traverse did not, and the market noticed immediately.",
+      "One 3.6-liter V6 and a 6-speed automatic served the whole run, with 281 hp in most cars and 288 where the dual exhaust was fitted. A 2013 refresh sharpened the nose and the cabin. What makes these interesting now is simply space per dollar — they are among the roomiest vehicles available for the money, and they live or die on whether the cooling system and the oil changes were taken seriously by whoever owned them first."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A first-generation Chevrolet Traverse"},
+    "match": [
+      "Chevrolet Traverse",
+      "Chevy Traverse"
+    ],
+    "predecessor": {"name": "Chevrolet TrailBlazer", "id": null},
+    "successor": {"name": "Chevrolet Traverse (second generation)", "id": "chevrolet-traverse-2nd-gen"},
+    "alongside": [
+      {
+        "name": "GMC Acadia (first generation)",
+        "id": "gmc-acadia-1st-gen"
+      },
+      {
+        "name": "Buick Enclave",
+        "id": null
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-traverse-2nd-gen",
+    "family": {"id": "chevrolet-traverse", "name": "Chevrolet Traverse"},
+    "name": "Chevrolet Traverse (second generation)",
+    "aka": [
+      "Traverse RS",
+      "Traverse Premier",
+      "Traverse High Country",
+      "2024 Traverse Limited"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Lansing Delta Township, Michigan)",
+    "country": "United States",
+    "years": "2018–2024",
+    "start": 2018,
+    "end": 2024,
+    "shop": null,
+    "guide": {"url": "/fitdrive/guides/chevrolet-traverse/", "title": "The Chevrolet Traverse Buyer's Guide", "blurb": "Three generations, 4 engines, the 2 completely different 2024 Traverses, seating and cargo, and the used checklist with the full campaign file, in 6 chapters."},
+    "quick": "The Traverse most families should actually shop — and the one that kept being sold in 2024, under the name Traverse Limited, next to a redesign that shared nothing with it.",
+    "body": "4-door, 3-row midsize crossover",
+    "engine": "3.6-liter V6; 2.0-liter turbo 4 on the early RS",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "9-speed automatic",
+    "specsFor": "2022 Traverse LT, 3.6 V6",
+    "power": {"hp": 310, "note": "266 lb-ft — the engine in nearly all of them"},
+    "weight": {"kg": 1980, "lb": 4365, "note": "Curb weight, approximate — front-wheel drive"},
+    "zero60": {"na": "No consistent published figure"},
+    "top": {"na": "No published figure"},
+    "mpg": {"combined": 21, "unit": "mpg", "kind": "epa", "note": "EPA combined, 3.6 V6 front-wheel drive"},
+    "built": {"na": "GM published no Traverse-only production total"},
+    "versions": [
+      {
+        "name": "3.6 V6",
+        "detail": "310 hp and 266 lb-ft with a 9-speed automatic — the mainstream choice, and the one parts counters know"
+      },
+      {
+        "name": "2.0 turbo RS, 2018–part of 2019",
+        "detail": "About 255–257 hp and 295 lb-ft, front-wheel drive only. Rare, briefly sold, and routinely misidentified — an RS badge proves neither this engine nor the V6",
+        "power": {
+          "hp": 257,
+          "note": "2.0-liter LTG turbo; 295 lb-ft"
+        }
+      },
+      {
+        "name": "2022 refresh",
+        "detail": "New nose, better infotainment and wider standard driver assistance — the step that makes a 2022 feel current and a 2018 feel its age"
+      },
+      {
+        "name": "2024 Traverse Limited",
+        "detail": "This car, carried over for one more year and sold beside the redesigned 2024. Mechanically close to a 2023, and the most misread listing in the Traverse market"
+      }
+    ],
+    "story": [
+      "The 2018 redesign is where the Traverse stopped being merely roomy and became genuinely good: sharper proportions, a cabin that made sense, a 9-speed automatic and a third row adults could occupy without resentment. The 3.6-liter V6 made 310 hp, and for 2022 a facelift brought a new face and a wider spread of standard safety equipment.",
+      "Two things complicate buying one. The first is the RS, which for 2018 and part of 2019 used a turbocharged 2.0-liter instead of the V6 — so identical badges can hide different engines, and the VIN is the only arbiter. The second is bigger: Chevrolet kept building this car for 2024 as the Traverse Limited while the redesigned third generation entered production. Both are 2024 Traverses. Only one of them is this vehicle, and only one of them should carry the redesign's price."
+    ],
+    "photo": null,
+    "match": [
+      "Chevrolet Traverse",
+      "Chevy Traverse"
+    ],
+    "predecessor": {"name": "Chevrolet Traverse (first generation)", "id": "chevrolet-traverse-1st-gen"},
+    "successor": {"name": "Chevrolet Traverse (third generation)", "id": "chevrolet-traverse-3rd-gen"},
+    "alongside": [
+      {
+        "name": "GMC Acadia (second generation)",
+        "id": "gmc-acadia-2nd-gen"
       }
     ]
   }

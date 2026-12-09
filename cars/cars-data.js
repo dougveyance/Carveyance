@@ -41075,7 +41075,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive or all-wheel drive",
   "gearbox": "8-speed automatic",
   "specsFor": "2026 Traverse LT, front-wheel drive",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-traverse/",
+   "title": "The Chevrolet Traverse Buyer's Guide"
+  },
   "shop": null,
   "hp": 328,
   "kg": 2043,
@@ -41103,7 +41106,7 @@ const CARS_INDEX = [
    }
   ],
   "prev": {
-   "id": null,
+   "id": "chevrolet-traverse-2nd-gen",
    "name": "Chevrolet Traverse (second generation)"
   },
   "next": null,
@@ -47575,6 +47578,145 @@ const CARS_INDEX = [
   },
   "photo": {
    "card": "/assets/images/cars/chevrolet-suburban-k2xx.jpg?v=87da17db",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-traverse-1st-gen",
+  "name": "Chevrolet Traverse (first generation)",
+  "aka": [
+   "Lambda Traverse",
+   "Traverse LS",
+   "Traverse LT",
+   "Traverse LTZ"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Lansing Delta Township, Michigan)",
+  "years": "2009–2017",
+  "start": 2009,
+  "body": "4-door, 3-row midsize crossover",
+  "engine": "3.6-liter V6",
+  "country": "United States",
+  "quick": "The crossover that let Chevrolet stop selling a truck to families who didn't want one. Three rows, a V6, and enough room that nobody had to argue about the third row.",
+  "articles": [
+   "industry-brief-2026-11-02",
+   "gm-hybrid-u-turn"
+  ],
+  "latest": "2026-11-02",
+  "ownDates": [],
+  "dates": [
+   "2026-11-02"
+  ],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "6-speed automatic",
+  "specsFor": "2017 Traverse LT, 3.6 V6",
+  "guide": null,
+  "shop": null,
+  "hp": 281,
+  "kg": 2150,
+  "kgNote": "Curb weight, approximate — front-wheel drive",
+  "lbs": 4740,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 18,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 3.6 V6 front-wheel drive"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "gmc-acadia-1st-gen",
+    "name": "GMC Acadia (first generation)"
+   },
+   {
+    "id": null,
+    "name": "Buick Enclave"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet TrailBlazer"
+  },
+  "next": {
+   "id": "chevrolet-traverse-2nd-gen",
+   "name": "Chevrolet Traverse (second generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-traverse-1st-gen.jpg?v=76ed334e",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-traverse-2nd-gen",
+  "name": "Chevrolet Traverse (second generation)",
+  "aka": [
+   "Traverse RS",
+   "Traverse Premier",
+   "Traverse High Country",
+   "2024 Traverse Limited"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Lansing Delta Township, Michigan)",
+  "years": "2018–2024",
+  "start": 2018,
+  "body": "4-door, 3-row midsize crossover",
+  "engine": "3.6-liter V6; 2.0-liter turbo 4 on the early RS",
+  "country": "United States",
+  "quick": "The Traverse most families should actually shop — and the one that kept being sold in 2024, under the name Traverse Limited, next to a redesign that shared nothing with it.",
+  "articles": [
+   "industry-brief-2026-11-02",
+   "gm-hybrid-u-turn"
+  ],
+  "latest": "2026-11-02",
+  "ownDates": [],
+  "dates": [
+   "2026-11-02"
+  ],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "9-speed automatic",
+  "specsFor": "2022 Traverse LT, 3.6 V6",
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-traverse/",
+   "title": "The Chevrolet Traverse Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 310,
+  "kg": 1980,
+  "kgNote": "Curb weight, approximate — front-wheel drive",
+  "lbs": 4365,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 21,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 3.6 V6 front-wheel drive"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "gmc-acadia-2nd-gen",
+    "name": "GMC Acadia (second generation)"
+   }
+  ],
+  "prev": {
+   "id": "chevrolet-traverse-1st-gen",
+   "name": "Chevrolet Traverse (first generation)"
+  },
+  "next": {
+   "id": "chevrolet-traverse-3rd-gen",
+   "name": "Chevrolet Traverse (third generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-traverse-2nd-gen.jpg?v=b473b582",
    "pos": "",
    "fit": ""
   }

@@ -39,6 +39,8 @@ An electric car still wears out tires and brakes, and a heavy one is hard on tir
 - **2024–2025:** 26V306, a rearview camera that can show a distorted or blank image. Honda replaces the camera.
 - **Every year:** run the VIN at [NHTSA's recall lookup](https://www.nhtsa.gov/recalls), ask a Honda dealer for the car's open campaigns and software updates, and ask for proof that each repair was done.
 
+**And one that isn't a recall.** Honda also issued a narrow **product update** for 2024 cars covering the front electric drive-unit mounting bolts. A product update is not a safety recall: it is not filed at NHTSA, so it will not appear in the VIN lookup above, and only a Honda dealer's service system will show whether it applied to a given car and whether the work was done. Ask for it by name. The affected population is small, which is a reason to check the VIN rather than to write off every first-year Prologue.
+
 ## What it costs to run
 
 Electricity is the big saving, if you charge at home. At about 3 miles per kWh, 12,000 miles a year takes about 4,000 kWh, or roughly $800 a year at 20 cents per kWh, before charging losses. Fast charging on a road trip usually costs much more per mile than home charging, and if you can't charge at home at all, much of the saving disappears.

@@ -63061,6 +63061,7 @@ const CARS = [
       "credit": "Carveyance",
       "caption": "A blue Silverado 2500HD at the 2026 Los Angeles Auto Show"
     },
+    "guide": {"url": "/fitdrive/guides/chevrolet-silverado/hd-and-ev/", "title": "The Chevrolet Silverado Buyer's Guide", "blurb": "The HD chapter: gas or Duramax, what they tow, and the diesel paperwork that matters."},
     "match": []
   },
   {
@@ -70607,7 +70608,7 @@ const CARS = [
         }
       }
     ],
-    "predecessor": {"name": "Chevrolet Silverado 1500 (K2XX)", "id": null},
+    "predecessor": {"name": "Chevrolet Silverado 1500 (third generation)", "id": "chevrolet-silverado-3rd-gen"},
     "successor": {"name": "Chevrolet Silverado 1500 (fifth generation)", "id": "chevrolet-silverado-5th-gen"},
     "alongside": [
       {
@@ -70630,6 +70631,7 @@ const CARS = [
     ],
     "articles": [],
     "photo": null,
+    "guide": {"url": "/fitdrive/guides/chevrolet-silverado/", "title": "The Chevrolet Silverado Buyer's Guide", "blurb": "The modern Silverado, 2014–2026, in 7 chapters: both generations, beds, trims and towing, HD and EV, and the used checklist."},
     "match": [
       "Chevrolet Silverado"
     ]
@@ -70827,6 +70829,168 @@ const CARS = [
     "photo": null,
     "match": [
       "Dodge Challenger"
+    ]
+  },
+  {
+    "id": "chevrolet-silverado-3rd-gen",
+    "family": {"id": "chevrolet-silverado-4th-gen", "name": "Chevrolet Silverado 1500 (fourth generation)"},
+    "name": "Chevrolet Silverado 1500 (third generation)",
+    "aka": [
+      "Silverado K2XX",
+      "Silverado LT",
+      "Silverado LTZ",
+      "Silverado High Country",
+      "Silverado Z71"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Fort Wayne and Silao)",
+    "country": "United States / Mexico",
+    "years": "2014–2018",
+    "start": 2014,
+    "end": 2018,
+    "shop": null,
+    "body": "Full-size half-ton pickup — stiffer frame, aluminum hood, quieter cabs",
+    "engine": "EcoTec3 4.3 V6, 5.3 V8, 6.2 V8 — all direct-injected with cylinder deactivation",
+    "drive": "Rear-wheel drive; 4-wheel drive",
+    "gearbox": "6-speed automatic; 8-speed with the 6.2 from 2015",
+    "specsFor": "2016 Silverado LT 5.3 crew cab 4WD",
+    "power": {"hp": 355, "note": "5.3 EcoTec3, 383 lb-ft", "src": "https://www.kbb.com/chevrolet/silverado-1500-regular-cab/2014/"},
+    "weight": {"kg": 2404, "lb": 5300, "note": "Approximate; crew cab 4WD"},
+    "zero60": {"sec": 6.7, "kind": "tested", "note": "Car and Driver, 5.3 crew cab", "src": "https://www.caranddriver.com/reviews/a15112358/2014-chevrolet-silverado-1500-53l-4x4-test-review/"},
+    "top": {"mph": 110, "kind": "estimated", "note": "Governed"},
+    "mpg": {"combined": 18, "unit": "mpg", "kind": "epa", "note": "5.3 4WD, 16 city / 22 highway", "src": "https://www.kbb.com/chevrolet/silverado-1500-regular-cab/2014/"},
+    "built": {"count": 2866621, "approx": true, "note": "US Silverado sales, 2014–2018 calendar years, HD included — GM reports them together", "src": "https://www.goodcarbadcar.net/chevrolet-silverado-sales-figures/"},
+    "versions": [
+      {
+        "name": "5.3 EcoTec3",
+        "detail": "The default — 355 hp and the first direct-injection small-block"
+      },
+      {
+        "name": "6.2 EcoTec3 (LTZ/High Country)",
+        "detail": "420 hp, 460 lb-ft and the 8-speed — the strongest half-ton engine of its day",
+        "power": {
+          "hp": 420,
+          "note": "6.2 V8, 460 lb-ft",
+          "src": "https://www.kbb.com/chevrolet/silverado-1500-regular-cab/2014/"
+        },
+        "weight": {
+          "kg": 2449,
+          "lb": 5400,
+          "note": "Approximate; High Country crew 4WD"
+        },
+        "zero60": {
+          "sec": 5.8,
+          "kind": "estimated",
+          "note": "Period tests of 6.2 trucks ran high 5s"
+        },
+        "mpg": {
+          "combined": 17,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "6.2 4WD"
+        }
+      },
+      {
+        "name": "High Country (2014–)",
+        "detail": "Chevrolet's first luxury trim — saddle-brown leather, chrome, the Denali answer"
+      },
+      {
+        "name": "Z71",
+        "detail": "The off-road package on LT and LTZ, from before the Trail Boss existed"
+      }
+    ],
+    "story": [
+      "The K2XX Silverado was Chevrolet consolidating what it already owned: a stiffer frame, an aluminum hood on a steel body, and the EcoTec3 engine family bringing direct injection to the small-block. In 2015 it posted 600,544 US sales — the nameplate's best year of the modern era.",
+      "A decade on it is the value core of the full-size market: CarPlay from 2016, parts support everywhere, and 2 known issues — AFM lifters and the 8-speed shudder — that are checkable, fixable, and priced into every honest listing."
+    ],
+    "photo": null,
+    "guide": {"url": "/fitdrive/guides/chevrolet-silverado/2014-2018/", "title": "The Chevrolet Silverado Buyer's Guide", "blurb": "The K2XX chapter: EcoTec3 engines, the 8-speed shudder, which trim, what to pay."},
+    "match": [
+      "Chevrolet Silverado",
+      "Chevy Silverado"
+    ],
+    "predecessor": {"name": "Chevrolet Silverado (GMT900)", "id": null},
+    "successor": {"name": "Chevrolet Silverado 1500 (fourth generation)", "id": "chevrolet-silverado-4th-gen"},
+    "alongside": [
+      {
+        "name": "GMC Sierra (K2XX)",
+        "id": "gmc-sierra-k2xx"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-silverado-ev",
+    "family": {"id": "chevrolet-silverado-4th-gen", "name": "Chevrolet Silverado 1500 (fourth generation)"},
+    "name": "Chevrolet Silverado EV",
+    "aka": [
+      "Silverado EV WT",
+      "Silverado EV RST",
+      "Silverado EV LT",
+      "Silverado Electric"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Factory ZERO, Detroit-Hamtramck)",
+    "country": "United States",
+    "years": "2024–present",
+    "start": 2024,
+    "end": null,
+    "shop": null,
+    "body": "Full-size electric pickup on GM's Ultium platform, with a pass-through MidGate and a front eTrunk",
+    "engine": "Dual electric motors; up to about 205 kWh of battery",
+    "drive": "e4WD",
+    "gearbox": "Single-speed",
+    "specsFor": "2025 Silverado EV RST Max Range",
+    "power": {"hp": 754, "note": "785 lb-ft in Wide Open Watts mode", "src": "https://news.gm.com/home.detail.html/Pages/news/us/en/2024/oct/1007-silveradoev.html"},
+    "weight": {"kg": 3992, "lb": 8800, "note": "Curb weight, approximate — RST Max Range"},
+    "zero60": {"sec": 4.5, "kind": "claimed", "note": "GM's figure in Wide Open Watts mode", "src": "https://www.cargurus.com/Cars/articles/2025-chevrolet-silverado-ev-pricing-specs-release-date"},
+    "top": {"mph": 110, "kind": "estimated", "note": "Governed, as EV trucks are"},
+    "mpg": {"combined": 64, "unit": "mpge", "kind": "epa", "note": "RST Max Range; EPA range 460 miles, and the WT Max Range reaches 492", "src": "https://www.kbb.com/chevrolet/silverado-ev/2025/"},
+    "built": {"count": 11275, "approx": true, "note": "US sales, 2025 calendar year", "src": "https://en.wikipedia.org/wiki/Chevrolet_Silverado_EV"},
+    "versions": [
+      {
+        "name": "RST Max Range",
+        "detail": "754 hp in Wide Open Watts, 460 miles of EPA range, 12,500-lb towing"
+      },
+      {
+        "name": "WT Max Range",
+        "detail": "The range king — 492 EPA miles, the longest of any electric truck sold in America",
+        "power": {
+          "hp": 510,
+          "note": "Work Truck tune"
+        },
+        "mpg": {
+          "combined": 65,
+          "unit": "mpge",
+          "kind": "epa",
+          "note": "EPA range 492 miles"
+        }
+      },
+      {
+        "name": "LT (2025–)",
+        "detail": "The family trim — up to 408 miles Extended Range"
+      }
+    ],
+    "story": [
+      "The Silverado EV was GM's first electric Chevy truck, launched for 2024 on the Ultium skateboard with a MidGate pass-through that swallows 9-foot lumber and a front trunk where the engine used to be.",
+      "Its headline is range: with the roughly 205-kWh Max Range battery, a Work Truck carries an EPA-estimated 492 miles — the longest of any electric pickup sold in America. Sales are still a rounding error against the gas truck, which makes used examples rare but sharply depreciated."
+    ],
+    "photo": null,
+    "guide": {"url": "/fitdrive/guides/chevrolet-silverado/hd-and-ev/", "title": "The Chevrolet Silverado Buyer's Guide", "blurb": "The EV chapter: trims, the 492-mile Max Range, and the honest caveats."},
+    "match": [
+      "Silverado EV",
+      "Chevrolet Silverado EV"
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "GMC Sierra EV",
+        "id": "gmc-sierra-ev"
+      },
+      {
+        "name": "Ford F-150 Lightning",
+        "id": "ford-f-150-lightning"
+      }
     ]
   }
 ];

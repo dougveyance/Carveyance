@@ -40586,7 +40586,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive or four-wheel drive",
   "gearbox": "10-speed automatic",
   "specsFor": "2026 Silverado 2500HD LT Crew Cab 4WD, 6.6 gas V8",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-silverado/hd-and-ev/",
+   "title": "The Chevrolet Silverado Buyer's Guide"
+  },
   "shop": null,
   "hp": 401,
   "kg": 3033,
@@ -45821,7 +45824,10 @@ const CARS_INDEX = [
   "drive": "Rear- or 4-wheel drive",
   "gearbox": "8- or 10-speed automatic",
   "specsFor": "2024 Silverado 1500 LTZ crew cab, 5.3 V8",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-silverado/",
+   "title": "The Chevrolet Silverado Buyer's Guide"
+  },
   "shop": null,
   "hp": 355,
   "kg": 2268,
@@ -45857,8 +45863,8 @@ const CARS_INDEX = [
    }
   ],
   "prev": {
-   "id": null,
-   "name": "Chevrolet Silverado 1500 (K2XX)"
+   "id": "chevrolet-silverado-3rd-gen",
+   "name": "Chevrolet Silverado 1500 (third generation)"
   },
   "next": {
    "id": "chevrolet-silverado-5th-gen",
@@ -46000,6 +46006,168 @@ const CARS_INDEX = [
    "id": "dodge-charger-2024",
    "name": "Dodge Charger (2024 on)"
   },
+  "photo": null
+ },
+ {
+  "id": "chevrolet-silverado-3rd-gen",
+  "name": "Chevrolet Silverado 1500 (third generation)",
+  "aka": [
+   "Silverado K2XX",
+   "Silverado LT",
+   "Silverado LTZ",
+   "Silverado High Country",
+   "Silverado Z71"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Fort Wayne and Silao)",
+  "years": "2014–2018",
+  "start": 2014,
+  "body": "Full-size half-ton pickup — stiffer frame, aluminum hood, quieter cabs",
+  "engine": "EcoTec3 4.3 V6, 5.3 V8, 6.2 V8 — all direct-injected with cylinder deactivation",
+  "country": "United States / Mexico",
+  "quick": "",
+  "articles": [
+   "industry-brief-2026-11-30",
+   "industry-brief-2026-10-26",
+   "trucks-paying-for-the-future",
+   "losing-at-home",
+   "diesel-hybrid-or-generator",
+   "industry-brief-2026-09-21",
+   "diesels-lost-advantage"
+  ],
+  "latest": "2026-11-30",
+  "ownDates": [],
+  "dates": [
+   "2026-11-30",
+   "2026-10-26",
+   "2026-10-05",
+   "2026-09-24",
+   "2026-09-22"
+  ],
+  "drive": "Rear-wheel drive; 4-wheel drive",
+  "gearbox": "6-speed automatic; 8-speed with the 6.2 from 2015",
+  "specsFor": "2016 Silverado LT 5.3 crew cab 4WD",
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-silverado/2014-2018/",
+   "title": "The Chevrolet Silverado Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 355,
+  "kg": 2404,
+  "kgNote": "Approximate; crew cab 4WD",
+  "lbs": 5300,
+  "z60": {
+   "sec": 6.7,
+   "kind": "tested",
+   "note": "Car and Driver, 5.3 crew cab"
+  },
+  "top": {
+   "mph": 110,
+   "kind": "estimated",
+   "note": "Governed"
+  },
+  "mpg": {
+   "combined": 18,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "5.3 4WD, 16 city / 22 highway"
+  },
+  "built": {
+   "count": 2866621,
+   "approx": true,
+   "note": "US Silverado sales, 2014–2018 calendar years, HD included — GM reports them together"
+  },
+  "alongside": [
+   {
+    "id": "gmc-sierra-k2xx",
+    "name": "GMC Sierra (K2XX)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Silverado (GMT900)"
+  },
+  "next": {
+   "id": "chevrolet-silverado-4th-gen",
+   "name": "Chevrolet Silverado 1500 (fourth generation)"
+  },
+  "photo": null
+ },
+ {
+  "id": "chevrolet-silverado-ev",
+  "name": "Chevrolet Silverado EV",
+  "aka": [
+   "Silverado EV WT",
+   "Silverado EV RST",
+   "Silverado EV LT",
+   "Silverado Electric"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Factory ZERO, Detroit-Hamtramck)",
+  "years": "2024–present",
+  "start": 2024,
+  "body": "Full-size electric pickup on GM's Ultium platform, with a pass-through MidGate and a front eTrunk",
+  "engine": "Dual electric motors; up to about 205 kWh of battery",
+  "country": "United States",
+  "quick": "",
+  "articles": [
+   "industry-brief-2026-11-09",
+   "the-cybertruck-is-ending"
+  ],
+  "latest": "2026-11-09",
+  "ownDates": [],
+  "dates": [
+   "2026-11-09"
+  ],
+  "drive": "e4WD",
+  "gearbox": "Single-speed",
+  "specsFor": "2025 Silverado EV RST Max Range",
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-silverado/hd-and-ev/",
+   "title": "The Chevrolet Silverado Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 754,
+  "kg": 3992,
+  "kgNote": "Curb weight, approximate — RST Max Range",
+  "lbs": 8800,
+  "z60": {
+   "sec": 4.5,
+   "kind": "claimed",
+   "note": "GM's figure in Wide Open Watts mode"
+  },
+  "top": {
+   "mph": 110,
+   "kind": "estimated",
+   "note": "Governed, as EV trucks are"
+  },
+  "mpg": {
+   "combined": 64,
+   "city": null,
+   "hwy": null,
+   "unit": "mpge",
+   "kind": "epa",
+   "note": "RST Max Range; EPA range 460 miles, and the WT Max Range reaches 492"
+  },
+  "built": {
+   "count": 11275,
+   "approx": true,
+   "note": "US sales, 2025 calendar year"
+  },
+  "alongside": [
+   {
+    "id": "gmc-sierra-ev",
+    "name": "GMC Sierra EV"
+   },
+   {
+    "id": "ford-f-150-lightning",
+    "name": "Ford F-150 Lightning"
+   }
+  ],
+  "prev": null,
+  "next": null,
   "photo": null
  }
 ];

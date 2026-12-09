@@ -63503,7 +63503,7 @@ const CARS = [
   },
   {
     "id": "chevrolet-suburban-t1xx",
-    "family": null,
+    "family": {"id": "chevrolet-suburban", "name": "Chevrolet Suburban"},
     "name": "Chevrolet Suburban (T1XX)",
     "aka": [
       "Suburban (twelfth generation)",
@@ -63515,7 +63515,7 @@ const CARS = [
     "years": "2021–present",
     "start": 2021,
     "end": null,
-    "shop": null,
+    "shop": {"cargurus": "d638"},
     "body": "4-door full-size extended-length SUV",
     "engine": "5.3- or 6.2-liter V8, or 3.0-liter Duramax diesel inline-6",
     "drive": "Rear-wheel drive or four-wheel drive",
@@ -63552,7 +63552,7 @@ const CARS = [
     },
     "predecessor": {
       "name": "Chevrolet Suburban (K2XX)",
-      "id": null
+      "id": "chevrolet-suburban-k2xx"
     },
     "successor": null,
     "alongside": [
@@ -63566,11 +63566,34 @@ const CARS = [
       }
     ],
     "quick": "The long-wheelbase version of the Tahoe, and the latest in a line of Suburbans that goes back to the 1930s. It carries 8 people and their luggage without anyone having to choose.",
+    "versions": [
+      {
+        "name": "5.3 V8",
+        "detail": "355 hp and 383 lb-ft with a 10-speed automatic — the sensible center of the range"
+      },
+      {
+        "name": "6.2 V8",
+        "detail": "420 hp and 460 lb-ft, premium fuel recommended. On 2021–2024 cars this is the L87, which carries recall 25V274 and a federal investigation",
+        "power": {
+          "hp": 420,
+          "note": "6.2 EcoTec3 L87; 460 lb-ft"
+        }
+      },
+      {
+        "name": "3.0 Duramax",
+        "detail": "277 hp and 460 lb-ft through 2024; 305 hp and 495 lb-ft from 2025, which is more torque than either V8",
+        "power": {
+          "hp": 305,
+          "note": "3.0 Duramax, 2025 on; 495 lb-ft"
+        }
+      }
+    ],
     "story": [
       "The Suburban is the Tahoe stretched, and since the 2021 model year that has meant the same independent rear suspension, lower floor and big third row, plus far more space behind it. Engines are shared with the Tahoe: a 355-hp 5.3-liter V8, a 6.2-liter V8 on the High Country, and the 3.0-liter Duramax diesel, all through a 10-speed automatic. It is a big vehicle by any measure, and a 4WD RST weighs 2,664 kg (5,873 lb).",
       "Chevrolet introduced the refreshed 2025 Suburban alongside the Tahoe, with the same 17.7-inch screen and the stronger 305-hp diesel. The EPA rates a 5.3 RST 4WD at 16 mpg combined, and a 2026 Suburban LS starts at $63,700. The Suburban name has been on Chevrolets since the 1930s, and its job has never really changed: carry the most people and things the farthest. The dark blue Suburban High Country in the photo sat on Chevrolet's stand at the 2026 Los Angeles Auto Show."
     ],
     "articles": [],
+    "guide": {"url": "/fitdrive/guides/chevrolet-suburban/", "title": "The Chevrolet Suburban Buyer's Guide", "blurb": "Both generations, space and seats, the 3 engines, the 6.2 recall and the federal investigation behind it, towing arithmetic, and the used checklist with the full recall file, in 7 chapters."},
     "photo": {
       "credit": "Carveyance",
       "caption": "A dark blue Suburban High Country at the 2026 Los Angeles Auto Show"
@@ -71928,7 +71951,389 @@ const CARS = [
       },
       {
         "name": "Chevrolet Suburban (K2XX)",
+        "id": "chevrolet-suburban-k2xx"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-suburban-action-line",
+    "family": {"id": "chevrolet-suburban", "name": "Chevrolet Suburban"},
+    "name": "Chevrolet Suburban (Action Line)",
+    "aka": [
+      "Action Line",
+      "C/K Suburban",
+      "GMC Carryall",
+      "sixth-generation Suburban"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors",
+    "country": "United States",
+    "years": "1967–1972",
+    "start": 1967,
+    "end": 1972,
+    "shop": null,
+    "quick": "The Suburban that gained a door. Still only 3 of them, but a second on the passenger side made the back seats reachable, and the wheelbase grew to 127 inches.",
+    "body": "3-door full-size wagon",
+    "engine": "4.8-liter inline-6; 5.4-liter V8",
+    "drive": "Rear-wheel drive or 4-wheel drive",
+    "gearbox": "3- or 4-speed manual; automatic",
+    "specsFor": "1970 Suburban, 5.4 V8",
+    "power": {"hp": 275, "note": "Gross rating of the period, not comparable to modern net figures; 355 lb-ft", "src": "https://gmauthority.com/blog/2019/11/heres-every-generation-of-the-chevrolet-suburban-so-far/"},
+    "weight": {"kg": 2200, "lb": 4850, "note": "Curb weight, approximate"},
+    "zero60": {"na": "No period figure published"},
+    "top": {"na": "No published figure"},
+    "mpg": {"na": "Predates EPA fuel-economy testing"},
+    "built": {"na": "GM published no model-specific production total"},
+    "versions": [
+      {
+        "name": "5.4 V8",
+        "detail": "The 327-cubic-inch V8, rated 275 hp gross — the engine to want"
+      },
+      {
+        "name": "4.8 inline-6",
+        "detail": "125 hp gross, and the reason these were bought by people who needed to carry things rather than hurry",
+        "power": {
+          "hp": 125,
+          "note": "4.8-liter inline-6; 225 lb-ft",
+          "src": "https://gmauthority.com/blog/2019/11/heres-every-generation-of-the-chevrolet-suburban-so-far/"
+        }
+      }
+    ],
+    "story": [
+      "Chevrolet's Action Line trucks arrived for 1967, and with them the Suburban took a meaningful step toward the thing it is now. The wheelbase grew to 127 inches and a second door appeared on the passenger side, which sounds trivial and was not: it meant the rear seats could be reached without a negotiation.",
+      "This is also the generation where the full-size GM utility range expanded around it, as the K5 Blazer arrived alongside. The Suburban was still unmistakably a commercial vehicle with seats, and it is now among the most quietly desirable of all of them."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "An Action Line Chevrolet Suburban"},
+    "match": [
+      "Chevrolet Suburban",
+      "Chevy Suburban"
+    ],
+    "predecessor": {"name": "Chevrolet Suburban (1960–1966)", "id": null},
+    "successor": {"name": "Chevrolet Suburban (Rounded Line)", "id": "chevrolet-suburban-rounded-line"},
+    "alongside": [
+      {
+        "name": "GMC Suburban / Carryall",
         "id": null
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-suburban-rounded-line",
+    "family": {"id": "chevrolet-suburban", "name": "Chevrolet Suburban"},
+    "name": "Chevrolet Suburban (Rounded Line)",
+    "aka": [
+      "Rounded Line",
+      "square-body Suburban",
+      "R/V series",
+      "seventh-generation Suburban"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors",
+    "country": "United States",
+    "years": "1973–1991",
+    "start": 1973,
+    "end": 1991,
+    "shop": null,
+    "quick": "The first Suburban with 4 real passenger doors, and the one that ran for 18 model years without a redesign. This is the square-body everyone pictures, and the format the modern car still follows.",
+    "body": "4-door full-size wagon",
+    "engine": "5.7-liter V8; 7.4-liter V8; diesel V8",
+    "drive": "Rear-wheel drive or 4-wheel drive",
+    "gearbox": "4-speed manual; 3- or 4-speed automatic",
+    "specsFor": "1985 Suburban C10, 5.7 V8",
+    "power": {"hp": 160, "note": "Net rating; the 5.7 was quoted between roughly 160 and 260 hp across the run", "src": "https://gmauthority.com/blog/2019/11/heres-every-generation-of-the-chevrolet-suburban-so-far/"},
+    "weight": {"kg": 2400, "lb": 5290, "note": "Curb weight, approximate"},
+    "zero60": {"na": "No consistent period figure published"},
+    "top": {"na": "No published figure"},
+    "mpg": {"na": "Rated under the pre-2008 EPA method; figures don't compare to modern ones"},
+    "built": {"na": "GM published no model-specific production total"},
+    "versions": [
+      {
+        "name": "5.7 V8",
+        "detail": "The 350-cubic-inch small block, and what most of them have"
+      },
+      {
+        "name": "7.4 V8",
+        "detail": "The 454 big block, for the people doing the heaviest work",
+        "power": {
+          "hp": 230,
+          "note": "7.4-liter V8; 385 lb-ft",
+          "src": "https://gmauthority.com/blog/2019/11/heres-every-generation-of-the-chevrolet-suburban-so-far/"
+        }
+      },
+      {
+        "name": "Diesel V8",
+        "detail": "Offered through much of the run, and chosen by owners who covered serious distances"
+      },
+      {
+        "name": "R/V series, 1987–1991",
+        "detail": "The same vehicle renamed when the K prefix moved to the new GMT400 pickups — a badge change, not a redesign"
+      }
+    ],
+    "story": [
+      "For 1973 the Suburban got 4 real passenger doors for the first time and settled into essentially its present format. The wheelbase went to 129.5 inches, and the specification sheet started acquiring the things families actually wanted: front and rear air conditioning, third-row heating, step-up plates. Late in the run came electronic fuel injection and a 4-speed overdrive automatic.",
+      "Then it simply kept going. Eighteen model years is an extraordinary run for any vehicle, and it means a 1973 and a 1991 are recognizably the same machine separated by two decades of quiet improvement. For 1987 the badging changed to R/V when the K prefix moved to the new pickups, which confuses listings to this day. This is the Suburban most people picture when they hear the word."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A Rounded Line Chevrolet Suburban"},
+    "match": [
+      "Chevrolet Suburban",
+      "Chevy Suburban"
+    ],
+    "predecessor": {"name": "Chevrolet Suburban (Action Line)", "id": "chevrolet-suburban-action-line"},
+    "successor": {"name": "Chevrolet Suburban (GMT400)", "id": "chevrolet-suburban-gmt400"},
+    "alongside": [
+      {
+        "name": "Chevrolet K5 Blazer",
+        "id": null
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-suburban-gmt400",
+    "family": {"id": "chevrolet-suburban", "name": "Chevrolet Suburban"},
+    "name": "Chevrolet Suburban (GMT400)",
+    "aka": [
+      "GMT410",
+      "GMT425",
+      "eighth-generation Suburban"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors",
+    "country": "United States",
+    "years": "1992–1999",
+    "start": 1992,
+    "end": 1999,
+    "shop": null,
+    "quick": "The first redesign since 1973, and the generation that finally made the Suburban modern. It is also the first one sold alongside a shorter sibling, when the Tahoe arrived for 1995.",
+    "body": "4-door full-size SUV",
+    "engine": "5.7-liter V8; 7.4-liter V8; 6.5-liter turbo-diesel V8",
+    "drive": "Rear-wheel drive or 4-wheel drive",
+    "gearbox": "4-speed automatic",
+    "specsFor": "1997 Suburban K1500 LT, 5.7 Vortec V8",
+    "power": {"hp": 255, "note": "Vortec 5700 L31, from 1996; 330 lb-ft"},
+    "weight": {"kg": 2400, "lb": 5290, "note": "Curb weight, approximate — 1500 4WD"},
+    "zero60": {"na": "No consistent period figure published"},
+    "top": {"na": "No published figure"},
+    "mpg": {"na": "Rated under the pre-2008 EPA method; figures don't compare to modern ones"},
+    "built": {"na": "GM published no model-specific production total"},
+    "versions": [
+      {
+        "name": "5.7 Vortec V8",
+        "detail": "255 hp and 330 lb-ft from 1996 — the volume engine and the one worth having"
+      },
+      {
+        "name": "7.4 V8",
+        "detail": "The 454 big block, on the 2500 — for towing rather than for speed"
+      },
+      {
+        "name": "6.5 turbo-diesel V8",
+        "detail": "The long-distance option, and now a specialist's choice"
+      }
+    ],
+    "story": [
+      "October 1991 brought the first new Suburban since 1973, completing GM's transition of the whole C/K family onto the GMT400 platform. It was a long wait and it showed: the body was more modern, the cabin considerably better, and at 219.5 inches it was long enough that the shape became iconic almost immediately.",
+      "What makes this generation pivotal is what joined it. For 1995 Chevrolet renamed the full-size Blazer as the Tahoe, and for the first time a buyer could choose the short version or the long one. Every Suburban decision since has been that same choice, and this is where it started."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A GMT400 Chevrolet Suburban"},
+    "match": [
+      "Chevrolet Suburban",
+      "Chevy Suburban"
+    ],
+    "predecessor": {"name": "Chevrolet Suburban (Rounded Line)", "id": "chevrolet-suburban-rounded-line"},
+    "successor": {"name": "Chevrolet Suburban (GMT800)", "id": "chevrolet-suburban-gmt800"},
+    "alongside": [
+      {
+        "name": "Chevrolet Tahoe (GMT400)",
+        "id": "chevrolet-tahoe-gmt400"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-suburban-gmt800",
+    "family": {"id": "chevrolet-suburban", "name": "Chevrolet Suburban"},
+    "name": "Chevrolet Suburban (GMT800)",
+    "aka": [
+      "GMT830",
+      "ninth-generation Suburban",
+      "Suburban 1500",
+      "Suburban 2500"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors",
+    "country": "United States",
+    "years": "2000–2006",
+    "start": 2000,
+    "end": 2006,
+    "shop": null,
+    "quick": "Softer, more aerodynamic and far better inside than the truck it replaced, and the first Suburban with GM's modern small-block V8s. Sold as a half-ton 1500 and a three-quarter-ton 2500.",
+    "body": "4-door full-size SUV",
+    "engine": "5.3-liter Vortec V8; 6.0-liter Vortec V8",
+    "drive": "Rear-wheel drive or 4-wheel drive",
+    "gearbox": "4-speed automatic",
+    "specsFor": "2003 Suburban 1500 LT, 5.3 Vortec V8",
+    "power": {"hp": 285, "note": "Vortec 5300; 325 lb-ft"},
+    "weight": {"kg": 2500, "lb": 5510, "note": "Curb weight, approximate — 1500 4WD"},
+    "zero60": {"na": "No consistent period figure published"},
+    "top": {"na": "No published figure"},
+    "mpg": {"na": "Rated under the pre-2008 EPA method; figures don't compare to modern ones"},
+    "built": {"na": "GM published no model-specific production total"},
+    "versions": [
+      {
+        "name": "5.3 Vortec V8",
+        "detail": "285 hp — the 1500's engine, and the reason this generation drives so much better than a GMT400"
+      },
+      {
+        "name": "6.0 Vortec V8",
+        "detail": "The 2500's engine, for buyers who needed the heavier-duty chassis and the towing that came with it"
+      },
+      {
+        "name": "Suburban 2500",
+        "detail": "The three-quarter-ton version: stiffer springs, bigger brakes, far more capability and a considerably firmer ride"
+      }
+    ],
+    "story": [
+      "The GMT800 Suburban arrived for 2000 with softer, more aerodynamic styling and a thoroughly reworked interior, and underneath it carried GM's new-generation small-block V8s — the 5.3-liter Vortec 5300 in the 1500 and the 6.0-liter Vortec 6000 in the 2500. It is the point at which the Suburban stopped being a working vehicle that families tolerated and became a family vehicle that happened to work.",
+      "The 1500 and 2500 split matters more than listings suggest. A 2500 will tow and carry considerably more and ride considerably harder, and the 2 are not interchangeable choices. Check which one you are looking at before you fall in love with the price."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A GMT800 Chevrolet Suburban"},
+    "match": [
+      "Chevrolet Suburban",
+      "Chevy Suburban"
+    ],
+    "predecessor": {"name": "Chevrolet Suburban (GMT400)", "id": "chevrolet-suburban-gmt400"},
+    "successor": {"name": "Chevrolet Suburban (GMT900)", "id": "chevrolet-suburban-gmt900"},
+    "alongside": [
+      {
+        "name": "Chevrolet Tahoe (GMT800)",
+        "id": "chevrolet-tahoe-gmt800"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-suburban-gmt900",
+    "family": {"id": "chevrolet-suburban", "name": "Chevrolet Suburban"},
+    "name": "Chevrolet Suburban (GMT900)",
+    "aka": [
+      "GMT931",
+      "tenth-generation Suburban"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Arlington, Texas)",
+    "country": "United States",
+    "years": "2007–2014",
+    "start": 2007,
+    "end": 2014,
+    "shop": null,
+    "quick": "Cylinder deactivation, a 6-speed automatic and seating for up to 9. The last Suburban before the modern pair, and now the cheapest way into something that still feels contemporary.",
+    "body": "4-door full-size SUV",
+    "engine": "5.3-liter V8; 6.0-liter V8 on the 2500",
+    "drive": "Rear-wheel drive or 4-wheel drive",
+    "gearbox": "4- or 6-speed automatic",
+    "specsFor": "2010 Suburban 1500 LT 4WD, 5.3 V8",
+    "power": {"hp": 320, "note": "Vortec 5300 with Active Fuel Management; 335 lb-ft"},
+    "weight": {"kg": 2540, "lb": 5600, "note": "Curb weight, approximate — 1500 4WD"},
+    "zero60": {"na": "No consistent period figure published"},
+    "top": {"na": "No published figure"},
+    "mpg": {"combined": 16, "unit": "mpg", "kind": "epa", "note": "EPA combined, 5.3 4WD"},
+    "built": {"na": "GM published no model-specific production total"},
+    "versions": [
+      {
+        "name": "5.3 V8",
+        "detail": "The volume engine, with Active Fuel Management shutting down cylinders under light load"
+      },
+      {
+        "name": "6.0 V8, Suburban 2500",
+        "detail": "The heavy-duty version's engine, for serious towing and payload"
+      },
+      {
+        "name": "Up to 9 seats",
+        "detail": "With the front bench — the configuration that made these the default airport-shuttle and large-family vehicle for a decade"
+      }
+    ],
+    "story": [
+      "The GMT900 Suburban is the one that quietly got good at everything. Active Fuel Management improved economy under light load, a 6-speed automatic replaced the 4-speed, and the cabin reached a standard that still reads as acceptable rather than archaic. Trim variations seated between 6 and 9 people, which is the Suburban's entire proposition stated as a range.",
+      "It is now the value end of the full-size market, and the thing to inspect is the cylinder-deactivation hardware and whatever oil-service history came with it. A well-kept one does the Suburban job — people and their luggage at the same time — for a fraction of what the current car costs."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A GMT900 Chevrolet Suburban"},
+    "match": [
+      "Chevrolet Suburban",
+      "Chevy Suburban"
+    ],
+    "predecessor": {"name": "Chevrolet Suburban (GMT800)", "id": "chevrolet-suburban-gmt800"},
+    "successor": {"name": "Chevrolet Suburban (K2XX)", "id": "chevrolet-suburban-k2xx"},
+    "alongside": [
+      {
+        "name": "Chevrolet Tahoe (GMT900)",
+        "id": "chevrolet-tahoe-gmt900"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-suburban-k2xx",
+    "family": {"id": "chevrolet-suburban", "name": "Chevrolet Suburban"},
+    "name": "Chevrolet Suburban (K2XX)",
+    "aka": [
+      "K2XX",
+      "eleventh-generation Suburban",
+      "Suburban LT",
+      "Suburban Premier"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Arlington, Texas)",
+    "country": "United States",
+    "years": "2015–2020",
+    "start": 2015,
+    "end": 2020,
+    "shop": {"cargurus": "d638"},
+    "guide": {"url": "/fitdrive/guides/chevrolet-suburban/", "title": "The Chevrolet Suburban Buyer's Guide", "blurb": "Both generations, space and seats, the 3 engines, the 6.2 recall and the federal investigation behind it, towing arithmetic, and the used checklist with the full recall file, in 7 chapters."},
+    "quick": "The last solid-axle Suburban — on coil springs, not the Silverado's leaf springs. It gives away almost nothing on cargo behind an occupied third row, which makes it the value buy of the modern era.",
+    "body": "4-door full-size SUV",
+    "engine": "5.3- or 6.2-liter EcoTec3 V8",
+    "drive": "Rear-wheel drive or 4-wheel drive",
+    "gearbox": "6-speed automatic; 10-speed with the 6.2",
+    "specsFor": "2018 Suburban LT 4WD, 5.3 EcoTec3 V8",
+    "power": {"hp": 355, "note": "5.3 EcoTec3 L83; 383 lb-ft"},
+    "weight": {"kg": 2606, "lb": 5745, "note": "Curb weight, approximate — LT 4WD"},
+    "zero60": {"na": "No consistent published figure"},
+    "top": {"na": "Governed; contemporary tests did not publish one"},
+    "mpg": {"combined": 17, "unit": "mpg", "kind": "epa", "note": "EPA combined, 5.3 4WD"},
+    "built": {"na": "GM published no model-specific production total"},
+    "versions": [
+      {
+        "name": "5.3 EcoTec3 V8",
+        "detail": "355 hp and 383 lb-ft with a 6-speed automatic — what nearly all of them have"
+      },
+      {
+        "name": "6.2 RST Performance, 2019–2020",
+        "detail": "420 hp, 460 lb-ft and a 10-speed automatic on the Premier. RST was also sold as an appearance package, so blacked-out trim proves nothing — the window sticker does",
+        "power": {
+          "hp": 420,
+          "note": "6.2 EcoTec3 L86; 460 lb-ft"
+        }
+      },
+      {
+        "name": "Magnetic Ride Control",
+        "detail": "Electronically controlled dampers on the upper trims — excellent when healthy, expensive when not"
+      }
+    ],
+    "story": [
+      "The detail almost everyone gets wrong about this Suburban is underneath it: the solid rear axle rides on coil springs, not on the leaf springs that sit under a Silverado pickup. Both are body-on-frame, and they are not the same thing. It is a well-understood arrangement, and it is why these ride considerably better than people who have never driven one expect.",
+      "What the solid axle costs is maximum cargo volume — about 121.7 cubic feet against the current car's 144.5. What it barely costs is the figure that actually defines a Suburban: roughly 39.3 cubic feet behind a raised third row, against 41.5 in a 2026. That is the whole argument for buying one of these instead, and in a market where the 2021 redesign added about $12,000 to the asking price, it is a strong one."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A 2015–2020 Chevrolet Suburban"},
+    "match": [
+      "Chevrolet Suburban",
+      "Chevy Suburban"
+    ],
+    "predecessor": {"name": "Chevrolet Suburban (GMT900)", "id": "chevrolet-suburban-gmt900"},
+    "successor": {"name": "Chevrolet Suburban (T1XX)", "id": "chevrolet-suburban-t1xx"},
+    "alongside": [
+      {
+        "name": "Chevrolet Tahoe (K2XX)",
+        "id": "chevrolet-tahoe-k2xx"
+      },
+      {
+        "name": "GMC Yukon XL (K2XX)",
+        "id": "gmc-yukon-k2xx"
       }
     ]
   }

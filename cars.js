@@ -51314,10 +51314,7 @@ const CARS = [
         "detail": "Off-road package for the K1500 from 1989"
       }
     ],
-    "predecessor": {
-      "name": "Chevrolet C/K (third generation)",
-      "id": null
-    },
+    "predecessor": {"name": "Chevrolet C/K (square body)", "id": "chevrolet-ck-square-body"},
     "successor": {
       "name": "Chevrolet Silverado (GMT800)",
       "id": null
@@ -63061,6 +63058,7 @@ const CARS = [
       "credit": "Carveyance",
       "caption": "A blue Silverado 2500HD at the 2026 Los Angeles Auto Show"
     },
+    "guide": {"url": "/fitdrive/guides/chevrolet-silverado/hd-and-ev/", "title": "The Chevrolet Silverado Buyer's Guide", "blurb": "The HD chapter: gas or Duramax, what they tow, and the diesel paperwork that matters."},
     "match": []
   },
   {
@@ -70607,7 +70605,7 @@ const CARS = [
         }
       }
     ],
-    "predecessor": {"name": "Chevrolet Silverado 1500 (K2XX)", "id": null},
+    "predecessor": {"name": "Chevrolet Silverado 1500 (third generation)", "id": "chevrolet-silverado-3rd-gen"},
     "successor": {"name": "Chevrolet Silverado 1500 (fifth generation)", "id": "chevrolet-silverado-5th-gen"},
     "alongside": [
       {
@@ -70629,7 +70627,8 @@ const CARS = [
       "Used, the split is clean and worth knowing: 2019–2021 trucks are the value play with the old cabin priced in, 2022–2026 trucks carry the interior and the ZR2 halo, and the Duramax is the long-haul tower's quiet pick. The 6.2's 13,300-lb (6,033-kg) max tow rating kept it in the fight with the F-150 it chased all generation — a fight the [F-150 guide](/fitdrive/guides/ford-f-150/) scores in detail — and the fifth generation replaced it for 2027."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {"credit": "Chevrolet", "caption": "A 2022 Silverado High Country in the high country"},
+    "guide": {"url": "/fitdrive/guides/chevrolet-silverado/", "title": "The Chevrolet Silverado Buyer's Guide", "blurb": "The modern Silverado, 2014–2026, in 7 chapters: both generations, beds, trims and towing, HD and EV, and the used checklist."},
     "match": [
       "Chevrolet Silverado"
     ]
@@ -70828,5 +70827,288 @@ const CARS = [
     "match": [
       "Dodge Challenger"
     ]
+  },
+  {
+    "id": "chevrolet-silverado-3rd-gen",
+    "family": {"id": "chevrolet-silverado-4th-gen", "name": "Chevrolet Silverado 1500 (fourth generation)"},
+    "name": "Chevrolet Silverado 1500 (third generation)",
+    "aka": [
+      "Silverado K2XX",
+      "Silverado LT",
+      "Silverado LTZ",
+      "Silverado High Country",
+      "Silverado Z71"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Fort Wayne and Silao)",
+    "country": "United States / Mexico",
+    "years": "2014–2018",
+    "start": 2014,
+    "end": 2018,
+    "shop": null,
+    "body": "Full-size half-ton pickup — stiffer frame, aluminum hood, quieter cabs",
+    "engine": "EcoTec3 4.3 V6, 5.3 V8, 6.2 V8 — all direct-injected with cylinder deactivation",
+    "drive": "Rear-wheel drive; 4-wheel drive",
+    "gearbox": "6-speed automatic; 8-speed with the 6.2 from 2015",
+    "quick": "The K2XX Silverado brought the EcoTec3 small-blocks and invented the High Country — and its 2015 total of 600,544 US sales is the nameplate's best year of the modern era.",
+    "specsFor": "2016 Silverado LT 5.3 crew cab 4WD",
+    "power": {"hp": 355, "note": "5.3 EcoTec3, 383 lb-ft", "src": "https://www.kbb.com/chevrolet/silverado-1500-regular-cab/2014/"},
+    "weight": {"kg": 2404, "lb": 5300, "note": "Approximate; crew cab 4WD"},
+    "zero60": {"sec": 6.7, "kind": "tested", "note": "Car and Driver's 2014 test of the 5.3 crew cab — the engine carried through 2018 unchanged", "src": "https://www.caranddriver.com/reviews/a15112358/2014-chevrolet-silverado-1500-53l-4x4-test-review/"},
+    "top": {"mph": 110, "kind": "estimated", "note": "Governed"},
+    "mpg": {"combined": 18, "unit": "mpg", "kind": "epa", "note": "5.3 4WD, 16 city / 22 highway", "src": "https://www.kbb.com/chevrolet/silverado-1500-regular-cab/2014/"},
+    "built": {"count": 2866621, "approx": true, "note": "US Silverado sales, 2014–2018 calendar years, HD included — GM reports them together", "src": "https://www.goodcarbadcar.net/chevrolet-silverado-sales-figures/"},
+    "versions": [
+      {
+        "name": "5.3 EcoTec3",
+        "detail": "The default — 355 hp and the first direct-injection small-block"
+      },
+      {
+        "name": "6.2 EcoTec3 (LTZ/High Country)",
+        "detail": "420 hp, 460 lb-ft and the 8-speed — the strongest half-ton engine of its day",
+        "power": {
+          "hp": 420,
+          "note": "6.2 V8, 460 lb-ft",
+          "src": "https://www.kbb.com/chevrolet/silverado-1500-regular-cab/2014/"
+        },
+        "weight": {
+          "kg": 2449,
+          "lb": 5400,
+          "note": "Approximate; High Country crew 4WD"
+        },
+        "zero60": {
+          "sec": 5.8,
+          "kind": "estimated",
+          "note": "Period tests of 6.2 trucks ran high 5s"
+        },
+        "mpg": {
+          "combined": 17,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "6.2 4WD"
+        }
+      },
+      {
+        "name": "High Country",
+        "detail": "Chevrolet's first luxury trim — saddle-brown leather, chrome, the Denali answer"
+      },
+      {
+        "name": "Z71",
+        "detail": "The off-road package on LT and LTZ, from before the Trail Boss existed"
+      }
+    ],
+    "story": [
+      "The K2XX Silverado was Chevrolet consolidating what it already owned: a stiffer frame, an aluminum hood on a steel body, and the EcoTec3 engine family bringing direct injection to the small-block. In 2015 it posted 600,544 US sales — the nameplate's best year of the modern era.",
+      "A decade on it is the value core of the full-size market: CarPlay from 2016, parts support everywhere, and 2 known issues — AFM lifters and the 8-speed shudder — that are checkable, fixable, and priced into every honest listing."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A 2014 Silverado LTZ"},
+    "guide": {"url": "/fitdrive/guides/chevrolet-silverado/2014-2018/", "title": "The Chevrolet Silverado Buyer's Guide", "blurb": "The K2XX chapter: EcoTec3 engines, the 8-speed shudder, which trim, what to pay."},
+    "match": [
+      "Chevrolet Silverado",
+      "Chevy Silverado"
+    ],
+    "predecessor": {"name": "Chevrolet Silverado (GMT900)", "id": null},
+    "successor": {"name": "Chevrolet Silverado 1500 (fourth generation)", "id": "chevrolet-silverado-4th-gen"},
+    "alongside": [
+      {
+        "name": "GMC Sierra (K2XX)",
+        "id": "gmc-sierra-k2xx"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-silverado-ev",
+    "family": {"id": "chevrolet-silverado-4th-gen", "name": "Chevrolet Silverado 1500 (fourth generation)"},
+    "name": "Chevrolet Silverado EV",
+    "aka": [
+      "Silverado EV WT",
+      "Silverado EV RST",
+      "Silverado EV LT",
+      "Silverado EV Trail Boss",
+      "Silverado Electric"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Factory ZERO, Detroit-Hamtramck)",
+    "country": "United States",
+    "years": "2024–present",
+    "start": 2024,
+    "end": null,
+    "shop": null,
+    "body": "Full-size electric pickup on GM's Ultium platform, with a pass-through MidGate and a front eTrunk",
+    "engine": "Dual electric motors; up to about 205 kWh of battery",
+    "drive": "e4WD",
+    "gearbox": "Single-speed",
+    "quick": "GM's first electric Chevy truck: an Ultium skateboard with a MidGate, a front trunk, and — in 492-mile Max Range form — the longest EPA range of any electric pickup in America.",
+    "specsFor": "2025 Silverado EV RST Max Range",
+    "power": {"hp": 754, "note": "785 lb-ft in Wide Open Watts mode", "src": "https://news.gm.com/home.detail.html/Pages/news/us/en/2024/oct/1007-silveradoev.html"},
+    "weight": {"kg": 3992, "lb": 8800, "note": "Curb weight, approximate — RST Max Range"},
+    "zero60": {"sec": 4.5, "kind": "claimed", "note": "GM's figure in Wide Open Watts mode", "src": "https://www.cargurus.com/Cars/articles/2025-chevrolet-silverado-ev-pricing-specs-release-date"},
+    "top": {"mph": 110, "kind": "estimated", "note": "Governed, as EV trucks are"},
+    "mpg": {"combined": 64, "unit": "mpge", "kind": "epa", "note": "RST Max Range; EPA range 460 miles — the 2026 WT Max Range reaches 493", "src": "https://www.kbb.com/chevrolet/silverado-ev/2025/"},
+    "built": {"count": 11275, "approx": true, "note": "US sales, 2025 calendar year", "src": "https://en.wikipedia.org/wiki/Chevrolet_Silverado_EV"},
+    "versions": [
+      {
+        "name": "RST Max Range",
+        "detail": "754 hp in Wide Open Watts, 460 miles of EPA range, 12,500-lb towing"
+      },
+      {
+        "name": "WT Max Range",
+        "detail": "The range king — 492 EPA miles, the longest of any electric truck sold in America",
+        "power": {
+          "hp": 510,
+          "note": "Work Truck tune"
+        },
+        "mpg": {
+          "combined": 65,
+          "unit": "mpge",
+          "kind": "epa",
+          "note": "EPA range 492 miles"
+        }
+      },
+      {
+        "name": "LT (2025–)",
+        "detail": "The family trim — up to 410 miles Extended Range"
+      },
+      {
+        "name": "Trail Boss (2026–)",
+        "detail": "The lifted one — it joined as the RST bowed out, up to 725 hp in Max Range form"
+      }
+    ],
+    "story": [
+      "The Silverado EV was GM's first electric Chevy truck, launched for 2024 on the Ultium skateboard with a MidGate pass-through that swallows 9-foot lumber and a front trunk where the engine used to be.",
+      "Its headline is range: with the roughly 205-kWh Max Range battery, a Work Truck carries an EPA-estimated 492 miles — the longest of any electric pickup sold in America. Sales are still a rounding error against the gas truck, which makes used examples rare but sharply depreciated."
+    ],
+    "photo": null,
+    "guide": {"url": "/fitdrive/guides/chevrolet-silverado/hd-and-ev/", "title": "The Chevrolet Silverado Buyer's Guide", "blurb": "The EV chapter: trims, the 492-mile Max Range, and the honest caveats."},
+    "match": [
+      "Silverado EV",
+      "Chevrolet Silverado EV"
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "GMC Sierra EV",
+        "id": "gmc-sierra-ev"
+      },
+      {
+        "name": "Ford F-150 Lightning",
+        "id": "ford-f-150-lightning"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-ck-action-line",
+    "family": null,
+    "name": "Chevrolet C/K (Action Line)",
+    "aka": [
+      "C10",
+      "K10",
+      "C/K second generation",
+      "Chevrolet Cheyenne",
+      "Action Line"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors",
+    "country": "United States",
+    "years": "1967–1972",
+    "start": 1967,
+    "end": 1972,
+    "shop": null,
+    "quick": "The truck that made pickups pretty: the 1967–1972 Action Line C/K, whose 1971 Cheyenne trim started the comfortable-truck idea — and whose values now embarrass muscle cars.",
+    "body": "Pickups and chassis cabs — the glasshouse cab and coke-bottle bedside line collectors argue about",
+    "engine": "250 and 292 sixes; 307, 327, 350 and 396/402 V8s",
+    "drive": "Rear-wheel drive (C) or 4-wheel drive (K)",
+    "gearbox": "3- and 4-speed manuals; 2- and 3-speed automatics",
+    "specsFor": "1970 C10 350 V8",
+    "power": {"hp": 255, "note": "350 V8, gross rating of the era"},
+    "weight": {"kg": 1724, "lb": 3800, "note": "Curb weight, approximate"},
+    "zero60": {"na": "No period figure worth quoting — nobody timed work trucks in 1970"},
+    "top": {"na": "No published figure"},
+    "mpg": {"na": "Pre-EPA era"},
+    "built": {"na": "GM published no model-line total; survivors are the market"},
+    "versions": [
+      {
+        "name": "C10 / K10",
+        "detail": "Half-ton, 2WD or 4WD — the collector core"
+      },
+      {
+        "name": "CST (1967–)",
+        "detail": "Custom Sport Truck — the first whisper of the comfortable pickup"
+      },
+      {
+        "name": "Cheyenne (1971–)",
+        "detail": "The trim that named the idea: carpet, trim, comfort in a work truck"
+      }
+    ],
+    "story": [
+      "The 1967–1972 C/K — the Action Line — is the truck that made pickups pretty: a lower stance, a glasshouse cab, and bedsides with an actual waistline. Mid-run, Chevrolet discovered the idea that would eventually produce the High Country: the CST package, then the 1971 Cheyenne, put carpet and comfort in a vehicle built for hay.",
+      "Half a century on it is blue-chip Americana. Clean short-bed C10s trade like muscle cars, the aftermarket supports every nut and bolt, and the era's simplicity — straight axles, small-blocks, points ignition — is the whole appeal."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A 1969–1972 C10 in two-tone green"},
+    "match": [
+      "C10",
+      "Action Line"
+    ],
+    "predecessor": null,
+    "successor": {"name": "Chevrolet C/K (square body)", "id": "chevrolet-ck-square-body"},
+    "alongside": []
+  },
+  {
+    "id": "chevrolet-ck-square-body",
+    "family": null,
+    "name": "Chevrolet C/K (square body)",
+    "aka": [
+      "Square body",
+      "C/K third generation",
+      "Rounded Line",
+      "C10 Silverado",
+      "K10 Silverado"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors",
+    "country": "United States",
+    "years": "1973–1987",
+    "start": 1973,
+    "end": 1987,
+    "shop": null,
+    "quick": "Fifteen years of one truck — the 1973–1987 square body, where the Silverado name was born as a trim level in 1975 and the youngest examples are now 40-year-old classics.",
+    "body": "Pickups, chassis cabs, Blazer and Suburban kin — the longest-running C/K shape",
+    "engine": "250 and 292 sixes; 305, 350, 400 and 454 V8s; 6.2 diesel from 1982",
+    "drive": "Rear-wheel drive (C) or 4-wheel drive (K)",
+    "gearbox": "3- and 4-speed manuals; 3-speed and overdrive automatics",
+    "specsFor": "1977 K10 Silverado 350",
+    "power": {"hp": 165, "note": "350 V8, net rating of the era"},
+    "weight": {"kg": 1950, "lb": 4300, "note": "Curb weight, approximate; 4WD"},
+    "zero60": {"na": "No period figure worth quoting"},
+    "top": {"na": "No published figure"},
+    "mpg": {"na": "Figures of the era don't translate to modern method"},
+    "built": {"na": "GM published no model-line total across the 15-year run"},
+    "versions": [
+      {
+        "name": "Silverado (1975–)",
+        "detail": "Where the name began — the top trim before it was the truck"
+      },
+      {
+        "name": "Cheyenne / Scottsdale / Custom Deluxe",
+        "detail": "The ladder below it, in era-correct two-tones"
+      },
+      {
+        "name": "6.2 diesel (1982–)",
+        "detail": "The economy diesel — slow, durable, and the start of a long GM diesel story"
+      }
+    ],
+    "story": [
+      "The square body ran 15 years — 1973 to 1987 — the longest a C/K shape ever lasted, and somewhere in the middle of it the modern truck was invented: in 1975, Chevrolet needed a name for the plushest trim and chose Silverado. The badge spent 24 years as a trim level before becoming the truck itself in 1999.",
+      "Today the square body is the entry ticket to classic-truck ownership: built in the millions, supported by a complete reproduction-parts industry, and priced across the whole spectrum — from ‘5-figure patina farm trucks to restored Silverado-trim K10s that outsell the muscle cars they once hauled."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A square-body K10 in red and white"},
+    "match": [
+      "square body",
+      "Square-body"
+    ],
+    "predecessor": {"name": "Chevrolet C/K (Action Line)", "id": "chevrolet-ck-action-line"},
+    "successor": {"name": "Chevrolet C/K (GMT400)", "id": "chevrolet-ck-gmt400"},
+    "alongside": []
   }
 ];

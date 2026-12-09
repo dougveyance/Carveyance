@@ -42,7 +42,7 @@ Three earlier Sierras live in the Index, card by card: the [1988–1998 GMT400](
 
 ## The rivals
 
-The half-ton rivals have guides here: the [Ford F-150 guide](/fitdrive/guides/ford-f-150/) and the [Toyota Tundra guide](/fitdrive/guides/toyota-tundra/). The mechanical twin wears a bowtie — the [Chevrolet Silverado](/cars/chevrolet-silverado-4th-gen/) card carries the same bones at friendlier stickers — and the [Ram 1500](/cars/ram-1500-dt/) card completes the half-ton set. [See the current generations side by side](/cars/compare/?ids=gmc-sierra-t1xx,ford-f-series-14th-gen,toyota-tundra-xk70) with live Index data.
+The half-ton rivals have guides here: the [Ford F-150 guide](/fitdrive/guides/ford-f-150/) and the [Toyota Tundra guide](/fitdrive/guides/toyota-tundra/). The mechanical twin wears a bowtie — the [Chevrolet Silverado guide](/fitdrive/guides/chevrolet-silverado/) covers the same bones at friendlier stickers — and the [Ram 1500](/cars/ram-1500-dt/) card completes the half-ton set. [See the current generations side by side](/cars/compare/?ids=gmc-sierra-t1xx,ford-f-series-14th-gen,toyota-tundra-xk70) with live Index data.
 
 ## Sources
 

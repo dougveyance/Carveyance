@@ -20,6 +20,17 @@ GMC pared the 2024 lineup to 3 trims that read like a Sierra's, and because ever
 
 **Denali Ultimate**, new for 2026 at $64,795, stacks the Vader Chrome grille, full-leather massaging seats and standard Super Cruise on top. It is the first Acadia Ultimate, and it exists because Yukon buyers kept proving the ceiling is higher than GM thought. On every other trim Super Cruise is an option — and the Acadia was the first GMC to offer it on the whole range, so a used Elevation can have hands-free highway driving if the first owner ticked the box. Check for it; it transforms road trips and listings rarely headline it.
 
+## The 2026 ladder, priced
+
+| Trim | 2026 start, with delivery |
+|---|---|
+| Elevation | $45,595 |
+| AT4 | $54,195 |
+| Denali | $57,595 |
+| Denali Ultimate | $64,795 |
+
+Front-wheel drive is standard everywhere but the AT4; adding AWD costs $2,000 on the rest. The 2026 story is the Denali Ultimate — the Vader Chrome, 22-inch, massaging-seat flagship that replaces the old Denali Reserve package — while everything else gains a camera rearview mirror and carries over. Fair-purchase data runs $1,900–2,700 under these stickers, so the window price is, as usual on a GMC, where the conversation starts.
+
 ## Towing, and why the number matters
 
 Every properly equipped third-generation Acadia tows 5,000 lb (2,268 kg) — up from the 1,814-kg (4,000-lb) maximum of the 2017–2023 car — and from 2025 the Trailering Package is standard on all trims, so "properly equipped" stopped being a checkbox to hunt for. Payload runs about 758–770 kg (1,671–1,698 lb) depending on trim. In practice 5,000 lb covers the real family dock: 2 jet-skis, a pop-up camper, a small boat, a utility trailer with a lawn tractor. It will not cover a mid-size travel trailer with its tanks full, and buyers towing at the ceiling every weekend should be reading the [Yukon guide](/fitdrive/guides/gmc-yukon/) instead.

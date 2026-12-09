@@ -28,6 +28,10 @@ This is the widest gap on the page, and it is year-dependent on the old car. Thr
 
 To put any 2 head to head on one screen, use the side-by-side view: [compare the Acadia generations](/cars/compare/?ids=gmc-acadia-2nd-gen,gmc-acadia-3rd-gen).
 
+## The 5-year math
+
+Fuel is close to a wash — the old V6 and the new 2.5 turbo both live in the 20–23 mpg combined band, a difference of a tank or two a year. Insurance tracks price. So the ledger is the familiar one: the 2024-on car charges its remaining depreciation for the space and the screen, the 2017–2023 car charges a timing-chain-and-bulletin reserve when the file is thin, and a documented V6 Denali at today's prices is the cheapest luxury per dollar in the 3-row class — provided its folder is as thick as its options list.
+
 ## The verdict pattern
 
 Buy the 2017–2023 car if the third row is occasional, the budget is firm, and you'd quietly enjoy the quickest family crossover GMC ever built — with the oil records and the shift-to-park paperwork checked per [the checklist](../used-checklist/). Buy the 2024-on car if the third row and cargo hold work daily, if you tow near the old car's ceiling, or if Super Cruise would see weekly highway miles. And if the answer keeps coming up "both — more space *and* more pull," the honest next read is the [Yukon guide](/fitdrive/guides/gmc-yukon/), because that is the itch being described.

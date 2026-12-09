@@ -6,7 +6,7 @@ seo: Used GMC Acadia Buying Checklist: Timing Chains, 9-Speed Updates, Shift to 
 kicker: The paper trail · The known issues · The recall file
 dek: Acadia problems are mostly maintenance stories, not design flaws. The difference between a bargain and a project is a folder of receipts — here is what the folder needs to show, year by year and recall by recall.
 photo: ch5-hero
-stats: 3.6 V6 = the timing-chain engine, oil history is everything | 19-NA-206 = the shift-to-park bulletin | 23V334 = the air-bag recall still being repaired into 2025 | 2024– = zero recalls through late 2026
+stats: 3.6 V6 = the timing-chain engine, oil history is everything | 19-NA-206 = the shift-to-park bulletin | 23V334 = the air-bag recall still being repaired into 2025 | 2024–25 = model years with zero recalls
 ---
 Start with whichever engine you are buying. The 3.6 V6 (2017–2023) is a strong, proven unit with one well-known sensitivity: its timing chains stretch early when oil changes ran long, announced by a rattle at cold start and a check-engine light with cam-correlation codes. An engine with documented 5,000-to-7,500-mile oil intervals almost never has the problem; an engine with gaps in the history is priced accordingly or walked away from. The 2.0 turbo (2020–2023) and the 2024-on 2.5 turbo want the same discipline plus clean coolant history, and the 2.5 is new enough that its long-term record is still accumulating — which is an argument for the remaining factory powertrain warranty on 2024-plus cars.
 

@@ -24,6 +24,10 @@ For a used buyer, the choices are the generation, the trim, the seating layout a
 | Third generation | 2016–2022 | 280 hp | 21 to 23 mpg | LX $30,595 for 2017 ($42,000 in 2026 dollars) |
 | Fourth generation | 2023–2026 | 285 hp | 20 to 22 mpg | Sport $39,150 for 2023 ($43,200 in 2026 dollars) |
 
+## The classics, 2003–2015
+
+Two earlier Pilots live in the Index, card by card: the [2003–2008 original](/cars/honda-pilot-1st-gen/) that brought Honda into the 3-row game, and the [2009–2015 second generation](/cars/honda-pilot-2nd-gen/) with the boxed fenders half the youth soccer leagues of America grew up in. FitDrive's shop links cover roughly the last decade of vehicles, so the early cars are a private-market hunt — the cards carry each era.
+
 ## The rivals
 
 The 3-row rivals have guides here: the [Toyota Highlander guide](/fitdrive/guides/toyota-highlander/) and the [Ford Explorer guide](/fitdrive/guides/ford-explorer/). [See the current generations side by side](/cars/compare/?ids=honda-pilot-4th-gen,toyota-highlander-xu70,ford-explorer-6th-gen) with live Index data.

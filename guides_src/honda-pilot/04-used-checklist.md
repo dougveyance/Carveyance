@@ -28,6 +28,10 @@ Decode the VIN to confirm the year, the trim and whether it has all-wheel drive.
 | 2025 | Black Edition returns | Third-row seat belt (25V056). Fuel filler neck (24V900). Brake pedal pin (25V391) |
 | 2026 | Refresh: 12.3-inch screen | Rear subframe bolts (26V424) |
 
+## The hour, in order
+
+Start cold, hood up: listen for the knock that triggers the rod-bearing recall on 2016 and 2018–2019 engines, before anything warms. Then the service file — the timing-belt invoice and the transmission updates are the 2 pages that move the price. Then the drive: stop-and-go for shift quality, a highway cruise for judder, tight slow turns on an all-wheel-drive car, the steering's weight on a 2023–2025. Then the VIN at NHTSA — this is a model line with a long recall list, and every repair on it is free if it's done. Then the paper. The order matters because the Pilot's expensive problems all announce themselves in the first 10 minutes, cold.
+
 ## The test drive
 
 Start the engine from cold and listen for knocking or rattles, then again once it's warm. A knock that rises with engine speed on a 2016 or 2018–2019 Pilot needs a dealer's look under the connecting rod bearing recall. Drive in stop-and-go traffic and at highway speed: shifts should be smooth, with no flare, clunk or shudder, and the 6-speed shouldn't judder as it settles into a cruise. Reverse and park slowly, and make a few tight turns on an all-wheel-drive car, listening for groaning. Check the steering for heavy or sticky spots on a 2023–2025 car.

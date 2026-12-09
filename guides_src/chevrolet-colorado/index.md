@@ -20,7 +20,7 @@ There is no universal winner here, and this guide doesn't pretend otherwise. A 2
 
 |  | 2017–2022 | 2023–2026 |
 |---|---|---|
-| Base engine | 2.5 four, 200 hp | 2.7 Turbo, 237 hp |
+| Base engine | 2.5 four, 200 hp | 2.7 Turbo, 237 hp (2023–24 only) |
 | Mid engine | 3.6 V6, 308 hp | 2.7 Turbo Plus, 310 hp / 391 lb-ft |
 | Top engine | 2.8 Duramax diesel, 181 hp / 369 lb-ft | 2.7 TurboMax, 310 hp / 430 lb-ft |
 | Gearboxes | 6-speed; 8-speed with the V6 | 8-speed |

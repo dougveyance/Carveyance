@@ -18,13 +18,13 @@ At operating temperature, hold a light throttle on smooth pavement at a range of
 
 ## The new generation's own diligence
 
-Newer trucks deserve a different kind of care. In **February 2024** GM temporarily paused sales of certain new 2024 Colorado and Canyon trucks over intermittent software-quality concerns, and described a software remedy. A delivery stop is not proof of a permanent defect in every example, but it is a reminder to confirm the exact truck received the applicable updates. GM also published an **emissions recall** involving fuel-injector flow-rate control on certain 2023 2.7-liter trucks, with later service material covering some 2023–2024 vehicles. Emissions campaigns and safety recalls are different categories, and neither should be represented as a universal engine failure. Check the VIN with NHTSA and a Chevrolet dealer, and get a printed campaign-completion record.
+Newer trucks deserve a different kind of care. In **February 2024** GM temporarily paused sales of new 2024 Colorado and Canyon trucks — about 15,000 of them — over intermittent software-quality issues found in validation, and said a fix had already been identified and was shipping. Two qualifiers matter to a used buyer: GM stated the issue did not affect 2023 trucks on dealer lots or already in customers’ hands, and no recall was planned. A delivery stop is not proof of a permanent defect in any example you are looking at, but it is a reminder to confirm the exact truck received the applicable updates. GM also published an **emissions recall** involving fuel-injector flow-rate control on certain 2023 2.7-liter trucks, with later service material covering some 2023–2024 vehicles. Emissions campaigns and safety recalls are different categories, and neither should be represented as a universal engine failure. Check the VIN with NHTSA and a Chevrolet dealer, and get a printed campaign-completion record.
 
 Before you buy, run the screen through its paces: startup, cameras, phone pairing, connected functions, climate and any off-road displays. Test the 4WD system somewhere safe. Watch for battery trouble and odd warning messages. A software update can solve a specific issue; a vague assurance that "the computer just needs a reset" is not documentation.
 
 ## The diesel conversation
 
-On a 2.8 Duramax, add DEF-system diagnostics, emissions-related codes, fuel-filter history and any evidence of regeneration or aftertreatment complaints. Ask directly whether the truck has been tuned or had emissions equipment removed — modified systems introduce legal and repair problems that outlive the seller. A diesel bought for short trips and deferred service is the worst version of this truck.
+On a 2017–2022 2.8 Duramax — the diesel belongs to the old generation only — add DEF-system diagnostics, emissions-related codes, fuel-filter history and any evidence of regeneration or aftertreatment complaints. Ask directly whether the truck has been tuned or had emissions equipment removed — modified systems introduce legal and repair problems that outlive the seller. A diesel bought for short trips and deferred service is the worst version of this truck.
 
 ## The hour, in order
 
@@ -39,3 +39,5 @@ There isn't a defensible single answer, and the lists that claim otherwise are g
 - [GM bulletin 18-NA-177: 8-speed torque-converter shudder](https://static.nhtsa.gov/odi/tsbs/2019/MC-10158827-9999.pdf)
 - [NHTSA: VIN-based safety recall lookup](https://www.nhtsa.gov/recalls)
 - [Chevrolet Colorado recall campaigns — NHTSA data via Cars.com](https://www.cars.com/research/chevrolet-colorado/recalls/)
+- [Reuters: GM pauses 2024 Colorado and Canyon sales over software quality](https://www.aol.com/news/gm-pauses-sales-mid-size-161559464.html)
+- [Kelley Blue Book: what the midsize-truck sales pause covered](https://www.kbb.com/car-news/gm-pauses-sales-of-midsize-trucks-to-fix-software-problem)

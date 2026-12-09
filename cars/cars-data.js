@@ -46025,7 +46025,7 @@ const CARS_INDEX = [
   "body": "Full-size half-ton pickup — stiffer frame, aluminum hood, quieter cabs",
   "engine": "EcoTec3 4.3 V6, 5.3 V8, 6.2 V8 — all direct-injected with cylinder deactivation",
   "country": "United States / Mexico",
-  "quick": "",
+  "quick": "The K2XX Silverado brought the EcoTec3 small-blocks and invented the High Country — and its 2015 total of 600,544 US sales is the nameplate's best year of the modern era.",
   "articles": [
    "industry-brief-2026-11-30",
    "industry-brief-2026-10-26",
@@ -46059,7 +46059,7 @@ const CARS_INDEX = [
   "z60": {
    "sec": 6.7,
    "kind": "tested",
-   "note": "Car and Driver, 5.3 crew cab"
+   "note": "Car and Driver's 2014 test of the 5.3 crew cab — the engine carried through 2018 unchanged"
   },
   "top": {
    "mph": 110,
@@ -46111,7 +46111,7 @@ const CARS_INDEX = [
   "body": "Full-size electric pickup on GM's Ultium platform, with a pass-through MidGate and a front eTrunk",
   "engine": "Dual electric motors; up to about 205 kWh of battery",
   "country": "United States",
-  "quick": "",
+  "quick": "GM's first electric Chevy truck: an Ultium skateboard with a MidGate, a front trunk, and — in 492-mile Max Range form — the longest EPA range of any electric pickup in America.",
   "articles": [
    "industry-brief-2026-11-09",
    "the-cybertruck-is-ending"

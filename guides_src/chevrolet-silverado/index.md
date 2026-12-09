@@ -1,7 +1,7 @@
 ---
 title: Chevrolet Silverado Buyer's Guide
 seo: Chevrolet Silverado Buyer's Guide (2014–2026): K2XX vs T1XX, Which Engine, HD and EV, Known Problems
-dek: Half a million a year, every year, for a quarter century. The Silverado is the volume answer to the truck question — and because it shares every bone with the GMC Sierra at friendlier stickers, it's where the value shops first.
+dek: Half a million trucks a year, every single year since 2014. The Silverado is the volume answer to the truck question — and because it shares every bone with the GMC Sierra at friendlier stickers, it's where the value shops first.
 photo: hub-hero
 ---
 The Silverado is the truck America actually buys when it isn't buying an F-150 — 581,002 of them in 2025 alone, and no calendar year below 520,000 since 2014. It's Chevrolet's best-selling vehicle by a mile, and together with its GMC Sierra twin it made GM the full-size pickup leader for the 6th straight year, with their best combined sales in 20 years. The formula hasn't changed: the 2014–2018 K2XX generation brought the direct-injection EcoTec3 V8s and invented the High Country luxury trim, and the 2019-on T1XX added the 2.7 turbo, a 30-mpg-highway Duramax diesel, the lifted Trail Boss line and, from 2022, the ZR2 flagship. Above and beyond sit heavy-duty trucks towing up to 36,000 lb (16,329 kg) and an electric Silverado that goes farther on a charge — up to 492 miles — than any other electric truck sold in America.
@@ -36,9 +36,9 @@ This guide has 7 chapters — the 2 generations of 1500, beds and payload, the t
 
 To see the generations head to head on one screen, [compare them side by side](/cars/compare/?ids=chevrolet-silverado-3rd-gen,chevrolet-silverado-4th-gen).
 
-## The classics, 1988–2013
+## The classics, 1988–1998
 
-The earlier trucks live in the Index: the [1988–1998 C/K GMT400](/cars/chevrolet-ck-gmt400/) — the square-body heir the internet calls the OBS Chevy, 454 SS included. FitDrive's shop links cover roughly the last decade of trucks, so the early ones are a private-market hunt — the cards carry each era.
+The earlier trucks live in the Index: the [1988–1998 C/K GMT400](/cars/chevrolet-ck-gmt400/) — the square-body heir the internet calls the OBS Chevy, 454 SS included. The GMT800 and GMT900 eras between it and this guide will join the Index as their cards are built. FitDrive's shop links cover roughly the last decade of trucks, so the early ones are a private-market hunt — the cards carry each era.
 
 ## The rivals
 

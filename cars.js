@@ -70853,10 +70853,11 @@ const CARS = [
     "engine": "EcoTec3 4.3 V6, 5.3 V8, 6.2 V8 — all direct-injected with cylinder deactivation",
     "drive": "Rear-wheel drive; 4-wheel drive",
     "gearbox": "6-speed automatic; 8-speed with the 6.2 from 2015",
+    "quick": "The K2XX Silverado brought the EcoTec3 small-blocks and invented the High Country — and its 2015 total of 600,544 US sales is the nameplate's best year of the modern era.",
     "specsFor": "2016 Silverado LT 5.3 crew cab 4WD",
     "power": {"hp": 355, "note": "5.3 EcoTec3, 383 lb-ft", "src": "https://www.kbb.com/chevrolet/silverado-1500-regular-cab/2014/"},
     "weight": {"kg": 2404, "lb": 5300, "note": "Approximate; crew cab 4WD"},
-    "zero60": {"sec": 6.7, "kind": "tested", "note": "Car and Driver, 5.3 crew cab", "src": "https://www.caranddriver.com/reviews/a15112358/2014-chevrolet-silverado-1500-53l-4x4-test-review/"},
+    "zero60": {"sec": 6.7, "kind": "tested", "note": "Car and Driver's 2014 test of the 5.3 crew cab — the engine carried through 2018 unchanged", "src": "https://www.caranddriver.com/reviews/a15112358/2014-chevrolet-silverado-1500-53l-4x4-test-review/"},
     "top": {"mph": 110, "kind": "estimated", "note": "Governed"},
     "mpg": {"combined": 18, "unit": "mpg", "kind": "epa", "note": "5.3 4WD, 16 city / 22 highway", "src": "https://www.kbb.com/chevrolet/silverado-1500-regular-cab/2014/"},
     "built": {"count": 2866621, "approx": true, "note": "US Silverado sales, 2014–2018 calendar years, HD included — GM reports them together", "src": "https://www.goodcarbadcar.net/chevrolet-silverado-sales-figures/"},
@@ -70891,7 +70892,7 @@ const CARS = [
         }
       },
       {
-        "name": "High Country (2014–)",
+        "name": "High Country",
         "detail": "Chevrolet's first luxury trim — saddle-brown leather, chrome, the Denali answer"
       },
       {
@@ -70939,6 +70940,7 @@ const CARS = [
     "engine": "Dual electric motors; up to about 205 kWh of battery",
     "drive": "e4WD",
     "gearbox": "Single-speed",
+    "quick": "GM's first electric Chevy truck: an Ultium skateboard with a MidGate, a front trunk, and — in 492-mile Max Range form — the longest EPA range of any electric pickup in America.",
     "specsFor": "2025 Silverado EV RST Max Range",
     "power": {"hp": 754, "note": "785 lb-ft in Wide Open Watts mode", "src": "https://news.gm.com/home.detail.html/Pages/news/us/en/2024/oct/1007-silveradoev.html"},
     "weight": {"kg": 3992, "lb": 8800, "note": "Curb weight, approximate — RST Max Range"},

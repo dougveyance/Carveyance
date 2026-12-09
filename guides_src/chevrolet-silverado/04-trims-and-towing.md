@@ -4,7 +4,7 @@ nav: Trims & towing
 title: Nine Rungs and a Hitch
 seo: 2026 Chevrolet Silverado Trim Levels Compared: WT to ZR2 Prices, Trail Boss vs LTZ, Towing Guide
 kicker: The ladder · WT to ZR2, $36,900 to $71,800
-dek: Nine trims, 4 engines, a $35,000 spread. The Silverado ladder looks baffling from the street and sorts itself in about 3 decisions — work or family, pavement or not, and how much leather.
+dek: Nine trims, 4 engines, a $34,900 spread. The Silverado ladder looks baffling from the street and sorts itself in about 3 decisions — work or family, pavement or not, and how much leather.
 photo: ch4-hero
 stats: 9 = trims, WT to ZR2 | $36,900 = 2026 WT start, before destination | 13,300 lb = max tow (6,033 kg) | ~8% = median real-world discount off sticker
 ---

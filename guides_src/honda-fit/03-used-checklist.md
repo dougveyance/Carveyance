@@ -42,6 +42,8 @@ On a manual, check the clutch: it should take up smoothly, without slipping or j
 - **2020:** 24V064, and **2018–2020:** 26V332, a front passenger seat sensor that may not detect an occupant correctly, which can affect the passenger air bag.
 - **Every year:** run the VIN at [NHTSA's recall lookup](https://www.nhtsa.gov/recalls), ask a Honda dealer for any open campaigns, and ask the seller for proof that each repair was done.
 
+**The one not to confuse.** The Fit recall people talk about most is the driveshaft-corrosion campaign — and it covers **2007–2014** cars, which are older than anything in this guide. A seller who says every Fit recall has been done may be thinking of that one, on a car it never applied to. It is not a substitute for the fuel-pump and camera campaigns above, and those are the ones that matter on a 2017–2020 Fit. Check the specific VIN rather than the model's reputation.
+
 ## What it costs to run
 
 The Fit is cheap to fuel: at 12,000 miles a year, an LX with the CVT at 36 mpg uses about 333 gallons, and a manual at 31 mpg about 387. The LX has 15-inch wheels and the other trims 16-inch wheels, so tires for an LX usually cost less. Follow the Maintenance Minder for oil, fluid and filter changes, and keep the receipts.

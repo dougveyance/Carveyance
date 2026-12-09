@@ -15652,7 +15652,11 @@ const CARS_INDEX = [
    "id": "honda-civic-2nd-gen",
    "name": "Honda Civic (second generation)"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/honda-civic-1st-gen.jpg?v=02c618d8",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "honda-civic-2nd-gen",
@@ -15789,7 +15793,11 @@ const CARS_INDEX = [
    "id": "honda-civic-4th-gen",
    "name": "Honda Civic (fourth generation)"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/honda-civic-3rd-gen.jpg?v=6fd03228",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "honda-civic-4th-gen",
@@ -15858,7 +15866,11 @@ const CARS_INDEX = [
    "id": "honda-civic-5th-gen",
    "name": "Honda Civic (fifth generation)"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/honda-civic-4th-gen.jpg?v=3e7473eb",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "honda-civic-5th-gen",
@@ -15929,7 +15941,11 @@ const CARS_INDEX = [
    "id": "honda-civic-6th-gen",
    "name": "Honda Civic (sixth generation)"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/honda-civic-5th-gen.jpg?v=d6230bbb",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "honda-civic-6th-gen",
@@ -16000,7 +16016,11 @@ const CARS_INDEX = [
    "id": "honda-civic-7th-gen",
    "name": "Honda Civic (seventh generation)"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/honda-civic-6th-gen.jpg?v=563d1342",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "honda-civic-7th-gen",
@@ -16071,7 +16091,11 @@ const CARS_INDEX = [
    "id": "honda-civic-8th-gen",
    "name": "Honda Civic (eighth generation)"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/honda-civic-7th-gen.jpg?v=bfde54da",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "honda-civic-8th-gen",
@@ -16142,7 +16166,11 @@ const CARS_INDEX = [
    "id": "honda-civic-9th-gen",
    "name": "Honda Civic (ninth generation)"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/honda-civic-8th-gen.jpg?v=05f66c9e",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "honda-civic-9th-gen",
@@ -16213,7 +16241,11 @@ const CARS_INDEX = [
    "id": "honda-civic-10th-gen",
    "name": "Honda Civic (tenth generation)"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/honda-civic-9th-gen.jpg?v=cd62c62e",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "honda-civic-10th-gen",
@@ -16422,7 +16454,10 @@ const CARS_INDEX = [
   },
   "built": null,
   "alongside": [],
-  "prev": null,
+  "prev": {
+   "id": "honda-civic-si-9th-gen",
+   "name": "Honda Civic Si (ninth generation)"
+  },
   "next": {
    "id": "honda-civic-si-11th-gen",
    "name": "Honda Civic Si (eleventh generation)"
@@ -16623,7 +16658,11 @@ const CARS_INDEX = [
    "id": "honda-civic-type-r-fd2-fn2",
    "name": "Honda Civic Type R (FD2 and FN2)"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/honda-civic-type-r-ep3.jpg?v=226ff9d6",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "honda-civic-type-r-fd2-fn2",
@@ -19209,7 +19248,11 @@ const CARS_INDEX = [
    "id": "honda-prelude-2nd-gen",
    "name": "Honda Prelude (second generation)"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/honda-prelude-1st-gen.jpg?v=c56afeac",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "honda-prelude-2nd-gen",
@@ -19277,7 +19320,11 @@ const CARS_INDEX = [
    "id": "honda-prelude-3rd-gen",
    "name": "Honda Prelude (third generation)"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/honda-prelude-2nd-gen.jpg?v=3c1252e5",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "honda-prelude-3rd-gen",
@@ -19346,7 +19393,11 @@ const CARS_INDEX = [
    "id": "honda-prelude-4th-gen",
    "name": "Honda Prelude (fourth generation)"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/honda-prelude-3rd-gen.jpg?v=dc92b25b",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "honda-prelude-4th-gen",
@@ -19416,7 +19467,11 @@ const CARS_INDEX = [
    "id": "honda-prelude-5th-gen",
    "name": "Honda Prelude (fifth generation)"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/honda-prelude-4th-gen.jpg?v=d55c323a",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "honda-prelude-5th-gen",
@@ -19483,7 +19538,11 @@ const CARS_INDEX = [
    "id": "honda-prelude-6th-gen",
    "name": "Honda Prelude (sixth generation)"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/honda-prelude-5th-gen.jpg?v=8c24b04b",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "honda-prelude-6th-gen",
@@ -36081,12 +36140,12 @@ const CARS_INDEX = [
    }
   ],
   "prev": {
-   "id": null,
+   "id": "honda-crx-1st-gen",
    "name": "Honda CRX (first generation)"
   },
   "next": {
-   "id": null,
-   "name": "Honda CR-X del Sol"
+   "id": "honda-civic-del-sol",
+   "name": "Honda Civic del Sol"
   },
   "photo": {
    "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/1990_Honda_CRX_VTEC.jpg/960px-1990_Honda_CRX_VTEC.jpg",
@@ -46272,6 +46331,473 @@ const CARS_INDEX = [
   },
   "photo": {
    "card": "/assets/images/cars/chevrolet-ck-square-body.jpg?v=64e326ba",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "honda-crx-1st-gen",
+  "name": "Honda CRX (first generation)",
+  "aka": [
+   "Civic CRX",
+   "CRX Si",
+   "CRX HF",
+   "Ballade Sports CR-X"
+  ],
+  "make": "Honda",
+  "maker": "Honda",
+  "years": "1984–1987",
+  "start": 1984,
+  "body": "2-seat sport hatchback on third-generation Civic bones",
+  "engine": "1.3- and 1.5-liter 4-cylinders; PGM-FI on the Si",
+  "country": "Japan",
+  "quick": "Honda’s 2-seat lightweight on third-gen Civic bones: the 1,840-lb fuel-injected Si taught America the letters, and the HF chased 50-mpg stickers.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "5-speed manual; automatic on base cars",
+  "specsFor": "1985 CRX Si",
+  "guide": null,
+  "shop": null,
+  "hp": 91,
+  "kg": 835,
+  "kgNote": "Curb weight, approximate — the whole point",
+  "lbs": 1840,
+  "z60": {
+   "sec": 8.5,
+   "kind": "estimated",
+   "note": "Period tests ran mid-8s"
+  },
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": "honda-civic-3rd-gen",
+    "name": "Honda Civic (third generation)"
+   }
+  ],
+  "prev": null,
+  "next": {
+   "id": "honda-crx-2nd-gen",
+   "name": "Honda CRX (second generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/honda-crx-1st-gen.jpg?v=a939f462",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "honda-civic-del-sol",
+  "name": "Honda Civic del Sol",
+  "aka": [
+   "del Sol",
+   "CR-X del Sol",
+   "del Sol Si",
+   "del Sol VTEC"
+  ],
+  "make": "Honda",
+  "maker": "Honda",
+  "years": "1993–1997",
+  "start": 1993,
+  "body": "2-seat targa with a trunk that stores its own roof panel",
+  "engine": "1.5 (S), 1.6 (Si), and the 1.6 DOHC VTEC B16A3 (VTEC)",
+  "country": "Japan",
+  "quick": "The targa that replaced the CRX — heavier, softer, happier — redeemed from 1994 by the 160-hp B16A3 VTEC with a mandatory 5-speed.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "5-speed manual; 4-speed automatic on S and Si",
+  "specsFor": "1994 del Sol VTEC",
+  "guide": null,
+  "shop": null,
+  "hp": 160,
+  "kg": 1088,
+  "kgNote": "Curb weight, approximate",
+  "lbs": 2400,
+  "z60": {
+   "sec": 7.3,
+   "kind": "estimated",
+   "note": "Period tests of the VTEC ran low 7s"
+  },
+  "top": {
+   "mph": 125,
+   "kind": "estimated",
+   "note": "Period figure"
+  },
+  "mpg": {
+   "combined": 26,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "estimated",
+   "note": "VTEC, 5-speed — the S and Si rated higher"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "honda-civic-5th-gen",
+    "name": "Honda Civic (fifth generation)"
+   }
+  ],
+  "prev": {
+   "id": "honda-crx-2nd-gen",
+   "name": "Honda CRX (second generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/honda-civic-del-sol.jpg?v=ad4b0dd3",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "honda-civic-si-em1",
+  "name": "Honda Civic Si (EM1)",
+  "aka": [
+   "1999 Civic Si",
+   "EM1",
+   "Civic Si coupe B16"
+  ],
+  "make": "Honda",
+  "maker": "Honda",
+  "years": "1999–2000",
+  "start": 1999,
+  "body": "Compact 2-door coupe",
+  "engine": "1.6-liter DOHC VTEC (B16A2)",
+  "country": "Canada (Alliston, Ontario)",
+  "quick": "Two model years, one 160-hp B16 screaming to 100 hp per liter — the EM1 is the American Si the faithful canonized, and clean ones now price like it.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "5-speed manual only",
+  "specsFor": "1999 Civic Si coupe",
+  "guide": null,
+  "shop": null,
+  "hp": 160,
+  "kg": 1180,
+  "kgNote": "Curb weight, approximate",
+  "lbs": 2601,
+  "z60": {
+   "sec": 7.1,
+   "kind": "tested",
+   "note": "Period magazine tests ran low 7s"
+  },
+  "top": {
+   "mph": 127,
+   "kind": "estimated",
+   "note": "Period figure"
+  },
+  "mpg": {
+   "combined": 26,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "estimated",
+   "note": "EPA-era figures, 5-speed"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "honda-civic-6th-gen",
+    "name": "Honda Civic (sixth generation)"
+   },
+   {
+    "id": "honda-civic-type-r-ek9",
+    "name": "Honda Civic Type R (EK9)"
+   }
+  ],
+  "prev": null,
+  "next": {
+   "id": "honda-civic-si-ep3",
+   "name": "Honda Civic Si (EP3)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/honda-civic-si-em1.jpg?v=b1140117",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "honda-civic-si-ep3",
+  "name": "Honda Civic Si (EP3)",
+  "aka": [
+   "2002 Civic Si",
+   "EP3",
+   "Civic Si hatchback"
+  ],
+  "make": "Honda",
+  "maker": "Honda (Swindon, England)",
+  "years": "2002–2005",
+  "start": 2002,
+  "body": "Compact 3-door hatchback — the only hatchback Si",
+  "engine": "2.0-liter DOHC i-VTEC (K20A3)",
+  "country": "United Kingdom",
+  "quick": "The only hatchback Si: Swindon-built beside the European Type R, dash shifter, K-series torque — the forum argument history decided in its favor.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "5-speed manual, shifter on the dash",
+  "specsFor": "2002 Civic Si",
+  "guide": null,
+  "shop": null,
+  "hp": 160,
+  "kg": 1245,
+  "kgNote": "Curb weight, approximate",
+  "lbs": 2744,
+  "z60": {
+   "sec": 6.9,
+   "kind": "tested",
+   "note": "Period magazine tests"
+  },
+  "top": {
+   "mph": 127,
+   "kind": "estimated",
+   "note": "Period figure"
+  },
+  "mpg": {
+   "combined": 26,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "estimated",
+   "note": "EPA-era figures"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "honda-civic-7th-gen",
+    "name": "Honda Civic (seventh generation)"
+   },
+   {
+    "id": "honda-civic-type-r-ep3",
+    "name": "Honda Civic Type R (EP3)"
+   }
+  ],
+  "prev": {
+   "id": "honda-civic-si-em1",
+   "name": "Honda Civic Si (EM1)"
+  },
+  "next": {
+   "id": "honda-civic-si-8th-gen",
+   "name": "Honda Civic Si (eighth generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/honda-civic-si-ep3.jpg?v=cb857390",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "honda-civic-si-8th-gen",
+  "name": "Honda Civic Si (eighth generation)",
+  "aka": [
+   "2006–2011 Civic Si",
+   "FG2",
+   "FA5",
+   "Civic Si sedan"
+  ],
+  "make": "Honda",
+  "maker": "Honda (Alliston, Ontario)",
+  "years": "2006–2011",
+  "start": 2006,
+  "body": "2-door coupe (FG2); 4-door sedan (FA5) from 2007",
+  "engine": "2.0-liter DOHC i-VTEC (K20Z3)",
+  "country": "Canada",
+  "quick": "The Si’s naturally aspirated peak: 197 hp at 7,800 rpm, an 8,000-rpm redline, the first 6-speed and standard LSD — in coupe and, from 2007, sedan form.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "6-speed manual with a standard limited-slip differential — both firsts for the Si",
+  "specsFor": "2006 Civic Si coupe",
+  "guide": null,
+  "shop": null,
+  "hp": 197,
+  "kg": 1305,
+  "kgNote": "Curb weight, approximate; the sedan adds about 60 lb",
+  "lbs": 2877,
+  "z60": {
+   "sec": 6.7,
+   "kind": "tested",
+   "note": "Period magazine tests"
+  },
+  "top": {
+   "mph": 135,
+   "kind": "estimated",
+   "note": "Period figure"
+  },
+  "mpg": {
+   "combined": 24,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "21 city / 29 highway"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "honda-civic-8th-gen",
+    "name": "Honda Civic (eighth generation)"
+   },
+   {
+    "id": "honda-civic-mugen-si",
+    "name": "Honda Civic Mugen Si"
+   }
+  ],
+  "prev": {
+   "id": "honda-civic-si-ep3",
+   "name": "Honda Civic Si (EP3)"
+  },
+  "next": {
+   "id": "honda-civic-si-9th-gen",
+   "name": "Honda Civic Si (ninth generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/honda-civic-si-8th-gen.jpg?v=c55774e8",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "honda-civic-mugen-si",
+  "name": "Honda Civic Mugen Si",
+  "aka": [
+   "Civic MUGEN Si Sedan",
+   "2008 Mugen Si"
+  ],
+  "make": "Honda",
+  "maker": "Honda (Alliston, Ontario); finished by Mugen",
+  "years": "2008",
+  "start": 2008,
+  "body": "4-door sedan — the Si sedan in a Mugen suit",
+  "engine": "2.0-liter DOHC i-VTEC (K20Z3), breathing through a Mugen sport exhaust",
+  "country": "Canada / United States",
+  "quick": "Honda’s rarest American Civic: the 2008 Si sedan finished by Mugen — suspension, forged 18s, full aero, sport exhaust — capped at 1,000 numbered cars.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "6-speed manual",
+  "specsFor": "2008 Civic Mugen Si sedan",
+  "guide": null,
+  "shop": null,
+  "hp": 197,
+  "kg": 1315,
+  "kgNote": "Curb weight, approximate — the forged 18s saved unsprung weight",
+  "lbs": 2900,
+  "z60": {
+   "sec": 6.7,
+   "kind": "estimated",
+   "note": "As the standard Si sedan"
+  },
+  "top": {
+   "mph": 135,
+   "kind": "estimated",
+   "note": "Period figure"
+  },
+  "mpg": {
+   "combined": 24,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "As the Si sedan"
+  },
+  "built": {
+   "count": 1000,
+   "approx": true,
+   "note": "Production capped at 1,000 numbered sedans, 2008 only"
+  },
+  "alongside": [
+   {
+    "id": "honda-civic-si-8th-gen",
+    "name": "Honda Civic Si (eighth generation)"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/honda-civic-mugen-si.jpg?v=b8eb8b3e",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "honda-civic-si-9th-gen",
+  "name": "Honda Civic Si (ninth generation)",
+  "aka": [
+   "2012–2015 Civic Si",
+   "Civic Si K24"
+  ],
+  "make": "Honda",
+  "maker": "Honda (Alliston, Ontario)",
+  "years": "2012–2015",
+  "start": 2012,
+  "body": "2-door coupe; 4-door sedan",
+  "engine": "2.4-liter DOHC i-VTEC (K24Z7)",
+  "country": "Canada",
+  "quick": "The K24 era: 201 hp and — the real headline — 170 lb-ft, the torque the K20 cars never had, in the cheapest healthy Si generation on today’s market.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "6-speed manual with limited-slip differential",
+  "specsFor": "2012 Civic Si coupe",
+  "guide": null,
+  "shop": null,
+  "hp": 201,
+  "kg": 1315,
+  "kgNote": "Curb weight, approximate",
+  "lbs": 2899,
+  "z60": {
+   "sec": 6.3,
+   "kind": "tested",
+   "note": "Period magazine tests"
+  },
+  "top": {
+   "mph": 135,
+   "kind": "estimated",
+   "note": "Period figure"
+  },
+  "mpg": {
+   "combined": 25,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "22 city / 31 highway"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "honda-civic-9th-gen",
+    "name": "Honda Civic (ninth generation)"
+   }
+  ],
+  "prev": {
+   "id": "honda-civic-si-8th-gen",
+   "name": "Honda Civic Si (eighth generation)"
+  },
+  "next": {
+   "id": "honda-civic-si-10th-gen",
+   "name": "Honda Civic Si (tenth generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/honda-civic-si-9th-gen.jpg?v=662e8708",
    "pos": "",
    "fit": ""
   }

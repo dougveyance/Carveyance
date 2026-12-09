@@ -45870,7 +45870,11 @@ const CARS_INDEX = [
    "id": "chevrolet-silverado-5th-gen",
    "name": "Chevrolet Silverado 1500 (fifth generation)"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-silverado-4th-gen.jpg?v=19c6394f",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "chevrolet-camaro-6th-gen",
@@ -46093,7 +46097,11 @@ const CARS_INDEX = [
    "id": "chevrolet-silverado-4th-gen",
    "name": "Chevrolet Silverado 1500 (fourth generation)"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-silverado-3rd-gen.jpg?v=a38c260d",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "chevrolet-silverado-ev",

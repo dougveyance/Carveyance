@@ -70630,7 +70630,7 @@ const CARS = [
       "Used, the split is clean and worth knowing: 2019–2021 trucks are the value play with the old cabin priced in, 2022–2026 trucks carry the interior and the ZR2 halo, and the Duramax is the long-haul tower's quiet pick. The 6.2's 13,300-lb (6,033-kg) max tow rating kept it in the fight with the F-150 it chased all generation — a fight the [F-150 guide](/fitdrive/guides/ford-f-150/) scores in detail — and the fifth generation replaced it for 2027."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {"credit": "Chevrolet", "caption": "A 2022 Silverado High Country in the high country"},
     "guide": {"url": "/fitdrive/guides/chevrolet-silverado/", "title": "The Chevrolet Silverado Buyer's Guide", "blurb": "The modern Silverado, 2014–2026, in 7 chapters: both generations, beds, trims and towing, HD and EV, and the used checklist."},
     "match": [
       "Chevrolet Silverado"
@@ -70904,7 +70904,7 @@ const CARS = [
       "The K2XX Silverado was Chevrolet consolidating what it already owned: a stiffer frame, an aluminum hood on a steel body, and the EcoTec3 engine family bringing direct injection to the small-block. In 2015 it posted 600,544 US sales — the nameplate's best year of the modern era.",
       "A decade on it is the value core of the full-size market: CarPlay from 2016, parts support everywhere, and 2 known issues — AFM lifters and the 8-speed shudder — that are checkable, fixable, and priced into every honest listing."
     ],
-    "photo": null,
+    "photo": {"credit": "Chevrolet", "caption": "A 2014 Silverado LTZ"},
     "guide": {"url": "/fitdrive/guides/chevrolet-silverado/2014-2018/", "title": "The Chevrolet Silverado Buyer's Guide", "blurb": "The K2XX chapter: EcoTec3 engines, the 8-speed shudder, which trim, what to pay."},
     "match": [
       "Chevrolet Silverado",

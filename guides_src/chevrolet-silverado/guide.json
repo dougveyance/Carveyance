@@ -22,24 +22,78 @@
     "old-or-new"
   ],
   "series": {
-    "p27": {"name": "2.7 Turbo", "color": "#9aa5b1"},
-    "p53": {"name": "5.3 V8", "color": "#9aa5b1"},
-    "p62": {"name": "6.2 V8", "color": "#2E6E96"},
-    "phd": {"name": "HD Duramax", "color": "#e05c2a"},
-    "pev": {"name": "Silverado EV RST, Max Power", "color": "#8a4fbf"},
-    "s14": {"name": "2014", "color": "#9aa5b1"},
-    "s15": {"name": "2015, the recent peak", "color": "#2E6E96"},
-    "s19": {"name": "2019, new truck", "color": "#9aa5b1"},
-    "s22": {"name": "2022", "color": "#9aa5b1"},
-    "s24": {"name": "2024", "color": "#9aa5b1"},
-    "s25": {"name": "2025", "color": "#2E6E96"},
-    "m53": {"name": "5.3 V8, 4WD", "color": "#9aa5b1"},
-    "m62": {"name": "6.2 V8", "color": "#2E6E96"},
-    "m27": {"name": "2.7 Turbo, 2WD", "color": "#9aa5b1"},
-    "m30": {"name": "3.0 Duramax, 2WD", "color": "#1d7f6e"},
-    "g2": {"name": "K2XX 1500 (2014-18)", "color": "#9aa5b1"},
-    "g3": {"name": "T1XX 1500 (2019-)", "color": "#2E6E96"},
-    "ghd": {"name": "Silverado HD", "color": "#e05c2a"}
+    "p27": {
+      "name": "2.7 Turbo",
+      "color": "#9aa5b1"
+    },
+    "p53": {
+      "name": "5.3 V8",
+      "color": "#9aa5b1"
+    },
+    "p62": {
+      "name": "6.2 V8",
+      "color": "#2E6E96"
+    },
+    "phd": {
+      "name": "HD Duramax",
+      "color": "#e05c2a"
+    },
+    "pev": {
+      "name": "Silverado EV RST, Max Power",
+      "color": "#8a4fbf"
+    },
+    "s14": {
+      "name": "2014",
+      "color": "#9aa5b1"
+    },
+    "s15": {
+      "name": "2015, the recent peak",
+      "color": "#2E6E96"
+    },
+    "s19": {
+      "name": "2019, new truck",
+      "color": "#9aa5b1"
+    },
+    "s22": {
+      "name": "2022",
+      "color": "#9aa5b1"
+    },
+    "s24": {
+      "name": "2024",
+      "color": "#9aa5b1"
+    },
+    "s25": {
+      "name": "2025",
+      "color": "#2E6E96"
+    },
+    "m53": {
+      "name": "5.3 V8, 4WD",
+      "color": "#9aa5b1"
+    },
+    "m62": {
+      "name": "6.2 V8",
+      "color": "#2E6E96"
+    },
+    "m27": {
+      "name": "2.7 Turbo, 2WD",
+      "color": "#9aa5b1"
+    },
+    "m30": {
+      "name": "3.0 Duramax, 2WD",
+      "color": "#1d7f6e"
+    },
+    "g2": {
+      "name": "K2XX 1500 (2014-18)",
+      "color": "#9aa5b1"
+    },
+    "g3": {
+      "name": "T1XX 1500 (2019-)",
+      "color": "#2E6E96"
+    },
+    "ghd": {
+      "name": "Silverado HD",
+      "color": "#e05c2a"
+    }
   },
   "charts": {
     "power": {
@@ -48,11 +102,31 @@
       "sub": "Peak output by engine, 2014 to today.",
       "source": "GM specifications",
       "bars": [
-        ["p27", 310, "310 hp"],
-        ["p53", 355, "355 hp"],
-        ["p62", 420, "420 hp"],
-        ["phd", 470, "470 hp"],
-        ["pev", 754, "754 hp"]
+        [
+          "p27",
+          310,
+          "310 hp"
+        ],
+        [
+          "p53",
+          355,
+          "355 hp"
+        ],
+        [
+          "p62",
+          420,
+          "420 hp"
+        ],
+        [
+          "phd",
+          470,
+          "470 hp"
+        ],
+        [
+          "pev",
+          754,
+          "754 hp"
+        ]
       ]
     },
     "sales": {
@@ -61,12 +135,36 @@
       "sub": "US Silverado sales by calendar year, HD included — no year below 520,000 since 2014.",
       "source": "GM sales reports via GoodCarBadCar",
       "bars": [
-        ["s14", 529755, "529,755"],
-        ["s15", 600544, "600,544"],
-        ["s19", 575569, "575,569"],
-        ["s22", 520936, "520,936"],
-        ["s24", 560265, "560,265"],
-        ["s25", 581002, "581,002"]
+        [
+          "s14",
+          529755,
+          "529,755"
+        ],
+        [
+          "s15",
+          600544,
+          "600,544"
+        ],
+        [
+          "s19",
+          575569,
+          "575,569"
+        ],
+        [
+          "s22",
+          520936,
+          "520,936"
+        ],
+        [
+          "s24",
+          560265,
+          "560,265"
+        ],
+        [
+          "s25",
+          581002,
+          "581,002"
+        ]
       ]
     },
     "mpg": {
@@ -75,10 +173,26 @@
       "sub": "Current-generation figures — the diesel is the economy play.",
       "source": "US EPA figures",
       "bars": [
-        ["m62", 17, "17 mpg"],
-        ["m53", 17, "17 mpg"],
-        ["m27", 21, "21 mpg"],
-        ["m30", 26, "26 mpg"]
+        [
+          "m62",
+          17,
+          "17 mpg"
+        ],
+        [
+          "m53",
+          17,
+          "17 mpg"
+        ],
+        [
+          "m27",
+          21,
+          "21 mpg"
+        ],
+        [
+          "m30",
+          26,
+          "26 mpg"
+        ]
       ]
     },
     "tow": {
@@ -87,28 +201,41 @@
       "sub": "Maximum towing, pounds, properly equipped.",
       "source": "GM specifications; Kelley Blue Book",
       "bars": [
-        ["g2", 12500, "2016 1500 - 12,500 lb"],
-        ["g3", 13300, "2024 1500 - 13,300 lb"],
-        ["ghd", 22430, "2500HD - 22,430 lb"],
-        ["ghd", 36000, "3500HD dually - 36,000 lb"]
+        [
+          "g2",
+          12500,
+          "2016 1500 - 12,500 lb"
+        ],
+        [
+          "g3",
+          13300,
+          "2024 1500 - 13,300 lb"
+        ],
+        [
+          "ghd",
+          22430,
+          "2500HD - 22,430 lb"
+        ],
+        [
+          "ghd",
+          36000,
+          "3500HD dually - 36,000 lb"
+        ]
       ]
     }
   },
   "photos": {
     "hub-hero": {
-      "want": "A current Silverado 1500 outside — High Country or RST",
       "credit": "Chevrolet",
-      "alt": "A Chevrolet Silverado 1500 on the road"
+      "alt": "The 2027 Silverado lineup parked at a mountain overlook at dusk — the next chapter, already on the road"
     },
     "ch1-hero": {
-      "want": "A 2019-on Silverado, ideally a Trail Boss or ZR2 off the pavement",
       "credit": "Chevrolet",
-      "alt": "A 2019-on Chevrolet Silverado 1500"
+      "alt": "A blue 2022 Silverado ZR2 crossing a mountain stream"
     },
     "ch2-hero": {
-      "want": "A 2014-2018 Silverado, LTZ or High Country",
       "credit": "Chevrolet",
-      "alt": "A 2014-2018 Chevrolet Silverado 1500"
+      "alt": "A blue 2016–2018 Silverado High Country crew cab"
     },
     "ch3-hero": {
       "want": "The Durabed or Multi-Flex tailgate in use",
@@ -116,9 +243,8 @@
       "alt": "The bed of a Chevrolet Silverado"
     },
     "ch4-hero": {
-      "want": "A Silverado towing, or a ZR2 in terrain",
       "credit": "Chevrolet",
-      "alt": "A Chevrolet Silverado towing"
+      "alt": "A 2027 Silverado High Country towing a boat along the coast"
     },
     "ch5-hero": {
       "want": "A Silverado HD or the Silverado EV",
@@ -126,31 +252,86 @@
       "alt": "A Chevrolet Silverado HD or EV"
     },
     "ch6-hero": {
-      "want": "An engine bay or a used-truck walkaround angle",
       "credit": "Chevrolet",
-      "alt": "A used Chevrolet Silverado"
+      "alt": "A 2022 Silverado LT on the desert highway"
     },
     "ch7-hero": {
-      "want": "Old and new Silverados together, or a K2XX interior",
       "credit": "Chevrolet",
-      "alt": "Two generations of Chevrolet Silverado"
+      "alt": "A current-generation Silverado RST under an autumn tree"
     }
   },
   "find": {
     "picker": [
-      {"model": "Silverado 1500", "years": "2019–2026", "ch": "2019-2026"},
-      {"model": "Silverado 1500", "years": "2014–2018", "ch": "2014-2018"},
-      {"model": "Silverado HD / EV", "years": "2015–2026", "ch": "hd-and-ev"}
+      {
+        "model": "Silverado 1500",
+        "years": "2019–2026",
+        "ch": "2019-2026"
+      },
+      {
+        "model": "Silverado 1500",
+        "years": "2014–2018",
+        "ch": "2014-2018"
+      },
+      {
+        "model": "Silverado HD / EV",
+        "years": "2015–2026",
+        "ch": "hd-and-ev"
+      }
     ],
     "terms": {
-      "": ["Silverado", "Chevy Silverado", "Silverado 1500", "full-size truck", "half-ton"],
-      "2019-2026": ["Trail Boss", "ZR2", "High Country", "Multi-Flex tailgate", "Super Cruise", "3.0 Duramax"],
-      "2014-2018": ["K2XX", "EcoTec3", "8-speed shudder", "Silverado High Country", "Silverado LTZ"],
-      "hd-and-ev": ["Silverado 2500HD", "Silverado 3500HD", "Duramax", "Silverado EV", "492 miles"],
-      "used-checklist": ["used Silverado", "Silverado problems", "AFM lifter", "transmission shudder", "DEF"],
-      "beds-and-payload": ["Silverado bed length", "Silverado payload", "Durabed", "Multi-Flex tailgate"],
-      "trims-and-towing": ["Trail Boss vs ZR2", "Silverado towing", "13,300 lb", "Max Trailering"],
-      "old-or-new": ["2018 vs 2019 Silverado", "K2XX vs T1XX Silverado", "old vs new Silverado"]
+      "": [
+        "Silverado",
+        "Chevy Silverado",
+        "Silverado 1500",
+        "full-size truck",
+        "half-ton"
+      ],
+      "2019-2026": [
+        "Trail Boss",
+        "ZR2",
+        "High Country",
+        "Multi-Flex tailgate",
+        "Super Cruise",
+        "3.0 Duramax"
+      ],
+      "2014-2018": [
+        "K2XX",
+        "EcoTec3",
+        "8-speed shudder",
+        "Silverado High Country",
+        "Silverado LTZ"
+      ],
+      "hd-and-ev": [
+        "Silverado 2500HD",
+        "Silverado 3500HD",
+        "Duramax",
+        "Silverado EV",
+        "492 miles"
+      ],
+      "used-checklist": [
+        "used Silverado",
+        "Silverado problems",
+        "AFM lifter",
+        "transmission shudder",
+        "DEF"
+      ],
+      "beds-and-payload": [
+        "Silverado bed length",
+        "Silverado payload",
+        "Durabed",
+        "Multi-Flex tailgate"
+      ],
+      "trims-and-towing": [
+        "Trail Boss vs ZR2",
+        "Silverado towing",
+        "13,300 lb",
+        "Max Trailering"
+      ],
+      "old-or-new": [
+        "2018 vs 2019 Silverado",
+        "K2XX vs T1XX Silverado",
+        "old vs new Silverado"
+      ]
     }
   }
 }

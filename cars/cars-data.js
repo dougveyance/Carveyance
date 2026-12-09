@@ -41009,8 +41009,13 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive or four-wheel drive",
   "gearbox": "10-speed automatic",
   "specsFor": "2026 Suburban RST 4WD, 5.3 V8",
-  "guide": null,
-  "shop": null,
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-suburban/",
+   "title": "The Chevrolet Suburban Buyer's Guide"
+  },
+  "shop": {
+   "cargurus": "d638"
+  },
   "hp": 355,
   "kg": 2664,
   "kgNote": "Curb, RST 4WD",
@@ -41037,7 +41042,7 @@ const CARS_INDEX = [
    }
   ],
   "prev": {
-   "id": null,
+   "id": "chevrolet-suburban-k2xx",
    "name": "Chevrolet Suburban (K2XX)"
   },
   "next": null,
@@ -47188,7 +47193,7 @@ const CARS_INDEX = [
     "name": "GMC Yukon (K2XX)"
    },
    {
-    "id": null,
+    "id": "chevrolet-suburban-k2xx",
     "name": "Chevrolet Suburban (K2XX)"
    }
   ],
@@ -47202,6 +47207,374 @@ const CARS_INDEX = [
   },
   "photo": {
    "card": "/assets/images/cars/chevrolet-tahoe-k2xx.jpg?v=6f2f70a7",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-suburban-action-line",
+  "name": "Chevrolet Suburban (Action Line)",
+  "aka": [
+   "Action Line",
+   "C/K Suburban",
+   "GMC Carryall",
+   "sixth-generation Suburban"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors",
+  "years": "1967–1972",
+  "start": 1967,
+  "body": "3-door full-size wagon",
+  "engine": "4.8-liter inline-6; 5.4-liter V8",
+  "country": "United States",
+  "quick": "The Suburban that gained a door. Still only 3 of them, but a second on the passenger side made the back seats reachable, and the wheelbase grew to 127 inches.",
+  "articles": [
+   "the-1300-question"
+  ],
+  "latest": "2026-09-29",
+  "ownDates": [],
+  "dates": [
+   "2026-09-29"
+  ],
+  "drive": "Rear-wheel drive or 4-wheel drive",
+  "gearbox": "3- or 4-speed manual; automatic",
+  "specsFor": "1970 Suburban, 5.4 V8",
+  "guide": null,
+  "shop": null,
+  "hp": 275,
+  "kg": 2200,
+  "kgNote": "Curb weight, approximate",
+  "lbs": 4850,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "GMC Suburban / Carryall"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Suburban (1960–1966)"
+  },
+  "next": {
+   "id": "chevrolet-suburban-rounded-line",
+   "name": "Chevrolet Suburban (Rounded Line)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-suburban-action-line.jpg?v=ba43e78e",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-suburban-rounded-line",
+  "name": "Chevrolet Suburban (Rounded Line)",
+  "aka": [
+   "Rounded Line",
+   "square-body Suburban",
+   "R/V series",
+   "seventh-generation Suburban"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors",
+  "years": "1973–1991",
+  "start": 1973,
+  "body": "4-door full-size wagon",
+  "engine": "5.7-liter V8; 7.4-liter V8; diesel V8",
+  "country": "United States",
+  "quick": "The first Suburban with 4 real passenger doors, and the one that ran for 18 model years without a redesign. This is the square-body everyone pictures, and the format the modern car still follows.",
+  "articles": [
+   "the-1300-question"
+  ],
+  "latest": "2026-09-29",
+  "ownDates": [],
+  "dates": [
+   "2026-09-29"
+  ],
+  "drive": "Rear-wheel drive or 4-wheel drive",
+  "gearbox": "4-speed manual; 3- or 4-speed automatic",
+  "specsFor": "1985 Suburban C10, 5.7 V8",
+  "guide": null,
+  "shop": null,
+  "hp": 160,
+  "kg": 2400,
+  "kgNote": "Curb weight, approximate",
+  "lbs": 5290,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Chevrolet K5 Blazer"
+   }
+  ],
+  "prev": {
+   "id": "chevrolet-suburban-action-line",
+   "name": "Chevrolet Suburban (Action Line)"
+  },
+  "next": {
+   "id": "chevrolet-suburban-gmt400",
+   "name": "Chevrolet Suburban (GMT400)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-suburban-rounded-line.jpg?v=f8b9881d",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-suburban-gmt400",
+  "name": "Chevrolet Suburban (GMT400)",
+  "aka": [
+   "GMT410",
+   "GMT425",
+   "eighth-generation Suburban"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors",
+  "years": "1992–1999",
+  "start": 1992,
+  "body": "4-door full-size SUV",
+  "engine": "5.7-liter V8; 7.4-liter V8; 6.5-liter turbo-diesel V8",
+  "country": "United States",
+  "quick": "The first redesign since 1973, and the generation that finally made the Suburban modern. It is also the first one sold alongside a shorter sibling, when the Tahoe arrived for 1995.",
+  "articles": [
+   "the-1300-question"
+  ],
+  "latest": "2026-09-29",
+  "ownDates": [],
+  "dates": [
+   "2026-09-29"
+  ],
+  "drive": "Rear-wheel drive or 4-wheel drive",
+  "gearbox": "4-speed automatic",
+  "specsFor": "1997 Suburban K1500 LT, 5.7 Vortec V8",
+  "guide": null,
+  "shop": null,
+  "hp": 255,
+  "kg": 2400,
+  "kgNote": "Curb weight, approximate — 1500 4WD",
+  "lbs": 5290,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": "chevrolet-tahoe-gmt400",
+    "name": "Chevrolet Tahoe (GMT400)"
+   }
+  ],
+  "prev": {
+   "id": "chevrolet-suburban-rounded-line",
+   "name": "Chevrolet Suburban (Rounded Line)"
+  },
+  "next": {
+   "id": "chevrolet-suburban-gmt800",
+   "name": "Chevrolet Suburban (GMT800)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-suburban-gmt400.jpg?v=fdd8b713",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-suburban-gmt800",
+  "name": "Chevrolet Suburban (GMT800)",
+  "aka": [
+   "GMT830",
+   "ninth-generation Suburban",
+   "Suburban 1500",
+   "Suburban 2500"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors",
+  "years": "2000–2006",
+  "start": 2000,
+  "body": "4-door full-size SUV",
+  "engine": "5.3-liter Vortec V8; 6.0-liter Vortec V8",
+  "country": "United States",
+  "quick": "Softer, more aerodynamic and far better inside than the truck it replaced, and the first Suburban with GM's modern small-block V8s. Sold as a half-ton 1500 and a three-quarter-ton 2500.",
+  "articles": [
+   "the-1300-question"
+  ],
+  "latest": "2026-09-29",
+  "ownDates": [],
+  "dates": [
+   "2026-09-29"
+  ],
+  "drive": "Rear-wheel drive or 4-wheel drive",
+  "gearbox": "4-speed automatic",
+  "specsFor": "2003 Suburban 1500 LT, 5.3 Vortec V8",
+  "guide": null,
+  "shop": null,
+  "hp": 285,
+  "kg": 2500,
+  "kgNote": "Curb weight, approximate — 1500 4WD",
+  "lbs": 5510,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": "chevrolet-tahoe-gmt800",
+    "name": "Chevrolet Tahoe (GMT800)"
+   }
+  ],
+  "prev": {
+   "id": "chevrolet-suburban-gmt400",
+   "name": "Chevrolet Suburban (GMT400)"
+  },
+  "next": {
+   "id": "chevrolet-suburban-gmt900",
+   "name": "Chevrolet Suburban (GMT900)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-suburban-gmt800.jpg?v=7f252758",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-suburban-gmt900",
+  "name": "Chevrolet Suburban (GMT900)",
+  "aka": [
+   "GMT931",
+   "tenth-generation Suburban"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Arlington, Texas)",
+  "years": "2007–2014",
+  "start": 2007,
+  "body": "4-door full-size SUV",
+  "engine": "5.3-liter V8; 6.0-liter V8 on the 2500",
+  "country": "United States",
+  "quick": "Cylinder deactivation, a 6-speed automatic and seating for up to 9. The last Suburban before the modern pair, and now the cheapest way into something that still feels contemporary.",
+  "articles": [
+   "the-1300-question"
+  ],
+  "latest": "2026-09-29",
+  "ownDates": [],
+  "dates": [
+   "2026-09-29"
+  ],
+  "drive": "Rear-wheel drive or 4-wheel drive",
+  "gearbox": "4- or 6-speed automatic",
+  "specsFor": "2010 Suburban 1500 LT 4WD, 5.3 V8",
+  "guide": null,
+  "shop": null,
+  "hp": 320,
+  "kg": 2540,
+  "kgNote": "Curb weight, approximate — 1500 4WD",
+  "lbs": 5600,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 16,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 5.3 4WD"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "chevrolet-tahoe-gmt900",
+    "name": "Chevrolet Tahoe (GMT900)"
+   }
+  ],
+  "prev": {
+   "id": "chevrolet-suburban-gmt800",
+   "name": "Chevrolet Suburban (GMT800)"
+  },
+  "next": {
+   "id": "chevrolet-suburban-k2xx",
+   "name": "Chevrolet Suburban (K2XX)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-suburban-gmt900.jpg?v=28956b2f",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-suburban-k2xx",
+  "name": "Chevrolet Suburban (K2XX)",
+  "aka": [
+   "K2XX",
+   "eleventh-generation Suburban",
+   "Suburban LT",
+   "Suburban Premier"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Arlington, Texas)",
+  "years": "2015–2020",
+  "start": 2015,
+  "body": "4-door full-size SUV",
+  "engine": "5.3- or 6.2-liter EcoTec3 V8",
+  "country": "United States",
+  "quick": "The last solid-axle Suburban — on coil springs, not the Silverado's leaf springs. It gives away almost nothing on cargo behind an occupied third row, which makes it the value buy of the modern era.",
+  "articles": [
+   "the-1300-question"
+  ],
+  "latest": "2026-09-29",
+  "ownDates": [],
+  "dates": [
+   "2026-09-29"
+  ],
+  "drive": "Rear-wheel drive or 4-wheel drive",
+  "gearbox": "6-speed automatic; 10-speed with the 6.2",
+  "specsFor": "2018 Suburban LT 4WD, 5.3 EcoTec3 V8",
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-suburban/",
+   "title": "The Chevrolet Suburban Buyer's Guide"
+  },
+  "shop": {
+   "cargurus": "d638"
+  },
+  "hp": 355,
+  "kg": 2606,
+  "kgNote": "Curb weight, approximate — LT 4WD",
+  "lbs": 5745,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 17,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 5.3 4WD"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "chevrolet-tahoe-k2xx",
+    "name": "Chevrolet Tahoe (K2XX)"
+   },
+   {
+    "id": "gmc-yukon-k2xx",
+    "name": "GMC Yukon XL (K2XX)"
+   }
+  ],
+  "prev": {
+   "id": "chevrolet-suburban-gmt900",
+   "name": "Chevrolet Suburban (GMT900)"
+  },
+  "next": {
+   "id": "chevrolet-suburban-t1xx",
+   "name": "Chevrolet Suburban (T1XX)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-suburban-k2xx.jpg?v=87da17db",
    "pos": "",
    "fit": ""
   }

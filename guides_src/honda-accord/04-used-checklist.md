@@ -28,6 +28,10 @@ Trim names and engines changed from year to year, so don't trust a listing's des
 | 2025 | Carryover | Hybrid control software (25V785). Tire repair kit (26V366) |
 | 2026 | 9-inch screen on the LX and SE | Tire repair kit on hybrids (26V366) |
 
+## The hour, in order
+
+Start under the hood on a 2018–2019 1.5T: dipstick level and smell, before the engine warms, exactly as on a CR-V. Then the walk-around and the service file. Then the warm drive — CVT or 10-speed manners, a full-throttle merge, the hybrid's engine-to-motor handoffs where they apply. Then the VIN at NHTSA and, on a hybrid, the hybrid-warranty balance at a Honda dealer. Then the paper. An Accord that passes this hour is about as safe as used-car buying gets, which is why they cost what they cost.
+
 ## The test drive
 
 Start the car from cold and listen for rough running, rattles and belt noise as it warms up. Drive long enough for the engine and transmission to reach full temperature, then try gentle and hard acceleration. A CVT should feel smooth and free of shudders, and a 10-speed automatic shouldn't lurch or hunt between gears. On a manual, check where the clutch bites and listen for grinding. Run the air conditioning at full cold, both standing still and in traffic. Pair your phone, test the cameras and make sure no driver-assistance warnings come on.

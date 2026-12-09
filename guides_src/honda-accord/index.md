@@ -26,6 +26,10 @@ For a used buyer, the choices are the generation, the engine and how much of the
 | Tenth generation | 2018–2022 | 192 hp (1.5T); 252 hp (2.0T); 212 hp (Hybrid) | 33 mpg (1.5T); 26 to 27 (2.0T); 43 to 48 (Hybrid) | LX $23,570 for 2018 ($31,600 in 2026 dollars) |
 | Eleventh generation | 2023–2026 | 192 hp (1.5T); 204 hp (Hybrid) | 31 to 32 mpg (1.5T); 44 to 48 (Hybrid) | LX $27,295 for 2023 ($30,100 in 2026 dollars) |
 
+## The classics, 1976–2012
+
+Eight earlier Accords live in the Index, card by card: [the 1976–1981 original generation](/cars/honda-accord-1st-gen/), [the 1982–1985 second generation](/cars/honda-accord-2nd-gen/), [the 1986–1989 third generation](/cars/honda-accord-3rd-gen/), [the 1990–1993 fourth generation](/cars/honda-accord-4th-gen/), [the 1994–1997 fifth generation](/cars/honda-accord-5th-gen/), [the 1998–2002 sixth generation](/cars/honda-accord-6th-gen/), [the 2003–2007 seventh generation](/cars/honda-accord-7th-gen/), [the 2008–2012 eighth generation](/cars/honda-accord-8th-gen/). FitDrive's shop links cover roughly the last decade of vehicles, so the early cars are a private-market hunt — the cards carry each era, from the Hondamatic hatchback to the final V6 generations.
+
 ## The rivals
 
 The eternal rival has a guide here: the [Toyota Camry guide](/fitdrive/guides/toyota-camry/). [See the current generations side by side](/cars/compare/?ids=honda-accord-11th-gen,toyota-camry-xv80) with live Index data.

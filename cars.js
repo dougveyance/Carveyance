@@ -22464,7 +22464,7 @@ const CARS = [
       "For 1999 a higher-compression engine raised output to 146 hp, and an SE with leather and body-color trim arrived in 2000. Until 2001 the CR-V outsold every other vehicle in its class, when the Ford Escape and Mazda Tribute finally passed it. US sales rose from about 67,000 in 1997 to more than 120,000 in 1999, about 525,000 in all."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {"credit": "Honda", "caption": "A first-generation CR-V at sunset"},
     "match": [
       "Honda CR-V"
     ]
@@ -22542,7 +22542,7 @@ const CARS = [
       "The 2005 refresh brought new lights, 16-inch wheels, a drive-by-wire throttle, quicker-reacting all-wheel drive and a 5-speed automatic in place of the 4-speed. From then on every US and Canadian CR-V had anti-lock brakes, stability control, front side airbags and side curtain airbags. The spare tire still hung on a side-hinged rear door. Americans bought about 760,000."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {"credit": "Honda", "caption": "A 2002 CR-V EX"},
     "match": [
       "Honda CR-V"
     ]
@@ -22620,7 +22620,7 @@ const CARS = [
       "In its first year it passed the Ford Explorer, which had led for 15 years, to become the best-selling SUV in America, and it kept the title in 2008; Honda moved some Civic production to Ontario to build more CR-Vs in Ohio. The 2010 refresh added a new grille and raised output to 180 hp. US sales topped 200,000 in 3 of its 5 years, about 1.03 million in all."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {"credit": "Honda", "caption": "A 2007 CR-V EX-L"},
     "match": [
       "Honda CR-V"
     ]
@@ -22738,7 +22738,7 @@ const CARS = [
       "For 2015 it got the Accord's direct-injected engine and CVT, which raised EPA ratings by 3 mpg combined, plus a stronger structure for the small-overlap crash test and retuned suspension and steering. A new Touring trim added forward collision warning with automatic braking, lane keeping and adaptive cruise control, and Car and Driver timed a 2015 EX at 7.5 seconds. US sales rose every year, from about 282,000 in 2012 to 357,000 in 2016, about 1.62 million in all."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {"credit": "Honda", "caption": "A 2012 CR-V EX-L AWD"},
     "match": [
       "Honda CR-V"
     ]

@@ -63394,7 +63394,7 @@ const CARS = [
   },
   {
     "id": "chevrolet-tahoe-t1xx",
-    "family": null,
+    "family": {"id": "chevrolet-tahoe", "name": "Chevrolet Tahoe"},
     "name": "Chevrolet Tahoe (T1XX)",
     "aka": [
       "Tahoe (fifth generation)",
@@ -63407,7 +63407,7 @@ const CARS = [
     "years": "2021–present",
     "start": 2021,
     "end": null,
-    "shop": null,
+    "shop": {"cargurus": "d639"},
     "body": "4-door full-size SUV",
     "engine": "5.3- or 6.2-liter V8, or 3.0-liter Duramax diesel inline-6",
     "drive": "Rear-wheel drive or four-wheel drive",
@@ -63475,7 +63475,7 @@ const CARS = [
     ],
     "predecessor": {
       "name": "Chevrolet Tahoe (K2XX)",
-      "id": null
+      "id": "chevrolet-tahoe-k2xx"
     },
     "successor": null,
     "alongside": [
@@ -63494,6 +63494,7 @@ const CARS = [
       "The 2025 refresh added a 17.7-inch touchscreen, a new console and a stronger diesel with 305 hp and 495 lb-ft. Edmunds timed a 5.3 Tahoe to 60 mph in 7.7 seconds and the diesel in 7.5, with the 6.2 about a second quicker. Chevrolet sold 114,202 Tahoes in the US in 2025, its best year of this generation so far, and a 2026 Tahoe LS starts at $60,700. The white Tahoe Z71 in the photo sat on Chevrolet's stand at the 2026 Los Angeles Auto Show."
     ],
     "articles": [],
+    "guide": {"url": "/fitdrive/guides/chevrolet-tahoe/", "title": "The Chevrolet Tahoe Buyer's Guide", "blurb": "Both generations, the 3 engines, the 6.2 recall and the federal investigation behind it, towing arithmetic that surprises people, the used checklist and the Suburban question, in 7 chapters."},
     "photo": {
       "credit": "Carveyance",
       "caption": "A white Tahoe Z71 at the 2026 Los Angeles Auto Show"
@@ -71651,6 +71652,282 @@ const CARS = [
     "alongside": [
       {
         "name": "GMC Canyon (first generation)",
+        "id": null
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-tahoe-gmt400",
+    "family": {"id": "chevrolet-tahoe", "name": "Chevrolet Tahoe"},
+    "name": "Chevrolet Tahoe (GMT400)",
+    "aka": [
+      "GMT410",
+      "GMT420",
+      "Tahoe 2-door",
+      "first-generation Tahoe"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Janesville, Wisconsin)",
+    "country": "United States",
+    "years": "1995–2000",
+    "start": 1995,
+    "end": 2000,
+    "shop": null,
+    "quick": "The first vehicle to wear the name — a renamed full-size Blazer, sold as a 2-door before the 4-door took over. The Vortec 5.7 is the engine to find; a 6.5 turbo-diesel was the curiosity.",
+    "body": "2-door and 4-door full-size SUV",
+    "engine": "5.7-liter V8; 6.5-liter turbo-diesel V8",
+    "drive": "Rear-wheel drive or 4-wheel drive",
+    "gearbox": "4-speed automatic; 5-speed manual with the diesel",
+    "specsFor": "1997 Tahoe LT 4-door, 5.7 Vortec V8",
+    "power": {"hp": 255, "note": "Vortec 5700 L31, from 1996; 330 lb-ft. Earlier throttle-body cars made 200 hp"},
+    "weight": {"kg": 2200, "lb": 4850, "note": "Curb weight, approximate — 4-door 4WD"},
+    "zero60": {"na": "No consistent period figure published"},
+    "top": {"na": "No published figure"},
+    "mpg": {"na": "Rated under the pre-2008 EPA method; figures don't compare to modern ones"},
+    "built": {"na": "GM published no model-specific production total"},
+    "versions": [
+      {
+        "name": "5.7 Vortec V8",
+        "detail": "255 hp and 330 lb-ft from 1996 — the engine that made these worth owning"
+      },
+      {
+        "name": "5.7 throttle-body V8",
+        "detail": "200 hp through 1995, before the Vortec cylinder heads arrived",
+        "power": {
+          "hp": 200,
+          "note": "Throttle-body 5.7"
+        }
+      },
+      {
+        "name": "6.5 turbo-diesel V8",
+        "detail": "180 hp, offered on the 2-door 4WD and available with a 5-speed manual — a genuinely strange combination, and now a sought-after one",
+        "power": {
+          "hp": 180,
+          "note": "6.5-liter turbo-diesel"
+        }
+      }
+    ],
+    "story": [
+      "For 1995 Chevrolet stopped calling its full-size SUV a Blazer and started calling it a Tahoe, which is how a nameplate that now routinely outsells its rivals came quietly into existence. The 2-door came first and ran to May 1999; the 4-door, introduced the same year, carried on to June 2000 and ended up being the whole point.",
+      "The engine history divides at 1996, when the Vortec cylinder heads took the 5.7-liter V8 from 200 hp to 255 and gave the truck the easy, low-effort shove it had been missing. Everything else is simple by modern standards: a solid rear axle, a 4-speed automatic, and a cabin with switches you can find without looking. The 2-door is the one collectors now chase."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A 4-door GMT400 Tahoe"},
+    "match": [
+      "Chevrolet Tahoe",
+      "Chevy Tahoe"
+    ],
+    "predecessor": {"name": "Chevrolet K5 Blazer", "id": null},
+    "successor": {"name": "Chevrolet Tahoe (GMT800)", "id": "chevrolet-tahoe-gmt800"},
+    "alongside": [
+      {
+        "name": "GMC Yukon (GMT400)",
+        "id": "gmc-yukon-gmt400"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-tahoe-gmt800",
+    "family": {"id": "chevrolet-tahoe", "name": "Chevrolet Tahoe"},
+    "name": "Chevrolet Tahoe (GMT800)",
+    "aka": [
+      "GMT840",
+      "second-generation Tahoe",
+      "Tahoe Z71"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Janesville, Wisconsin)",
+    "country": "United States",
+    "years": "2000–2006",
+    "start": 2000,
+    "end": 2006,
+    "shop": null,
+    "quick": "The 4-door-only Tahoe, and the first with GM's modern small-block V8s. Smoother, quieter and better riding than the truck it replaced — the generation that turned the Tahoe into a default family car.",
+    "body": "4-door full-size SUV",
+    "engine": "4.8- or 5.3-liter Vortec V8",
+    "drive": "Rear-wheel drive or 4-wheel drive",
+    "gearbox": "4-speed automatic",
+    "specsFor": "2003 Tahoe LT 4WD, 5.3 Vortec V8",
+    "power": {"hp": 285, "note": "Vortec 5300; 325 lb-ft"},
+    "weight": {"kg": 2400, "lb": 5290, "note": "Curb weight, approximate — 4WD"},
+    "zero60": {"na": "No consistent period figure published"},
+    "top": {"na": "No published figure"},
+    "mpg": {"na": "Rated under the pre-2008 EPA method; figures don't compare to modern ones"},
+    "built": {"na": "GM published no model-specific production total"},
+    "versions": [
+      {
+        "name": "5.3 Vortec V8",
+        "detail": "285 hp and 325 lb-ft — the volume engine, and the reason these drive so much better than a GMT400"
+      },
+      {
+        "name": "4.8 Vortec V8",
+        "detail": "275 hp — the base engine, and commoner in fleets than in private hands",
+        "power": {
+          "hp": 275,
+          "note": "Vortec 4800"
+        }
+      },
+      {
+        "name": "Z71",
+        "detail": "The off-road package of the era: different shocks, skid plates and badging, long before Z71 meant what it does now"
+      }
+    ],
+    "story": [
+      "The GMT800 is where the Tahoe stopped feeling like a truck somebody had added seats to. The body was more aerodynamic, the ride considerably better, and underneath were the first truck applications of GM's new-generation small-block V8s — the engine family that, in direct-injected form, still powers a Tahoe today.",
+      "The 2-door was gone, and nobody missed it. What arrived instead was the vehicle that defined the category for a decade: 4 doors, 3 rows, a 5.3-liter V8 and enough refinement that a family could use it as a car rather than as a compromise. They are old now, and the good ones belong to people who understood what they had."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A GMT800 Tahoe"},
+    "match": [
+      "Chevrolet Tahoe",
+      "Chevy Tahoe"
+    ],
+    "predecessor": {"name": "Chevrolet Tahoe (GMT400)", "id": "chevrolet-tahoe-gmt400"},
+    "successor": {"name": "Chevrolet Tahoe (GMT900)", "id": "chevrolet-tahoe-gmt900"},
+    "alongside": [
+      {
+        "name": "GMC Yukon (GMT800)",
+        "id": "gmc-yukon-gmt800"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-tahoe-gmt900",
+    "family": {"id": "chevrolet-tahoe", "name": "Chevrolet Tahoe"},
+    "name": "Chevrolet Tahoe (GMT900)",
+    "aka": [
+      "third-generation Tahoe",
+      "Tahoe LTZ",
+      "Tahoe Hybrid"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Janesville, Wisconsin; later Arlington, Texas)",
+    "country": "United States",
+    "years": "2007–2014",
+    "start": 2007,
+    "end": 2014,
+    "shop": null,
+    "quick": "The generation that added cylinder deactivation, a 395-hp 6.2 for the LTZ and a genuine 2-mode hybrid. Handsome, long-lived, and now the cheapest way into a modern-feeling full-size Chevrolet SUV.",
+    "body": "4-door full-size SUV",
+    "engine": "4.8-, 5.3- or 6.2-liter V8; 6.0-liter V8 hybrid",
+    "drive": "Rear-wheel drive or 4-wheel drive",
+    "gearbox": "4- or 6-speed automatic",
+    "specsFor": "2009 Tahoe LT 4WD, 5.3 Vortec V8",
+    "power": {"hp": 320, "note": "Vortec 5300 with Active Fuel Management; 340 lb-ft", "src": "https://www.conceptcarz.com/vehicle/z15945/concepts.aspx"},
+    "weight": {"kg": 2387, "lb": 5262, "note": "Curb weight, 2009 LTZ 2WD"},
+    "zero60": {"na": "No consistent period figure published"},
+    "top": {"na": "No published figure"},
+    "mpg": {"combined": 16, "unit": "mpg", "kind": "epa", "note": "EPA combined, 5.3 4WD"},
+    "built": {"na": "GM published no model-specific production total"},
+    "versions": [
+      {
+        "name": "5.3 Vortec V8",
+        "detail": "320 hp and 340 lb-ft with Active Fuel Management, and a 6-speed automatic from 2009 — the engine nearly all of them have"
+      },
+      {
+        "name": "6.2 V8, LTZ from 2009",
+        "detail": "395 hp and 417 lb-ft from an aluminum-block V8 with variable valve timing — the most powerful engine the Tahoe had yet been given",
+        "power": {
+          "hp": 395,
+          "note": "Vortec 6.2; 417 lb-ft",
+          "src": "https://www.conceptcarz.com/vehicle/z15945/concepts.aspx"
+        }
+      },
+      {
+        "name": "4.8 Vortec V8",
+        "detail": "290 hp, paired with a 4-speed automatic where the larger engines got 6 speeds",
+        "power": {
+          "hp": 290,
+          "note": "Vortec 4800"
+        }
+      },
+      {
+        "name": "Tahoe Hybrid, 2008–2013",
+        "detail": "GM's 2-mode hybrid system in a full-size SUV, which GM credited with roughly 50% better city economy — commercially a footnote, engineeringly the most ambitious Tahoe ever built"
+      }
+    ],
+    "story": [
+      "The GMT900 is the Tahoe that grew up. Active Fuel Management shut down cylinders under light load, a 6-speed automatic replaced the 4-speed on the bigger engines, and for 2009 the LTZ gained a 395-hp 6.2-liter V8 with an aluminum block and variable valve timing — serious hardware in what was still fundamentally a family vehicle.",
+      "The oddity of the range was the Tahoe Hybrid, which used GM's 2-mode system and improved city economy by about half. Almost nobody bought one. It remains the most technically ambitious thing Chevrolet has done with this nameplate, and a reminder that the full-size SUV has been under pressure to justify itself for a very long time. On any of these now, the cylinder-deactivation hardware is the thing to inspect."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A GMT900 Tahoe"},
+    "match": [
+      "Chevrolet Tahoe",
+      "Chevy Tahoe"
+    ],
+    "predecessor": {"name": "Chevrolet Tahoe (GMT800)", "id": "chevrolet-tahoe-gmt800"},
+    "successor": {"name": "Chevrolet Tahoe (K2XX)", "id": "chevrolet-tahoe-k2xx"},
+    "alongside": [
+      {
+        "name": "GMC Yukon (GMT900)",
+        "id": "gmc-yukon-gmt900"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-tahoe-k2xx",
+    "family": {"id": "chevrolet-tahoe", "name": "Chevrolet Tahoe"},
+    "name": "Chevrolet Tahoe (K2XX)",
+    "aka": [
+      "K2XX",
+      "fourth-generation Tahoe",
+      "Tahoe RST",
+      "Tahoe Premier"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Arlington, Texas)",
+    "country": "United States",
+    "years": "2015–2020",
+    "start": 2015,
+    "end": 2020,
+    "shop": {"cargurus": "d639"},
+    "guide": {"url": "/fitdrive/guides/chevrolet-tahoe/", "title": "The Chevrolet Tahoe Buyer's Guide", "blurb": "Both generations, the 3 engines, the 6.2 recall and the federal investigation behind it, towing arithmetic that surprises people, the used checklist and the Suburban question, in 7 chapters."},
+    "quick": "The last Tahoe with a solid rear axle, and the shorter, cheaper, easier-to-park one. Its third row is a compromise rather than a room — which is exactly why the right household should buy it.",
+    "body": "4-door full-size SUV",
+    "engine": "5.3- or 6.2-liter EcoTec3 V8",
+    "drive": "Rear-wheel drive or 4-wheel drive",
+    "gearbox": "6-speed automatic; 10-speed with the 6.2",
+    "specsFor": "2018 Tahoe LT 4WD, 5.3 EcoTec3 V8",
+    "power": {"hp": 355, "note": "5.3 EcoTec3 L83; 383 lb-ft"},
+    "weight": {"kg": 2541, "lb": 5602, "note": "Curb weight, 2018 LT 4WD"},
+    "zero60": {"sec": 7.1, "kind": "tested", "note": "Car and Driver, 5.3 — the same drivetrain as the Yukon"},
+    "top": {"na": "Governed; contemporary tests did not publish one"},
+    "mpg": {"combined": 17, "unit": "mpg", "kind": "epa", "note": "EPA combined, 5.3 4WD"},
+    "built": {"na": "GM published no model-specific production total"},
+    "versions": [
+      {
+        "name": "5.3 EcoTec3 V8",
+        "detail": "355 hp and 383 lb-ft with a 6-speed automatic — what nearly every one of these has"
+      },
+      {
+        "name": "6.2 RST Performance, from 2018",
+        "detail": "420 hp, 460 lb-ft and a 10-speed automatic on the Premier. The catch: RST was also sold as an appearance package, so the badges prove nothing and the window sticker proves everything",
+        "power": {
+          "hp": 420,
+          "note": "6.2 EcoTec3 L86; 460 lb-ft"
+        }
+      },
+      {
+        "name": "Magnetic Ride Control",
+        "detail": "Electronically controlled dampers on the upper trims — excellent when healthy, expensive when not"
+      }
+    ],
+    "story": [
+      "This is the Tahoe most people picture: upright, chrome-faced, built in Arlington, and sold in enormous numbers to families, fleets and anyone who wanted a truck that behaved itself in a school parking lot. The solid rear axle keeps it simple and keeps the cargo floor high, which is the whole argument against it — about 15.3 cubic feet behind a raised third row is enough for groceries and not enough for a holiday.",
+      "In exchange it is shorter than the car that replaced it, meaningfully cheaper to buy, and built from parts every shop in America has handled. A 2018 with the 5.3, complete records and a transmission that doesn't shudder on a warm highway run is one of the better value propositions in the full-size segment — and Chevrolet's 2018 trailering guide rates a properly equipped one at 8,600 lb, which is more than the current Tahoe manages."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A 2015–2020 Chevrolet Tahoe RST"},
+    "match": [
+      "Chevrolet Tahoe",
+      "Chevy Tahoe"
+    ],
+    "predecessor": {"name": "Chevrolet Tahoe (GMT900)", "id": "chevrolet-tahoe-gmt900"},
+    "successor": {"name": "Chevrolet Tahoe (T1XX)", "id": "chevrolet-tahoe-t1xx"},
+    "alongside": [
+      {
+        "name": "GMC Yukon (K2XX)",
+        "id": "gmc-yukon-k2xx"
+      },
+      {
+        "name": "Chevrolet Suburban (K2XX)",
         "id": null
       }
     ]

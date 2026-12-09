@@ -18914,7 +18914,7 @@ const CARS_INDEX = [
    "name": "Honda Pilot (second generation)"
   },
   "photo": {
-   "card": "/assets/images/cars/honda-pilot-1st-gen.jpg?v=f7780b0e",
+   "card": "/assets/images/cars/honda-pilot-1st-gen.jpg?v=f497b521",
    "pos": "",
    "fit": ""
   }
@@ -18988,7 +18988,7 @@ const CARS_INDEX = [
    "name": "Honda Pilot (third generation)"
   },
   "photo": {
-   "card": "/assets/images/cars/honda-pilot-2nd-gen.jpg?v=5c6e9256",
+   "card": "/assets/images/cars/honda-pilot-2nd-gen.jpg?v=f2f0325b",
    "pos": "",
    "fit": ""
   }

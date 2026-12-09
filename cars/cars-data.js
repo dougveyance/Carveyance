@@ -40698,7 +40698,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive or four-wheel drive",
   "gearbox": "8-speed automatic",
   "specsFor": "2026 Colorado Trail Boss 4WD",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-colorado/",
+   "title": "The Chevrolet Colorado Buyer's Guide"
+  },
   "shop": null,
   "hp": 310,
   "kg": 2109,
@@ -40726,7 +40729,7 @@ const CARS_INDEX = [
    }
   ],
   "prev": {
-   "id": null,
+   "id": "chevrolet-colorado-2nd-gen",
    "name": "Chevrolet Colorado (second generation)"
   },
   "next": null,
@@ -46801,5 +46804,74 @@ const CARS_INDEX = [
    "pos": "",
    "fit": ""
   }
+ },
+ {
+  "id": "chevrolet-colorado-2nd-gen",
+  "name": "Chevrolet Colorado (second generation)",
+  "aka": [
+   "Colorado LT",
+   "Colorado Z71",
+   "Colorado ZR2",
+   "Colorado WT",
+   "Colorado Duramax"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Wentzville, Missouri)",
+  "years": "2015–2022",
+  "start": 2015,
+  "body": "Midsize pickup — extended or crew cab, short or long box",
+  "engine": "2.5-liter 4-cylinder; 3.6-liter V6; 2.8-liter Duramax turbodiesel 4",
+  "country": "United States",
+  "quick": "The midsize truck that still offered choice: 3 engines, 2 cabs, 2 bed lengths and, from 2017, the DSSV-damped ZR2 — all configurations the redesign deleted.",
+  "articles": [
+   "everything-is-two-cars"
+  ],
+  "latest": "2026-08-18",
+  "ownDates": [],
+  "dates": [
+   "2026-08-18"
+  ],
+  "drive": "Rear-wheel drive; 4-wheel drive",
+  "gearbox": "6-speed automatic; 8-speed with the V6",
+  "specsFor": "2022 Colorado LT 3.6 V6 crew cab",
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-colorado/2017-2022/",
+   "title": "The Chevrolet Colorado Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 308,
+  "kg": 1950,
+  "kgNote": "Curb weight, approximate; crew cab 4WD",
+  "lbs": 4300,
+  "z60": {
+   "sec": 6.6,
+   "kind": "estimated",
+   "note": "Period tests of the V6 ran in the mid-6s"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 20,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "3.6 V6, 2WD; the 2.8 diesel rated higher"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "gmc-canyon-2nd-gen",
+    "name": "GMC Canyon (second generation)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Colorado (first generation)"
+  },
+  "next": {
+   "id": "chevrolet-colorado-3rd-gen",
+   "name": "Chevrolet Colorado (third generation)"
+  },
+  "photo": null
  }
 ];

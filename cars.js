@@ -63122,10 +63122,7 @@ const CARS = [
         "detail": "The base truck, from $32,400 in 2026"
       }
     ],
-    "predecessor": {
-      "name": "Chevrolet Colorado (second generation)",
-      "id": null
-    },
+    "predecessor": {"name": "Chevrolet Colorado (second generation)", "id": "chevrolet-colorado-2nd-gen"},
     "successor": null,
     "alongside": [
       {
@@ -63143,6 +63140,7 @@ const CARS = [
       "credit": "Carveyance",
       "caption": "A white Colorado at the 2026 Los Angeles Auto Show"
     },
+    "guide": {"url": "/fitdrive/guides/chevrolet-colorado/", "title": "The Chevrolet Colorado Buyer's Guide", "blurb": "The modern Colorado, 2017–2026, in 6 chapters: both generations, bed and payload, the trim ladder, and the used checklist."},
     "match": []
   },
   {
@@ -71504,6 +71502,81 @@ const CARS = [
       {
         "name": "Honda Civic (ninth generation)",
         "id": "honda-civic-9th-gen"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-colorado-2nd-gen",
+    "family": {"id": "chevrolet-colorado-3rd-gen", "name": "Chevrolet Colorado"},
+    "name": "Chevrolet Colorado (second generation)",
+    "aka": [
+      "Colorado LT",
+      "Colorado Z71",
+      "Colorado ZR2",
+      "Colorado WT",
+      "Colorado Duramax"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Wentzville, Missouri)",
+    "country": "United States",
+    "years": "2015–2022",
+    "start": 2015,
+    "end": 2022,
+    "shop": null,
+    "quick": "The midsize truck that still offered choice: 3 engines, 2 cabs, 2 bed lengths and, from 2017, the DSSV-damped ZR2 — all configurations the redesign deleted.",
+    "body": "Midsize pickup — extended or crew cab, short or long box",
+    "engine": "2.5-liter 4-cylinder; 3.6-liter V6; 2.8-liter Duramax turbodiesel 4",
+    "drive": "Rear-wheel drive; 4-wheel drive",
+    "gearbox": "6-speed automatic; 8-speed with the V6",
+    "specsFor": "2022 Colorado LT 3.6 V6 crew cab",
+    "power": {"hp": 308, "note": "3.6 V6, 275 lb-ft — 2022 Chevrolet specifications", "src": "https://www.chevrolet.com/trucks/previous-year/colorado"},
+    "weight": {"kg": 1950, "lb": 4300, "note": "Curb weight, approximate; crew cab 4WD"},
+    "zero60": {"sec": 6.6, "kind": "estimated", "note": "Period tests of the V6 ran in the mid-6s"},
+    "top": {"na": "No verified figure published"},
+    "mpg": {"combined": 20, "unit": "mpg", "kind": "epa", "note": "3.6 V6, 2WD; the 2.8 diesel rated higher"},
+    "built": {"na": "Built at Wentzville; GM published no generation total"},
+    "versions": [
+      {
+        "name": "3.6 V6",
+        "detail": "308 hp and 275 lb-ft through an 8-speed — the general-purpose default"
+      },
+      {
+        "name": "2.5 four",
+        "detail": "200 hp and 191 lb-ft, 6-speed — honest for light duty",
+        "power": {
+          "hp": 200,
+          "note": "2.5-liter, 191 lb-ft"
+        }
+      },
+      {
+        "name": "2.8 Duramax diesel",
+        "detail": "181 hp but 369 lb-ft, 6-speed — the tow-and-economy choice, with diesel obligations",
+        "power": {
+          "hp": 181,
+          "note": "2.8-liter Duramax, 369 lb-ft"
+        }
+      },
+      {
+        "name": "ZR2 (2017–)",
+        "detail": "Multimatic DSSV dampers, a lifted stance and locking differentials — the first of the breed"
+      }
+    ],
+    "story": [
+      "The second-generation Colorado was the last midsize truck that let the buyer choose nearly everything: 3 engines, extended or crew cab, short or long box. The 3.6 V6 was the sensible middle, the 2.8 Duramax the torque specialist, and the 2017 ZR2 — DSSV dampers, twin lockers, a real lift — proved a factory midsize could go where modified trucks went.",
+      "The 2023 redesign deleted most of that menu, which is why this truck still sells. Its known weakness is specific rather than general: V6 trucks with the 8-speed can shudder at light throttle, a symptom GM addressed in bulletin 18-NA-177, and one a deliberate test drive will find."
+    ],
+    "photo": null,
+    "guide": {"url": "/fitdrive/guides/chevrolet-colorado/2017-2022/", "title": "The Chevrolet Colorado Buyer's Guide", "blurb": "The old generation: 3 engines, 2 cabs, 2 boxes, the 8-speed shudder and what to pay."},
+    "match": [
+      "Chevrolet Colorado",
+      "Chevy Colorado"
+    ],
+    "predecessor": {"name": "Chevrolet Colorado (first generation)", "id": null},
+    "successor": {"name": "Chevrolet Colorado (third generation)", "id": "chevrolet-colorado-3rd-gen"},
+    "alongside": [
+      {
+        "name": "GMC Canyon (second generation)",
+        "id": "gmc-canyon-2nd-gen"
       }
     ]
   }

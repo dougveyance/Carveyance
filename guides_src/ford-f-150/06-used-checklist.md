@@ -41,7 +41,7 @@ The F-150's NHTSA file is long because the fleet is enormous; most of it is rout
 
 ## Paper
 
-- **Recalls closed, by VIN,** at the dealer or NHTSA's site: seat belts and brake master cylinders on 2015–2017, tailgate latches, the 2026 transmission park-system campaign.
+- **Recalls closed, by VIN,** at the dealer or NHTSA's site: seat belts and brake master cylinders on 2015–2017, tailgate latches, the 2026 transmission park-system campaign, and on 2021–2026 trucks **26V-104** (Ford 26C10) — an integrated trailer module that can lose communication at start-up and leave a trailer's brake lights, turn signals and braking inoperable. Software fixes it; if you tow, confirm it before anything else.
 - **Towing history in writing** if the hitch shows wear: what was towed, how far, how often. An honest answer tells you about the seller as well as the truck.
 - **Service intervals:** EcoBoosts forgive little about neglected oil. 2 missing years of records outweigh 20 careful answers.
 

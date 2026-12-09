@@ -42,7 +42,7 @@ Run every VIN at NHTSA.gov/recalls before money moves; here is what the search w
 
 **2021 — the big one.** Battery junction boxes in trucks built between July 2020 and August 2021 could suffer a high-current short and burn, parked and switched off included. Ford recalled 39,013 trucks in May 2022, told owners to park outside and away from structures, then expanded the campaign to 66,221 after the fire count reached 21. The remedy has existed for years, but on any 2021 truck the deal stops until the dealer printout shows it performed.
 
-**2024–2025.** A misaligned engine cup plug on some 3.5 EcoBoosts can cause a rapid oil leak — a small campaign, but an engine-killer if ignored. Early 5th-generation trucks add a passenger-airbag recall, a brake-software update and a trailer-brake-control campaign: 6 campaigns on the 2025 so far, standard first-year-Ford teething in the year Ford set an industry record with 138 recalls. All are free dealer work; all should be stamped done.
+**2024–2025.** A misaligned engine cup plug on some 3.5 EcoBoosts can cause a rapid oil leak — a small campaign, but an engine-killer if ignored. Early 5th-generation trucks add a passenger-airbag recall, a brake-software update and a trailer-brake-control campaign — that last one is **26V-104** (Ford 26C10), an integrated trailer module that can lose communication at start-up and leave a trailer's brake lights, turn signals and braking inoperable, fixed by software: 6 campaigns on the 2025 so far, standard first-year-Ford teething in the year Ford set an industry record with 138 recalls. All are free dealer work; all should be stamped done.
 
 ## Reading the market
 

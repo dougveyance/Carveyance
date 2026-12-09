@@ -19,6 +19,7 @@ Discontinued does not mean orphaned. Ford has to honor the 8-year, 100,000-mile 
 ## Recalls and campaigns, by VIN
 
 - The **February 2023 battery fire recall** that paused production: confirm the battery module work or inspection is closed.
+- **25V-131** (Ford 25S18), the one to check hardest on a 2022–2024 truck: a manufacturing defect in the high-voltage battery can cause an internal short circuit after repeated charge and discharge cycles, with a fire risk. The population is small — about 950 trucks — but until the battery arrays are replaced Ford tells affected owners to **limit charging to 80%**. A seller still charging to 80% out of habit may be telling you something; a seller who doesn't know what you're asking about is telling you more.
 - Later campaigns covered software, seat belts and charging components; run the VIN at the dealer or NHTSA and insist on all-clear, in writing.
 - Confirm the **NACS adapter** and, on extended-range trucks, the **80-amp Charge Station Pro** are included. Both are real money to replace.
 

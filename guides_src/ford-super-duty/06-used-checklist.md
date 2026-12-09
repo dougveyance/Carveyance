@@ -29,7 +29,7 @@ Run every VIN at NHTSA.gov/recalls before money moves; here is what the search w
 - **2023 F-250/F-350, built March–August 2023:** the left rear-axle shaft recall (Ford 23S49) — about 41,500 single-rear-wheel trucks whose axle shaft could fracture. Free replacement; confirm it's closed.
 - **Recent 6.7 diesels:** the late-2024 fuel-pump campaign covering roughly 300,000 Super Duty and larger trucks, for high-pressure-pump deposits tied to aged biodiesel. The CP4 pump behind it has also drawn owner lawsuits for years, which is exactly why fuel receipts matter on any used diesel.
 - **2021–2024 gas trucks, among many Ford models:** a low-pressure fuel-pump recall (remedied with pump replacement on Super Duty specifically; letters went out in mid-2026).
-- **2023 models:** a 2026 campaign for the backup-camera display (Ford 26C10) joins earlier instrument-panel software fixes — minor, but a 10-minute dealer visit either way.
+- **2022–2026 models:** **26V-104** (Ford 26C10), the integrated trailer module. It can lose communication at start-up, which puts a trailer-brake-module fault on the cluster and can leave the trailer's brake lights, turn signals and **braking** inoperable. On a truck bought to tow, this is not a minor campaign — it is the one to confirm first. The remedy is a software update, at a dealer or over the air. Ford filed it across 11 models and roughly 4.4 million vehicles, so a model-year list proves nothing; run the VIN. Earlier instrument-panel software fixes are the ordinary 10-minute visits.
 
 None of these is disqualifying. All of them are free, and a seller who hasn't bothered tells you something about the rest of the maintenance.
 

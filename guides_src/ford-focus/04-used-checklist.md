@@ -18,7 +18,7 @@ Nearly 3.9 million Focuses mean infinite supply and no reason for charity. Run t
 
 **3. Rust, underneath.** First-generation cars are 20-plus years old; arches, subframes and brake lines on northern cars tell the truth. This check alone sorts the 2000–2011 market.
 
-**4. Recalls by VIN.** The early-2000s cars carried a famously long recall list and most were done decades ago — but confirm. On 2012-on cars, check for completed door-latch campaigns and software updates.
+**4. Recalls by VIN.** On 2016–2018 cars with the 1.0 EcoBoost **and the automatic**, the one that matters is **23V-905** (Ford 23S64): an oil-pump drive belt or tensioner that can fail, costing oil pressure and with it the engine and power braking assist. About 26,000 Focuses are in it, alongside the EcoSport. The manual 1.0 is not covered — it has no oil-pump belt tensioner. The early-2000s cars carried a famously long recall list and most were done decades ago — but confirm. On 2012-on cars, check for completed door-latch campaigns and software updates.
 
 **5. Turbo and clutch health on the fast ones.** Any EcoBoost — 1.0, ST's 2.0, RS's 2.3 — demands oil-change receipts. On STs and RSs, a juddering or high-biting clutch is a wear item someone wants you to fund, and a tune without the hardware to match is a discount, not a feature.
 

@@ -27,6 +27,32 @@ Buy the box for the life you actually haul. On the old truck the long bed is a g
 
 [[chart:power]]
 
+## The configurations the new truck deleted
+
+The 2017–2022 Colorado was sold as an **extended cab or a crew cab**, with **short and long boxes** depending on trim. The 2023 redesign cut all of that to one body: **crew cab, short bed**. That is the whole menu now.
+
+For a lot of buyers that simplification is fine — most midsize pickups are bought as crew cabs with short beds anyway, and Chevrolet was reading its own order data.
+
+For the people it does not suit, it is absolute. If you need a long box, the newest Colorado you can buy is a **2022**, and that will stay true for as long as this generation runs. The same goes for an extended cab, which is the cheaper, shorter, more parkable configuration that tradespeople tend to prefer.
+
+That gives the old truck a permanent niche the market has not fully priced. A clean long-box 2021 or 2022 is not simply an older Colorado — it is the only Colorado that does that job, and demand for it will outlive the generation.
+
+## The arithmetic nobody does at the dealership
+
+A tow rating is not a permission slip. Payload runs out first, and it runs out quietly.
+
+| | |
+|---|---|
+| Payload on the door sticker | 1,500 lb |
+| Less occupants | −550 lb |
+| Less cargo and tools | −150 lb |
+| Less hitch hardware | −100 lb |
+| **Left for tongue weight** | **700 lb** |
+
+A conventional trailer puts 10 to 15 percent of its weight on the ball. At 12 percent, a **5,800-lb trailer** is about **700 lb** on the hitch — which uses the entire remaining allowance, with nothing left over.
+
+So a truck rated to tow 7,700 lb may run out of payload at well under 7,700 lb of trailer, depending on who is in it and what is in the bed. **Both limits apply, and you must clear both.** The numbers above are illustrative; the ones that matter are on your own door label.
+
 ## Sources
 
 - [Chevrolet: Colorado configurations and bed dimensions](https://www.chevrolet.com/trucks/colorado)

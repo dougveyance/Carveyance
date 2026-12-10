@@ -32,6 +32,24 @@ Trail Boss is the value of the range and the one most buyers should start with. 
 
 [[chart:tow]]
 
+## The tow rating depends on the tune, not the badge
+
+The 2.7 turbo is not one engine, and the towing figures follow the tune rather than the name on the tailgate.
+
+| Model year | Tune | Output | Notes |
+|---|---|---|---|
+| 2023 | Base 2.7 | 237 hp / 260 lb-ft | Tow limited to **3,500 lb** |
+| 2023 | Turbo Plus | 310 hp / 391 lb-ft | |
+| 2023 | High-Output | 310 hp / 430 lb-ft | |
+| 2024 | Base or TurboMax | 237 / 260 or 310 / 430 | The middle tune goes away |
+| 2025–2026 | TurboMax | 310 hp / 430 lb-ft | Standard across the range |
+
+**2023 is the year to be careful in.** Three distinct outputs were sold under one engine name, and the gap between the bottom and the top is 73 hp, 170 lb-ft and more than double the towing capacity. A listing saying "2.7 turbo" has told you almost nothing.
+
+By 2025 the problem solves itself — everything is TurboMax — which is a quiet argument for shopping the later trucks if you want certainty without homework.
+
+The practical check is the same as always: the window sticker, the VIN build data, or the door jamb. Not the trim name, and not the seller's recollection.
+
 ## Sources
 
 - [US News: 2026 Colorado pricing by trim](https://cars.usnews.com/cars-trucks/chevrolet/colorado)

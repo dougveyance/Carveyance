@@ -1,366 +1,376 @@
 {
-  "id": "chevrolet-colorado",
-  "make": "Chevrolet",
-  "model": "Colorado",
-  "years": "2017–2026",
-  "byline": "Douglas James",
-  "published": "2026-12-09",
-  "updated": "2026-12-09",
-  "cars": [
-    "chevrolet-colorado-2nd-gen",
-    "chevrolet-colorado-3rd-gen"
-  ],
-  "chapters": [
-    "2023-2026",
-    "2017-2022",
-    "bed-and-payload",
-    "trims-and-towing",
-    "used-checklist",
-    "one-engine-or-three"
-  ],
-  "series": {
-    "p25": {
-      "name": "2.5 four",
-      "color": "#9aa5b1"
-    },
-    "p28": {
-      "name": "2.8 Duramax diesel",
-      "color": "#1d7f6e"
-    },
-    "p36": {
-      "name": "3.6 V6",
-      "color": "#2E6E96"
-    },
-    "p27b": {
-      "name": "2.7 Turbo, base",
-      "color": "#9aa5b1"
-    },
-    "p27m": {
-      "name": "2.7 TurboMax",
-      "color": "#e05c2a"
-    },
-    "t35": {
-      "name": "2023 base tune",
-      "color": "#9aa5b1"
-    },
-    "t77": {
-      "name": "Properly equipped",
-      "color": "#2E6E96"
-    },
-    "w34": {
-      "name": "WT",
-      "color": "#9aa5b1"
-    },
-    "w36": {
-      "name": "LT",
-      "color": "#9aa5b1"
-    },
-    "w40": {
-      "name": "Trail Boss",
-      "color": "#2E6E96"
-    },
-    "w44": {
-      "name": "Z71",
-      "color": "#2E6E96"
-    },
-    "w50": {
-      "name": "ZR2",
-      "color": "#e05c2a"
-    },
-    "up17": {
-      "name": "2017",
-      "color": "#9aa5b1"
-    },
-    "up19": {
-      "name": "2019",
-      "color": "#9aa5b1"
-    },
-    "up21": {
-      "name": "2021",
-      "color": "#9aa5b1"
-    },
-    "up22": {
-      "name": "2022",
-      "color": "#9aa5b1"
-    },
-    "up23": {
-      "name": "2023",
-      "color": "#2E6E96"
-    },
-    "up24": {
-      "name": "2024",
-      "color": "#2E6E96"
-    },
-    "up25": {
-      "name": "2025",
-      "color": "#2E6E96"
-    },
-    "up26": {
-      "name": "2026",
-      "color": "#2E6E96"
-    }
+ "id": "chevrolet-colorado",
+ "make": "Chevrolet",
+ "model": "Colorado",
+ "years": "2017–2026",
+ "byline": "Douglas James",
+ "published": "2026-12-09",
+ "updated": "2026-12-09",
+ "cars": [
+  "chevrolet-colorado-2nd-gen",
+  "chevrolet-colorado-3rd-gen"
+ ],
+ "chapters": [
+  "2023-2026",
+  "2017-2022",
+  "bed-and-payload",
+  "trims-and-towing",
+  "used-checklist",
+  "one-engine-or-three",
+  "the-old-engines",
+  "buying-an-off-roader"
+ ],
+ "series": {
+  "p25": {
+   "name": "2.5 four",
+   "color": "#9aa5b1"
   },
-  "charts": {
-    "power": {
-      "n": 2,
-      "title": "Two eras, one chart",
-      "sub": "Peak horsepower by engine — the old generation's 3 choices against the turbo four that replaced them.",
-      "source": "Chevrolet specifications",
-      "bars": [
-        [
-          "p28",
-          181,
-          "181 hp"
-        ],
-        [
-          "p25",
-          200,
-          "200 hp"
-        ],
-        [
-          "p27b",
-          237,
-          "237 hp"
-        ],
-        [
-          "p36",
-          308,
-          "308 hp"
-        ],
-        [
-          "p27m",
-          310,
-          "310 hp"
-        ]
-      ]
-    },
-    "torque": {
-      "n": 3,
-      "title": "Where the turbo actually wins",
-      "sub": "Peak torque, lb-ft — the TurboMax out-pulls the old diesel the Colorado used to charge extra for.",
-      "source": "Chevrolet specifications",
-      "bars": [
-        [
-          "p25",
-          191,
-          "191 lb-ft"
-        ],
-        [
-          "p27b",
-          260,
-          "260 lb-ft"
-        ],
-        [
-          "p36",
-          275,
-          "275 lb-ft"
-        ],
-        [
-          "p28",
-          369,
-          "369 lb-ft"
-        ],
-        [
-          "p27m",
-          430,
-          "430 lb-ft"
-        ]
-      ]
-    },
-    "price": {
-      "n": 4,
-      "title": "The 2026 ladder",
-      "sub": "Starting prices before the $2,095 destination charge.",
-      "source": "Chevrolet via US News and dealer pricing sheets",
-      "bars": [
-        [
-          "w34",
-          32400,
-          "WT - $32,400"
-        ],
-        [
-          "w36",
-          36000,
-          "LT - $36,000"
-        ],
-        [
-          "w40",
-          40500,
-          "Trail Boss - $40,500"
-        ],
-        [
-          "w44",
-          44600,
-          "Z71 - $44,600"
-        ],
-        [
-          "w50",
-          50700,
-          "ZR2 - $50,700"
-        ]
-      ]
-    },
-    "tow": {
-      "n": 5,
-      "title": "The towing spread",
-      "sub": "Maximum conventional towing, pounds — the number depends on the tune, not the badge.",
-      "source": "Chevrolet trailering specifications",
-      "bars": [
-        [
-          "t35",
-          3500,
-          "2023 base tune - 3,500 lb"
-        ],
-        [
-          "t77",
-          7700,
-          "Properly equipped - 7,700 lb"
-        ]
-      ]
-    },
-    "usedprice": {
-      "n": 1,
-      "title": "What they actually ask",
-      "sub": "Average advertised price by model year, national listings. The step from 2022 to 2023 is about $7,400 — that is the redesign, and it is the single widest gap in the table.",
-      "source": "CarGurus national listings, December 10, 2026. Figures exclude additional dealer fees.",
-      "bars": [
-        [
-          "up17",
-          18050,
-          "2017 - $18,050"
-        ],
-        [
-          "up19",
-          20831,
-          "2019 - $20,831"
-        ],
-        [
-          "up21",
-          24630,
-          "2021 - $24,630"
-        ],
-        [
-          "up22",
-          24713,
-          "2022 - $24,713"
-        ],
-        [
-          "up23",
-          32134,
-          "2023 - $32,134"
-        ],
-        [
-          "up24",
-          34981,
-          "2024 - $34,981"
-        ],
-        [
-          "up25",
-          37805,
-          "2025 - $37,805"
-        ],
-        [
-          "up26",
-          39389,
-          "2026 - $39,389"
-        ]
-      ]
-    }
+  "p28": {
+   "name": "2.8 Duramax diesel",
+   "color": "#1d7f6e"
   },
-  "photos": {
-    "hub-hero": {
-      "want": "A current Colorado outside — Z71 or Trail Boss",
-      "credit": "Chevrolet",
-      "alt": "A Chevrolet Colorado"
-    },
-    "ch1-hero": {
-      "want": "A 2023-on Colorado, ideally a ZR2 or Trail Boss off pavement",
-      "credit": "Chevrolet",
-      "alt": "A 2023-on Chevrolet Colorado"
-    },
-    "ch2-hero": {
-      "want": "A 2017-2022 Colorado, LT or Z71, ideally the V6",
-      "credit": "Chevrolet",
-      "alt": "A 2017-2022 Chevrolet Colorado"
-    },
-    "ch3-hero": {
-      "want": "The Colorado's bed in use, or an extended cab long-bed",
-      "credit": "Chevrolet",
-      "alt": "The bed of a Chevrolet Colorado"
-    },
-    "ch4-hero": {
-      "want": "A Colorado towing, or the ZR2 Bison",
-      "credit": "Chevrolet",
-      "alt": "A Chevrolet Colorado towing"
-    },
-    "ch5-hero": {
-      "want": "A used-truck walkaround angle or engine bay",
-      "credit": "Chevrolet",
-      "alt": "A used Chevrolet Colorado"
-    },
-    "ch6-hero": {
-      "want": "Old and new Colorados together, or the new interior",
-      "credit": "Chevrolet",
-      "alt": "Two generations of Chevrolet Colorado"
-    }
+  "p36": {
+   "name": "3.6 V6",
+   "color": "#2E6E96"
   },
-  "find": {
-    "picker": [
-      {
-        "model": "Colorado",
-        "years": "2023–2026",
-        "ch": "2023-2026"
-      },
-      {
-        "model": "Colorado",
-        "years": "2017–2022",
-        "ch": "2017-2022"
-      }
-    ],
-    "terms": {
-      "": [
-        "Colorado",
-        "Chevy Colorado",
-        "midsize truck",
-        "compact pickup"
-      ],
-      "2023-2026": [
-        "TurboMax",
-        "2.7 turbo",
-        "Trail Boss",
-        "ZR2",
-        "ZR2 Bison",
-        "Z71"
-      ],
-      "2017-2022": [
-        "3.6 V6",
-        "2.8 Duramax",
-        "Colorado ZR2",
-        "extended cab",
-        "long bed"
-      ],
-      "used-checklist": [
-        "used Colorado",
-        "Colorado problems",
-        "8-speed shudder",
-        "18-NA-177",
-        "DEF"
-      ],
-      "bed-and-payload": [
-        "Colorado bed length",
-        "Colorado payload",
-        "long box"
-      ],
-      "trims-and-towing": [
-        "Colorado towing",
-        "7,700 lb",
-        "Trail Boss vs ZR2"
-      ],
-      "one-engine-or-three": [
-        "2022 vs 2023 Colorado",
-        "V6 vs TurboMax",
-        "old vs new Colorado"
-      ]
-    }
+  "p27b": {
+   "name": "2.7 Turbo, base",
+   "color": "#9aa5b1"
+  },
+  "p27m": {
+   "name": "2.7 TurboMax",
+   "color": "#e05c2a"
+  },
+  "t35": {
+   "name": "2023 base tune",
+   "color": "#9aa5b1"
+  },
+  "t77": {
+   "name": "Properly equipped",
+   "color": "#2E6E96"
+  },
+  "w34": {
+   "name": "WT",
+   "color": "#9aa5b1"
+  },
+  "w36": {
+   "name": "LT",
+   "color": "#9aa5b1"
+  },
+  "w40": {
+   "name": "Trail Boss",
+   "color": "#2E6E96"
+  },
+  "w44": {
+   "name": "Z71",
+   "color": "#2E6E96"
+  },
+  "w50": {
+   "name": "ZR2",
+   "color": "#e05c2a"
+  },
+  "up17": {
+   "name": "2017",
+   "color": "#9aa5b1"
+  },
+  "up19": {
+   "name": "2019",
+   "color": "#9aa5b1"
+  },
+  "up21": {
+   "name": "2021",
+   "color": "#9aa5b1"
+  },
+  "up22": {
+   "name": "2022",
+   "color": "#9aa5b1"
+  },
+  "up23": {
+   "name": "2023",
+   "color": "#2E6E96"
+  },
+  "up24": {
+   "name": "2024",
+   "color": "#2E6E96"
+  },
+  "up25": {
+   "name": "2025",
+   "color": "#2E6E96"
+  },
+  "up26": {
+   "name": "2026",
+   "color": "#2E6E96"
   }
+ },
+ "charts": {
+  "power": {
+   "n": 2,
+   "title": "Two eras, one chart",
+   "sub": "Peak horsepower by engine — the old generation's 3 choices against the turbo four that replaced them.",
+   "source": "Chevrolet specifications",
+   "bars": [
+    [
+     "p28",
+     181,
+     "181 hp"
+    ],
+    [
+     "p25",
+     200,
+     "200 hp"
+    ],
+    [
+     "p27b",
+     237,
+     "237 hp"
+    ],
+    [
+     "p36",
+     308,
+     "308 hp"
+    ],
+    [
+     "p27m",
+     310,
+     "310 hp"
+    ]
+   ]
+  },
+  "torque": {
+   "n": 3,
+   "title": "Where the turbo actually wins",
+   "sub": "Peak torque, lb-ft — the TurboMax out-pulls the old diesel the Colorado used to charge extra for.",
+   "source": "Chevrolet specifications",
+   "bars": [
+    [
+     "p25",
+     191,
+     "191 lb-ft"
+    ],
+    [
+     "p27b",
+     260,
+     "260 lb-ft"
+    ],
+    [
+     "p36",
+     275,
+     "275 lb-ft"
+    ],
+    [
+     "p28",
+     369,
+     "369 lb-ft"
+    ],
+    [
+     "p27m",
+     430,
+     "430 lb-ft"
+    ]
+   ]
+  },
+  "price": {
+   "n": 4,
+   "title": "The 2026 ladder",
+   "sub": "Starting prices before the $2,095 destination charge.",
+   "source": "Chevrolet via US News and dealer pricing sheets",
+   "bars": [
+    [
+     "w34",
+     32400,
+     "WT - $32,400"
+    ],
+    [
+     "w36",
+     36000,
+     "LT - $36,000"
+    ],
+    [
+     "w40",
+     40500,
+     "Trail Boss - $40,500"
+    ],
+    [
+     "w44",
+     44600,
+     "Z71 - $44,600"
+    ],
+    [
+     "w50",
+     50700,
+     "ZR2 - $50,700"
+    ]
+   ]
+  },
+  "tow": {
+   "n": 5,
+   "title": "The towing spread",
+   "sub": "Maximum conventional towing, pounds — the number depends on the tune, not the badge.",
+   "source": "Chevrolet trailering specifications",
+   "bars": [
+    [
+     "t35",
+     3500,
+     "2023 base tune - 3,500 lb"
+    ],
+    [
+     "t77",
+     7700,
+     "Properly equipped - 7,700 lb"
+    ]
+   ]
+  },
+  "usedprice": {
+   "n": 1,
+   "title": "What they actually ask",
+   "sub": "Average advertised price by model year, national listings. The step from 2022 to 2023 is about $7,400 — that is the redesign, and it is the single widest gap in the table.",
+   "source": "CarGurus national listings, December 10, 2026. Figures exclude additional dealer fees.",
+   "bars": [
+    [
+     "up17",
+     18050,
+     "2017 - $18,050"
+    ],
+    [
+     "up19",
+     20831,
+     "2019 - $20,831"
+    ],
+    [
+     "up21",
+     24630,
+     "2021 - $24,630"
+    ],
+    [
+     "up22",
+     24713,
+     "2022 - $24,713"
+    ],
+    [
+     "up23",
+     32134,
+     "2023 - $32,134"
+    ],
+    [
+     "up24",
+     34981,
+     "2024 - $34,981"
+    ],
+    [
+     "up25",
+     37805,
+     "2025 - $37,805"
+    ],
+    [
+     "up26",
+     39389,
+     "2026 - $39,389"
+    ]
+   ]
+  }
+ },
+ "photos": {
+  "hub-hero": {
+   "want": "A current Colorado outside — Z71 or Trail Boss",
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Colorado"
+  },
+  "ch1-hero": {
+   "want": "A 2023-on Colorado, ideally a ZR2 or Trail Boss off pavement",
+   "credit": "Chevrolet",
+   "alt": "A 2023-on Chevrolet Colorado"
+  },
+  "ch2-hero": {
+   "want": "A 2017-2022 Colorado, LT or Z71, ideally the V6",
+   "credit": "Chevrolet",
+   "alt": "A 2017-2022 Chevrolet Colorado"
+  },
+  "ch3-hero": {
+   "want": "The Colorado's bed in use, or an extended cab long-bed",
+   "credit": "Chevrolet",
+   "alt": "The bed of a Chevrolet Colorado"
+  },
+  "ch4-hero": {
+   "want": "A Colorado towing, or the ZR2 Bison",
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Colorado towing"
+  },
+  "ch5-hero": {
+   "want": "A used-truck walkaround angle or engine bay",
+   "credit": "Chevrolet",
+   "alt": "A used Chevrolet Colorado"
+  },
+  "ch6-hero": {
+   "want": "Old and new Colorados together, or the new interior",
+   "credit": "Chevrolet",
+   "alt": "Two generations of Chevrolet Colorado"
+  },
+  "ch7-hero": {
+   "credit": "Chevrolet",
+   "alt": "A 2021 Chevrolet Colorado"
+  },
+  "ch8-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Colorado ZR2"
+  }
+ },
+ "find": {
+  "picker": [
+   {
+    "model": "Colorado",
+    "years": "2023–2026",
+    "ch": "2023-2026"
+   },
+   {
+    "model": "Colorado",
+    "years": "2017–2022",
+    "ch": "2017-2022"
+   }
+  ],
+  "terms": {
+   "": [
+    "Colorado",
+    "Chevy Colorado",
+    "midsize truck",
+    "compact pickup"
+   ],
+   "2023-2026": [
+    "TurboMax",
+    "2.7 turbo",
+    "Trail Boss",
+    "ZR2",
+    "ZR2 Bison",
+    "Z71"
+   ],
+   "2017-2022": [
+    "3.6 V6",
+    "2.8 Duramax",
+    "Colorado ZR2",
+    "extended cab",
+    "long bed"
+   ],
+   "used-checklist": [
+    "used Colorado",
+    "Colorado problems",
+    "8-speed shudder",
+    "18-NA-177",
+    "DEF"
+   ],
+   "bed-and-payload": [
+    "Colorado bed length",
+    "Colorado payload",
+    "long box"
+   ],
+   "trims-and-towing": [
+    "Colorado towing",
+    "7,700 lb",
+    "Trail Boss vs ZR2"
+   ],
+   "one-engine-or-three": [
+    "2022 vs 2023 Colorado",
+    "V6 vs TurboMax",
+    "old vs new Colorado"
+   ]
+  }
+ }
 }

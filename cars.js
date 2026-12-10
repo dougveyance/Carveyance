@@ -73721,5 +73721,666 @@ const CARS = [
         "id": "chevrolet-camaro-6th-gen"
       }
     ]
+  },
+  {
+    "id": "chevrolet-classic-six",
+    "family": null,
+    "name": "Chevrolet Series C Classic Six",
+    "aka": [
+      "Classic Six",
+      "Series C",
+      "1912 Chevrolet"
+    ],
+    "make": "Chevrolet",
+    "maker": "Chevrolet Motor Car Company (Flint, Michigan)",
+    "country": "United States",
+    "years": "1912–1914",
+    "start": 1912,
+    "end": 1914,
+    "shop": null,
+    "quick": "The first Chevrolet, and an expensive luxury touring car — which is precisely why Louis Chevrolet and William Durant stopped working together.",
+    "body": "5-passenger touring car",
+    "engine": "299-cubic-inch (4.9-liter) inline-six",
+    "drive": "Rear-wheel drive",
+    "gearbox": "3-speed manual",
+    "specsFor": "1912 Series C Classic Six touring car",
+    "power": {"hp": 40, "note": "From 299 cubic inches, which was a great deal of engine for 40 hp even then"},
+    "weight": {"na": "No reliable published figure"},
+    "zero60": {"na": "Not a measurement anyone took in 1912"},
+    "top": {"na": "Around 65 mph was claimed"},
+    "mpg": {"na": "Predates fuel economy testing"},
+    "built": {"na": "Produced in small numbers before the company pivoted to cheaper cars"},
+    "versions": [
+      {
+        "name": "Series C Classic Six",
+        "detail": "The only version. A 5-passenger touring body on a long wheelbase, with electric lighting and a folding top — equipment that marked it as a luxury item"
+      }
+    ],
+    "story": [
+      "Louis Chevrolet and William C. Durant incorporated the Chevrolet Motor Car Company on November 3, 1911. The car they built first was exactly what Chevrolet the racing driver wanted: a large, elegant, expensive touring car with a 299-cubic-inch six making 40 hp, built in Flint, Michigan.",
+      "It cost $2,150, about $68,000 in 2026 money. That was the problem. Durant had not funded a car company to sell a handful of expensive machines to wealthy people — he wanted volume, and he wanted to take on Ford. The disagreement over what Chevrolet should be was fundamental, and it ended the partnership. Louis Chevrolet left the company that carried his name.",
+      "Durant's instinct won, and the cheap, reliable cars that followed built Chevrolet into the volume brand it still is. But every expensive Chevrolet since — every Corvette, every ZR1, every Camaro that cost more than sense allowed — traces back to this car and to the argument it caused."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A 1912 Chevrolet Series C Classic Six touring car"},
+    "match": [
+      "Chevrolet",
+      "Classic Six"
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": []
+  },
+  {
+    "id": "chevrolet-nomad",
+    "family": null,
+    "name": "Chevrolet Nomad",
+    "aka": [
+      "Bel Air Nomad",
+      "Tri-Five Nomad",
+      "sport wagon"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors",
+    "country": "United States",
+    "years": "1955–1957",
+    "start": 1955,
+    "end": 1957,
+    "shop": null,
+    "quick": "A 2-door station wagon with a hardtop roofline, built because a Motorama show car got a better reception than anyone expected. Beautiful, impractical, and it sold badly.",
+    "body": "2-door station wagon",
+    "engine": "235 inline-six, or 265 and 283 V8s",
+    "drive": "Rear-wheel drive",
+    "gearbox": "3-speed manual, overdrive, or Powerglide automatic",
+    "specsFor": "1957 Bel Air Nomad, 283 V8",
+    "power": {"hp": 185, "note": "The 1957 283 in its common 2-barrel form; ratings that year ran to 283 hp with fuel injection"},
+    "weight": {"kg": 1540, "lb": 3400, "note": "Curb weight, approximate"},
+    "zero60": {"na": "No consistent published figure"},
+    "top": {"na": "No published figure"},
+    "mpg": {"na": "Predates EPA testing"},
+    "built": {"na": "Roughly 22,000 across the 3 Tri-Five years — a small fraction of Chevrolet's wagon output"},
+    "versions": [
+      {
+        "name": "1957 Bel Air Nomad",
+        "detail": "The last and best known of the Tri-Five Nomads, and the one the shape is remembered by"
+      },
+      {
+        "name": "1955 Bel Air Nomad",
+        "detail": "The first year, derived from a 1954 Motorama show car that originally wore a Corvette nose"
+      },
+      {
+        "name": "1958–1961",
+        "detail": "The name survived as the Bel Air and Impala wagon counterpart, but the 2-door hardtop wagon body did not"
+      }
+    ],
+    "story": [
+      "The Nomad began as a 1954 Motorama show car — a station wagon with a Corvette front end, which sounds like a committee's bad afternoon and was in fact rather lovely. The reception was strong enough that General Motors approved it for production, and for 1955 the Nomad arrived as the halo model of Chevrolet's wagon line, built on the Bel Air.",
+      "What made it special also made it difficult. The hardtop roofline, the slanted B-pillar, the ribbed tailgate and the frameless door glass gave it a shape no other wagon had. They also made it expensive, prone to leaking and awkward to load compared with the ordinary 4-door wagon sitting beside it in the showroom.",
+      "It sold in small numbers for 3 years and the 2-door body was dropped after 1957. The name continued on ordinary Bel Air and Impala wagons into 1961, which is why a 1959 Nomad exists and is not the car anyone means. The Tri-Five Nomad is now among the most sought-after American wagons ever built, for exactly the reasons that made it a commercial disappointment."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A 1957 Chevrolet Bel Air Nomad"},
+    "match": [
+      "Chevrolet Nomad",
+      "Nomad"
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Chevrolet Bel Air (1955–1957)",
+        "id": "chevrolet-bel-air-1955"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-impala",
+    "family": null,
+    "name": "Chevrolet Impala",
+    "aka": [
+      "Impala SS",
+      "1958 Impala",
+      "full-size Chevrolet"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors",
+    "country": "United States",
+    "years": "1958–1996, 2000–2020",
+    "start": 1958,
+    "end": 2020,
+    "shop": null,
+    "quick": "For a long stretch of the 20th century this was simply the car America bought — and the 1990s SS turned the family sedan into something worth wanting.",
+    "body": "Coupe, sedan, convertible and station wagon",
+    "engine": "Inline-six through 454 big-block V8, depending on the decade",
+    "drive": "Rear-wheel drive, later front-wheel drive",
+    "gearbox": "Manual or automatic by era",
+    "specsFor": "1996 Impala SS, 5.7-liter LT1 V8",
+    "power": {"hp": 260, "note": "330 lb-ft, from the Corvette-derived LT1"},
+    "weight": {"kg": 1930, "lb": 4250, "note": "Curb weight, approximate"},
+    "zero60": {"na": "Period tests of the SS ran around 7 seconds"},
+    "top": {"na": "No consistently published figure"},
+    "mpg": {"na": "EPA methodology from this era is not comparable with current figures"},
+    "built": {"na": "Among the best-selling nameplates in American history"},
+    "versions": [
+      {
+        "name": "1994–1996 Impala SS",
+        "detail": "A Corvette-derived LT1 in a police-chassis Caprice body, usually painted black. The car that made 1990s Chevrolet interesting"
+      },
+      {
+        "name": "1958, as a Bel Air trim",
+        "detail": "The Impala arrived as the top-of-the-line Bel Air and became its own model for 1959"
+      },
+      {
+        "name": "The 1960s cars",
+        "detail": "Coupe, sedan, convertible or wagon, with anything from a modest six to a 425-hp big-block. The volume years"
+      },
+      {
+        "name": "2000–2020",
+        "detail": "Front-wheel drive, aimed at fleets and families. The same badge and an entirely different intention"
+      }
+    ],
+    "story": [
+      "The Impala began in 1958 as the top trim on a Bel Air and became its own model the following year, which is the pattern Chevrolet would repeat with the Malibu and the Caprice: start as a trim, outgrow the parent, replace it.",
+      "What followed was extraordinary volume. Through the 1960s the Impala was simply what a great many American families drove. By 1975 sales had fallen to 176,376, the weakest since its introduction — and that was still a number most nameplates would envy.",
+      "The badge outlived the idea. The 1994–1996 Impala SS put a 260-hp Corvette-derived LT1 into a police-chassis body and briefly made the full-size Chevrolet exciting again. The front-drive cars that carried the name from 2000 to 2020 were competent and anonymous, which is a fair description of what the market had come to want."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A 1996 Chevrolet Impala SS"},
+    "match": [
+      "Chevrolet Impala",
+      "Impala"
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Chevrolet Caprice",
+        "id": "chevrolet-caprice"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-el-camino",
+    "family": null,
+    "name": "Chevrolet El Camino",
+    "aka": [
+      "El Camino SS",
+      "coupe utility",
+      "car-based pickup"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors",
+    "country": "United States",
+    "years": "1959–1960, 1964–1987",
+    "start": 1959,
+    "end": 1987,
+    "shop": null,
+    "quick": "A car with a cargo bed, which Americans decided they did not want in 1959 and then wanted for 23 years straight starting in 1964.",
+    "body": "2-door coupe utility",
+    "engine": "Inline-six through 454 big-block V8, depending on the year",
+    "drive": "Rear-wheel drive",
+    "gearbox": "Manual or automatic",
+    "specsFor": "1970 El Camino SS 454, LS5",
+    "power": {"hp": 360, "note": "The LS5 454, shared with the Chevelle SS"},
+    "weight": {"kg": 1700, "lb": 3750, "note": "Curb weight, approximate"},
+    "zero60": {"na": "No consistently published figure"},
+    "top": {"na": "No published figure"},
+    "mpg": {"na": "EPA methodology changed during the nameplate's life"},
+    "built": {"na": "GM published no nameplate total"},
+    "versions": [
+      {
+        "name": "El Camino SS",
+        "detail": "The muscle-car version, which at its peak carried the same big-blocks as the Chevelle SS — a cargo bed attached to a street racer"
+      },
+      {
+        "name": "1959–1960",
+        "detail": "Based on the full-size Chevrolet and built for only 2 model years. A car-based pickup rather than a converted truck, and a commercial failure"
+      },
+      {
+        "name": "1964–1967",
+        "detail": "Reintroduced on the mid-size Chevelle platform after a 4-year absence, which is where the idea finally worked"
+      },
+      {
+        "name": "1978–1987",
+        "detail": "Downsized onto the G-body and sold to the end, by which point the format had no remaining competitors"
+      }
+    ],
+    "story": [
+      "Chevrolet built the first El Camino for 1959 in response to Ford's Ranchero: a full-size Chevrolet with the back half replaced by a cargo bed. It was a car, not a truck, and it was produced for only 2 model years before Chevrolet gave up.",
+      "The idea was better than the execution. When it returned for 1964 on the new mid-size Chevelle platform it found the audience the full-size version had missed — people who needed to carry things occasionally and did not want to drive a truck the rest of the time. It stayed in production for 23 years.",
+      "The best of them are the SS cars, which took the Chevelle's big-blocks and put them in front of a load bed. A 454 El Camino is a genuinely strange object: the acceleration of a muscle car, the practicality of a small pickup, and the handling consequences of having very little weight over the driven wheels. Nothing quite like it has been sold in America since 1987."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A 1970 Chevrolet El Camino SS"},
+    "match": [
+      "Chevrolet El Camino",
+      "El Camino"
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": []
+  },
+  {
+    "id": "chevrolet-monte-carlo",
+    "family": null,
+    "name": "Chevrolet Monte Carlo",
+    "aka": [
+      "Monte Carlo SS",
+      "personal luxury coupe",
+      "NASCAR Monte Carlo"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors",
+    "country": "United States",
+    "years": "1970–1988, 1995–2007",
+    "start": 1970,
+    "end": 2007,
+    "shop": null,
+    "quick": "Chevrolet's personal luxury coupe, and for decades the shape that represented the brand on a NASCAR superspeedway.",
+    "body": "2-door coupe",
+    "engine": "V6 and V8, by era",
+    "drive": "Rear-wheel drive to 1988; front-wheel drive from 1995",
+    "gearbox": "Manual or automatic by era",
+    "specsFor": "1970 Monte Carlo SS 454, LS5",
+    "power": {"hp": 360, "note": "The LS5 454, in the first year's SS"},
+    "weight": {"kg": 1720, "lb": 3790, "note": "Curb weight, approximate"},
+    "zero60": {"na": "No consistently published figure"},
+    "top": {"na": "No published figure"},
+    "mpg": {"na": "EPA methodology changed across the nameplate's life"},
+    "built": {"na": "GM published no nameplate total"},
+    "versions": [
+      {
+        "name": "1970 Monte Carlo SS 454",
+        "detail": "The first year's performance version, with the LS5 big-block under the longest hood Chevrolet had then built"
+      },
+      {
+        "name": "1978 downsizing",
+        "detail": "Smaller but still a mid-size coupe, on the platform redesignated G-body in 1982"
+      },
+      {
+        "name": "Monte Carlo SS, 1983–1988",
+        "detail": "The aero-nosed version built to make the shape competitive in NASCAR, and the one enthusiasts want"
+      },
+      {
+        "name": "1995–2007",
+        "detail": "Front-wheel drive, which settled the argument about whether the name or the layout mattered more"
+      }
+    ],
+    "story": [
+      "The Monte Carlo arrived for 1970 as Chevrolet's answer to a question the market was asking loudly: what if a family coupe were quiet, comfortable and faintly expensive-looking, without being an actual luxury car? It had a long hood, a short deck and a price far below the Cadillac it was imitating.",
+      "For much of its life it also represented Chevrolet in stock car racing, which is why the 1983–1988 Monte Carlo SS exists. Its sloped nose was designed to work at 200 mph on a superspeedway, and the road cars were built because the rules required them to be.",
+      "The name returned in 1995 on a front-wheel-drive platform and ran to 2007. Whether that car was a Monte Carlo in anything but badge is a debate enthusiasts still have, which is itself a sign that the original meant something."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A 1970 Chevrolet Monte Carlo"},
+    "match": [
+      "Chevrolet Monte Carlo",
+      "Monte Carlo"
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": []
+  },
+  {
+    "id": "chevrolet-chevelle-ss454-1970",
+    "family": {"id": "chevrolet-chevelle", "name": "Chevrolet Chevelle"},
+    "name": "Chevrolet Chevelle SS 454 LS6 (1970)",
+    "aka": [
+      "LS6 Chevelle",
+      "SS 454",
+      "Z15"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors; LS6 engines built at Tonawanda, New York",
+    "country": "United States",
+    "years": "1970",
+    "start": 1970,
+    "end": 1970,
+    "shop": null,
+    "quick": "450 factory horsepower in a mid-size coupe, for one model year only. The highest output General Motors ever put in a car this size, and widely believed to have been understated.",
+    "body": "2-door coupe or convertible",
+    "engine": "454-cubic-inch (7.4-liter) V8",
+    "drive": "Rear-wheel drive",
+    "gearbox": "4-speed manual or Turbo Hydra-Matic",
+    "specsFor": "1970 Chevelle SS 454 LS6, 4-speed manual",
+    "power": {"hp": 450, "note": "At 5,600 rpm, gross, with 500 lb-ft. Period opinion held the real figure to be nearer 500"},
+    "weight": {"kg": 1740, "lb": 3836, "note": "Curb weight"},
+    "zero60": {"sec": 6.1, "note": "Period testing; the quarter mile in 14.0 seconds at 109 mph"},
+    "top": {"na": "No consistently published figure"},
+    "mpg": {"na": "Predates EPA testing"},
+    "built": {"n": 4475, "note": "LS6 engines built at Tonawanda in 1970, against 8,773 SS 454 Chevelles in total"},
+    "versions": [
+      {
+        "name": "LS6",
+        "detail": "Solid lifters, 11.25:1 compression and an 800-CFM Holley, for 450 hp and 500 lb-ft. The option cost $263.30, about $2,300 in 2026 money"
+      },
+      {
+        "name": "LS5",
+        "detail": "The hydraulic-lifter 454 at 360 hp — the other, far more common SS 454, and a much easier car to live with",
+        "power": {
+          "hp": 360,
+          "note": "Hydraulic lifters"
+        }
+      },
+      {
+        "name": "RPO Z15",
+        "detail": "The SS Equipment option the 454 required. There is no such thing as an SS 454 that is not a Z15 car, which matters when verifying one"
+      }
+    ],
+    "story": [
+      "1970 was the peak, and everyone involved seems to have known it. Chevrolet put a 454 in the mid-size Chevelle, and in its most serious form — the solid-lifter, 11.25:1 LS6, ordered under the Z15 SS Equipment option — rated it at 450 hp and 500 lb-ft. That is the highest factory figure General Motors ever gave a mid-size car, and the number every Chevelle conversation eventually returns to.",
+      "It was almost certainly understated. Period and modern opinion both put the real output nearer 500 hp, which was a common arrangement at the time: insurance companies read brochures, and manufacturers wrote them.",
+      "It lasted one model year. 4,475 LS6 engines were built at Tonawanda in 1970 against roughly 442,000 Chevelles of all kinds, which is why verification matters more here than on almost any other American car. Engine records, the Z15 option and the build sheet are the purchase. The badge is not."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A 1970 Chevrolet Chevelle SS convertible"},
+    "match": [
+      "Chevrolet Chevelle",
+      "Chevelle SS",
+      "Chevelle"
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Chevrolet Chevelle SS 396 (1968)",
+        "id": "chevrolet-chevelle-ss396-1968"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-vega",
+    "family": null,
+    "name": "Chevrolet Vega",
+    "aka": [
+      "Vega 2300",
+      "Cosworth Vega",
+      "H-body"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Lordstown, Ohio)",
+    "country": "United States",
+    "years": "1971–1977",
+    "start": 1971,
+    "end": 1977,
+    "shop": null,
+    "quick": "Motor Trend's Car of the Year in 1971, and within a few years the most damaging car Chevrolet ever built — an aluminum engine with no cylinder liners, in a body that rusted.",
+    "body": "2-door coupe, hatchback, wagon or panel delivery",
+    "engine": "2.3-liter aluminum-block inline-four",
+    "drive": "Rear-wheel drive",
+    "gearbox": "3- or 4-speed manual, or automatic",
+    "specsFor": "1971 Vega 2300, 2.3-liter four",
+    "power": {"hp": 90, "note": "110 with the 2-barrel carburetor. Ratings fell through the run as emissions equipment arrived"},
+    "weight": {"kg": 1070, "lb": 2360, "note": "Curb weight, approximate"},
+    "zero60": {"na": "No consistently published figure"},
+    "top": {"na": "No published figure"},
+    "mpg": {"na": "EPA testing began mid-production and is not comparable with current methodology"},
+    "built": {"na": "Produced in very large numbers at Lordstown, Ohio"},
+    "versions": [
+      {
+        "name": "Vega 2300",
+        "detail": "The standard car, named for the engine's displacement in cubic centimeters — a notably un-American way to name an American car"
+      },
+      {
+        "name": "Cosworth Vega, 1975–1976",
+        "detail": "A twin-cam 16-valve head developed with Cosworth, electronic fuel injection and black paint with gold striping. About 3,500 were built, and it is the only Vega anyone collects",
+        "power": {
+          "hp": 110,
+          "note": "Twin-cam, fuel-injected"
+        }
+      },
+      {
+        "name": "Kammback wagon",
+        "detail": "The best-looking body, and the one most likely to have dissolved"
+      }
+    ],
+    "story": [
+      "The Vega was supposed to be the answer to imported small cars, and on paper it was clever. An aluminum-block 2.3-liter four, a light body, handsome styling, and a purpose-built plant at Lordstown designed to run faster than any assembly line in America. Motor Trend named it Car of the Year for 1971.",
+      "Then it went wrong in nearly every way a car can. The aluminum block used no iron cylinder liners — a genuine innovation that proved intolerant of overheating, and overheating was common. Bores scored, engines burned oil and failed early. The bodies rusted with a speed that became a national joke, particularly around the front fenders and the cowl.",
+      "Chevrolet spent years fixing it and the reputation never recovered. The one to want is the Cosworth Vega of 1975–76, with a Cosworth-developed twin-cam head and fuel injection, of which roughly 3,500 were built. The rest are a case study in what happens when a manufacturer ships an unproven idea at enormous volume."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A 1971 Chevrolet Vega"},
+    "match": [
+      "Chevrolet Vega",
+      "Vega"
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": []
+  },
+  {
+    "id": "chevrolet-caprice",
+    "family": null,
+    "name": "Chevrolet Caprice",
+    "aka": [
+      "Caprice Classic",
+      "1991 Caprice",
+      "the whale",
+      "police package Caprice"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors",
+    "country": "United States",
+    "years": "1965–1996",
+    "start": 1965,
+    "end": 1996,
+    "shop": null,
+    "quick": "Chevrolet's full-size flagship, and for a generation of Americans the shape of a police car, a taxi and a grandparent's driveway all at once.",
+    "body": "Sedan, coupe and station wagon",
+    "engine": "Inline-six through 454 V8, by era; LT1 V8 at the end",
+    "drive": "Rear-wheel drive",
+    "gearbox": "Manual early, automatic thereafter",
+    "specsFor": "1994 Caprice Classic, 5.7-liter LT1 V8",
+    "power": {"hp": 260, "note": "The Corvette-derived LT1 in its sedan tune"},
+    "weight": {"kg": 1900, "lb": 4190, "note": "Curb weight, approximate"},
+    "zero60": {"na": "No consistently published figure"},
+    "top": {"na": "No published figure"},
+    "mpg": {"na": "EPA methodology from this era is not comparable with current figures"},
+    "built": {"na": "GM published no nameplate total"},
+    "versions": [
+      {
+        "name": "1991–1996 Caprice Classic",
+        "detail": "The rounded body enthusiasts call the whale, and the one that got the LT1 — the basis for the Impala SS"
+      },
+      {
+        "name": "1965, as an Impala trim",
+        "detail": "The Caprice arrived as a luxury option on the Impala and became its own series for 1966, repeating the Impala's own history exactly"
+      },
+      {
+        "name": "9C1 police package",
+        "detail": "The reason so many survive with hard lives and heavy-duty parts. A 9C1 car is a different proposition from a civilian one and should be bought knowingly"
+      }
+    ],
+    "story": [
+      "The Caprice appeared in 1965 as a luxury trim on the Impala, then became its own series for 1966 — the same trick the Impala had played on the Bel Air a few years earlier. For 3 decades it was Chevrolet's full-size flagship, which in practice meant it was the car that carried American families, American taxi passengers and a great many American police officers.",
+      "The last generation, from 1991, is the one with a personality. Its rounded body earned the nickname the whale and divided opinion immediately, but underneath it got a Corvette-derived LT1 V8 and a chassis good enough that the police version became the benchmark. That combination produced the Impala SS, which is the Caprice everyone now remembers.",
+      "Production ended in 1996 when General Motors wanted the Arlington plant for sport-utilities, which is as neat a summary of the 1990s American market as exists. The body-on-frame full-size Chevrolet sedan simply stopped being what people bought."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A 1977 Chevrolet Caprice Classic"},
+    "match": [
+      "Chevrolet Caprice",
+      "Caprice"
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Chevrolet Impala",
+        "id": "chevrolet-impala"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-citation",
+    "family": null,
+    "name": "Chevrolet Citation",
+    "aka": [
+      "Citation X-11",
+      "X-body Citation"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors",
+    "country": "United States",
+    "years": "1980–1985",
+    "start": 1980,
+    "end": 1985,
+    "shop": null,
+    "quick": "Motor Trend's Car of the Year for 1980, a runaway early sales success, and then one of the most heavily recalled cars in American history.",
+    "body": "2- and 4-door hatchback and coupe",
+    "engine": "2.5-liter four or 2.8-liter V6",
+    "drive": "Front-wheel drive",
+    "gearbox": "4-speed manual or 3-speed automatic",
+    "specsFor": "1980 Citation, 2.8-liter V6",
+    "power": {"hp": 115, "note": "The 2.8 V6; the base 2.5 four made 90"},
+    "weight": {"kg": 1130, "lb": 2500, "note": "Curb weight, approximate"},
+    "zero60": {"na": "No consistently published figure"},
+    "top": {"na": "No published figure"},
+    "mpg": {"na": "EPA methodology from this era is not comparable with current figures"},
+    "built": {"na": "Sold in very large numbers in its first year, then collapsed"},
+    "versions": [
+      {
+        "name": "Citation",
+        "detail": "The standard car, Chevrolet's first front-wheel-drive compact and the volume version"
+      },
+      {
+        "name": "X-11",
+        "detail": "The performance version, with a high-output 2.8 V6, firmer suspension and a domed hood. The only Citation with a following",
+        "power": {
+          "hp": 135,
+          "note": "High-output 2.8 V6"
+        }
+      },
+      {
+        "name": "Citation II, 1984–1985",
+        "detail": "A renaming exercise after the recalls, which fooled nobody"
+      }
+    ],
+    "story": [
+      "The Citation was General Motors' first front-wheel-drive compact, and when it arrived for 1980 it looked like the future: transverse engine, hatchback practicality, far more interior room than its footprint suggested. Motor Trend made it Car of the Year, and buyers took hundreds of thousands of them in the first year alone.",
+      "The problems arrived almost as quickly. The X-body cars accumulated an extraordinary number of safety recalls, most notoriously involving rear brake lock-up, and the resulting federal investigation and litigation ran for years. Build quality was poor, and reliability followed.",
+      "Chevrolet renamed it Citation II for 1984 in the hope that buyers would forget, which they did not, and dropped it in 1985. It is remembered now as the clearest example of a car that won its awards before anybody had owned one for very long — and as a reminder that first-year acclaim and long-term quality are different measurements."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A 1980 Chevrolet Citation"},
+    "match": [
+      "Chevrolet Citation",
+      "Citation"
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": []
+  },
+  {
+    "id": "chevrolet-cavalier",
+    "family": null,
+    "name": "Chevrolet Cavalier",
+    "aka": [
+      "Cavalier Z24",
+      "J-body Cavalier"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors",
+    "country": "United States",
+    "years": "1982–2005",
+    "start": 1982,
+    "end": 2005,
+    "shop": null,
+    "quick": "Among the best-selling cars in America for 2 decades, bought by people who needed transport rather than a car, and almost entirely unloved for it.",
+    "body": "Coupe, sedan, convertible, hatchback and wagon",
+    "engine": "1.8 to 2.4-liter fours; 2.8 and 3.1 V6",
+    "drive": "Front-wheel drive",
+    "gearbox": "Manual or automatic",
+    "specsFor": "1998 Cavalier Z24, 2.4-liter twin-cam four",
+    "power": {"hp": 150, "note": "The twin-cam 2.4 in the Z24"},
+    "weight": {"kg": 1200, "lb": 2650, "note": "Curb weight, approximate"},
+    "zero60": {"na": "No consistently published figure"},
+    "top": {"na": "No published figure"},
+    "mpg": {"na": "EPA methodology changed during this car's life"},
+    "built": {"na": "Produced in enormous volume across 23 model years"},
+    "versions": [
+      {
+        "name": "Z24",
+        "detail": "The sporting version — V6 early, then a twin-cam 2.4 four — with firmer suspension and body addenda. The only Cavalier anyone chose rather than settled for"
+      },
+      {
+        "name": "Convertible",
+        "detail": "Sold across much of the run, and the reason a surprising number survive in warm states"
+      },
+      {
+        "name": "1995 redesign",
+        "detail": "The second generation, which carried the car to 2005 with steadily less development as GM's attention moved elsewhere"
+      }
+    ],
+    "story": [
+      "The Cavalier arrived in 1982 on General Motors' J-body platform and did a job rather than making an argument. It was cheap, front-wheel drive, available in almost every body style anyone could want, and for long stretches of the 1980s and 1990s it was among the best-selling cars in the United States.",
+      "Nobody writes about it. That is close to the point: the Cavalier is what a very large number of Americans actually drove, to work and to school and through first jobs and first winters, and its virtues were price and availability rather than anything you would notice from the driver's seat.",
+      "The Z24 is the exception worth knowing, with a V6 early in the run and later a twin-cam 2.4 making 150 hp, and it has a small following. The rest are now mostly gone, which is what happens to inexpensive cars that were bought to be used up. Its replacement, the Cobalt, inherited both the job and the indifference."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A Chevrolet Cavalier Z24 convertible"},
+    "match": [
+      "Chevrolet Cavalier",
+      "Cavalier"
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": []
+  },
+  {
+    "id": "chevrolet-malibu",
+    "family": null,
+    "name": "Chevrolet Malibu",
+    "aka": [
+      "Chevelle Malibu",
+      "Malibu SS",
+      "Malibu Classic"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors",
+    "country": "United States",
+    "years": "1964–1983, 1997–2026",
+    "start": 1964,
+    "end": 2026,
+    "shop": null,
+    "quick": "It began as a trim level on a Chevelle, replaced the Chevelle entirely, disappeared, came back as a rental-counter sedan, and has only just stopped.",
+    "body": "Coupe, sedan, convertible and station wagon",
+    "engine": "Inline-six through 396 V8 early; fours and V6s later",
+    "drive": "Rear-wheel drive to 1983; front-wheel drive from 1997",
+    "gearbox": "Manual or automatic by era",
+    "specsFor": "1965 Chevelle Malibu SS, 327 V8",
+    "power": {"hp": 350, "note": "The RPO L79 327 offered from 1965. Ordinary Malibus made far less"},
+    "weight": {"kg": 1450, "lb": 3200, "note": "Curb weight, approximate"},
+    "zero60": {"na": "No consistently published figure"},
+    "top": {"na": "No published figure"},
+    "mpg": {"na": "EPA methodology changed repeatedly across this nameplate's life"},
+    "built": {"na": "GM published no nameplate total"},
+    "versions": [
+      {
+        "name": "Malibu SS, 1964–1965",
+        "detail": "The Super Sport package on the upscale Chevelle Malibu, before the SS 396 became its own series. 201 of the 1965 cars got RPO Z16 with a 375-hp 396"
+      },
+      {
+        "name": "1978–1983",
+        "detail": "The Malibu replaced the Chevelle name entirely on the downsized cars, finishing the takeover it had started as a trim level"
+      },
+      {
+        "name": "1997 revival",
+        "detail": "Front-wheel drive, mid-size, and aimed squarely at the Camry. Competent and anonymous, which was the brief"
+      },
+      {
+        "name": "The last ones",
+        "detail": "Production ran to 2026, by which point it was the last Chevrolet sedan standing in a range otherwise made of crossovers and trucks"
+      }
+    ],
+    "story": [
+      "The Malibu started in 1964 as the upscale trim on the new Chevelle, and the early Malibu SS cars are genuine muscle — the Super Sport package, and from 1965 the 350-hp L79 327, with 201 cars getting the Z16 option and its 375-hp 396. For a few years the word Malibu meant something quick.",
+      "Then it ate its parent. When the mid-size Chevrolets were downsized for 1978, the Chevelle name was dropped and the Malibu took over the whole line — the same trim-outgrows-the-model pattern that produced the Impala and the Caprice. It ran to 1983 and then stopped.",
+      "The 1997 revival was a different animal entirely: front-wheel drive, mid-size, and built to take sales from the Camry and the Accord rather than to excite anyone. It did that competently for nearly 30 years, and when production ended in 2026 it was the last Chevrolet sedan in a lineup otherwise composed of crossovers and trucks. From 375-hp big-blocks to the end of the sedan — one badge, the whole arc."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A 1964 Chevrolet Chevelle Malibu SS convertible"},
+    "match": [
+      "Chevrolet Malibu",
+      "Malibu"
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Chevrolet Chevelle SS 396 (1968)",
+        "id": "chevrolet-chevelle-ss396-1968"
+      }
+    ]
   }
 ];

@@ -5272,7 +5272,7 @@ const CARS = [
     "predecessor": null,
     "successor": {
       "name": "Chevrolet Corvette Z06 (C6)",
-      "id": null
+      "id": "chevrolet-corvette-z06-c6"
     },
     "quick": "The C5 Z06 was the lightest, sharpest Corvette of its generation, and for 2002 its LS6 V8 climbed to 405 hp. Balanced, talkative and easy to drive at the limit, it showed that a Corvette could win with finesse rather than brute force.",
     "story": [
@@ -35853,13 +35853,7 @@ const CARS = [
       "That price is also why only 6,939 exist: 3,049 sold in the heady first year, and by the end Chevrolet was building 448 a year. Power rose to 405 hp in 1993, the regular Corvette kept closing the gap at half the money, and 1995 was the end. The C4 ZR-1 remains the only Corvette with another company's name inside its engine, and the cheapest way ever devised to buy a hand-assembled 4-cam V8."
     ],
     "articles": [],
-    "photo": {
-      "file": "1992 Chevrolet Corvette C4 ZR-1.jpg",
-      "credit": "Calreyn88",
-      "license": "CC BY-SA 4.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
-      "pos": ""
-    },
+    "photo": {"credit": "Chevrolet", "caption": "A C4 Corvette ZR-1"},
     "match": [
       "Corvette ZR-1",
       "Chevrolet Corvette ZR-1"
@@ -38495,7 +38489,7 @@ const CARS = [
     "predecessor": null,
     "successor": {
       "name": "Chevrolet Corvette (C2) Sting Ray",
-      "id": null
+      "id": "chevrolet-corvette-c2"
     },
     "quick": "America's sports car, attempt one: 300 hand-laid fiberglass roadsters in 1953, all Polo White, all 6-cylinder automatics — saved by the V8 in 1955 and finished as a 360-hp fuel-injected weapon.",
     "story": [
@@ -62063,11 +62057,11 @@ const CARS = [
     ],
     "predecessor": {
       "name": "Chevrolet Corvette (C2) Sting Ray",
-      "id": null
+      "id": "chevrolet-corvette-c2"
     },
     "successor": {
       "name": "Chevrolet Corvette (C4)",
-      "id": null
+      "id": "chevrolet-corvette-c4"
     },
     "quick": "The longest-running Corvette, built from 1968 to 1982 with Mako Shark II styling, T-tops and engines that went from 430-hp big-blocks to a 165-hp low point in 1975. More than 540,000 were made.",
     "story": [
@@ -72772,7 +72766,7 @@ const CARS = [
       "Corvette",
       "Corvette Stingray"
     ],
-    "predecessor": {"name": "Chevrolet Corvette (C6)", "id": null},
+    "predecessor": {"name": "Chevrolet Corvette (C6)", "id": "chevrolet-corvette-c6"},
     "successor": {"name": "Chevrolet Corvette Stingray (C8)", "id": "chevrolet-corvette-c8"},
     "alongside": [
       {
@@ -72782,6 +72776,474 @@ const CARS = [
       {
         "name": "Jaguar F-Type R",
         "id": null
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-corvette-c2",
+    "family": {"id": "chevrolet-corvette", "name": "Chevrolet Corvette"},
+    "name": "Chevrolet Corvette (C2) Sting Ray",
+    "aka": [
+      "C2",
+      "Sting Ray",
+      "Split-Window",
+      "1963 split-window"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (St. Louis, Missouri)",
+    "country": "United States",
+    "years": "1963–1967",
+    "start": 1963,
+    "end": 1967,
+    "shop": null,
+    "quick": "Five model years, 117,964 cars, and the shape that fixed what a Corvette looks like in the public imagination — including a split rear window that lasted exactly 1 year.",
+    "body": "2-door, 2-seat coupe or convertible",
+    "engine": "327 small-block V8; 396 and 427 big-blocks",
+    "drive": "Rear-wheel drive",
+    "gearbox": "3- or 4-speed manual, or 2-speed automatic",
+    "specsFor": "1967 Corvette Sting Ray coupe, 427 L71",
+    "power": {"hp": 435, "note": "Gross rating. The L88 427 was rated at 430 and is widely estimated to have made over 500"},
+    "weight": {"kg": 1410, "lb": 3110, "note": "Curb weight, approximate"},
+    "zero60": {"sec": 5.3, "note": "Period testing of the 1967 427 L71"},
+    "top": {"mph": 140, "note": "1967 427 L71"},
+    "mpg": {"na": "Predates EPA fuel economy testing"},
+    "built": {"n": 117964, "note": "Total C2 production, 1963–1967"},
+    "versions": [
+      {
+        "name": "427 L71",
+        "detail": "The 1967 Tri-Power big-block at 435 hp gross — the generation's peak, and the one the shape is remembered for",
+        "power": {
+          "hp": 435,
+          "note": "Gross"
+        }
+      },
+      {
+        "name": "327 small-block",
+        "detail": "The volume engine across the run, from 250 hp up to the 375-hp fuel-injected L84"
+      },
+      {
+        "name": "L88, 1967",
+        "detail": "Rated at 430 hp and understood to make far more. Built in tiny numbers, and now among the most valuable American cars of any era",
+        "power": {
+          "hp": 430,
+          "note": "Deliberately understated"
+        }
+      },
+      {
+        "name": "1963 split-window coupe",
+        "detail": "One model year only. Chevrolet removed the divided rear glass for 1964 on visibility grounds, which is precisely why the 1963 is the one collectors want"
+      }
+    ],
+    "story": [
+      "The second-generation Corvette arrived for 1963 and settled the argument about what the car was. The C1 had been a pretty boulevard machine that took most of a decade to find a V8 and a purpose. The Sting Ray was a sports car from the first drawing, and it brought the Corvette's first independent rear suspension — a change that mattered far more to how it drove than any horsepower figure.",
+      "The engines escalated quickly. A 327 small-block served most buyers, running from 250 hp to the 375-hp fuel-injected L84. Then came the big blocks: a 396 for 1965, the 427 from 1966, and in 1967 the L71 at 435 hp and the near-mythical L88, rated at 430 and understood by everyone involved to make considerably more. The understating was deliberate, intended to keep the car away from buyers who would hurt themselves.",
+      "A 1963 coupe listed at $4,257, about $45,000 in 2026 money, which makes the C2 one of the few Corvettes that cost roughly what a well-equipped modern car costs and is now worth many multiples of it. The split-window coupe is the reason: a single model year of divided rear glass, deleted for 1964 because it blocked the view, and desirable ever since for exactly that reason."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A 1963 Corvette Sting Ray split-window coupe"},
+    "match": [
+      "Chevrolet Corvette",
+      "Corvette",
+      "Corvette Sting Ray"
+    ],
+    "predecessor": {"name": "Chevrolet Corvette (C1)", "id": "chevrolet-corvette-c1"},
+    "successor": {"name": "Chevrolet Corvette (C3)", "id": "chevrolet-corvette-c3"},
+    "alongside": []
+  },
+  {
+    "id": "chevrolet-corvette-c4",
+    "family": {"id": "chevrolet-corvette", "name": "Chevrolet Corvette"},
+    "name": "Chevrolet Corvette (C4)",
+    "aka": [
+      "C4",
+      "1984 Corvette",
+      "Corvette ZR-1"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Bowling Green, Kentucky)",
+    "country": "United States",
+    "years": "1984–1996",
+    "start": 1984,
+    "end": 1996,
+    "shop": null,
+    "quick": "The longest Corvette generation and the most numerous — 358,180 cars across 13 model years, starting at 205 hp and ending with a Lotus-engineered 405.",
+    "body": "2-door, 2-seat coupe or convertible",
+    "engine": "5.7-liter V8 (L83, L98, LT1, LT4); LT5 DOHC in the ZR-1",
+    "drive": "Rear-wheel drive",
+    "gearbox": "4-speed automatic, or 4+3 and 6-speed manuals",
+    "specsFor": "1990 Corvette coupe, L98",
+    "power": {"hp": 245, "note": "The L98 in 1990. The generation ran from 205 hp in 1984 to 405 in the ZR-1"},
+    "weight": {"kg": 1500, "lb": 3310, "note": "Curb weight, approximate"},
+    "zero60": {"sec": 7.0, "note": "Period testing of the 1984 L83; a 1990 ZR-1 managed about 4.2"},
+    "top": {"mph": 180, "note": "ZR-1. A standard car was far slower"},
+    "mpg": {"na": "EPA methodology changed repeatedly across this generation"},
+    "built": {"n": 358180, "note": "Total C4 production, 1984–1996"},
+    "versions": [
+      {
+        "name": "L98",
+        "detail": "The Tuned Port Injection 5.7, 230 hp from 1985 and rising through the run — the engine most C4s have"
+      },
+      {
+        "name": "L83, 1984",
+        "detail": "The launch engine at 205 hp. Chevrolet skipped the 1983 model year entirely, so there is no such thing as a 1983 Corvette"
+      },
+      {
+        "name": "LT1 and LT4",
+        "detail": "The second-generation small-block from 1992, reaching 330 hp in the 1996 LT4 — the strongest non-ZR-1 C4"
+      },
+      {
+        "name": "ZR-1, 1990–1995",
+        "detail": "The LT5, a DOHC 32-valve V8 developed with Lotus: 375 hp, rising to 405 from 1993. It has its own Index card",
+        "power": {
+          "hp": 405,
+          "note": "LT5, from 1993"
+        }
+      },
+      {
+        "name": "Callaway Twin Turbo B2K",
+        "detail": "A factory-sanctioned option offering 345 hp and later as much as 450, ordered through Chevrolet dealers and carrying full GM warranty coverage — a remarkable arrangement that no manufacturer would permit today"
+      }
+    ],
+    "story": [
+      "The C4 is where the Corvette rejoined the modern world. It abandoned the body-on-frame construction the first 3 generations had used for GM's unibody Y-body platform, and it arrived with a digital dashboard that looked like the future in 1984 and like 1984 ever since.",
+      "It launched weakly and improved relentlessly. The 1984 car made 205 hp; by 1996 the LT4 made 330, and from 1990 the ZR-1 carried an LT5 DOHC V8 developed with Lotus that reached 405 hp and 180 mph. In between sat one of the strangest things an American manufacturer has ever done: the Callaway Twin Turbo, ordered through a Chevrolet dealer under regular production order B2K, built by an outside tuner, and covered by GM's own warranty.",
+      "At 358,180 cars it is the most numerous Corvette generation, which is why a usable C4 remains among the cheapest routes to a V8 sports car. A 1984 listed at $21,800, roughly $68,000 in 2026 money — a reminder that the Corvette has never been as cheap as nostalgia suggests."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A C4 Corvette coupe"},
+    "match": [
+      "Chevrolet Corvette",
+      "Corvette"
+    ],
+    "predecessor": {"name": "Chevrolet Corvette (C3)", "id": "chevrolet-corvette-c3"},
+    "successor": {"name": "Chevrolet Corvette (C5)", "id": "chevrolet-corvette-c5"},
+    "alongside": [
+      {
+        "name": "Chevrolet Corvette ZR-1 (C4)",
+        "id": "chevrolet-corvette-zr1-c4"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-corvette-c5",
+    "family": {"id": "chevrolet-corvette", "name": "Chevrolet Corvette"},
+    "name": "Chevrolet Corvette (C5)",
+    "aka": [
+      "C5",
+      "1997 Corvette",
+      "Corvette Z06 (C5)",
+      "fixed-roof coupe"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Bowling Green, Kentucky)",
+    "country": "United States",
+    "years": "1997–2004",
+    "start": 1997,
+    "end": 2004,
+    "shop": null,
+    "quick": "The one that introduced the LS V8 to the world, moved the gearbox to the back axle, and was the last Corvette with headlights that popped up.",
+    "body": "2-door coupe, convertible or fixed-roof hardtop",
+    "engine": "5.7-liter LS1 V8; LS6 in the Z06",
+    "drive": "Rear-wheel drive",
+    "gearbox": "6-speed manual or 4-speed automatic, rear-mounted",
+    "specsFor": "1999 Corvette coupe, LS1",
+    "power": {"hp": 345, "note": "LS1. Rising to 350 later in the run; the Z06's LS6 made 385 and then 405"},
+    "weight": {"kg": 1465, "lb": 3230, "note": "Curb weight, approximate"},
+    "zero60": {"sec": 4.7, "note": "Period testing of a 1997 LS1 car; a 2002–04 Z06 managed about 3.9"},
+    "top": {"mph": 171, "note": "Z06"},
+    "mpg": {"na": "EPA figures from this era are not comparable with current methodology"},
+    "built": {"n": 248715, "note": "Total C5 production, 1997–2004"},
+    "versions": [
+      {
+        "name": "LS1",
+        "detail": "345 hp at launch, later 350. The first of GM's third-generation small-blocks, and the engine that made the LS family a household name among enthusiasts"
+      },
+      {
+        "name": "Z06, 2001–2004",
+        "detail": "The LS6 at 385 hp and then 405, in the fixed-roof body for stiffness. It has its own Index card",
+        "power": {
+          "hp": 405,
+          "note": "LS6, 2002–2004"
+        }
+      },
+      {
+        "name": "Fixed-roof coupe, 1999–2001",
+        "detail": "A lighter, stiffer, cheaper hardtop that became the basis for the Z06"
+      },
+      {
+        "name": "Convertible, from 1998",
+        "detail": "Which regained a trunk lid — the first Corvette convertible since 1962 that you could load without tipping the seats"
+      }
+    ],
+    "story": [
+      "The C5 is the most quietly important Corvette of the modern era. It was the first GM vehicle to carry the third-generation small-block, the LS1, an engine family that went on to power almost everything the company made and became the default swap for a generation of enthusiasts. Every LS-swapped project car in the world traces back to this.",
+      "It also moved the transmission to the rear axle. That transaxle layout gave near-even weight distribution and a usable cabin, and it is the architectural reason the C5 drives so much better than the C4 that its horsepower figures do not explain. Add a hydroformed frame and the car was stiffer, lighter in feel and vastly more composed.",
+      "The Z06 arrived for 2001 using the fixed-roof body, with an LS6 making 385 hp and then 405 from 2002. And the C5 holds one small distinction worth noting: it was the last Corvette with pop-up headlights, a feature the car had carried since 1963. A 1997 listed at $37,495, about $76,000 in 2026 money."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A C5 Corvette coupe"},
+    "match": [
+      "Chevrolet Corvette",
+      "Corvette"
+    ],
+    "predecessor": {"name": "Chevrolet Corvette (C4)", "id": "chevrolet-corvette-c4"},
+    "successor": {"name": "Chevrolet Corvette (C6)", "id": "chevrolet-corvette-c6"},
+    "alongside": [
+      {
+        "name": "Chevrolet Corvette Z06 (C5)",
+        "id": "chevrolet-corvette-z06-c5"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-corvette-c6",
+    "family": {"id": "chevrolet-corvette", "name": "Chevrolet Corvette"},
+    "name": "Chevrolet Corvette (C6)",
+    "aka": [
+      "C6",
+      "Corvette Z06 (C6)",
+      "Corvette ZR1 (C6)",
+      "Corvette Grand Sport (C6)"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Bowling Green, Kentucky)",
+    "country": "United States",
+    "years": "2005–2013",
+    "start": 2005,
+    "end": 2013,
+    "shop": null,
+    "quick": "Exposed headlights for the first time since 1962, a 7.0-liter Z06 and a supercharged 638-hp ZR1 — the generation where the Corvette started genuinely worrying Europe.",
+    "body": "2-door, 2-seat coupe or convertible",
+    "engine": "6.0 LS2, 6.2 LS3, 7.0 LS7, supercharged 6.2 LS9",
+    "drive": "Rear-wheel drive",
+    "gearbox": "6-speed manual or 6-speed automatic",
+    "specsFor": "2008 Corvette coupe, LS3",
+    "power": {"hp": 430, "note": "LS3, or 436 with the performance exhaust. The ZR1's supercharged LS9 made 638"},
+    "weight": {"kg": 1440, "lb": 3180, "note": "Curb weight, approximate"},
+    "zero60": {"sec": 4.2, "note": "Period testing of a 2005 LS2 car; a ZR1 managed about 3.4"},
+    "top": {"mph": 205, "note": "ZR1"},
+    "mpg": {"na": "EPA methodology changed during this generation"},
+    "built": {"n": 215123, "note": "Total C6 production, 2005–2013"},
+    "versions": [
+      {
+        "name": "LS3",
+        "detail": "The 6.2 from 2008 at 430 hp, or 436 with the performance exhaust — the engine in most of the good ones"
+      },
+      {
+        "name": "LS2, 2005–2007",
+        "detail": "The 6.0 launch engine at 400 hp"
+      },
+      {
+        "name": "Z06, from 2006",
+        "detail": "The LS7, a 7.0-liter naturally aspirated V8 making 505 hp, in an aluminum-intensive chassis. Still the largest-displacement engine of the modern Corvette era",
+        "power": {
+          "hp": 505,
+          "note": "LS7 7.0-liter"
+        }
+      },
+      {
+        "name": "ZR1, 2009–2013",
+        "detail": "The supercharged 6.2 LS9 at 638 hp and 205 mph — the first Corvette with a carbon-fiber roof and a window in the hood to look at the supercharger",
+        "power": {
+          "hp": 638,
+          "note": "Supercharged LS9"
+        }
+      },
+      {
+        "name": "Grand Sport, from 2010",
+        "detail": "The wide Z06 body and chassis hardware with the naturally aspirated LS3 — the same argument the C7 Grand Sport would make, made first here"
+      }
+    ],
+    "story": [
+      "The C6 gave the Corvette exposed headlights for the first time since 1962, which sounds cosmetic and was not: it signaled a car that had stopped apologizing. Underneath, it was tighter, smaller outside and roomier inside than the C5, and it escalated harder than any Corvette before it.",
+      "The 2006 Z06 brought a 7.0-liter naturally aspirated LS7 making 505 hp — still the largest engine of the modern Corvette era — in a chassis built with aluminum and magnesium. Then the 2009 ZR1 added a supercharger to a 6.2, producing 638 hp, a 205-mph top speed, a carbon-fiber roof and a clear window in the hood so you could look at the blower. For 2010 the Grand Sport returned, pairing the wide Z06 body with the naturally aspirated LS3, which is exactly the argument the C7 Grand Sport would make 7 years later.",
+      "A 2005 listed at $44,245, roughly $73,000 in 2026 money. What that bought changed completely over 9 years: the same badge covered a 400-hp cruiser and a supercharged 638-hp machine that ran with cars costing 4 times as much."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A C6 Corvette coupe"},
+    "match": [
+      "Chevrolet Corvette",
+      "Corvette"
+    ],
+    "predecessor": {"name": "Chevrolet Corvette (C5)", "id": "chevrolet-corvette-c5"},
+    "successor": {"name": "Chevrolet Corvette (C7)", "id": "chevrolet-corvette-c7"},
+    "alongside": []
+  },
+  {
+    "id": "chevrolet-corvette-z06-c6",
+    "family": {"id": "chevrolet-corvette", "name": "Chevrolet Corvette"},
+    "name": "Chevrolet Corvette Z06 (C6)",
+    "aka": [
+      "C6 Z06",
+      "LS7 Z06",
+      "427 Z06"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Bowling Green, Kentucky)",
+    "country": "United States",
+    "years": "2006–2013",
+    "start": 2006,
+    "end": 2013,
+    "shop": null,
+    "quick": "A hand-built 7.0-liter V8 on its own aluminum frame — still the largest engine of the modern Corvette era, and lighter than the car it was based on.",
+    "body": "2-door, 2-seat coupe",
+    "engine": "7.0-liter LS7 V8",
+    "drive": "Rear-wheel drive",
+    "gearbox": "6-speed manual",
+    "specsFor": "2008 Corvette Z06, LS7",
+    "power": {"hp": 505, "note": "470 lb-ft. Hand-built, dry-sump"},
+    "weight": {"kg": 1420, "lb": 3130, "note": "Curb weight, approximate — about 110 lb lighter than a base C6"},
+    "zero60": {"sec": 3.7, "note": "Period instrumented testing"},
+    "top": {"mph": 198, "note": "Published figure"},
+    "mpg": {"na": "EPA methodology changed during this generation"},
+    "built": {"na": "Produced across 8 model years; annual figures ranged from a few hundred to several thousand"},
+    "versions": [
+      {
+        "name": "LS7",
+        "detail": "7.0 liters, 505 hp and 470 lb-ft, hand-assembled with a dry-sump oiling system and titanium connecting rods"
+      },
+      {
+        "name": "Z07 package, from 2011",
+        "detail": "Carbon-ceramic brakes, Magnetic Ride Control and more aggressive aero — the closest a road Z06 came to the ZR1's hardware"
+      },
+      {
+        "name": "Carbon Limited Edition, 2011",
+        "detail": "252 built, with carbon-fiber bodywork and the Z07 hardware"
+      }
+    ],
+    "story": [
+      "The 2006 Z06 is the car that made people stop treating the Corvette as a cheap alternative to something European. Chevrolet gave it a 7.0-liter LS7, hand-assembled, dry-sumped and rated at 505 hp — still the largest-displacement engine of the modern Corvette era, and a naturally aspirated one at that.",
+      "The engine is only half the story. The Z06 rode on its own hydroformed aluminum frame with magnesium structure, which made it roughly 110 lb lighter than the standard C6 despite the far bigger engine. Wide bodywork, a coupe-only roof and serious cooling completed a car built to be used hard rather than looked at.",
+      "From 2011 the Z07 package added carbon-ceramic brakes, Magnetic Ride Control and more aggressive aerodynamics, and a 252-car Carbon Limited Edition took it further. Buying one now means asking the questions any hard-used performance car deserves — above all whether the valvetrain and the dry-sump system have been maintained by someone who understood them."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A C6 Corvette Z06"},
+    "match": [
+      "Chevrolet Corvette",
+      "Corvette Z06"
+    ],
+    "predecessor": {"name": "Chevrolet Corvette Z06 (C5)", "id": "chevrolet-corvette-z06-c5"},
+    "successor": {"name": "Chevrolet Corvette Z06 (C7)", "id": null},
+    "alongside": [
+      {
+        "name": "Chevrolet Corvette (C6)",
+        "id": "chevrolet-corvette-c6"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-corvette-grand-sport-c6",
+    "family": {"id": "chevrolet-corvette", "name": "Chevrolet Corvette"},
+    "name": "Chevrolet Corvette Grand Sport (C6)",
+    "aka": [
+      "C6 Grand Sport",
+      "C6 GS"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Bowling Green, Kentucky)",
+    "country": "United States",
+    "years": "2010–2013",
+    "start": 2010,
+    "end": 2013,
+    "shop": null,
+    "quick": "The Z06's wide body and chassis hardware with the ordinary LS3 under the hood — the same argument the C7 and C8 Grand Sports would make later, made here first.",
+    "body": "2-door, 2-seat coupe or convertible",
+    "engine": "6.2-liter LS3 V8",
+    "drive": "Rear-wheel drive",
+    "gearbox": "6-speed manual or 6-speed automatic",
+    "specsFor": "2011 Corvette Grand Sport coupe, LS3",
+    "power": {"hp": 430, "note": "436 with the NPP performance exhaust"},
+    "weight": {"kg": 1460, "lb": 3220, "note": "Curb weight, approximate"},
+    "zero60": {"sec": 4.2, "note": "Published figures for the manual coupe"},
+    "top": {"mph": 190, "note": "Published figure"},
+    "mpg": {"na": "EPA methodology changed during this generation"},
+    "built": {"n": 6042, "note": "2010 model year alone — roughly half of all C6s built that year"},
+    "versions": [
+      {
+        "name": "LS3",
+        "detail": "430 hp, or 436 with the NPP performance exhaust — the standard C6 engine, not a detuned Z06 unit"
+      },
+      {
+        "name": "Manual coupe",
+        "detail": "Which got a dry-sump oiling system the automatic cars did not, making it the one to seek"
+      },
+      {
+        "name": "Convertible",
+        "detail": "Offered alongside the coupe, unlike the Z06 and ZR1, which were coupe-only"
+      }
+    ],
+    "story": [
+      "The Grand Sport returned for 2010 doing something Chevrolet has now done 3 times: taking the wide body and chassis hardware from the hardest version and fitting the ordinary engine. The Z06 shell, the wider track, the bigger brakes and the suspension, with a naturally aspirated LS3 making 430 hp rather than a 505-hp LS7.",
+      "That combination suits a great many more drivers than the Z06 does, and the manual coupe got a dry-sump oiling system the automatics did not. It was also available as a convertible, which the Z06 and ZR1 never were.",
+      "It arrived in a strange year. 2010 produced 12,194 Corvettes in total — the fewest since 1961, in the aftermath of GM's bankruptcy — and 6,042 of them were Grand Sports. Roughly half the generation's output that year wore the badge, which says something about how quickly buyers recognized the idea. The name itself goes back to 1963 and has since been used in 1996, here, on the C7 and again for 2027."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A C6 Corvette Grand Sport"},
+    "match": [
+      "Chevrolet Corvette",
+      "Corvette Grand Sport"
+    ],
+    "predecessor": {"name": "Chevrolet Corvette Grand Sport (C4, 1996)", "id": null},
+    "successor": {"name": "Chevrolet Corvette Grand Sport (C7)", "id": null},
+    "alongside": [
+      {
+        "name": "Chevrolet Corvette (C6)",
+        "id": "chevrolet-corvette-c6"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-corvette-zr1-c6",
+    "family": {"id": "chevrolet-corvette", "name": "Chevrolet Corvette"},
+    "name": "Chevrolet Corvette ZR1 (C6)",
+    "aka": [
+      "C6 ZR1",
+      "LS9 ZR1",
+      "Blue Devil"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Bowling Green, Kentucky)",
+    "country": "United States",
+    "years": "2009–2013",
+    "start": 2009,
+    "end": 2013,
+    "shop": null,
+    "quick": "638 supercharged horsepower, 205 mph, a carbon-fiber roof and a window in the hood so you could look at the blower. The first Corvette to cost 6 figures.",
+    "body": "2-door, 2-seat coupe",
+    "engine": "6.2-liter supercharged LS9 V8",
+    "drive": "Rear-wheel drive",
+    "gearbox": "6-speed manual",
+    "specsFor": "2010 Corvette ZR1, LS9",
+    "power": {"hp": 638, "note": "604 lb-ft, via an Eaton TVS supercharger"},
+    "weight": {"kg": 1520, "lb": 3350, "note": "Curb weight, approximate"},
+    "zero60": {"sec": 3.4, "note": "Period instrumented testing"},
+    "top": {"mph": 205, "note": "Chevrolet's figure"},
+    "mpg": {"na": "EPA methodology changed during this generation"},
+    "built": {"n": 1415, "note": "2009 model year; 1,577 followed in 2010 and 806 in 2011"},
+    "versions": [
+      {
+        "name": "LS9",
+        "detail": "A supercharged 6.2 with an Eaton TVS blower: 638 hp and 604 lb-ft, hand-built"
+      },
+      {
+        "name": "Carbon-ceramic brakes",
+        "detail": "Standard, and a serious part of why it could use the performance"
+      },
+      {
+        "name": "The hood window",
+        "detail": "A clear polycarbonate panel over the supercharger — the most quietly confident design decision in Corvette history"
+      }
+    ],
+    "story": [
+      "The 2009 ZR1 was the moment the Corvette stopped arguing about value. A supercharged 6.2-liter LS9 making 638 hp and 604 lb-ft, carbon-fiber bodywork, carbon-ceramic brakes and a 205-mph top speed, at $103,300 — about $156,000 in 2026 money, and the first Corvette to carry a 6-figure price.",
+      "It arrived in the same year GM went through bankruptcy, which gives the car a peculiar status: a halo built by a company that was running out of road. 1,415 were made for 2009, 1,577 for 2010 and 806 for 2011, so it has always been rare.",
+      "The detail everyone remembers is the window in the hood. Chevrolet cut a clear panel into the bodywork so the supercharger's intercooler housing is visible from outside the car. It is not aerodynamic and it is not necessary, and it remains one of the most confident things an American manufacturer ever did."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A C6 Corvette ZR1, with the window in the hood over the supercharger"},
+    "match": [
+      "Chevrolet Corvette",
+      "Corvette ZR1"
+    ],
+    "predecessor": {"name": "Chevrolet Corvette ZR-1 (C4)", "id": "chevrolet-corvette-zr1-c4"},
+    "successor": {"name": "Chevrolet Corvette ZR1 (C7)", "id": null},
+    "alongside": [
+      {
+        "name": "Chevrolet Corvette (C6)",
+        "id": "chevrolet-corvette-c6"
       }
     ]
   }

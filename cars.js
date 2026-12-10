@@ -72766,7 +72766,7 @@ const CARS = [
       "Four versions served genuinely different owners. The Stingray is the complete sports car; the Grand Sport takes the Z06's chassis hardware without the supercharger's thermal load; the Z06 is intensity rather than merely speed; and the one-year ZR1 closed the generation at 755 hp. The 7-speed manual matters more in hindsight than it did at the time, because the mid-engine C8 that replaced it offers no manual at any price.",
       "The inspection item that outweighs the rest is the 8-speed automatic. GM bulletin 18-NA-355 describes a shudder under light throttle at steady speeds between roughly 25 and 80 mph, and it only shows on a fully warmed car — which is why a 5-minute test drive proves nothing."
     ],
-    "photo": null,
+    "photo": {"credit": "Chevrolet", "caption": "A C7 Corvette Z06"},
     "match": [
       "Chevrolet Corvette",
       "Corvette",

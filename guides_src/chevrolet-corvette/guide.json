@@ -23,24 +23,78 @@
     "2027-and-after"
   ],
   "series": {
-    "c7sr": {"name": "Stingray, 455–460 hp", "color": "#9aa5b1"},
-    "c7gs": {"name": "Grand Sport, 460 hp", "color": "#2E6E96"},
-    "c7z6": {"name": "Z06, 650 hp", "color": "#4a9b8c"},
-    "c7zr": {"name": "ZR1, 755 hp", "color": "#e05c2a"},
-    "c8sr": {"name": "Stingray, 495 hp", "color": "#9aa5b1"},
-    "c8er": {"name": "E-Ray, 655 hp", "color": "#4a9b8c"},
-    "c8z6": {"name": "Z06, 670 hp", "color": "#2E6E96"},
-    "c8zr": {"name": "ZR1, 1,064 hp", "color": "#e05c2a"},
-    "c8zx": {"name": "ZR1X, 1,250 hp", "color": "#e05c2a"},
-    "usr": {"name": "Stingray", "color": "#9aa5b1"},
-    "ugs": {"name": "Grand Sport", "color": "#2E6E96"},
-    "uz6": {"name": "Z06", "color": "#4a9b8c"},
-    "uzr": {"name": "ZR1", "color": "#e05c2a"},
-    "nsr": {"name": "Stingray", "color": "#9aa5b1"},
-    "ner": {"name": "E-Ray", "color": "#4a9b8c"},
-    "nz6": {"name": "Z06", "color": "#2E6E96"},
-    "nzr": {"name": "ZR1", "color": "#e05c2a"},
-    "nzx": {"name": "ZR1X", "color": "#e05c2a"}
+    "c7sr": {
+      "name": "Stingray, 455–460 hp",
+      "color": "#9aa5b1"
+    },
+    "c7gs": {
+      "name": "Grand Sport, 460 hp",
+      "color": "#2E6E96"
+    },
+    "c7z6": {
+      "name": "Z06, 650 hp",
+      "color": "#4a9b8c"
+    },
+    "c7zr": {
+      "name": "ZR1, 755 hp",
+      "color": "#e05c2a"
+    },
+    "c8sr": {
+      "name": "Stingray, 495 hp",
+      "color": "#9aa5b1"
+    },
+    "c8er": {
+      "name": "E-Ray, 655 hp",
+      "color": "#4a9b8c"
+    },
+    "c8z6": {
+      "name": "Z06, 670 hp",
+      "color": "#2E6E96"
+    },
+    "c8zr": {
+      "name": "ZR1, 1,064 hp",
+      "color": "#e05c2a"
+    },
+    "c8zx": {
+      "name": "ZR1X, 1,250 hp",
+      "color": "#e05c2a"
+    },
+    "usr": {
+      "name": "Stingray",
+      "color": "#9aa5b1"
+    },
+    "ugs": {
+      "name": "Grand Sport",
+      "color": "#2E6E96"
+    },
+    "uz6": {
+      "name": "Z06",
+      "color": "#4a9b8c"
+    },
+    "uzr": {
+      "name": "ZR1",
+      "color": "#e05c2a"
+    },
+    "nsr": {
+      "name": "Stingray",
+      "color": "#9aa5b1"
+    },
+    "ner": {
+      "name": "E-Ray",
+      "color": "#4a9b8c"
+    },
+    "nz6": {
+      "name": "Z06",
+      "color": "#2E6E96"
+    },
+    "nzr": {
+      "name": "ZR1",
+      "color": "#e05c2a"
+    },
+    "nzx": {
+      "name": "ZR1X",
+      "color": "#e05c2a"
+    }
   },
   "charts": {
     "c7power": {
@@ -49,10 +103,26 @@
       "sub": "Factory horsepower, 2017–2019. One architecture, 4 genuinely different cars — and the Grand Sport makes its 460 without a supercharger.",
       "source": "2019 Chevrolet Corvette factory brochure; GM Authority powertrain specifications",
       "bars": [
-        ["c7sr", 460, "Stingray - 455, or 460 with the exhaust"],
-        ["c7gs", 460, "Grand Sport - 460"],
-        ["c7z6", 650, "Z06 - 650"],
-        ["c7zr", 755, "ZR1 - 755"]
+        [
+          "c7sr",
+          460,
+          "Stingray - 455, or 460 with the exhaust"
+        ],
+        [
+          "c7gs",
+          460,
+          "Grand Sport - 460"
+        ],
+        [
+          "c7z6",
+          650,
+          "Z06 - 650"
+        ],
+        [
+          "c7zr",
+          755,
+          "ZR1 - 755"
+        ]
       ]
     },
     "c8power": {
@@ -61,11 +131,31 @@
       "sub": "Factory horsepower, 2020–2026. The Corvette stopped being one car with options and became 5 different arguments.",
       "source": "Chevrolet; figures are manufacturer ratings, not measured wheel horsepower",
       "bars": [
-        ["c8sr", 495, "Stingray - 490, or 495 with the exhaust"],
-        ["c8er", 655, "E-Ray - 655 combined"],
-        ["c8z6", 670, "Z06 - 670"],
-        ["c8zr", 1064, "ZR1 - 1,064"],
-        ["c8zx", 1250, "ZR1X - 1,250 combined"]
+        [
+          "c8sr",
+          495,
+          "Stingray - 490, or 495 with the exhaust"
+        ],
+        [
+          "c8er",
+          655,
+          "E-Ray - 655 combined"
+        ],
+        [
+          "c8z6",
+          670,
+          "Z06 - 670"
+        ],
+        [
+          "c8zr",
+          1064,
+          "ZR1 - 1,064"
+        ],
+        [
+          "c8zx",
+          1250,
+          "ZR1X - 1,250 combined"
+        ]
       ]
     },
     "usedprice": {
@@ -74,10 +164,26 @@
       "sub": "Median completed auction price. The ZR1 is the outlier that matters: it sells for far more than its $119,995 list price, and it is the only C7 that does.",
       "source": "Median completed auction prices via hypercars.io, December 2026; Classic.com averages via HotCars",
       "bars": [
-        ["usr", 41625, "Stingray - $41,625"],
-        ["ugs", 56377, "Grand Sport - $56,377"],
-        ["uz6", 75000, "Z06 - $75,000"],
-        ["uzr", 181000, "ZR1 - $181,000"]
+        [
+          "usr",
+          41625,
+          "Stingray - $41,625"
+        ],
+        [
+          "ugs",
+          56377,
+          "Grand Sport - $56,377"
+        ],
+        [
+          "uz6",
+          75000,
+          "Z06 - $75,000"
+        ],
+        [
+          "uzr",
+          181000,
+          "ZR1 - $181,000"
+        ]
       ]
     },
     "price": {
@@ -86,36 +192,150 @@
       "sub": "Coupe starting prices before the $2,495 destination charge. The Z06 and ZR1X also carry a gas-guzzler tax.",
       "source": "Chevrolet pricing via GM Authority, CarWhere and TrimAtlas, December 2026",
       "bars": [
-        ["nsr", 70000, "Stingray - $70,000"],
-        ["ner", 108600, "E-Ray - $108,600"],
-        ["nz6", 117700, "Z06 - $117,700"],
-        ["nzr", 182000, "ZR1 - $182,000"],
-        ["nzx", 207100, "ZR1X - $207,100"]
+        [
+          "nsr",
+          70000,
+          "Stingray - $70,000"
+        ],
+        [
+          "ner",
+          108600,
+          "E-Ray - $108,600"
+        ],
+        [
+          "nz6",
+          117700,
+          "Z06 - $117,700"
+        ],
+        [
+          "nzr",
+          182000,
+          "ZR1 - $182,000"
+        ],
+        [
+          "nzx",
+          207100,
+          "ZR1X - $207,100"
+        ]
       ]
     }
   },
   "photos": {
-    "hub-hero": {"want": "A current Corvette, ideally a Stingray", "credit": "Chevrolet", "alt": "A 2026 Chevrolet Corvette"},
-    "ch3-hero": {"want": "A C8 from above, showing the mid-engine proportions", "credit": "Chevrolet", "alt": "A 2026 Corvette seen from above"},
-    "ch4-hero": {"want": "A C8 Stingray, exterior if one can be found", "credit": "Chevrolet", "alt": "The 2026 Corvette Stingray cabin"},
-    "ch5-hero": {"want": "A ZR1 or ZR1X", "credit": "Chevrolet", "alt": "A 2026 Corvette ZR1X"},
-    "ch6-hero": {"want": "Wheels and brakes, for the inspection chapter", "credit": "Chevrolet", "alt": "Corvette wheel and brake package"},
-    "ch7-hero": {"want": "The 2027 Grand Sport", "credit": "Chevrolet", "alt": "The 2027 Corvette Grand Sport"}
+    "hub-hero": {
+      "want": "A current Corvette, ideally a Stingray",
+      "credit": "Chevrolet",
+      "alt": "A 2026 Chevrolet Corvette"
+    },
+    "ch1-hero": {
+      "want": "A C7, ideally a Grand Sport",
+      "credit": "Chevrolet",
+      "alt": "A C7 Corvette Grand Sport"
+    },
+    "ch2-hero": {
+      "want": "A C7 ZR1 or Z06",
+      "credit": "Chevrolet",
+      "alt": "A 2019 Corvette ZR1"
+    },
+    "ch3-hero": {
+      "want": "A C8 from above, showing the mid-engine proportions",
+      "credit": "Chevrolet",
+      "alt": "A 2026 Corvette seen from above"
+    },
+    "ch4-hero": {
+      "want": "A C8 Stingray exterior",
+      "credit": "Chevrolet",
+      "alt": "A C8 Corvette Stingray"
+    },
+    "ch5-hero": {
+      "want": "A C8 Z06, ZR1 or ZR1X",
+      "credit": "Chevrolet",
+      "alt": "A C8 Corvette Z06"
+    },
+    "ch6-hero": {
+      "want": "Wheels and brakes, for the inspection chapter",
+      "credit": "Chevrolet",
+      "alt": "Corvette wheel and brake package"
+    },
+    "ch7-hero": {
+      "want": "The 2027 Grand Sport",
+      "credit": "Chevrolet",
+      "alt": "The 2027 Corvette Grand Sport"
+    }
   },
   "find": {
     "picker": [
-      {"model": "Corvette", "years": "2020–2026", "ch": "c8-stingray"},
-      {"model": "Corvette", "years": "2017–2019", "ch": "which-c7"}
+      {
+        "model": "Corvette",
+        "years": "2020–2026",
+        "ch": "c8-stingray"
+      },
+      {
+        "model": "Corvette",
+        "years": "2017–2019",
+        "ch": "which-c7"
+      }
     ],
     "terms": {
-      "": ["Corvette", "Chevy Corvette", "sports car", "V8"],
-      "c7-2017-2019": ["C7", "front engine", "LT1", "7-speed manual", "last front-engine Corvette"],
-      "which-c7": ["Stingray", "Grand Sport", "Z06", "ZR1", "Z51", "LT4", "LT5"],
-      "the-move": ["mid-engine", "C8", "frunk", "front trunk", "20V461", "20V489"],
-      "c8-stingray": ["Stingray", "LT2", "Z51", "dual-clutch", "front lift"],
-      "the-halo-cars": ["Z06", "LT6", "flat-plane", "E-Ray", "ZR1", "LT7", "ZR1X"],
-      "used-checklist": ["18-NA-355", "shudder", "DCT", "used Corvette", "pre-purchase inspection"],
-      "2027-and-after": ["2027 Corvette", "Grand Sport", "Grand Sport X", "LS6", "6.7"]
+      "": [
+        "Corvette",
+        "Chevy Corvette",
+        "sports car",
+        "V8"
+      ],
+      "c7-2017-2019": [
+        "C7",
+        "front engine",
+        "LT1",
+        "7-speed manual",
+        "last front-engine Corvette"
+      ],
+      "which-c7": [
+        "Stingray",
+        "Grand Sport",
+        "Z06",
+        "ZR1",
+        "Z51",
+        "LT4",
+        "LT5"
+      ],
+      "the-move": [
+        "mid-engine",
+        "C8",
+        "frunk",
+        "front trunk",
+        "20V461",
+        "20V489"
+      ],
+      "c8-stingray": [
+        "Stingray",
+        "LT2",
+        "Z51",
+        "dual-clutch",
+        "front lift"
+      ],
+      "the-halo-cars": [
+        "Z06",
+        "LT6",
+        "flat-plane",
+        "E-Ray",
+        "ZR1",
+        "LT7",
+        "ZR1X"
+      ],
+      "used-checklist": [
+        "18-NA-355",
+        "shudder",
+        "DCT",
+        "used Corvette",
+        "pre-purchase inspection"
+      ],
+      "2027-and-after": [
+        "2027 Corvette",
+        "Grand Sport",
+        "Grand Sport X",
+        "LS6",
+        "6.7"
+      ]
     }
   }
 }

@@ -48026,6 +48026,10 @@ const CARS_INDEX = [
    "id": "chevrolet-corvette-c8",
    "name": "Chevrolet Corvette Stingray (C8)"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-corvette-c7.jpg?v=2ce61fde",
+   "pos": "",
+   "fit": ""
+  }
  }
 ];

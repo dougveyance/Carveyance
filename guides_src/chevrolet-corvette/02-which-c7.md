@@ -5,6 +5,7 @@ title: Four Cars Wearing One Badge
 seo: C7 Stingray vs Grand Sport vs Z06 vs ZR1: Which to Buy and What They Cost
 kicker: 2017–2019 · Stingray · Grand Sport · Z06 · ZR1
 dek: Treating these as trim levels understates how differently they serve their owners. One of them is the value of the generation, and one of them is worth more than it cost new.
+photo: ch2-hero
 stats: 460 hp = Grand Sport, without a supercharger | 650 hp = Z06 | 755 hp = ZR1, 2019 only | $181,000 = what a ZR1 trades at now
 ---
 [[chart:c7power]]

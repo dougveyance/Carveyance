@@ -72532,7 +72532,7 @@ const CARS = [
       "Chevrolet Equinox",
       "Chevy Equinox"
     ],
-    "predecessor": {"name": "Chevrolet Equinox (first generation)", "id": null},
+    "predecessor": {"name": "Chevrolet Equinox (first generation)", "id": "chevrolet-equinox-1st-gen"},
     "successor": {"name": "Chevrolet Equinox (third generation)", "id": "chevrolet-equinox-3rd-gen"},
     "alongside": [
       {
@@ -72614,6 +72614,84 @@ const CARS = [
       {
         "name": "GMC Terrain (second generation)",
         "id": "gmc-terrain-2nd-gen"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-equinox-1st-gen",
+    "family": {"id": "chevrolet-equinox", "name": "Chevrolet Equinox"},
+    "name": "Chevrolet Equinox (first generation)",
+    "aka": [
+      "Equinox LS",
+      "Equinox LT",
+      "Equinox Sport",
+      "Theta Equinox"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (CAMI Assembly, Ingersoll, Ontario, Canada)",
+    "country": "Canada",
+    "years": "2005–2009",
+    "start": 2005,
+    "end": 2009,
+    "shop": null,
+    "quick": "Chevrolet's first crossover: a Canadian-built SUV with a Chinese engine and a Japanese gearbox, sold on the then-unusual promise of a standard V6 and a back seat that slid.",
+    "body": "4-door compact crossover SUV",
+    "engine": "3.4-liter V6; 3.6-liter V6 on the Sport",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "5-speed automatic; 6-speed on the Sport",
+    "specsFor": "2008 Equinox LT, 3.4 V6, front-wheel drive",
+    "power": {"hp": 185, "note": "210 lb-ft. The 2008–2009 Sport used a 3.6 V6 with 264 hp and 250 lb-ft"},
+    "weight": {"kg": 1720, "lb": 3790, "note": "Curb weight, approximate — front-wheel drive"},
+    "zero60": {"sec": 8.5, "note": "Chevrolet claimed under 8.5 seconds with either drivetrain. The Torrent GXP, the same car with the 3.6, was reported at 6.9"},
+    "top": {"na": "No published figure"},
+    "mpg": {"na": "EPA testing methodology changed during this car's life, so published figures are not comparable across the run"},
+    "built": {"na": "GM published no Equinox-only production total"},
+    "versions": [
+      {
+        "name": "3.4 V6",
+        "detail": "185 hp and 210 lb-ft through a 5-speed Aisin automatic — standard on every Equinox for the whole run, when most rivals sold you a four"
+      },
+      {
+        "name": "Sport, 2008–2009",
+        "detail": "A 3.6-liter V6 with 264 hp and 250 lb-ft, a 6-speed automatic, stiffer suspension, a lower ride height and hydraulic steering in place of the electric system",
+        "power": {
+          "hp": 264,
+          "note": "250 lb-ft"
+        }
+      },
+      {
+        "name": "2007 update",
+        "detail": "Added standard safety equipment and a better interior — the dividing line between early and late cars"
+      },
+      {
+        "name": "Multi-Flex",
+        "detail": "The sliding rear bench, which bought either legroom or cargo space depending on which you needed that day"
+      }
+    ],
+    "story": [
+      "The first Equinox arrived for 2005 as Chevrolet's answer to a question the market had only just started asking: what if an SUV drove like a car? Built on GM's Theta architecture and related to the Pontiac Torrent, the Saturn Vue and the Suzuki XL7, it was unibody, car-like and aimed squarely at families who wanted the shape without the manners.",
+      "Its pitch was space and the V6. Every one had a 185-hp 3.4-liter when rivals were selling four-cylinders, and the Multi-Flex rear bench slid fore and aft so a buyer could choose legroom or luggage. For 2008 the Sport added a 264-hp 3.6-liter, a 6-speed, lower suspension and hydraulic steering, which made it the quick one and remains an oddity worth knowing about.",
+      "It was also unusually international for a Chevrolet. Assembly was at CAMI in Ingersoll, Ontario — the only plant in the world that built them — while the 3.4-liter V6 came from Shanghai and the Aisin 5-speed from Japan. Anyone shopping one now should start with the cooling system: degraded Dex-Cool coolant attacking the intake manifold gaskets and the head gaskets is this engine's defining and most expensive failure."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A first-generation Chevrolet Equinox"},
+    "match": [
+      "Chevrolet Equinox",
+      "Chevy Equinox"
+    ],
+    "predecessor": null,
+    "successor": {"name": "Chevrolet Equinox (second generation)", "id": "chevrolet-equinox-2nd-gen"},
+    "alongside": [
+      {
+        "name": "Pontiac Torrent",
+        "id": null
+      },
+      {
+        "name": "Saturn Vue",
+        "id": null
+      },
+      {
+        "name": "Suzuki XL7",
+        "id": null
       }
     ]
   }

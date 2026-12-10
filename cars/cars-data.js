@@ -47780,7 +47780,7 @@ const CARS_INDEX = [
    }
   ],
   "prev": {
-   "id": null,
+   "id": "chevrolet-equinox-1st-gen",
    "name": "Chevrolet Equinox (first generation)"
   },
   "next": {
@@ -47859,6 +47859,73 @@ const CARS_INDEX = [
   },
   "photo": {
    "card": "/assets/images/cars/chevrolet-equinox-3rd-gen.jpg?v=1eb4a95b",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-equinox-1st-gen",
+  "name": "Chevrolet Equinox (first generation)",
+  "aka": [
+   "Equinox LS",
+   "Equinox LT",
+   "Equinox Sport",
+   "Theta Equinox"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (CAMI Assembly, Ingersoll, Ontario, Canada)",
+  "years": "2005–2009",
+  "start": 2005,
+  "body": "4-door compact crossover SUV",
+  "engine": "3.4-liter V6; 3.6-liter V6 on the Sport",
+  "country": "Canada",
+  "quick": "Chevrolet's first crossover: a Canadian-built SUV with a Chinese engine and a Japanese gearbox, sold on the then-unusual promise of a standard V6 and a back seat that slid.",
+  "articles": [
+   "can-it-stop-in-time"
+  ],
+  "latest": "2026-11-30",
+  "ownDates": [],
+  "dates": [
+   "2026-11-30"
+  ],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "5-speed automatic; 6-speed on the Sport",
+  "specsFor": "2008 Equinox LT, 3.4 V6, front-wheel drive",
+  "guide": null,
+  "shop": null,
+  "hp": 185,
+  "kg": 1720,
+  "kgNote": "Curb weight, approximate — front-wheel drive",
+  "lbs": 3790,
+  "z60": {
+   "sec": 8.5,
+   "kind": null,
+   "note": "Chevrolet claimed under 8.5 seconds with either drivetrain. The Torrent GXP, the same car with the 3.6, was reported at 6.9"
+  },
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Pontiac Torrent"
+   },
+   {
+    "id": null,
+    "name": "Saturn Vue"
+   },
+   {
+    "id": null,
+    "name": "Suzuki XL7"
+   }
+  ],
+  "prev": null,
+  "next": {
+   "id": "chevrolet-equinox-2nd-gen",
+   "name": "Chevrolet Equinox (second generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-equinox-1st-gen.jpg?v=92c52fc8",
    "pos": "",
    "fit": ""
   }

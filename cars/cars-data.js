@@ -15736,7 +15736,11 @@ const CARS_INDEX = [
    "id": "honda-civic-3rd-gen",
    "name": "Honda Civic (third generation)"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/honda-civic-2nd-gen.jpg?v=f2cac665",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "honda-civic-3rd-gen",
@@ -46305,7 +46309,11 @@ const CARS_INDEX = [
   ],
   "prev": null,
   "next": null,
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-silverado-ev.jpg?v=0a5fd067",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "chevrolet-ck-action-line",
@@ -50294,7 +50302,11 @@ const CARS_INDEX = [
    "id": "chevrolet-trax-2nd-gen",
    "name": "Chevrolet Trax (second generation)"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-trax-1st-gen.jpg?v=02c19353",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "chevrolet-trailblazer-2002",

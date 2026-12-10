@@ -40593,7 +40593,7 @@ const CARS_INDEX = [
   "prev": null,
   "next": null,
   "photo": {
-   "card": "/assets/images/cars/chevrolet-blazer-ev.jpg?v=535facdf",
+   "card": "/assets/images/cars/chevrolet-blazer-ev.jpg?v=c91a2935",
    "pos": "",
    "fit": ""
   }

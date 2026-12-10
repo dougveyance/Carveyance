@@ -62712,6 +62712,7 @@ const CARS = [
     "start": 2024,
     "end": null,
     "shop": null,
+    "guide": {"url": "/fitdrive/guides/chevrolet-blazer-ev/", "title": "The Chevrolet Blazer EV Buyer's Guide", "blurb": "The stop-sale that set the price, the SS that tows nothing, the 334-mile version you can only buy used, and the recall of a recall, in 7 chapters."},
     "body": "4-door crossover SUV",
     "engine": "1 or 2 electric motors",
     "drive": "Front-, rear- or all-wheel drive",

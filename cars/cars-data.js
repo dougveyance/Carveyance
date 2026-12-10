@@ -40568,7 +40568,10 @@ const CARS_INDEX = [
   "drive": "Front-, rear- or all-wheel drive",
   "gearbox": "Single-speed",
   "specsFor": "2026 Blazer EV LT, front-wheel drive",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-blazer-ev/",
+   "title": "The Chevrolet Blazer EV Buyer's Guide"
+  },
   "shop": null,
   "hp": 220,
   "kg": 2272,

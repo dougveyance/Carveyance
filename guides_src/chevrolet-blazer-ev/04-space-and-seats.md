@@ -73,6 +73,16 @@ Every electric car loses range in the cold, and a heavy one with a big frontal a
 
 The useful habit is preconditioning: warming the cabin and the battery while still connected to the charger, so the energy comes from the wall rather than the pack. The Blazer EV supports it, and it is the single biggest thing an owner can do about winter range.
 
+## What the SS costs to keep
+
+The SS is not just a more expensive Blazer EV to buy. It is a more expensive one to run, and the gap is larger than the badge suggests.
+
+It rides on **22-inch wheels**. Tires that size, on a 5,000-lb vehicle with 615 hp available, are a consumable that will surprise anyone coming from a conventional crossover — both in price and in how fast they go. The brakes are larger too.
+
+**Get an insurance quote before you commit to the SS**, not after. A high-output electric performance vehicle is rated differently from an LT, and for some drivers the premium difference is the single largest line in the ownership cost.
+
+Inspect those 22-inch wheels carefully on any used SS. Large-diameter wheels on low-profile tires take curb damage easily, and a cracked or buckled rim is not a cheap repair.
+
 ## Sources
 
 Chevrolet; Edmunds manufacturer specifications, 2025 and 2026 model years; EPA figures.

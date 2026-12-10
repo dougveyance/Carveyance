@@ -35,6 +35,8 @@ That is a heavy list for a car's first model year. All six have remedies. The jo
 - **Get the dealer service history.** On a 2024, look for the stop-sale software update. [Why](/fitdrive/guides/chevrolet-blazer-ev/the-stop-sale/).
 - **Confirm the configuration.** Front-, rear- or all-wheel drive; 85-kWh or 102-kWh battery. This determines range and towing and is not reliably stated in listings. [The trims don't stack](/fitdrive/guides/chevrolet-blazer-ev/the-trims-dont-stack/).
 - **Check whether Super Cruise is fitted.** It was a $3,255 option, and it is the feature most worth having.
+- **Get the window sticker or the GM option list.** A car advertised as "SS-style" is not an SS, and the option content on these varies a lot between otherwise identical trims.
+- **Note the wheel size.** 22-inch wheels mean SS-level tire costs. Price a set before you buy, and get an insurance quote on the specific car.
 - **Confirm the charge cord and adapter are with the car.** The dual-level cord and the $225 NACS adapter are easy for a selling owner to keep by accident.
 
 ## At the car
@@ -42,6 +44,9 @@ That is a heavy list for a car's first model year. All six have remedies. The jo
 - **Work the infotainment hard for ten minutes.** Not a glance. Pair a phone, run navigation, open every menu, change the climate through the screen. This system carries more of the car than most, and it is where the original failure lived.
 - **Accept that there is no Apple CarPlay or Android Auto**, and decide in the car whether you can live with it. It cannot be added later.
 - **Run a DC fast-charging session if you possibly can.** Watch it start, and watch it hold a rate. This is the single most informative test on a used Blazer EV and almost nobody does it.
+- **Test it cold and warm, not just warm.** Watch the instrument cluster boot from cold. Intermittent faults do not show up in a five-minute demonstration, which is what most test drives are.
+- **Work the cameras, route planner, charging menus and driver-assistance alerts**, not only the main screen.
+- **Look underneath at the battery case** for signs of prior contact damage. This is a low car with a large flat pack and a scrape can be expensive.
 - **Check the state of health** in the vehicle information menu, and compare the indicated full-charge range against the EPA figure for that exact configuration.
 - **Apply the parking brake on a slope** and let the car settle onto it, then release. Given two campaigns on that system, this is worth doing deliberately.
 - **Listen at low speed on full lock**, both directions, for anything from the front suspension — the control arm campaign makes that worth a moment.

@@ -5,7 +5,7 @@ title: Three Cylinders, Two States of Tune
 seo: Chevrolet Trailblazer Engines: 1.2 vs 1.3 Turbo Three-Cylinder, E85, Reliability
 kicker: What the modern car has, and what the name used to carry
 dek: The current Trailblazer offers two versions of the same idea. The difference between them is smaller than the badge suggests and larger than the spec sheet implies.
-photo: ch4-hero
+photo: ch5-hero
 stats: 137 hp = 1.2 turbo three | 155 hp = 1.3 turbo three | 2025 = E85 arrives, on the 1.2 only
 ---
 Two engines, both turbocharged three-cylinders, across the whole modern run.

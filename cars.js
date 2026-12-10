@@ -75316,7 +75316,7 @@ const CARS = [
       "The engine was the first of GM's Atlas family and went on to appear under the Oldsmobile Bravada, Buick Rainier, Isuzu Ascender, GMC Envoy and the Saab 9-7X. When the TrailBlazer was discontinued after 2009, the 4.2 went with it, and America lost one of its last mass-market straight-sixes.",
       "Then there is the SS. For 2006 Chevrolet dropped the Corvette-related LS2 6.0-liter V8 into the thing, lowered it, fitted 20-inch wheels and made it the first SUV ever to wear the SS badge. 395 hp and 400 lb-ft, through a 4-speed automatic, in a family SUV. It made no commercial sense and it has aged into a cult object, which is usually how these things go."
     ],
-    "photo": {"credit": "Chevrolet", "caption": "A Chevrolet TrailBlazer (2002–2009)"},
+    "photo": {"credit": "Chevrolet", "caption": "A Chevrolet TrailBlazer (2002–2005)"},
     "match": [
       "Chevrolet TrailBlazer",
       "TrailBlazer",

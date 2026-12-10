@@ -50313,7 +50313,7 @@ const CARS_INDEX = [
   },
   "next": null,
   "photo": {
-   "card": "/assets/images/cars/chevrolet-trailblazer-2002.jpg?v=6ff850c5",
+   "card": "/assets/images/cars/chevrolet-trailblazer-2002.jpg?v=0afd77d9",
    "pos": "",
    "fit": ""
   }

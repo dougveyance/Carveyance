@@ -5,7 +5,7 @@ title: The Other TrailBlazer
 seo: Chevrolet TrailBlazer 2002-2009: Vortec 4200 Inline-Six, TrailBlazer SS, What to Know
 kicker: 2002–2009 · Body-on-frame midsize SUV · 4.2-liter straight-six
 dek: Before the badge went on a three-cylinder crossover it sat on a truck-framed SUV with one of the last great American straight-sixes — and, briefly, a Corvette engine.
-photo: ch3-hero
+photo: ch4-hero
 stats: 4.2 L = an all-aluminum DOHC straight-six | 270 hp = at launch, from 6 cylinders | 5,400 lb = what it would tow | 2009 = when Chevrolet retired both the truck and the engine
 ---
 The TrailBlazer that arrived for 2002 was Chevrolet's serious attempt to take the midsize SUV segment away from the Ford Explorer, and the most interesting thing about it was what it did not have: no V6, and no V8 in the standard car.

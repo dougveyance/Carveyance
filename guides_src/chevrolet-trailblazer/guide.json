@@ -1,0 +1,270 @@
+{
+  "id": "chevrolet-trailblazer",
+  "make": "Chevrolet",
+  "model": "Trailblazer",
+  "years": "2002–2027",
+  "byline": "Douglas James",
+  "published": "2026-12-10",
+  "updated": "2026-12-10",
+  "cars": [
+    "chevrolet-trailblazer-2021"
+  ],
+  "chapters": [
+    "2021-2026",
+    "the-transmission-trap",
+    "space-and-seats",
+    "the-other-trailblazer",
+    "engines",
+    "2027-z71",
+    "used-checklist"
+  ],
+  "series": {
+    "up08": {
+      "name": "2008",
+      "color": "#7a6a55"
+    },
+    "up21": {
+      "name": "2021",
+      "color": "#9aa5b1"
+    },
+    "up22": {
+      "name": "2022",
+      "color": "#9aa5b1"
+    },
+    "up23": {
+      "name": "2023",
+      "color": "#4a9b8c"
+    },
+    "up24": {
+      "name": "2024",
+      "color": "#2E6E96"
+    },
+    "up25": {
+      "name": "2025",
+      "color": "#2E6E96"
+    },
+    "up26": {
+      "name": "2026",
+      "color": "#2E6E96"
+    },
+    "e12": {
+      "name": "1.2 turbo three, 2021–2026",
+      "color": "#2E6E96"
+    },
+    "e13": {
+      "name": "1.3 turbo three, 2021–2026",
+      "color": "#4a9b8c"
+    },
+    "ei6": {
+      "name": "4.2 Vortec six, 2002",
+      "color": "#9aa5b1"
+    },
+    "ess": {
+      "name": "6.0 LS2 V8, SS 2006–2009",
+      "color": "#e05c2a"
+    }
+  },
+  "charts": {
+    "usedprice": {
+      "n": 1,
+      "title": "One badge, two unrelated vehicles",
+      "sub": "Average advertised price by model year, national listings. The gap between 2008 and 2021 is not a data error — it is where one Trailblazer ended and a completely different one began 11 years later. Note also that 2025 asks less than 2024.",
+      "source": "CarGurus national listings, December 10, 2026. Figures exclude additional dealer fees.",
+      "bars": [
+        [
+          "up08",
+          6029,
+          "2008 (the old truck) - $6,029"
+        ],
+        [
+          "up21",
+          16357,
+          "2021 - $16,357"
+        ],
+        [
+          "up22",
+          17993,
+          "2022 - $17,993"
+        ],
+        [
+          "up23",
+          19958,
+          "2023 - $19,958"
+        ],
+        [
+          "up24",
+          21964,
+          "2024 - $21,964"
+        ],
+        [
+          "up25",
+          21197,
+          "2025 - $21,197"
+        ],
+        [
+          "up26",
+          24072,
+          "2026 - $24,072"
+        ]
+      ]
+    },
+    "power": {
+      "n": 2,
+      "title": "What the badge used to mean",
+      "sub": "Peak horsepower. The two bars on the left are the car you can buy new today. The two on the right wore the same name 20 years ago.",
+      "source": "Chevrolet specifications",
+      "bars": [
+        [
+          "e12",
+          137,
+          "1.2 turbo three - 137 hp"
+        ],
+        [
+          "e13",
+          155,
+          "1.3 turbo three - 155 hp"
+        ],
+        [
+          "ei6",
+          270,
+          "4.2 Vortec six (2002) - 270 hp"
+        ],
+        [
+          "ess",
+          395,
+          "6.0 LS2 V8 (SS) - 395 hp"
+        ]
+      ]
+    },
+    "torque": {
+      "n": 3,
+      "title": "And the same story in torque",
+      "sub": "Peak torque. The modern Trailblazer is a competent small crossover. It is not a smaller version of the vehicle that used to carry this badge, and no trim package closes a gap this wide.",
+      "source": "Chevrolet specifications",
+      "bars": [
+        [
+          "e12",
+          162,
+          "1.2 turbo three - 162 lb-ft"
+        ],
+        [
+          "e13",
+          174,
+          "1.3 turbo three - 174 lb-ft"
+        ],
+        [
+          "ei6",
+          275,
+          "4.2 Vortec six (2002) - 275 lb-ft"
+        ],
+        [
+          "ess",
+          400,
+          "6.0 LS2 V8 (SS) - 400 lb-ft"
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hub-hero": {
+      "want": "A 2027 Trailblazer, Z71 if possible",
+      "credit": "Chevrolet",
+      "alt": "A 2027 Chevrolet Trailblazer Z71"
+    },
+    "ch1-hero": {
+      "want": "A 2024–2026 Trailblazer",
+      "credit": "Chevrolet",
+      "alt": "A 2026 Chevrolet Trailblazer ACTIV"
+    },
+    "ch2-hero": {
+      "want": "Any current Trailblazer",
+      "credit": "Chevrolet",
+      "alt": "A 2027 Chevrolet Trailblazer"
+    },
+    "ch3-hero": {
+      "want": "A Trailblazer cargo area, seats folded",
+      "credit": "Chevrolet",
+      "alt": "A Chevrolet Trailblazer cargo area"
+    },
+    "ch4-hero": {
+      "want": "A 2002-2009 TrailBlazer, ideally the SS",
+      "credit": "Chevrolet",
+      "alt": "A Chevrolet TrailBlazer SS"
+    },
+    "ch5-hero": {
+      "want": "A current Trailblazer for the engines chapter",
+      "credit": "Chevrolet",
+      "alt": "A 2024 Chevrolet Trailblazer ACTIV"
+    }
+  },
+  "find": {
+    "picker": [
+      {
+        "model": "Trailblazer",
+        "years": "2021–2027",
+        "ch": "2021-2026"
+      },
+      {
+        "model": "TrailBlazer",
+        "years": "2002–2009",
+        "ch": "the-other-trailblazer"
+      }
+    ],
+    "terms": {
+      "": [
+        "Trailblazer",
+        "Chevy Trailblazer",
+        "subcompact SUV",
+        "small crossover"
+      ],
+      "2021-2026": [
+        "2021 Trailblazer",
+        "ACTIV",
+        "RS",
+        "1.3 turbo",
+        "2024 facelift"
+      ],
+      "the-transmission-trap": [
+        "Trailblazer CVT",
+        "9-speed automatic",
+        "AWD Trailblazer",
+        "front-wheel drive"
+      ],
+      "the-other-trailblazer": [
+        "2002 TrailBlazer",
+        "Vortec 4200",
+        "TrailBlazer SS",
+        "LS2",
+        "body-on-frame",
+        "GMC Envoy"
+      ],
+      "engines": [
+        "1.2 turbo",
+        "1.3 turbo",
+        "three-cylinder",
+        "E85",
+        "4.2 inline-six"
+      ],
+      "2027-z71": [
+        "2027 Trailblazer",
+        "Z71",
+        "Google Gemini",
+        "off-road trim"
+      ],
+      "used-checklist": [
+        "used Trailblazer",
+        "Trailblazer problems",
+        "20V588000",
+        "26V539000",
+        "Trailblazer recall"
+      ],
+      "space-and-seats": [
+        "Trailblazer cargo space",
+        "25.3 cubic feet",
+        "Trailblazer towing",
+        "1000 lb",
+        "rear legroom"
+      ]
+    }
+  }
+}

@@ -40841,13 +40841,20 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive or all-wheel drive",
   "gearbox": "CVT (front-drive) or 9-speed automatic (all-wheel drive)",
   "specsFor": "2026 Trailblazer LT, 1.2 turbo, CVT",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-trailblazer/",
+   "title": "The Chevrolet Trailblazer Buyer's Guide"
+  },
   "shop": null,
   "hp": 137,
   "kg": 1374,
   "kgNote": "Curb",
   "lbs": 3029,
-  "z60": null,
+  "z60": {
+   "sec": 8.8,
+   "kind": "tested",
+   "note": "Car and Driver, 2024 ACTIV with the 1.3 and all-wheel drive. A 1.3 AWD has also been tested at 9.2 by MotorWeek; the 1.2 is slower, with no instrumented test published"
+  },
   "top": null,
   "mpg": {
    "combined": 30,
@@ -50260,5 +50267,74 @@ const CARS_INDEX = [
    "name": "Chevrolet Trax (second generation)"
   },
   "photo": null
+ },
+ {
+  "id": "chevrolet-trailblazer-2002",
+  "name": "Chevrolet TrailBlazer (2002–2009)",
+  "aka": [
+   "TrailBlazer GMT360",
+   "body-on-frame TrailBlazer",
+   "TrailBlazer SS",
+   "Vortec 4200"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors",
+  "years": "2002–2009",
+  "start": 2002,
+  "body": "5-door SUV, with an extended 7-seat version",
+  "engine": "4.2-liter Vortec inline-six; 5.3 V8; 6.0 LS2 V8 in the SS",
+  "country": "United States",
+  "quick": "A body-on-frame midsize SUV with one of the last great American straight-sixes — and, for 3 years, a Corvette V8. It has nothing to do with the crossover that wears the name now.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or four-wheel drive",
+  "gearbox": "4-speed automatic",
+  "specsFor": "2002 TrailBlazer, 4.2 Vortec 4200 inline-six",
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-trailblazer/",
+   "title": "The Chevrolet Trailblazer Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 270,
+  "kg": 2110,
+  "kgNote": "2006 TrailBlazer SS curb weight. The 4.2 six cars are lighter",
+  "lbs": 4652,
+  "z60": {
+   "sec": 5.5,
+   "kind": "tested",
+   "note": "Car and Driver, 2006 TrailBlazer SS — the quickest TrailBlazer ever tested. The 4.2 six: 9.5 seconds for a 2002 EXT LTZ"
+  },
+  "top": {
+   "mph": 119,
+   "kind": "tested",
+   "note": "192 km/h for a 2006 4.2 AWD. The SS, geared and powered differently, is quoted higher but has no instrumented figure we trust"
+  },
+  "mpg": {
+   "combined": 16,
+   "city": 14,
+   "hwy": 20,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "2002 4.2 six, on the EPA methodology of its day. A 2009 LT was rated 17 combined"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "chevrolet-trailblazer-2021",
+    "name": "Chevrolet Trailblazer (2021–present)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Blazer (S-10)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-trailblazer-2002.jpg?v=0afd77d9",
+   "pos": "",
+   "fit": ""
+  }
  }
 ];

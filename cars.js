@@ -73233,7 +73233,7 @@ const CARS = [
       "It arrived in the same year GM went through bankruptcy, which gives the car a peculiar status: a halo built by a company that was running out of road. 1,415 were made for 2009, 1,577 for 2010 and 806 for 2011, so it has always been rare.",
       "The detail everyone remembers is the window in the hood. Chevrolet cut a clear panel into the bodywork so the supercharger's intercooler housing is visible from outside the car. It is not aerodynamic and it is not necessary, and it remains one of the most confident things an American manufacturer ever did."
     ],
-    "photo": null,
+    "photo": {"credit": "Chevrolet", "caption": "A C6 Corvette ZR1, with the window in the hood over the supercharger"},
     "match": [
       "Chevrolet Corvette",
       "Corvette ZR1"

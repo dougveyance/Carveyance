@@ -48561,6 +48561,10 @@ const CARS_INDEX = [
    "id": null,
    "name": "Chevrolet Corvette ZR1 (C7)"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-corvette-zr1-c6.jpg?v=18459c39",
+   "pos": "",
+   "fit": ""
+  }
  }
 ];

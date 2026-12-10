@@ -4983,6 +4983,7 @@ const CARS = [
     "articles": [
       "daily-double"
     ],
+    "guide": {"url": "/fitdrive/guides/chevrolet-corvette/", "title": "The Chevrolet Corvette Buyer's Guide", "blurb": "The last front-engine Corvettes and the first mid-engine ones, every version of both, the shudder test and the used checklist, in 7 chapters."},
     "photo": {
       "credit": "Carveyance",
       "caption": "A gray Grand Sport convertible at the 2026 Los Angeles Auto Show"
@@ -62616,7 +62617,7 @@ const CARS = [
     ],
     "predecessor": {
       "name": "Chevrolet Corvette (C7)",
-      "id": null
+      "id": "chevrolet-corvette-c7"
     },
     "successor": null,
     "alongside": [
@@ -62635,6 +62636,7 @@ const CARS = [
       "The formula worked. Chevrolet built more than 164,000 Stingray coupes and convertibles in the first 6 model years, with a peak of 47,372 for 2023, and the C8 has since grown into a family that includes the E-Ray hybrid, the Z06, the ZR1, the ZR1X and the Grand Sport. A 2026 Stingray coupe starts at $70,000, a lot more than a Corvette used to cost, but still a fraction of anything else that accelerates like it. The red Stingray in the photo sat on Chevrolet's stand at the 2026 Los Angeles Auto Show."
     ],
     "articles": [],
+    "guide": {"url": "/fitdrive/guides/chevrolet-corvette/", "title": "The Chevrolet Corvette Buyer's Guide", "blurb": "The last front-engine Corvettes and the first mid-engine ones, every version of both, the shudder test and the used checklist, in 7 chapters."},
     "photo": {
       "credit": "Carveyance",
       "caption": "A red Stingray coupe at the 2026 Los Angeles Auto Show"
@@ -62720,6 +62722,7 @@ const CARS = [
       "On the Nürburgring Nordschleife, a ZR1 lapped in 6 minutes 50.763 seconds in July 2025, the kind of time that used to belong to cars costing several times as much. A 2026 ZR1 coupe starts at $182,000, which makes it the second most expensive Corvette after the hybrid ZR1X, and the EPA rates it at 14 mpg combined. The yellow ZR1 in the photo, wing and all, sat on Chevrolet's stand at the 2026 Los Angeles Auto Show."
     ],
     "articles": [],
+    "guide": {"url": "/fitdrive/guides/chevrolet-corvette/", "title": "The Chevrolet Corvette Buyer's Guide", "blurb": "The last front-engine Corvettes and the first mid-engine ones, every version of both, the shudder test and the used checklist, in 7 chapters."},
     "photo": {
       "credit": "Carveyance",
       "caption": "A yellow ZR1 with the big rear wing at the 2026 Los Angeles Auto Show"
@@ -62793,6 +62796,7 @@ const CARS = [
       "It also proved itself on a race track. In July 2025 a ZR1X lapped the Nürburgring Nordschleife in 6 minutes 49.275 seconds, faster than the ZR1 and, at the time, the quickest lap by an American production car. With destination, it costs $211,395, which makes it the most expensive Corvette Chevrolet has ever sold, and it is still a bargain next to the European hypercars it can run with. The white ZR1X in the photo, with blue stripes over the hood and roof, sat on Chevrolet's stand at the 2026 Los Angeles Auto Show."
     ],
     "articles": [],
+    "guide": {"url": "/fitdrive/guides/chevrolet-corvette/", "title": "The Chevrolet Corvette Buyer's Guide", "blurb": "The last front-engine Corvettes and the first mid-engine ones, every version of both, the shudder test and the used checklist, in 7 chapters."},
     "photo": {
       "credit": "Carveyance",
       "caption": "A white ZR1X with blue stripes at the 2026 Los Angeles Auto Show"
@@ -72691,6 +72695,92 @@ const CARS = [
       },
       {
         "name": "Suzuki XL7",
+        "id": null
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-corvette-c7",
+    "family": {"id": "chevrolet-corvette", "name": "Chevrolet Corvette"},
+    "name": "Chevrolet Corvette (C7)",
+    "aka": [
+      "C7",
+      "C7 Stingray",
+      "Corvette Stingray (C7)",
+      "Corvette Grand Sport (C7)",
+      "Corvette Z06 (C7)",
+      "Corvette ZR1 (C7)"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Bowling Green, Kentucky)",
+    "country": "United States",
+    "years": "2014–2019",
+    "start": 2014,
+    "end": 2019,
+    "shop": null,
+    "guide": {"url": "/fitdrive/guides/chevrolet-corvette/", "title": "The Chevrolet Corvette Buyer's Guide", "blurb": "The last front-engine Corvettes and the first mid-engine ones, every version of both, the shudder test and the used checklist, in 7 chapters."},
+    "quick": "The last front-engine Corvette, and the most thoroughly developed one — the end of a 67-year idea, and the last that let you shift it yourself.",
+    "body": "2-door, 2-seat coupe or convertible",
+    "engine": "6.2-liter V8 (LT1); supercharged LT4 and LT5 above it",
+    "drive": "Rear-wheel drive",
+    "gearbox": "7-speed manual or 8-speed automatic",
+    "specsFor": "2018 Corvette Stingray coupe, LT1, 8-speed automatic",
+    "power": {"hp": 455, "note": "460 lb-ft; 460 hp and 465 lb-ft with the performance exhaust"},
+    "weight": {"kg": 1500, "lb": 3310, "note": "Curb weight, approximate — Stingray coupe"},
+    "zero60": {"sec": 3.7, "note": "Published instrumented testing of a Stingray; results belong to specific tire and option combinations"},
+    "top": {"na": "Varies by version and equipment"},
+    "mpg": {"combined": 19, "unit": "mpg", "kind": "epa", "note": "EPA combined, Stingray with the 8-speed automatic"},
+    "built": {"na": "GM published no C7-only production total"},
+    "versions": [
+      {
+        "name": "Stingray",
+        "detail": "The LT1 at 455 hp, or 460 with the performance exhaust. The Z51 package adds brakes, a limited-slip differential, cooling, suspension and dry-sump lubrication — and a Stingray is not automatically a Z51"
+      },
+      {
+        "name": "Grand Sport, 2017–2019",
+        "detail": "460 hp naturally aspirated, with the Z06's wide body, wider tires, extra cooling and Magnetic Ride Control. The generation's capability-per-dollar leader, and the one this guide would buy",
+        "power": {
+          "hp": 460,
+          "note": "Naturally aspirated LT1"
+        }
+      },
+      {
+        "name": "Z06",
+        "detail": "The supercharged LT4 at 650 hp and 650 lb-ft. The 2017–2019 cars got the revised hood and cooling that addressed the earlier car's track overheating, which makes them the ones to own",
+        "power": {
+          "hp": 650,
+          "note": "Supercharged LT4; 650 lb-ft"
+        }
+      },
+      {
+        "name": "ZR1, 2019 only",
+        "detail": "The supercharged LT5 at 755 hp and 715 lb-ft, with a reworked cooling package and available high-downforce aero. The only C7 that now sells for far more than it cost new",
+        "power": {
+          "hp": 755,
+          "note": "Supercharged LT5; 715 lb-ft"
+        }
+      }
+    ],
+    "story": [
+      "In 2017 the formula looked permanently settled: a long hood, a pushrod V8 behind the front axle, 2 seats and rear-wheel drive. By 2019 it was the end of the front-engine Corvette as Chevrolet had built it since 1953. The C7 is best judged not as the car before the future but as the final refinement of a particular American argument — that startling V8 performance should not require buying a European exotic.",
+      "Four versions served genuinely different owners. The Stingray is the complete sports car; the Grand Sport takes the Z06's chassis hardware without the supercharger's thermal load; the Z06 is intensity rather than merely speed; and the one-year ZR1 closed the generation at 755 hp. The 7-speed manual matters more in hindsight than it did at the time, because the mid-engine C8 that replaced it offers no manual at any price.",
+      "The inspection item that outweighs the rest is the 8-speed automatic. GM bulletin 18-NA-355 describes a shudder under light throttle at steady speeds between roughly 25 and 80 mph, and it only shows on a fully warmed car — which is why a 5-minute test drive proves nothing."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A C7 Corvette Z06"},
+    "match": [
+      "Chevrolet Corvette",
+      "Corvette",
+      "Corvette Stingray"
+    ],
+    "predecessor": {"name": "Chevrolet Corvette (C6)", "id": null},
+    "successor": {"name": "Chevrolet Corvette Stingray (C8)", "id": "chevrolet-corvette-c8"},
+    "alongside": [
+      {
+        "name": "Porsche 911 (991)",
+        "id": null
+      },
+      {
+        "name": "Jaguar F-Type R",
         "id": null
       }
     ]

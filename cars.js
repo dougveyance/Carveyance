@@ -5410,6 +5410,7 @@ const CARS = [
     },
     "predecessor": null,
     "successor": null,
+    "alongside": [{"name": "Chevrolet Chevy II (1962–1965)", "id": "chevrolet-chevy-ii-1962"}],
     "quick": "Chevrolet's air-cooled, rear-engined compact was the most radical mass-market American car of its decade. It accidentally opened the market the Mustang would conquer, then became the centerpiece of the fight that brought federal safety standards.",
     "story": [
       "Nothing about the Corvair behaves the way an American car of 1960 was supposed to. The flat-6 lives in the tail and is cooled by air, the trunk is up front, the floor is flat, and the unassisted steering is light enough to work with fingertips because so little weight sits over the front wheels. Ed Cole's team gave it independent suspension at every corner and even disguised the program inside Chevrolet as a Holden project to keep it alive. Then buyers ignored the economy pitch and bought 109,945 sporty Monza coupes in 1961 alone, a lesson Ford took straight to the Mustang.",
@@ -62119,10 +62120,7 @@ const CARS = [
     "built": {
       "na": "Production records for these years conflict; about 106,500 for 1967 alone"
     },
-    "predecessor": {
-      "name": "Chevrolet Chevy II (1962–1965)",
-      "id": null
-    },
+    "predecessor": {"name": "Chevrolet Chevy II (1962–1965)", "id": "chevrolet-chevy-ii-1962"},
     "successor": {
       "name": "Chevrolet Nova (1968–1974)",
       "id": null
@@ -73767,7 +73765,7 @@ const CARS = [
       "Classic Six"
     ],
     "predecessor": null,
-    "successor": null,
+    "successor": {"name": "Chevrolet Series H", "id": "chevrolet-series-h"},
     "alongside": []
   },
   {
@@ -74380,6 +74378,513 @@ const CARS = [
       {
         "name": "Chevrolet Chevelle SS 396 (1968)",
         "id": "chevrolet-chevelle-ss396-1968"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-series-h",
+    "family": null,
+    "name": "Chevrolet Series H",
+    "aka": [
+      "Royal Mail",
+      "Baby Grand",
+      "H-2",
+      "H-4",
+      "Amesbury Special"
+    ],
+    "make": "Chevrolet",
+    "maker": "Chevrolet Motor Company (Flint, Michigan)",
+    "country": "United States",
+    "years": "1914–1916",
+    "start": 1914,
+    "end": 1916,
+    "shop": null,
+    "quick": "The first Chevrolets to wear the bowtie, and the first to sell for under $1,000 — about $32,400 in 2026 money. The company stopped being a boutique here.",
+    "body": "2-seat roadster or 5-seat touring car",
+    "engine": "Overhead-valve inline-four",
+    "drive": "Rear-wheel drive",
+    "gearbox": "3-speed selective sliding",
+    "specsFor": "1914 H-2 Royal Mail roadster",
+    "power": {"na": "Period sources do not agree on a rating for the H-series four"},
+    "weight": {"na": "No reliable published figure"},
+    "zero60": {"na": "Not a measurement anyone took in 1914"},
+    "top": {"na": "No published figure"},
+    "mpg": {"na": "Predates fuel economy testing"},
+    "built": {"na": "5,005 Chevrolets of all kinds in 1914, rising to 13,600 in 1915 and 52,000 in 1916"},
+    "versions": [
+      {
+        "name": "H-2 Royal Mail",
+        "detail": "The 2-seat roadster, with a flat rear deck and a sporting look. Hand-cranked, with gravity feed from a rear tank"
+      },
+      {
+        "name": "H-4 Baby Grand",
+        "detail": "The 5-seat, 4-door touring car, and the more civilized of the pair — it could be had with an electric starter and used a pressurized fuel system"
+      },
+      {
+        "name": "H-3 Amesbury Special",
+        "detail": "A 3-seat roadster offered for 1915 only, at $985 — about $31,900 in 2026 money. French grey paint and green patent leather"
+      },
+      {
+        "name": "1915 revisions",
+        "detail": "A longer wheelbase, larger brakes, and an electric starter made standard across the range"
+      },
+      {
+        "name": "H-2½, 1916",
+        "detail": "Brought Chevrolet its first integral trunk, with the fuel tank moved to the rear between the frame rails"
+      }
+    ],
+    "story": [
+      "The Classic Six had been an expensive car and an argument. The Series H was the answer to both: a four-cylinder Chevrolet in two flavors, the sporting H-2 Royal Mail roadster and the family H-4 Baby Grand touring car, and the first Chevrolets to sell for less than $1,000, about $32,400 in 2026 money. They were also the first to carry the bowtie, which appeared on the H and L series cars in 1914.",
+      "The two were less similar than the shared series number suggests. The Baby Grand could be ordered with an electric starter and ran a pressurized fuel system; the Royal Mail had to be cranked by hand and fed its engine by gravity from a tank at the back. By 1915 the starter was standard on everything, the wheelbase had grown and the brakes were bigger.",
+      "The numbers tell the story better than the specifications do. Chevrolet built 5,005 cars in 1914, 13,600 in 1915 and 52,000 in 1916. And the overhead-valve four that powered these cars did not stop here — simplified, it went into the 490, which is the car that actually took the fight to Ford."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A 1914 Chevrolet Series H-2 Royal Mail roadster"},
+    "match": [
+      "Chevrolet Series H",
+      "Royal Mail",
+      "Baby Grand"
+    ],
+    "predecessor": {"name": "Chevrolet Series C Classic Six", "id": "chevrolet-classic-six"},
+    "successor": {"name": "Chevrolet Series F (1917)", "id": null},
+    "alongside": [
+      {
+        "name": "Chevrolet Series 490",
+        "id": "chevrolet-490"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-490",
+    "family": null,
+    "name": "Chevrolet Series 490",
+    "aka": [
+      "490",
+      "Four-Ninety",
+      "Model 490"
+    ],
+    "make": "Chevrolet",
+    "maker": "Chevrolet Motor Company",
+    "country": "United States",
+    "years": "1915–1922",
+    "start": 1915,
+    "end": 1922,
+    "shop": null,
+    "quick": "Named after its own price, and aimed at one car only. It is the reason Chevrolet survived long enough to become Chevrolet.",
+    "body": "Touring car, roadster and light commercial",
+    "engine": "About 170-cubic-inch overhead-valve inline-four",
+    "drive": "Rear-wheel drive",
+    "gearbox": "3-speed selective sliding",
+    "specsFor": "1915 Model 490 touring car",
+    "power": {"hp": 20, "note": "From a simplified version of the Series H engine"},
+    "weight": {"na": "No reliable published figure"},
+    "zero60": {"na": "Not a measurement anyone took in 1915"},
+    "top": {"na": "Around 50 mph"},
+    "mpg": {"na": "Predates fuel economy testing"},
+    "built": {"na": "13,605 in 1915, rising to about 115,000 a year by 1919"},
+    "versions": [
+      {
+        "name": "Touring car",
+        "detail": "The volume body, and the one the $490 price — about $15,700 in 2026 money — referred to"
+      },
+      {
+        "name": "With electric starting and lighting",
+        "detail": "A $60 option — about $1,900 in 2026 money — and the difference between the advertised price and what most people paid"
+      },
+      {
+        "name": "Light delivery, from 1918",
+        "detail": "Chevrolet's first light commercial models were built on the 490 passenger-car chassis"
+      }
+    ],
+    "story": [
+      "The name was the price, and the price was a weapon. Durant launched the 490 at the New York Motor Show in January 1915 and set it at $490 — about $15,700 in 2026 money — because that was what a Ford Model T touring car cost. Ford's answer was immediate: he cut the Model T to $440, around $14,100 in 2026 money.",
+      "There was some sleight of hand involved. The introductory price was actually $550, and it came down to $490 only if you deleted the electric starter and lights — a $60 option, around $1,900 in 2026 money. What you did get for the money was a more modern car than the Ford: an overhead-valve four and a conventional 3-speed sliding-gear transmission, where the Model T used its odd planetary gearbox. It was not perfect. A fragile rear axle gave the car a noise that owners came to call the Chevrolet hum.",
+      "It worked. Sales went from 13,605 in 1915 to roughly 115,000 by 1919, and the 490 gave Chevrolet the volume it needed to be taken seriously inside General Motors. When Ford discontinued the Model T in 1927 with nothing ready to replace it, Chevrolet passed him to become the best-selling car in America — an outcome the 490 had spent a decade setting up."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A 1916 Chevrolet 490 touring car"},
+    "match": [
+      "Chevrolet 490",
+      "Series 490",
+      "Four-Ninety"
+    ],
+    "predecessor": null,
+    "successor": {"name": "Chevrolet Superior (1923)", "id": null},
+    "alongside": [
+      {
+        "name": "Chevrolet Series H",
+        "id": "chevrolet-series-h"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-ac-international",
+    "family": null,
+    "name": "Chevrolet Series AC International (1929)",
+    "aka": [
+      "AC International",
+      "Stovebolt Six",
+      "A Six for the Price of a Four"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors",
+    "country": "United States",
+    "years": "1929",
+    "start": 1929,
+    "end": 1929,
+    "shop": null,
+    "quick": "Chevrolet put a six in a cheap car and charged $10 more for it, about $190 in 2026 money. Ford answered 3 years later with the flathead V8.",
+    "body": "Ten body styles, from phaeton to convertible landau",
+    "engine": "194-cubic-inch overhead-valve inline-six",
+    "drive": "Rear-wheel drive",
+    "gearbox": "3-speed manual",
+    "specsFor": "1929 Series AC International phaeton, 194 six",
+    "power": {"hp": 46, "note": "At 2,600 rpm, with 124 lb-ft at 1,000 rpm — roughly double what Chevrolet offered 2 years earlier"},
+    "weight": {"na": "Varies by body style"},
+    "zero60": {"na": "Not a measurement anyone took in 1929"},
+    "top": {"na": "No consistently published figure"},
+    "mpg": {"na": "Predates EPA testing"},
+    "built": {"n": 1328605, "note": "Across ten body styles, 73,918 of them from Oshawa"},
+    "versions": [
+      {
+        "name": "Phaeton",
+        "detail": "The entry point at $525 — about $10,000 in 2026 money"
+      },
+      {
+        "name": "Convertible Landau",
+        "detail": "The top of the range at $725, about $13,800 in 2026 money"
+      },
+      {
+        "name": "The engine",
+        "detail": "The 194 six became the Stovebolt, named for quarter-inch bolts of the kind used on woodstoves. It stayed in production in North America until 1962, and in Brazil until 1979"
+      }
+    ],
+    "story": [
+      "Chevrolet had not built a six since the Classic Six of 1915. For 1929 it built one again, put it in an ordinary low-priced car, and advertised the result as a six for the price of a four. The claim was close to literal: the AC International cost $10 more than the four-cylinder car it replaced, about $190 in 2026 money.",
+      "The engine was mocked before it was admired. Its quarter-inch bolts looked like woodstove hardware, which got it the names Cast-Iron Wonder and Stovebolt Six, and its overhead-valve layout was called old-fashioned by people who should have known better. It made 46 hp at 2,600 rpm, roughly twice what Chevrolet had offered 2 years before. Bill Knudsen and Harley Earl also lowered the car and modernized its proportions, so it looked the part.",
+      "Chevrolet sold 1,328,605 of them and still lost the year to Ford's Model A, which sold 1,967,741. It took the top spot back in 1931. The longer consequence was at Dearborn: Ford could not answer a cheap six with a four, and in 1932 he answered it with a V8 instead. The Stovebolt itself outlived the argument by decades, and a tuned version of it powered the first Corvette."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A 1929 Chevrolet International Series AC coupe"},
+    "match": [
+      "Chevrolet International",
+      "AC International",
+      "Stovebolt"
+    ],
+    "predecessor": {"name": "Chevrolet Series AB National (1928)", "id": null},
+    "successor": {"name": "Chevrolet Series AD Universal (1930)", "id": null},
+    "alongside": []
+  },
+  {
+    "id": "chevrolet-confederate",
+    "family": null,
+    "name": "Chevrolet Series BA Confederate (1932)",
+    "aka": [
+      "Confederate",
+      "Series BA",
+      "The Great American Value"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors",
+    "country": "United States",
+    "years": "1932",
+    "start": 1932,
+    "end": 1932,
+    "shop": null,
+    "quick": "Fourteen body styles and a features list borrowed from far more expensive cars, launched into the worst car market in American history.",
+    "body": "Fourteen body styles, from coupe to deluxe sedan",
+    "engine": "194-cubic-inch overhead-valve inline-six",
+    "drive": "Rear-wheel drive",
+    "gearbox": "3-speed synchromesh with free-wheeling",
+    "specsFor": "1932 Series BA Confederate sport roadster",
+    "power": {"hp": 60, "note": "The Stovebolt six in its 1932 tune"},
+    "weight": {"na": "Varies by body style"},
+    "zero60": {"na": "Not a measurement anyone took in 1932"},
+    "top": {"na": "No consistently published figure"},
+    "mpg": {"na": "Predates EPA testing"},
+    "built": {"na": "Production fell sharply with the market; Chevrolet built the car for one model year only"},
+    "versions": [
+      {
+        "name": "Sport roadster",
+        "detail": "The open body, with sidemounted spares and wire wheels — the best-looking Confederate and the rarest"
+      },
+      {
+        "name": "Standard and Deluxe",
+        "detail": "Most body styles came both ways, the Deluxe adding trim and equipment"
+      },
+      {
+        "name": "The feature list",
+        "detail": "Synchromesh, four-wheel mechanical brakes, free-wheeling, a counter-balanced crankshaft, a downdraft carburetor and a frame with five cross-members — all borrowed from cars that cost far more"
+      }
+    ],
+    "story": [
+      "Chevrolet called the 1932 cars The Great American Value, which was both a slogan and an accurate description of the strategy. The Confederate, or Series BA to use its engineering name, carried synchromesh gears, four-wheel brakes, free-wheeling, a counter-balanced crankshaft and a downdraft carburetor — a list of features that belonged on cars costing several times as much.",
+      "It was also launched into the depths of the Depression, which is why a car this well equipped lasted a single model year and is largely forgotten. Fourteen body styles were offered; comparatively few of any of them were sold.",
+      "What followed mattered more. For 1933 the larger Master Eagle took over, and from there the Master name ran through 1942. The Confederate is the hinge between the AC International that established the six and the Master Deluxe that established the modern Chevrolet body — a good car in a year when nobody could buy one."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A 1932 Chevrolet sport roadster"},
+    "match": [
+      "Chevrolet Confederate",
+      "Series BA"
+    ],
+    "predecessor": {"name": "Chevrolet Series AE Independence (1931)", "id": null},
+    "successor": {"name": "Chevrolet Master Eagle (1933)", "id": null},
+    "alongside": [
+      {
+        "name": "Chevrolet Series AC International (1929)",
+        "id": "chevrolet-ac-international"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-master-deluxe",
+    "family": null,
+    "name": "Chevrolet Master Deluxe",
+    "aka": [
+      "Master Deluxe",
+      "Series EA",
+      "Knee-Action",
+      "Turret Top"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors",
+    "country": "United States",
+    "years": "1935–1942",
+    "start": 1935,
+    "end": 1942,
+    "shop": null,
+    "quick": "Independent front suspension and an all-steel roof, on a low-priced car. Two ideas that are now simply how cars are built.",
+    "body": "Coupe, sedan and cabriolet",
+    "engine": "206.8-cubic-inch overhead-valve inline-six",
+    "drive": "Rear-wheel drive",
+    "gearbox": "3-speed manual",
+    "specsFor": "1935 Master Deluxe Series EA sedan",
+    "power": {"na": "Around 80 hp for the 1935 six; ratings moved through the run"},
+    "weight": {"na": "Varies by body style"},
+    "zero60": {"na": "Not a measurement anyone took in 1935"},
+    "top": {"na": "No consistently published figure"},
+    "mpg": {"na": "Predates EPA testing"},
+    "built": {"na": "GM published no model-line total across the run"},
+    "versions": [
+      {
+        "name": "Series EA",
+        "detail": "The Knee-Action car, with independent front suspension on trailing arms and coil springs. 113-inch wheelbase"
+      },
+      {
+        "name": "Series ED",
+        "detail": "The same car with a straight front axle and semi-elliptic springs, for buyers who did not want the new suspension — and there were plenty"
+      },
+      {
+        "name": "Master 85",
+        "detail": "From 1937, the simpler companion to the Master Deluxe, carrying Chevrolet's last solid front axles"
+      },
+      {
+        "name": "Special Deluxe",
+        "detail": "From 1940, a more expensive version built on the Master Deluxe"
+      }
+    ],
+    "story": [
+      "Two things arrived with the 1935 Master Deluxe that are now so ordinary they are invisible. The first was Knee-Action, General Motors' name for independent front suspension using trailing arms and coil springs. The second was the Turret Top: an all-steel roof pressed by Fisher Body, replacing the fabric insert that every closed car had carried until then.",
+      "Neither was universally welcomed. Knee-Action was offered only on the EA series, and Chevrolet kept selling the ED with a solid front axle and leaf springs because a good number of buyers did not trust the new arrangement. Solid axles survived on the cheaper Chevrolets through 1940. The styling moved too — an extra inch of wheelbase, a vee'd windshield, streamlined fenders and a radiator cap hidden under the hood, which was then worth advertising.",
+      "These were the last Chevrolets with any real kinship to the classic era, and the first with the engineering of the modern one. Everything after 1940 had independent front suspension and a steel roof, and nobody thought to mention it again."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A Chevrolet Master Deluxe sedan on display, 1935"},
+    "match": [
+      "Chevrolet Master Deluxe",
+      "Master Deluxe",
+      "Chevrolet Master"
+    ],
+    "predecessor": {"name": "Chevrolet Master (1933–1934)", "id": null},
+    "successor": {"name": "Chevrolet Fleetmaster", "id": "chevrolet-fleetmaster"},
+    "alongside": []
+  },
+  {
+    "id": "chevrolet-fleetmaster",
+    "family": null,
+    "name": "Chevrolet Fleetmaster",
+    "aka": [
+      "Fleetmaster",
+      "Fleetmaster Six",
+      "1948 Indy pace car"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors",
+    "country": "United States",
+    "years": "1946–1948",
+    "start": 1946,
+    "end": 1948,
+    "shop": null,
+    "quick": "Chevrolet's top car when civilian production restarted after the war — and the first Chevrolet ever to pace the Indianapolis 500, in the same year it was discontinued.",
+    "body": "Coupe, sedan, convertible, wagon",
+    "engine": "216-cubic-inch overhead-valve inline-six",
+    "drive": "Rear-wheel drive",
+    "gearbox": "3-speed manual",
+    "specsFor": "1948 Fleetmaster convertible, 216 six",
+    "power": {"hp": 90, "note": "The Stovebolt-derived 216 six"},
+    "weight": {"na": "Varies by body style"},
+    "zero60": {"na": "No consistently published figure"},
+    "top": {"na": "No published figure"},
+    "mpg": {"na": "Predates EPA testing"},
+    "built": {"na": "Chevrolet reported 1948 production up 3.7 percent as postwar demand ran ahead of supply"},
+    "versions": [
+      {
+        "name": "Convertible",
+        "detail": "The body that paced Indianapolis in 1948, with Wilbur Shaw driving"
+      },
+      {
+        "name": "Fleetline sub-series",
+        "detail": "The fastback companion: the Sport Master sedan at $1,490 and the 2-door Aero Sedan at $1,435 — about $20,000 and $19,200 in 2026 money"
+      },
+      {
+        "name": "1948 changes",
+        "detail": "A new vertical-bar grille and a new hood ornament and emblem. That was essentially the whole update, because the engineers were working on the 1949 cars"
+      }
+    ],
+    "story": [
+      "When civilian production restarted after the war, nobody needed a new design to sell cars — there were more buyers than vehicles, and warmed-over prewar bodies went out of showrooms as fast as they could be built. The Fleetmaster was Chevrolet's top offering in that market, and for 1948 it got a new grille, a new hood ornament, and almost nothing else, because the real work was going into the 1949 cars.",
+      "Its moment came on May 31, 1948, when a Fleetmaster convertible led the field away at the Indianapolis 500 with Wilbur Shaw at the wheel — the first time a Chevrolet had ever been chosen to pace the race. Mauri Rose won it.",
+      "Chevrolet then discontinued the Fleetmaster Six at the end of that same year, which is a strange fate for a car that had just been handed the most visible marketing platform in American motorsport. The all-new 1949 cars arrived, and 1950 brought the Bel Air hardtop and Powerglide. The Fleetmaster was the last of the old order."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A 1948 Chevrolet Fleetmaster, the Indianapolis 500 pace car that year"},
+    "match": [
+      "Chevrolet Fleetmaster",
+      "Fleetmaster"
+    ],
+    "predecessor": {"name": "Chevrolet Master Deluxe", "id": "chevrolet-master-deluxe"},
+    "successor": {"name": "Chevrolet Deluxe (1949)", "id": null},
+    "alongside": [
+      {
+        "name": "Chevrolet Bel Air (1950–1952)",
+        "id": "chevrolet-bel-air-1950"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-bel-air-1950",
+    "family": null,
+    "name": "Chevrolet Bel Air (1950–1952)",
+    "aka": [
+      "first Bel Air",
+      "Styleline Deluxe Bel Air",
+      "1950 hardtop"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors",
+    "country": "United States",
+    "years": "1950–1952",
+    "start": 1950,
+    "end": 1952,
+    "shop": null,
+    "quick": "The first Bel Air was a body style, not a trim level — and the first pillarless hardtop anyone could afford. The Tri-Five gets the attention; this one did the work.",
+    "body": "2-door pillarless hardtop",
+    "engine": "216.5-cubic-inch overhead-valve inline-six",
+    "drive": "Rear-wheel drive",
+    "gearbox": "3-speed manual, or 2-speed Powerglide automatic",
+    "specsFor": "1950 Styleline Deluxe Bel Air hardtop",
+    "power": {"hp": 105, "note": "Chevrolet's Valve-in-Head six"},
+    "weight": {"na": "No consistently published figure"},
+    "zero60": {"na": "No consistently published figure"},
+    "top": {"na": "No published figure"},
+    "mpg": {"na": "Predates EPA testing"},
+    "built": {"n": 76662, "note": "1950, the Bel Air's first year, at a base price of $1,741"},
+    "versions": [
+      {
+        "name": "Styleline Deluxe Bel Air",
+        "detail": "The only way to get the name in 1950: a pillarless hardtop grouped with the Deluxe Styleline cars, combining features of the convertible and the sport coupe"
+      },
+      {
+        "name": "With Powerglide",
+        "detail": "A $159 option — about $2,130 in 2026 money — and the first automatic transmission in the low-priced field. Deluxe series only"
+      },
+      {
+        "name": "1951–1952",
+        "detail": "Higher, squarer rear fenders across the range, with the usual annual grille and trim changes"
+      }
+    ],
+    "story": [
+      "Say Bel Air and most people picture a 1957 with fins and a V8. But the name arrived in 1950, and for its first 3 years it meant one specific thing: Chevrolet's 2-door pillarless hardtop, a closed car styled to look like a convertible with the top up. Buick, Cadillac and Oldsmobile had introduced the idea in 1949. Chevrolet was the first to bring it to a price ordinary people paid, and neither Ford nor Chrysler had an answer that year.",
+      "The other 1950 first mattered just as much. Powerglide, a 2-speed automatic, became the first automatic transmission offered in the low-priced field — a $159 option restricted to the Deluxe series, around $2,130 in 2026 money. Ford had no Fordomatic until 1951 and Plymouth waited until 1954. Powerglide stayed in production until 1973, and drag racers still use versions of it because it is simple and it does not break.",
+      "76,662 Bel Airs were built that first year at $1,741 apiece, roughly $23,300 in 2026 money. The name went on to outlive the body style entirely, becoming a trim level, then eventually a base model, and running in Canada through 1981."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A 1950 Chevrolet Styleline Deluxe Bel Air hardtop"},
+    "match": [
+      "Chevrolet Bel Air",
+      "Bel Air"
+    ],
+    "predecessor": {"name": "Chevrolet Fleetmaster", "id": "chevrolet-fleetmaster"},
+    "successor": {"name": "Chevrolet Bel Air (1953–1954)", "id": null},
+    "alongside": [
+      {
+        "name": "Chevrolet Bel Air (1955–1957)",
+        "id": "chevrolet-bel-air-1955"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-chevy-ii-1962",
+    "family": null,
+    "name": "Chevrolet Chevy II (1962–1965)",
+    "aka": [
+      "Chevy II",
+      "Nova 400",
+      "first-generation Nova",
+      "Chevy II 100"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors",
+    "country": "United States",
+    "years": "1962–1965",
+    "start": 1962,
+    "end": 1965,
+    "shop": null,
+    "quick": "Chevrolet had already built a radical compact, the Corvair, and America bought the dull one from Ford instead. So Chevrolet built the dull one too, in 18 months.",
+    "body": "Sedan, coupe, convertible and wagon",
+    "engine": "153 four or 194 six; 283 V8 from 1964",
+    "drive": "Rear-wheel drive",
+    "gearbox": "3-speed manual or Powerglide automatic",
+    "specsFor": "1962 Chevy II Nova 400 sport coupe",
+    "power": {"na": "The 1962 range ran from a 153 four to a 194 six; no V8 was offered that year"},
+    "weight": {"na": "No consistently published figure"},
+    "zero60": {"na": "No consistently published figure"},
+    "top": {"na": "No published figure"},
+    "mpg": {"na": "EPA methodology from this era is not comparable with current figures"},
+    "built": {"n": 326607, "note": "All 1962 Chevy II models"},
+    "versions": [
+      {
+        "name": "Nova 400",
+        "detail": "The top series, and the only place the Nova name appeared until 1969. It included a 2-door hardtop sport coupe and a convertible"
+      },
+      {
+        "name": "Chevy II 100",
+        "detail": "The base series. A 4-cylinder 2-door sedan listed at $2,003 — about $21,400 in 2026 money"
+      },
+      {
+        "name": "Chevy II 300",
+        "detail": "The middle series"
+      },
+      {
+        "name": "Nova SS, from 1963",
+        "detail": "The Super Sport package arrived a year after launch; there was no SS, no V8 and no 4-speed in 1962"
+      },
+      {
+        "name": "V8, from 1964",
+        "detail": "The 195-hp Turbo-Fire 283, a $108 option — about $1,100 in 2026 money — and the beginning of the Nova that people actually remember"
+      }
+    ],
+    "story": [
+      "Ford launched the Falcon for 1960: a regular Ford shrunk to about five-eighths scale, conventional in every respect, and an enormous success. Chevrolet's compact was the Corvair, air-cooled and rear-engined and genuinely original, and the public preferred the Falcon. So Chevrolet did the unglamorous thing and copied it.",
+      "The Chevy II was developed at speed — the first car came off the Willow Run line in August 1961 for a September 29 introduction — and the design team deliberately avoided anything revolutionary. Front engine, water cooling, rear drive, 110-inch wheelbase against the Falcon's 109.5. Three series, 100, 300 and Nova 400, and the Nova name belonged to the top one only; it would not replace Chevy II on the whole car until 1969.",
+      "The first year was modest: 326,607 built, no Super Sport, no V8, no 4-speed, and a 4-cylinder engine, which made this the first post-war American car to offer one. The interesting part came later, when the 283 V8 arrived for 1964 at $108 — about $1,100 in 2026 money — and the Nova stopped being an apology for the Corvair and started being a compact you could do something with."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A 1962 Chevrolet Chevy II Nova sport coupe"},
+    "match": [
+      "Chevrolet Chevy II",
+      "Chevy II",
+      "Nova"
+    ],
+    "predecessor": null,
+    "successor": {"name": "Chevrolet Chevy II / Nova (1966–1967)", "id": "chevrolet-chevy-ii-nova-1966"},
+    "alongside": [
+      {
+        "name": "Chevrolet Corvair",
+        "id": "chevrolet-corvair"
       }
     ]
   }

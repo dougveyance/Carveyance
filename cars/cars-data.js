@@ -4826,7 +4826,12 @@ const CARS_INDEX = [
    "approx": false,
    "note": ""
   },
-  "alongside": [],
+  "alongside": [
+   {
+    "id": "chevrolet-chevy-ii-1962",
+    "name": "Chevrolet Chevy II (1962–1965)"
+   }
+  ],
   "prev": null,
   "next": null,
   "photo": {
@@ -40022,7 +40027,7 @@ const CARS_INDEX = [
   "built": null,
   "alongside": [],
   "prev": {
-   "id": null,
+   "id": "chevrolet-chevy-ii-1962",
    "name": "Chevrolet Chevy II (1962–1965)"
   },
   "next": {
@@ -49005,7 +49010,10 @@ const CARS_INDEX = [
   "built": null,
   "alongside": [],
   "prev": null,
-  "next": null,
+  "next": {
+   "id": "chevrolet-series-h",
+   "name": "Chevrolet Series H"
+  },
   "photo": {
    "card": "/assets/images/cars/chevrolet-classic-six.jpg?v=8dc70847",
    "pos": "",
@@ -49460,6 +49468,426 @@ const CARS_INDEX = [
   "next": null,
   "photo": {
    "card": "/assets/images/cars/chevrolet-malibu.jpg?v=2ef169c5",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-series-h",
+  "name": "Chevrolet Series H",
+  "aka": [
+   "Royal Mail",
+   "Baby Grand",
+   "H-2",
+   "H-4",
+   "Amesbury Special"
+  ],
+  "make": "Chevrolet",
+  "maker": "Chevrolet Motor Company (Flint, Michigan)",
+  "years": "1914–1916",
+  "start": 1914,
+  "body": "2-seat roadster or 5-seat touring car",
+  "engine": "Overhead-valve inline-four",
+  "country": "United States",
+  "quick": "The first Chevrolets to wear the bowtie, and the first to sell for under $1,000 — about $32,400 in 2026 money. The company stopped being a boutique here.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "3-speed selective sliding",
+  "specsFor": "1914 H-2 Royal Mail roadster",
+  "guide": null,
+  "shop": null,
+  "hp": null,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": "chevrolet-490",
+    "name": "Chevrolet Series 490"
+   }
+  ],
+  "prev": {
+   "id": "chevrolet-classic-six",
+   "name": "Chevrolet Series C Classic Six"
+  },
+  "next": {
+   "id": null,
+   "name": "Chevrolet Series F (1917)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-series-h.jpg?v=0766e4ed",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-490",
+  "name": "Chevrolet Series 490",
+  "aka": [
+   "490",
+   "Four-Ninety",
+   "Model 490"
+  ],
+  "make": "Chevrolet",
+  "maker": "Chevrolet Motor Company",
+  "years": "1915–1922",
+  "start": 1915,
+  "body": "Touring car, roadster and light commercial",
+  "engine": "About 170-cubic-inch overhead-valve inline-four",
+  "country": "United States",
+  "quick": "Named after its own price, and aimed at one car only. It is the reason Chevrolet survived long enough to become Chevrolet.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "3-speed selective sliding",
+  "specsFor": "1915 Model 490 touring car",
+  "guide": null,
+  "shop": null,
+  "hp": 20,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": "chevrolet-series-h",
+    "name": "Chevrolet Series H"
+   }
+  ],
+  "prev": null,
+  "next": {
+   "id": null,
+   "name": "Chevrolet Superior (1923)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-490.jpg?v=156d25a7",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-ac-international",
+  "name": "Chevrolet Series AC International (1929)",
+  "aka": [
+   "AC International",
+   "Stovebolt Six",
+   "A Six for the Price of a Four"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors",
+  "years": "1929",
+  "start": 1929,
+  "body": "Ten body styles, from phaeton to convertible landau",
+  "engine": "194-cubic-inch overhead-valve inline-six",
+  "country": "United States",
+  "quick": "Chevrolet put a six in a cheap car and charged $10 more for it, about $190 in 2026 money. Ford answered 3 years later with the flathead V8.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "3-speed manual",
+  "specsFor": "1929 Series AC International phaeton, 194 six",
+  "guide": null,
+  "shop": null,
+  "hp": 46,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Series AB National (1928)"
+  },
+  "next": {
+   "id": null,
+   "name": "Chevrolet Series AD Universal (1930)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-ac-international.jpg?v=75858ab4",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-confederate",
+  "name": "Chevrolet Series BA Confederate (1932)",
+  "aka": [
+   "Confederate",
+   "Series BA",
+   "The Great American Value"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors",
+  "years": "1932",
+  "start": 1932,
+  "body": "Fourteen body styles, from coupe to deluxe sedan",
+  "engine": "194-cubic-inch overhead-valve inline-six",
+  "country": "United States",
+  "quick": "Fourteen body styles and a features list borrowed from far more expensive cars, launched into the worst car market in American history.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "3-speed synchromesh with free-wheeling",
+  "specsFor": "1932 Series BA Confederate sport roadster",
+  "guide": null,
+  "shop": null,
+  "hp": 60,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": "chevrolet-ac-international",
+    "name": "Chevrolet Series AC International (1929)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Series AE Independence (1931)"
+  },
+  "next": {
+   "id": null,
+   "name": "Chevrolet Master Eagle (1933)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-confederate.jpg?v=c8c57ebf",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-master-deluxe",
+  "name": "Chevrolet Master Deluxe",
+  "aka": [
+   "Master Deluxe",
+   "Series EA",
+   "Knee-Action",
+   "Turret Top"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors",
+  "years": "1935–1942",
+  "start": 1935,
+  "body": "Coupe, sedan and cabriolet",
+  "engine": "206.8-cubic-inch overhead-valve inline-six",
+  "country": "United States",
+  "quick": "Independent front suspension and an all-steel roof, on a low-priced car. Two ideas that are now simply how cars are built.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "3-speed manual",
+  "specsFor": "1935 Master Deluxe Series EA sedan",
+  "guide": null,
+  "shop": null,
+  "hp": null,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Master (1933–1934)"
+  },
+  "next": {
+   "id": "chevrolet-fleetmaster",
+   "name": "Chevrolet Fleetmaster"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-master-deluxe.jpg?v=affcf9f9",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-fleetmaster",
+  "name": "Chevrolet Fleetmaster",
+  "aka": [
+   "Fleetmaster",
+   "Fleetmaster Six",
+   "1948 Indy pace car"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors",
+  "years": "1946–1948",
+  "start": 1946,
+  "body": "Coupe, sedan, convertible, wagon",
+  "engine": "216-cubic-inch overhead-valve inline-six",
+  "country": "United States",
+  "quick": "Chevrolet's top car when civilian production restarted after the war — and the first Chevrolet ever to pace the Indianapolis 500, in the same year it was discontinued.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "3-speed manual",
+  "specsFor": "1948 Fleetmaster convertible, 216 six",
+  "guide": null,
+  "shop": null,
+  "hp": 90,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": "chevrolet-bel-air-1950",
+    "name": "Chevrolet Bel Air (1950–1952)"
+   }
+  ],
+  "prev": {
+   "id": "chevrolet-master-deluxe",
+   "name": "Chevrolet Master Deluxe"
+  },
+  "next": {
+   "id": null,
+   "name": "Chevrolet Deluxe (1949)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-fleetmaster.jpg?v=6dd325b9",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-bel-air-1950",
+  "name": "Chevrolet Bel Air (1950–1952)",
+  "aka": [
+   "first Bel Air",
+   "Styleline Deluxe Bel Air",
+   "1950 hardtop"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors",
+  "years": "1950–1952",
+  "start": 1950,
+  "body": "2-door pillarless hardtop",
+  "engine": "216.5-cubic-inch overhead-valve inline-six",
+  "country": "United States",
+  "quick": "The first Bel Air was a body style, not a trim level — and the first pillarless hardtop anyone could afford. The Tri-Five gets the attention; this one did the work.",
+  "articles": [
+   "the-second-collision"
+  ],
+  "latest": "2026-08-22",
+  "ownDates": [],
+  "dates": [
+   "2026-08-22"
+  ],
+  "drive": "Rear-wheel drive",
+  "gearbox": "3-speed manual, or 2-speed Powerglide automatic",
+  "specsFor": "1950 Styleline Deluxe Bel Air hardtop",
+  "guide": null,
+  "shop": null,
+  "hp": 105,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": "chevrolet-bel-air-1955",
+    "name": "Chevrolet Bel Air (1955–1957)"
+   }
+  ],
+  "prev": {
+   "id": "chevrolet-fleetmaster",
+   "name": "Chevrolet Fleetmaster"
+  },
+  "next": {
+   "id": null,
+   "name": "Chevrolet Bel Air (1953–1954)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-bel-air-1950.jpg?v=2e016d65",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-chevy-ii-1962",
+  "name": "Chevrolet Chevy II (1962–1965)",
+  "aka": [
+   "Chevy II",
+   "Nova 400",
+   "first-generation Nova",
+   "Chevy II 100"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors",
+  "years": "1962–1965",
+  "start": 1962,
+  "body": "Sedan, coupe, convertible and wagon",
+  "engine": "153 four or 194 six; 283 V8 from 1964",
+  "country": "United States",
+  "quick": "Chevrolet had already built a radical compact, the Corvair, and America bought the dull one from Ford instead. So Chevrolet built the dull one too, in 18 months.",
+  "articles": [
+   "it-died-so-you-could-live"
+  ],
+  "latest": "2026-09-01",
+  "ownDates": [],
+  "dates": [
+   "2026-09-01"
+  ],
+  "drive": "Rear-wheel drive",
+  "gearbox": "3-speed manual or Powerglide automatic",
+  "specsFor": "1962 Chevy II Nova 400 sport coupe",
+  "guide": null,
+  "shop": null,
+  "hp": null,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": "chevrolet-corvair",
+    "name": "Chevrolet Corvair"
+   }
+  ],
+  "prev": null,
+  "next": {
+   "id": "chevrolet-chevy-ii-nova-1966",
+   "name": "Chevrolet Chevy II / Nova (1966–1967)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-chevy-ii-1962.jpg?v=2e46e19e",
    "pos": "",
    "fit": ""
   }

@@ -1098,7 +1098,7 @@ const CARS_INDEX = [
    "name": "Mazda RX-8"
   },
   "photo": {
-   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/1994_Mazda_RX-7_R2_in_Vintage_Red,_front_left_(Lime_Rock).jpg/960px-1994_Mazda_RX-7_R2_in_Vintage_Red,_front_left_(Lime_Rock).jpg",
+   "card": "/assets/images/cars/mazda-rx-7-fd.jpg?v=6c6e1e50",
    "pos": "",
    "fit": ""
   }
@@ -34424,7 +34424,7 @@ const CARS_INDEX = [
    "name": "Talbot-Lago T14 LS"
   },
   "photo": {
-   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/1950_Talbot_Lago_T26_GS_Pennock_Coupe_(42937320120).jpg/960px-1950_Talbot_Lago_T26_GS_Pennock_Coupe_(42937320120).jpg",
+   "card": "/assets/images/cars/talbot-lago-t26-grand-sport.jpg?v=9cf96dee",
    "pos": "",
    "fit": ""
   }
@@ -34783,7 +34783,7 @@ const CARS_INDEX = [
    "name": "Ferrari F512 M"
   },
   "photo": {
-   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/7/73/Ferrari_512_TR_Monaco_1.jpg/960px-Ferrari_512_TR_Monaco_1.jpg",
+   "card": "/assets/images/cars/ferrari-512-tr.jpg?v=5bc64558",
    "pos": "",
    "fit": ""
   }
@@ -35490,7 +35490,7 @@ const CARS_INDEX = [
    "name": "Infiniti Q45 (Y33)"
   },
   "photo": {
-   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f2/1990_Nissan_Infiniti_Q45_(18663732560).jpg/960px-1990_Nissan_Infiniti_Q45_(18663732560).jpg",
+   "card": "/assets/images/cars/infiniti-q45-g50.jpg?v=dc182123",
    "pos": "",
    "fit": ""
   }
@@ -35764,7 +35764,7 @@ const CARS_INDEX = [
    "name": "Dodge Caravan (third generation)"
   },
   "photo": {
-   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/%2792-%2793_Dodge_Caravan.jpg/960px-%2792-%2793_Dodge_Caravan.jpg",
+   "card": "/assets/images/cars/dodge-caravan-2nd-gen.jpg?v=8c6416ca",
    "pos": "",
    "fit": ""
   }
@@ -36234,7 +36234,7 @@ const CARS_INDEX = [
    "name": "Oldsmobile Aurora (second generation)"
   },
   "photo": {
-   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/1st_Oldsmobile_Aurora_.jpg/960px-1st_Oldsmobile_Aurora_.jpg",
+   "card": "/assets/images/cars/oldsmobile-aurora-1.jpg?v=e731b7af",
    "pos": "",
    "fit": ""
   }

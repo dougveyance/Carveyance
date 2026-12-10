@@ -72527,7 +72527,7 @@ const CARS = [
       "This is the Equinox that the 2018 redesign made obsolete, and it is routinely mistaken for simply an older version of that car. It is not: a different platform, different engines and a different idea of what a crossover owed its driver. Bigger, heavier and thirstier than what followed, with a notably roomy back seat and a larger cargo hold.",
       "Its oddity is that it remains the most capable Equinox in one specific respect. The optional 3.6-liter V6 made 301 hp — 49 more than any engine Chevrolet has offered since — and was rated to pull 3,500 lb. Even the standard four-cylinder matched the 1,500-lb rating of a current all-wheel-drive Equinox, and nearly doubled what a current front-drive one can manage. Capability that few buyers used quietly disappeared when the model moved to a lighter platform."
     ],
-    "photo": null,
+    "photo": {"credit": "Chevrolet", "caption": "A 2017 Chevrolet Equinox Premier, the last year of the second generation"},
     "match": [
       "Chevrolet Equinox",
       "Chevy Equinox"

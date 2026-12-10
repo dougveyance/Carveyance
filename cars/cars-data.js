@@ -47787,7 +47787,11 @@ const CARS_INDEX = [
    "id": "chevrolet-equinox-3rd-gen",
    "name": "Chevrolet Equinox (third generation)"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-equinox-2nd-gen.jpg?v=8c438c97",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "chevrolet-equinox-3rd-gen",

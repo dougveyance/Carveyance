@@ -14141,9 +14141,7 @@ const CARS = [
     "top": {
       "na": "No figure on record"
     },
-    "mpg": {
-      "na": "Toyota published no fuel figure for the BJ, a 1951 four-wheel-drive patrol vehicle"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "count": 874,
       "approx": false,
@@ -28151,9 +28149,7 @@ const CARS = [
     "top": {
       "na": "No figure published by Ford"
     },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "count": 2981259,
       "approx": true,
@@ -29519,9 +29515,7 @@ const CARS = [
     "top": {
       "na": "No figure published by Ford"
     },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "count": 2940,
       "approx": false,
@@ -29601,9 +29595,7 @@ const CARS = [
     "top": {
       "na": "No figure published by Ford"
     },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "count": 8641,
       "approx": false,
@@ -31026,9 +31018,7 @@ const CARS = [
       "note": "Porsche's figure for the first car, the 1948 356/1 roadster",
       "src": null
     },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "count": 76313,
       "approx": false,
@@ -33110,9 +33100,7 @@ const CARS = [
       "note": "Mercedes-Benz's figure, 170 km/h, supercharger engaged",
       "src": "https://en.wikipedia.org/wiki/Mercedes-Benz_540K"
     },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "count": 419,
       "approx": false,
@@ -34067,9 +34055,7 @@ const CARS = [
       "note": "The Petersen's figure",
       "src": "https://www.petersen.org/vehicle-spotlights/1925-rolls-royce-phantom-1"
     },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "count": 1,
       "approx": false,
@@ -34141,9 +34127,7 @@ const CARS = [
       "note": "153 km/h; the 57 C was faster",
       "src": "https://en.wikipedia.org/wiki/Bugatti_Type_57"
     },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "count": 710,
       "approx": false,
@@ -34228,9 +34212,7 @@ const CARS = [
       "note": "The Petersen's figure",
       "src": "https://petersen.org/vehicle-spotlights/1939-delahaye-type-165-worlds-fair-by-figoni-et-falaschi"
     },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "count": 2,
       "approx": false,
@@ -34305,9 +34287,7 @@ const CARS = [
       "note": "Roughly, for the early cars; Autozine credits the MS with more",
       "src": "https://autozine.org/Archive/Delahaye/classic/135.html"
     },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "count": 2000,
       "approx": true,
@@ -34395,9 +34375,7 @@ const CARS = [
       "note": "Sports Car Market's figure for the SS road cars",
       "src": "https://www.sportscarmarket.com/profile/1937-talbot-lago-t150c-ss-teardrop-coupe"
     },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "count": 14,
       "approx": false,
@@ -34529,9 +34507,7 @@ const CARS = [
       "note": "About 170 km/h; race versions were faster",
       "src": "https://www.conceptcarz.com/s10253/alfa-romeo-8c-2300.aspx.aspx"
     },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "count": 188,
       "approx": false,
@@ -34605,9 +34581,7 @@ const CARS = [
     "top": {
       "na": "No figure on record"
     },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "count": 2,
       "approx": false,
@@ -35990,9 +35964,7 @@ const CARS = [
       "note": "About; wide open and brave",
       "src": "https://fullysorted.com/research/models/ford/model-a"
     },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "count": 4858644,
       "approx": true,
@@ -36187,9 +36159,7 @@ const CARS = [
       "note": "Period test",
       "src": "https://healeyclub.org/content.aspx?club_id=215328&module_id=241633"
     },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "count": 506,
       "approx": false,
@@ -36559,9 +36529,7 @@ const CARS = [
       "note": "About, gearing depending; it would idle at walking pace in top",
       "src": "https://www.automotivehalloffame.org/sweet-v-sixteen"
     },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "count": 4076,
       "approx": false,
@@ -37301,9 +37269,7 @@ const CARS = [
       "note": "Period road test; the maker claimed 125",
       "src": "https://thejdmregistry.com/datsun-240z-s30/overview"
     },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "count": 156076,
       "approx": true,
@@ -38067,9 +38033,7 @@ const CARS = [
     "top": {
       "na": "Effortlessness was the specification"
     },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "count": 35000,
       "approx": true,
@@ -38559,9 +38523,7 @@ const CARS = [
       "note": "About, gearing-dependent",
       "src": "https://motogallery.com/blogs/automotive-resource-library/1968-chevelle-ss396"
     },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "count": 57600,
       "approx": true,
@@ -38820,9 +38782,7 @@ const CARS = [
       "note": "Down the Mulsanne, period figure",
       "src": "https://revsinstitute.org/vehicle/1952-cunningham-c-4r/"
     },
-    "mpg": {
-      "na": "A Le Mans car"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "count": 3,
       "approx": false,
@@ -39165,9 +39125,7 @@ const CARS = [
       "note": "About; racing versions went faster",
       "src": "https://en.wikipedia.org/wiki/Hispano-Suiza_Alfonso_XIII"
     },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "na": "No credible total survives"
     },
@@ -39306,9 +39264,7 @@ const CARS = [
       "note": "BMW's figure for the standard car; streamlined racers went far beyond",
       "src": "https://newsroom.bmwgroup.com/global/article/detail/T0120181EN/75-years-of-the-bmw-328"
     },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "count": 464,
       "approx": false,
@@ -39375,9 +39331,7 @@ const CARS = [
       "note": "Period figure",
       "src": "https://www.sunbeamalpineowners.club/seriesV"
     },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "count": 69251,
       "approx": true,
@@ -39470,9 +39424,7 @@ const CARS = [
       "note": "BMW's figure",
       "src": "https://www.bmwgroup-classic.com/en/models/bmw-isetta.html"
     },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "count": 161000,
       "approx": true,
@@ -39547,9 +39499,7 @@ const CARS = [
       "note": "Period Volvo figure",
       "src": "https://www.volvocars.com/us/cars/legacy-models/p1800/"
     },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "count": 47855,
       "approx": false,
@@ -39650,9 +39600,7 @@ const CARS = [
       "note": "Customer-car figure; Birkin's single-seater lapped Brooklands at over 137",
       "src": "https://www.classicandsportscar.com/features/bentley-blower"
     },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "count": 55,
       "approx": false,
@@ -39717,9 +39665,7 @@ const CARS = [
       "note": "Period figure",
       "src": "https://en.wikipedia.org/wiki/Alfa_Romeo_P2"
     },
-    "mpg": {
-      "na": "A Grand Prix car"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "count": 6,
       "approx": false,
@@ -40125,9 +40071,7 @@ const CARS = [
       "note": "85 km/h, period figure",
       "src": "https://microcarfan.com/fiat-500-topolino/"
     },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "count": 520000,
       "approx": true,
@@ -40205,9 +40149,7 @@ const CARS = [
       "kind": "estimated",
       "note": "Period reports put a stock flathead F-1 at roughly 75–80 mph"
     },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "na": "Ford reported F-Series output only by year; no first-generation total is published"
     },
@@ -40316,9 +40258,7 @@ const CARS = [
       "kind": "estimated",
       "note": "Period reports for the V8 trucks"
     },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "na": "Ford reported F-Series output only by year; no second-generation total is published"
     },
@@ -40437,9 +40377,7 @@ const CARS = [
       "kind": "estimated",
       "note": "Period reports for the V8 trucks"
     },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "na": "Ford reported F-Series output only by year; no third-generation total is published"
     },
@@ -40547,9 +40485,7 @@ const CARS = [
       "kind": "estimated",
       "note": "Period reports for the 352"
     },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "na": "Ford reported F-Series output only by year; no fourth-generation total is published"
     },
@@ -40656,9 +40592,7 @@ const CARS = [
       "kind": "estimated",
       "note": "Period reports for the 390"
     },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "na": "Ford reported F-Series output only by year; no fifth-generation total is published"
     },
@@ -50983,9 +50917,7 @@ const CARS = [
     "top": {
       "na": "No published figure"
     },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "na": "AMC published no wagon-only total"
     },
@@ -51080,9 +51012,7 @@ const CARS = [
       "note": "Conceptcarz spec sheet",
       "src": "https://www.conceptcarz.com/s11814/volvo-122s.aspx"
     },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "count": 667791,
       "approx": false,
@@ -51483,9 +51413,7 @@ const CARS = [
       "note": "Car Life test, 1961 Station Wagon",
       "src": "https://www.curbsideclassic.com/vintage-reviews/vintage-car-life-comparison-1961-vw-bus-corvair-greenbrier-and-ford-econoline-station-bus-wherein-a-40-hp-vw-bus-ties-an-80-hp-greenbrier-in-the-1-4-mile"
     },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "count": 1800000,
       "approx": true,
@@ -52242,9 +52170,7 @@ const CARS = [
     "top": {
       "na": "No reliable figure found"
     },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "na": "Nissan has not published 520/521 totals"
     },
@@ -52508,9 +52434,7 @@ const CARS = [
     "top": {
       "na": "No period top-speed test of the 50"
     },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "count": 500,
       "approx": true,
@@ -52602,9 +52526,7 @@ const CARS = [
       "note": "About 200 km/h, depending on the body",
       "src": "https://en.wikipedia.org/wiki/Talbot-Lago"
     },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "count": 32,
       "approx": true,
@@ -52701,9 +52623,7 @@ const CARS = [
       "note": "145 km/h, Museo Alfa Romeo's figure",
       "src": "https://museoalfaromeo.com/en-us/collezione/Pages/6C-1750-Gran-Sport-Paris.aspx"
     },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "count": 2579,
       "approx": true,
@@ -52891,9 +52811,7 @@ const CARS = [
     "top": {
       "na": "No reliable period figure found"
     },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "count": 895257,
       "approx": true,
@@ -52969,7 +52887,7 @@ const CARS = [
     "weight": {"kg": 550, "lb": 1213, "note": "Approximate curb weight", "src": "https://en.wikipedia.org/wiki/Porsche_550"},
     "zero60": {"na": "No reliable period test found"},
     "top": {"mph": 137, "kind": "claimed", "note": "220 km/h, Porsche Museum figure", "src": "https://media.porsche.com/mediakit/porsche-museum/05-downloads/02-1954-550-spyder-panamericana-2000.pdf"},
-    "mpg": {"na": "fueleconomy.gov starts with 1984 models"},
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {"count": 90, "approx": false, "note": "550s, prototypes included; about 40 550As followed", "src": "https://en.wikipedia.org/wiki/Porsche_550"},
     "versions": [
       {
@@ -53052,9 +52970,7 @@ const CARS = [
       "note": "Published figure for the Mk III",
       "src": "https://www.gt40.org.uk/GT40/GT40_Versions.htm"
     },
-    "mpg": {
-      "na": "fueleconomy.gov starts with 1984 models"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "count": 105,
       "approx": true,
@@ -59475,9 +59391,7 @@ const CARS = [
     "top": {
       "na": "Not the point in 1970, not the point now"
     },
-    "mpg": {
-      "na": "Pre-EPA-label era; owners report low teens"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "na": "GM folded Jimmy output into C/K truck totals; the 2-year run makes it the rare one"
     },
@@ -61378,9 +61292,7 @@ const CARS = [
       "note": "265 km/h",
       "src": "https://www.ultimatecarpage.com/spec/5068/Maserati-Ghibli.html"
     },
-    "mpg": {
-      "na": "Sold before the EPA's current ratings began"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "count": 1170,
       "approx": true,
@@ -61945,9 +61857,7 @@ const CARS = [
     "top": {
       "na": "No sourced figure"
     },
-    "mpg": {
-      "na": "Built before the EPA's current ratings began"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "na": "Sources don't agree on Bel Air-only totals"
     },
@@ -62114,9 +62024,7 @@ const CARS = [
     "top": {
       "na": "No sourced figure"
     },
-    "mpg": {
-      "na": "Built before the EPA's current ratings began"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "na": "Production records for these years conflict; about 106,500 for 1967 alone"
     },
@@ -62172,9 +62080,7 @@ const CARS = [
     "top": {
       "na": "No sourced figure"
     },
-    "mpg": {
-      "na": "Built before the EPA's current ratings began"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "count": 905347,
       "approx": false,
@@ -62237,9 +62143,7 @@ const CARS = [
     "top": {
       "na": "No sourced figure"
     },
-    "mpg": {
-      "na": "Built before the EPA's current ratings began"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "count": 432186,
       "approx": false,
@@ -62314,9 +62218,7 @@ const CARS = [
     "top": {
       "na": "No reliable figure"
     },
-    "mpg": {
-      "na": "Built before the EPA's current ratings began"
-    },
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {
       "count": 1059489,
       "approx": false,
@@ -63083,9 +62985,7 @@ const CARS = [
       "note": "Curb, Trail Boss 4WD",
       "src": "https://www.edmunds.com/chevrolet/colorado/2026/features-specs/"
     },
-    "zero60": {
-      "na": "No sourced test"
-    },
+    "zero60": {"sec": 6.1, "kind": "tested", "note": "2023 Trail Boss Crew Cab 4WD, 2.7 turbo. Two tests span 6.1 to 7.0", "src": "https://www.0-60specs.com/chevrolet/colorado-0-60-times"},
     "top": {
       "na": "No sourced figure"
     },
@@ -63346,9 +63246,7 @@ const CARS = [
       "note": "Curb",
       "src": "https://www.edmunds.com/chevrolet/trax/2026/features-specs/"
     },
-    "zero60": {
-      "na": "No sourced test"
-    },
+    "zero60": {"sec": 8.5, "kind": "tested", "note": "Car and Driver, 2025 Trax ACTIV, 1.2 turbo front-drive. Tests of the 2024 range from 8.5 to 9.9", "src": "https://www.0-60specs.com/chevrolet/trax-0-60-times"},
     "top": {
       "na": "No sourced figure"
     },
@@ -63527,9 +63425,7 @@ const CARS = [
       "note": "Curb, RST 4WD",
       "src": "https://www.edmunds.com/chevrolet/suburban/2026/features-specs/"
     },
-    "zero60": {
-      "na": "No sourced test"
-    },
+    "zero60": {"sec": 7.6, "kind": "tested", "note": "Motor Trend, 2021 Suburban Z71 4WD with the 5.3 V8. The 6.2 V8 runs 6.1", "src": "https://www.0-60specs.com/chevrolet/suburban-0-60-times"},
     "top": {
       "na": "No sourced figure"
     },
@@ -71038,7 +70934,7 @@ const CARS = [
     "weight": {"kg": 1724, "lb": 3800, "note": "Curb weight, approximate"},
     "zero60": {"na": "No period figure worth quoting — nobody timed work trucks in 1970"},
     "top": {"na": "No published figure"},
-    "mpg": {"na": "Pre-EPA era"},
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {"na": "GM published no model-line total; survivors are the market"},
     "versions": [
       {
@@ -72290,7 +72186,7 @@ const CARS = [
     "specsFor": "2018 Suburban LT 4WD, 5.3 EcoTec3 V8",
     "power": {"hp": 355, "note": "5.3 EcoTec3 L83; 383 lb-ft"},
     "weight": {"kg": 2606, "lb": 5745, "note": "Curb weight, approximate — LT 4WD"},
-    "zero60": {"na": "No consistent published figure"},
+    "zero60": {"sec": 7.1, "kind": "tested", "note": "2015 Suburban LTZ 4WD, 5.3 V8. Two tests span 7.1 to 7.3", "src": "https://www.0-60specs.com/chevrolet/suburban-0-60-times"},
     "top": {"na": "Governed; contemporary tests did not publish one"},
     "mpg": {"combined": 17, "unit": "mpg", "kind": "epa", "note": "EPA combined, 5.3 4WD"},
     "built": {"na": "GM published no model-specific production total"},
@@ -72425,7 +72321,7 @@ const CARS = [
     "specsFor": "2022 Traverse LT, 3.6 V6",
     "power": {"hp": 310, "note": "266 lb-ft — the engine in nearly all of them"},
     "weight": {"kg": 1980, "lb": 4365, "note": "Curb weight, approximate — front-wheel drive"},
-    "zero60": {"na": "No consistent published figure"},
+    "zero60": {"sec": 6.4, "kind": "tested", "note": "Motor Trend, 2020 Traverse Premier front-drive, 3.6 V6. A 2018 LT ran 6.3", "src": "https://www.0-60specs.com/chevrolet/traverse-0-60-times"},
     "top": {"na": "No published figure"},
     "mpg": {"combined": 21, "unit": "mpg", "kind": "epa", "note": "EPA combined, 3.6 V6 front-wheel drive"},
     "built": {"na": "GM published no Traverse-only production total"},
@@ -72564,7 +72460,7 @@ const CARS = [
     "specsFor": "2022 Equinox LT, 1.5 turbo, front-wheel drive",
     "power": {"hp": 170, "note": "203 lb-ft — the engine in the overwhelming majority of them"},
     "weight": {"kg": 1510, "lb": 3330, "note": "Curb weight, approximate — front-wheel drive"},
-    "zero60": {"na": "No consistent published figure"},
+    "zero60": {"sec": 8.0, "kind": "tested", "note": "Car and Driver, 2023 Equinox RS, 1.5 turbo all-wheel drive", "src": "https://www.0-60specs.com/chevrolet/equinox-0-60-times"},
     "top": {"na": "No published figure"},
     "mpg": {"combined": 28, "unit": "mpg", "kind": "epa", "note": "EPA combined, 1.5 turbo front-wheel drive; about 26 with all-wheel drive"},
     "built": {"na": "GM published no Equinox-only production total"},
@@ -75216,7 +75112,7 @@ const CARS = [
     "specsFor": "2022 Trax, revised 1.4 turbo",
     "power": {"hp": 155, "note": "The revised 2022 engine, with 177 lb-ft. Earlier cars made about 138 hp"},
     "weight": {"na": "Varies by drive configuration"},
-    "zero60": {"na": "No consistently published figure"},
+    "zero60": {"sec": 9.3, "kind": "tested", "note": "Car and Driver, 2017 Trax Premier, 1.4 turbo front-drive. No instrumented test of the 155-hp 2022 car has been published", "src": "https://www.0-60specs.com/chevrolet/trax-0-60-times"},
     "top": {"na": "No published figure"},
     "mpg": {"na": "Varies by model year and drive configuration"},
     "built": {"na": "GM published no generation total"},

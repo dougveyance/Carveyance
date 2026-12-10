@@ -70651,7 +70651,7 @@ const CARS = [
   },
   {
     "id": "chevrolet-camaro-6th-gen",
-    "family": {"id": "chevrolet-camaro-6th-gen", "name": "Chevrolet Camaro (sixth generation)"},
+    "family": {"id": "chevrolet-camaro", "name": "Chevrolet Camaro"},
     "name": "Chevrolet Camaro (sixth generation)",
     "aka": [
       "Camaro",
@@ -70736,7 +70736,8 @@ const CARS = [
       "Chevrolet ended production at Lansing Grand River in December 2024 with a Collector's Edition and no successor, and the nameplate's retirement changed the used math: this is now a closed catalog. Shopping one starts with the engine and the 8-speed caveat — early automatics drew shudder complaints the 10-speed escaped — and ends with originality, because 1LEs and manuals already trade firm while clean V6 coupes stay the quiet bargain of the breed. The cross-shop argument lives in the [Mustang guide](/fitdrive/guides/ford-mustang/)."
     ],
     "articles": [],
-    "photo": null,
+    "guide": {"url": "/fitdrive/guides/chevrolet-camaro/", "title": "The Chevrolet Camaro Buyer's Guide", "blurb": "The last Camaro, 2017–2024: 4 engines, 7 transmissions, the LT1 naming trap, 1LE and ZL1, and the used checklist, in 6 chapters."},
+    "photo": {"credit": "Chevrolet", "caption": "A 2017 Chevrolet Camaro ZL1"},
     "match": [
       "Chevrolet Camaro"
     ]

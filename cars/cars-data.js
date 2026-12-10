@@ -45994,7 +45994,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive",
   "gearbox": "6-speed manual or 8- and 10-speed automatics",
   "specsFor": "2024 Camaro SS coupe, 6.2 V8",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-camaro/",
+   "title": "The Chevrolet Camaro Buyer's Guide"
+  },
   "shop": null,
   "hp": 455,
   "kg": 1671,
@@ -46034,7 +46037,11 @@ const CARS_INDEX = [
    "name": "Chevrolet Camaro (fifth generation)"
   },
   "next": null,
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-camaro-6th-gen.jpg?v=c2890883",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "dodge-challenger-lc",

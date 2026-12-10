@@ -62699,7 +62699,7 @@ const CARS = [
   },
   {
     "id": "chevrolet-blazer-ev",
-    "family": null,
+    "family": {"id": "chevrolet-blazer", "name": "Chevrolet Blazer"},
     "name": "Chevrolet Blazer EV",
     "aka": [
       "Blazer EV SS",
@@ -62747,31 +62747,7 @@ const CARS = [
       "note": "US sales, 2023–2025",
       "src": "https://en.wikipedia.org/wiki/Chevrolet_Blazer_EV"
     },
-    "versions": [
-      {
-        "name": "LT",
-        "detail": "The volume version; 85-kWh battery"
-      },
-      {
-        "name": "RS AWD",
-        "detail": "Dual motors; Edmunds drove one 320 miles on a charge",
-        "zero60": {
-          "sec": 6.2,
-          "kind": "tested",
-          "note": "Edmunds test",
-          "src": "https://www.edmunds.com/chevrolet/blazer-ev/2025/review/"
-        }
-      },
-      {
-        "name": "SS",
-        "detail": "The first electric Chevrolet to wear the SS badge",
-        "power": {
-          "hp": 615,
-          "note": "With 650 lb-ft",
-          "src": "https://en.wikipedia.org/wiki/Chevrolet_Blazer_EV"
-        }
-      }
-    ],
+    "versions": [{"name": "LT", "detail": "The volume version; 85-kWh battery", "power": {"hp": 220, "note": "Edmunds' listing", "src": "https://www.edmunds.com/chevrolet/blazer-ev/2026/features-specs/"}, "mpg": {"combined": 104, "unit": "MPGe", "kind": "epa", "note": "EPA, 2026 LT FWD; 312-mile range (via Edmunds)", "src": "https://www.edmunds.com/chevrolet/blazer-ev/2026/features-specs/"}}, {"name": "RS AWD", "detail": "Dual motors; Edmunds drove one 320 miles on a charge", "zero60": {"sec": 6.2, "kind": "tested", "note": "Edmunds test", "src": "https://www.edmunds.com/chevrolet/blazer-ev/2025/review/"}}, {"name": "SS", "detail": "The first electric Chevrolet to wear the SS badge", "power": {"hp": 615, "note": "With 650 lb-ft", "src": "https://en.wikipedia.org/wiki/Chevrolet_Blazer_EV"}}],
     "predecessor": null,
     "successor": null,
     "quick": "Chevrolet's electric midsize crossover borrows the Blazer name and a sporty shape. After a rocky launch it settled into a range-focused EV, with a 615-hp SS at the top.",
@@ -75185,6 +75161,194 @@ const CARS = [
       {
         "name": "Chevrolet Trailblazer (2021–present)",
         "id": "chevrolet-trailblazer-2021"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-blazer-2019",
+    "family": {"id": "chevrolet-blazer", "name": "Chevrolet Blazer"},
+    "name": "Chevrolet Blazer (2019–2025)",
+    "aka": [
+      "Blazer crossover",
+      "Blazer RS",
+      "Blazer Premier",
+      "C1 Blazer"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors",
+    "country": "United States",
+    "years": "2019–2025",
+    "start": 2019,
+    "end": 2025,
+    "shop": {"cargurus": "d2504"},
+    "guide": {"url": "/fitdrive/guides/chevrolet-blazer/", "title": "The Chevrolet Blazer Buyer's Guide", "blurb": "Four unrelated vehicles under one badge, the twin-clutch AWD that moved trims in 2021, the engines, and the used checklist, in 7 chapters."},
+    "quick": "The last gas Blazer: a two-row midsize crossover with Camaro-adjacent styling and, in RS form, a twin-clutch rear end that Chevrolet quietly took away from the Premier in 2021.",
+    "body": "5-door crossover, 5 seats",
+    "engine": "2.5-liter four; 2.0-liter turbo four; 3.6-liter V6",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "9-speed automatic",
+    "specsFor": "2025 Blazer RS, 3.6 V6, all-wheel drive",
+    "power": {"hp": 308, "note": "With 270 lb-ft at 5,000 rpm. The 2.0 turbo made 228 hp and 258 lb-ft; the 2.5 four, dropped after 2021, made 193 hp", "src": "https://www.chevrolet.com/suvs/previous-year/blazer"},
+    "zero60": {"sec": 6.6, "kind": "tested", "note": "Car and Driver, 2023 RS all-wheel drive. 2019 RS cars ran 6.1 to 6.3 across three tests, and a 2019 Premier ran 6.2. The 2.5 four took 8.1", "src": "https://www.0-60specs.com/chevrolet/blazer-0-60-times"},
+    "mpg": {"combined": 21, "city": 18, "hwy": 26, "unit": "mpg", "kind": "epa", "note": "V6 with all-wheel drive. The V6 front-drive car rates 22 combined; the 2.0 turbo rates 25 front-drive and 24 with all-wheel drive", "src": "https://www.fueleconomy.gov/feg/bymodel/2024_Chevrolet_Blazer.shtml"},
+    "versions": [
+      {
+        "name": "2025 Blazer RS, 3.6 V6, all-wheel drive",
+        "power": {
+          "hp": 308,
+          "note": "With 270 lb-ft"
+        },
+        "zero60": {
+          "sec": 6.6,
+          "kind": "tested",
+          "src": "https://www.0-60specs.com/chevrolet/blazer-0-60-times"
+        },
+        "mpg": {
+          "combined": 21,
+          "city": 18,
+          "hwy": 26,
+          "unit": "mpg",
+          "kind": "epa"
+        },
+        "note": "The only configuration with Advanced Twin-Clutch AWD from 2021 onward"
+      },
+      {
+        "name": "2.0 turbo, front-wheel drive",
+        "power": {
+          "hp": 228,
+          "note": "With 258 lb-ft from 1,500 rpm"
+        },
+        "mpg": {
+          "combined": 25,
+          "city": 22,
+          "hwy": 29,
+          "unit": "mpg",
+          "kind": "epa"
+        },
+        "note": "Standard engine from 2022. No instrumented 0-60 time has been published"
+      },
+      {
+        "name": "2.5 four, front-wheel drive (2019–2021)",
+        "power": {
+          "hp": 193,
+          "note": "With 188 lb-ft"
+        },
+        "zero60": {
+          "sec": 8.1,
+          "kind": "tested",
+          "src": "https://www.0-60specs.com/chevrolet/blazer-0-60-times"
+        },
+        "mpg": {
+          "combined": 23,
+          "city": 21,
+          "hwy": 27,
+          "unit": "mpg",
+          "kind": "epa"
+        },
+        "note": "Front-drive only, L and 1LT trims, dropped after 2021"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-blazer-k5",
+    "family": {"id": "chevrolet-blazer", "name": "Chevrolet Blazer"},
+    "name": "Chevrolet K5 Blazer (1969–1994)",
+    "aka": [
+      "K5",
+      "Full-Size Blazer",
+      "K5 Blazer",
+      "Chevrolet Blazer K5"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors",
+    "country": "United States",
+    "years": "1969–1994",
+    "start": 1969,
+    "end": 1994,
+    "shop": {"list": "collector"},
+    "quick": "The original: a shortened C/K pickup with a roof you could take off from the windshield all the way back to the tailgate. Replaced by the Tahoe for 1995.",
+    "body": "2-door SUV with a removable roof; half-cab from 1976",
+    "engine": "Inline-six and V8, including the 350 four-barrel",
+    "drive": "Four-wheel drive, with rear-wheel drive offered until 1982",
+    "gearbox": "3- and 4-speed manual, 3- and 4-speed automatic",
+    "specsFor": "1969 K5 Blazer, 350 four-barrel V8",
+    "power": {"hp": 255, "note": "With 355 lb-ft — 50 hp up on the 302 V8 in Ford's 1969 Bronco", "src": "https://www.caranddriver.com/features/a15079063/chevrolets-k5-blazer-changed-the-world/"},
+    "zero60": {"na": "No instrumented period test of a first-generation K5 has been published"},
+    "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
+    "versions": [
+      {
+        "name": "1969 K5 Blazer, 350 four-barrel V8",
+        "power": {
+          "hp": 255,
+          "note": "With 355 lb-ft"
+        },
+        "note": "Full convertible roof, removable from windshield to tailgate"
+      },
+      {
+        "name": "1976–1991 half-cab",
+        "note": "Fixed roof over the front seats, removable rear section"
+      },
+      {
+        "name": "1992–1994 GMT400",
+        "note": "The final full-size Blazer, replaced by the Tahoe for 1995"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-blazer-s10",
+    "family": {"id": "chevrolet-blazer", "name": "Chevrolet Blazer"},
+    "name": "Chevrolet S-10 Blazer (1983–2005)",
+    "aka": [
+      "S-10 Blazer",
+      "S10 Blazer",
+      "baby Blazer",
+      "GMC S-15 Jimmy"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors",
+    "country": "United States",
+    "years": "1983–2005",
+    "start": 1983,
+    "end": 2005,
+    "shop": {"list": "collector"},
+    "quick": "The baby Blazer: the S-10 pickup's platform under K5-inspired styling, 14.5 inches shorter than the full-size car and, for a stretch of the 1990s, one of the best-selling SUVs in America.",
+    "body": "2-door and 4-door SUV, 5 to 6 seats",
+    "engine": "4.3-liter V6",
+    "drive": "Rear-wheel drive or four-wheel drive",
+    "gearbox": "4-speed automatic or 5-speed manual",
+    "specsFor": "1995 S-10 Blazer LT, 4.3 V6, four-wheel drive",
+    "power": {"hp": 200, "note": "The high-output 4.3, with 260 lb-ft. Earlier cars made 160 hp and the engine began the decade at that figure", "src": "https://www.kbb.com/chevrolet/blazer/1995/"},
+    "weight": {"lb": 3776, "kg": 1713, "note": "4-door four-wheel-drive curb weight", "src": "https://www.kbb.com/chevrolet/s10-blazer/1994/specs"},
+    "zero60": {"sec": 9.1, "kind": "tested", "note": "Two tests span 9.1 to 9.4 seconds. The tested car is listed at 190 hp", "src": "https://www.0-60specs.com/chevrolet/blazer-0-60-times"},
+    "mpg": {"combined": 17, "city": 15, "hwy": 19, "unit": "mpg", "kind": "epa", "note": "1995 four-wheel drive, on the EPA methodology of its day", "src": "https://www.kbb.com/chevrolet/blazer/1995/"},
+    "versions": [
+      {
+        "name": "1995 S-10 Blazer LT, 4.3 V6, four-wheel drive",
+        "power": {
+          "hp": 200,
+          "note": "With 260 lb-ft"
+        },
+        "zero60": {
+          "sec": 9.1,
+          "kind": "tested",
+          "src": "https://www.0-60specs.com/chevrolet/blazer-0-60-times"
+        },
+        "mpg": {
+          "combined": 17,
+          "city": 15,
+          "hwy": 19,
+          "unit": "mpg",
+          "kind": "epa"
+        },
+        "note": "Rated to tow 5,500 lb"
+      },
+      {
+        "name": "1983–1994 first generation",
+        "note": "14.5 inches shorter and 14.9 inches narrower than the full-size K5"
+      },
+      {
+        "name": "1995–2005 second generation",
+        "note": "Replaced by the Equinox and the TrailBlazer; the GMC version became the Envoy"
       }
     ]
   }

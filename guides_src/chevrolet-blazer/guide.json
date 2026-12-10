@@ -1,0 +1,323 @@
+{
+ "id": "chevrolet-blazer",
+ "make": "Chevrolet",
+ "model": "Blazer",
+ "years": "1969–2025",
+ "byline": "Douglas James",
+ "published": "2026-12-10",
+ "updated": "2026-12-10",
+ "cars": [
+  "chevrolet-blazer-2019"
+ ],
+ "chapters": [
+  "2019-2025",
+  "the-awd-that-moved",
+  "space-and-seats",
+  "engines",
+  "the-other-blazers",
+  "the-last-gas-blazer",
+  "used-checklist"
+ ],
+ "series": {
+  "up19": {
+   "name": "2019",
+   "color": "#9aa5b1"
+  },
+  "up20": {
+   "name": "2020",
+   "color": "#9aa5b1"
+  },
+  "up21": {
+   "name": "2021",
+   "color": "#9aa5b1"
+  },
+  "up22": {
+   "name": "2022",
+   "color": "#9aa5b1"
+  },
+  "up23": {
+   "name": "2023",
+   "color": "#4a9b8c"
+  },
+  "up24": {
+   "name": "2024",
+   "color": "#4a9b8c"
+  },
+  "up25": {
+   "name": "2025",
+   "color": "#c0703a"
+  },
+  "e25": {
+   "name": "2.5 four",
+   "color": "#9aa5b1"
+  },
+  "e20": {
+   "name": "2.0 turbo",
+   "color": "#4a9b8c"
+  },
+  "e36": {
+   "name": "3.6 V6",
+   "color": "#c0703a"
+  },
+  "m25f": {
+   "name": "2.5 FWD",
+   "color": "#9aa5b1"
+  },
+  "m20f": {
+   "name": "2.0T FWD",
+   "color": "#4a9b8c"
+  },
+  "m20a": {
+   "name": "2.0T AWD",
+   "color": "#6fb3a6"
+  },
+  "m36f": {
+   "name": "V6 FWD",
+   "color": "#c0703a"
+  },
+  "m36a": {
+   "name": "V6 AWD",
+   "color": "#a85c2e"
+  },
+  "t20b": {
+   "name": "2.0T, 2LT",
+   "color": "#9aa5b1"
+  },
+  "t20p": {
+   "name": "2.0T, 3LT/Premier",
+   "color": "#4a9b8c"
+  },
+  "t36": {
+   "name": "3.6 V6",
+   "color": "#c0703a"
+  }
+ },
+ "charts": {
+  "usedprice": {
+   "n": 1,
+   "title": "Seven model years, and the last one asks less than the one before",
+   "sub": "Average advertised price by model year, national listings. 2025 was the final year of the gas Blazer, and it is advertised below 2024. There is no 2026 gas car — the badge continues only on the electric Blazer EV, which is a different vehicle on a different platform.",
+   "source": "CarGurus national listings, December 10, 2026. Figures exclude additional dealer fees.",
+   "bars": [
+    [
+     "up19",
+     17932,
+     "2019 - $17,932"
+    ],
+    [
+     "up20",
+     18448,
+     "2020 - $18,448"
+    ],
+    [
+     "up21",
+     20249,
+     "2021 - $20,249"
+    ],
+    [
+     "up22",
+     22278,
+     "2022 - $22,278"
+    ],
+    [
+     "up23",
+     25670,
+     "2023 (facelift) - $25,670"
+    ],
+    [
+     "up24",
+     26888,
+     "2024 - $26,888"
+    ],
+    [
+     "up25",
+     26131,
+     "2025 (last gas year) - $26,131"
+    ]
+   ]
+  },
+  "power": {
+   "n": 2,
+   "title": "Three engines, and the one that vanished",
+   "sub": "Horsepower by engine. The 2.5-liter four was front-drive only and was dropped after 2021, which is why a 2019 and a 2024 wearing the same badge can be 115 hp apart.",
+   "source": "Chevrolet and EPA figures. The 2.0 turbo was rated 230 hp when introduced for 2020 and 228 hp thereafter.",
+   "bars": [
+    [
+     "e25",
+     193,
+     "2.5 four (2019-2021) - 193 hp"
+    ],
+    [
+     "e20",
+     228,
+     "2.0 turbo (2020-2025) - 228 hp"
+    ],
+    [
+     "e36",
+     308,
+     "3.6 V6 - 308 hp"
+    ]
+   ]
+  },
+  "mpg": {
+   "n": 3,
+   "title": "The V6 costs you about 3 mpg",
+   "sub": "EPA combined rating. The gap between the turbo four and the V6 is real but modest — roughly 3 to 4 mpg combined, for 80 more horsepower and 1.5 seconds off the 0-60 time.",
+   "source": "EPA combined ratings via fueleconomy.gov, 2024 model year.",
+   "bars": [
+    [
+     "m20f",
+     25,
+     "2.0 turbo, front-drive - 25 mpg"
+    ],
+    [
+     "m20a",
+     24,
+     "2.0 turbo, all-wheel drive - 24 mpg"
+    ],
+    [
+     "m25f",
+     23,
+     "2.5 four, front-drive - 23 mpg"
+    ],
+    [
+     "m36f",
+     22,
+     "3.6 V6, front-drive - 22 mpg"
+    ],
+    [
+     "m36a",
+     21,
+     "3.6 V6, all-wheel drive - 21 mpg"
+    ]
+   ]
+  },
+  "towing": {
+   "n": 4,
+   "title": "Same engine, two tow ratings",
+   "sub": "Maximum trailer weight, properly equipped. A 2.0-turbo Blazer tows 3,250 lb or 4,500 lb depending on trim and equipment, not on the engine under the hood. The rating lives in the trailering package, so check the build sheet rather than the badge.",
+   "source": "Chevrolet and Kelley Blue Book trim data, 2024 model year.",
+   "bars": [
+    [
+     "t20b",
+     3250,
+     "2.0 turbo, 2LT - 3,250 lb"
+    ],
+    [
+     "t20p",
+     4500,
+     "2.0 turbo, 3LT and Premier - 4,500 lb"
+    ],
+    [
+     "t36",
+     4500,
+     "3.6 V6, properly equipped - 4,500 lb"
+    ]
+   ]
+  }
+ },
+ "photos": {
+  "hub-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Blazer RS in red"
+  },
+  "ch1-hero": {
+   "credit": "Chevrolet",
+   "alt": "A facelifted Chevrolet Blazer, front three-quarter"
+  },
+  "ch2-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Blazer RS, the only trim with Advanced Twin-Clutch AWD from 2021"
+  },
+  "ch3-hero": {
+   "credit": "Chevrolet",
+   "alt": "The interior of a Chevrolet Blazer RS, showing the front and rear seats"
+  },
+  "ch4-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Blazer Premier on a mountain road"
+  },
+  "ch5-hero": {
+   "credit": "Chevrolet",
+   "alt": "A first-generation Chevrolet K5 Blazer towing a travel trailer on a desert road"
+  },
+  "ch6-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Blazer Premier"
+  },
+  "ch7-hero": {
+   "credit": "Chevrolet",
+   "alt": "The dashboard and cabin of a Chevrolet Blazer RS"
+  }
+ },
+ "find": {
+  "picker": [
+   {
+    "model": "Blazer",
+    "years": "2019–2025",
+    "ch": "2019-2025"
+   },
+   {
+    "model": "K5 Blazer",
+    "years": "1969–1994",
+    "ch": "the-other-blazers"
+   },
+   {
+    "model": "S-10 Blazer",
+    "years": "1983–2005",
+    "ch": "the-other-blazers"
+   }
+  ],
+  "terms": {
+   "": [
+    "Blazer",
+    "Chevy Blazer",
+    "midsize SUV",
+    "two-row crossover"
+   ],
+   "2019-2025": [
+    "2019 Blazer",
+    "2023 Blazer",
+    "RS",
+    "Premier",
+    "2LT",
+    "3LT",
+    "2.0 turbo"
+   ],
+   "the-awd-that-moved": [
+    "twin-clutch AWD",
+    "advanced AWD",
+    "Blazer AWD",
+    "torque vectoring"
+   ],
+   "space-and-seats": [
+    "Blazer cargo space",
+    "Blazer towing",
+    "4500 lb"
+   ],
+   "engines": [
+    "3.6 V6",
+    "2.0 turbo",
+    "2.5 four",
+    "9-speed automatic"
+   ],
+   "the-other-blazers": [
+    "K5 Blazer",
+    "S-10 Blazer",
+    "full-size Blazer",
+    "Blazer EV"
+   ],
+   "the-last-gas-blazer": [
+    "2025 Blazer",
+    "gas Blazer discontinued",
+    "Ramos Arizpe"
+   ],
+   "used-checklist": [
+    "Blazer recall",
+    "halfshaft",
+    "door striker",
+    "Blazer problems"
+   ]
+  }
+ }
+}

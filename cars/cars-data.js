@@ -50364,5 +50364,165 @@ const CARS_INDEX = [
    "pos": "",
    "fit": ""
   }
+ },
+ {
+  "id": "chevrolet-blazer-2019",
+  "name": "Chevrolet Blazer (2019–2025)",
+  "aka": [
+   "Blazer crossover",
+   "Blazer RS",
+   "Blazer Premier",
+   "C1 Blazer"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors",
+  "years": "2019–2025",
+  "start": 2019,
+  "body": "5-door crossover, 5 seats",
+  "engine": "2.5-liter four; 2.0-liter turbo four; 3.6-liter V6",
+  "country": "United States",
+  "quick": "The last gas Blazer: a two-row midsize crossover with Camaro-adjacent styling and, in RS form, a twin-clutch rear end that Chevrolet quietly took away from the Premier in 2021.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "9-speed automatic",
+  "specsFor": "2025 Blazer RS, 3.6 V6, all-wheel drive",
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-blazer/",
+   "title": "The Chevrolet Blazer Buyer's Guide"
+  },
+  "shop": {
+   "cargurus": "d2504"
+  },
+  "hp": 308,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": {
+   "sec": 6.6,
+   "kind": "tested",
+   "note": "Car and Driver, 2023 RS all-wheel drive. 2019 RS cars ran 6.1 to 6.3 across three tests, and a 2019 Premier ran 6.2. The 2.5 four took 8.1"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 21,
+   "city": 18,
+   "hwy": 26,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "V6 with all-wheel drive. The V6 front-drive car rates 22 combined; the 2.0 turbo rates 25 front-drive and 24 with all-wheel drive"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-blazer-2019.jpg?v=83d51f0d",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-blazer-k5",
+  "name": "Chevrolet K5 Blazer (1969–1994)",
+  "aka": [
+   "K5",
+   "Full-Size Blazer",
+   "K5 Blazer",
+   "Chevrolet Blazer K5"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors",
+  "years": "1969–1994",
+  "start": 1969,
+  "body": "2-door SUV with a removable roof; half-cab from 1976",
+  "engine": "Inline-six and V8, including the 350 four-barrel",
+  "country": "United States",
+  "quick": "The original: a shortened C/K pickup with a roof you could take off from the windshield all the way back to the tailgate. Replaced by the Tahoe for 1995.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Four-wheel drive, with rear-wheel drive offered until 1982",
+  "gearbox": "3- and 4-speed manual, 3- and 4-speed automatic",
+  "specsFor": "1969 K5 Blazer, 350 four-barrel V8",
+  "guide": null,
+  "shop": {
+   "list": "collector"
+  },
+  "hp": 255,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-blazer-k5.jpg?v=649eae6b",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-blazer-s10",
+  "name": "Chevrolet S-10 Blazer (1983–2005)",
+  "aka": [
+   "S-10 Blazer",
+   "S10 Blazer",
+   "baby Blazer",
+   "GMC S-15 Jimmy"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors",
+  "years": "1983–2005",
+  "start": 1983,
+  "body": "2-door and 4-door SUV, 5 to 6 seats",
+  "engine": "4.3-liter V6",
+  "country": "United States",
+  "quick": "The baby Blazer: the S-10 pickup's platform under K5-inspired styling, 14.5 inches shorter than the full-size car and, for a stretch of the 1990s, one of the best-selling SUVs in America.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or four-wheel drive",
+  "gearbox": "4-speed automatic or 5-speed manual",
+  "specsFor": "1995 S-10 Blazer LT, 4.3 V6, four-wheel drive",
+  "guide": null,
+  "shop": {
+   "list": "collector"
+  },
+  "hp": 200,
+  "kg": 1713,
+  "kgNote": "4-door four-wheel-drive curb weight",
+  "lbs": 3776,
+  "z60": {
+   "sec": 9.1,
+   "kind": "tested",
+   "note": "Two tests span 9.1 to 9.4 seconds. The tested car is listed at 190 hp"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 17,
+   "city": 15,
+   "hwy": 19,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "1995 four-wheel drive, on the EPA methodology of its day"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-blazer-s10.jpg?v=4a5b012e",
+   "pos": "",
+   "fit": ""
+  }
  }
 ];

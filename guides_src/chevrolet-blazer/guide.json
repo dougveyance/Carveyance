@@ -218,44 +218,36 @@
  },
  "photos": {
   "hub-hero": {
-   "want": "A 2023-2025 Chevrolet Blazer, RS if possible",
    "credit": "Chevrolet",
-   "alt": "A 2024 Chevrolet Blazer RS"
+   "alt": "A Chevrolet Blazer RS in red"
   },
   "ch1-hero": {
-   "want": "A 2023-2025 Blazer, full side or three-quarter",
    "credit": "Chevrolet",
-   "alt": "A 2024 Chevrolet Blazer"
+   "alt": "A facelifted Chevrolet Blazer, front three-quarter"
   },
   "ch2-hero": {
-   "want": "A Blazer RS, the trim that keeps the twin-clutch system",
    "credit": "Chevrolet",
-   "alt": "A Chevrolet Blazer RS"
+   "alt": "A Chevrolet Blazer RS, the only trim with Advanced Twin-Clutch AWD from 2021"
   },
   "ch3-hero": {
-   "want": "A Blazer with the tailgate open, or a clear rear three-quarter",
    "credit": "Chevrolet",
-   "alt": "A Chevrolet Blazer, rear three-quarter"
+   "alt": "The interior of a Chevrolet Blazer RS, showing the front and rear seats"
   },
   "ch4-hero": {
-   "want": "A Blazer engine bay, or a clean front three-quarter",
    "credit": "Chevrolet",
-   "alt": "A Chevrolet Blazer"
+   "alt": "A Chevrolet Blazer Premier on a mountain road"
   },
   "ch5-hero": {
-   "want": "A K5 Blazer, 1969-1972 if possible, top off",
    "credit": "Chevrolet",
-   "alt": "A first-generation Chevrolet K5 Blazer"
+   "alt": "A first-generation Chevrolet K5 Blazer with its removable hardtop fitted"
   },
   "ch6-hero": {
-   "want": "A 2025 Blazer, the final gas model year",
    "credit": "Chevrolet",
-   "alt": "A 2025 Chevrolet Blazer"
+   "alt": "A Chevrolet Blazer Premier"
   },
   "ch7-hero": {
-   "want": "A used Blazer on a dealer lot, or a clean 2021-2022 car",
    "credit": "Chevrolet",
-   "alt": "A Chevrolet Blazer"
+   "alt": "The dashboard and cabin of a Chevrolet Blazer RS"
   }
  },
  "find": {

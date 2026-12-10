@@ -50418,7 +50418,11 @@ const CARS_INDEX = [
   "alongside": [],
   "prev": null,
   "next": null,
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-blazer-2019.jpg?v=83d51f0d",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "chevrolet-blazer-k5",
@@ -50459,7 +50463,11 @@ const CARS_INDEX = [
   "alongside": [],
   "prev": null,
   "next": null,
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-blazer-k5.jpg?v=649eae6b",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "chevrolet-blazer-s10",
@@ -50511,6 +50519,10 @@ const CARS_INDEX = [
   "alongside": [],
   "prev": null,
   "next": null,
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-blazer-s10.jpg?v=4a5b012e",
+   "pos": "",
+   "fit": ""
+  }
  }
 ];

@@ -4408,7 +4408,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive",
   "gearbox": "8-speed dual-clutch",
   "specsFor": "2027 Corvette Grand Sport coupe, rear-wheel drive; weight and 0-60 from Edmunds' Z52 Sport Performance test car on Pilot Sport 4S tires",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-corvette/",
+   "title": "The Chevrolet Corvette Buyer's Guide"
+  },
   "shop": {
    "model": "corvette"
   },
@@ -40349,7 +40352,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive (E-Ray: all-wheel drive)",
   "gearbox": "8-speed dual-clutch automatic",
   "specsFor": "Stingray coupe with the Z51 package",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-corvette/",
+   "title": "The Chevrolet Corvette Buyer's Guide"
+  },
   "shop": null,
   "hp": 495,
   "kg": 1654,
@@ -40385,7 +40391,7 @@ const CARS_INDEX = [
    }
   ],
   "prev": {
-   "id": null,
+   "id": "chevrolet-corvette-c7",
    "name": "Chevrolet Corvette (C7)"
   },
   "next": null,
@@ -40417,7 +40423,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive",
   "gearbox": "8-speed dual-clutch automatic",
   "specsFor": "2025 ZR1 coupe with the ZTK package",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-corvette/",
+   "title": "The Chevrolet Corvette Buyer's Guide"
+  },
   "shop": {
    "list": "collector"
   },
@@ -40487,7 +40496,10 @@ const CARS_INDEX = [
   "drive": "All-wheel drive",
   "gearbox": "8-speed dual-clutch automatic",
   "specsFor": "2026 ZR1X",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-corvette/",
+   "title": "The Chevrolet Corvette Buyer's Guide"
+  },
   "shop": {
    "list": "collector"
   },
@@ -47929,5 +47941,91 @@ const CARS_INDEX = [
    "pos": "",
    "fit": ""
   }
+ },
+ {
+  "id": "chevrolet-corvette-c7",
+  "name": "Chevrolet Corvette (C7)",
+  "aka": [
+   "C7",
+   "C7 Stingray",
+   "Corvette Stingray (C7)",
+   "Corvette Grand Sport (C7)",
+   "Corvette Z06 (C7)",
+   "Corvette ZR1 (C7)"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Bowling Green, Kentucky)",
+  "years": "2014–2019",
+  "start": 2014,
+  "body": "2-door, 2-seat coupe or convertible",
+  "engine": "6.2-liter V8 (LT1); supercharged LT4 and LT5 above it",
+  "country": "United States",
+  "quick": "The last front-engine Corvette, and the most thoroughly developed one — the end of a 67-year idea, and the last that let you shift it yourself.",
+  "articles": [
+   "beauty-born-of-speed",
+   "daily-double",
+   "bright-idea",
+   "the-overachiever",
+   "the-cars-california-just-made-collectible-again",
+   "it-died-so-you-could-live",
+   "forgotten-pioneers"
+  ],
+  "latest": "2026-11-16",
+  "ownDates": [],
+  "dates": [
+   "2026-11-16",
+   "2026-10-27",
+   "2026-10-26",
+   "2026-09-25",
+   "2026-09-23",
+   "2026-09-01",
+   "2026-08-22"
+  ],
+  "drive": "Rear-wheel drive",
+  "gearbox": "7-speed manual or 8-speed automatic",
+  "specsFor": "2018 Corvette Stingray coupe, LT1, 8-speed automatic",
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-corvette/",
+   "title": "The Chevrolet Corvette Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 455,
+  "kg": 1500,
+  "kgNote": "Curb weight, approximate — Stingray coupe",
+  "lbs": 3310,
+  "z60": {
+   "sec": 3.7,
+   "kind": null,
+   "note": "Published instrumented testing of a Stingray; results belong to specific tire and option combinations"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 19,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, Stingray with the 8-speed automatic"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Porsche 911 (991)"
+   },
+   {
+    "id": null,
+    "name": "Jaguar F-Type R"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Corvette (C6)"
+  },
+  "next": {
+   "id": "chevrolet-corvette-c8",
+   "name": "Chevrolet Corvette Stingray (C8)"
+  },
+  "photo": null
  }
 ];

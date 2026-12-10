@@ -74887,5 +74887,309 @@ const CARS = [
         "id": "chevrolet-corvair"
       }
     ]
+  },
+  {
+    "id": "mclaren-f1",
+    "family": {"id": "mclaren-f1", "name": "McLaren F1"},
+    "name": "McLaren F1",
+    "aka": [
+      "F1",
+      "F1 GTR",
+      "F1 LM",
+      "central driving position"
+    ],
+    "make": "McLaren",
+    "maker": "McLaren Cars (Woking, England)",
+    "country": "United Kingdom",
+    "years": "1992–1998",
+    "start": 1992,
+    "end": 1998,
+    "shop": {"list": "collector"},
+    "quick": "Gordon Murray built the car he wanted rather than the car a market asked for: 3 seats, no driver aids, a BMW V12 and a gold-lined engine bay. It then won Le Mans by accident.",
+    "body": "2-door coupe, 3 seats",
+    "engine": "6.1-liter BMW S70/2 V12",
+    "drive": "Rear-wheel drive",
+    "gearbox": "6-speed manual",
+    "specsFor": "McLaren F1 road car",
+    "power": {"hp": 618, "note": "461 kW. McLaren usually quoted 627, which is the PS figure for the same engine, not a different output"},
+    "weight": {"kg": 1140, "lb": 2513, "note": "Dry weight; curb weight is quoted at 1,260 kg (2,778 lb)"},
+    "zero60": {"sec": 3.2, "note": "Period testing"},
+    "top": {"mph": 240, "note": "231 mph with the rev limiter in place; 240.1 mph at Ehra-Lessien on 31 March 1998 with it removed"},
+    "mpg": {"na": "Predates the EPA figures that would apply to a modern car of this kind"},
+    "built": {"n": 106, "note": "All variants together, of which 64 were road cars"},
+    "versions": [
+      {
+        "name": "F1 road car",
+        "detail": "The original: central driving position, a passenger seat on each side, and a luggage bay in each flank"
+      },
+      {
+        "name": "F1 LM",
+        "detail": "5 built, to mark the Le Mans win. Race engine, no restrictor, Papaya Orange",
+        "built": {
+          "n": 5
+        }
+      },
+      {
+        "name": "F1 GTR",
+        "detail": "The racing version, which won Le Mans outright on its first attempt in 1995 and took 4 of the top 5 places — in a car designed for the road and raced because customers insisted. 28 were built"
+      },
+      {
+        "name": "F1 GT",
+        "detail": "The longtail homologation road car. 3 built",
+        "built": {
+          "n": 3
+        }
+      }
+    ],
+    "story": [
+      "Gordon Murray's brief to himself was not to build the fastest car in the world. It was to build the best driver's car in the world, and the speed came out of the method rather than the goal. The driver sits in the middle, a passenger set slightly back on either side. There is no power steering, no traction control, no anti-lock braking and no turbocharging. The engine bay is lined with gold because gold is the best heat reflector available and Murray did not care what it cost.",
+      "BMW Motorsport built the 6.1-liter V12 to a specification Murray would not compromise on, and it made 618 hp in a car weighing 1,138 kg (2,509 lb) dry. The result ran to 240.1 mph at Ehra-Lessien in 1998 with the rev limiter raised, and held the production-car record for years.",
+      "The part Murray did not plan was the racing. Customers wanted to race it, McLaren built the GTR reluctantly, and in 1995 the thing won Le Mans outright on its first attempt, taking 4 of the top 5 places against purpose-built prototypes. 106 were built in total — 64 road cars, 5 LMs, 3 GTs, 28 GTRs and a handful of prototypes — and it remains the fastest naturally aspirated road car ever made. Nothing since has been allowed to be this uncompromising."
+    ],
+    "photo": {"credit": "Carveyance", "caption": "A McLaren F1 GTR in FINA livery"},
+    "match": [
+      "McLaren F1",
+      "F1 GTR"
+    ],
+    "predecessor": null,
+    "successor": {"name": "McLaren P1", "id": null},
+    "alongside": [
+      {
+        "name": "McLaren Senna",
+        "id": "mclaren-senna"
+      }
+    ]
+  },
+  {
+    "id": "mclaren-senna",
+    "family": {"id": "mclaren-senna", "name": "McLaren Senna"},
+    "name": "McLaren Senna",
+    "aka": [
+      "Senna",
+      "P15",
+      "Ultimate Series"
+    ],
+    "make": "McLaren",
+    "maker": "McLaren Automotive (Woking, England)",
+    "country": "United Kingdom",
+    "years": "2018–2019",
+    "start": 2018,
+    "end": 2019,
+    "shop": {"list": "collector"},
+    "quick": "A road car shaped entirely by downforce, and widely called ugly on release. McLaren's answer was that beauty was never the specification.",
+    "body": "2-door coupe",
+    "engine": "4.0-liter twin-turbocharged V8",
+    "drive": "Rear-wheel drive",
+    "gearbox": "7-speed dual-clutch",
+    "specsFor": "McLaren Senna coupe",
+    "power": {"hp": 789, "note": "590 kW, with 800 Nm of torque"},
+    "weight": {"kg": 1198, "lb": 2641, "note": "Dry weight, the lightest McLaren road car of its era"},
+    "zero60": {"sec": 2.7, "note": "Manufacturer figure"},
+    "top": {"mph": 208, "note": "Limited by aerodynamic drag rather than power"},
+    "mpg": {"na": "Not a meaningful measure for this car"},
+    "built": {"n": 500, "note": "All 500 were sold before the car was shown publicly"},
+    "versions": [
+      {
+        "name": "Senna coupe",
+        "detail": "The standard car, with an active rear wing and double-skinned dihedral doors glazed in the lower half"
+      },
+      {
+        "name": "Senna GTR",
+        "detail": "The track-only version, free of road-car regulation and said to generate around 1,000 kg of downforce",
+        "built": {
+          "n": 75
+        }
+      }
+    ],
+    "story": [
+      "Every line on this car exists for a reason that has nothing to do with how it looks. The Senna was designed around downforce and cooling, and where those demands conflicted with proportion, the demands won. The reaction on release was blunt, and McLaren's response was blunter: it was never styled to be admired standing still.",
+      "What it does instead is generate grip. 789 hp from a twin-turbo 4.0-liter V8 in a car with a dry weight of 1,198 kg (2,641 lb) would be quick in anything; the active aerodynamics are what make it a different category of machine. The top speed of 208 mph is lower than less serious cars manage, because the wing that makes it fast through a corner makes it slow down a straight.",
+      "All 500 were spoken for before the public saw one. The name was used with the Senna family's agreement, which raised the stakes considerably — a car carrying that name had to justify itself on a circuit, and by every account it does."
+    ],
+    "photo": {"credit": "Carveyance", "caption": "A McLaren Senna"},
+    "match": [
+      "McLaren Senna",
+      "Senna"
+    ],
+    "predecessor": {"name": "McLaren P1", "id": null},
+    "successor": null,
+    "alongside": [
+      {
+        "name": "McLaren F1",
+        "id": "mclaren-f1"
+      },
+      {
+        "name": "McLaren 720S",
+        "id": "mclaren-720s"
+      }
+    ]
+  },
+  {
+    "id": "jaguar-xkss",
+    "family": null,
+    "name": "Jaguar XKSS",
+    "aka": [
+      "XKSS",
+      "road-going D-Type",
+      "the Green Rat"
+    ],
+    "make": "Jaguar",
+    "maker": "Jaguar Cars (Browns Lane, Coventry)",
+    "country": "United Kingdom",
+    "years": "1957",
+    "start": 1957,
+    "end": 1957,
+    "shop": {"list": "collector"},
+    "quick": "A Le Mans-winning D-Type with a passenger door cut into it and a windshield bolted on. Then the factory burned down, and only 16 of the planned 25 were ever finished.",
+    "body": "2-seat roadster",
+    "engine": "3.4-liter XK inline-six",
+    "drive": "Rear-wheel drive",
+    "gearbox": "4-speed manual",
+    "specsFor": "1957 Jaguar XKSS",
+    "power": {"hp": 250, "note": "The D-Type's dry-sump XK six, essentially unchanged for the road"},
+    "weight": {"kg": 921, "lb": 2030, "note": "Curb weight"},
+    "zero60": {"sec": 5.2, "note": "Period testing, which made it one of the quickest road cars in the world in 1957"},
+    "top": {"mph": 149, "note": "Period figure"},
+    "mpg": {"na": "Predates fuel economy testing"},
+    "built": {"n": 16, "note": "Completed in period, from a planned run cut short by the Browns Lane fire of February 1957"},
+    "versions": [
+      {
+        "name": "XKSS",
+        "detail": "A D-Type with a passenger door, a full-width windshield, a folding top, side screens and a luggage rack. The fin behind the driver was removed"
+      },
+      {
+        "name": "Continuation cars",
+        "detail": "Jaguar Classic built 9 more from 2016, using the period chassis numbers of the cars lost in the fire, to complete the original run of 25 — continuations built to period specification rather than replicas"
+      }
+    ],
+    "story": [
+      "Jaguar had won Le Mans with the D-Type in 1955, 1956 and 1957, and had unsold chassis sitting at Browns Lane. The solution was commercial rather than romantic: cut a door into the passenger side, add a full-width windshield, a folding roof, side screens and a luggage rack, remove the headrest fin, and sell the result as a road car at $6,900 — about $79,000 in 2026 money — almost entirely into North America.",
+      "On the evening of February 12, 1957, a fire that started in a tire bay tore through the Browns Lane works. 16 cars had been completed; the remaining 9 of the planned 25 were destroyed in mid-production, and every one of them had been bound for North America. The run stopped there, which turned a cost-recovery exercise into one of the rarest Jaguars ever made.",
+      "The most famous of the 16 belonged to Steve McQueen, who bought it second-hand in 1958. It had left the factory white and he had it repainted a dark green, which is where the Green Rat came from; he drove it hard enough on Californian roads to lose his license over it, and it sits in the Petersen today. Jaguar Classic returned to the design in 2016, built 9 more against the lost chassis numbers, and finally completed the 25 cars that were supposed to exist in 1957."
+    ],
+    "photo": {"credit": "Carveyance", "caption": "A Jaguar XKSS"},
+    "match": [
+      "Jaguar XKSS",
+      "XKSS"
+    ],
+    "predecessor": {"name": "Jaguar D-Type", "id": null},
+    "successor": {"name": "Jaguar E-Type", "id": "jaguar-e-type"},
+    "alongside": []
+  },
+  {
+    "id": "lucid-air",
+    "family": {"id": "lucid-air", "name": "Lucid Air"},
+    "name": "Lucid Air",
+    "aka": [
+      "Air",
+      "Air Dream Edition",
+      "Air Sapphire",
+      "Air Grand Touring"
+    ],
+    "make": "Lucid",
+    "maker": "Lucid Motors (Newark, California)",
+    "country": "United States",
+    "years": "2021–present",
+    "start": 2021,
+    "end": null,
+    "shop": null,
+    "quick": "The electric sedan that out-engineered the established industry on the one number that matters most to buyers, and then could not sell enough of them.",
+    "body": "4-door sedan",
+    "engine": "Dual or tri-motor electric",
+    "drive": "Rear-wheel drive or all-wheel drive",
+    "gearbox": "Single-speed",
+    "specsFor": "Lucid Air Grand Touring",
+    "power": {"hp": 819, "note": "Grand Touring; the tri-motor Sapphire is rated at 1,234 hp"},
+    "weight": {"kg": 2360, "lb": 5203, "note": "Approximate, Grand Touring"},
+    "zero60": {"sec": 3.0, "note": "Grand Touring; the Sapphire is quoted under 2 seconds"},
+    "top": {"na": "Varies by trim and tire fitment"},
+    "mpg": {"na": "An EV — rated in miles of range and kWh per 100 miles rather than mpg"},
+    "built": {"na": "Produced in comparatively small numbers against established rivals"},
+    "versions": [
+      {
+        "name": "Grand Touring",
+        "detail": "The volume performance trim, and the one that made Lucid's range figures famous"
+      },
+      {
+        "name": "Dream Edition",
+        "detail": "The launch car, limited and fully equipped"
+      },
+      {
+        "name": "Sapphire",
+        "detail": "Tri-motor, rated at 1,234 hp, and among the quickest 4-door cars ever sold",
+        "power": {
+          "hp": 1234
+        }
+      },
+      {
+        "name": "Pure and Touring",
+        "detail": "The lower trims, which brought the entry price down substantially"
+      }
+    ],
+    "story": [
+      "Lucid's engineering argument was efficiency rather than battery size. By making the motors, inverters and power electronics unusually compact and unusually efficient, the Air extracted more range from a given pack than anything else on sale, and for a period it held the longest EPA range rating of any electric car.",
+      "The rest of the car is a genuine luxury sedan rather than a technology demonstrator: a long wheelbase, a notably spacious interior for the exterior footprint, and a front trunk made possible by how little space the drivetrain needs. The Sapphire took the same architecture to 1,234 hp and into the territory of cars costing several times as much.",
+      "The difficulty has been commercial, not technical. Building cars at volume is a different discipline from engineering them, and Lucid has consistently produced and sold far fewer Airs than its capacity allows. It is a reminder that in this industry a better product and a successful company are separate achievements."
+    ],
+    "photo": {"credit": "Carveyance", "caption": "A Lucid Air"},
+    "match": [
+      "Lucid Air",
+      "Lucid"
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": []
+  },
+  {
+    "id": "bmw-5-series-g30",
+    "family": {"id": "bmw-5-series", "name": "BMW 5 Series"},
+    "name": "BMW 5 Series (G30/G31)",
+    "aka": [
+      "G30",
+      "G31 Touring",
+      "540i",
+      "M550i",
+      "seventh-generation 5 Series"
+    ],
+    "make": "BMW",
+    "maker": "BMW AG",
+    "country": "Germany",
+    "years": "2017–2023",
+    "start": 2017,
+    "end": 2023,
+    "shop": null,
+    "quick": "The last 5 Series before BMW committed the range to electrification and a much larger body — and, in Touring form, one of the most quietly complete cars of its decade.",
+    "body": "4-door sedan or 5-door Touring wagon",
+    "engine": "4- and 6-cylinder gasoline and diesel; V8; plug-in hybrid",
+    "drive": "Rear-wheel drive or xDrive all-wheel drive",
+    "gearbox": "8-speed automatic",
+    "specsFor": "540i xDrive, 3.0-liter turbocharged inline-six",
+    "power": {"hp": 335, "note": "The B58 turbocharged six, with 332 lb-ft"},
+    "weight": {"kg": 1785, "lb": 3935, "note": "Approximate, 540i sedan"},
+    "zero60": {"sec": 4.7, "note": "Manufacturer figure for the 540i xDrive"},
+    "top": {"mph": 155, "note": "Electronically limited"},
+    "mpg": {"na": "Varies widely across the engine range"},
+    "versions": [{"name": "540i", "detail": "The B58 turbocharged inline-six, and the sweet spot of the range — smooth, quick and far less expensive to run than the V8"}, {"name": "530i", "detail": "The 2.0-liter four, which is the volume car and better than its specification suggests"}, {"name": "M550i xDrive", "detail": "The 4.4-liter V8, quick enough to make the M5 a question rather than an obvious answer"}, {"name": "M550d xDrive", "detail": "A quad-turbocharged 3.0-liter diesel six sold in Europe and not in the United States — one of the most unusual engines BMW has put in a 5 Series"}, {"name": "530e", "detail": "The plug-in hybrid"}, {"name": "G31 Touring", "detail": "The wagon, which was not sold in the United States — the reason enthusiasts there talk about it the way they do"}],
+    "built": {"na": "BMW published no generation total"},
+    "story": [
+      "The G30 arrived in 2017 as the kind of car BMW had spent decades getting right: a mid-size sedan that was comfortable without being soft, quick without being loud, and built well enough that nothing about it drew attention to itself. The 540i's B58 inline-six is the version most people should want — smooth, strong, and markedly cheaper to live with than the V8 above it.",
+      "The G31 Touring is the one that generates longing, largely because Americans could not buy it. A 5 Series wagon with the six and xDrive is close to a complete answer to the question of what one car should do, and BMW declined to sell it in a market that had decided it wanted sport-utilities instead.",
+      "It is also a boundary marker. What followed grew substantially, took on a fully electric variant, and moved the range toward a different idea of what a 5 Series is. The G30 is the last one built entirely under the old assumptions, which is why used examples are watched so carefully."
+    ],
+    "photo": {"credit": "Carveyance", "caption": "A BMW M550d xDrive Touring (G31)"},
+    "match": [
+      "BMW 5 Series",
+      "540i",
+      "G30",
+      "G31"
+    ],
+    "predecessor": {"name": "BMW 5 Series (F10)", "id": null},
+    "successor": {"name": "BMW 5 Series (G60)", "id": null},
+    "alongside": [
+      {
+        "name": "BMW 5 Series (E34)",
+        "id": "bmw-5-series-e34"
+      }
+    ]
   }
 ];

@@ -11597,7 +11597,11 @@ const CARS_INDEX = [
    "id": "toyota-land-cruiser-j200",
    "name": "Toyota Land Cruiser (200 Series)"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/toyota-land-cruiser-j100.jpg?v=c9b6cb27",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "toyota-land-cruiser-j200",
@@ -49888,6 +49892,318 @@ const CARS_INDEX = [
   },
   "photo": {
    "card": "/assets/images/cars/chevrolet-chevy-ii-1962.jpg?v=2e46e19e",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "mclaren-f1",
+  "name": "McLaren F1",
+  "aka": [
+   "F1",
+   "F1 GTR",
+   "F1 LM",
+   "central driving position"
+  ],
+  "make": "McLaren",
+  "maker": "McLaren Cars (Woking, England)",
+  "years": "1992–1998",
+  "start": 1992,
+  "body": "2-door coupe, 3 seats",
+  "engine": "6.1-liter BMW S70/2 V12",
+  "country": "United Kingdom",
+  "quick": "Gordon Murray built the car he wanted rather than the car a market asked for: 3 seats, no driver aids, a BMW V12 and a gold-lined engine bay. It then won Le Mans by accident.",
+  "articles": [
+   "industry-brief-2026-11-30",
+   "the-500-kmh-club"
+  ],
+  "latest": "2026-11-30",
+  "ownDates": [],
+  "dates": [
+   "2026-11-30",
+   "2026-11-09"
+  ],
+  "drive": "Rear-wheel drive",
+  "gearbox": "6-speed manual",
+  "specsFor": "McLaren F1 road car",
+  "guide": null,
+  "shop": {
+   "list": "collector"
+  },
+  "hp": 618,
+  "kg": 1140,
+  "kgNote": "Dry weight; curb weight is quoted at 1,260 kg (2,778 lb)",
+  "lbs": 2513,
+  "z60": {
+   "sec": 3.2,
+   "kind": null,
+   "note": "Period testing"
+  },
+  "top": {
+   "mph": 240,
+   "kind": null,
+   "note": "231 mph with the rev limiter in place; 240.1 mph at Ehra-Lessien on 31 March 1998 with it removed"
+  },
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": "mclaren-senna",
+    "name": "McLaren Senna"
+   }
+  ],
+  "prev": null,
+  "next": {
+   "id": null,
+   "name": "McLaren P1"
+  },
+  "photo": {
+   "card": "/assets/images/cars/mclaren-f1.jpg?v=f77cd21c",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "mclaren-senna",
+  "name": "McLaren Senna",
+  "aka": [
+   "Senna",
+   "P15",
+   "Ultimate Series"
+  ],
+  "make": "McLaren",
+  "maker": "McLaren Automotive (Woking, England)",
+  "years": "2018–2019",
+  "start": 2018,
+  "body": "2-door coupe",
+  "engine": "4.0-liter twin-turbocharged V8",
+  "country": "United Kingdom",
+  "quick": "A road car shaped entirely by downforce, and widely called ugly on release. McLaren's answer was that beauty was never the specification.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "7-speed dual-clutch",
+  "specsFor": "McLaren Senna coupe",
+  "guide": null,
+  "shop": {
+   "list": "collector"
+  },
+  "hp": 789,
+  "kg": 1198,
+  "kgNote": "Dry weight, the lightest McLaren road car of its era",
+  "lbs": 2641,
+  "z60": {
+   "sec": 2.7,
+   "kind": null,
+   "note": "Manufacturer figure"
+  },
+  "top": {
+   "mph": 208,
+   "kind": null,
+   "note": "Limited by aerodynamic drag rather than power"
+  },
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": "mclaren-f1",
+    "name": "McLaren F1"
+   },
+   {
+    "id": "mclaren-720s",
+    "name": "McLaren 720S"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "McLaren P1"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/mclaren-senna.jpg?v=043227ee",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "jaguar-xkss",
+  "name": "Jaguar XKSS",
+  "aka": [
+   "XKSS",
+   "road-going D-Type",
+   "the Green Rat"
+  ],
+  "make": "Jaguar",
+  "maker": "Jaguar Cars (Browns Lane, Coventry)",
+  "years": "1957",
+  "start": 1957,
+  "body": "2-seat roadster",
+  "engine": "3.4-liter XK inline-six",
+  "country": "United Kingdom",
+  "quick": "A Le Mans-winning D-Type with a passenger door cut into it and a windshield bolted on. Then the factory burned down, and only 16 of the planned 25 were ever finished.",
+  "articles": [
+   "beauty-born-of-speed",
+   "nine-lives"
+  ],
+  "latest": "2026-11-16",
+  "ownDates": [],
+  "dates": [
+   "2026-11-16",
+   "2026-05-20"
+  ],
+  "drive": "Rear-wheel drive",
+  "gearbox": "4-speed manual",
+  "specsFor": "1957 Jaguar XKSS",
+  "guide": null,
+  "shop": {
+   "list": "collector"
+  },
+  "hp": 250,
+  "kg": 921,
+  "kgNote": "Curb weight",
+  "lbs": 2030,
+  "z60": {
+   "sec": 5.2,
+   "kind": null,
+   "note": "Period testing, which made it one of the quickest road cars in the world in 1957"
+  },
+  "top": {
+   "mph": 149,
+   "kind": null,
+   "note": "Period figure"
+  },
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Jaguar D-Type"
+  },
+  "next": {
+   "id": "jaguar-e-type",
+   "name": "Jaguar E-Type"
+  },
+  "photo": {
+   "card": "/assets/images/cars/jaguar-xkss.jpg?v=313bbaff",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "lucid-air",
+  "name": "Lucid Air",
+  "aka": [
+   "Air",
+   "Air Dream Edition",
+   "Air Sapphire",
+   "Air Grand Touring"
+  ],
+  "make": "Lucid",
+  "maker": "Lucid Motors (Newark, California)",
+  "years": "2021–present",
+  "start": 2021,
+  "body": "4-door sedan",
+  "engine": "Dual or tri-motor electric",
+  "country": "United States",
+  "quick": "The electric sedan that out-engineered the established industry on the one number that matters most to buyers, and then could not sell enough of them.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or all-wheel drive",
+  "gearbox": "Single-speed",
+  "specsFor": "Lucid Air Grand Touring",
+  "guide": null,
+  "shop": null,
+  "hp": 819,
+  "kg": 2360,
+  "kgNote": "Approximate, Grand Touring",
+  "lbs": 5203,
+  "z60": {
+   "sec": 3.0,
+   "kind": null,
+   "note": "Grand Touring; the Sapphire is quoted under 2 seconds"
+  },
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/lucid-air.jpg?v=586d500d",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "bmw-5-series-g30",
+  "name": "BMW 5 Series (G30/G31)",
+  "aka": [
+   "G30",
+   "G31 Touring",
+   "540i",
+   "M550i",
+   "seventh-generation 5 Series"
+  ],
+  "make": "BMW",
+  "maker": "BMW AG",
+  "years": "2017–2023",
+  "start": 2017,
+  "body": "4-door sedan or 5-door Touring wagon",
+  "engine": "4- and 6-cylinder gasoline and diesel; V8; plug-in hybrid",
+  "country": "Germany",
+  "quick": "The last 5 Series before BMW committed the range to electrification and a much larger body — and, in Touring form, one of the most quietly complete cars of its decade.",
+  "articles": [
+   "industry-brief-2026-11-16",
+   "industry-brief-2026-11-09",
+   "fewer-cars-more-money"
+  ],
+  "latest": "2026-11-16",
+  "ownDates": [],
+  "dates": [
+   "2026-11-16",
+   "2026-11-09"
+  ],
+  "drive": "Rear-wheel drive or xDrive all-wheel drive",
+  "gearbox": "8-speed automatic",
+  "specsFor": "540i xDrive, 3.0-liter turbocharged inline-six",
+  "guide": null,
+  "shop": null,
+  "hp": 335,
+  "kg": 1785,
+  "kgNote": "Approximate, 540i sedan",
+  "lbs": 3935,
+  "z60": {
+   "sec": 4.7,
+   "kind": null,
+   "note": "Manufacturer figure for the 540i xDrive"
+  },
+  "top": {
+   "mph": 155,
+   "kind": null,
+   "note": "Electronically limited"
+  },
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": "bmw-5-series-e34",
+    "name": "BMW 5 Series (E34)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "BMW 5 Series (F10)"
+  },
+  "next": {
+   "id": null,
+   "name": "BMW 5 Series (G60)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/bmw-5-series-g30.jpg?v=59c1cffb",
    "pos": "",
    "fit": ""
   }

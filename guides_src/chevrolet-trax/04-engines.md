@@ -5,7 +5,7 @@ title: Four Cylinders, Then Three
 seo: Chevrolet Trax Engines: 1.4 Turbo vs 1.2 Three-Cylinder, Oil Consumption, Reliability
 kicker: Two engines, two generations, one gearbox throughout
 dek: The Trax has used exactly two engines in this window, and the newer one is smaller and weaker. What matters is how each behaves after 60,000 miles.
-photo: ch1-hero
+photo: ch4-hero
 stats: 2 = engines across 10 model years | 6-speed = the automatic, in every single one | 1.2 L = the smallest engine Chevrolet sells in America
 ---
 The engine history here is refreshingly short. Through 2022, a turbocharged 1.4-liter four. From 2024, a turbocharged 1.2-liter three. Behind both, in every car, the same conventional 6-speed automatic. There is no CVT to worry about, no dual-clutch, no diesel, no hybrid and no V6 — which already makes the Trax a simpler used proposition than most of its showroom neighbors.

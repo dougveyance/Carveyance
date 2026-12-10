@@ -5,7 +5,7 @@ title: What to Check Before You Pay
 seo: Used Chevrolet Trax Checklist: Recalls, Oil Consumption, AWD Claims, Inspection
 kicker: The pre-purchase inspection, in order
 dek: Start with the VIN, end with an independent inspection, and treat any all-wheel-drive claim on a 2024-or-newer car as a red flag about the seller.
-photo: ch6-hero
+photo: ch7-hero
 stats: 2 = open NHTSA campaigns worth knowing | VIN = where every check starts | 0 = AWD second-generation cars, whatever the listing says
 ---
 A cheap car deserves more scrutiny than an expensive one, not less, because a low asking price is frequently doing work that a service history should be doing.

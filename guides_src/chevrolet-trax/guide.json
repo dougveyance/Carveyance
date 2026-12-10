@@ -15,6 +15,7 @@
     "the-awd-that-vanished",
     "2017-2022",
     "engines",
+    "space-and-seats",
     "2027-refresh",
     "used-checklist"
   ],
@@ -212,14 +213,29 @@
       "alt": "A 2026 Chevrolet Trax"
     },
     "ch5-hero": {
-      "want": "A 2027 Trax, RS or ACTIV",
+      "want": "A Trax cargo area, hatch open",
       "credit": "Chevrolet",
-      "alt": "A 2027 Chevrolet Trax ACTIV"
+      "alt": "A Chevrolet Trax cargo area"
     },
     "ch6-hero": {
-      "want": "Any second-generation Trax for the checklist",
+      "want": "A 2027 Trax, RS or ACTIV",
       "credit": "Chevrolet",
-      "alt": "A Chevrolet Trax"
+      "alt": "A 2027 Chevrolet Trax"
+    },
+    "ch7-hero": {
+      "want": "An older Trax for the used checklist",
+      "credit": "Chevrolet",
+      "alt": "A first-generation Chevrolet Trax"
+    },
+    "ch3-hero": {
+      "want": "A first-generation Trax",
+      "credit": "Chevrolet",
+      "alt": "A 2021 Chevrolet Trax"
+    },
+    "ch4-hero": {
+      "want": "A current Trax on the road",
+      "credit": "Chevrolet",
+      "alt": "A 2024 Chevrolet Trax ACTIV"
     }
   },
   "find": {
@@ -283,6 +299,12 @@
         "ACTIV",
         "Google Gemini",
         "power liftgate"
+      ],
+      "space-and-seats": [
+        "Trax cargo space",
+        "25.6 cubic feet",
+        "Trax rear legroom",
+        "Trax towing"
       ]
     }
   }

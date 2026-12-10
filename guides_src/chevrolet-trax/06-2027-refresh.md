@@ -5,7 +5,7 @@ title: The Cheap One Gets Less Cheap
 seo: 2027 Chevrolet Trax: 140 HP, New Trims, Prices, What Changed
 kicker: 2027 · Mid-cycle refresh · Spring 2027 arrival
 dek: New face, bigger screens, 20-plus standard safety features, 3 hp more — and a $2,000 higher entry price, because the cheapest trim is gone.
-photo: ch5-hero
+photo: ch6-hero
 stats: 140 hp = up 3 | 5 to 3 = trims, simplified | $25,495 = the new entry point, up $2,000 | Spring 2027 = when they arrive
 ---
 The Trax reaches its fourth model year on the current body with a mid-cycle refresh, and the changes are almost entirely about perception and equipment rather than mechanics.

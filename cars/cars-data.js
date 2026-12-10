@@ -46033,7 +46033,7 @@ const CARS_INDEX = [
    }
   ],
   "prev": {
-   "id": null,
+   "id": "chevrolet-camaro-5th-gen",
    "name": "Chevrolet Camaro (fifth generation)"
   },
   "next": null,
@@ -48570,6 +48570,402 @@ const CARS_INDEX = [
   },
   "photo": {
    "card": "/assets/images/cars/chevrolet-corvette-zr1-c6.jpg?v=18459c39",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-camaro-1st-gen",
+  "name": "Chevrolet Camaro (first generation)",
+  "aka": [
+   "1967 Camaro",
+   "Camaro Z/28",
+   "Camaro SS",
+   "Camaro RS",
+   "COPO Camaro"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Norwood, Ohio and Van Nuys, California)",
+  "years": "1967–1969",
+  "start": 1967,
+  "body": "2-door coupe or convertible",
+  "engine": "Inline-six, or 302, 327, 350, 396 and 427 V8s",
+  "country": "United States",
+  "quick": "Chevrolet's answer to the Mustang, drawn and engineered in 17 months, and still the shape the word Camaro puts in your head.",
+  "articles": [
+   "it-died-so-you-could-live"
+  ],
+  "latest": "2026-09-01",
+  "ownDates": [],
+  "dates": [
+   "2026-09-01"
+  ],
+  "drive": "Rear-wheel drive",
+  "gearbox": "3- or 4-speed manual, or 2- or 3-speed automatic",
+  "specsFor": "1969 Camaro Z/28, 302 V8",
+  "guide": null,
+  "shop": null,
+  "hp": 290,
+  "kg": 1450,
+  "kgNote": "Curb weight, approximate",
+  "lbs": 3200,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Pontiac Firebird"
+   }
+  ],
+  "prev": null,
+  "next": {
+   "id": "chevrolet-camaro-2nd-gen",
+   "name": "Chevrolet Camaro (second generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-camaro-1st-gen.jpg?v=a4b2dbd5",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-camaro-2nd-gen",
+  "name": "Chevrolet Camaro (second generation)",
+  "aka": [
+   "1970½ Camaro",
+   "Camaro Z28",
+   "Split-bumper Camaro"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors",
+  "years": "1970–1981",
+  "start": 1970,
+  "body": "2-door coupe",
+  "engine": "Inline-six, or 307 to 396 V8s",
+  "country": "United States",
+  "quick": "The longest Camaro generation, and the one that lived through the strangling of American horsepower — 360 hp at the start, 175 at the end.",
+  "articles": [
+   "it-died-so-you-could-live"
+  ],
+  "latest": "2026-09-01",
+  "ownDates": [],
+  "dates": [
+   "2026-09-01"
+  ],
+  "drive": "Rear-wheel drive",
+  "gearbox": "3- or 4-speed manual, or automatic",
+  "specsFor": "1970 Camaro Z/28, LT-1 350",
+  "guide": null,
+  "shop": null,
+  "hp": 360,
+  "kg": 1540,
+  "kgNote": "Curb weight, approximate",
+  "lbs": 3400,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Pontiac Firebird"
+   }
+  ],
+  "prev": {
+   "id": "chevrolet-camaro-1st-gen",
+   "name": "Chevrolet Camaro (first generation)"
+  },
+  "next": {
+   "id": "chevrolet-camaro-3rd-gen",
+   "name": "Chevrolet Camaro (third generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-camaro-2nd-gen.jpg?v=3222af29",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-camaro-3rd-gen",
+  "name": "Chevrolet Camaro (third generation)",
+  "aka": [
+   "IROC-Z",
+   "Camaro Z28",
+   "1982 Camaro"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors",
+  "years": "1982–1992",
+  "start": 1982,
+  "body": "2-door coupe or convertible",
+  "engine": "2.5 four, 2.8 V6, 5.0 and 5.7 V8s",
+  "country": "United States",
+  "quick": "Motor Trend's Car of the Year in 1982 on 145 hp, which tells you everything about what the 1980s had done to expectations.",
+  "articles": [
+   "it-died-so-you-could-live"
+  ],
+  "latest": "2026-09-01",
+  "ownDates": [],
+  "dates": [
+   "2026-09-01"
+  ],
+  "drive": "Rear-wheel drive",
+  "gearbox": "4- or 5-speed manual, or automatic",
+  "specsFor": "1982 Camaro Z28, LG4 305",
+  "guide": null,
+  "shop": null,
+  "hp": 145,
+  "kg": 1430,
+  "kgNote": "Curb weight, approximate",
+  "lbs": 3150,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Pontiac Firebird"
+   }
+  ],
+  "prev": {
+   "id": "chevrolet-camaro-2nd-gen",
+   "name": "Chevrolet Camaro (second generation)"
+  },
+  "next": {
+   "id": "chevrolet-camaro-4th-gen",
+   "name": "Chevrolet Camaro (fourth generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-camaro-3rd-gen.jpg?v=6a44b406",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-camaro-4th-gen",
+  "name": "Chevrolet Camaro (fourth generation)",
+  "aka": [
+   "1993 Camaro",
+   "Camaro Z28",
+   "Camaro SS",
+   "LS1 Camaro"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Sainte-Thérèse, Quebec, Canada)",
+  "years": "1993–2002",
+  "start": 1993,
+  "body": "2-door coupe or convertible",
+  "engine": "3.4 and 3.8 V6; 5.7 LT1 then LS1 V8",
+  "country": "United States",
+  "quick": "The Camaro got genuinely fast again, got an LS1, and was then cancelled for 8 years because almost nobody was buying coupes.",
+  "articles": [
+   "it-died-so-you-could-live"
+  ],
+  "latest": "2026-09-01",
+  "ownDates": [],
+  "dates": [
+   "2026-09-01"
+  ],
+  "drive": "Rear-wheel drive",
+  "gearbox": "5- or 6-speed manual, or 4-speed automatic",
+  "specsFor": "1993 Camaro Z28, LT1 5.7",
+  "guide": null,
+  "shop": null,
+  "hp": 275,
+  "kg": 1540,
+  "kgNote": "Curb weight, approximate",
+  "lbs": 3400,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Pontiac Firebird"
+   }
+  ],
+  "prev": {
+   "id": "chevrolet-camaro-3rd-gen",
+   "name": "Chevrolet Camaro (third generation)"
+  },
+  "next": {
+   "id": "chevrolet-camaro-5th-gen",
+   "name": "Chevrolet Camaro (fifth generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-camaro-4th-gen.jpg?v=ee58f946",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-camaro-5th-gen",
+  "name": "Chevrolet Camaro (fifth generation)",
+  "aka": [
+   "2010 Camaro",
+   "Camaro ZL1",
+   "Camaro Z/28",
+   "Zeta Camaro"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Oshawa, Ontario, Canada)",
+  "years": "2010–2015",
+  "start": 2010,
+  "body": "2-door coupe or convertible",
+  "engine": "3.6 V6; 6.2 LS3, L99 and supercharged LSA V8s; 7.0 LS7",
+  "country": "United States",
+  "quick": "The retro revival that brought the Camaro back after 8 years away — and where the manual and automatic SS had genuinely different engines, not one detuned.",
+  "articles": [
+   "it-died-so-you-could-live"
+  ],
+  "latest": "2026-09-01",
+  "ownDates": [],
+  "dates": [
+   "2026-09-01"
+  ],
+  "drive": "Rear-wheel drive",
+  "gearbox": "6-speed manual or 6-speed automatic",
+  "specsFor": "2012 Camaro SS, LS3, manual",
+  "guide": null,
+  "shop": null,
+  "hp": 426,
+  "kg": 1710,
+  "kgNote": "Curb weight, approximate — a heavy car by any measure",
+  "lbs": 3770,
+  "z60": {
+   "sec": 4.6,
+   "kind": null,
+   "note": "Period testing of the LS3 manual SS"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 19,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 6.2 V8"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": "chevrolet-camaro-4th-gen",
+   "name": "Chevrolet Camaro (fourth generation)"
+  },
+  "next": {
+   "id": "chevrolet-camaro-6th-gen",
+   "name": "Chevrolet Camaro (sixth generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-camaro-5th-gen.jpg?v=877e0724",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "callaway-corvette-c4",
+  "name": "Callaway Twin Turbo Corvette (C4)",
+  "aka": [
+   "Callaway C4",
+   "RPO B2K",
+   "Callaway Twin Turbo",
+   "Callaway AeroBody"
+  ],
+  "make": "Chevrolet",
+  "maker": "Callaway Cars (Old Lyme, Connecticut), on a Chevrolet Corvette C4",
+  "years": "1987–1991",
+  "start": 1987,
+  "body": "2-door, 2-seat coupe or convertible",
+  "engine": "5.7-liter twin-turbocharged V8 (L98)",
+  "country": "United States",
+  "quick": "A twin-turbocharged Corvette you ordered from a Chevrolet dealer, under a regular production order, with the factory warranty intact. No manufacturer would allow it now.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "4-speed manual with overdrive, later 6-speed; automatic available",
+  "specsFor": "1987 Callaway Twin Turbo, the first production specification",
+  "guide": null,
+  "shop": null,
+  "hp": 345,
+  "kg": 1540,
+  "kgNote": "Curb weight, approximate",
+  "lbs": 3400,
+  "z60": null,
+  "top": {
+   "mph": 178,
+   "kind": null,
+   "note": "The 1987 car. Later versions went faster"
+  },
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": "chevrolet-corvette-c4",
+    "name": "Chevrolet Corvette (C4)"
+   },
+   {
+    "id": "chevrolet-corvette-zr1-c4",
+    "name": "Chevrolet Corvette ZR-1 (C4)"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/callaway-corvette-c4.jpg?v=0ee812f7",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "callaway-camaro-sc",
+  "name": "Callaway Camaro SC630 and SC750",
+  "aka": [
+   "Callaway Camaro",
+   "SC630",
+   "SC750",
+   "Callaway SC"
+  ],
+  "make": "Chevrolet",
+  "maker": "Callaway Cars (Old Lyme, Connecticut), on a Chevrolet Camaro",
+  "years": "2017–2024",
+  "start": 2017,
+  "body": "2-door coupe or convertible",
+  "engine": "6.2-liter supercharged V8",
+  "country": "United States",
+  "quick": "The same arrangement Callaway struck with the Corvette in 1987, applied to the last Camaro — supercharged, dealer-ordered, and named for its horsepower.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "6-speed manual or automatic, as the base car",
+  "specsFor": "Callaway Camaro SC630, on an SS",
+  "guide": null,
+  "shop": null,
+  "hp": 630,
+  "kg": 1680,
+  "kgNote": "Curb weight, approximate — as the base car",
+  "lbs": 3700,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": "chevrolet-camaro-6th-gen",
+    "name": "Chevrolet Camaro (sixth generation)"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/callaway-camaro-sc.jpg?v=73d248ec",
    "pos": "",
    "fit": ""
   }

@@ -70714,7 +70714,7 @@ const CARS = [
         "detail": "With the 1LE package, one of the great track cars of its era"
       }
     ],
-    "predecessor": {"name": "Chevrolet Camaro (fifth generation)", "id": null},
+    "predecessor": {"name": "Chevrolet Camaro (fifth generation)", "id": "chevrolet-camaro-5th-gen"},
     "successor": null,
     "alongside": [
       {
@@ -73245,6 +73245,480 @@ const CARS = [
       {
         "name": "Chevrolet Corvette (C6)",
         "id": "chevrolet-corvette-c6"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-camaro-1st-gen",
+    "family": {"id": "chevrolet-camaro", "name": "Chevrolet Camaro"},
+    "name": "Chevrolet Camaro (first generation)",
+    "aka": [
+      "1967 Camaro",
+      "Camaro Z/28",
+      "Camaro SS",
+      "Camaro RS",
+      "COPO Camaro"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Norwood, Ohio and Van Nuys, California)",
+    "country": "United States",
+    "years": "1967–1969",
+    "start": 1967,
+    "end": 1969,
+    "shop": null,
+    "quick": "Chevrolet's answer to the Mustang, drawn and engineered in 17 months, and still the shape the word Camaro puts in your head.",
+    "body": "2-door coupe or convertible",
+    "engine": "Inline-six, or 302, 327, 350, 396 and 427 V8s",
+    "drive": "Rear-wheel drive",
+    "gearbox": "3- or 4-speed manual, or 2- or 3-speed automatic",
+    "specsFor": "1969 Camaro Z/28, 302 V8",
+    "power": {"hp": 290, "note": "The factory rating, which nobody believed then and nobody believes now"},
+    "weight": {"kg": 1450, "lb": 3200, "note": "Curb weight, approximate"},
+    "zero60": {"na": "Varies enormously by engine; period tests of the big-blocks ran in the mid-5s"},
+    "top": {"na": "No consistent published figure"},
+    "mpg": {"na": "Predates EPA fuel economy testing"},
+    "built": {"na": "Roughly 700,000 across the 3 model years"},
+    "versions": [
+      {
+        "name": "Z/28",
+        "detail": "A 302 V8 built to fit Trans-Am's 305-cubic-inch limit, introduced mid-1967. Rated at 290 hp, and the reason the Camaro was ever taken seriously as a racing car"
+      },
+      {
+        "name": "SS",
+        "detail": "The performance package — 350 or 396, up to the 375-hp L78 big-block"
+      },
+      {
+        "name": "RS",
+        "detail": "An appearance package with hidden headlights, and combinable with the SS, which is why RS/SS cars exist and confuse people"
+      },
+      {
+        "name": "COPO 427",
+        "detail": "Central Office Production Order cars built around the 427, ordered through dealers like Yenko to get a big-block past Chevrolet's own displacement rules"
+      }
+    ],
+    "story": [
+      "Chevrolet had no answer to the Mustang for 2 years, and when asked what a Camaro was, a company spokesman reportedly described it as a small vicious animal that eats Mustangs. The car arrived on September 29, 1966 for the 1967 model year, developed on the new F-body platform in about 17 months and shared with the Pontiac Firebird.",
+      "The range was enormous: 8 engines in 1967, 10 in 1968 and 12 in 1969, from a 140-hp inline-six to the 375-hp L78 396. The Z/28 came mid-1967 with a 302 built specifically to fit Trans-Am racing's 305-cubic-inch limit, rated at 290 hp in a figure almost no one took literally.",
+      "The 1969 car is the one that became iconic, and it is also where things get complicated for a buyer: RS and SS were combinable packages rather than models, and the COPO cars were ordered through dealers to get 427s past Chevrolet's own rules about engine size. On a car this valuable, documentation is the whole purchase."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A 1969 Chevrolet Camaro Z/28"},
+    "match": [
+      "Chevrolet Camaro",
+      "Camaro"
+    ],
+    "predecessor": null,
+    "successor": {"name": "Chevrolet Camaro (second generation)", "id": "chevrolet-camaro-2nd-gen"},
+    "alongside": [
+      {
+        "name": "Pontiac Firebird",
+        "id": null
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-camaro-2nd-gen",
+    "family": {"id": "chevrolet-camaro", "name": "Chevrolet Camaro"},
+    "name": "Chevrolet Camaro (second generation)",
+    "aka": [
+      "1970½ Camaro",
+      "Camaro Z28",
+      "Split-bumper Camaro"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors",
+    "country": "United States",
+    "years": "1970–1981",
+    "start": 1970,
+    "end": 1981,
+    "shop": null,
+    "quick": "The longest Camaro generation, and the one that lived through the strangling of American horsepower — 360 hp at the start, 175 at the end.",
+    "body": "2-door coupe",
+    "engine": "Inline-six, or 307 to 396 V8s",
+    "drive": "Rear-wheel drive",
+    "gearbox": "3- or 4-speed manual, or automatic",
+    "specsFor": "1970 Camaro Z/28, LT-1 350",
+    "power": {"hp": 360, "note": "Gross rating, with 380 lb-ft. The same car's engine was rated far lower once net ratings arrived"},
+    "weight": {"kg": 1540, "lb": 3400, "note": "Curb weight, approximate"},
+    "zero60": {"na": "No consistent published figure across a 12-year run"},
+    "top": {"na": "No published figure"},
+    "mpg": {"na": "EPA testing began mid-generation and is not comparable across the run"},
+    "built": {"na": "GM published no generation total"},
+    "versions": [
+      {
+        "name": "Z/28 LT-1",
+        "detail": "Arrived February 26, 1970 — the car collectors call the 1970½. RPO Z28 cost $572.95 and brought the LT-1 350 at 360 hp gross, and it was the first Z/28 you could order with an automatic"
+      },
+      {
+        "name": "SS 396",
+        "detail": "The 1970 big-block at 350 hp. Two 454s were listed on early spec sheets and in some brochures, and never reached production"
+      },
+      {
+        "name": "1981 Z28",
+        "detail": "A 350 making 175 hp, automatic only. The same badge, 11 years and roughly half the power later"
+      }
+    ],
+    "story": [
+      "The second-generation Camaro arrived halfway through the 1970 model year, in February, which is why collectors call the early cars 1970½. It was longer, lower and far more European-looking than the car it replaced, and the split-bumper front end on the early cars is among the best-resolved shapes General Motors has ever signed off.",
+      "It was also the first Camaro with a rear stabilizer bar, and it launched with real ambition: the Z/28's LT-1 350 was rated at 360 hp gross with 380 lb-ft. Then emissions regulation, insurance rates and the switch from gross to net power ratings arrived more or less at once.",
+      "By 1981 the Z28 badge sat on a 350 making 175 hp, automatic only. Nothing about the car had been allowed to improve for a decade, which is exactly what makes this generation interesting — it is a 12-year record of an entire industry being told to stop."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A second-generation Chevrolet Camaro SS"},
+    "match": [
+      "Chevrolet Camaro",
+      "Camaro"
+    ],
+    "predecessor": {"name": "Chevrolet Camaro (first generation)", "id": "chevrolet-camaro-1st-gen"},
+    "successor": {"name": "Chevrolet Camaro (third generation)", "id": "chevrolet-camaro-3rd-gen"},
+    "alongside": [
+      {
+        "name": "Pontiac Firebird",
+        "id": null
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-camaro-3rd-gen",
+    "family": {"id": "chevrolet-camaro", "name": "Chevrolet Camaro"},
+    "name": "Chevrolet Camaro (third generation)",
+    "aka": [
+      "IROC-Z",
+      "Camaro Z28",
+      "1982 Camaro"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors",
+    "country": "United States",
+    "years": "1982–1992",
+    "start": 1982,
+    "end": 1992,
+    "shop": null,
+    "quick": "Motor Trend's Car of the Year in 1982 on 145 hp, which tells you everything about what the 1980s had done to expectations.",
+    "body": "2-door coupe or convertible",
+    "engine": "2.5 four, 2.8 V6, 5.0 and 5.7 V8s",
+    "drive": "Rear-wheel drive",
+    "gearbox": "4- or 5-speed manual, or automatic",
+    "specsFor": "1982 Camaro Z28, LG4 305",
+    "power": {"hp": 145, "note": "Or 165 with the Cross-Fire injected LU5, automatic only. The generation reached 245 hp by its end"},
+    "weight": {"kg": 1430, "lb": 3150, "note": "Curb weight, approximate"},
+    "zero60": {"na": "No consistent published figure across the run"},
+    "top": {"na": "No published figure"},
+    "mpg": {"na": "EPA methodology changed during this generation"},
+    "built": {"na": "173,000 sold in the United States in 1982 alone"},
+    "versions": [
+      {
+        "name": "Z28",
+        "detail": "Motor Trend's Car of the Year for 1982, and the Indianapolis 500 pace car that year. The LG4 305 at 145 hp, or the Cross-Fire injected LU5 at 165"
+      },
+      {
+        "name": "IROC-Z, from 1985",
+        "detail": "Named for the International Race of Champions series, and the version that defines the decade's idea of a Camaro"
+      },
+      {
+        "name": "The 350 TPI cars",
+        "detail": "Tuned Port Injection took the generation to 245 hp by the end — a 69 percent gain over where it started"
+      },
+      {
+        "name": "The 2.5 four",
+        "detail": "Yes, really. The base engine was an Iron Duke 4-cylinder, which is the single most 1982 fact about this car"
+      }
+    ],
+    "story": [
+      "The third-generation Camaro went on sale in December 1981 and looked like nothing before it: a wedge with a huge glass hatch, far lighter and more aerodynamic than the heavy second-generation car. It was named Motor Trend's Car of the Year for 1982 and paced the Indianapolis 500 that year.",
+      "It did all of that on 145 hp from a 305, or 165 with Cross-Fire fuel injection and an automatic. The base engine was a 2.5-liter 4-cylinder. The numbers are startling now and they were accepted then, because everything else in 1982 was in the same position.",
+      "What makes the generation worth knowing is the recovery. Tuned Port Injection and a decade of steady work took the Camaro from 145 hp to 245 by 1992, and the IROC-Z that arrived in 1985 became the car most people picture when they think of a 1980s Camaro. It is the clearest example in the Chevrolet range of American performance climbing back out of the hole."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A third-generation Chevrolet Camaro Z28"},
+    "match": [
+      "Chevrolet Camaro",
+      "Camaro"
+    ],
+    "predecessor": {"name": "Chevrolet Camaro (second generation)", "id": "chevrolet-camaro-2nd-gen"},
+    "successor": {"name": "Chevrolet Camaro (fourth generation)", "id": "chevrolet-camaro-4th-gen"},
+    "alongside": [
+      {
+        "name": "Pontiac Firebird",
+        "id": null
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-camaro-4th-gen",
+    "family": {"id": "chevrolet-camaro", "name": "Chevrolet Camaro"},
+    "name": "Chevrolet Camaro (fourth generation)",
+    "aka": [
+      "1993 Camaro",
+      "Camaro Z28",
+      "Camaro SS",
+      "LS1 Camaro"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Sainte-Thérèse, Quebec, Canada)",
+    "country": "United States",
+    "years": "1993–2002",
+    "start": 1993,
+    "end": 2002,
+    "shop": null,
+    "quick": "The Camaro got genuinely fast again, got an LS1, and was then cancelled for 8 years because almost nobody was buying coupes.",
+    "body": "2-door coupe or convertible",
+    "engine": "3.4 and 3.8 V6; 5.7 LT1 then LS1 V8",
+    "drive": "Rear-wheel drive",
+    "gearbox": "5- or 6-speed manual, or 4-speed automatic",
+    "specsFor": "1993 Camaro Z28, LT1 5.7",
+    "power": {"hp": 275, "note": "325 lb-ft. The LS1 cars from 1998 made 305 to 325"},
+    "weight": {"kg": 1540, "lb": 3400, "note": "Curb weight, approximate"},
+    "zero60": {"na": "Period tests of the LS1 cars ran in the low 5s"},
+    "top": {"na": "No consistent published figure"},
+    "mpg": {"na": "EPA methodology from this era is not comparable with current figures"},
+    "built": {"na": "GM published no generation total"},
+    "versions": [
+      {
+        "name": "Z28 LT1",
+        "detail": "The 1993 car at 275 hp and 325 lb-ft, using the second-generation small-block. A Z28 paced the 1993 Indianapolis 500 and replicas cost $995 extra"
+      },
+      {
+        "name": "Z28 LS1, from 1998",
+        "detail": "The third-generation small-block arrived, the same engine family as the C5 Corvette, at 305 hp and rising"
+      },
+      {
+        "name": "SS",
+        "detail": "Built with SLP, above the Z28, and the quickest version of the generation"
+      },
+      {
+        "name": "35th Anniversary, 2002",
+        "detail": "The send-off, for a nameplate that would then be absent for 8 model years"
+      }
+    ],
+    "story": [
+      "The fourth-generation Camaro arrived in January 1993 with production moved to Sainte-Thérèse, Quebec, and it did what the third generation had spent a decade climbing toward: it made the Camaro properly quick again. The Z28's LT1 350 made 275 hp, a Z28 paced the Indianapolis 500 that year, and from 1998 the LS1 arrived — the same engine family that transformed the Corvette.",
+      "It was also, by the end, a car with almost no market. General Motors discontinued the fourth generation after 2002 citing slow sales, a collapsed sports-coupe segment and plant overcapacity. The Camaro was not killed because it was bad. It was killed because the shape of car it represented had stopped selling.",
+      "That left an 8-year gap before the nameplate returned, which is why a 2002 and a 2010 Camaro feel like they come from different companies. For a buyer now, the LS1 cars are the ones that matter: cheap, abundant, enormously tunable, and the reason a generation of enthusiasts knows what an LS swap is."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A fourth-generation Chevrolet Camaro Z28"},
+    "match": [
+      "Chevrolet Camaro",
+      "Camaro"
+    ],
+    "predecessor": {"name": "Chevrolet Camaro (third generation)", "id": "chevrolet-camaro-3rd-gen"},
+    "successor": {"name": "Chevrolet Camaro (fifth generation)", "id": "chevrolet-camaro-5th-gen"},
+    "alongside": [
+      {
+        "name": "Pontiac Firebird",
+        "id": null
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-camaro-5th-gen",
+    "family": {"id": "chevrolet-camaro", "name": "Chevrolet Camaro"},
+    "name": "Chevrolet Camaro (fifth generation)",
+    "aka": [
+      "2010 Camaro",
+      "Camaro ZL1",
+      "Camaro Z/28",
+      "Zeta Camaro"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Oshawa, Ontario, Canada)",
+    "country": "United States",
+    "years": "2010–2015",
+    "start": 2010,
+    "end": 2015,
+    "shop": null,
+    "quick": "The retro revival that brought the Camaro back after 8 years away — and where the manual and automatic SS had genuinely different engines, not one detuned.",
+    "body": "2-door coupe or convertible",
+    "engine": "3.6 V6; 6.2 LS3, L99 and supercharged LSA V8s; 7.0 LS7",
+    "drive": "Rear-wheel drive",
+    "gearbox": "6-speed manual or 6-speed automatic",
+    "specsFor": "2012 Camaro SS, LS3, manual",
+    "power": {"hp": 426, "note": "420 lb-ft. The automatic SS used a different engine, the L99, at 400 hp"},
+    "weight": {"kg": 1710, "lb": 3770, "note": "Curb weight, approximate — a heavy car by any measure"},
+    "zero60": {"sec": 4.6, "note": "Period testing of the LS3 manual SS"},
+    "top": {"na": "Varies by version; the ZL1 was limited around 184 mph"},
+    "mpg": {"combined": 19, "unit": "mpg", "kind": "epa", "note": "EPA combined, 6.2 V8"},
+    "built": {"na": "GM published no generation total"},
+    "versions": [
+      {
+        "name": "SS, LS3",
+        "detail": "426 hp and 420 lb-ft, manual only, with no cylinder deactivation — the engine from the C6 Corvette"
+      },
+      {
+        "name": "SS, L99",
+        "detail": "400 hp and 410 lb-ft, automatic only, with Active Fuel Management. A different engine rather than a detuned LS3, which is the detail most listings miss",
+        "power": {
+          "hp": 400,
+          "note": "410 lb-ft"
+        }
+      },
+      {
+        "name": "ZL1, 2012–2015",
+        "detail": "The supercharged 6.2 LSA at 580 hp and 556 lb-ft, Magnetic Ride Control and a 7:41 Nürburgring lap — the fastest and most powerful factory Camaro to that point",
+        "power": {
+          "hp": 580,
+          "note": "Supercharged LSA; 556 lb-ft"
+        }
+      },
+      {
+        "name": "Z/28, 2014–2015",
+        "detail": "The 7.0-liter LS7 from the C6 Corvette Z06 at 505 hp, in roughly 1,800 road cars. Stripped, track-focused and the most single-minded Camaro ever sold",
+        "power": {
+          "hp": 505,
+          "note": "LS7 7.0-liter; 481 lb-ft"
+        }
+      }
+    ],
+    "story": [
+      "The Camaro came back for 2010 after 8 years away, on General Motors' Zeta platform — the only Zeta car ever built in North America, assembled in Oshawa, Ontario. It was unapologetically retro, enormously heavy, and it sold in numbers that justified the whole exercise.",
+      "There is one detail a buyer must know. The manual SS and the automatic SS do not share an engine. The manual gets the 426-hp LS3; the automatic gets the 400-hp L99 with cylinder deactivation. These are different engines, not one engine detuned, and almost no listing distinguishes them.",
+      "Above those sat 2 genuinely serious cars. The ZL1 arrived for 2012 with a supercharged 580 hp and lapped the Nürburgring in 7:41, making it the fastest factory Camaro to that date. Then the 2014 Z/28 took the C6 Corvette Z06's 7.0-liter LS7, removed most of the sound deadening and about 300 lb, and built roughly 1,800 of them. That car remains the most single-minded Camaro Chevrolet ever sold."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A fifth-generation Chevrolet Camaro ZL1"},
+    "match": [
+      "Chevrolet Camaro",
+      "Camaro"
+    ],
+    "predecessor": {"name": "Chevrolet Camaro (fourth generation)", "id": "chevrolet-camaro-4th-gen"},
+    "successor": {"name": "Chevrolet Camaro (sixth generation)", "id": "chevrolet-camaro-6th-gen"},
+    "alongside": []
+  },
+  {
+    "id": "callaway-corvette-c4",
+    "family": {"id": "chevrolet-corvette", "name": "Chevrolet Corvette"},
+    "name": "Callaway Twin Turbo Corvette (C4)",
+    "aka": [
+      "Callaway C4",
+      "RPO B2K",
+      "Callaway Twin Turbo",
+      "Callaway AeroBody"
+    ],
+    "make": "Chevrolet",
+    "maker": "Callaway Cars (Old Lyme, Connecticut), on a Chevrolet Corvette C4",
+    "country": "United States",
+    "years": "1987–1991",
+    "start": 1987,
+    "end": 1991,
+    "shop": null,
+    "quick": "A twin-turbocharged Corvette you ordered from a Chevrolet dealer, under a regular production order, with the factory warranty intact. No manufacturer would allow it now.",
+    "body": "2-door, 2-seat coupe or convertible",
+    "engine": "5.7-liter twin-turbocharged V8 (L98)",
+    "drive": "Rear-wheel drive",
+    "gearbox": "4-speed manual with overdrive, later 6-speed; automatic available",
+    "specsFor": "1987 Callaway Twin Turbo, the first production specification",
+    "power": {"hp": 345, "note": "465 lb-ft, and a 178-mph top speed. Output rose through the run to 403 hp and 575 lb-ft by 1991"},
+    "weight": {"kg": 1540, "lb": 3400, "note": "Curb weight, approximate"},
+    "zero60": {"na": "Period figures vary by model year and specification"},
+    "top": {"mph": 178, "note": "The 1987 car. Later versions went faster"},
+    "mpg": {"na": "Predates comparable EPA methodology"},
+    "built": {"n": 497, "note": "Total B2K Callaway Twin Turbo Corvettes ordered, 1987–1991"},
+    "versions": [
+      {
+        "name": "1987 specification",
+        "detail": "345 hp and 465 lb-ft, 178 mph, at a little over $50,000 — roughly $145,000 in 2026 money"
+      },
+      {
+        "name": "1991 specification",
+        "detail": "403 hp and 575 lb-ft. 62 were ordered in that final year, and 1991 was the last year of the L98 engine the conversion was built around",
+        "power": {
+          "hp": 403,
+          "note": "575 lb-ft"
+        }
+      },
+      {
+        "name": "AeroBody",
+        "detail": "Callaway's reshaped bodywork, designed by Paul Deutschman and derived from the Sledgehammer. The cars in most photographs wear it"
+      },
+      {
+        "name": "Sledgehammer",
+        "detail": "The one-off that made 898 hp and 772 lb-ft and ran 255 mph while remaining emissions compliant",
+        "power": {
+          "hp": 898,
+          "note": "One-off; 772 lb-ft"
+        }
+      }
+    ],
+    "story": [
+      "In the mid-1980s the Corvette had handling and technology and not much power. Callaway Cars, working out of Old Lyme, Connecticut, fixed that in the most improbable way imaginable: by persuading General Motors to sell the conversion as a factory option.",
+      "You walked into a Chevrolet dealership, ordered **RPO B2K**, and General Motors built a Corvette, shipped it to Callaway, and Callaway rebuilt the engine — 70 to 75 hours of work per unit, including remachining the block for steel 4-bolt main bearing caps, a forged crankshaft and lower-compression pistons, before adding 2 turbochargers and 2 intercoolers. The car came back with its factory warranty intact.",
+      "The results were absurd for the period. In 1989 Car and Driver observed that the only car then on sale in America with more horsepower was the Lamborghini Countach. 497 were ordered in total before the L98 engine it was built around went out of production, and the one-off Sledgehammer that grew out of the program made 898 hp and ran 255 mph while still passing emissions."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A Callaway Twin Turbo Corvette with the AeroBody"},
+    "match": [
+      "Callaway",
+      "Callaway Corvette",
+      "Corvette"
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Chevrolet Corvette (C4)",
+        "id": "chevrolet-corvette-c4"
+      },
+      {
+        "name": "Chevrolet Corvette ZR-1 (C4)",
+        "id": "chevrolet-corvette-zr1-c4"
+      }
+    ]
+  },
+  {
+    "id": "callaway-camaro-sc",
+    "family": {"id": "chevrolet-camaro", "name": "Chevrolet Camaro"},
+    "name": "Callaway Camaro SC630 and SC750",
+    "aka": [
+      "Callaway Camaro",
+      "SC630",
+      "SC750",
+      "Callaway SC"
+    ],
+    "make": "Chevrolet",
+    "maker": "Callaway Cars (Old Lyme, Connecticut), on a Chevrolet Camaro",
+    "country": "United States",
+    "years": "2017–2024",
+    "start": 2017,
+    "end": 2024,
+    "shop": null,
+    "quick": "The same arrangement Callaway struck with the Corvette in 1987, applied to the last Camaro — supercharged, dealer-ordered, and named for its horsepower.",
+    "body": "2-door coupe or convertible",
+    "engine": "6.2-liter supercharged V8",
+    "drive": "Rear-wheel drive",
+    "gearbox": "6-speed manual or automatic, as the base car",
+    "specsFor": "Callaway Camaro SC630, on an SS",
+    "power": {"hp": 630, "note": "Callaway names these cars for their output, so an SC630 makes 630 and an SC750 makes 750"},
+    "weight": {"kg": 1680, "lb": 3700, "note": "Curb weight, approximate — as the base car"},
+    "zero60": {"na": "Callaway publishes figures by specification; no single verified number covers the range"},
+    "top": {"na": "No published figure"},
+    "mpg": {"na": "Not separately rated"},
+    "built": {"na": "Built to order; Callaway publishes no running total"},
+    "versions": [
+      {
+        "name": "SC630",
+        "detail": "630 hp, built on the naturally aspirated SS and its LT1 V8 — which makes it a supercharged car where Chevrolet sold none"
+      },
+      {
+        "name": "SC750",
+        "detail": "750 hp, built on the already supercharged ZL1, taking its LT4 past what Chevrolet was willing to warrant",
+        "power": {
+          "hp": 750,
+          "note": "On the ZL1's supercharged LT4"
+        }
+      }
+    ],
+    "story": [
+      "Callaway's relationship with General Motors did not end with the C4 Corvette. The same company has gone on building supercharged versions of Chevrolet's performance cars for nearly 40 years, and the sixth-generation Camaro got 2 of them.",
+      "The naming is straightforward: Callaway names these cars for their horsepower. The SC630 takes the SS and its naturally aspirated LT1 and gives it a supercharger — making it the car Chevrolet never built, a blown V8 Camaro below the ZL1. The SC750 starts from the ZL1, which is already supercharged at 650 hp, and takes it to 750.",
+      "The convention runs across the range: Callaway's Corvette programs have used the same scheme, with an SC757 on the Z06 and an SC627 on the Stingray. For a buyer, the thing to establish is which base car sits underneath, because an SC630 and an SC750 are different Camaros before Callaway touches them."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A Callaway Camaro SC750"},
+    "match": [
+      "Callaway",
+      "Callaway Camaro",
+      "Camaro"
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Chevrolet Camaro (sixth generation)",
+        "id": "chevrolet-camaro-6th-gen"
       }
     ]
   }

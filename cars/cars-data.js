@@ -40841,7 +40841,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive or all-wheel drive",
   "gearbox": "CVT (front-drive) or 9-speed automatic (all-wheel drive)",
   "specsFor": "2026 Trailblazer LT, 1.2 turbo, CVT",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-trailblazer/",
+   "title": "The Chevrolet Trailblazer Buyer's Guide"
+  },
   "shop": null,
   "hp": 137,
   "kg": 1374,
@@ -50260,5 +50263,59 @@ const CARS_INDEX = [
    "name": "Chevrolet Trax (second generation)"
   },
   "photo": null
+ },
+ {
+  "id": "chevrolet-trailblazer-2002",
+  "name": "Chevrolet TrailBlazer (2002–2009)",
+  "aka": [
+   "TrailBlazer GMT360",
+   "body-on-frame TrailBlazer",
+   "TrailBlazer SS",
+   "Vortec 4200"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors",
+  "years": "2002–2009",
+  "start": 2002,
+  "body": "5-door SUV, with an extended 7-seat version",
+  "engine": "4.2-liter Vortec inline-six; 5.3 V8; 6.0 LS2 V8 in the SS",
+  "country": "United States",
+  "quick": "A body-on-frame midsize SUV with one of the last great American straight-sixes — and, for 3 years, a Corvette V8. It has nothing to do with the crossover that wears the name now.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or four-wheel drive",
+  "gearbox": "4-speed automatic",
+  "specsFor": "2002 TrailBlazer, 4.2 Vortec 4200 inline-six",
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-trailblazer/",
+   "title": "The Chevrolet Trailblazer Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 270,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": "chevrolet-trailblazer-2021",
+    "name": "Chevrolet Trailblazer (2021–present)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Blazer (S-10)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-trailblazer-2002.jpg?v=6ff850c5",
+   "pos": "",
+   "fit": ""
+  }
  }
 ];

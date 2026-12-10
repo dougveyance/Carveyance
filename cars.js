@@ -63228,7 +63228,7 @@ const CARS = [
   },
   {
     "id": "chevrolet-trailblazer-2021",
-    "family": null,
+    "family": {"id": "chevrolet-trailblazer", "name": "Chevrolet Trailblazer"},
     "name": "Chevrolet Trailblazer (2021–present)",
     "aka": [
       "Trailblazer ACTIV",
@@ -63241,6 +63241,7 @@ const CARS = [
     "start": 2021,
     "end": null,
     "shop": null,
+    "guide": {"url": "/fitdrive/guides/chevrolet-trailblazer/", "title": "The Chevrolet Trailblazer Buyer's Guide", "blurb": "Two unrelated vehicles under one badge, the CVT-or-9-speed trap, the Vortec straight-six and the SS, and the used checklist, in 6 chapters."},
     "body": "4-door subcompact crossover SUV",
     "engine": "1.2- or 1.3-liter turbo inline-3",
     "drive": "Front-wheel drive or all-wheel drive",
@@ -75252,6 +75253,80 @@ const CARS = [
     "alongside": [
       {
         "name": "Chevrolet Trailblazer",
+        "id": "chevrolet-trailblazer-2021"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-trailblazer-2002",
+    "family": {"id": "chevrolet-trailblazer", "name": "Chevrolet Trailblazer"},
+    "name": "Chevrolet TrailBlazer (2002–2009)",
+    "aka": [
+      "TrailBlazer GMT360",
+      "body-on-frame TrailBlazer",
+      "TrailBlazer SS",
+      "Vortec 4200"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors",
+    "country": "United States",
+    "years": "2002–2009",
+    "start": 2002,
+    "end": 2009,
+    "shop": null,
+    "guide": {"url": "/fitdrive/guides/chevrolet-trailblazer/", "title": "The Chevrolet Trailblazer Buyer's Guide", "blurb": "Two unrelated vehicles under one badge, the CVT-or-9-speed trap, the Vortec straight-six and the SS, and the used checklist, in 6 chapters."},
+    "quick": "A body-on-frame midsize SUV with one of the last great American straight-sixes — and, for 3 years, a Corvette V8. It has nothing to do with the crossover that wears the name now.",
+    "body": "5-door SUV, with an extended 7-seat version",
+    "engine": "4.2-liter Vortec inline-six; 5.3 V8; 6.0 LS2 V8 in the SS",
+    "drive": "Rear-wheel drive or four-wheel drive",
+    "gearbox": "4-speed automatic",
+    "specsFor": "2002 TrailBlazer, 4.2 Vortec 4200 inline-six",
+    "power": {"hp": 270, "note": "At launch, with 275 lb-ft, about 90 percent of it available from 1,800 rpm. Output rose to roughly 285–295 hp later in the run"},
+    "weight": {"na": "Varies by body length and drivetrain"},
+    "zero60": {"na": "No consistently published figure"},
+    "top": {"na": "No published figure"},
+    "mpg": {"na": "16 mpg combined for the 2002 car on the testing of its day, which is not comparable with current figures"},
+    "built": {"na": "GM published no generation total"},
+    "versions": [
+      {
+        "name": "4.2 Vortec 4200 six",
+        "detail": "All-aluminum, double-overhead-cam, 24 valves and variable valve timing — the first engine in GM's Atlas family, which later produced the fours and fives used in the Colorado, Canyon and Hummer H3",
+        "power": {
+          "hp": 270
+        }
+      },
+      {
+        "name": "TrailBlazer SS, 2006–2009",
+        "detail": "The LS2 6.0-liter V8 from the Corvette family, 395 hp and 400 lb-ft through a heavy-duty 4-speed. The first SUV to wear Chevrolet's SS badge, on 20-inch flangeless wheels. Published figures vary between 390 and 395 by source and drivetrain",
+        "power": {
+          "hp": 395
+        }
+      },
+      {
+        "name": "5.3 V8",
+        "detail": "Offered on the regular TrailBlazer and dropped for 2009, when the US range was pared to LT and SS"
+      },
+      {
+        "name": "EXT",
+        "detail": "The extended, third-row version"
+      }
+    ],
+    "story": [
+      "Chevrolet built this to take the midsize SUV segment away from the Ford Explorer, and the notable thing about it was the absence of a V6 or a V8 in the standard car. In their place sat the Vortec 4200: an all-aluminum, twin-cam, 24-valve straight-six with variable valve timing, making 270 hp and 275 lb-ft at launch with most of the torque available from 1,800 rpm. Jeep's comparable pushrod six in the Wrangler made 190.",
+      "The engine was the first of GM's Atlas family and went on to appear under the Oldsmobile Bravada, Buick Rainier, Isuzu Ascender, GMC Envoy and the Saab 9-7X. When the TrailBlazer was discontinued after 2009, the 4.2 went with it, and America lost one of its last mass-market straight-sixes.",
+      "Then there is the SS. For 2006 Chevrolet dropped the Corvette-related LS2 6.0-liter V8 into the thing, lowered it, fitted 20-inch wheels and made it the first SUV ever to wear the SS badge. 395 hp and 400 lb-ft, through a 4-speed automatic, in a family SUV. It made no commercial sense and it has aged into a cult object, which is usually how these things go."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A Chevrolet TrailBlazer (2002–2009)"},
+    "match": [
+      "Chevrolet TrailBlazer",
+      "TrailBlazer",
+      "TrailBlazer SS"
+    ],
+    "predecessor": {"name": "Chevrolet Blazer (S-10)", "id": null},
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Chevrolet Trailblazer (2021–present)",
         "id": "chevrolet-trailblazer-2021"
       }
     ]

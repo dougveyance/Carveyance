@@ -10,11 +10,20 @@ stats: 190 kW DC peak | 11.5 kW AC at home | No Apple CarPlay
 ---
 An electric car lives or dies on how it charges and how its software behaves. The Blazer EV is good at the first and divisive on the second.
 
-## Fast charging
+## Fast charging, and the number that is not the same on every car
 
-The Blazer EV accepts up to **190 kW** on a DC fast charger. Chevrolet's own estimate is roughly **78 miles of range in 10 minutes** at maximum throughput.
+**The peak DC rate depends on which battery the car has, and the difference is large.**
 
-That is competitive rather than class-leading, and in practice it means a road-trip stop of 20 to 30 minutes rather than 15. The figure is also a peak — battery temperature and state of charge both pull it down, and you will see 190 kW only in a narrow window on a preconditioned pack arriving at a low state of charge.
+- **85-kWh cars — the LT and RS — peak at 150 kW.**
+- **102-kWh cars — the SS, and the 2024–2025 rear-drive cars — peak at 190 kW.**
+
+The 190 kW figure gets quoted as though it belongs to the whole model line. It does not. If you are shopping an LT or an RS with the 85-kWh pack, the number that applies to your car is 150 kW, and a listing or a salesperson quoting 190 is quoting the SS.
+
+Chevrolet's estimate of roughly **78 miles of range in 10 minutes** is likewise a best case on the 190-kW car.
+
+Either way these are peaks, not averages. Battery temperature and state of charge both pull the rate down, and you will see the headline figure only in a narrow window, on a preconditioned pack arriving at a low state of charge. A 102-kWh pack and a 190-kW rating do not mean every charger will deliver peak current.
+
+In practice both cars mean a road-trip stop of 20 to 30 minutes rather than 15. What they need from an owner is route-planning habits, not faith in a ten-minute charging claim.
 
 Charging was at the center of the original stop-sale, which is why [that chapter](/fitdrive/guides/chevrolet-blazer-ev/the-stop-sale/) recommends running a fast-charge session before you buy a 2024 car.
 

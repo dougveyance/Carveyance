@@ -20,6 +20,8 @@ Read that chart twice.
 
 The **SS**, with 615 hp and 650 lb-ft, at over $60,000 new, is rated by the manufacturer to tow **zero pounds**. Not a reduced figure. Zero.
 
+Worth stating precisely while we are here: those 615 hp and 650 lb-ft figures are quoted **in Wide Open Watts mode**, Chevrolet's boost setting, rather than as a continuous rating. Chevrolet also claims **3.4 seconds to 60 mph** for the SS — a manufacturer estimate, not an instrumented test, and labeled as such throughout this guide.
+
 The **LT and RS** in front- or all-wheel drive tow **1,500 lb** — enough for a small utility trailer and not much else.
 
 The **RS with rear-wheel drive**, which made 365 hp and cost less than the SS, tows **3,500 lb**.

@@ -48,6 +48,25 @@ Anyone who tells you precisely where a used EV price goes next is guessing. What
 
 **Walk away from any car whose recall history you cannot verify**, at any price. [The checklist](/fitdrive/guides/chevrolet-blazer-ev/used-checklist/) explains why that is firmer advice on this car than on most.
 
+## Measure it against a discounted new car, not against the sticker
+
+One correction to the obvious conclusion, and it matters.
+
+A cheap used 2024 is only cheap relative to what it cost in 2024. The comparison that decides the purchase is against a **new 2026 or 2027 with incentives and dealer discounting applied** — not against the original window sticker.
+
+Electric vehicles in this class have been heavily discounted, and new-car incentives move faster than used prices do. A 2024 that looks like a bargain against $44,995 may not undercut a discounted new car by enough to pay for the software-history risk and the warranty time you give up. Run the real transaction numbers on both before deciding.
+
+## What to cross-shop
+
+On actual transaction cost rather than sticker, and including insurance, tires and charging:
+
+- **Chevrolet Equinox EV** — the in-house alternative, smaller, cheaper, slightly more space behind the second row
+- **Hyundai Ioniq 5** and **Kia EV6** — faster charging architecture, and both offer CarPlay
+- **Ford Mustang Mach-E** — the closest direct rival on size, style and price
+- **Honda Prologue** — built on the same Ultium architecture, in the same plant
+
+The Prologue is the quiet one to look at. It is mechanically a close relation built alongside the Blazer EV, with different styling and a different dealer network, and it has not carried the Blazer EV's reputational baggage.
+
 ## The battery question
 
 Every used EV buyer asks it, so: the Blazer EV's battery is warranted for **8 years or 100,000 miles**, which means a 2024 car is covered into 2032. That coverage transfers with the car.

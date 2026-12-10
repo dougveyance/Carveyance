@@ -46,6 +46,26 @@ This example is arithmetic, not a prediction about any particular vehicle. Your 
 
 For substantial towing, compare the exact as-equipped Suburban against a Silverado 2500HD or a purpose-built heavy-duty tow vehicle. Sometimes the honest answer is that the family needs a different truck, and a guide that never says so is not being useful.
 
+## The arithmetic nobody does at the dealership
+
+A tow rating is not a permission slip. Payload runs out first, and it runs out quietly.
+
+Here is the sum, with illustrative numbers rather than any specific truck's:
+
+| | |
+|---|---|
+| Payload on the door sticker | 1,700 lb |
+| Less occupants | −550 lb |
+| Less cargo | −150 lb |
+| Less hitch hardware | −100 lb |
+| **Left for tongue weight** | **900 lb** |
+
+Now hitch a trailer. A conventional trailer puts somewhere between 10 and 15 percent of its weight on the ball, so a 6,500-lb trailer at 12 percent is about **780 lb** on the hitch — which fits inside that 900 lb, with room for not much else.
+
+Push to a trailer that imposes **1,100 lb** on the hitch and you are **200 lb over** the payload allowance, even though the tow rating may say you are fine. The vehicle is legally and physically overloaded, the rear suspension is squatting, the headlights are pointing at the trees, and nothing on the dashboard will tell you.
+
+**The tow rating and the payload rating are two separate limits and you must clear both.** The numbers above are illustrative — the ones that matter are on your own door label and in your own owner's manual, and they vary by configuration more than most buyers expect.
+
 ## Sources
 
 - [Chevrolet: 2026 trailering guide](https://www.chevrolet.com/content/dam/chevrolet/na/us/english/index/trucks/trailering-and-towing/news/chevrolet-trailering-guide-three.pdf)

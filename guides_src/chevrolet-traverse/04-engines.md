@@ -43,6 +43,12 @@ It is also audibly a 4-cylinder when worked hard, which the V6 was not. And it i
 
 The 3.6 V6 in a 2018–2023 car is the sensible default. The 2.5 turbo is the right answer if you want the modern cabin and safety equipment and accept a shorter track record. The 2017 V6 is a budget decision that lives or dies on its individual service history. And the 2.0 turbo is for someone who specifically wants it and has confirmed, from the VIN, that the car in front of them actually has it.
 
+## One more split inside the 3.6
+
+The older V6 was not a single engine either. In the 2018–2023 car the 3.6 was rated at **281 hp and 266 lb-ft** in its standard form, and at **288 hp and 270 lb-ft** with the dual-exhaust setup fitted to higher trims.
+
+Seven horsepower is nothing you will feel. It is worth knowing only because it is one more place where two Traverses wearing the same engine badge are not quite the same car, and because a listing quoting 288 hp on a base LS is quoting the wrong figure.
+
 ## Sources
 
 - [Chevrolet: 2017 Traverse brochure, first-generation outputs](https://s3.amazonaws.com/cdn.autoipacket.com/brochures/chevrolet/2017/chevrolet_us_traverse_2017.pdf)

@@ -23,6 +23,26 @@ Buy the bed for the life you actually haul. The standard bed is the right defaul
 
 [[chart:power]]
 
+## The arithmetic nobody does at the dealership
+
+A tow rating is not a permission slip. Payload runs out first, and it runs out quietly.
+
+Here is the sum, with illustrative numbers rather than any specific truck's:
+
+| | |
+|---|---|
+| Payload on the door sticker | 1,700 lb |
+| Less occupants | −550 lb |
+| Less cargo | −150 lb |
+| Less hitch hardware | −100 lb |
+| **Left for tongue weight** | **900 lb** |
+
+Now hitch a trailer. A conventional trailer puts somewhere between 10 and 15 percent of its weight on the ball, so a 6,500-lb trailer at 12 percent is about **780 lb** on the hitch — which fits inside that 900 lb, with room for not much else.
+
+Push to a trailer that imposes **1,100 lb** on the hitch and you are **200 lb over** the payload allowance, even though the tow rating may say you are fine. The vehicle is legally and physically overloaded, the rear suspension is squatting, the headlights are pointing at the trees, and nothing on the dashboard will tell you.
+
+**The tow rating and the payload rating are two separate limits and you must clear both.** The numbers above are illustrative — the ones that matter are on your own door label and in your own owner's manual, and they vary by configuration more than most buyers expect.
+
 ## Sources
 
 - [Chevrolet: Silverado 1500 bed dimensions and Durabed](https://www.chevrolet.com/trucks/silverado/1500)

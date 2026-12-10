@@ -27314,7 +27314,7 @@ const CARS_INDEX = [
   "alongside": [],
   "prev": null,
   "next": {
-   "id": null,
+   "id": "chevrolet-corvette-c2",
    "name": "Chevrolet Corvette (C2) Sting Ray"
   },
   "photo": {
@@ -39974,11 +39974,11 @@ const CARS_INDEX = [
   },
   "alongside": [],
   "prev": {
-   "id": null,
+   "id": "chevrolet-corvette-c2",
    "name": "Chevrolet Corvette (C2) Sting Ray"
   },
   "next": {
-   "id": null,
+   "id": "chevrolet-corvette-c4",
    "name": "Chevrolet Corvette (C4)"
   },
   "photo": {
@@ -48019,7 +48019,7 @@ const CARS_INDEX = [
    }
   ],
   "prev": {
-   "id": null,
+   "id": "chevrolet-corvette-c6",
    "name": "Chevrolet Corvette (C6)"
   },
   "next": {
@@ -48028,6 +48028,309 @@ const CARS_INDEX = [
   },
   "photo": {
    "card": "/assets/images/cars/chevrolet-corvette-c7.jpg?v=2ce61fde",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-corvette-c2",
+  "name": "Chevrolet Corvette (C2) Sting Ray",
+  "aka": [
+   "C2",
+   "Sting Ray",
+   "Split-Window",
+   "1963 split-window"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (St. Louis, Missouri)",
+  "years": "1963–1967",
+  "start": 1963,
+  "body": "2-door, 2-seat coupe or convertible",
+  "engine": "327 small-block V8; 396 and 427 big-blocks",
+  "country": "United States",
+  "quick": "Five model years, 117,964 cars, and the shape that fixed what a Corvette looks like in the public imagination — including a split rear window that lasted exactly 1 year.",
+  "articles": [
+   "beauty-born-of-speed",
+   "daily-double",
+   "bright-idea",
+   "the-overachiever",
+   "the-cars-california-just-made-collectible-again",
+   "it-died-so-you-could-live",
+   "forgotten-pioneers"
+  ],
+  "latest": "2026-11-16",
+  "ownDates": [],
+  "dates": [
+   "2026-11-16",
+   "2026-10-27",
+   "2026-10-26",
+   "2026-09-25",
+   "2026-09-23",
+   "2026-09-01",
+   "2026-08-22"
+  ],
+  "drive": "Rear-wheel drive",
+  "gearbox": "3- or 4-speed manual, or 2-speed automatic",
+  "specsFor": "1967 Corvette Sting Ray coupe, 427 L71",
+  "guide": null,
+  "shop": null,
+  "hp": 435,
+  "kg": 1410,
+  "kgNote": "Curb weight, approximate",
+  "lbs": 3110,
+  "z60": {
+   "sec": 5.3,
+   "kind": null,
+   "note": "Period testing of the 1967 427 L71"
+  },
+  "top": {
+   "mph": 140,
+   "kind": null,
+   "note": "1967 427 L71"
+  },
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": "chevrolet-corvette-c1",
+   "name": "Chevrolet Corvette (C1)"
+  },
+  "next": {
+   "id": "chevrolet-corvette-c3",
+   "name": "Chevrolet Corvette (C3)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-corvette-c2.jpg?v=1a76983b",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-corvette-c4",
+  "name": "Chevrolet Corvette (C4)",
+  "aka": [
+   "C4",
+   "1984 Corvette",
+   "Corvette ZR-1"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Bowling Green, Kentucky)",
+  "years": "1984–1996",
+  "start": 1984,
+  "body": "2-door, 2-seat coupe or convertible",
+  "engine": "5.7-liter V8 (L83, L98, LT1, LT4); LT5 DOHC in the ZR-1",
+  "country": "United States",
+  "quick": "The longest Corvette generation and the most numerous — 358,180 cars across 13 model years, starting at 205 hp and ending with a Lotus-engineered 405.",
+  "articles": [
+   "beauty-born-of-speed",
+   "daily-double",
+   "bright-idea",
+   "the-overachiever",
+   "the-cars-california-just-made-collectible-again",
+   "it-died-so-you-could-live",
+   "forgotten-pioneers"
+  ],
+  "latest": "2026-11-16",
+  "ownDates": [],
+  "dates": [
+   "2026-11-16",
+   "2026-10-27",
+   "2026-10-26",
+   "2026-09-25",
+   "2026-09-23",
+   "2026-09-01",
+   "2026-08-22"
+  ],
+  "drive": "Rear-wheel drive",
+  "gearbox": "4-speed automatic, or 4+3 and 6-speed manuals",
+  "specsFor": "1990 Corvette coupe, L98",
+  "guide": null,
+  "shop": null,
+  "hp": 245,
+  "kg": 1500,
+  "kgNote": "Curb weight, approximate",
+  "lbs": 3310,
+  "z60": {
+   "sec": 7.0,
+   "kind": null,
+   "note": "Period testing of the 1984 L83; a 1990 ZR-1 managed about 4.2"
+  },
+  "top": {
+   "mph": 180,
+   "kind": null,
+   "note": "ZR-1. A standard car was far slower"
+  },
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": "chevrolet-corvette-zr1-c4",
+    "name": "Chevrolet Corvette ZR-1 (C4)"
+   }
+  ],
+  "prev": {
+   "id": "chevrolet-corvette-c3",
+   "name": "Chevrolet Corvette (C3)"
+  },
+  "next": {
+   "id": "chevrolet-corvette-c5",
+   "name": "Chevrolet Corvette (C5)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-corvette-c4.jpg?v=e2b209fc",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-corvette-c5",
+  "name": "Chevrolet Corvette (C5)",
+  "aka": [
+   "C5",
+   "1997 Corvette",
+   "Corvette Z06 (C5)",
+   "fixed-roof coupe"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Bowling Green, Kentucky)",
+  "years": "1997–2004",
+  "start": 1997,
+  "body": "2-door coupe, convertible or fixed-roof hardtop",
+  "engine": "5.7-liter LS1 V8; LS6 in the Z06",
+  "country": "United States",
+  "quick": "The one that introduced the LS V8 to the world, moved the gearbox to the back axle, and was the last Corvette with headlights that popped up.",
+  "articles": [
+   "beauty-born-of-speed",
+   "daily-double",
+   "bright-idea",
+   "the-overachiever",
+   "the-cars-california-just-made-collectible-again",
+   "it-died-so-you-could-live",
+   "forgotten-pioneers",
+   "all-for-one"
+  ],
+  "latest": "2026-11-16",
+  "ownDates": [],
+  "dates": [
+   "2026-11-16",
+   "2026-10-27",
+   "2026-10-26",
+   "2026-09-25",
+   "2026-09-23",
+   "2026-09-01",
+   "2026-08-22",
+   "2026-07-23"
+  ],
+  "drive": "Rear-wheel drive",
+  "gearbox": "6-speed manual or 4-speed automatic, rear-mounted",
+  "specsFor": "1999 Corvette coupe, LS1",
+  "guide": null,
+  "shop": null,
+  "hp": 345,
+  "kg": 1465,
+  "kgNote": "Curb weight, approximate",
+  "lbs": 3230,
+  "z60": {
+   "sec": 4.7,
+   "kind": null,
+   "note": "Period testing of a 1997 LS1 car; a 2002–04 Z06 managed about 3.9"
+  },
+  "top": {
+   "mph": 171,
+   "kind": null,
+   "note": "Z06"
+  },
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": "chevrolet-corvette-z06-c5",
+    "name": "Chevrolet Corvette Z06 (C5)"
+   }
+  ],
+  "prev": {
+   "id": "chevrolet-corvette-c4",
+   "name": "Chevrolet Corvette (C4)"
+  },
+  "next": {
+   "id": "chevrolet-corvette-c6",
+   "name": "Chevrolet Corvette (C6)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-corvette-c5.jpg?v=6979b5b3",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-corvette-c6",
+  "name": "Chevrolet Corvette (C6)",
+  "aka": [
+   "C6",
+   "Corvette Z06 (C6)",
+   "Corvette ZR1 (C6)",
+   "Corvette Grand Sport (C6)"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Bowling Green, Kentucky)",
+  "years": "2005–2013",
+  "start": 2005,
+  "body": "2-door, 2-seat coupe or convertible",
+  "engine": "6.0 LS2, 6.2 LS3, 7.0 LS7, supercharged 6.2 LS9",
+  "country": "United States",
+  "quick": "Exposed headlights for the first time since 1962, a 7.0-liter Z06 and a supercharged 638-hp ZR1 — the generation where the Corvette started genuinely worrying Europe.",
+  "articles": [
+   "beauty-born-of-speed",
+   "daily-double",
+   "bright-idea",
+   "the-overachiever",
+   "the-cars-california-just-made-collectible-again",
+   "it-died-so-you-could-live",
+   "forgotten-pioneers"
+  ],
+  "latest": "2026-11-16",
+  "ownDates": [],
+  "dates": [
+   "2026-11-16",
+   "2026-10-27",
+   "2026-10-26",
+   "2026-09-25",
+   "2026-09-23",
+   "2026-09-01",
+   "2026-08-22"
+  ],
+  "drive": "Rear-wheel drive",
+  "gearbox": "6-speed manual or 6-speed automatic",
+  "specsFor": "2008 Corvette coupe, LS3",
+  "guide": null,
+  "shop": null,
+  "hp": 430,
+  "kg": 1440,
+  "kgNote": "Curb weight, approximate",
+  "lbs": 3180,
+  "z60": {
+   "sec": 4.2,
+   "kind": null,
+   "note": "Period testing of a 2005 LS2 car; a ZR1 managed about 3.4"
+  },
+  "top": {
+   "mph": 205,
+   "kind": null,
+   "note": "ZR1"
+  },
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": "chevrolet-corvette-c5",
+   "name": "Chevrolet Corvette (C5)"
+  },
+  "next": {
+   "id": "chevrolet-corvette-c7",
+   "name": "Chevrolet Corvette (C7)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-corvette-c6.jpg?v=b18a5fad",
    "pos": "",
    "fit": ""
   }

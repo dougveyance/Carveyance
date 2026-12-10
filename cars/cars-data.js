@@ -40899,7 +40899,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive",
   "gearbox": "6-speed automatic",
   "specsFor": "2026 Trax",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-trax/",
+   "title": "The Chevrolet Trax Buyer's Guide"
+  },
   "shop": null,
   "hp": 137,
   "kg": 1358,
@@ -40927,7 +40930,7 @@ const CARS_INDEX = [
    }
   ],
   "prev": {
-   "id": null,
+   "id": "chevrolet-trax-1st-gen",
    "name": "Chevrolet Trax (first generation)"
   },
   "next": null,
@@ -50207,5 +50210,55 @@ const CARS_INDEX = [
    "pos": "",
    "fit": ""
   }
+ },
+ {
+  "id": "chevrolet-trax-1st-gen",
+  "name": "Chevrolet Trax (first generation)",
+  "aka": [
+   "first-generation Trax",
+   "1.4 turbo Trax",
+   "Trax LS",
+   "Trax Premier"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors",
+  "years": "2015–2022",
+  "start": 2015,
+  "body": "5-door crossover",
+  "engine": "1.4-liter turbocharged inline-four",
+  "country": "United States",
+  "quick": "Chevrolet's cheapest crossover in its forgettable phase — and the only Trax you can buy with all-wheel drive.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "6-speed automatic",
+  "specsFor": "2022 Trax, revised 1.4 turbo",
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-trax/",
+   "title": "The Chevrolet Trax Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 155,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": "chevrolet-trailblazer-2021",
+    "name": "Chevrolet Trailblazer"
+   }
+  ],
+  "prev": null,
+  "next": {
+   "id": "chevrolet-trax-2nd-gen",
+   "name": "Chevrolet Trax (second generation)"
+  },
+  "photo": null
  }
 ];

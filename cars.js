@@ -63315,7 +63315,7 @@ const CARS = [
   },
   {
     "id": "chevrolet-trax-2nd-gen",
-    "family": null,
+    "family": {"id": "chevrolet-trax", "name": "Chevrolet Trax"},
     "name": "Chevrolet Trax (second generation)",
     "aka": [
       "2024 Trax",
@@ -63329,6 +63329,7 @@ const CARS = [
     "start": 2024,
     "end": null,
     "shop": null,
+    "guide": {"url": "/fitdrive/guides/chevrolet-trax/", "title": "The Chevrolet Trax Buyer's Guide", "blurb": "Two generations, the redesign that dropped all-wheel drive entirely, the missing 2023 model year and the used checklist, in 6 chapters."},
     "body": "4-door subcompact crossover SUV",
     "engine": "1.2-liter turbo inline-3",
     "drive": "Front-wheel drive",
@@ -63366,10 +63367,7 @@ const CARS = [
       "note": "US sales, 2023–2025",
       "src": "https://en.wikipedia.org/wiki/Chevrolet_Trax"
     },
-    "predecessor": {
-      "name": "Chevrolet Trax (first generation)",
-      "id": null
-    },
+    "predecessor": {"name": "Chevrolet Trax (first generation)", "id": "chevrolet-trax-1st-gen"},
     "successor": null,
     "alongside": [
       {
@@ -75189,6 +75187,72 @@ const CARS = [
       {
         "name": "BMW 5 Series (E34)",
         "id": "bmw-5-series-e34"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-trax-1st-gen",
+    "family": {"id": "chevrolet-trax", "name": "Chevrolet Trax"},
+    "name": "Chevrolet Trax (first generation)",
+    "aka": [
+      "first-generation Trax",
+      "1.4 turbo Trax",
+      "Trax LS",
+      "Trax Premier"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors",
+    "country": "United States",
+    "years": "2015–2022",
+    "start": 2015,
+    "end": 2022,
+    "shop": null,
+    "guide": {"url": "/fitdrive/guides/chevrolet-trax/", "title": "The Chevrolet Trax Buyer's Guide", "blurb": "Two generations, the redesign that dropped all-wheel drive entirely, the missing 2023 model year and the used checklist, in 6 chapters."},
+    "quick": "Chevrolet's cheapest crossover in its forgettable phase — and the only Trax you can buy with all-wheel drive.",
+    "body": "5-door crossover",
+    "engine": "1.4-liter turbocharged inline-four",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "6-speed automatic",
+    "specsFor": "2022 Trax, revised 1.4 turbo",
+    "power": {"hp": 155, "note": "The revised 2022 engine, with 177 lb-ft. Earlier cars made about 138 hp"},
+    "weight": {"na": "Varies by drive configuration"},
+    "zero60": {"na": "No consistently published figure"},
+    "top": {"na": "No published figure"},
+    "mpg": {"na": "Varies by model year and drive configuration"},
+    "built": {"na": "GM published no generation total"},
+    "versions": [
+      {
+        "name": "2022 Trax",
+        "detail": "The final year and the strongest: a revised 1.4 turbo at 155 hp and 177 lb-ft, which makes it the most powerful Trax ever sold in the United States",
+        "power": {
+          "hp": 155
+        }
+      },
+      {
+        "name": "2015–2021 Trax",
+        "detail": "The same turbocharged 1.4 in its earlier state of tune, around 138 hp"
+      },
+      {
+        "name": "All-wheel drive",
+        "detail": "Available throughout the generation — and the reason to shop these cars at all, since no second-generation Trax offers it"
+      }
+    ],
+    "story": [
+      "The first Trax was built to a price and it showed. Short, tall and narrow inside, it put buyers into a new Chevrolet crossover at the lowest monthly figure the company could manage, and asked nothing of them afterward. Very few people formed an opinion about it.",
+      "The mechanical package was conservative and durable enough when maintained: a turbocharged 1.4-liter four driving through a conventional 6-speed automatic, with front-wheel drive standard and all-wheel drive available. For 2022, the last year, Chevrolet fitted a revised 1.4 rated at 155 hp and 177 lb-ft — which makes the final old car the most powerful Trax the United States has ever been sold.",
+      "Chevrolet then skipped the 2023 model year entirely and replaced it with a car that was better in almost every respect and had no all-wheel drive at all. That is the whole reason this generation still matters: if you need driven wheels at both ends under a Trax badge, this is the only place to find them."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A first-generation Chevrolet Trax"},
+    "match": [
+      "Chevrolet Trax",
+      "Trax"
+    ],
+    "predecessor": null,
+    "successor": {"name": "Chevrolet Trax (second generation)", "id": "chevrolet-trax-2nd-gen"},
+    "alongside": [
+      {
+        "name": "Chevrolet Trailblazer",
+        "id": "chevrolet-trailblazer-2021"
       }
     ]
   }

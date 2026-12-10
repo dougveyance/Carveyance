@@ -63145,7 +63145,7 @@ const CARS = [
   },
   {
     "id": "chevrolet-equinox-4th-gen",
-    "family": null,
+    "family": {"id": "chevrolet-equinox", "name": "Chevrolet Equinox"},
     "name": "Chevrolet Equinox (fourth generation)",
     "aka": [
       "Equinox ACTIV",
@@ -63195,7 +63195,7 @@ const CARS = [
     "versions": [
       {
         "name": "LT",
-        "detail": "From $28,800 in 2026"
+        "detail": "From $28,600 in 2026, before the $1,395 destination charge"
       },
       {
         "name": "ACTIV",
@@ -63208,7 +63208,7 @@ const CARS = [
     ],
     "predecessor": {
       "name": "Chevrolet Equinox (third generation)",
-      "id": null
+      "id": "chevrolet-equinox-3rd-gen"
     },
     "successor": null,
     "alongside": [
@@ -63220,9 +63220,10 @@ const CARS = [
     "quick": "The fourth Equinox, introduced for 2025 with a squarer, tougher look and an ACTIV trim with all-terrain tires. It is still a simple, affordable compact SUV with a 175-hp turbo 4-cylinder.",
     "story": [
       "Chevrolet unveiled this Equinox on January 23, 2024, and the change is mostly in the styling: the softer shape of the old car gave way to a boxy body, a wide grille and, on the ACTIV, a unique front end and all-terrain tires. Under the hood is the familiar 1.5-liter turbocharged 4-cylinder, rated at 175 hp, with a CVT on front-drive models and an 8-speed automatic on all-wheel drive ones. For 2027 Chevrolet drops the CVT and gives every Equinox the 8-speed.",
-      "It is built in San Luis Potosí, Mexico, alongside the GMC Terrain, and the trim range is short: LT, RS and ACTIV. The EPA rates the 2026 car at 27 mpg combined, and an LT starts at $28,800. It remains one of Chevrolet's best sellers, with Equinox sales of 274,356 in the US in 2025. The blue Equinox in the photo sat on Chevrolet's stand at the 2026 Los Angeles Auto Show."
+      "It is built in San Luis Potosí, Mexico, alongside the GMC Terrain, and the trim range is short: LT, RS and ACTIV. The EPA rates the 2026 car at 27 mpg combined, and an LT starts at $28,600 before destination. It remains one of Chevrolet's best sellers, with Equinox sales of 274,356 in the US in 2025. The blue Equinox in the photo sat on Chevrolet's stand at the 2026 Los Angeles Auto Show."
     ],
     "articles": [],
+    "guide": {"url": "/fitdrive/guides/chevrolet-equinox/", "title": "The Chevrolet Equinox Buyer's Guide", "blurb": "Three generations, 6 engines, 4 transmissions, the 2-year CVT and the used checklist with the full campaign file, in 6 chapters."},
     "photo": {
       "credit": "Carveyance",
       "caption": "A blue Equinox at the 2026 Los Angeles Auto Show"
@@ -72470,6 +72471,227 @@ const CARS = [
       {
         "name": "GMC Acadia (second generation)",
         "id": "gmc-acadia-2nd-gen"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-equinox-2nd-gen",
+    "family": {"id": "chevrolet-equinox", "name": "Chevrolet Equinox"},
+    "name": "Chevrolet Equinox (second generation)",
+    "aka": [
+      "Equinox LS",
+      "Equinox LT",
+      "Equinox LTZ",
+      "Equinox Premier",
+      "2017 Equinox"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Ingersoll, Ontario, Canada)",
+    "country": "United States",
+    "years": "2010–2017",
+    "start": 2010,
+    "end": 2017,
+    "shop": null,
+    "guide": {"url": "/fitdrive/guides/chevrolet-equinox/", "title": "The Chevrolet Equinox Buyer's Guide", "blurb": "Three generations, 6 engines, 4 transmissions, the 2-year CVT and the used checklist with the full campaign file, in 6 chapters."},
+    "quick": "The big, soft Equinox that came before the modern one — and, with the optional V6, still the most powerful and the most capable of towing that Chevrolet has ever put the name on.",
+    "body": "4-door compact crossover SUV",
+    "engine": "2.4-liter four; 3.6-liter V6 optional",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "6-speed automatic",
+    "specsFor": "2017 Equinox LT, 2.4 four, front-wheel drive",
+    "power": {"hp": 182, "note": "172 lb-ft. The optional 3.6 V6 made 301 hp and 272 lb-ft"},
+    "weight": {"kg": 1715, "lb": 3780, "note": "Curb weight, approximate — front-wheel drive"},
+    "zero60": {"na": "About 7 seconds with the V6, per CarMax; no consistent figure for the four"},
+    "top": {"na": "No published figure"},
+    "mpg": {"combined": 26, "unit": "mpg", "kind": "epa", "note": "EPA combined, 2.4 front-wheel drive. The V6 rated about 20"},
+    "built": {"na": "GM published no Equinox-only production total"},
+    "versions": [
+      {
+        "name": "2.4 four",
+        "detail": "182 hp and 172 lb-ft — standard on every trim, and rated to tow 1,500 lb"
+      },
+      {
+        "name": "3.6 V6",
+        "detail": "301 hp and 272 lb-ft, optional on LT and the top trim. The most powerful Equinox ever built, and rated to tow 3,500 lb",
+        "power": {
+          "hp": 301,
+          "note": "272 lb-ft"
+        }
+      },
+      {
+        "name": "Premier",
+        "detail": "The 2017 top trim, which replaced the LTZ name"
+      }
+    ],
+    "story": [
+      "This is the Equinox that the 2018 redesign made obsolete, and it is routinely mistaken for simply an older version of that car. It is not: a different platform, different engines and a different idea of what a crossover owed its driver. Bigger, heavier and thirstier than what followed, with a notably roomy back seat and a larger cargo hold.",
+      "Its oddity is that it remains the most capable Equinox in one specific respect. The optional 3.6-liter V6 made 301 hp — 49 more than any engine Chevrolet has offered since — and was rated to pull 3,500 lb. Even the standard four-cylinder matched the 1,500-lb rating of a current all-wheel-drive Equinox, and nearly doubled what a current front-drive one can manage. Capability that few buyers used quietly disappeared when the model moved to a lighter platform."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A 2017 Chevrolet Equinox Premier, the last year of the second generation"},
+    "match": [
+      "Chevrolet Equinox",
+      "Chevy Equinox"
+    ],
+    "predecessor": {"name": "Chevrolet Equinox (first generation)", "id": "chevrolet-equinox-1st-gen"},
+    "successor": {"name": "Chevrolet Equinox (third generation)", "id": "chevrolet-equinox-3rd-gen"},
+    "alongside": [
+      {
+        "name": "GMC Terrain (first generation)",
+        "id": "gmc-terrain-1st-gen"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-equinox-3rd-gen",
+    "family": {"id": "chevrolet-equinox", "name": "Chevrolet Equinox"},
+    "name": "Chevrolet Equinox (third generation)",
+    "aka": [
+      "Equinox L",
+      "Equinox LS",
+      "Equinox LT",
+      "Equinox Premier",
+      "Equinox RS",
+      "Equinox Diesel"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Ingersoll, Ontario, Canada; San Luis Potosí, Mexico)",
+    "country": "United States",
+    "years": "2018–2024",
+    "start": 2018,
+    "end": 2024,
+    "shop": null,
+    "guide": {"url": "/fitdrive/guides/chevrolet-equinox/", "title": "The Chevrolet Equinox Buyer's Guide", "blurb": "Three generations, 6 engines, 4 transmissions, the 2-year CVT and the used checklist with the full campaign file, in 6 chapters."},
+    "quick": "Smaller, lighter and sold in enormous numbers for 7 years. This is the Equinox the used market is actually made of — and the only one that was ever offered with a diesel.",
+    "body": "4-door compact crossover SUV",
+    "engine": "1.5-liter turbo four; 2.0-liter turbo four; 1.6-liter turbodiesel",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "6-speed automatic; 9-speed with the 2.0 turbo",
+    "specsFor": "2022 Equinox LT, 1.5 turbo, front-wheel drive",
+    "power": {"hp": 170, "note": "203 lb-ft — the engine in the overwhelming majority of them"},
+    "weight": {"kg": 1510, "lb": 3330, "note": "Curb weight, approximate — front-wheel drive"},
+    "zero60": {"na": "No consistent published figure"},
+    "top": {"na": "No published figure"},
+    "mpg": {"combined": 28, "unit": "mpg", "kind": "epa", "note": "EPA combined, 1.5 turbo front-wheel drive; about 26 with all-wheel drive"},
+    "built": {"na": "GM published no Equinox-only production total"},
+    "versions": [
+      {
+        "name": "1.5 turbo",
+        "detail": "170 hp and 203 lb-ft with a 6-speed automatic — the standard engine, and the only one after 2020"
+      },
+      {
+        "name": "2.0 turbo, 2018–2020",
+        "detail": "252 hp and 260 lb-ft with a 9-speed automatic. 82 hp stronger and a different gearbox, but only about 7% of buyers ordered one before Chevrolet dropped it for 2021",
+        "power": {
+          "hp": 252,
+          "note": "260 lb-ft"
+        }
+      },
+      {
+        "name": "1.6 Duramax diesel, 2018–2019",
+        "detail": "137 hp and 240 lb-ft, around 32 mpg combined. Offered for 2 model years only, and the most specialized choice in the range",
+        "power": {
+          "hp": 137,
+          "note": "240 lb-ft"
+        }
+      },
+      {
+        "name": "2022 update",
+        "detail": "A reworked nose and cabin — the point at which a used one stops feeling like a 2018"
+      }
+    ],
+    "story": [
+      "The 2018 redesign took about 4 inches of length, 5 inches of wheelbase and roughly 400 lb out of the Equinox, and turned it into the most anonymous and by far the most numerous version of the car. Its virtues are unglamorous: a genuinely roomy back seat, parts everywhere, and a price now low enough that the savings against a newer car buy a great deal of maintenance.",
+      "The complication is the engine range. For 2018 and 2019 a buyer could have a 1.5-liter turbo, a 2.0-liter turbo with a different 9-speed gearbox, or a 1.6-liter Duramax diesel, and the trim badge distinguishes none of them. The diesel left after 2019 and the 2.0 after 2020, so a 2021 onward is a single-engine car and much simpler to shop. On anything earlier, the VIN is the only thing that tells you what you are buying."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A third-generation Chevrolet Equinox"},
+    "match": [
+      "Chevrolet Equinox",
+      "Chevy Equinox"
+    ],
+    "predecessor": {"name": "Chevrolet Equinox (second generation)", "id": "chevrolet-equinox-2nd-gen"},
+    "successor": {"name": "Chevrolet Equinox (fourth generation)", "id": "chevrolet-equinox-4th-gen"},
+    "alongside": [
+      {
+        "name": "GMC Terrain (second generation)",
+        "id": "gmc-terrain-2nd-gen"
+      }
+    ]
+  },
+  {
+    "id": "chevrolet-equinox-1st-gen",
+    "family": {"id": "chevrolet-equinox", "name": "Chevrolet Equinox"},
+    "name": "Chevrolet Equinox (first generation)",
+    "aka": [
+      "Equinox LS",
+      "Equinox LT",
+      "Equinox Sport",
+      "Theta Equinox"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (CAMI Assembly, Ingersoll, Ontario, Canada)",
+    "country": "Canada",
+    "years": "2005–2009",
+    "start": 2005,
+    "end": 2009,
+    "shop": null,
+    "quick": "Chevrolet's first crossover: a Canadian-built SUV with a Chinese engine and a Japanese gearbox, sold on the then-unusual promise of a standard V6 and a back seat that slid.",
+    "body": "4-door compact crossover SUV",
+    "engine": "3.4-liter V6; 3.6-liter V6 on the Sport",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "5-speed automatic; 6-speed on the Sport",
+    "specsFor": "2008 Equinox LT, 3.4 V6, front-wheel drive",
+    "power": {"hp": 185, "note": "210 lb-ft. The 2008–2009 Sport used a 3.6 V6 with 264 hp and 250 lb-ft"},
+    "weight": {"kg": 1720, "lb": 3790, "note": "Curb weight, approximate — front-wheel drive"},
+    "zero60": {"sec": 8.5, "note": "Chevrolet claimed under 8.5 seconds with either drivetrain. The Torrent GXP, the same car with the 3.6, was reported at 6.9"},
+    "top": {"na": "No published figure"},
+    "mpg": {"na": "EPA testing methodology changed during this car's life, so published figures are not comparable across the run"},
+    "built": {"na": "GM published no Equinox-only production total"},
+    "versions": [
+      {
+        "name": "3.4 V6",
+        "detail": "185 hp and 210 lb-ft through a 5-speed Aisin automatic — standard on every Equinox for the whole run, when most rivals sold you a four"
+      },
+      {
+        "name": "Sport, 2008–2009",
+        "detail": "A 3.6-liter V6 with 264 hp and 250 lb-ft, a 6-speed automatic, stiffer suspension, a lower ride height and hydraulic steering in place of the electric system",
+        "power": {
+          "hp": 264,
+          "note": "250 lb-ft"
+        }
+      },
+      {
+        "name": "2007 update",
+        "detail": "Added standard safety equipment and a better interior — the dividing line between early and late cars"
+      },
+      {
+        "name": "Multi-Flex",
+        "detail": "The sliding rear bench, which bought either legroom or cargo space depending on which you needed that day"
+      }
+    ],
+    "story": [
+      "The first Equinox arrived for 2005 as Chevrolet's answer to a question the market had only just started asking: what if an SUV drove like a car? Built on GM's Theta architecture and related to the Pontiac Torrent, the Saturn Vue and the Suzuki XL7, it was unibody, car-like and aimed squarely at families who wanted the shape without the manners.",
+      "Its pitch was space and the V6. Every one had a 185-hp 3.4-liter when rivals were selling four-cylinders, and the Multi-Flex rear bench slid fore and aft so a buyer could choose legroom or luggage. For 2008 the Sport added a 264-hp 3.6-liter, a 6-speed, lower suspension and hydraulic steering, which made it the quick one and remains an oddity worth knowing about.",
+      "It was also unusually international for a Chevrolet. Assembly was at CAMI in Ingersoll, Ontario — the only plant in the world that built them — while the 3.4-liter V6 came from Shanghai and the Aisin 5-speed from Japan. Anyone shopping one now should start with the cooling system: degraded Dex-Cool coolant attacking the intake manifold gaskets and the head gaskets is this engine's defining and most expensive failure."
+    ],
+    "photo": {"credit": "Chevrolet", "caption": "A first-generation Chevrolet Equinox"},
+    "match": [
+      "Chevrolet Equinox",
+      "Chevy Equinox"
+    ],
+    "predecessor": null,
+    "successor": {"name": "Chevrolet Equinox (second generation)", "id": "chevrolet-equinox-2nd-gen"},
+    "alongside": [
+      {
+        "name": "Pontiac Torrent",
+        "id": null
+      },
+      {
+        "name": "Saturn Vue",
+        "id": null
+      },
+      {
+        "name": "Suzuki XL7",
+        "id": null
       }
     ]
   }

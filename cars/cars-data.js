@@ -40761,7 +40761,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive or all-wheel drive",
   "gearbox": "CVT (front-drive) or 8-speed automatic (all-wheel drive)",
   "specsFor": "2026 Equinox LT, front-wheel drive",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-equinox/",
+   "title": "The Chevrolet Equinox Buyer's Guide"
+  },
   "shop": null,
   "hp": 175,
   "kg": 1555,
@@ -40785,7 +40788,7 @@ const CARS_INDEX = [
    }
   ],
   "prev": {
-   "id": null,
+   "id": "chevrolet-equinox-3rd-gen",
    "name": "Chevrolet Equinox (third generation)"
   },
   "next": null,
@@ -47717,6 +47720,212 @@ const CARS_INDEX = [
   },
   "photo": {
    "card": "/assets/images/cars/chevrolet-traverse-2nd-gen.jpg?v=b473b582",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-equinox-2nd-gen",
+  "name": "Chevrolet Equinox (second generation)",
+  "aka": [
+   "Equinox LS",
+   "Equinox LT",
+   "Equinox LTZ",
+   "Equinox Premier",
+   "2017 Equinox"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Ingersoll, Ontario, Canada)",
+  "years": "2010–2017",
+  "start": 2010,
+  "body": "4-door compact crossover SUV",
+  "engine": "2.4-liter four; 3.6-liter V6 optional",
+  "country": "United States",
+  "quick": "The big, soft Equinox that came before the modern one — and, with the optional V6, still the most powerful and the most capable of towing that Chevrolet has ever put the name on.",
+  "articles": [
+   "can-it-stop-in-time"
+  ],
+  "latest": "2026-11-30",
+  "ownDates": [],
+  "dates": [
+   "2026-11-30"
+  ],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "6-speed automatic",
+  "specsFor": "2017 Equinox LT, 2.4 four, front-wheel drive",
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-equinox/",
+   "title": "The Chevrolet Equinox Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 182,
+  "kg": 1715,
+  "kgNote": "Curb weight, approximate — front-wheel drive",
+  "lbs": 3780,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 26,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 2.4 front-wheel drive. The V6 rated about 20"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "gmc-terrain-1st-gen",
+    "name": "GMC Terrain (first generation)"
+   }
+  ],
+  "prev": {
+   "id": "chevrolet-equinox-1st-gen",
+   "name": "Chevrolet Equinox (first generation)"
+  },
+  "next": {
+   "id": "chevrolet-equinox-3rd-gen",
+   "name": "Chevrolet Equinox (third generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-equinox-2nd-gen.jpg?v=8c438c97",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-equinox-3rd-gen",
+  "name": "Chevrolet Equinox (third generation)",
+  "aka": [
+   "Equinox L",
+   "Equinox LS",
+   "Equinox LT",
+   "Equinox Premier",
+   "Equinox RS",
+   "Equinox Diesel"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Ingersoll, Ontario, Canada; San Luis Potosí, Mexico)",
+  "years": "2018–2024",
+  "start": 2018,
+  "body": "4-door compact crossover SUV",
+  "engine": "1.5-liter turbo four; 2.0-liter turbo four; 1.6-liter turbodiesel",
+  "country": "United States",
+  "quick": "Smaller, lighter and sold in enormous numbers for 7 years. This is the Equinox the used market is actually made of — and the only one that was ever offered with a diesel.",
+  "articles": [
+   "can-it-stop-in-time"
+  ],
+  "latest": "2026-11-30",
+  "ownDates": [],
+  "dates": [
+   "2026-11-30"
+  ],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "6-speed automatic; 9-speed with the 2.0 turbo",
+  "specsFor": "2022 Equinox LT, 1.5 turbo, front-wheel drive",
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-equinox/",
+   "title": "The Chevrolet Equinox Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 170,
+  "kg": 1510,
+  "kgNote": "Curb weight, approximate — front-wheel drive",
+  "lbs": 3330,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 28,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 1.5 turbo front-wheel drive; about 26 with all-wheel drive"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "gmc-terrain-2nd-gen",
+    "name": "GMC Terrain (second generation)"
+   }
+  ],
+  "prev": {
+   "id": "chevrolet-equinox-2nd-gen",
+   "name": "Chevrolet Equinox (second generation)"
+  },
+  "next": {
+   "id": "chevrolet-equinox-4th-gen",
+   "name": "Chevrolet Equinox (fourth generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-equinox-3rd-gen.jpg?v=1eb4a95b",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-equinox-1st-gen",
+  "name": "Chevrolet Equinox (first generation)",
+  "aka": [
+   "Equinox LS",
+   "Equinox LT",
+   "Equinox Sport",
+   "Theta Equinox"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (CAMI Assembly, Ingersoll, Ontario, Canada)",
+  "years": "2005–2009",
+  "start": 2005,
+  "body": "4-door compact crossover SUV",
+  "engine": "3.4-liter V6; 3.6-liter V6 on the Sport",
+  "country": "Canada",
+  "quick": "Chevrolet's first crossover: a Canadian-built SUV with a Chinese engine and a Japanese gearbox, sold on the then-unusual promise of a standard V6 and a back seat that slid.",
+  "articles": [
+   "can-it-stop-in-time"
+  ],
+  "latest": "2026-11-30",
+  "ownDates": [],
+  "dates": [
+   "2026-11-30"
+  ],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "5-speed automatic; 6-speed on the Sport",
+  "specsFor": "2008 Equinox LT, 3.4 V6, front-wheel drive",
+  "guide": null,
+  "shop": null,
+  "hp": 185,
+  "kg": 1720,
+  "kgNote": "Curb weight, approximate — front-wheel drive",
+  "lbs": 3790,
+  "z60": {
+   "sec": 8.5,
+   "kind": null,
+   "note": "Chevrolet claimed under 8.5 seconds with either drivetrain. The Torrent GXP, the same car with the 3.6, was reported at 6.9"
+  },
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Pontiac Torrent"
+   },
+   {
+    "id": null,
+    "name": "Saturn Vue"
+   },
+   {
+    "id": null,
+    "name": "Suzuki XL7"
+   }
+  ],
+  "prev": null,
+  "next": {
+   "id": "chevrolet-equinox-2nd-gen",
+   "name": "Chevrolet Equinox (second generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-equinox-1st-gen.jpg?v=92c52fc8",
    "pos": "",
    "fit": ""
   }

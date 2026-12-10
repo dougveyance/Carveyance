@@ -4700,7 +4700,7 @@ const CARS_INDEX = [
   "alongside": [],
   "prev": null,
   "next": {
-   "id": null,
+   "id": "chevrolet-corvette-z06-c6",
    "name": "Chevrolet Corvette Z06 (C6)"
   },
   "photo": {
@@ -25724,7 +25724,7 @@ const CARS_INDEX = [
   "prev": null,
   "next": null,
   "photo": {
-   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/5/57/1992_Chevrolet_Corvette_C4_ZR-1.jpg/960px-1992_Chevrolet_Corvette_C4_ZR-1.jpg",
+   "card": "/assets/images/cars/chevrolet-corvette-zr1-c4.jpg?v=e7156302",
    "pos": "",
    "fit": ""
   }
@@ -48257,7 +48257,7 @@ const CARS_INDEX = [
    "name": "Chevrolet Corvette (C6)"
   },
   "photo": {
-   "card": "/assets/images/cars/chevrolet-corvette-c5.jpg?v=6979b5b3",
+   "card": "/assets/images/cars/chevrolet-corvette-c5.jpg?v=f1c26a33",
    "pos": "",
    "fit": ""
   }
@@ -48334,5 +48334,233 @@ const CARS_INDEX = [
    "pos": "",
    "fit": ""
   }
+ },
+ {
+  "id": "chevrolet-corvette-z06-c6",
+  "name": "Chevrolet Corvette Z06 (C6)",
+  "aka": [
+   "C6 Z06",
+   "LS7 Z06",
+   "427 Z06"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Bowling Green, Kentucky)",
+  "years": "2006–2013",
+  "start": 2006,
+  "body": "2-door, 2-seat coupe",
+  "engine": "7.0-liter LS7 V8",
+  "country": "United States",
+  "quick": "A hand-built 7.0-liter V8 on its own aluminum frame — still the largest engine of the modern Corvette era, and lighter than the car it was based on.",
+  "articles": [
+   "beauty-born-of-speed",
+   "daily-double",
+   "bright-idea",
+   "the-overachiever",
+   "the-cars-california-just-made-collectible-again",
+   "it-died-so-you-could-live",
+   "forgotten-pioneers",
+   "all-for-one"
+  ],
+  "latest": "2026-11-16",
+  "ownDates": [],
+  "dates": [
+   "2026-11-16",
+   "2026-10-27",
+   "2026-10-26",
+   "2026-09-25",
+   "2026-09-23",
+   "2026-09-01",
+   "2026-08-22",
+   "2026-07-23"
+  ],
+  "drive": "Rear-wheel drive",
+  "gearbox": "6-speed manual",
+  "specsFor": "2008 Corvette Z06, LS7",
+  "guide": null,
+  "shop": null,
+  "hp": 505,
+  "kg": 1420,
+  "kgNote": "Curb weight, approximate — about 110 lb lighter than a base C6",
+  "lbs": 3130,
+  "z60": {
+   "sec": 3.7,
+   "kind": null,
+   "note": "Period instrumented testing"
+  },
+  "top": {
+   "mph": 198,
+   "kind": null,
+   "note": "Published figure"
+  },
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": "chevrolet-corvette-c6",
+    "name": "Chevrolet Corvette (C6)"
+   }
+  ],
+  "prev": {
+   "id": "chevrolet-corvette-z06-c5",
+   "name": "Chevrolet Corvette Z06 (C5)"
+  },
+  "next": {
+   "id": null,
+   "name": "Chevrolet Corvette Z06 (C7)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-corvette-z06-c6.jpg?v=44423503",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-corvette-grand-sport-c6",
+  "name": "Chevrolet Corvette Grand Sport (C6)",
+  "aka": [
+   "C6 Grand Sport",
+   "C6 GS"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Bowling Green, Kentucky)",
+  "years": "2010–2013",
+  "start": 2010,
+  "body": "2-door, 2-seat coupe or convertible",
+  "engine": "6.2-liter LS3 V8",
+  "country": "United States",
+  "quick": "The Z06's wide body and chassis hardware with the ordinary LS3 under the hood — the same argument the C7 and C8 Grand Sports would make later, made here first.",
+  "articles": [
+   "beauty-born-of-speed",
+   "daily-double",
+   "bright-idea",
+   "the-overachiever",
+   "the-cars-california-just-made-collectible-again",
+   "it-died-so-you-could-live",
+   "forgotten-pioneers"
+  ],
+  "latest": "2026-11-16",
+  "ownDates": [],
+  "dates": [
+   "2026-11-16",
+   "2026-10-27",
+   "2026-10-26",
+   "2026-09-25",
+   "2026-09-23",
+   "2026-09-01",
+   "2026-08-22"
+  ],
+  "drive": "Rear-wheel drive",
+  "gearbox": "6-speed manual or 6-speed automatic",
+  "specsFor": "2011 Corvette Grand Sport coupe, LS3",
+  "guide": null,
+  "shop": null,
+  "hp": 430,
+  "kg": 1460,
+  "kgNote": "Curb weight, approximate",
+  "lbs": 3220,
+  "z60": {
+   "sec": 4.2,
+   "kind": null,
+   "note": "Published figures for the manual coupe"
+  },
+  "top": {
+   "mph": 190,
+   "kind": null,
+   "note": "Published figure"
+  },
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": "chevrolet-corvette-c6",
+    "name": "Chevrolet Corvette (C6)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Corvette Grand Sport (C4, 1996)"
+  },
+  "next": {
+   "id": null,
+   "name": "Chevrolet Corvette Grand Sport (C7)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-corvette-grand-sport-c6.jpg?v=966412d2",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-corvette-zr1-c6",
+  "name": "Chevrolet Corvette ZR1 (C6)",
+  "aka": [
+   "C6 ZR1",
+   "LS9 ZR1",
+   "Blue Devil"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Bowling Green, Kentucky)",
+  "years": "2009–2013",
+  "start": 2009,
+  "body": "2-door, 2-seat coupe",
+  "engine": "6.2-liter supercharged LS9 V8",
+  "country": "United States",
+  "quick": "638 supercharged horsepower, 205 mph, a carbon-fiber roof and a window in the hood so you could look at the blower. The first Corvette to cost 6 figures.",
+  "articles": [
+   "beauty-born-of-speed",
+   "daily-double",
+   "bright-idea",
+   "the-overachiever",
+   "the-cars-california-just-made-collectible-again",
+   "it-died-so-you-could-live",
+   "forgotten-pioneers"
+  ],
+  "latest": "2026-11-16",
+  "ownDates": [],
+  "dates": [
+   "2026-11-16",
+   "2026-10-27",
+   "2026-10-26",
+   "2026-09-25",
+   "2026-09-23",
+   "2026-09-01",
+   "2026-08-22"
+  ],
+  "drive": "Rear-wheel drive",
+  "gearbox": "6-speed manual",
+  "specsFor": "2010 Corvette ZR1, LS9",
+  "guide": null,
+  "shop": null,
+  "hp": 638,
+  "kg": 1520,
+  "kgNote": "Curb weight, approximate",
+  "lbs": 3350,
+  "z60": {
+   "sec": 3.4,
+   "kind": null,
+   "note": "Period instrumented testing"
+  },
+  "top": {
+   "mph": 205,
+   "kind": null,
+   "note": "Chevrolet's figure"
+  },
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": "chevrolet-corvette-c6",
+    "name": "Chevrolet Corvette (C6)"
+   }
+  ],
+  "prev": {
+   "id": "chevrolet-corvette-zr1-c4",
+   "name": "Chevrolet Corvette ZR-1 (C4)"
+  },
+  "next": {
+   "id": null,
+   "name": "Chevrolet Corvette ZR1 (C7)"
+  },
+  "photo": null
  }
 ];

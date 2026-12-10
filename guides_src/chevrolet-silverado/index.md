@@ -44,6 +44,9 @@ The earlier trucks live in the Index, card by card: the [1967–1972 Action Line
 
 The half-ton rivals have guides here: the [Ford F-150 guide](/fitdrive/guides/ford-f-150/), the [Toyota Tundra guide](/fitdrive/guides/toyota-tundra/) and the mechanical twin itself, the [GMC Sierra guide](/fitdrive/guides/gmc-sierra/) — same bones, nicer upholstery, bigger stickers. The [Ram 1500](/cars/ram-1500-dt/) card completes the half-ton set. [See the current generations side by side](/cars/compare/?ids=chevrolet-silverado-4th-gen,ford-f-series-14th-gen,toyota-tundra-xk70) with live Index data.
 
+
+[[chart:usedprice]]
+
 ## Sources
 
 - [GoodCarBadCar: Silverado US sales by year](https://www.goodcarbadcar.net/chevrolet-silverado-sales-figures/)

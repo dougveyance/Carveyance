@@ -43,3 +43,5 @@ Three things follow, and they cut in different directions.
 We have not driven either Grand Sport. Chevrolet's horsepower figures and performance estimates are manufacturer claims, and there is no meaningful record yet of long-term reliability, depreciation or real-world maintenance cost for any of it.
 
 The right editorial next step is a separate production review once independent road tests and genuine ownership history exist. Until then, this chapter is context for a used decision, not a recommendation to wait.
+
+[[chart:price]]

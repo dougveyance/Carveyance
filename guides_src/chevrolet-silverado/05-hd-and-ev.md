@@ -16,6 +16,9 @@ The Silverado EV is the other extreme: GM's Ultium skateboard wearing a bed, lau
 
 Buy the HD only if a 1500 genuinely can't — the ride and the running costs are the tax. Buy the EV if your life fits a charger and your loads fit a day's range; the 493-mile WT is the first electric truck whose number stops the conversation. Both wear the same bowtie economics: capability per dollar that embarrasses the premium brands.
 
+
+[[chart:mpg]]
+
 ## Sources
 
 - [GM: the 2025 Silverado EV's 492-mile Max Range and trim walk](https://news.gm.com/home.detail.html/Pages/news/us/en/2024/oct/1007-silveradoev.html)

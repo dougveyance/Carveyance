@@ -20,101 +20,409 @@
     "tahoe-or-suburban"
   ],
   "series": {
-    "c3old": {"name": "2017–2020, behind row 3", "color": "#9aa5b1"},
-    "c3new": {"name": "2021–2026, behind row 3", "color": "#2E6E96"},
-    "cmold": {"name": "2017–2020, rows folded", "color": "#9aa5b1"},
-    "cmnew": {"name": "2021–2026, rows folded", "color": "#2E6E96"},
-    "q53": {"name": "5.3 V8", "color": "#9aa5b1"},
-    "q62": {"name": "6.2 V8", "color": "#e05c2a"},
-    "qd1": {"name": "3.0 Duramax, 2021–2024", "color": "#4a9b8c"},
-    "qd2": {"name": "3.0 Duramax, 2025–2026", "color": "#1d7f6e"},
-    "pls": {"name": "LS", "color": "#9aa5b1"},
-    "plt": {"name": "LT", "color": "#9aa5b1"},
-    "prst": {"name": "RST", "color": "#2E6E96"},
-    "pz71": {"name": "Z71", "color": "#2E6E96"},
-    "ppre": {"name": "Premier", "color": "#e05c2a"},
-    "phc": {"name": "High Country", "color": "#e05c2a"},
-    "t18": {"name": "2018, 5.3 2WD, Max Trailering", "color": "#e05c2a"},
-    "t26m": {"name": "2026, 5.3 2WD, Max Trailering", "color": "#2E6E96"},
-    "t26s": {"name": "2026, 6.2 2WD, Max Trailering", "color": "#9aa5b1"},
-    "t26n": {"name": "2026, 5.3 2WD, no package", "color": "#9aa5b1"}
+    "c3old": {
+      "name": "2017–2020, behind row 3",
+      "color": "#9aa5b1"
+    },
+    "c3new": {
+      "name": "2021–2026, behind row 3",
+      "color": "#2E6E96"
+    },
+    "cmold": {
+      "name": "2017–2020, rows folded",
+      "color": "#9aa5b1"
+    },
+    "cmnew": {
+      "name": "2021–2026, rows folded",
+      "color": "#2E6E96"
+    },
+    "q53": {
+      "name": "5.3 V8",
+      "color": "#9aa5b1"
+    },
+    "q62": {
+      "name": "6.2 V8",
+      "color": "#e05c2a"
+    },
+    "qd1": {
+      "name": "3.0 Duramax, 2021–2024",
+      "color": "#4a9b8c"
+    },
+    "qd2": {
+      "name": "3.0 Duramax, 2025–2026",
+      "color": "#1d7f6e"
+    },
+    "pls": {
+      "name": "LS",
+      "color": "#9aa5b1"
+    },
+    "plt": {
+      "name": "LT",
+      "color": "#9aa5b1"
+    },
+    "prst": {
+      "name": "RST",
+      "color": "#2E6E96"
+    },
+    "pz71": {
+      "name": "Z71",
+      "color": "#2E6E96"
+    },
+    "ppre": {
+      "name": "Premier",
+      "color": "#e05c2a"
+    },
+    "phc": {
+      "name": "High Country",
+      "color": "#e05c2a"
+    },
+    "t18": {
+      "name": "2018, 5.3 2WD, Max Trailering",
+      "color": "#e05c2a"
+    },
+    "t26m": {
+      "name": "2026, 5.3 2WD, Max Trailering",
+      "color": "#2E6E96"
+    },
+    "t26s": {
+      "name": "2026, 6.2 2WD, Max Trailering",
+      "color": "#9aa5b1"
+    },
+    "t26n": {
+      "name": "2026, 5.3 2WD, no package",
+      "color": "#9aa5b1"
+    },
+    "up15": {
+      "name": "2015",
+      "color": "#9aa5b1"
+    },
+    "up17": {
+      "name": "2017",
+      "color": "#9aa5b1"
+    },
+    "up19": {
+      "name": "2019",
+      "color": "#9aa5b1"
+    },
+    "up20": {
+      "name": "2020",
+      "color": "#9aa5b1"
+    },
+    "up21": {
+      "name": "2021",
+      "color": "#2E6E96"
+    },
+    "up22": {
+      "name": "2022",
+      "color": "#2E6E96"
+    },
+    "up23": {
+      "name": "2023",
+      "color": "#2E6E96"
+    },
+    "up24": {
+      "name": "2024",
+      "color": "#2E6E96"
+    },
+    "up25": {
+      "name": "2025",
+      "color": "#2E6E96"
+    },
+    "up26": {
+      "name": "2026",
+      "color": "#2E6E96"
+    }
   },
   "charts": {
     "cargo": {
-      "n": 1,
+      "n": 2,
       "title": "What independent rear suspension actually bought",
       "sub": "Cargo volume, cubic feet. The number that matters is the first pair — what fits when the third row has people in it.",
       "source": "Chevrolet specifications; Edmunds measured dimensions",
       "bars": [
-        ["c3old", 15.3, "15.3 cu ft"],
-        ["c3new", 25.5, "25.5 cu ft"],
-        ["cmold", 95, "95 cu ft"],
-        ["cmnew", 122.7, "122.7 cu ft"]
+        [
+          "c3old",
+          15.3,
+          "15.3 cu ft"
+        ],
+        [
+          "c3new",
+          25.5,
+          "25.5 cu ft"
+        ],
+        [
+          "cmold",
+          95,
+          "95 cu ft"
+        ],
+        [
+          "cmnew",
+          122.7,
+          "122.7 cu ft"
+        ]
       ]
     },
     "torque": {
-      "n": 2,
+      "n": 3,
       "title": "The diesel out-pulls both V8s",
       "sub": "Peak torque, lb-ft. The 2025 Duramax update is the largest single powertrain change in the whole window.",
       "source": "Chevrolet specifications",
       "bars": [
-        ["q53", 383, "383 lb-ft"],
-        ["q62", 460, "460 lb-ft"],
-        ["qd1", 460, "460 lb-ft"],
-        ["qd2", 495, "495 lb-ft"]
+        [
+          "q53",
+          383,
+          "383 lb-ft"
+        ],
+        [
+          "q62",
+          460,
+          "460 lb-ft"
+        ],
+        [
+          "qd1",
+          460,
+          "460 lb-ft"
+        ],
+        [
+          "qd2",
+          495,
+          "495 lb-ft"
+        ]
       ]
     },
     "price": {
-      "n": 3,
+      "n": 4,
       "title": "The 2026 ladder",
       "sub": "Starting prices before the $2,795 destination charge. 4-wheel drive adds about $3,000; the Z71 has it as standard.",
       "source": "Chevrolet via US News and dealer pricing sheets, December 2026",
       "bars": [
-        ["pls", 60700, "LS - $60,700"],
-        ["plt", 63700, "LT - $63,700"],
-        ["prst", 68700, "RST - $68,700"],
-        ["pz71", 70700, "Z71 - $70,700"],
-        ["ppre", 75600, "Premier - $75,600"],
-        ["phc", 80700, "High Country - $80,700"]
+        [
+          "pls",
+          60700,
+          "LS - $60,700"
+        ],
+        [
+          "plt",
+          63700,
+          "LT - $63,700"
+        ],
+        [
+          "prst",
+          68700,
+          "RST - $68,700"
+        ],
+        [
+          "pz71",
+          70700,
+          "Z71 - $70,700"
+        ],
+        [
+          "ppre",
+          75600,
+          "Premier - $75,600"
+        ],
+        [
+          "phc",
+          80700,
+          "High Country - $80,700"
+        ]
       ]
     },
     "tow": {
-      "n": 4,
+      "n": 5,
       "title": "The newest Tahoe is not the strongest one",
       "sub": "Maximum conventional towing, pounds. The 2018 truck out-rates the 2026 — and the bigger engine rates lower than the smaller one.",
       "source": "Chevrolet 2018 Trailering Guide; 2026 Chevrolet trailering specifications",
       "bars": [
-        ["t26n", 7900, "7,900 lb"],
-        ["t26s", 8200, "8,200 lb"],
-        ["t26m", 8400, "8,400 lb"],
-        ["t18", 8600, "8,600 lb"]
+        [
+          "t26n",
+          7900,
+          "7,900 lb"
+        ],
+        [
+          "t26s",
+          8200,
+          "8,200 lb"
+        ],
+        [
+          "t26m",
+          8400,
+          "8,400 lb"
+        ],
+        [
+          "t18",
+          8600,
+          "8,600 lb"
+        ]
+      ]
+    },
+    "usedprice": {
+      "n": 1,
+      "title": "What they actually ask",
+      "sub": "Average advertised price by model year, national listings. The jump from 2020 to 2021 is about $12,000 in one model year — the new generation and its independent rear suspension, and the most expensive single step in the Chevrolet range.",
+      "source": "CarGurus national listings, December 10, 2026. Figures exclude additional dealer fees.",
+      "bars": [
+        [
+          "up15",
+          15483,
+          "2015 - $15,483"
+        ],
+        [
+          "up17",
+          19292,
+          "2017 - $19,292"
+        ],
+        [
+          "up19",
+          22900,
+          "2019 - $22,900"
+        ],
+        [
+          "up20",
+          25000,
+          "2020 - $25,000"
+        ],
+        [
+          "up21",
+          37030,
+          "2021 - $37,030"
+        ],
+        [
+          "up22",
+          41960,
+          "2022 - $41,960"
+        ],
+        [
+          "up23",
+          48146,
+          "2023 - $48,146"
+        ],
+        [
+          "up24",
+          52394,
+          "2024 - $52,394"
+        ],
+        [
+          "up25",
+          58416,
+          "2025 - $58,416"
+        ],
+        [
+          "up26",
+          70341,
+          "2026 - $70,341"
+        ]
       ]
     }
   },
   "photos": {
-    "hub-hero": {"want": "A current Tahoe outside", "credit": "Chevrolet", "alt": "A 2026 Chevrolet Tahoe Z71"},
-    "ch1-hero": {"want": "A 2021-on Tahoe", "credit": "Chevrolet", "alt": "A 2026 Chevrolet Tahoe"},
-    "ch2-hero": {"want": "A 2015-2020 Tahoe", "credit": "Chevrolet", "alt": "A 2015-2020 Chevrolet Tahoe"},
-    "ch3-hero": {"want": "A Tahoe showing its front end", "credit": "Chevrolet", "alt": "A 2026 Chevrolet Tahoe RST"},
-    "ch4-hero": {"want": "A 2021-2024 Tahoe — the L87 recall window", "credit": "Chevrolet", "alt": "A 2024 Chevrolet Tahoe"},
-    "ch5-hero": {"want": "A Tahoe towing", "credit": "Chevrolet", "alt": "A Chevrolet Tahoe towing a boat"},
-    "ch6-hero": {"want": "A Tahoe working — towing or loaded", "credit": "Chevrolet", "alt": "A Chevrolet Tahoe towing a travel trailer"},
-    "ch7-hero": {"want": "A Tahoe and a Suburban together", "credit": "Chevrolet", "alt": "A Chevrolet Tahoe beside a Chevrolet Suburban"}
+    "hub-hero": {
+      "want": "A current Tahoe outside",
+      "credit": "Chevrolet",
+      "alt": "A 2026 Chevrolet Tahoe Z71"
+    },
+    "ch1-hero": {
+      "want": "A 2021-on Tahoe",
+      "credit": "Chevrolet",
+      "alt": "A 2026 Chevrolet Tahoe"
+    },
+    "ch2-hero": {
+      "want": "A 2015-2020 Tahoe",
+      "credit": "Chevrolet",
+      "alt": "A 2015-2020 Chevrolet Tahoe"
+    },
+    "ch3-hero": {
+      "want": "A Tahoe showing its front end",
+      "credit": "Chevrolet",
+      "alt": "A 2026 Chevrolet Tahoe RST"
+    },
+    "ch4-hero": {
+      "want": "A 2021-2024 Tahoe — the L87 recall window",
+      "credit": "Chevrolet",
+      "alt": "A 2024 Chevrolet Tahoe"
+    },
+    "ch5-hero": {
+      "want": "A Tahoe towing",
+      "credit": "Chevrolet",
+      "alt": "A Chevrolet Tahoe towing a boat"
+    },
+    "ch6-hero": {
+      "want": "A Tahoe working — towing or loaded",
+      "credit": "Chevrolet",
+      "alt": "A Chevrolet Tahoe towing a travel trailer"
+    },
+    "ch7-hero": {
+      "want": "A Tahoe and a Suburban together",
+      "credit": "Chevrolet",
+      "alt": "A Chevrolet Tahoe beside a Chevrolet Suburban"
+    }
   },
   "find": {
     "picker": [
-      {"model": "Tahoe", "years": "2021–2026", "ch": "2021-2026"},
-      {"model": "Tahoe", "years": "2017–2020", "ch": "2017-2020"}
+      {
+        "model": "Tahoe",
+        "years": "2021–2026",
+        "ch": "2021-2026"
+      },
+      {
+        "model": "Tahoe",
+        "years": "2017–2020",
+        "ch": "2017-2020"
+      }
     ],
     "terms": {
-      "": ["Tahoe", "Chevy Tahoe", "full-size SUV", "3-row SUV"],
-      "2021-2026": ["independent rear suspension", "Z71", "High Country", "17.7-inch screen", "2025 refresh"],
-      "2017-2020": ["K2XX", "RST Performance", "6L80", "solid axle"],
-      "engines": ["5.3 V8", "6.2 V8", "3.0 Duramax", "L87", "L84"],
-      "the-62-problem": ["25V274", "EA26005", "L87 recall", "engine failure", "lifter"],
-      "towing-and-payload": ["Tahoe towing", "8,400 lb", "Max Trailering", "payload", "tongue weight"],
-      "used-checklist": ["used Tahoe", "Tahoe problems", "torque converter shudder", "air ride", "Magnetic Ride"],
-      "tahoe-or-suburban": ["Tahoe vs Suburban", "third row", "cargo space"]
+      "": [
+        "Tahoe",
+        "Chevy Tahoe",
+        "full-size SUV",
+        "3-row SUV"
+      ],
+      "2021-2026": [
+        "independent rear suspension",
+        "Z71",
+        "High Country",
+        "17.7-inch screen",
+        "2025 refresh"
+      ],
+      "2017-2020": [
+        "K2XX",
+        "RST Performance",
+        "6L80",
+        "solid axle"
+      ],
+      "engines": [
+        "5.3 V8",
+        "6.2 V8",
+        "3.0 Duramax",
+        "L87",
+        "L84"
+      ],
+      "the-62-problem": [
+        "25V274",
+        "EA26005",
+        "L87 recall",
+        "engine failure",
+        "lifter"
+      ],
+      "towing-and-payload": [
+        "Tahoe towing",
+        "8,400 lb",
+        "Max Trailering",
+        "payload",
+        "tongue weight"
+      ],
+      "used-checklist": [
+        "used Tahoe",
+        "Tahoe problems",
+        "torque converter shudder",
+        "air ride",
+        "Magnetic Ride"
+      ],
+      "tahoe-or-suburban": [
+        "Tahoe vs Suburban",
+        "third row",
+        "cargo space"
+      ]
     }
   }
 }

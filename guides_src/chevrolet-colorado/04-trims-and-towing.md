@@ -29,6 +29,9 @@ Properly equipped, a Colorado tows up to 7,700 lb (3,493 kg) — and the qualifi
 
 Trail Boss is the value of the range and the one most buyers should start with. Z71 is the pick if the truck is a daily first and a trail toy second. ZR2 is remarkable if you will use it and an expensive compromise if you will not — and the Bison is for people who already know exactly why they want it. WT and LT are worth real consideration now that the stronger engine is standard; just check the equipment carefully, because the gap between a well-optioned LT and a bare Trail Boss is narrower than the badges suggest.
 
+
+[[chart:tow]]
+
 ## Sources
 
 - [US News: 2026 Colorado pricing by trim](https://cars.usnews.com/cars-trucks/chevrolet/colorado)

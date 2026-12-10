@@ -63258,9 +63258,7 @@ const CARS = [
       "note": "Curb",
       "src": "https://www.edmunds.com/chevrolet/trailblazer/2026/features-specs/"
     },
-    "zero60": {
-      "na": "No sourced test"
-    },
+    "zero60": {"sec": 8.8, "kind": "tested", "note": "Car and Driver, 2024 ACTIV with the 1.3 and all-wheel drive. A 1.3 AWD has also been tested at 9.2 by MotorWeek; the 1.2 is slower, with no instrumented test published", "src": "https://www.0-60specs.com/index.php/chevrolet/trailblazer-0-60-times"},
     "top": {
       "na": "No sourced figure"
     },
@@ -63279,21 +63277,7 @@ const CARS = [
       "note": "US sales, 2020–2025",
       "src": "https://en.wikipedia.org/wiki/Chevrolet_Trailblazer_(2020)"
     },
-    "versions": [
-      {
-        "name": "1.2 turbo",
-        "detail": "Front-drive LS and LT"
-      },
-      {
-        "name": "1.3 turbo",
-        "detail": "All-wheel drive, RS and ACTIV",
-        "power": {
-          "hp": 155,
-          "note": "1.3-liter 3-cylinder",
-          "src": "https://en.wikipedia.org/wiki/Chevrolet_Trailblazer_(2020)"
-        }
-      }
-    ],
+    "versions": [{"name": "1.2 turbo", "detail": "Front-drive LS and LT", "power": {"hp": 137}, "weight": {"lb": 3029, "kg": 1374, "note": "Curb"}, "mpg": {"combined": 30, "city": 30, "hwy": 31, "unit": "mpg", "kind": "epa", "note": "1.2 front-drive"}}, {"name": "1.3 turbo", "detail": "All-wheel drive, RS and ACTIV", "power": {"hp": 155}, "zero60": {"sec": 8.8, "kind": "tested", "note": "Car and Driver, 2024 ACTIV AWD", "src": "https://www.0-60specs.com/index.php/chevrolet/trailblazer-0-60-times"}, "weight": {"lb": 3338, "kg": 1514, "note": "As tested, 1.3 AWD"}, "mpg": {"combined": 28, "city": 26, "hwy": 30, "unit": "mpg", "kind": "epa", "note": "1.3 all-wheel drive"}}],
     "predecessor": null,
     "successor": null,
     "alongside": [
@@ -75282,35 +75266,12 @@ const CARS = [
     "gearbox": "4-speed automatic",
     "specsFor": "2002 TrailBlazer, 4.2 Vortec 4200 inline-six",
     "power": {"hp": 270, "note": "At launch, with 275 lb-ft, about 90 percent of it available from 1,800 rpm. Output rose to roughly 285–295 hp later in the run"},
-    "weight": {"na": "Varies by body length and drivetrain"},
-    "zero60": {"na": "No consistently published figure"},
-    "top": {"na": "No published figure"},
-    "mpg": {"na": "16 mpg combined for the 2002 car on the testing of its day, which is not comparable with current figures"},
+    "weight": {"lb": 4652, "kg": 2110, "note": "2006 TrailBlazer SS curb weight. The 4.2 six cars are lighter", "src": "https://auto-data.net/en/chevrolet-trailblazer-i-6.0-i-v8-16v-ss-400hp-14415"},
+    "zero60": {"sec": 5.5, "kind": "tested", "note": "Car and Driver, 2006 TrailBlazer SS — the quickest TrailBlazer ever tested. The 4.2 six: 9.5 seconds for a 2002 EXT LTZ", "src": "https://www.0-60specs.com/index.php/chevrolet/trailblazer-0-60-times"},
+    "top": {"mph": 119, "kind": "tested", "note": "192 km/h for a 2006 4.2 AWD. The SS, geared and powered differently, is quoted higher but has no instrumented figure we trust", "src": "https://auto-data.net/en/chevrolet-trailblazer-i-4.2-i-24v-awd-273hp-14405"},
+    "mpg": {"combined": 16, "city": 14, "hwy": 20, "unit": "mpg", "kind": "epa", "note": "2002 4.2 six, on the EPA methodology of its day. A 2009 LT was rated 17 combined", "src": "https://www.kbb.com/chevrolet/trailblazer/2002/specs"},
     "built": {"na": "GM published no generation total"},
-    "versions": [
-      {
-        "name": "4.2 Vortec 4200 six",
-        "detail": "All-aluminum, double-overhead-cam, 24 valves and variable valve timing — the first engine in GM's Atlas family, which later produced the fours and fives used in the Colorado, Canyon and Hummer H3",
-        "power": {
-          "hp": 270
-        }
-      },
-      {
-        "name": "TrailBlazer SS, 2006–2009",
-        "detail": "The LS2 6.0-liter V8 from the Corvette family, 395 hp and 400 lb-ft through a heavy-duty 4-speed. The first SUV to wear Chevrolet's SS badge, on 20-inch flangeless wheels. Published figures vary between 390 and 395 by source and drivetrain",
-        "power": {
-          "hp": 395
-        }
-      },
-      {
-        "name": "5.3 V8",
-        "detail": "Offered on the regular TrailBlazer and dropped for 2009, when the US range was pared to LT and SS"
-      },
-      {
-        "name": "EXT",
-        "detail": "The extended, third-row version"
-      }
-    ],
+    "versions": [{"name": "4.2 Vortec 4200 six", "detail": "All-aluminum, double-overhead-cam, 24 valves and variable valve timing — the first engine in GM's Atlas family, which later produced the fours and fives used in the Colorado, Canyon and Hummer H3", "power": {"hp": 270}, "zero60": {"sec": 9.5, "kind": "tested", "note": "Car and Driver, 2002 EXT LTZ", "src": "https://www.0-60specs.com/index.php/chevrolet/trailblazer-0-60-times"}, "top": {"mph": 119, "kind": "tested", "note": "2006 4.2 AWD"}, "mpg": {"combined": 16, "city": 14, "hwy": 20, "unit": "mpg", "kind": "epa", "note": "2002, on the methodology of its day"}}, {"name": "TrailBlazer SS, 2006–2009", "detail": "The LS2 6.0-liter V8 from the Corvette family, 395 hp and 400 lb-ft through a heavy-duty 4-speed. The first SUV to wear Chevrolet's SS badge, on 20-inch flangeless wheels. Published figures vary between 390 and 395 by source and drivetrain", "power": {"hp": 395}, "zero60": {"sec": 5.5, "kind": "tested", "note": "Car and Driver", "src": "https://www.0-60specs.com/index.php/chevrolet/trailblazer-0-60-times"}, "weight": {"lb": 4652, "kg": 2110}}, {"name": "5.3 V8", "detail": "Offered on the regular TrailBlazer and dropped for 2009, when the US range was pared to LT and SS", "power": {"hp": 300, "note": "2008, the last year it was offered on the regular TrailBlazer"}}, {"name": "EXT", "detail": "The extended, third-row version. Shares the 4.2 six and 5.3 V8 of the standard-length cars"}],
     "story": [
       "Chevrolet built this to take the midsize SUV segment away from the Ford Explorer, and the notable thing about it was the absence of a V6 or a V8 in the standard car. In their place sat the Vortec 4200: an all-aluminum, twin-cam, 24-valve straight-six with variable valve timing, making 270 hp and 275 lb-ft at launch with most of the torque available from 1,800 rpm. Jeep's comparable pushrod six in the Wrangler made 190.",
       "The engine was the first of GM's Atlas family and went on to appear under the Oldsmobile Bravada, Buick Rainier, Isuzu Ascender, GMC Envoy and the Saab 9-7X. When the TrailBlazer was discontinued after 2009, the 4.2 went with it, and America lost one of its last mass-market straight-sixes.",

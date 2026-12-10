@@ -40850,7 +40850,11 @@ const CARS_INDEX = [
   "kg": 1374,
   "kgNote": "Curb",
   "lbs": 3029,
-  "z60": null,
+  "z60": {
+   "sec": 8.8,
+   "kind": "tested",
+   "note": "Car and Driver, 2024 ACTIV with the 1.3 and all-wheel drive. A 1.3 AWD has also been tested at 9.2 by MotorWeek; the 1.2 is slower, with no instrumented test published"
+  },
   "top": null,
   "mpg": {
    "combined": 30,
@@ -50294,12 +50298,27 @@ const CARS_INDEX = [
   },
   "shop": null,
   "hp": 270,
-  "kg": null,
-  "kgNote": "",
-  "lbs": null,
-  "z60": null,
-  "top": null,
-  "mpg": null,
+  "kg": 2110,
+  "kgNote": "2006 TrailBlazer SS curb weight. The 4.2 six cars are lighter",
+  "lbs": 4652,
+  "z60": {
+   "sec": 5.5,
+   "kind": "tested",
+   "note": "Car and Driver, 2006 TrailBlazer SS — the quickest TrailBlazer ever tested. The 4.2 six: 9.5 seconds for a 2002 EXT LTZ"
+  },
+  "top": {
+   "mph": 119,
+   "kind": "tested",
+   "note": "192 km/h for a 2006 4.2 AWD. The SS, geared and powered differently, is quoted higher but has no instrumented figure we trust"
+  },
+  "mpg": {
+   "combined": 16,
+   "city": 14,
+   "hwy": 20,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "2002 4.2 six, on the EPA methodology of its day. A 2009 LT was rated 17 combined"
+  },
   "built": null,
   "alongside": [
    {

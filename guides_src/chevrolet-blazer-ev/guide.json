@@ -1,0 +1,290 @@
+{
+ "id": "chevrolet-blazer-ev",
+ "make": "Chevrolet",
+ "model": "Blazer EV",
+ "years": "2024–2027",
+ "byline": "Douglas James",
+ "published": "2026-12-10",
+ "updated": "2026-12-10",
+ "cars": [
+  "chevrolet-blazer-ev"
+ ],
+ "chapters": [
+  "2024-2027",
+  "the-stop-sale",
+  "the-trims-dont-stack",
+  "space-and-seats",
+  "charging-and-software",
+  "what-it-costs-now",
+  "used-checklist"
+ ],
+ "series": {
+  "up24": {
+   "name": "2024",
+   "color": "#c0703a"
+  },
+  "up25": {
+   "name": "2025",
+   "color": "#9aa5b1"
+  },
+  "up26": {
+   "name": "2026",
+   "color": "#4a9b8c"
+  },
+  "gas24": {
+   "name": "gas 2024",
+   "color": "#7a6a55"
+  },
+  "r102": {
+   "name": "102 kWh RWD",
+   "color": "#c0703a"
+  },
+  "rfwd": {
+   "name": "85 kWh FWD",
+   "color": "#4a9b8c"
+  },
+  "rss": {
+   "name": "102 kWh SS",
+   "color": "#9aa5b1"
+  },
+  "rawd": {
+   "name": "85 kWh AWD",
+   "color": "#6fb3a6"
+  },
+  "trwd": {
+   "name": "RWD",
+   "color": "#c0703a"
+  },
+  "tfwd": {
+   "name": "FWD and AWD",
+   "color": "#4a9b8c"
+  },
+  "tss": {
+   "name": "SS",
+   "color": "#9aa5b1"
+  },
+  "pfwd": {
+   "name": "LT FWD",
+   "color": "#9aa5b1"
+  },
+  "pawd": {
+   "name": "LT/RS AWD",
+   "color": "#4a9b8c"
+  },
+  "prwd": {
+   "name": "RS RWD",
+   "color": "#6fb3a6"
+  },
+  "pss": {
+   "name": "SS",
+   "color": "#c0703a"
+  }
+ },
+ "charts": {
+  "usedprice": {
+   "n": 1,
+   "title": "A 2024 Blazer EV now asks less than a 2024 gas Blazer",
+   "sub": "Average advertised price by model year, national listings. The 2024 Blazer EV listed from $44,995 new and the SS from $65,995. It now advertises below the gas Blazer of the same year, which started at about $36,000.",
+   "source": "CarGurus national listings, December 10, 2026. Figures exclude additional dealer fees.",
+   "bars": [
+    [
+     "up24",
+     25678,
+     "2024 Blazer EV - $25,678"
+    ],
+    [
+     "gas24",
+     26888,
+     "2024 gas Blazer - $26,888"
+    ],
+    [
+     "up25",
+     30562,
+     "2025 Blazer EV - $30,562"
+    ],
+    [
+     "up26",
+     40510,
+     "2026 Blazer EV - $40,510"
+    ]
+   ]
+  },
+  "towing": {
+   "n": 2,
+   "title": "The most powerful one tows nothing",
+   "sub": "Maximum trailer weight by configuration. The 615-hp SS is rated to tow zero pounds. The 365-hp rear-drive car, which costs less and was discontinued after 2025, tows 3,500 lb.",
+   "source": "Edmunds manufacturer specifications, 2025 and 2026 model years.",
+   "bars": [
+    [
+     "tss",
+     0,
+     "SS, 615 hp - 0 lb"
+    ],
+    [
+     "tfwd",
+     1500,
+     "LT and RS, front- or all-wheel drive - 1,500 lb"
+    ],
+    [
+     "trwd",
+     3500,
+     "RS rear-wheel drive (2024-2025) - 3,500 lb"
+    ]
+   ]
+  },
+  "range": {
+   "n": 3,
+   "title": "The longest range is the one you can no longer buy new",
+   "sub": "EPA-estimated range. The 102-kWh rear-drive car leads the range table at 334 miles, and Chevrolet dropped rear-wheel drive after 2025. Every other configuration gives up between 22 and 51 miles.",
+   "source": "EPA figures via Chevrolet and Edmunds.",
+   "bars": [
+    [
+     "r102",
+     334,
+     "102 kWh rear-drive (2024-2025) - 334 miles"
+    ],
+    [
+     "rfwd",
+     312,
+     "85 kWh front-drive - 312 miles"
+    ],
+    [
+     "rss",
+     303,
+     "102 kWh SS - 303 miles"
+    ],
+    [
+     "rawd",
+     283,
+     "85 kWh all-wheel drive - 283 miles"
+    ]
+   ]
+  },
+  "power": {
+   "n": 4,
+   "title": "220 hp to 615 hp under one badge",
+   "sub": "Horsepower by configuration. The spread between the cheapest and the most expensive Blazer EV is wider than the spread across most entire model lines.",
+   "source": "Chevrolet and Edmunds specifications.",
+   "bars": [
+    [
+     "pfwd",
+     220,
+     "LT front-drive - 220 hp"
+    ],
+    [
+     "pawd",
+     300,
+     "LT and RS all-wheel drive - 300 hp"
+    ],
+    [
+     "prwd",
+     365,
+     "RS rear-drive (2024-2025) - 365 hp"
+    ],
+    [
+     "pss",
+     615,
+     "SS - 615 hp"
+    ]
+   ]
+  }
+ },
+ "photos": {
+  "hub-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Blazer EV SS"
+  },
+  "ch1-hero": {
+   "credit": "Chevrolet",
+   "alt": "A 2026 Chevrolet Blazer EV SS"
+  },
+  "ch2-hero": {
+   "credit": "Chevrolet",
+   "alt": "The dashboard and screens of a Chevrolet Blazer EV SS"
+  },
+  "ch3-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Blazer EV SS on a racetrack"
+  },
+  "ch4-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Blazer EV SS, rear three-quarter"
+  },
+  "ch5-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Blazer EV SS at a DC fast-charging station"
+  },
+  "ch6-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Blazer EV SS on a road"
+  },
+  "ch7-hero": {
+   "credit": "Chevrolet",
+   "alt": "The center screen of a Chevrolet Blazer EV SS"
+  }
+ },
+ "find": {
+  "picker": [
+   {
+    "model": "Blazer EV",
+    "years": "2024–2027",
+    "ch": "2024-2027"
+   },
+   {
+    "model": "Blazer (gas)",
+    "years": "2019–2025",
+    "ch": "the-stop-sale"
+   }
+  ],
+  "terms": {
+   "": [
+    "Blazer EV",
+    "Chevy Blazer EV",
+    "electric SUV",
+    "Ultium"
+   ],
+   "2024-2027": [
+    "2024 Blazer EV",
+    "2026 Blazer EV",
+    "LT",
+    "RS",
+    "SS",
+    "1LT",
+    "2LT"
+   ],
+   "the-stop-sale": [
+    "Blazer EV stop sale",
+    "Blazer EV software",
+    "Blazer EV problems",
+    "December 2023"
+   ],
+   "the-trims-dont-stack": [
+    "Blazer EV towing",
+    "Blazer EV SS",
+    "615 hp",
+    "rear-wheel drive"
+   ],
+   "space-and-seats": [
+    "Blazer EV cargo",
+    "59.1 cu ft",
+    "Blazer EV seats"
+   ],
+   "charging-and-software": [
+    "190 kW",
+    "NACS",
+    "Super Cruise",
+    "Apple CarPlay"
+   ],
+   "what-it-costs-now": [
+    "Blazer EV depreciation",
+    "Blazer EV used price",
+    "tax credit"
+   ],
+   "used-checklist": [
+    "Blazer EV recall",
+    "parking brake",
+    "Blazer EV battery warranty"
+   ]
+  }
+ }
+}

@@ -46,11 +46,39 @@
     "p27rs": {
       "name": "2027 RS / ACTIV",
       "color": "#e05c2a"
+    },
+    "u17": {
+      "name": "2017",
+      "color": "#9aa5b1"
+    },
+    "u19": {
+      "name": "2019",
+      "color": "#9aa5b1"
+    },
+    "u21": {
+      "name": "2021",
+      "color": "#9aa5b1"
+    },
+    "u22": {
+      "name": "2022",
+      "color": "#4a9b8c"
+    },
+    "u24": {
+      "name": "2024",
+      "color": "#2E6E96"
+    },
+    "u25": {
+      "name": "2025",
+      "color": "#2E6E96"
+    },
+    "u26": {
+      "name": "2026",
+      "color": "#2E6E96"
     }
   },
   "charts": {
     "power": {
-      "n": 1,
+      "n": 2,
       "title": "The redesign that lost horsepower",
       "sub": "Peak output by engine. The 2024 car gives up 18 hp against the final first-generation Trax, drops two cylinders, and is still the better car to own.",
       "source": "Chevrolet specifications; 2027 figure per GM Authority, October 2026",
@@ -78,7 +106,7 @@
       ]
     },
     "torque": {
-      "n": 2,
+      "n": 3,
       "title": "Torque tells the same story",
       "sub": "The 2022 car's 177 lb-ft is the high-water mark for the nameplate. What the second generation gives back in pulling power it returns in space and finish.",
       "source": "Chevrolet specifications",
@@ -101,7 +129,7 @@
       ]
     },
     "price": {
-      "n": 3,
+      "n": 4,
       "title": "The cheap one stopped being the cheapest",
       "sub": "Base price including destination. Dropping the LS trim for 2027 raised the entry point by $2,000 and cost the Trax its position near the bottom of the new-car market.",
       "source": "Kelley Blue Book, 2026 and 2027 pricing",
@@ -120,6 +148,49 @@
           "p27rs",
           28295,
           "2027 RS and ACTIV - $28,295"
+        ]
+      ]
+    },
+    "usedprice": {
+      "n": 1,
+      "title": "What they actually ask",
+      "sub": "Average advertised price by model year, national listings. There is no 2023 bar because there is no 2023 Trax — the jump from 2022 to 2024 spans a model year Chevrolet skipped, and about $4,900.",
+      "source": "CarGurus national listings, December 10, 2026. Figures exclude additional dealer fees.",
+      "bars": [
+        [
+          "u17",
+          8803,
+          "2017 - $8,803"
+        ],
+        [
+          "u19",
+          10420,
+          "2019 - $10,420"
+        ],
+        [
+          "u21",
+          12661,
+          "2021 - $12,661"
+        ],
+        [
+          "u22",
+          15000,
+          "2022 - $15,000"
+        ],
+        [
+          "u24",
+          19937,
+          "2024 - $19,937"
+        ],
+        [
+          "u25",
+          20607,
+          "2025 - $20,607"
+        ],
+        [
+          "u26",
+          22704,
+          "2026 - $22,704"
         ]
       ]
     }

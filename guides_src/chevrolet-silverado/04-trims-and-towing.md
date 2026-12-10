@@ -34,6 +34,9 @@ Properly equipped — the 6.2 or the Duramax, Max Trailering package, the right 
 
 LT 5.3 for the family default, Custom Trail Boss for the best capability-per-dollar in the lineup, LTZ 6.2 for power with comfort, High Country for the Super Cruise towing trick that actually changes long trips. The ZR2 is a toy in the best sense — cross-shop it against the Raptor and save the difference.
 
+
+[[chart:tow]]
+
 ## Sources
 
 - [US News: 2026 Silverado 1500 pricing by trim](https://cars.usnews.com/cars-trucks/chevrolet/silverado-1500)

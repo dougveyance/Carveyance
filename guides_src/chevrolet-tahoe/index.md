@@ -45,6 +45,9 @@ The Tahoe name is younger than the thing it describes — Chevrolet renamed the 
 
 The mechanical twin has its own guide — the [GMC Yukon guide](/fitdrive/guides/gmc-yukon/) covers the same vehicle with a different badge and price ladder. The longer-bodied sibling is the [Chevrolet Suburban](/cars/chevrolet-suburban-t1xx/), and [the last chapter](/fitdrive/guides/chevrolet-tahoe/tahoe-or-suburban/) is devoted to choosing between them.
 
+
+[[chart:usedprice]]
+
 ## Sources
 
 - [Chevrolet: 2026 Tahoe specifications and equipment](https://www.chevrolet.com/suvs/previous-year/tahoe)

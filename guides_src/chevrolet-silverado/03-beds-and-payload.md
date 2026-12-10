@@ -20,6 +20,9 @@ From 2021, the Multi-Flex tailgate — Chevy's version of the GMC MultiPro — f
 
 Buy the bed for the life you actually haul. The standard bed is the right default; the short bed is fine if the cargo is mostly people; the long bed is a work decision that makes its own case. Whatever the box, the payload sticker and the [trims-and-towing chapter](../trims-and-towing/) together answer the only question that matters: will this specific truck carry your specific weight.
 
+
+[[chart:power]]
+
 ## Sources
 
 - [Chevrolet: Silverado 1500 bed dimensions and Durabed](https://www.chevrolet.com/trucks/silverado/1500)

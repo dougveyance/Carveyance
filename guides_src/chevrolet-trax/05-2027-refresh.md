@@ -26,6 +26,8 @@ Chevrolet collapsed the range from five trims to three. The LS, 1RS, LT, 2RS and
 
 The consequence is financial. For 2026 the Trax had the second-lowest starting price of any new car in the United States at **$23,495** including destination. Dropping the LS means the LT becomes the entry point at **$25,495**, with RS and ACTIV both starting at **$28,295**. The Trax loses its place near the very bottom of the new-car market — not by getting more expensive in substance, but by deleting the cheapest way in.
 
+[[chart:price]]
+
 ## What this means if you are shopping used
 
 Two things, and they pull in opposite directions.

@@ -18,6 +18,8 @@ Roughly 138 hp for most of the run, and 155 hp with 177 lb-ft in the revised 202
 
 137 hp and 162 lb-ft, and the smallest engine Chevrolet sells in the United States. Three-cylinder engines have a characteristic thrum at low revs that some drivers never notice and others cannot unhear, so this is an engine to experience before buying rather than read about.
 
+[[chart:power]]
+
 Performance is adequate rather than generous. In ordinary driving — town, suburbs, moderate highway — it is entirely sufficient and the 6-speed does a decent job of keeping it in its useful range. Fully loaded, on a long climb, it is working hard. If that describes your regular use, drive one under exactly those conditions before signing, with the passengers and luggage you actually carry.
 
 ## What the service literature says, and what it does not

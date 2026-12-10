@@ -24,6 +24,9 @@ Look under the bed liner and along the bed rails for work damage — a spray-in 
 
 Buy the box for the life you actually haul. On the old truck the long bed is a genuine advantage and prices like an afterthought; on the new one the decision is made for you. Either way the door sticker, not the brochure, is the number that governs — and [the trims-and-towing chapter](../trims-and-towing/) has the rest of that math.
 
+
+[[chart:power]]
+
 ## Sources
 
 - [Chevrolet: Colorado configurations and bed dimensions](https://www.chevrolet.com/trucks/colorado)

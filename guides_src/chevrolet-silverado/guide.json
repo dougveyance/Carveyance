@@ -93,11 +93,51 @@
     "ghd": {
       "name": "Silverado HD",
       "color": "#e05c2a"
+    },
+    "up15": {
+      "name": "2015",
+      "color": "#9aa5b1"
+    },
+    "up17": {
+      "name": "2017",
+      "color": "#9aa5b1"
+    },
+    "up19": {
+      "name": "2019",
+      "color": "#4a9b8c"
+    },
+    "up20": {
+      "name": "2020",
+      "color": "#4a9b8c"
+    },
+    "up21": {
+      "name": "2021",
+      "color": "#4a9b8c"
+    },
+    "up22": {
+      "name": "2022",
+      "color": "#4a9b8c"
+    },
+    "up23": {
+      "name": "2023",
+      "color": "#2E6E96"
+    },
+    "up24": {
+      "name": "2024",
+      "color": "#2E6E96"
+    },
+    "up25": {
+      "name": "2025",
+      "color": "#2E6E96"
+    },
+    "up26": {
+      "name": "2026",
+      "color": "#2E6E96"
     }
   },
   "charts": {
     "power": {
-      "n": 1,
+      "n": 2,
       "title": "The horsepower staircase",
       "sub": "Peak output by engine, 2014 to today.",
       "source": "GM specifications",
@@ -130,7 +170,7 @@
       ]
     },
     "sales": {
-      "n": 2,
+      "n": 3,
       "title": "Half a million, every single year",
       "sub": "US Silverado sales by calendar year, HD included — no year below 520,000 since 2014.",
       "source": "GM sales reports via GoodCarBadCar",
@@ -168,7 +208,7 @@
       ]
     },
     "mpg": {
-      "n": 3,
+      "n": 4,
       "title": "EPA combined, by engine",
       "sub": "Current-generation figures — the diesel is the economy play.",
       "source": "US EPA figures",
@@ -196,7 +236,7 @@
       ]
     },
     "tow": {
-      "n": 4,
+      "n": 5,
       "title": "The family tow ladder",
       "sub": "Maximum towing, pounds, properly equipped.",
       "source": "GM specifications; Kelley Blue Book",
@@ -220,6 +260,64 @@
           "ghd",
           36000,
           "3500HD dually - 36,000 lb"
+        ]
+      ]
+    },
+    "usedprice": {
+      "n": 1,
+      "title": "What they actually ask",
+      "sub": "Average advertised price by model year, national listings. No cliff anywhere — the full-size truck market revalues steadily rather than in steps, which is why a one-year-older Silverado rarely saves what buyers expect.",
+      "source": "CarGurus national listings, December 10, 2026. Figures exclude additional dealer fees.",
+      "bars": [
+        [
+          "up15",
+          16784,
+          "2015 - $16,784"
+        ],
+        [
+          "up17",
+          20131,
+          "2017 - $20,131"
+        ],
+        [
+          "up19",
+          25205,
+          "2019 - $25,205"
+        ],
+        [
+          "up20",
+          27143,
+          "2020 - $27,143"
+        ],
+        [
+          "up21",
+          29378,
+          "2021 - $29,378"
+        ],
+        [
+          "up22",
+          32703,
+          "2022 - $32,703"
+        ],
+        [
+          "up23",
+          36354,
+          "2023 - $36,354"
+        ],
+        [
+          "up24",
+          39285,
+          "2024 - $39,285"
+        ],
+        [
+          "up25",
+          41564,
+          "2025 - $41,564"
+        ],
+        [
+          "up26",
+          46585,
+          "2026 - $46,585"
         ]
       ]
     }

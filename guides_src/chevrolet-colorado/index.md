@@ -43,6 +43,9 @@ The truck that started the nameplate lives in the Index: the [2004–2012 first 
 
 The midsize rivals have guides here: the [Toyota Tacoma guide](/fitdrive/guides/toyota-tacoma/), the [Ford Ranger guide](/fitdrive/guides/ford-ranger/) and the mechanical twin, the [GMC Canyon guide](/fitdrive/guides/gmc-canyon/) — same truck, more chrome, higher sticker. [See the current generations side by side](/cars/compare/?ids=chevrolet-colorado-3rd-gen,toyota-tacoma-4th-gen,ford-ranger-4th-gen) with live Index data.
 
+
+[[chart:usedprice]]
+
 ## Sources
 
 - [US News: 2026 Colorado trims and pricing](https://cars.usnews.com/cars-trucks/chevrolet/colorado)

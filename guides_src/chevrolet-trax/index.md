@@ -30,3 +30,6 @@ That is the whole shopping problem in one nameplate. A 2021 Trax and a 2024 Trax
 | Trims | LS, LT, Premier | LS, LT, Premier | LS, 1RS, LT, 2RS, ACTIV | LT, RS, ACTIV |
 
 There is no 2023 Chevrolet Trax in the United States. Chevrolet skipped the model year between generations, so a gap in the listings is the calendar, not a missing car.
+
+
+[[chart:usedprice]]

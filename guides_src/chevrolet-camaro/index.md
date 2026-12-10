@@ -46,3 +46,5 @@ To see it in the wider lineage, [compare the generations](/cars/?make=Chevrolet)
 ## What this guide is not
 
 This is built from Chevrolet's published specifications, the federal recall database and current market listings. Carveyance has not driven these cars back to back, and used prices here are ranges observed in listings and completed auctions rather than a claim about what any particular car is worth. On a model where a 1LE package, a track history or a transmission choice can move the number by 5 figures, a single average would mislead more than it helped.
+
+[[chart:usedprice]]

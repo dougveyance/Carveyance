@@ -73346,7 +73346,7 @@ const CARS = [
     "versions": [
       {
         "name": "Z/28 LT-1",
-        "detail": "Arrived February 26, 1970 — the car collectors call the 1970½. RPO Z28 cost $572.95 and brought the LT-1 350 at 360 hp gross, and it was the first Z/28 you could order with an automatic"
+        "detail": "Arrived February 26, 1970 — the car collectors call the 1970½. RPO Z28 cost $572.95, about $4,800 in 2026 money, and brought the LT-1 350 at 360 hp gross, and it was the first Z/28 you could order with an automatic"
       },
       {
         "name": "SS 396",
@@ -73473,7 +73473,7 @@ const CARS = [
     "versions": [
       {
         "name": "Z28 LT1",
-        "detail": "The 1993 car at 275 hp and 325 lb-ft, using the second-generation small-block. A Z28 paced the 1993 Indianapolis 500 and replicas cost $995 extra"
+        "detail": "The 1993 car at 275 hp and 325 lb-ft, using the second-generation small-block. A Z28 paced the 1993 Indianapolis 500 and replicas cost $995 extra, about $2,200 in 2026 money"
       },
       {
         "name": "Z28 LS1, from 1998",

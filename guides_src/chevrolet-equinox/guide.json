@@ -1,0 +1,121 @@
+{
+  "id": "chevrolet-equinox",
+  "make": "Chevrolet",
+  "model": "Equinox",
+  "years": "2017–2026",
+  "byline": "Douglas James",
+  "published": "2026-12-09",
+  "updated": "2026-12-09",
+  "cars": [
+    "chevrolet-equinox-2nd-gen",
+    "chevrolet-equinox-3rd-gen",
+    "chevrolet-equinox-4th-gen"
+  ],
+  "chapters": [
+    "2025-2026",
+    "the-two-year-cvt",
+    "2018-2024",
+    "engines",
+    "the-2017-question",
+    "used-checklist"
+  ],
+  "series": {
+    "y19": {"name": "2019", "color": "#9aa5b1"},
+    "y21": {"name": "2021", "color": "#9aa5b1"},
+    "y22": {"name": "2022", "color": "#2E6E96"},
+    "y23": {"name": "2023", "color": "#2E6E96"},
+    "y24": {"name": "2024", "color": "#2E6E96"},
+    "y25": {"name": "2025", "color": "#e05c2a"},
+    "y26": {"name": "2026", "color": "#e05c2a"},
+    "ed16": {"name": "1.6 diesel, 2018–2019", "color": "#4a9b8c"},
+    "e15a": {"name": "1.5 turbo, 2018–2024", "color": "#2E6E96"},
+    "e15b": {"name": "1.5 turbo, 2025–2026", "color": "#e05c2a"},
+    "e24": {"name": "2.4 four, 2017", "color": "#9aa5b1"},
+    "e20t": {"name": "2.0 turbo, 2018–2020", "color": "#4a9b8c"},
+    "e36": {"name": "3.6 V6, 2017", "color": "#9aa5b1"},
+    "t26f": {"name": "2026 front-drive", "color": "#e05c2a"},
+    "t26a": {"name": "2026 all-wheel drive", "color": "#e05c2a"},
+    "t17f": {"name": "2017 four-cylinder", "color": "#9aa5b1"},
+    "t17v": {"name": "2017 V6", "color": "#9aa5b1"},
+    "plt": {"name": "LT", "color": "#9aa5b1"},
+    "prs": {"name": "RS", "color": "#2E6E96"},
+    "pac": {"name": "ACTIV", "color": "#e05c2a"}
+  },
+  "charts": {
+    "usedprice": {
+      "n": 1,
+      "title": "What they actually ask",
+      "sub": "Average advertised price by model year, national listings. The step from 2024 to 2025 is what the redesign costs — about $3,200 for a different car underneath.",
+      "source": "CarGurus national listings, December 2026",
+      "bars": [
+        ["y19", 13321, "2019 - $13,321"],
+        ["y21", 15645, "2021 - $15,645"],
+        ["y22", 18080, "2022 - $18,080"],
+        ["y23", 20022, "2023 - $20,022"],
+        ["y24", 21847, "2024 - $21,847"],
+        ["y25", 25075, "2025 - $25,075"],
+        ["y26", 27880, "2026 - $27,880"]
+      ]
+    },
+    "power": {
+      "n": 2,
+      "title": "Six engines in 10 model years",
+      "sub": "Peak horsepower. One nameplate, one body style, and a spread of 164 hp between the weakest and the strongest — which is why the badge on the tailgate tells you almost nothing.",
+      "source": "Chevrolet specifications via Edmunds, KBB and Motor Illustrated",
+      "bars": [
+        ["ed16", 137, "137 hp"],
+        ["e15a", 170, "170 hp"],
+        ["e15b", 175, "175 hp"],
+        ["e24", 182, "182 hp"],
+        ["e20t", 252, "252 hp"],
+        ["e36", 301, "301 hp"]
+      ]
+    },
+    "tow": {
+      "n": 3,
+      "title": "The new one tows less",
+      "sub": "Maximum trailer weight, properly equipped. A 2017 four-cylinder out-tows a 2026 front-drive Equinox by nearly double, and the 2017 V6 by more than 4 times.",
+      "source": "J.D. Power, Edmunds and KBB specifications; 2017 V6 figure via CarGurus",
+      "bars": [
+        ["t26f", 800, "2026 FWD - 800 lb"],
+        ["t26a", 1500, "2026 AWD - 1,500 lb"],
+        ["t17f", 1500, "2017 2.4 - 1,500 lb"],
+        ["t17v", 3500, "2017 V6 - 3,500 lb"]
+      ]
+    },
+    "price": {
+      "n": 4,
+      "title": "The 2026 ladder",
+      "sub": "Starting prices before the $1,395 destination charge. All-wheel drive adds $2,000 to any trim — and changes the transmission, the torque and the tow rating with it.",
+      "source": "Chevrolet via Edmunds, CarWhere and Cars.com, December 2026",
+      "bars": [
+        ["plt", 28600, "LT - $28,600"],
+        ["prs", 33000, "RS - $33,000"],
+        ["pac", 33000, "ACTIV - $33,000"]
+      ]
+    }
+  },
+  "photos": {
+    "hub-hero": {"want": "A current Equinox outside", "credit": "Chevrolet", "alt": "A 2026 Chevrolet Equinox"},
+    "ch1-hero": {"want": "A 2025-on Equinox", "credit": "Chevrolet", "alt": "A 2026 Chevrolet Equinox ACTIV"},
+    "ch2-hero": {"want": "A current Equinox, front-drive if possible", "credit": "Chevrolet", "alt": "A 2026 Chevrolet Equinox ACTIV"},
+    "ch3-hero": {"want": "A 2018-2024 Equinox", "credit": "Chevrolet", "alt": "A 2018 Chevrolet Equinox"},
+    "ch4-hero": {"want": "The diesel, or any third-generation Equinox", "credit": "Chevrolet", "alt": "A 2018 Chevrolet Equinox diesel"},
+    "ch6-hero": {"want": "A third-generation Equinox for the checklist", "credit": "Chevrolet", "alt": "A 2018 Chevrolet Equinox"}
+  },
+  "find": {
+    "picker": [
+      {"model": "Equinox", "years": "2025–2026", "ch": "2025-2026"},
+      {"model": "Equinox", "years": "2018–2024", "ch": "2018-2024"}
+    ],
+    "terms": {
+      "": ["Equinox", "Chevy Equinox", "compact SUV", "crossover"],
+      "2025-2026": ["ACTIV", "RS", "175 hp", "Google Built-in", "11.3-inch screen"],
+      "the-two-year-cvt": ["CVT", "8-speed", "continuously variable", "AWD", "2027 Equinox"],
+      "2018-2024": ["1.5 turbo", "2.0 turbo", "6-speed", "third generation"],
+      "engines": ["1.5 turbo", "2.0 turbo", "1.6 diesel", "Duramax", "2.4", "3.6 V6"],
+      "the-2017-question": ["2017 Equinox", "2.4", "3.6 V6", "second generation"],
+      "used-checklist": ["used Equinox", "Equinox problems", "20V668", "23V013", "23V869", "Equinox EV recall"]
+    }
+  }
+}

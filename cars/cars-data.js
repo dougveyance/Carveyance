@@ -40728,7 +40728,11 @@ const CARS_INDEX = [
   "kg": 2109,
   "kgNote": "Curb, Trail Boss 4WD",
   "lbs": 4650,
-  "z60": null,
+  "z60": {
+   "sec": 6.1,
+   "kind": "tested",
+   "note": "2023 Trail Boss Crew Cab 4WD, 2.7 turbo. Two tests span 6.1 to 7.0"
+  },
   "top": null,
   "mpg": {
    "combined": 18,
@@ -40915,7 +40919,11 @@ const CARS_INDEX = [
   "kg": 1358,
   "kgNote": "Curb",
   "lbs": 2994,
-  "z60": null,
+  "z60": {
+   "sec": 8.5,
+   "kind": "tested",
+   "note": "Car and Driver, 2025 Trax ACTIV, 1.2 turbo front-drive. Tests of the 2024 range from 8.5 to 9.9"
+  },
   "top": null,
   "mpg": {
    "combined": 30,
@@ -41054,7 +41062,11 @@ const CARS_INDEX = [
   "kg": 2664,
   "kgNote": "Curb, RST 4WD",
   "lbs": 5873,
-  "z60": null,
+  "z60": {
+   "sec": 7.6,
+   "kind": "tested",
+   "note": "Motor Trend, 2021 Suburban Z71 4WD with the 5.3 V8. The 6.2 V8 runs 6.1"
+  },
   "top": null,
   "mpg": {
    "combined": 16,
@@ -47588,7 +47600,11 @@ const CARS_INDEX = [
   "kg": 2606,
   "kgNote": "Curb weight, approximate — LT 4WD",
   "lbs": 5745,
-  "z60": null,
+  "z60": {
+   "sec": 7.1,
+   "kind": "tested",
+   "note": "2015 Suburban LTZ 4WD, 5.3 V8. Two tests span 7.1 to 7.3"
+  },
   "top": null,
   "mpg": {
    "combined": 17,
@@ -47731,7 +47747,11 @@ const CARS_INDEX = [
   "kg": 1980,
   "kgNote": "Curb weight, approximate — front-wheel drive",
   "lbs": 4365,
-  "z60": null,
+  "z60": {
+   "sec": 6.4,
+   "kind": "tested",
+   "note": "Motor Trend, 2020 Traverse Premier front-drive, 3.6 V6. A 2018 LT ran 6.3"
+  },
   "top": null,
   "mpg": {
    "combined": 21,
@@ -47870,7 +47890,11 @@ const CARS_INDEX = [
   "kg": 1510,
   "kgNote": "Curb weight, approximate — front-wheel drive",
   "lbs": 3330,
-  "z60": null,
+  "z60": {
+   "sec": 8.0,
+   "kind": "tested",
+   "note": "Car and Driver, 2023 Equinox RS, 1.5 turbo all-wheel drive"
+  },
   "top": null,
   "mpg": {
    "combined": 28,
@@ -50251,7 +50275,11 @@ const CARS_INDEX = [
   "kg": null,
   "kgNote": "",
   "lbs": null,
-  "z60": null,
+  "z60": {
+   "sec": 9.3,
+   "kind": "tested",
+   "note": "Car and Driver, 2017 Trax Premier, 1.4 turbo front-drive. No instrumented test of the 155-hp 2022 car has been published"
+  },
   "top": null,
   "mpg": null,
   "built": null,

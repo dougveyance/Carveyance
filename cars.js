@@ -36897,28 +36897,76 @@ const CARS = [
       "na": "GM published no total for the final generation"
     },
     "versions": [
-      {
-        "name": "Eldorado",
-        "power": {"hp": 275, "note": "Northstar, base tune"},
-        "zero60": null,
-        "top": null,
-        "weight": null,
-        "detail": "275 hp Northstar from 1994; the softer car"
+     {
+      "name": "Eldorado",
+      "power": {
+       "hp": 275,
+       "note": "Northstar, base tune"
       },
-      {
-        "name": "Eldorado Touring Coupe (ETC)",
-        "power": {"hp": 300, "note": "Northstar"},
-        "weight": {"kg": 1730, "lb": 3814},
-        "zero60": {"sec": 6.4, "kind": "tested", "note": "Period test"},
-        "top": {"mph": 148, "kind": "tested", "note": "Period test"},
-        "mpg": {"combined": 18, "city": 15, "hwy": 23, "unit": "mpg", "kind": "epa", "note": "EPA, 1995 Northstar"},
-        "detail": "300 hp Northstar; 6.4 s to 60 and 148 mph in period tests"
+      "zero60": null,
+      "top": null,
+      "weight": null,
+      "detail": "275 hp Northstar from 1994; the softer car"
+     },
+     {
+      "name": "Eldorado Touring Coupe (ETC)",
+      "power": {
+       "hp": 300,
+       "note": "Northstar"
       },
-      {
-        "name": "4.9 cars",
-        "power": {"hp": 200, "note": "The pushrod 4.9"},
-        "detail": "1992–1993; 200 hp before the Northstar arrived"
+      "weight": {
+       "kg": 1730,
+       "lb": 3814
+      },
+      "zero60": {
+       "sec": 6.4,
+       "kind": "tested",
+       "note": "Period test"
+      },
+      "top": {
+       "mph": 148,
+       "kind": "tested",
+       "note": "Period test"
+      },
+      "mpg": {
+       "combined": 18,
+       "city": 15,
+       "hwy": 23,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "EPA, 1995 Northstar"
+      },
+      "detail": "300 hp Northstar; 6.4 s to 60 and 148 mph in period tests"
+     },
+     {
+      "name": "4.9 cars",
+      "power": {
+       "hp": 200,
+       "note": "The pushrod 4.9"
+      },
+      "detail": "1992–1993; 200 hp before the Northstar arrived",
+      "weight": {
+       "kg": 1635,
+       "lb": 3604,
+       "note": "4.9 V8 coupe; 0-60specs lists the 1992 car at 3,900 lb",
+       "src": "https://www.automobile-catalog.com/car/1993/333305/cadillac_eldorado.html"
+      },
+      "zero60": {
+       "sec": 8.5,
+       "kind": "tested",
+       "note": "1992 4.9 V8, 200 hp at 4,100 rpm and 275 lb-ft",
+       "src": "https://www.carspecs.us/cars/1992/cadillac/eldorado/58"
+      },
+      "mpg": {
+       "combined": 18,
+       "city": 15,
+       "hwy": 23,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "1992 Eldorado; 20 mpg observed",
+       "src": "https://www.0-60specs.com/cadillac/eldorado-0-60-times"
       }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -37155,20 +37203,32 @@ const CARS = [
       "src": "https://www.automotivehalloffame.org/sweet-v-sixteen"
     },
     "versions": [
-      {
-        "name": "Series 452/452A",
-        "detail": "1930–1931; the OHV originals, ~3,250 of the total"
+     {
+      "name": "Series 452/452A",
+      "detail": "1930–1931; the OHV originals, ~3,250 of the total"
+     },
+     {
+      "name": "452B through 452D",
+      "power": {
+       "hp": 165,
+       "note": "OHV 452"
       },
-      {
-        "name": "452B through 452D",
-        "power": {"hp": 165, "note": "OHV 452"},
-        "detail": "1932–1937; trickle production, 50-odd a year"
-      },
-      {
-        "name": "Series 90 flathead",
-        "power": {"hp": 185, "note": "7.1-liter L-head"},
-        "detail": "1938–1940; 185 hp, 497 built"
+      "detail": "1932–1937; trickle production, 50-odd a year",
+      "weight": {
+       "na": "Cadillac sold the V16 as a chassis for outside coachbuilders, so weight depended entirely on the body fitted"
       }
+     },
+     {
+      "name": "Series 90 flathead",
+      "power": {
+       "hp": 185,
+       "note": "7.1-liter L-head"
+      },
+      "detail": "1938–1940; 185 hp, 497 built",
+      "weight": {
+       "na": "Cadillac sold the V16 as a chassis for outside coachbuilders, so weight depended entirely on the body fitted"
+      }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -52183,18 +52243,26 @@ const CARS = [
       "na": "AMC published no wagon-only total"
     },
     "versions": [
-      {
-        "name": "Six",
-        "detail": "195.6-cu-in (3.2-liter) six, 127 hp, or 138 hp with a 2-barrel"
-      },
-      {
-        "name": "Rebel V8",
-        "detail": "250-cu-in (4.1-liter) V8, up to 215 hp"
-      },
-      {
-        "name": "Hardtop wagon",
-        "detail": "1956–1957 pillarless 4-door, the industry's first"
+     {
+      "name": "Six",
+      "detail": "195.6-cu-in (3.2-liter) six, 127 hp, or 138 hp with a 2-barrel"
+     },
+     {
+      "name": "Rebel V8",
+      "detail": "250-cu-in (4.1-liter) V8, up to 215 hp",
+      "power": {
+       "hp": 215,
+       "note": "250-cu-in V8, up to 215 hp",
+       "src": "https://en.wikipedia.org/wiki/Rambler_Six_and_V8"
       }
+     },
+     {
+      "name": "Hardtop wagon",
+      "detail": "1956–1957 pillarless 4-door, the industry's first",
+      "power": {
+       "na": "A body style rather than an engine: the pillarless wagon came with the same sixes and V8s as the rest of the range"
+      }
+     }
     ],
     "predecessor": {
       "name": "Nash Rambler (1950–1955)",
@@ -57445,22 +57513,88 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Pontiac_Fiero"
     },
     "versions": [
-      {
-        "name": "Formula (1988)",
-        "detail": "Notchback with the V6 and the WS6 sport suspension, 1988 only"
+     {
+      "name": "Formula (1988)",
+      "detail": "Notchback with the V6 and the WS6 sport suspension, 1988 only"
+     },
+     {
+      "name": "Base coupe and SE",
+      "detail": "Iron Duke 2.5-liter 4-cylinder, 92 hp at launch and 98 hp for 1987–1988",
+      "power": {
+       "hp": 92,
+       "note": "2.5-liter Iron Duke, 92 hp at launch and 98 hp for 1987-88",
+       "src": "https://en.wikipedia.org/wiki/Pontiac_Fiero"
       },
-      {
-        "name": "Base coupe and SE",
-        "detail": "Iron Duke 2.5-liter 4-cylinder, 92 hp at launch and 98 hp for 1987–1988"
+      "weight": {
+       "kg": 1150,
+       "lb": 2535,
+       "note": "1986 coupe; the SE is 2,555 lb",
+       "src": "https://www.automobile-catalog.com/car/1986/2847620/pontiac_fiero_coupe_2_5_liter_efi.html"
       },
-      {
-        "name": "Indy Pace Car replica (1984)",
-        "detail": "About 2,000 SE cars with the pace-car nose and trim"
+      "zero60": {
+       "sec": 11.1,
+       "kind": "estimated",
+       "note": "Period road tests put it in the mid-to-high 11s, with a quarter mile in the 18s at 74-75 mph",
+       "src": "https://www.carthrottle.com/post/w9krbd2"
       },
-      {
-        "name": "GT (1985–1988)",
-        "detail": "The 2.8-liter V6; fastback body with sail panels from 1986"
+      "mpg": {
+       "combined": 28,
+       "city": 24,
+       "hwy": 35,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "1986 2.5-liter coupe",
+       "src": "https://www.automobile-catalog.com/car/1986/2847620/pontiac_fiero_coupe_2_5_liter_efi.html"
       }
+     },
+     {
+      "name": "Indy Pace Car replica (1984)",
+      "detail": "About 2,000 SE cars with the pace-car nose and trim",
+      "power": {
+       "hp": 92,
+       "note": "The pace-car replica was an SE trim package, not an engine: 2.5-liter Iron Duke",
+       "src": "https://en.wikipedia.org/wiki/Pontiac_Fiero"
+      },
+      "weight": {
+       "na": "Pontiac published no separate figure for the 2,000 replicas; the 1986 SE is 2,555 lb"
+      },
+      "zero60": {
+       "na": "No separate instrumented run; the 2.5-liter car ran in the mid-to-high 11s"
+      },
+      "mpg": {
+       "na": "No separate EPA rating for the replica; the 2.5-liter coupe is rated 28 combined"
+      }
+     },
+     {
+      "name": "GT (1985–1988)",
+      "detail": "The 2.8-liter V6; fastback body with sail panels from 1986",
+      "power": {
+       "hp": 140,
+       "note": "2.8-liter V6, 170 lb-ft",
+       "src": "https://www.automobile-catalog.com/make/pontiac/fiero/fiero_gt/1986.html"
+      },
+      "weight": {
+       "kg": 1225,
+       "lb": 2701,
+       "note": "1986 GT base curb weight",
+       "src": "https://www.automobile-catalog.com/make/pontiac/fiero/fiero_gt/1986.html"
+      },
+      "zero60": {
+       "sec": 8.1,
+       "kind": "tested",
+       "note": "Quarter mile in the 16.3s at about 85 mph",
+       "src": "https://www.carthrottle.com/post/w9krbd2"
+      },
+      "mpg": {
+       "combined": 21,
+       "city": 18,
+       "hwy": 27,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "1986 GT automatic",
+       "src": "https://www.automobile-catalog.com/car/1986/2847935/pontiac_fiero_gt_automatic.html"
+      }
+     }
     ],
     "predecessor": null,
     "successor": {
@@ -64012,38 +64146,95 @@ const CARS = [
       "na": "Lincoln reports yearly sales rather than a cumulative total; the Navigator has run roughly 20,000–40,000 a year across its life"
     },
     "versions": [
-      {
-        "name": "First generation, 1998–2002",
-        "power": {
-          "hp": 230,
-          "note": "5.4 SOHC; 300-hp DOHC from 1999"
-        },
-        "detail": "America's first full-size luxury SUV; the 1999 DOHC raised towing to 8,500 lb"
+     {
+      "name": "First generation, 1998–2002",
+      "power": {
+       "hp": 230,
+       "note": "5.4 SOHC; 300-hp DOHC from 1999"
       },
-      {
-        "name": "Second and third generations, 2003–17",
-        "power": {
-          "hp": 300,
-          "note": "5.4 V8; 310 in later years"
-        },
-        "detail": "Independent rear suspension from 2003; the long L joined in 2007"
+      "detail": "America's first full-size luxury SUV; the 1999 DOHC raised towing to 8,500 lb"
+     },
+     {
+      "name": "Second and third generations, 2003–17",
+      "power": {
+       "hp": 300,
+       "note": "5.4 V8; 310 in later years"
       },
-      {
-        "name": "Fourth generation, 2018–24",
-        "power": {
-          "hp": 450,
-          "note": "3.5 twin-turbo V6, 10-speed"
-        },
-        "detail": "Aluminum body, 450 hp, and the Black Label era in full flower"
+      "detail": "Independent rear suspension from 2003; the long L joined in 2007",
+      "weight": {
+       "kg": 2663,
+       "lb": 5872,
+       "note": "2007 two-wheel drive; four-wheel drive is 6,035 lb",
+       "src": "https://www.thecarconnection.com/specifications/lincoln_navigator_2007"
       },
-      {
-        "name": "Fifth generation, 2025–",
-        "power": {
-          "hp": 440,
-          "note": "3.5 twin-turbo V6"
-        },
-        "detail": "New truck on the 2025 Expedition's bones, with a panoramic display across the dash"
+      "zero60": {
+       "sec": 9.0,
+       "kind": "tested",
+       "note": "2007, 300 hp from the 5.4 V8",
+       "src": "https://www.060specs.com/lincoln/navigator/2007"
+      },
+      "mpg": {
+       "combined": 15,
+       "city": 13,
+       "hwy": 18,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "2007 two-wheel drive",
+       "src": "https://www.thecarconnection.com/specifications/lincoln_navigator_2007"
       }
+     },
+     {
+      "name": "Fourth generation, 2018–24",
+      "power": {
+       "hp": 450,
+       "note": "3.5 twin-turbo V6, 10-speed"
+      },
+      "detail": "Aluminum body, 450 hp, and the Black Label era in full flower",
+      "weight": {
+       "kg": 2555,
+       "lb": 5633,
+       "note": "2022 standard wheelbase; the extended L is 5,977 lb",
+       "src": "https://www.truedelta.com/Cadillac-Escalade-vs-Lincoln-Navigator-specs-comparison,40-168,2007-2022&r=4"
+      },
+      "zero60": {
+       "na": "No instrumented run sourced for the 2018-24 truck; the 2025 claims 5.1 sec"
+      },
+      "mpg": {
+       "combined": 18,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "2018-24, 450 hp at launch and 440 from 2022",
+       "src": "https://www.consumerreports.org/cro/cars/models/used/lincoln/navigator/overview.htm"
+      }
+     },
+     {
+      "name": "Fifth generation, 2025–",
+      "power": {
+       "hp": 440,
+       "note": "3.5 twin-turbo V6"
+      },
+      "detail": "New truck on the 2025 Expedition's bones, with a panoramic display across the dash",
+      "weight": {
+       "kg": 2693,
+       "lb": 5936,
+       "note": "Standard base curb weight; four-wheel-drive trims run 6,023 to 6,149 lb",
+       "src": "https://www.cadillacmarin.com/cadillac-escalade-vs-lincoln-navigator/"
+      },
+      "zero60": {
+       "sec": 5.1,
+       "kind": "claimed",
+       "note": "Lincoln's figure; 440 hp and 510 lb-ft from the 3.5 V6",
+       "src": "https://www.cadillacmarin.com/cadillac-escalade-vs-lincoln-navigator/"
+      },
+      "mpg": {
+       "combined": 17,
+       "city": 15,
+       "hwy": 22,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.cadillacmarin.com/cadillac-escalade-vs-lincoln-navigator/"
+      }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -68739,23 +68930,64 @@ const CARS = [
     "mpg": {"combined": 21, "city": 19, "hwy": 24, "unit": "mpg", "kind": "epa", "note": "EPA, 2026 Big Horn 4WD, 3.6 V6 (via Edmunds)", "src": "https://www.edmunds.com/ram/1500/2026/features-specs/"},
     "built": {"na": "Ram reports 1500 and heavy-duty sales together"},
     "versions": [
-      {
-        "name": "3.6 V6",
-        "detail": "The base engine, with mild-hybrid eTorque"
+     {
+      "name": "3.6 V6",
+      "detail": "The base engine, with mild-hybrid eTorque"
+     },
+     {
+      "name": "3.0 Hurricane",
+      "detail": "Twin-turbo inline-6 from 2025, in 420- and 540-hp forms",
+      "power": {
+       "hp": 540,
+       "note": "High-output version",
+       "src": "https://en.wikipedia.org/wiki/Ram_1500_(DT)"
       },
-      {
-        "name": "3.0 Hurricane",
-        "detail": "Twin-turbo inline-6 from 2025, in 420- and 540-hp forms",
-        "power": {
-          "hp": 540,
-          "note": "High-output version",
-          "src": "https://en.wikipedia.org/wiki/Ram_1500_(DT)"
-        }
+      "weight": {
+       "na": "Ram publishes no separate curb weight by engine; the card figure of 4,982 lb is the crew cab"
       },
-      {
-        "name": "5.7 Hemi V8",
-        "detail": "Dropped for 2025, back for 2026"
+      "zero60": {
+       "sec": 5.0,
+       "kind": "estimated",
+       "note": "About 5 seconds in standard output and barely 4 in high output, against under 7 for the Hemi",
+       "src": "https://www.autoweb.com/2025-ram-1500-road-test-and-review"
+      },
+      "mpg": {
+       "combined": 21,
+       "city": 18,
+       "hwy": 25,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "Standard output, rear-wheel drive; 19 combined with four-wheel drive, and 15 city / 21 highway for the 540-hp high output",
+       "src": "https://www.victorvillemotors.com/cdjr-research/2026-ram-1500-engine-specs-towing-mpg/"
       }
+     },
+     {
+      "name": "5.7 Hemi V8",
+      "detail": "Dropped for 2025, back for 2026",
+      "power": {
+       "hp": 395,
+       "note": "410 lb-ft, with eTorque adding up to 130 lb-ft of launch torque",
+       "src": "https://www.victorvillemotors.com/cdjr-research/2026-ram-1500-engine-specs-towing-mpg/"
+      },
+      "weight": {
+       "na": "Ram publishes no separate curb weight by engine; the card figure of 4,982 lb is the crew cab"
+      },
+      "zero60": {
+       "sec": 6.9,
+       "kind": "estimated",
+       "note": "Under 7 seconds; the standard-output Hurricane does it in about 5",
+       "src": "https://www.autoweb.com/2025-ram-1500-road-test-and-review"
+      },
+      "mpg": {
+       "combined": 19,
+       "city": 17,
+       "hwy": 22,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "Rear-wheel drive",
+       "src": "https://pickuptrucktalk.com/2025/12/2026-ram-1500-hurricane-vs-hemi-who-wins-on-mpg/"
+      }
+     }
     ],
     "predecessor": {"name": "Ram 1500 (DS)", "id": null},
     "successor": null,
@@ -68830,18 +69062,43 @@ const CARS = [
       "na": "Ram reports 1500 and heavy-duty sales together"
     },
     "versions": [
-      {
-        "name": "6.4 Hemi V8",
-        "detail": "The standard gas engine"
+     {
+      "name": "6.4 Hemi V8",
+      "detail": "The standard gas engine"
+     },
+     {
+      "name": "6.7 Cummins",
+      "detail": "Standard- and high-output turbodiesel; ZF 8-speed from 2025",
+      "power": {
+       "hp": 430,
+       "note": "1,075 lb-ft from 2025 with the 8-speed; the 2019-24 2500 made 370 hp and 850 lb-ft",
+       "src": "https://en.wikipedia.org/wiki/Ram_Heavy_Duty_(fifth_generation)"
       },
-      {
-        "name": "6.7 Cummins",
-        "detail": "Standard- and high-output turbodiesel; ZF 8-speed from 2025"
+      "weight": {
+       "na": "Ram publishes no separate curb weight by engine; the card figure of 6,742 lb is the 2500 crew cab"
       },
-      {
-        "name": "Power Wagon",
-        "detail": "The off-road 2500, from $73,250 in 2026"
+      "zero60": {
+       "sec": 6.9,
+       "kind": "estimated",
+       "note": "Under 7 seconds for the 430-hp 2025 truck",
+       "src": "https://www.bluebonnetchryslerdodge.net/ram-2500-cummins-specs/"
       }
+     },
+     {
+      "name": "Power Wagon",
+      "detail": "The off-road 2500, from $73,250 in 2026",
+      "power": {
+       "hp": 410,
+       "note": "6.4 Hemi V8; the Cummins reached the Power Wagon for 2027",
+       "src": "https://en.wikipedia.org/wiki/Ram_Heavy_Duty_(fifth_generation)"
+      },
+      "weight": {
+       "na": "Ram publishes no separate curb weight for the Power Wagon; the 2500 crew cab is 6,742 lb"
+      },
+      "zero60": {
+       "na": "No instrumented run published for the Power Wagon, which is geared and tired for off-road use"
+      }
+     }
     ],
     "predecessor": {
       "name": "Ram Heavy Duty (2010–2018)",
@@ -74408,14 +74665,40 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Cadillac_Optiq"
     },
     "versions": [
-      {
-        "name": "Sport",
-        "detail": "From $50,600"
+     {
+      "name": "Sport",
+      "detail": "From $50,600"
+     },
+     {
+      "name": "Optiq-V",
+      "detail": "The performance version; $67,300",
+      "power": {
+       "hp": 519,
+       "note": "650 lb-ft in Velocity Max",
+       "src": "https://news.gm.com/home.detail.html/Pages/news/us/en/2025/jun/0609-optiq-v.html"
       },
-      {
-        "name": "Optiq-V",
-        "detail": "The performance version; $67,300"
+      "weight": {
+       "kg": 2491,
+       "lb": 5491,
+       "note": "A road test of the V weighed it at about 5,500 lb",
+       "src": "https://www.0-60specs.com/cadillac/optiq-0-60-times"
+      },
+      "zero60": {
+       "sec": 3.5,
+       "kind": "claimed",
+       "note": "Cadillac's figure in Velocity Max; 0-60specs has recorded 3.40 sec, with the quarter in 12.2 at 108.3 mph",
+       "src": "https://news.gm.com/home.detail.html/Pages/news/us/en/2025/jun/0609-optiq-v.html"
+      },
+      "mpg": {
+       "combined": 92,
+       "city": 103,
+       "hwy": 81,
+       "unit": "MPGe",
+       "kind": "epa",
+       "note": "278 miles of EPA range",
+       "src": "https://www.carscoops.com/2026/06/cadillac-optiq-v-review/"
       }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -74487,25 +74770,38 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Cadillac_Escalade"
     },
     "versions": [
-      {
-        "name": "6.2 V8",
-        "detail": "From $91,100"
+     {
+      "name": "6.2 V8",
+      "detail": "From $91,100"
+     },
+     {
+      "name": "Escalade-V",
+      "detail": "Supercharged V8; $168,000 for 2026",
+      "power": {
+       "hp": 682,
+       "note": "With 653 lb-ft",
+       "src": "https://en.wikipedia.org/wiki/Cadillac_Escalade"
       },
-      {
-        "name": "Escalade-V",
-        "detail": "Supercharged V8; $168,000 for 2026",
-        "power": {
-          "hp": 682,
-          "note": "With 653 lb-ft",
-          "src": "https://en.wikipedia.org/wiki/Cadillac_Escalade"
-        },
-        "zero60": {
-          "sec": 4.4,
-          "kind": "claimed",
-          "note": "Cadillac's figure",
-          "src": "https://en.wikipedia.org/wiki/Cadillac_Escalade"
-        }
+      "zero60": {
+       "sec": 4.4,
+       "kind": "claimed",
+       "note": "Cadillac's figure",
+       "src": "https://en.wikipedia.org/wiki/Cadillac_Escalade"
+      },
+      "weight": {
+       "kg": 2885,
+       "lb": 6360,
+       "note": "fastestlaps lists a slightly lower 6,281 to 6,290 lb",
+       "src": "https://www.automobile-catalog.com/car/2026/3344840/cadillac_escalade-v.html"
+      },
+      "mpg": {
+       "combined": 13,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "682 hp and 653 lb-ft from the supercharged 6.2",
+       "src": "https://www.carwhere.com/cadillac/suvs"
       }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -75813,22 +76109,34 @@ const CARS = [
     "mpg": {"na": "Predates EPA ratings"},
     "built": {"count": 286470, "kind": "official", "note": "1964–67 combined; 96,946 in 1966 alone, the muscle era's high-water mark", "src": "https://en.wikipedia.org/wiki/Pontiac_GTO"},
     "versions": [
-      {
-        "name": "1964–65",
-        "power": {
-          "hp": 348,
-          "note": "389 Tri-Power"
-        },
-        "detail": "A $295 option package that dodged GM's engine-size rules (about $3,100 in 2026 dollars)"
+     {
+      "name": "1964–65",
+      "power": {
+       "hp": 348,
+       "note": "389 Tri-Power"
       },
-      {
-        "name": "1966–67",
-        "power": {
-          "hp": 360,
-          "note": "389, then the 400"
-        },
-        "detail": "Its own model line now, with the Coke-bottle body everyone pictures"
+      "detail": "A $295 option package that dodged GM's engine-size rules (about $3,100 in 2026 dollars)"
+     },
+     {
+      "name": "1966–67",
+      "power": {
+       "hp": 360,
+       "note": "389, then the 400"
+      },
+      "detail": "Its own model line now, with the Coke-bottle body everyone pictures",
+      "weight": {
+       "kg": 1610,
+       "lb": 3550,
+       "note": "1966 hardtop; the 1967 car grew to 3,648 lb",
+       "src": "https://www.conceptcarz.com/s2345/concepts.aspx"
+      },
+      "zero60": {
+       "sec": 6.8,
+       "kind": "tested",
+       "note": "Car Life, May 1966, 389 Tri-Power; Car and Driver got 7.5 sec the same year",
+       "src": "https://web-cars.com/gto/1966_gto.php"
       }
+     }
     ],
     "predecessor": null,
     "successor": {"name": "Pontiac GTO (second generation)", "id": null},

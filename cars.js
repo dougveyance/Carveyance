@@ -1115,7 +1115,7 @@ const CARS = [
           "src": "https://www.0-60specs.com/mazda/rx-7-0-60-times"
         },
         "top": {
-          "na": "No figure on record"
+         "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
         },
         "mpg": {
           "combined": 17,
@@ -1215,7 +1215,9 @@ const CARS = [
       "note": "Motor Trend test",
       "src": "https://twinturbo.net/nissan/300zx/FAQ/stats/mtapr92.html"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 18,
       "city": 15,
@@ -1293,7 +1295,9 @@ const CARS = [
       "note": "Estimate",
       "src": "article:the-middle-child"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 17,
       "city": 15,
@@ -1776,7 +1780,9 @@ const CARS = [
       "note": "Car and Driver test",
       "src": "article:sliding-doors"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 24,
       "city": 21,
@@ -1926,7 +1932,9 @@ const CARS = [
       "note": "Car and Driver test",
       "src": "article:cheapest-car-in-the-fight"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 24,
       "city": 22,
@@ -2000,7 +2008,9 @@ const CARS = [
       "note": "Car and Driver test",
       "src": "https://www.0-60specs.com/mazda/mazdaspeed-protege-0-60-times"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 23,
       "city": 21,
@@ -2239,7 +2249,9 @@ const CARS = [
       "note": "Ford brochure",
       "src": "article:a-golden-relic"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 20,
       "city": 18,
@@ -2388,7 +2400,9 @@ const CARS = [
       "note": "Car and Driver test",
       "src": "article:ahead-of-the-applause"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 15,
       "city": 13,
@@ -2458,7 +2472,9 @@ const CARS = [
       "note": "",
       "src": "article:vehicross"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 15,
       "city": 13,
@@ -2528,7 +2544,9 @@ const CARS = [
       "note": "Car and Driver test",
       "src": "article:three-dials-and-a-swing-gate"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 15,
       "city": 14,
@@ -2612,7 +2630,9 @@ const CARS = [
       "note": "Car and Driver test",
       "src": "article:three-dials-and-a-swing-gate"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 15,
       "city": 14,
@@ -2691,7 +2711,9 @@ const CARS = [
       "note": "Car and Driver test, 1982 BRAT GL",
       "src": "https://www.0-60specs.com/subaru/brat-0-60-times"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 23,
       "city": 21,
@@ -4958,7 +4980,9 @@ const CARS = [
       "note": "Car and Driver test",
       "src": "article:daily-double"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 17,
       "city": 15,
@@ -5105,7 +5129,9 @@ const CARS = [
       "note": "Car and Driver test",
       "src": "https://motorweek.org/road_tests/2000_dodge_viper_acrprogram_1925/"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 14,
       "city": 11,
@@ -5178,7 +5204,9 @@ const CARS = [
       "note": "Car and Driver test",
       "src": "https://www.0-60specs.com/ford/mustang-0-60-times"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 14,
       "city": 12,
@@ -5253,7 +5281,9 @@ const CARS = [
       "note": "MotorWeek test",
       "src": "https://motorweek.org/road_tests/2002_chevrolet_corvette_z06_program_2115/"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 20,
       "city": 17,
@@ -5322,7 +5352,9 @@ const CARS = [
       "note": "Motor Trend test, 2002 Evolution VII",
       "src": "https://www.0-60specs.com/mitsubishi/lancer-evolution-0-60-times"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 22.6,
       "unit": "mpg",
@@ -5394,7 +5426,9 @@ const CARS = [
       "note": "Car Life test, 1964 Monza convertible with the same 110 hp 164 cu in engine and 4-speed",
       "src": "https://www.curbsideclassic.com/vintage-reviews/vintage-review-1964-corvair-monza-110-hp-4-speed-the-poor-mans-porsche-is-now-even-more-of-one-and-finally-an-explanation-for-its-exoneration-by-nhtsa"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 20.7,
       "unit": "mpg",
@@ -5534,7 +5568,9 @@ const CARS = [
       "note": "Car and Driver test",
       "src": "article:last-light"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 22,
       "city": 19,
@@ -5613,7 +5649,9 @@ const CARS = [
       "note": "MotorWeek test",
       "src": "article:last-light"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 22,
       "city": 19,
@@ -6114,7 +6152,9 @@ const CARS = [
       "note": "around",
       "src": "article:the-little-red-elephant"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "zero60": {
       "sec": 9.4,
       "kind": "tested",
@@ -6419,7 +6459,7 @@ const CARS = [
           "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times"
         },
         "top": {
-          "na": "No figure on record"
+         "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
         },
         "mpg": {
           "combined": 23,
@@ -6574,7 +6614,7 @@ const CARS = [
           "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times"
         },
         "top": {
-          "na": "No figure on record"
+         "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
         },
         "mpg": {
           "combined": 21,
@@ -6753,7 +6793,9 @@ const CARS = [
       "note": "Curb weight, 2010 US GTI 3-door, Car and Driver test car",
       "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "zero60": {
       "sec": 6.1,
       "kind": "tested",
@@ -6822,7 +6864,9 @@ const CARS = [
       "note": "Curb weight, 2015 US GTI S 5-door with Performance Pack, Car and Driver test car",
       "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "zero60": {
       "sec": 6.4,
       "kind": "claimed",
@@ -6893,7 +6937,9 @@ const CARS = [
       "note": "Curb weight, 2022 European-spec GTI, Car and Driver test car",
       "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "zero60": {
       "sec": 5.1,
       "kind": "tested",
@@ -6974,7 +7020,9 @@ const CARS = [
       "note": "Maker's figure, 0-100 km/h (62 mph), 240 GL with the same B230F engine, manual",
       "src": "https://www.encycarpedia.com/volvo/86-240-gl-saloon"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 20,
       "city": 18,
@@ -7197,7 +7245,9 @@ const CARS = [
       "note": "Estimated. CarsGuide figure for the 3.0 V6, 0-100 km/h (62 mph); Ford publishes no claim",
       "src": "https://www.carsguide.com.au/ford/everest/speed"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 27.7,
       "unit": "mpg",
@@ -7410,7 +7460,9 @@ const CARS = [
     "zero60": {
       "na": "One-off show car; no acceleration figure was ever published"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "na": "One-off show car; no fuel figure was ever published"
     },
@@ -7586,7 +7638,9 @@ const CARS = [
     "zero60": {
       "na": "One-off built for a private client; no acceleration figure was ever published"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "na": "One-off built for a private client; no fuel figure was ever published"
     },
@@ -39928,13 +39982,13 @@ const CARS = [
       "na": "Not published"
     },
     "zero60": {
-      "na": "A show car"
+     "na": "A one-off Bertone show car, never road-tested"
     },
     "top": {
-      "na": "A show car"
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
     },
     "mpg": {
-      "na": "A show car"
+     "na": "A one-off Bertone show car, never EPA-rated"
     },
     "built": {
       "count": 1,
@@ -62952,7 +63006,7 @@ const CARS = [
       "na": "A concept car, never rated"
     },
     "built": {
-      "na": "A show car"
+     "na": "A concept car, never put into production"
     },
     "predecessor": null,
     "successor": null,
@@ -74287,7 +74341,12 @@ const CARS = [
     "zero60": {"sec": 5.3, "note": "Period testing of the 1967 427 L71"},
     "top": {"mph": 140, "note": "1967 427 L71"},
     "mpg": {"na": "Predates EPA fuel economy testing"},
-    "built": {"n": 117964, "note": "Total C2 production, 1963–1967"},
+    "built": {
+     "count": 117964,
+     "approx": false,
+     "note": "1963–67: 45,546 coupes and 72,420 convertibles",
+     "src": "https://www.corvsport.com/corvette-research/corvette-production-numbers/"
+    },
     "versions": [
       {
         "name": "427 L71",
@@ -74356,7 +74415,12 @@ const CARS = [
     "zero60": {"sec": 7.0, "note": "Period testing of the 1984 L83; a 1990 ZR-1 managed about 4.2"},
     "top": {"mph": 180, "note": "ZR-1. A standard car was far slower"},
     "mpg": {"na": "EPA methodology changed repeatedly across this generation"},
-    "built": {"n": 358180, "note": "Total C4 production, 1984–1996"},
+    "built": {
+     "count": 358180,
+     "approx": false,
+     "note": "1984–96: 283,529 coupes and 74,651 convertibles",
+     "src": "https://www.corvsport.com/corvette-research/corvette-production-numbers/"
+    },
     "versions": [
       {
         "name": "L98",
@@ -74430,7 +74494,12 @@ const CARS = [
     "zero60": {"sec": 4.7, "note": "Period testing of a 1997 LS1 car; a 2002–04 Z06 managed about 3.9"},
     "top": {"mph": 171, "note": "Z06"},
     "mpg": {"na": "EPA figures from this era are not comparable with current methodology"},
-    "built": {"n": 248715, "note": "Total C5 production, 1997–2004"},
+    "built": {
+     "count": 248715,
+     "approx": false,
+     "note": "1997–2004, including the fixed-roof hardtop and Z06",
+     "src": "https://www.corvsport.com/corvette-research/corvette-production-numbers/"
+    },
     "versions": [
       {
         "name": "LS1",
@@ -74500,7 +74569,12 @@ const CARS = [
     "zero60": {"sec": 4.2, "note": "Period testing of a 2005 LS2 car; a ZR1 managed about 3.4"},
     "top": {"mph": 205, "note": "ZR1"},
     "mpg": {"na": "EPA methodology changed during this generation"},
-    "built": {"n": 215123, "note": "Total C6 production, 2005–2013"},
+    "built": {
+     "count": 215123,
+     "approx": false,
+     "note": "2005–13",
+     "src": "https://www.corvsport.com/corvette-research/corvette-production-numbers/"
+    },
     "versions": [
       {
         "name": "LS3",
@@ -74632,7 +74706,9 @@ const CARS = [
     "zero60": {"sec": 4.2, "note": "Published figures for the manual coupe"},
     "top": {"mph": 190, "note": "Published figure"},
     "mpg": {"na": "EPA methodology changed during this generation"},
-    "built": {"n": 6042, "note": "2010 model year alone — roughly half of all C6s built that year"},
+    "built": {
+     "na": "No published production total found"
+    },
     "versions": [
       {
         "name": "LS3",
@@ -74693,7 +74769,9 @@ const CARS = [
     "zero60": {"sec": 3.4, "note": "Period instrumented testing"},
     "top": {"mph": 205, "note": "Chevrolet's figure"},
     "mpg": {"na": "EPA methodology changed during this generation"},
-    "built": {"n": 1415, "note": "2009 model year; 1,577 followed in 2010 and 806 in 2011"},
+    "built": {
+     "na": "No published production total found"
+    },
     "versions": [
       {
         "name": "LS9",
@@ -75087,7 +75165,9 @@ const CARS = [
     "zero60": {"na": "Period figures vary by model year and specification"},
     "top": {"mph": 178, "note": "The 1987 car. Later versions went faster"},
     "mpg": {"na": "Predates comparable EPA methodology"},
-    "built": {"n": 497, "note": "Total B2K Callaway Twin Turbo Corvettes ordered, 1987–1991"},
+    "built": {
+     "na": "No published production total found"
+    },
     "versions": [
       {
         "name": "1987 specification",
@@ -75651,7 +75731,9 @@ const CARS = [
     "zero60": {"sec": 6.1, "note": "Period testing; the quarter mile in 14.0 seconds at 109 mph"},
     "top": {"na": "No consistently published figure"},
     "mpg": {"na": "Predates EPA testing"},
-    "built": {"n": 4475, "note": "LS6 engines built at Tonawanda in 1970, against 8,773 SS 454 Chevelles in total"},
+    "built": {
+     "na": "No published production total found"
+    },
     "versions": [
       {
         "name": "LS6",
@@ -76282,7 +76364,9 @@ const CARS = [
     "zero60": {"na": "Not a measurement anyone took in 1929"},
     "top": {"na": "No consistently published figure"},
     "mpg": {"na": "Predates EPA testing"},
-    "built": {"n": 1328605, "note": "Across ten body styles, 73,918 of them from Oshawa"},
+    "built": {
+     "na": "No published production total found"
+    },
     "versions": [
       {
         "name": "Phaeton",
@@ -76523,7 +76607,9 @@ const CARS = [
     "zero60": {"na": "No consistently published figure"},
     "top": {"na": "No published figure"},
     "mpg": {"na": "Predates EPA testing"},
-    "built": {"n": 76662, "note": "1950, the Bel Air's first year, at a base price of $1,741"},
+    "built": {
+     "na": "No published production total found"
+    },
     "versions": [
       {
         "name": "Styleline Deluxe Bel Air",
@@ -76585,7 +76671,9 @@ const CARS = [
     "zero60": {"na": "No consistently published figure"},
     "top": {"na": "No published figure"},
     "mpg": {"na": "EPA methodology from this era is not comparable with current figures"},
-    "built": {"n": 326607, "note": "All 1962 Chevy II models"},
+    "built": {
+     "na": "No published production total found"
+    },
     "versions": [
       {
         "name": "Nova 400",
@@ -76656,7 +76744,12 @@ const CARS = [
     "zero60": {"sec": 3.2, "note": "Period testing"},
     "top": {"mph": 240, "note": "231 mph with the rev limiter in place; 240.1 mph at Ehra-Lessien on 31 March 1998 with it removed"},
     "mpg": {"na": "Predates the EPA figures that would apply to a modern car of this kind"},
-    "built": {"n": 106, "note": "All variants together, of which 64 were road cars"},
+    "built": {
+     "count": 106,
+     "approx": false,
+     "note": "All variants 1992–98: 64 road cars, 28 GTR, 5 LM, 3 GT and the prototypes",
+     "src": "https://www.supercars.net/blog/all-brands/mclaren/mclaren-f1-guide/"
+    },
     "versions": [
       {
         "name": "F1 road car",
@@ -76727,7 +76820,12 @@ const CARS = [
     "zero60": {"sec": 2.7, "note": "Manufacturer figure"},
     "top": {"mph": 208, "note": "Limited by aerodynamic drag rather than power"},
     "mpg": {"na": "Not a meaningful measure for this car"},
-    "built": {"n": 500, "note": "All 500 were sold before the car was shown publicly"},
+    "built": {
+     "count": 500,
+     "approx": false,
+     "note": "Plus 75 Senna GTR, 35 Senna LM and 5 Senna GTR LM",
+     "src": "https://en.wikipedia.org/wiki/McLaren_Senna"
+    },
     "versions": [
       {
         "name": "Senna coupe",
@@ -76791,7 +76889,9 @@ const CARS = [
     "zero60": {"sec": 5.2, "note": "Period testing, which made it one of the quickest road cars in the world in 1957"},
     "top": {"mph": 149, "note": "Period figure"},
     "mpg": {"na": "Predates fuel economy testing"},
-    "built": {"n": 16, "note": "Completed in period, from a planned run cut short by the Browns Lane fire of February 1957"},
+    "built": {
+     "na": "No published production total found"
+    },
     "versions": [
       {
         "name": "XKSS",
@@ -77089,6 +77189,15 @@ const CARS = [
     "specsFor": "2025 Blazer RS, 3.6 V6, all-wheel drive",
     "power": {"hp": 308, "note": "With 270 lb-ft at 5,000 rpm. The 2.0 turbo made 228 hp and 258 lb-ft; the 2.5 four, dropped after 2021, made 193 hp", "src": "https://www.chevrolet.com/suvs/previous-year/blazer"},
     "zero60": {"sec": 6.6, "kind": "tested", "note": "Car and Driver, 2023 RS all-wheel drive. 2019 RS cars ran 6.1 to 6.3 across three tests, and a 2019 Premier ran 6.2. The 2.5 four took 8.1", "src": "https://www.0-60specs.com/chevrolet/blazer-0-60-times"},
+    "weight": {
+     "na": "No sourced curb weight; it varies widely by body and drivetrain"
+    },
+    "built": {
+     "na": "No published production total found"
+    },
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {"combined": 21, "city": 18, "hwy": 26, "unit": "mpg", "kind": "epa", "note": "V6 with all-wheel drive. The V6 front-drive car rates 22 combined; the 2.0 turbo rates 25 front-drive and 24 with all-wheel drive", "src": "https://www.fueleconomy.gov/feg/bymodel/2024_Chevrolet_Blazer.shtml"},
     "versions": [
       {
@@ -77173,6 +77282,15 @@ const CARS = [
     "specsFor": "1969 K5 Blazer, 350 four-barrel V8",
     "power": {"hp": 255, "note": "With 355 lb-ft — 50 hp up on the 302 V8 in Ford's 1969 Bronco", "src": "https://www.caranddriver.com/features/a15079063/chevrolets-k5-blazer-changed-the-world/"},
     "zero60": {"na": "No instrumented period test of a first-generation K5 has been published"},
+    "weight": {
+     "na": "No sourced curb weight; it varies widely by body and drivetrain"
+    },
+    "built": {
+     "na": "No published production total found"
+    },
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "versions": [
       {
@@ -77219,6 +77337,12 @@ const CARS = [
     "power": {"hp": 200, "note": "The high-output 4.3, with 260 lb-ft. Earlier cars made 160 hp and the engine began the decade at that figure", "src": "https://www.kbb.com/chevrolet/blazer/1995/"},
     "weight": {"lb": 3776, "kg": 1713, "note": "4-door four-wheel-drive curb weight", "src": "https://www.kbb.com/chevrolet/s10-blazer/1994/specs"},
     "zero60": {"sec": 9.1, "kind": "tested", "note": "Two tests span 9.1 to 9.4 seconds. The tested car is listed at 190 hp", "src": "https://www.0-60specs.com/chevrolet/blazer-0-60-times"},
+    "built": {
+     "na": "No published production total found"
+    },
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {"combined": 17, "city": 15, "hwy": 19, "unit": "mpg", "kind": "epa", "note": "1995 four-wheel drive, on the EPA methodology of its day", "src": "https://www.kbb.com/chevrolet/blazer/1995/"},
     "versions": [
       {

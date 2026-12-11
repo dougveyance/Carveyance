@@ -48921,7 +48921,11 @@ const CARS_INDEX = [
    "note": "1967 427 L71"
   },
   "mpg": null,
-  "built": null,
+  "built": {
+   "count": 117964,
+   "approx": false,
+   "note": "1963–67: 45,546 coupes and 72,420 convertibles"
+  },
   "alongside": [],
   "prev": {
    "id": "chevrolet-corvette-c1",
@@ -48993,7 +48997,11 @@ const CARS_INDEX = [
    "note": "ZR-1. A standard car was far slower"
   },
   "mpg": null,
-  "built": null,
+  "built": {
+   "count": 358180,
+   "approx": false,
+   "note": "1984–96: 283,529 coupes and 74,651 convertibles"
+  },
   "alongside": [
    {
     "id": "chevrolet-corvette-zr1-c4",
@@ -49073,7 +49081,11 @@ const CARS_INDEX = [
    "note": "Z06"
   },
   "mpg": null,
-  "built": null,
+  "built": {
+   "count": 248715,
+   "approx": false,
+   "note": "1997–2004, including the fixed-roof hardtop and Z06"
+  },
   "alongside": [
    {
     "id": "chevrolet-corvette-z06-c5",
@@ -49151,7 +49163,11 @@ const CARS_INDEX = [
    "note": "ZR1"
   },
   "mpg": null,
-  "built": null,
+  "built": {
+   "count": 215123,
+   "approx": false,
+   "note": "2005–13"
+  },
   "alongside": [],
   "prev": {
    "id": "chevrolet-corvette-c5",
@@ -50908,7 +50924,11 @@ const CARS_INDEX = [
    "note": "231 mph with the rev limiter in place; 240.1 mph at Ehra-Lessien on 31 March 1998 with it removed"
   },
   "mpg": null,
-  "built": null,
+  "built": {
+   "count": 106,
+   "approx": false,
+   "note": "All variants 1992–98: 64 road cars, 28 GTR, 5 LM, 3 GT and the prototypes"
+  },
   "alongside": [
    {
     "id": "mclaren-senna",
@@ -50968,7 +50988,11 @@ const CARS_INDEX = [
    "note": "Limited by aerodynamic drag rather than power"
   },
   "mpg": null,
-  "built": null,
+  "built": {
+   "count": 500,
+   "approx": false,
+   "note": "Plus 75 Senna GTR, 35 Senna LM and 5 Senna GTR LM"
+  },
   "alongside": [
    {
     "id": "mclaren-f1",

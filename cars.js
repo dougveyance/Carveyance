@@ -60005,7 +60005,27 @@ const CARS = [
     },
     {
      "name": "LT",
-     "detail": "The better-equipped cargo van. No other mechanical choice existed"
+     "detail": "The better-equipped cargo van. No other mechanical choice existed",
+     "power": {
+      "hp": 131,
+      "note": "A trim and appearance package on the same mechanical car",
+      "src": "https://www.edmunds.com/chevrolet/city-express/2018/features-specs/"
+     },
+     "weight": {
+      "kg": 1479,
+      "lb": 3260,
+      "note": "A trim and appearance package on the same mechanical car",
+      "src": "https://www.edmunds.com/chevrolet/city-express/2017/features-specs/"
+     },
+     "mpg": {
+      "combined": 25,
+      "city": 24,
+      "hwy": 26,
+      "unit": "mpg",
+      "kind": "epa",
+      "src": "https://www.kbb.com/chevrolet/city-express/2017/specs/",
+      "note": "A trim and appearance package on the same mechanical car"
+     }
     }
    ],
    "predecessor": null,
@@ -64380,7 +64400,61 @@ const CARS = [
       "note": "US sales, 2023–2025",
       "src": "https://en.wikipedia.org/wiki/Chevrolet_Blazer_EV"
     },
-    "versions": [{"name": "LT", "detail": "The volume version; 85-kWh battery", "power": {"hp": 220, "note": "Edmunds' listing", "src": "https://www.edmunds.com/chevrolet/blazer-ev/2026/features-specs/"}, "mpg": {"combined": 104, "unit": "MPGe", "kind": "epa", "note": "EPA, 2026 LT FWD; 312-mile range (via Edmunds)", "src": "https://www.edmunds.com/chevrolet/blazer-ev/2026/features-specs/"}}, {"name": "RS AWD", "detail": "Dual motors; Edmunds drove one 320 miles on a charge", "zero60": {"sec": 6.2, "kind": "tested", "note": "Edmunds test", "src": "https://www.edmunds.com/chevrolet/blazer-ev/2025/review/"}}, {"name": "SS", "detail": "The first electric Chevrolet to wear the SS badge", "power": {"hp": 615, "note": "With 650 lb-ft", "src": "https://en.wikipedia.org/wiki/Chevrolet_Blazer_EV"}}],
+    "versions": [
+     {
+      "name": "LT",
+      "detail": "The volume version; 85-kWh battery",
+      "power": {
+       "hp": 220,
+       "note": "Edmunds' listing",
+       "src": "https://www.edmunds.com/chevrolet/blazer-ev/2026/features-specs/"
+      },
+      "mpg": {
+       "combined": 104,
+       "unit": "MPGe",
+       "kind": "epa",
+       "note": "EPA, 2026 LT FWD; 312-mile range (via Edmunds)",
+       "src": "https://www.edmunds.com/chevrolet/blazer-ev/2026/features-specs/"
+      }
+     },
+     {
+      "name": "RS AWD",
+      "detail": "Dual motors; Edmunds drove one 320 miles on a charge",
+      "zero60": {
+       "sec": 6.2,
+       "kind": "tested",
+       "note": "Edmunds test",
+       "src": "https://www.edmunds.com/chevrolet/blazer-ev/2025/review/"
+      },
+      "weight": {
+       "na": "No separate curb weight published for this version"
+      },
+      "mpg": {
+       "na": "No EPA MPGe rating sourced for this trim"
+      },
+      "power": {
+       "na": "No separate output published for the RS"
+      }
+     },
+     {
+      "name": "SS",
+      "detail": "The first electric Chevrolet to wear the SS badge",
+      "power": {
+       "hp": 615,
+       "note": "With 650 lb-ft",
+       "src": "https://en.wikipedia.org/wiki/Chevrolet_Blazer_EV"
+      },
+      "weight": {
+       "na": "No separate curb weight published for this version"
+      },
+      "mpg": {
+       "na": "No EPA MPGe rating sourced for this trim"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      }
+     }
+    ],
     "predecessor": null,
     "successor": null,
     "quick": "Chevrolet's electric midsize crossover borrows the Blazer name and a sporty shape. After a rocky launch it settled into a range-focused EV, with a 615-hp SS at the top.",
@@ -64521,11 +64595,21 @@ const CARS = [
     },
     {
      "name": "Silverado 5500HD",
-     "detail": "Class 5 — 17,500–19,500 lb GVWR, from $60,685. The volume answer"
+     "detail": "Class 5 — 17,500–19,500 lb GVWR, from $60,685. The volume answer",
+     "power": {
+      "hp": 350,
+      "note": "The same Duramax and Allison as the 4500HD",
+      "src": "https://www.chevrolet.com/commercial/silverado/4500hd-5500hd-6500hd-chassis-cab"
+     }
     },
     {
      "name": "Silverado 6500HD",
-     "detail": "Class 6 — 21,000–23,500 lb GVWR, from $65,850. Maximum GCWR 37,500 lb"
+     "detail": "Class 6 — 21,000–23,500 lb GVWR, from $65,850. Maximum GCWR 37,500 lb",
+     "power": {
+      "hp": 350,
+      "note": "The same Duramax and Allison as the 4500HD",
+      "src": "https://www.chevrolet.com/commercial/silverado/4500hd-5500hd-6500hd-chassis-cab"
+     }
     }
    ],
    "predecessor": {
@@ -64624,6 +64708,17 @@ const CARS = [
       "hp": 360,
       "note": "380 lb-ft",
       "src": "https://en.wikipedia.org/wiki/GMT_K2XX"
+     },
+     "weight": {
+      "kg": 3447,
+      "lb": 7600,
+      "note": "The published figure is for the body; GM did not break curb weight out by engine"
+     },
+     "zero60": {
+      "na": "No instrumented test sourced for this version"
+     },
+     "mpg": {
+      "na": "No separate EPA rating sourced for this version"
      }
     },
     {
@@ -64633,6 +64728,17 @@ const CARS = [
       "hp": 397,
       "note": "765 lb-ft",
       "src": "https://en.wikipedia.org/wiki/GMT_K2XX"
+     },
+     "weight": {
+      "kg": 3447,
+      "lb": 7600,
+      "note": "The published figure is for the body; GM did not break curb weight out by engine"
+     },
+     "zero60": {
+      "na": "No instrumented test sourced for this version"
+     },
+     "mpg": {
+      "na": "No separate EPA rating sourced for this version"
      }
     }
    ],
@@ -64719,27 +64825,67 @@ const CARS = [
       "na": "Chevrolet folds HD sales into the Silverado total"
     },
     "versions": [
-      {
-        "name": "6.6 gas V8",
-        "detail": "The standard engine"
+     {
+      "name": "6.6 gas V8",
+      "detail": "The standard engine"
+     },
+     {
+      "name": "6.6 Duramax diesel",
+      "detail": "470 hp and 975 lb-ft from 2024",
+      "power": {
+       "hp": 470,
+       "note": "445 hp before 2024",
+       "src": "https://en.wikipedia.org/wiki/Chevrolet_Silverado"
       },
-      {
-        "name": "6.6 Duramax diesel",
-        "detail": "470 hp and 975 lb-ft from 2024",
-        "power": {
-          "hp": 470,
-          "note": "445 hp before 2024",
-          "src": "https://en.wikipedia.org/wiki/Chevrolet_Silverado"
-        }
+      "weight": {
+       "kg": 3033,
+       "lb": 6686,
+       "note": "The published figure is for the body; GM did not break curb weight out by engine",
+       "src": "https://www.edmunds.com/chevrolet/silverado-2500hd/2026/features-specs/"
       },
-      {
-        "name": "ZR2 (2024)",
-        "detail": "The off-road heavy-duty, announced in April 2023"
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
       },
-      {
-        "name": "3500HD dually",
-        "detail": "Tows up to 36,000 lb with the diesel"
+      "mpg": {
+       "na": "No separate EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "ZR2 (2024)",
+      "detail": "The off-road heavy-duty, announced in April 2023",
+      "power": {
+       "hp": 470,
+       "note": "The 470-hp Duramax",
+       "src": "https://www.edmunds.com/chevrolet/silverado-2500hd/2026/features-specs/"
+      },
+      "weight": {
+       "na": "No separate curb weight published for this version"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      }
+     },
+     {
+      "name": "3500HD dually",
+      "detail": "Tows up to 36,000 lb with the diesel",
+      "power": {
+       "hp": 401,
+       "note": "A trim or body variant on the same drivetrain",
+       "src": "https://www.edmunds.com/chevrolet/silverado-2500hd/2026/features-specs/"
+      },
+      "weight": {
+       "kg": 3033,
+       "lb": 6686,
+       "note": "A trim or body variant on the same drivetrain",
+       "src": "https://www.edmunds.com/chevrolet/silverado-2500hd/2026/features-specs/"
+      },
+      "zero60": {
+       "sec": 6.5,
+       "kind": "tested",
+       "note": "A trim or body variant on the same drivetrain",
+       "src": "https://www.motorbiscuit.com/how-the-new-chevrolet-silverado-2500-hd-performed-in-motortrends-testing/"
+      }
+     }
     ],
     "predecessor": {
       "name": "Chevrolet Silverado HD (2015–2019)",
@@ -64817,18 +64963,70 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Chevrolet_Colorado"
     },
     "versions": [
-      {
-        "name": "Trail Boss",
-        "detail": "Lifted, with all-terrain tires"
+     {
+      "name": "Trail Boss",
+      "detail": "Lifted, with all-terrain tires"
+     },
+     {
+      "name": "ZR2",
+      "detail": "The serious off-roader, from $50,700 in 2026",
+      "power": {
+       "hp": 310,
+       "note": "A trim and appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/chevrolet/colorado/2026/features-specs/"
       },
-      {
-        "name": "ZR2",
-        "detail": "The serious off-roader, from $50,700 in 2026"
+      "weight": {
+       "kg": 2109,
+       "lb": 4650,
+       "note": "A trim and appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/chevrolet/colorado/2026/features-specs/"
       },
-      {
-        "name": "Work Truck",
-        "detail": "The base truck, from $32,400 in 2026"
+      "zero60": {
+       "sec": 6.1,
+       "kind": "tested",
+       "note": "A trim and appearance package on the same mechanical car",
+       "src": "https://www.0-60specs.com/chevrolet/colorado-0-60-times"
+      },
+      "mpg": {
+       "combined": 18,
+       "city": 17,
+       "hwy": 20,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "A trim and appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/chevrolet/colorado/2026/features-specs/"
       }
+     },
+     {
+      "name": "Work Truck",
+      "detail": "The base truck, from $32,400 in 2026",
+      "power": {
+       "hp": 310,
+       "note": "A trim and appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/chevrolet/colorado/2026/features-specs/"
+      },
+      "weight": {
+       "kg": 2109,
+       "lb": 4650,
+       "note": "A trim and appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/chevrolet/colorado/2026/features-specs/"
+      },
+      "zero60": {
+       "sec": 6.1,
+       "kind": "tested",
+       "note": "A trim and appearance package on the same mechanical car",
+       "src": "https://www.0-60specs.com/chevrolet/colorado-0-60-times"
+      },
+      "mpg": {
+       "combined": 18,
+       "city": 17,
+       "hwy": 20,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "A trim and appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/chevrolet/colorado/2026/features-specs/"
+      }
+     }
     ],
     "predecessor": {"name": "Chevrolet Colorado (second generation)", "id": "chevrolet-colorado-2nd-gen"},
     "successor": null,
@@ -64904,18 +65102,70 @@ const CARS = [
       "na": "Chevrolet reports sales for all Equinox models together"
     },
     "versions": [
-      {
-        "name": "LT",
-        "detail": "From $28,600 in 2026, before the $1,395 destination charge"
+     {
+      "name": "LT",
+      "detail": "From $28,600 in 2026, before the $1,395 destination charge"
+     },
+     {
+      "name": "ACTIV",
+      "detail": "All-terrain tires and its own front end",
+      "power": {
+       "hp": 175,
+       "note": "A trim and appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/chevrolet/equinox/2026/features-specs/"
       },
-      {
-        "name": "ACTIV",
-        "detail": "All-terrain tires and its own front end"
+      "weight": {
+       "kg": 1555,
+       "lb": 3428,
+       "note": "A trim and appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/chevrolet/equinox/2026/features-specs/"
       },
-      {
-        "name": "RS",
-        "detail": "The sporty-looking trim"
+      "zero60": {
+       "sec": 8.9,
+       "kind": "tested",
+       "note": "A trim and appearance package on the same mechanical car",
+       "src": "https://motorweek.org/road-tests/2025-chevrolet-equinox/"
+      },
+      "mpg": {
+       "combined": 27,
+       "city": 26,
+       "hwy": 29,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "A trim and appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/chevrolet/equinox/2026/features-specs/"
       }
+     },
+     {
+      "name": "RS",
+      "detail": "The sporty-looking trim",
+      "power": {
+       "hp": 175,
+       "note": "A trim and appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/chevrolet/equinox/2026/features-specs/"
+      },
+      "weight": {
+       "kg": 1555,
+       "lb": 3428,
+       "note": "A trim and appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/chevrolet/equinox/2026/features-specs/"
+      },
+      "zero60": {
+       "sec": 8.9,
+       "kind": "tested",
+       "note": "A trim and appearance package on the same mechanical car",
+       "src": "https://motorweek.org/road-tests/2025-chevrolet-equinox/"
+      },
+      "mpg": {
+       "combined": 27,
+       "city": 26,
+       "hwy": 29,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "A trim and appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/chevrolet/equinox/2026/features-specs/"
+      }
+     }
     ],
     "predecessor": {
       "name": "Chevrolet Equinox (third generation)",
@@ -65298,29 +65548,58 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Chevrolet_Tahoe"
     },
     "versions": [
-      {
-        "name": "5.3 V8",
-        "detail": "The standard engine"
+     {
+      "name": "5.3 V8",
+      "detail": "The standard engine"
+     },
+     {
+      "name": "3.0 Duramax",
+      "detail": "305 hp and 495 lb-ft from 2025",
+      "power": {
+       "hp": 305,
+       "note": "277 hp before 2025",
+       "src": "https://en.wikipedia.org/wiki/Chevrolet_Tahoe"
       },
-      {
-        "name": "3.0 Duramax",
-        "detail": "305 hp and 495 lb-ft from 2025",
-        "power": {
-          "hp": 305,
-          "note": "277 hp before 2025",
-          "src": "https://en.wikipedia.org/wiki/Chevrolet_Tahoe"
-        },
-        "zero60": {
-          "sec": 7.5,
-          "kind": "tested",
-          "note": "Edmunds test",
-          "src": "https://www.edmunds.com/chevrolet/tahoe/2025/review/"
-        }
+      "zero60": {
+       "na": "No instrumented test sourced for this engine"
       },
-      {
-        "name": "6.2 V8",
-        "detail": "Standard on the High Country"
+      "mpg": {
+       "combined": 22,
+       "city": 20,
+       "hwy": 26,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "Four-wheel drive; the rear-drive version is rated 24 combined",
+       "src": "https://www.southcarolinachevy.com/how-much-does-a-chevrolet-tahoe-weigh/"
+      },
+      "weight": {
+       "na": "No separate curb weight published for this engine"
       }
+     },
+     {
+      "name": "6.2 V8",
+      "detail": "Standard on the High Country",
+      "mpg": {
+       "combined": 16,
+       "city": 14,
+       "hwy": 18,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "Four-wheel drive, premium recommended",
+       "src": "https://www.southcarolinachevy.com/how-much-does-a-chevrolet-tahoe-weigh/"
+      },
+      "weight": {
+       "na": "No separate curb weight published for this engine"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this engine"
+      },
+      "power": {
+       "hp": 420,
+       "note": "420 hp and 460 lb-ft",
+       "src": "https://www.edmunds.com/chevrolet/tahoe/2026/features-specs/"
+      }
+     }
     ],
     "predecessor": {
       "name": "Chevrolet Tahoe (K2XX)",
@@ -65414,26 +65693,56 @@ const CARS = [
     ],
     "quick": "The long-wheelbase version of the Tahoe, and the latest in a line of Suburbans that goes back to the 1930s. It carries 8 people and their luggage without anyone having to choose.",
     "versions": [
-      {
-        "name": "5.3 V8",
-        "detail": "355 hp and 383 lb-ft with a 10-speed automatic — the sensible center of the range"
+     {
+      "name": "5.3 V8",
+      "detail": "355 hp and 383 lb-ft with a 10-speed automatic — the sensible center of the range"
+     },
+     {
+      "name": "6.2 V8",
+      "detail": "420 hp and 460 lb-ft, premium fuel recommended. On 2021–2024 cars this is the L87, which carries recall 25V274 and a federal investigation",
+      "power": {
+       "hp": 420,
+       "note": "6.2 EcoTec3 L87; 460 lb-ft"
       },
-      {
-        "name": "6.2 V8",
-        "detail": "420 hp and 460 lb-ft, premium fuel recommended. On 2021–2024 cars this is the L87, which carries recall 25V274 and a federal investigation",
-        "power": {
-          "hp": 420,
-          "note": "6.2 EcoTec3 L87; 460 lb-ft"
-        }
+      "mpg": {
+       "combined": 16,
+       "city": 14,
+       "hwy": 18,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "Four-wheel drive, premium recommended",
+       "src": "https://www.southcarolinachevy.com/how-much-does-a-chevrolet-tahoe-weigh/"
       },
-      {
-        "name": "3.0 Duramax",
-        "detail": "277 hp and 460 lb-ft through 2024; 305 hp and 495 lb-ft from 2025, which is more torque than either V8",
-        "power": {
-          "hp": 305,
-          "note": "3.0 Duramax, 2025 on; 495 lb-ft"
-        }
+      "weight": {
+       "na": "No separate curb weight published for this engine"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this engine"
       }
+     },
+     {
+      "name": "3.0 Duramax",
+      "detail": "277 hp and 460 lb-ft through 2024; 305 hp and 495 lb-ft from 2025, which is more torque than either V8",
+      "power": {
+       "hp": 305,
+       "note": "3.0 Duramax, 2025 on; 495 lb-ft"
+      },
+      "mpg": {
+       "combined": 22,
+       "city": 20,
+       "hwy": 26,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "Four-wheel drive; the rear-drive version is rated 24 combined",
+       "src": "https://www.southcarolinachevy.com/how-much-does-a-chevrolet-tahoe-weigh/"
+      },
+      "weight": {
+       "na": "No separate curb weight published for this engine"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this engine"
+      }
+     }
     ],
     "story": [
       "The Suburban is the Tahoe stretched, and since the 2021 model year that has meant the same independent rear suspension, lower floor and big third row, plus far more space behind it. Engines are shared with the Tahoe: a 355-hp 5.3-liter V8, a 6.2-liter V8 on the High Country, and the 3.0-liter Duramax diesel, all through a 10-speed automatic. It is a big vehicle by any measure, and a 4WD RST weighs 2,664 kg (5,873 lb).",
@@ -65504,22 +65813,100 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Chevrolet_Traverse"
     },
     "versions": [
-      {
-        "name": "LT",
-        "detail": "From $40,800 in 2026"
+     {
+      "name": "LT",
+      "detail": "From $40,800 in 2026"
+     },
+     {
+      "name": "Z71",
+      "detail": "All-wheel drive, all-terrain tires and off-road suspension",
+      "power": {
+       "hp": 328,
+       "note": "A trim and appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/chevrolet/traverse/2026/features-specs/"
       },
-      {
-        "name": "Z71",
-        "detail": "All-wheel drive, all-terrain tires and off-road suspension"
+      "weight": {
+       "kg": 2043,
+       "lb": 4504,
+       "note": "A trim and appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/chevrolet/traverse/2026/features-specs/"
       },
-      {
-        "name": "RS",
-        "detail": "The sportiest-looking trim"
+      "zero60": {
+       "sec": 7.4,
+       "kind": "tested",
+       "note": "A trim and appearance package on the same mechanical car",
+       "src": "https://carbuzz.com/quickest-cars-we-tested-2024-from-0-60/"
       },
-      {
-        "name": "High Country",
-        "detail": "The luxury trim"
+      "mpg": {
+       "combined": 22,
+       "city": 20,
+       "hwy": 26,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "A trim and appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/chevrolet/traverse/2026/features-specs/"
       }
+     },
+     {
+      "name": "RS",
+      "detail": "The sportiest-looking trim",
+      "power": {
+       "hp": 328,
+       "note": "A trim and appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/chevrolet/traverse/2026/features-specs/"
+      },
+      "weight": {
+       "kg": 2043,
+       "lb": 4504,
+       "note": "A trim and appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/chevrolet/traverse/2026/features-specs/"
+      },
+      "zero60": {
+       "sec": 7.4,
+       "kind": "tested",
+       "note": "A trim and appearance package on the same mechanical car",
+       "src": "https://carbuzz.com/quickest-cars-we-tested-2024-from-0-60/"
+      },
+      "mpg": {
+       "combined": 22,
+       "city": 20,
+       "hwy": 26,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "A trim and appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/chevrolet/traverse/2026/features-specs/"
+      }
+     },
+     {
+      "name": "High Country",
+      "detail": "The luxury trim",
+      "power": {
+       "hp": 328,
+       "note": "A trim and appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/chevrolet/traverse/2026/features-specs/"
+      },
+      "weight": {
+       "kg": 2043,
+       "lb": 4504,
+       "note": "A trim and appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/chevrolet/traverse/2026/features-specs/"
+      },
+      "zero60": {
+       "sec": 7.4,
+       "kind": "tested",
+       "note": "A trim and appearance package on the same mechanical car",
+       "src": "https://carbuzz.com/quickest-cars-we-tested-2024-from-0-60/"
+      },
+      "mpg": {
+       "combined": 22,
+       "city": 20,
+       "hwy": 26,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "A trim and appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/chevrolet/traverse/2026/features-specs/"
+      }
+     }
     ],
     "predecessor": {
       "name": "Chevrolet Traverse (second generation)",
@@ -72543,66 +72930,86 @@ const CARS = [
     "mpg": {"combined": 17, "unit": "mpg", "kind": "epa", "note": "5.3 4x4; the Duramax diesel rates up to 26"},
     "built": {"na": "Built in Fort Wayne and Silao; GM reports F-Series-chasing volumes but no generation total"},
     "versions": [
-      {
-        "name": "LT / RST / LTZ / High Country",
-        "power": {
-          "hp": 355,
-          "note": "5.3 EcoTec3 V8"
-        },
-        "detail": "The volume middle; the optional 420-hp 6.2 tows up to 13,300 lb (6,033 kg) and the 3.0 Duramax diesel rates up to 26 mpg"
+     {
+      "name": "LT / RST / LTZ / High Country",
+      "power": {
+       "hp": 355,
+       "note": "5.3 EcoTec3 V8"
       },
-      {
-        "name": "WT / Custom",
-        "power": {
-          "hp": 310,
-          "note": "2.7 Turbo High-Output, 430 lb-ft from 2022"
-        },
-        "detail": "The work end; the turbo 4 tows up to 9,500 lb (4,309 kg)",
-        "mpg": {
-          "combined": 20,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "2.7 Turbo, 2WD; 19 with 4x4"
-        },
-        "weight": {
-          "kg": 2132,
-          "lb": 4700,
-          "note": "Curb weight, double cab 2WD, approximate"
-        }
+      "detail": "The volume middle; the optional 420-hp 6.2 tows up to 13,300 lb (6,033 kg) and the 3.0 Duramax diesel rates up to 26 mpg"
+     },
+     {
+      "name": "WT / Custom",
+      "power": {
+       "hp": 310,
+       "note": "2.7 Turbo High-Output, 430 lb-ft from 2022"
       },
-      {
-        "name": "Trail Boss",
-        "power": {
-          "hp": 355,
-          "note": "2-inch factory lift"
-        },
-        "detail": "The lifted LT, from 2019",
-        "mpg": {
-          "combined": 16,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "5.3 4x4 on the off-road tires"
-        }
+      "detail": "The work end; the turbo 4 tows up to 9,500 lb (4,309 kg)",
+      "mpg": {
+       "combined": 20,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "2.7 Turbo, 2WD; 19 with 4x4"
       },
-      {
-        "name": "ZR2, 2022 on",
-        "power": {
-          "hp": 420,
-          "note": "6.2 V8, Multimatic DSSV dampers, lockers both ends"
-        },
-        "detail": "The desert flagship, answering the Raptor",
-        "mpg": {
-          "combined": 15,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "6.2 on mud-terrain tires"
-        },
-        "zero60": {
-          "sec": 5.8,
-          "kind": "estimated",
-          "note": "The lighter 6.2 RST has tested at 5.4"
-        }
+      "weight": {
+       "kg": 2132,
+       "lb": 4700,
+       "note": "Curb weight, double cab 2WD, approximate"
+      },
+      "zero60": {
+       "sec": 6.2,
+       "kind": "estimated",
+       "note": "A trim or body variant on the same drivetrain"
       }
+     },
+     {
+      "name": "Trail Boss",
+      "power": {
+       "hp": 355,
+       "note": "2-inch factory lift"
+      },
+      "detail": "The lifted LT, from 2019",
+      "mpg": {
+       "combined": 16,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "5.3 4x4 on the off-road tires"
+      },
+      "weight": {
+       "kg": 2268,
+       "lb": 5000,
+       "note": "A trim and appearance package on the same mechanical car"
+      },
+      "zero60": {
+       "sec": 6.2,
+       "kind": "estimated",
+       "note": "A trim and appearance package on the same mechanical car"
+      }
+     },
+     {
+      "name": "ZR2, 2022 on",
+      "power": {
+       "hp": 420,
+       "note": "6.2 V8, Multimatic DSSV dampers, lockers both ends"
+      },
+      "detail": "The desert flagship, answering the Raptor",
+      "mpg": {
+       "combined": 15,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "6.2 on mud-terrain tires"
+      },
+      "zero60": {
+       "sec": 5.8,
+       "kind": "estimated",
+       "note": "The lighter 6.2 RST has tested at 5.4"
+      },
+      "weight": {
+       "kg": 2268,
+       "lb": 5000,
+       "note": "A trim and appearance package on the same mechanical car"
+      }
+     }
     ],
     "predecessor": {"name": "Chevrolet Silverado 1500 (third generation)", "id": "chevrolet-silverado-3rd-gen"},
     "successor": {"name": "Chevrolet Silverado 1500 (fifth generation)", "id": "chevrolet-silverado-5th-gen"},
@@ -72689,15 +73096,48 @@ const CARS = [
     },
     {
      "name": "BrightDrop 600",
-     "detail": "The long body — 614.7 cu ft, about 290 in long, up to 3,350 lb payload"
+     "detail": "The long body — 614.7 cu ft, about 290 in long, up to 3,350 lb payload",
+     "power": {
+      "hp": 300,
+      "note": "A trim or body variant on the same drivetrain",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_BrightDrop"
+     },
+     "weight": {
+      "kg": 3547,
+      "lb": 7820,
+      "note": "A trim or body variant on the same drivetrain",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_BrightDrop"
+     }
     },
     {
      "name": "Standard Range",
-     "detail": "121 kWh; about 177–179 mi combined, and the better payload"
+     "detail": "121 kWh; about 177–179 mi combined, and the better payload",
+     "power": {
+      "hp": 300,
+      "note": "A trim or body variant on the same drivetrain",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_BrightDrop"
+     },
+     "weight": {
+      "kg": 3547,
+      "lb": 7820,
+      "note": "A trim or body variant on the same drivetrain",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_BrightDrop"
+     }
     },
     {
      "name": "Max Range",
-     "detail": "173 kWh; 272 mi combined AWD, at a cost of about 700 lb of payload on a 600 AWD"
+     "detail": "173 kWh; 272 mi combined AWD, at a cost of about 700 lb of payload on a 600 AWD",
+     "power": {
+      "hp": 300,
+      "note": "A trim or body variant on the same drivetrain",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_BrightDrop"
+     },
+     "weight": {
+      "kg": 3547,
+      "lb": 7820,
+      "note": "A trim or body variant on the same drivetrain",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_BrightDrop"
+     }
     }
    ],
    "predecessor": null,
@@ -72957,43 +73397,89 @@ const CARS = [
     "mpg": {"combined": 18, "unit": "mpg", "kind": "epa", "note": "5.3 4WD, 16 city / 22 highway", "src": "https://www.kbb.com/chevrolet/silverado-1500-regular-cab/2014/"},
     "built": {"count": 2866621, "approx": true, "note": "US Silverado sales, 2014–2018 calendar years, HD included — GM reports them together", "src": "https://www.goodcarbadcar.net/chevrolet-silverado-sales-figures/"},
     "versions": [
-      {
-        "name": "5.3 EcoTec3",
-        "detail": "The default — 355 hp and the first direct-injection small-block"
+     {
+      "name": "5.3 EcoTec3",
+      "detail": "The default — 355 hp and the first direct-injection small-block"
+     },
+     {
+      "name": "6.2 EcoTec3 (LTZ/High Country)",
+      "detail": "420 hp, 460 lb-ft and the 8-speed — the strongest half-ton engine of its day",
+      "power": {
+       "hp": 420,
+       "note": "6.2 V8, 460 lb-ft",
+       "src": "https://www.kbb.com/chevrolet/silverado-1500-regular-cab/2014/"
       },
-      {
-        "name": "6.2 EcoTec3 (LTZ/High Country)",
-        "detail": "420 hp, 460 lb-ft and the 8-speed — the strongest half-ton engine of its day",
-        "power": {
-          "hp": 420,
-          "note": "6.2 V8, 460 lb-ft",
-          "src": "https://www.kbb.com/chevrolet/silverado-1500-regular-cab/2014/"
-        },
-        "weight": {
-          "kg": 2449,
-          "lb": 5400,
-          "note": "Approximate; High Country crew 4WD"
-        },
-        "zero60": {
-          "sec": 5.8,
-          "kind": "estimated",
-          "note": "Period tests of 6.2 trucks ran high 5s"
-        },
-        "mpg": {
-          "combined": 17,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "6.2 4WD"
-        }
+      "weight": {
+       "kg": 2449,
+       "lb": 5400,
+       "note": "Approximate; High Country crew 4WD"
       },
-      {
-        "name": "High Country",
-        "detail": "Chevrolet's first luxury trim — saddle-brown leather, chrome, the Denali answer"
+      "zero60": {
+       "sec": 5.8,
+       "kind": "estimated",
+       "note": "Period tests of 6.2 trucks ran high 5s"
       },
-      {
-        "name": "Z71",
-        "detail": "The off-road package on LT and LTZ, from before the Trail Boss existed"
+      "mpg": {
+       "combined": 17,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "6.2 4WD"
       }
+     },
+     {
+      "name": "High Country",
+      "detail": "Chevrolet's first luxury trim — saddle-brown leather, chrome, the Denali answer",
+      "power": {
+       "hp": 355,
+       "note": "A trim and appearance package on the same mechanical car",
+       "src": "https://www.kbb.com/chevrolet/silverado-1500-regular-cab/2014/"
+      },
+      "weight": {
+       "kg": 2404,
+       "lb": 5300,
+       "note": "A trim and appearance package on the same mechanical car"
+      },
+      "zero60": {
+       "sec": 6.7,
+       "kind": "tested",
+       "note": "A trim and appearance package on the same mechanical car",
+       "src": "https://www.caranddriver.com/reviews/a15112358/2014-chevrolet-silverado-1500-53l-4x4-test-review/"
+      },
+      "mpg": {
+       "combined": 18,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "A trim and appearance package on the same mechanical car",
+       "src": "https://www.kbb.com/chevrolet/silverado-1500-regular-cab/2014/"
+      }
+     },
+     {
+      "name": "Z71",
+      "detail": "The off-road package on LT and LTZ, from before the Trail Boss existed",
+      "power": {
+       "hp": 355,
+       "note": "A trim and appearance package on the same mechanical car",
+       "src": "https://www.kbb.com/chevrolet/silverado-1500-regular-cab/2014/"
+      },
+      "weight": {
+       "kg": 2404,
+       "lb": 5300,
+       "note": "A trim and appearance package on the same mechanical car"
+      },
+      "zero60": {
+       "sec": 6.7,
+       "kind": "tested",
+       "note": "A trim and appearance package on the same mechanical car",
+       "src": "https://www.caranddriver.com/reviews/a15112358/2014-chevrolet-silverado-1500-53l-4x4-test-review/"
+      },
+      "mpg": {
+       "combined": 18,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "A trim and appearance package on the same mechanical car",
+       "src": "https://www.kbb.com/chevrolet/silverado-1500-regular-cab/2014/"
+      }
+     }
     ],
     "story": [
       "The K2XX Silverado was Chevrolet consolidating what it already owned: a stiffer frame, an aluminum hood on a steel body, and the EcoTec3 engine family bringing direct injection to the small-block. In 2015 it posted 600,544 US sales — the nameplate's best year of the modern era.",
@@ -73045,32 +73531,64 @@ const CARS = [
     "mpg": {"combined": 64, "unit": "mpge", "kind": "epa", "note": "RST Max Range; EPA range 460 miles — the 2026 WT Max Range reaches 493", "src": "https://www.kbb.com/chevrolet/silverado-ev/2025/"},
     "built": {"count": 11275, "approx": true, "note": "US sales, 2025 calendar year", "src": "https://en.wikipedia.org/wiki/Chevrolet_Silverado_EV"},
     "versions": [
-      {
-        "name": "RST Max Range",
-        "detail": "754 hp in Wide Open Watts, 460 miles of EPA range, 12,500-lb towing"
+     {
+      "name": "RST Max Range",
+      "detail": "754 hp in Wide Open Watts, 460 miles of EPA range, 12,500-lb towing"
+     },
+     {
+      "name": "WT Max Range",
+      "detail": "The range king — 492 EPA miles, the longest of any electric truck sold in America",
+      "power": {
+       "hp": 510,
+       "note": "Work Truck tune"
       },
-      {
-        "name": "WT Max Range",
-        "detail": "The range king — 492 EPA miles, the longest of any electric truck sold in America",
-        "power": {
-          "hp": 510,
-          "note": "Work Truck tune"
-        },
-        "mpg": {
-          "combined": 65,
-          "unit": "mpge",
-          "kind": "epa",
-          "note": "EPA range 492 miles"
-        }
+      "mpg": {
+       "combined": 65,
+       "unit": "mpge",
+       "kind": "epa",
+       "note": "EPA range 492 miles"
       },
-      {
-        "name": "LT (2025–)",
-        "detail": "The family trim — up to 410 miles Extended Range"
+      "weight": {
+       "na": "No separate curb weight published for this version"
       },
-      {
-        "name": "Trail Boss (2026–)",
-        "detail": "The lifted one — it joined as the RST bowed out, up to 725 hp in Max Range form"
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
       }
+     },
+     {
+      "name": "LT (2025–)",
+      "detail": "The family trim — up to 410 miles Extended Range",
+      "weight": {
+       "na": "No separate curb weight published for this version"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA MPGe rating sourced for this trim"
+      },
+      "power": {
+       "na": "No output published for the LT trim"
+      }
+     },
+     {
+      "name": "Trail Boss (2026–)",
+      "detail": "The lifted one — it joined as the RST bowed out, up to 725 hp in Max Range form",
+      "power": {
+       "hp": 725,
+       "note": "Up to 725 hp",
+       "src": "https://news.gm.com/home.detail.html/Pages/news/us/en/2024/oct/1007-silveradoev.html"
+      },
+      "weight": {
+       "na": "No separate curb weight published for this version"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA MPGe rating sourced for this trim"
+      }
+     }
     ],
     "story": [
       "The Silverado EV was GM's first electric Chevy truck, launched for 2024 on the Ultium skateboard with a MidGate pass-through that swallows 9-foot lumber and a front trunk where the engine used to be.",
@@ -73642,30 +74160,85 @@ const CARS = [
     "mpg": {"combined": 20, "unit": "mpg", "kind": "epa", "note": "3.6 V6, 2WD; the 2.8 diesel rated higher"},
     "built": {"na": "Built at Wentzville; GM published no generation total"},
     "versions": [
-      {
-        "name": "3.6 V6",
-        "detail": "308 hp and 275 lb-ft through an 8-speed — the general-purpose default"
+     {
+      "name": "3.6 V6",
+      "detail": "308 hp and 275 lb-ft through an 8-speed — the general-purpose default"
+     },
+     {
+      "name": "2.5 four",
+      "detail": "200 hp and 191 lb-ft, 6-speed — honest for light duty",
+      "power": {
+       "hp": 200,
+       "note": "2.5-liter, 191 lb-ft"
       },
-      {
-        "name": "2.5 four",
-        "detail": "200 hp and 191 lb-ft, 6-speed — honest for light duty",
-        "power": {
-          "hp": 200,
-          "note": "2.5-liter, 191 lb-ft"
-        }
+      "weight": {
+       "kg": 1827,
+       "lb": 4028,
+       "note": "Crew cab with the 6-speed automatic",
+       "src": "https://www.kbb.com/chevrolet/colorado-crew-cab/2018/specs"
       },
-      {
-        "name": "2.8 Duramax diesel",
-        "detail": "181 hp but 369 lb-ft, 6-speed — the tow-and-economy choice, with diesel obligations",
-        "power": {
-          "hp": 181,
-          "note": "2.8-liter Duramax, 369 lb-ft"
-        }
+      "mpg": {
+       "combined": 22,
+       "city": 20,
+       "hwy": 26,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.kbb.com/chevrolet/colorado-crew-cab/2018/specs"
       },
-      {
-        "name": "ZR2 (2017–)",
-        "detail": "Multimatic DSSV dampers, a lifted stance and locking differentials — the first of the breed"
+      "zero60": {
+       "na": "No instrumented test sourced for this engine"
       }
+     },
+     {
+      "name": "2.8 Duramax diesel",
+      "detail": "181 hp but 369 lb-ft, 6-speed — the tow-and-economy choice, with diesel obligations",
+      "power": {
+       "hp": 181,
+       "note": "2.8-liter Duramax, 369 lb-ft"
+      },
+      "mpg": {
+       "combined": 25,
+       "city": 22,
+       "hwy": 30,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "Rear-drive crew cab",
+       "src": "https://www.fueleconomy.gov/feg/PowerSearch.do"
+      },
+      "weight": {
+       "na": "No separate curb weight published for this engine"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this engine"
+      }
+     },
+     {
+      "name": "ZR2 (2017–)",
+      "detail": "Multimatic DSSV dampers, a lifted stance and locking differentials — the first of the breed",
+      "power": {
+       "hp": 308,
+       "note": "The 3.6 V6; the 2.8 Duramax was also offered",
+       "src": "https://www.kbb.com/chevrolet/colorado-crew-cab/2018/specs"
+      },
+      "weight": {
+       "kg": 2158,
+       "lb": 4758,
+       "note": "ZR2 crew cab",
+       "src": "https://www.kbb.com/chevrolet/colorado-crew-cab/2018/specs"
+      },
+      "mpg": {
+       "combined": 17,
+       "city": 16,
+       "hwy": 18,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "The lift and mud-terrain tires cost 2 mpg against a standard V6 crew cab",
+       "src": "https://www.kbb.com/chevrolet/colorado-crew-cab/2018/specs"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this engine"
+      }
+     }
     ],
     "story": [
       "The second-generation Colorado was the last midsize truck that let the buyer choose nearly everything: 3 engines, extended or crew cab, short or long box. The 3.6 V6 was the sensible middle, the 2.8 Duramax the torque specialist, and the 2017 ZR2 — DSSV dampers, twin lockers, a real lift — proved a factory midsize could go where modified trucks went.",
@@ -73717,31 +74290,69 @@ const CARS = [
     "mpg": {"combined": 18, "unit": "mpg", "kind": "estimated", "note": "3.7 inline-5; figures vary by cab and drivetrain"},
     "built": {"na": "Built at Shreveport from October 2003 to August 2012; GM published no generation total"},
     "versions": [
-      {
-        "name": "3.7 inline-5 (2007–)",
-        "detail": "242 hp and 242 lb-ft — the volume engine of the later trucks, replacing the 220-hp 3.5"
+     {
+      "name": "3.7 inline-5 (2007–)",
+      "detail": "242 hp and 242 lb-ft — the volume engine of the later trucks, replacing the 220-hp 3.5"
+     },
+     {
+      "name": "5.3 V8 (2009–)",
+      "detail": "300 hp and 320 lb-ft — the LH8, and the only V8 ever fitted to a Colorado",
+      "power": {
+       "hp": 300,
+       "note": "5.3-liter LH8 V8, 320 lb-ft",
+       "src": "https://en.wikipedia.org/wiki/Chevrolet_Colorado"
       },
-      {
-        "name": "5.3 V8 (2009–)",
-        "detail": "300 hp and 320 lb-ft — the LH8, and the only V8 ever fitted to a Colorado",
-        "power": {
-          "hp": 300,
-          "note": "5.3-liter LH8 V8, 320 lb-ft",
-          "src": "https://en.wikipedia.org/wiki/Chevrolet_Colorado"
-        }
+      "weight": {
+       "kg": 1715,
+       "lb": 3782,
+       "note": "The published figure is for the body; GM did not break curb weight out by engine"
       },
-      {
-        "name": "2.9 four (2007–)",
-        "detail": "185 hp — the base engine after the 175-hp 2.8",
-        "power": {
-          "hp": 185,
-          "note": "2.9-liter LLV 4-cylinder"
-        }
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
       },
-      {
-        "name": "Z71 / Z85",
-        "detail": "The off-road and suspension packages of the era, long before the ZR2 existed"
+      "mpg": {
+       "na": "No separate EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "2.9 four (2007–)",
+      "detail": "185 hp — the base engine after the 175-hp 2.8",
+      "power": {
+       "hp": 185,
+       "note": "2.9-liter LLV 4-cylinder"
+      },
+      "weight": {
+       "kg": 1715,
+       "lb": 3782,
+       "note": "The published figure is for the body; GM did not break curb weight out by engine"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for this version"
+      }
+     },
+     {
+      "name": "Z71 / Z85",
+      "detail": "The off-road and suspension packages of the era, long before the ZR2 existed",
+      "power": {
+       "hp": 242,
+       "note": "A trim and appearance package on the same mechanical car",
+       "src": "https://en.wikipedia.org/wiki/Chevrolet_Colorado"
+      },
+      "weight": {
+       "kg": 1715,
+       "lb": 3782,
+       "note": "A trim and appearance package on the same mechanical car"
+      },
+      "mpg": {
+       "combined": 18,
+       "unit": "mpg",
+       "kind": "estimated",
+       "note": "A trim and appearance package on the same mechanical car"
+      }
+     }
     ],
     "story": [
       "The first Colorado replaced the S-10 for 2004, co-developed by GM's North American and Brazilian operations with Isuzu and built in Shreveport, Louisiana. It is the only Colorado to use inline-5 engines — a 220-hp 3.5 at launch, a 242-hp 3.7 from 2007 — and the only one ever offered with a V8, the 300-hp 5.3 added in 2009.",
@@ -73791,26 +74402,48 @@ const CARS = [
     "mpg": {"na": "Rated under the pre-2008 EPA method; figures don't compare to modern ones"},
     "built": {"na": "GM published no model-specific production total"},
     "versions": [
-      {
-        "name": "5.7 Vortec V8",
-        "detail": "255 hp and 330 lb-ft from 1996 — the engine that made these worth owning"
+     {
+      "name": "5.7 Vortec V8",
+      "detail": "255 hp and 330 lb-ft from 1996 — the engine that made these worth owning"
+     },
+     {
+      "name": "5.7 throttle-body V8",
+      "detail": "200 hp through 1995, before the Vortec cylinder heads arrived",
+      "power": {
+       "hp": 200,
+       "note": "Throttle-body 5.7"
       },
-      {
-        "name": "5.7 throttle-body V8",
-        "detail": "200 hp through 1995, before the Vortec cylinder heads arrived",
-        "power": {
-          "hp": 200,
-          "note": "Throttle-body 5.7"
-        }
+      "weight": {
+       "kg": 2200,
+       "lb": 4850,
+       "note": "The published figure is for the body; GM did not break curb weight out by engine"
       },
-      {
-        "name": "6.5 turbo-diesel V8",
-        "detail": "180 hp, offered on the 2-door 4WD and available with a 5-speed manual — a genuinely strange combination, and now a sought-after one",
-        "power": {
-          "hp": 180,
-          "note": "6.5-liter turbo-diesel"
-        }
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "6.5 turbo-diesel V8",
+      "detail": "180 hp, offered on the 2-door 4WD and available with a 5-speed manual — a genuinely strange combination, and now a sought-after one",
+      "power": {
+       "hp": 180,
+       "note": "6.5-liter turbo-diesel"
+      },
+      "weight": {
+       "kg": 2200,
+       "lb": 4850,
+       "note": "The published figure is for the body; GM did not break curb weight out by engine"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for this version"
+      }
+     }
     ],
     "story": [
       "For 1995 Chevrolet stopped calling its full-size SUV a Blazer and started calling it a Tahoe, which is how a nameplate that now routinely outsells its rivals came quietly into existence. The 2-door came first and ran to May 1999; the 4-door, introduced the same year, carried on to June 2000 and ended up being the whole point.",
@@ -73859,22 +74492,42 @@ const CARS = [
     "mpg": {"na": "Rated under the pre-2008 EPA method; figures don't compare to modern ones"},
     "built": {"na": "GM published no model-specific production total"},
     "versions": [
-      {
-        "name": "5.3 Vortec V8",
-        "detail": "285 hp and 325 lb-ft — the volume engine, and the reason these drive so much better than a GMT400"
+     {
+      "name": "5.3 Vortec V8",
+      "detail": "285 hp and 325 lb-ft — the volume engine, and the reason these drive so much better than a GMT400"
+     },
+     {
+      "name": "4.8 Vortec V8",
+      "detail": "275 hp — the base engine, and commoner in fleets than in private hands",
+      "power": {
+       "hp": 275,
+       "note": "Vortec 4800"
       },
-      {
-        "name": "4.8 Vortec V8",
-        "detail": "275 hp — the base engine, and commoner in fleets than in private hands",
-        "power": {
-          "hp": 275,
-          "note": "Vortec 4800"
-        }
+      "weight": {
+       "kg": 2400,
+       "lb": 5290,
+       "note": "The published figure is for the body; GM did not break curb weight out by engine"
       },
-      {
-        "name": "Z71",
-        "detail": "The off-road package of the era: different shocks, skid plates and badging, long before Z71 meant what it does now"
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "Z71",
+      "detail": "The off-road package of the era: different shocks, skid plates and badging, long before Z71 meant what it does now",
+      "power": {
+       "hp": 285,
+       "note": "A trim or body variant on the same drivetrain"
+      },
+      "weight": {
+       "kg": 2400,
+       "lb": 5290,
+       "note": "A trim or body variant on the same drivetrain"
+      }
+     }
     ],
     "story": [
       "The GMT800 is where the Tahoe stopped feeling like a truck somebody had added seats to. The body was more aerodynamic, the ride considerably better, and underneath were the first truck applications of GM's new-generation small-block V8s — the engine family that, in direct-injected form, still powers a Tahoe today.",
@@ -73923,31 +74576,67 @@ const CARS = [
     "mpg": {"combined": 16, "unit": "mpg", "kind": "epa", "note": "EPA combined, 5.3 4WD"},
     "built": {"na": "GM published no model-specific production total"},
     "versions": [
-      {
-        "name": "5.3 Vortec V8",
-        "detail": "320 hp and 340 lb-ft with Active Fuel Management, and a 6-speed automatic from 2009 — the engine nearly all of them have"
+     {
+      "name": "5.3 Vortec V8",
+      "detail": "320 hp and 340 lb-ft with Active Fuel Management, and a 6-speed automatic from 2009 — the engine nearly all of them have"
+     },
+     {
+      "name": "6.2 V8, LTZ from 2009",
+      "detail": "395 hp and 417 lb-ft from an aluminum-block V8 with variable valve timing — the most powerful engine the Tahoe had yet been given",
+      "power": {
+       "hp": 395,
+       "note": "Vortec 6.2; 417 lb-ft",
+       "src": "https://www.conceptcarz.com/vehicle/z15945/concepts.aspx"
       },
-      {
-        "name": "6.2 V8, LTZ from 2009",
-        "detail": "395 hp and 417 lb-ft from an aluminum-block V8 with variable valve timing — the most powerful engine the Tahoe had yet been given",
-        "power": {
-          "hp": 395,
-          "note": "Vortec 6.2; 417 lb-ft",
-          "src": "https://www.conceptcarz.com/vehicle/z15945/concepts.aspx"
-        }
+      "weight": {
+       "kg": 2387,
+       "lb": 5262,
+       "note": "The published figure is for the body; GM did not break curb weight out by engine"
       },
-      {
-        "name": "4.8 Vortec V8",
-        "detail": "290 hp, paired with a 4-speed automatic where the larger engines got 6 speeds",
-        "power": {
-          "hp": 290,
-          "note": "Vortec 4800"
-        }
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
       },
-      {
-        "name": "Tahoe Hybrid, 2008–2013",
-        "detail": "GM's 2-mode hybrid system in a full-size SUV, which GM credited with roughly 50% better city economy — commercially a footnote, engineeringly the most ambitious Tahoe ever built"
+      "mpg": {
+       "na": "No separate EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "4.8 Vortec V8",
+      "detail": "290 hp, paired with a 4-speed automatic where the larger engines got 6 speeds",
+      "power": {
+       "hp": 290,
+       "note": "Vortec 4800"
+      },
+      "weight": {
+       "kg": 2387,
+       "lb": 5262,
+       "note": "The published figure is for the body; GM did not break curb weight out by engine"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for this version"
+      }
+     },
+     {
+      "name": "Tahoe Hybrid, 2008–2013",
+      "detail": "GM's 2-mode hybrid system in a full-size SUV, which GM credited with roughly 50% better city economy — commercially a footnote, engineeringly the most ambitious Tahoe ever built",
+      "weight": {
+       "kg": 2387,
+       "lb": 5262,
+       "note": "The published figure is for the body; GM did not break curb weight out by engine"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for this version"
+      },
+      "power": {
+       "na": "No combined system output sourced for the 2-mode hybrid"
+      }
+     }
     ],
     "story": [
       "The GMT900 is the Tahoe that grew up. Active Fuel Management shut down cylinders under light load, a 6-speed automatic replaced the 4-speed on the bigger engines, and for 2009 the LTZ gained a 395-hp 6.2-liter V8 with an aluminum block and variable valve timing — serious hardware in what was still fundamentally a family vehicle.",
@@ -73998,22 +74687,57 @@ const CARS = [
     "mpg": {"combined": 17, "unit": "mpg", "kind": "epa", "note": "EPA combined, 5.3 4WD"},
     "built": {"na": "GM published no model-specific production total"},
     "versions": [
-      {
-        "name": "5.3 EcoTec3 V8",
-        "detail": "355 hp and 383 lb-ft with a 6-speed automatic — what nearly every one of these has"
+     {
+      "name": "5.3 EcoTec3 V8",
+      "detail": "355 hp and 383 lb-ft with a 6-speed automatic — what nearly every one of these has"
+     },
+     {
+      "name": "6.2 RST Performance, from 2018",
+      "detail": "420 hp, 460 lb-ft and a 10-speed automatic on the Premier. The catch: RST was also sold as an appearance package, so the badges prove nothing and the window sticker proves everything",
+      "power": {
+       "hp": 420,
+       "note": "6.2 EcoTec3 L86; 460 lb-ft"
       },
-      {
-        "name": "6.2 RST Performance, from 2018",
-        "detail": "420 hp, 460 lb-ft and a 10-speed automatic on the Premier. The catch: RST was also sold as an appearance package, so the badges prove nothing and the window sticker proves everything",
-        "power": {
-          "hp": 420,
-          "note": "6.2 EcoTec3 L86; 460 lb-ft"
-        }
+      "mpg": {
+       "combined": 16,
+       "city": 14,
+       "hwy": 20,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "6.2 with four-wheel drive",
+       "src": "https://grokipedia.com/page/Chevrolet_Tahoe"
       },
-      {
-        "name": "Magnetic Ride Control",
-        "detail": "Electronically controlled dampers on the upper trims — excellent when healthy, expensive when not"
+      "weight": {
+       "na": "No separate curb weight published for this engine"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this engine"
       }
+     },
+     {
+      "name": "Magnetic Ride Control",
+      "detail": "Electronically controlled dampers on the upper trims — excellent when healthy, expensive when not",
+      "power": {
+       "hp": 355,
+       "note": "A trim and appearance package on the same mechanical car"
+      },
+      "weight": {
+       "kg": 2541,
+       "lb": 5602,
+       "note": "A trim and appearance package on the same mechanical car"
+      },
+      "zero60": {
+       "sec": 7.1,
+       "kind": "tested",
+       "note": "A trim and appearance package on the same mechanical car"
+      },
+      "mpg": {
+       "combined": 17,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "A trim and appearance package on the same mechanical car"
+      }
+     }
     ],
     "story": [
       "This is the Tahoe most people picture: upright, chrome-faced, built in Arlington, and sold in enormous numbers to families, fleets and anyone who wanted a truck that behaved itself in a school parking lot. The solid rear axle keeps it simple and keeps the cargo floor high, which is the whole argument against it — about 15.3 cubic feet behind a raised third row is enough for groceries and not enough for a holiday.",
@@ -74067,19 +74791,30 @@ const CARS = [
     "mpg": {"na": "Predates EPA fuel-economy testing"},
     "built": {"na": "GM published no model-specific production total"},
     "versions": [
-      {
-        "name": "5.4 V8",
-        "detail": "The 327-cubic-inch V8, rated 275 hp gross — the engine to want"
+     {
+      "name": "5.4 V8",
+      "detail": "The 327-cubic-inch V8, rated 275 hp gross — the engine to want"
+     },
+     {
+      "name": "4.8 inline-6",
+      "detail": "125 hp gross, and the reason these were bought by people who needed to carry things rather than hurry",
+      "power": {
+       "hp": 125,
+       "note": "4.8-liter inline-6; 225 lb-ft",
+       "src": "https://gmauthority.com/blog/2019/11/heres-every-generation-of-the-chevrolet-suburban-so-far/"
       },
-      {
-        "name": "4.8 inline-6",
-        "detail": "125 hp gross, and the reason these were bought by people who needed to carry things rather than hurry",
-        "power": {
-          "hp": 125,
-          "note": "4.8-liter inline-6; 225 lb-ft",
-          "src": "https://gmauthority.com/blog/2019/11/heres-every-generation-of-the-chevrolet-suburban-so-far/"
-        }
+      "weight": {
+       "kg": 2200,
+       "lb": 4850,
+       "note": "The published figure is for the body; GM did not break curb weight out by engine"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for this version"
       }
+     }
     ],
     "story": [
       "Chevrolet's Action Line trucks arrived for 1967, and with them the Suburban took a meaningful step toward the thing it is now. The wheelbase grew to 127 inches and a second door appeared on the passenger side, which sounds trivial and was not: it meant the rear seats could be reached without a negotiation.",
@@ -74129,27 +74864,62 @@ const CARS = [
     "mpg": {"na": "Rated under the pre-2008 EPA method; figures don't compare to modern ones"},
     "built": {"na": "GM published no model-specific production total"},
     "versions": [
-      {
-        "name": "5.7 V8",
-        "detail": "The 350-cubic-inch small block, and what most of them have"
+     {
+      "name": "5.7 V8",
+      "detail": "The 350-cubic-inch small block, and what most of them have"
+     },
+     {
+      "name": "7.4 V8",
+      "detail": "The 454 big block, for the people doing the heaviest work",
+      "power": {
+       "hp": 230,
+       "note": "7.4-liter V8; 385 lb-ft",
+       "src": "https://gmauthority.com/blog/2019/11/heres-every-generation-of-the-chevrolet-suburban-so-far/"
       },
-      {
-        "name": "7.4 V8",
-        "detail": "The 454 big block, for the people doing the heaviest work",
-        "power": {
-          "hp": 230,
-          "note": "7.4-liter V8; 385 lb-ft",
-          "src": "https://gmauthority.com/blog/2019/11/heres-every-generation-of-the-chevrolet-suburban-so-far/"
-        }
+      "weight": {
+       "kg": 2400,
+       "lb": 5290,
+       "note": "The published figure is for the body; GM did not break curb weight out by engine"
       },
-      {
-        "name": "Diesel V8",
-        "detail": "Offered through much of the run, and chosen by owners who covered serious distances"
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
       },
-      {
-        "name": "R/V series, 1987–1991",
-        "detail": "The same vehicle renamed when the K prefix moved to the new GMT400 pickups — a badge change, not a redesign"
+      "mpg": {
+       "na": "No separate EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "Diesel V8",
+      "detail": "Offered through much of the run, and chosen by owners who covered serious distances",
+      "weight": {
+       "kg": 2400,
+       "lb": 5290,
+       "note": "The published figure is for the body; GM did not break curb weight out by engine"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for this version"
+      },
+      "power": {
+       "na": "No output figure sourced for this engine in this application"
+      }
+     },
+     {
+      "name": "R/V series, 1987–1991",
+      "detail": "The same vehicle renamed when the K prefix moved to the new GMT400 pickups — a badge change, not a redesign",
+      "power": {
+       "hp": 160,
+       "note": "A trim or body variant on the same drivetrain",
+       "src": "https://gmauthority.com/blog/2019/11/heres-every-generation-of-the-chevrolet-suburban-so-far/"
+      },
+      "weight": {
+       "kg": 2400,
+       "lb": 5290,
+       "note": "A trim or body variant on the same drivetrain"
+      }
+     }
     ],
     "story": [
       "For 1973 the Suburban got 4 real passenger doors for the first time and settled into essentially its present format. The wheelbase went to 129.5 inches, and the specification sheet started acquiring the things families actually wanted: front and rear air conditioning, third-row heating, step-up plates. Late in the run came electronic fuel injection and a 4-speed overdrive automatic.",
@@ -74198,18 +74968,48 @@ const CARS = [
     "mpg": {"na": "Rated under the pre-2008 EPA method; figures don't compare to modern ones"},
     "built": {"na": "GM published no model-specific production total"},
     "versions": [
-      {
-        "name": "5.7 Vortec V8",
-        "detail": "255 hp and 330 lb-ft from 1996 — the volume engine and the one worth having"
+     {
+      "name": "5.7 Vortec V8",
+      "detail": "255 hp and 330 lb-ft from 1996 — the volume engine and the one worth having"
+     },
+     {
+      "name": "7.4 V8",
+      "detail": "The 454 big block, on the 2500 — for towing rather than for speed",
+      "weight": {
+       "kg": 2400,
+       "lb": 5290,
+       "note": "The published figure is for the body; GM did not break curb weight out by engine"
       },
-      {
-        "name": "7.4 V8",
-        "detail": "The 454 big block, on the 2500 — for towing rather than for speed"
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
       },
-      {
-        "name": "6.5 turbo-diesel V8",
-        "detail": "The long-distance option, and now a specialist's choice"
+      "mpg": {
+       "na": "No separate EPA rating sourced for this version"
+      },
+      "power": {
+       "hp": 290,
+       "note": "The Vortec L29 454 in the Suburban 2500, with 410 lb-ft at 3,200 rpm",
+       "src": "https://news.classicindustries.com/gmt400-big-block-suburban-2500"
       }
+     },
+     {
+      "name": "6.5 turbo-diesel V8",
+      "detail": "The long-distance option, and now a specialist's choice",
+      "weight": {
+       "kg": 2400,
+       "lb": 5290,
+       "note": "The published figure is for the body; GM did not break curb weight out by engine"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for this version"
+      },
+      "power": {
+       "na": "No output figure sourced for this engine in this application"
+      }
+     }
     ],
     "story": [
       "October 1991 brought the first new Suburban since 1973, completing GM's transition of the whole C/K family onto the GMT400 platform. It was a long wait and it showed: the body was more modern, the cabin considerably better, and at 219.5 inches it was long enough that the shape became iconic almost immediately.",
@@ -74259,18 +75059,41 @@ const CARS = [
     "mpg": {"na": "Rated under the pre-2008 EPA method; figures don't compare to modern ones"},
     "built": {"na": "GM published no model-specific production total"},
     "versions": [
-      {
-        "name": "5.3 Vortec V8",
-        "detail": "285 hp — the 1500's engine, and the reason this generation drives so much better than a GMT400"
+     {
+      "name": "5.3 Vortec V8",
+      "detail": "285 hp — the 1500's engine, and the reason this generation drives so much better than a GMT400"
+     },
+     {
+      "name": "6.0 Vortec V8",
+      "detail": "The 2500's engine, for buyers who needed the heavier-duty chassis and the towing that came with it",
+      "weight": {
+       "kg": 2500,
+       "lb": 5510,
+       "note": "The published figure is for the body; GM did not break curb weight out by engine"
       },
-      {
-        "name": "6.0 Vortec V8",
-        "detail": "The 2500's engine, for buyers who needed the heavier-duty chassis and the towing that came with it"
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
       },
-      {
-        "name": "Suburban 2500",
-        "detail": "The three-quarter-ton version: stiffer springs, bigger brakes, far more capability and a considerably firmer ride"
+      "mpg": {
+       "na": "No separate EPA rating sourced for this version"
+      },
+      "power": {
+       "na": "No output figure sourced for this engine in this application"
       }
+     },
+     {
+      "name": "Suburban 2500",
+      "detail": "The three-quarter-ton version: stiffer springs, bigger brakes, far more capability and a considerably firmer ride",
+      "power": {
+       "hp": 285,
+       "note": "A trim or body variant on the same drivetrain"
+      },
+      "weight": {
+       "kg": 2500,
+       "lb": 5510,
+       "note": "A trim or body variant on the same drivetrain"
+      }
+     }
     ],
     "story": [
       "The GMT800 Suburban arrived for 2000 with softer, more aerodynamic styling and a thoroughly reworked interior, and underneath it carried GM's new-generation small-block V8s — the 5.3-liter Vortec 5300 in the 1500 and the 6.0-liter Vortec 6000 in the 2500. It is the point at which the Suburban stopped being a working vehicle that families tolerated and became a family vehicle that happened to work.",
@@ -74318,18 +75141,47 @@ const CARS = [
     "mpg": {"combined": 16, "unit": "mpg", "kind": "epa", "note": "EPA combined, 5.3 4WD"},
     "built": {"na": "GM published no model-specific production total"},
     "versions": [
-      {
-        "name": "5.3 V8",
-        "detail": "The volume engine, with Active Fuel Management shutting down cylinders under light load"
+     {
+      "name": "5.3 V8",
+      "detail": "The volume engine, with Active Fuel Management shutting down cylinders under light load"
+     },
+     {
+      "name": "6.0 V8, Suburban 2500",
+      "detail": "The heavy-duty version's engine, for serious towing and payload",
+      "weight": {
+       "kg": 2540,
+       "lb": 5600,
+       "note": "The published figure is for the body; GM did not break curb weight out by engine"
       },
-      {
-        "name": "6.0 V8, Suburban 2500",
-        "detail": "The heavy-duty version's engine, for serious towing and payload"
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
       },
-      {
-        "name": "Up to 9 seats",
-        "detail": "With the front bench — the configuration that made these the default airport-shuttle and large-family vehicle for a decade"
+      "mpg": {
+       "na": "No separate EPA rating sourced for this version"
+      },
+      "power": {
+       "na": "No output figure sourced for this engine in this application"
       }
+     },
+     {
+      "name": "Up to 9 seats",
+      "detail": "With the front bench — the configuration that made these the default airport-shuttle and large-family vehicle for a decade",
+      "power": {
+       "hp": 320,
+       "note": "A seating option on the same mechanical car"
+      },
+      "weight": {
+       "kg": 2540,
+       "lb": 5600,
+       "note": "A seating option on the same mechanical car"
+      },
+      "mpg": {
+       "combined": 16,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "A seating option on the same mechanical car"
+      }
+     }
     ],
     "story": [
       "The GMT900 Suburban is the one that quietly got good at everything. Active Fuel Management improved economy under light load, a 6-speed automatic replaced the 4-speed, and the cabin reached a standard that still reads as acceptable rather than archaic. Trim variations seated between 6 and 9 people, which is the Suburban's entire proposition stated as a range.",
@@ -74380,22 +75232,58 @@ const CARS = [
     "mpg": {"combined": 17, "unit": "mpg", "kind": "epa", "note": "EPA combined, 5.3 4WD"},
     "built": {"na": "GM published no model-specific production total"},
     "versions": [
-      {
-        "name": "5.3 EcoTec3 V8",
-        "detail": "355 hp and 383 lb-ft with a 6-speed automatic — what nearly all of them have"
+     {
+      "name": "5.3 EcoTec3 V8",
+      "detail": "355 hp and 383 lb-ft with a 6-speed automatic — what nearly all of them have"
+     },
+     {
+      "name": "6.2 RST Performance, 2019–2020",
+      "detail": "420 hp, 460 lb-ft and a 10-speed automatic on the Premier. RST was also sold as an appearance package, so blacked-out trim proves nothing — the window sticker does",
+      "power": {
+       "hp": 420,
+       "note": "6.2 EcoTec3 L86; 460 lb-ft"
       },
-      {
-        "name": "6.2 RST Performance, 2019–2020",
-        "detail": "420 hp, 460 lb-ft and a 10-speed automatic on the Premier. RST was also sold as an appearance package, so blacked-out trim proves nothing — the window sticker does",
-        "power": {
-          "hp": 420,
-          "note": "6.2 EcoTec3 L86; 460 lb-ft"
-        }
+      "mpg": {
+       "combined": 16,
+       "city": 14,
+       "hwy": 20,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "6.2 with four-wheel drive",
+       "src": "https://grokipedia.com/page/Chevrolet_Tahoe"
       },
-      {
-        "name": "Magnetic Ride Control",
-        "detail": "Electronically controlled dampers on the upper trims — excellent when healthy, expensive when not"
+      "weight": {
+       "na": "No separate curb weight published for this engine"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this engine"
       }
+     },
+     {
+      "name": "Magnetic Ride Control",
+      "detail": "Electronically controlled dampers on the upper trims — excellent when healthy, expensive when not",
+      "power": {
+       "hp": 355,
+       "note": "A trim and appearance package on the same mechanical car"
+      },
+      "weight": {
+       "kg": 2606,
+       "lb": 5745,
+       "note": "A trim and appearance package on the same mechanical car"
+      },
+      "zero60": {
+       "sec": 7.1,
+       "kind": "tested",
+       "note": "A trim and appearance package on the same mechanical car",
+       "src": "https://www.0-60specs.com/chevrolet/suburban-0-60-times"
+      },
+      "mpg": {
+       "combined": 17,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "A trim and appearance package on the same mechanical car"
+      }
+     }
     ],
     "story": [
       "The detail almost everyone gets wrong about this Suburban is underneath it: the solid rear axle rides on coil springs, not on the leaf springs that sit under a Silverado pickup. Both are body-on-frame, and they are not the same thing. It is a well-understood arrangement, and it is why these ride considerably better than people who have never driven one expect.",
@@ -74449,18 +75337,48 @@ const CARS = [
     "mpg": {"combined": 18, "unit": "mpg", "kind": "epa", "note": "EPA combined, 3.6 V6 front-wheel drive"},
     "built": {"na": "GM published no Traverse-only production total"},
     "versions": [
-      {
-        "name": "3.6 V6",
-        "detail": "281 hp and 266 lb-ft, or 288 and 270 with dual exhaust — the only engine the generation ever had"
+     {
+      "name": "3.6 V6",
+      "detail": "281 hp and 266 lb-ft, or 288 and 270 with dual exhaust — the only engine the generation ever had"
+     },
+     {
+      "name": "2013 refresh",
+      "detail": "A reworked nose and interior, and the point at which these stop feeling like a 2009 car",
+      "power": {
+       "hp": 281,
+       "note": "A facelift on the same mechanical car"
       },
-      {
-        "name": "2013 refresh",
-        "detail": "A reworked nose and interior, and the point at which these stop feeling like a 2009 car"
+      "weight": {
+       "kg": 2150,
+       "lb": 4740,
+       "note": "A facelift on the same mechanical car"
       },
-      {
-        "name": "LTZ",
-        "detail": "The equipment flagship, before High Country existed as a Chevrolet idea"
+      "mpg": {
+       "combined": 18,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "A facelift on the same mechanical car"
       }
+     },
+     {
+      "name": "LTZ",
+      "detail": "The equipment flagship, before High Country existed as a Chevrolet idea",
+      "power": {
+       "hp": 281,
+       "note": "A trim and appearance package on the same mechanical car"
+      },
+      "weight": {
+       "kg": 2150,
+       "lb": 4740,
+       "note": "A trim and appearance package on the same mechanical car"
+      },
+      "mpg": {
+       "combined": 18,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "A trim and appearance package on the same mechanical car"
+      }
+     }
     ],
     "story": [
       "The first Traverse arrived for 2009 on GM's Lambda architecture, alongside the GMC Acadia and Buick Enclave, and it did something Chevrolet needed badly: it carried 7 or 8 people without being a truck. The TrailBlazer had asked families to accept body-on-frame manners for 3 rows. The Traverse did not, and the market noticed immediately.",
@@ -74515,26 +75433,79 @@ const CARS = [
     "mpg": {"combined": 21, "unit": "mpg", "kind": "epa", "note": "EPA combined, 3.6 V6 front-wheel drive"},
     "built": {"na": "GM published no Traverse-only production total"},
     "versions": [
-      {
-        "name": "3.6 V6",
-        "detail": "310 hp and 266 lb-ft with a 9-speed automatic — the mainstream choice, and the one parts counters know"
+     {
+      "name": "3.6 V6",
+      "detail": "310 hp and 266 lb-ft with a 9-speed automatic — the mainstream choice, and the one parts counters know"
+     },
+     {
+      "name": "2.0 turbo RS, 2018–part of 2019",
+      "detail": "About 255–257 hp and 295 lb-ft, front-wheel drive only. Rare, briefly sold, and routinely misidentified — an RS badge proves neither this engine nor the V6",
+      "power": {
+       "hp": 257,
+       "note": "2.0-liter LTG turbo; 295 lb-ft"
       },
-      {
-        "name": "2.0 turbo RS, 2018–part of 2019",
-        "detail": "About 255–257 hp and 295 lb-ft, front-wheel drive only. Rare, briefly sold, and routinely misidentified — an RS badge proves neither this engine nor the V6",
-        "power": {
-          "hp": 257,
-          "note": "2.0-liter LTG turbo; 295 lb-ft"
-        }
+      "weight": {
+       "kg": 1980,
+       "lb": 4365,
+       "note": "The published figure is for the body; GM did not break curb weight out by engine"
       },
-      {
-        "name": "2022 refresh",
-        "detail": "New nose, better infotainment and wider standard driver assistance — the step that makes a 2022 feel current and a 2018 feel its age"
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
       },
-      {
-        "name": "2024 Traverse Limited",
-        "detail": "This car, carried over for one more year and sold beside the redesigned 2024. Mechanically close to a 2023, and the most misread listing in the Traverse market"
+      "mpg": {
+       "na": "No separate EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "2022 refresh",
+      "detail": "New nose, better infotainment and wider standard driver assistance — the step that makes a 2022 feel current and a 2018 feel its age",
+      "power": {
+       "hp": 310,
+       "note": "A facelift on the same mechanical car"
+      },
+      "weight": {
+       "kg": 1980,
+       "lb": 4365,
+       "note": "A facelift on the same mechanical car"
+      },
+      "zero60": {
+       "sec": 6.4,
+       "kind": "tested",
+       "note": "A facelift on the same mechanical car",
+       "src": "https://www.0-60specs.com/chevrolet/traverse-0-60-times"
+      },
+      "mpg": {
+       "combined": 21,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "A facelift on the same mechanical car"
+      }
+     },
+     {
+      "name": "2024 Traverse Limited",
+      "detail": "This car, carried over for one more year and sold beside the redesigned 2024. Mechanically close to a 2023, and the most misread listing in the Traverse market",
+      "power": {
+       "hp": 310,
+       "note": "The previous body sold on alongside the new one"
+      },
+      "weight": {
+       "kg": 1980,
+       "lb": 4365,
+       "note": "The previous body sold on alongside the new one"
+      },
+      "zero60": {
+       "sec": 6.4,
+       "kind": "tested",
+       "note": "The previous body sold on alongside the new one",
+       "src": "https://www.0-60specs.com/chevrolet/traverse-0-60-times"
+      },
+      "mpg": {
+       "combined": 21,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "The previous body sold on alongside the new one"
+      }
+     }
     ],
     "story": [
       "The 2018 redesign is where the Traverse stopped being merely roomy and became genuinely good: sharper proportions, a cabin that made sense, a 9-speed automatic and a third row adults could occupy without resentment. The 3.6-liter V6 made 310 hp, and for 2022 a facelift brought a new face and a wider spread of standard safety equipment.",
@@ -74608,11 +75579,33 @@ const CARS = [
     },
     {
      "name": "Express 3500",
-     "detail": "Max GVWR 9,900 lb, cargo payload up to 4,280 lb; up to 15 passenger seats extended"
+     "detail": "Max GVWR 9,900 lb, cargo payload up to 4,280 lb; up to 15 passenger seats extended",
+     "power": {
+      "hp": 276,
+      "note": "A trim or body variant on the same drivetrain",
+      "src": "https://www.chevrolet.com/commercial/vans/express-cargo-van"
+     },
+     "weight": {
+      "kg": 2770,
+      "lb": 6108,
+      "note": "A trim or body variant on the same drivetrain",
+      "src": "https://www.edmunds.com/chevrolet/express/2017/van/st-401706465/features-specs/"
+     }
     },
     {
      "name": "Express 3500 Cutaway",
-     "detail": "GVWR up to 12,300 lb; wheelbases 139, 159 and 177 in"
+     "detail": "GVWR up to 12,300 lb; wheelbases 139, 159 and 177 in",
+     "power": {
+      "hp": 276,
+      "note": "A trim or body variant on the same drivetrain",
+      "src": "https://www.chevrolet.com/commercial/vans/express-cargo-van"
+     },
+     "weight": {
+      "kg": 2770,
+      "lb": 6108,
+      "note": "A trim or body variant on the same drivetrain",
+      "src": "https://www.edmunds.com/chevrolet/express/2017/van/st-401706465/features-specs/"
+     }
     },
     {
      "name": "2.8 Duramax diesel (to 2022)",
@@ -74621,6 +75614,18 @@ const CARS = [
       "hp": 181,
       "note": "369 lb-ft",
       "src": "https://www.chevrolet.com/commercial/vans/express-cargo-van"
+     },
+     "weight": {
+      "kg": 2770,
+      "lb": 6108,
+      "note": "The published figure is for the body; GM did not break curb weight out by engine",
+      "src": "https://www.edmunds.com/chevrolet/express/2017/van/st-401706465/features-specs/"
+     },
+     "zero60": {
+      "na": "No instrumented test sourced for this version"
+     },
+     "mpg": {
+      "na": "No separate EPA rating sourced for this version"
      }
     },
     {
@@ -74630,6 +75635,18 @@ const CARS = [
       "hp": 401,
       "note": "464 lb-ft",
       "src": "https://www.chevrolet.com/commercial/vans/express-cargo-van"
+     },
+     "weight": {
+      "kg": 2770,
+      "lb": 6108,
+      "note": "The published figure is for the body; GM did not break curb weight out by engine",
+      "src": "https://www.edmunds.com/chevrolet/express/2017/van/st-401706465/features-specs/"
+     },
+     "zero60": {
+      "na": "No instrumented test sourced for this version"
+     },
+     "mpg": {
+      "na": "No separate EPA rating sourced for this version"
      }
     }
    ],
@@ -74854,7 +75871,16 @@ const CARS = [
     },
     {
      "name": "LT 2 FWD",
-     "detail": "$41,795; adds surround-view camera, wireless charging, head-up display access"
+     "detail": "$41,795; adds surround-view camera, wireless charging, head-up display access",
+     "power": {
+      "na": "No separate output published for the LT 2"
+     },
+     "zero60": {
+      "na": "No instrumented test sourced for this version"
+     },
+     "mpg": {
+      "na": "No separate EPA MPGe rating sourced for the LT 2"
+     }
     },
     {
      "name": "RS",
@@ -74863,6 +75889,12 @@ const CARS = [
       "hp": 300,
       "note": "All-wheel drive, 2 motors; 307-mile range from 2025",
       "src": "https://cars.usnews.com/cars-trucks/chevrolet/equinox-ev"
+     },
+     "zero60": {
+      "na": "No instrumented test sourced for this version"
+     },
+     "mpg": {
+      "na": "No separate EPA MPGe rating sourced for the RS"
      }
     }
    ],
@@ -74912,22 +75944,48 @@ const CARS = [
     "mpg": {"combined": 26, "unit": "mpg", "kind": "epa", "note": "EPA combined, 2.4 front-wheel drive. The V6 rated about 20"},
     "built": {"na": "GM published no Equinox-only production total"},
     "versions": [
-      {
-        "name": "2.4 four",
-        "detail": "182 hp and 172 lb-ft — standard on every trim, and rated to tow 1,500 lb"
+     {
+      "name": "2.4 four",
+      "detail": "182 hp and 172 lb-ft — standard on every trim, and rated to tow 1,500 lb"
+     },
+     {
+      "name": "3.6 V6",
+      "detail": "301 hp and 272 lb-ft, optional on LT and the top trim. The most powerful Equinox ever built, and rated to tow 3,500 lb",
+      "power": {
+       "hp": 301,
+       "note": "272 lb-ft"
       },
-      {
-        "name": "3.6 V6",
-        "detail": "301 hp and 272 lb-ft, optional on LT and the top trim. The most powerful Equinox ever built, and rated to tow 3,500 lb",
-        "power": {
-          "hp": 301,
-          "note": "272 lb-ft"
-        }
+      "weight": {
+       "kg": 1715,
+       "lb": 3780,
+       "note": "The published figure is for the body; GM did not break curb weight out by engine"
       },
-      {
-        "name": "Premier",
-        "detail": "The 2017 top trim, which replaced the LTZ name"
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "Premier",
+      "detail": "The 2017 top trim, which replaced the LTZ name",
+      "power": {
+       "hp": 182,
+       "note": "A trim and appearance package on the same mechanical car"
+      },
+      "weight": {
+       "kg": 1715,
+       "lb": 3780,
+       "note": "A trim and appearance package on the same mechanical car"
+      },
+      "mpg": {
+       "combined": 26,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "A trim and appearance package on the same mechanical car"
+      }
+     }
     ],
     "story": [
       "This is the Equinox that the 2018 redesign made obsolete, and it is routinely mistaken for simply an older version of that car. It is not: a different platform, different engines and a different idea of what a crossover owed its driver. Bigger, heavier and thirstier than what followed, with a notably roomy back seat and a larger cargo hold.",
@@ -74980,30 +76038,91 @@ const CARS = [
     "mpg": {"combined": 28, "unit": "mpg", "kind": "epa", "note": "EPA combined, 1.5 turbo front-wheel drive; about 26 with all-wheel drive"},
     "built": {"na": "GM published no Equinox-only production total"},
     "versions": [
-      {
-        "name": "1.5 turbo",
-        "detail": "170 hp and 203 lb-ft with a 6-speed automatic — the standard engine, and the only one after 2020"
+     {
+      "name": "1.5 turbo",
+      "detail": "170 hp and 203 lb-ft with a 6-speed automatic — the standard engine, and the only one after 2020"
+     },
+     {
+      "name": "2.0 turbo, 2018–2020",
+      "detail": "252 hp and 260 lb-ft with a 9-speed automatic. 82 hp stronger and a different gearbox, but only about 7% of buyers ordered one before Chevrolet dropped it for 2021",
+      "power": {
+       "hp": 252,
+       "note": "260 lb-ft"
       },
-      {
-        "name": "2.0 turbo, 2018–2020",
-        "detail": "252 hp and 260 lb-ft with a 9-speed automatic. 82 hp stronger and a different gearbox, but only about 7% of buyers ordered one before Chevrolet dropped it for 2021",
-        "power": {
-          "hp": 252,
-          "note": "260 lb-ft"
-        }
+      "zero60": {
+       "sec": 7.2,
+       "kind": "estimated",
+       "note": "Chevrolet's estimate for the 252-hp 2.0 turbo",
+       "src": "https://www.netcarshow.com/chevrolet/2018-equinox/"
       },
-      {
-        "name": "1.6 Duramax diesel, 2018–2019",
-        "detail": "137 hp and 240 lb-ft, around 32 mpg combined. Offered for 2 model years only, and the most specialized choice in the range",
-        "power": {
-          "hp": 137,
-          "note": "240 lb-ft"
-        }
+      "weight": {
+       "na": "No separate curb weight published for this engine"
       },
-      {
-        "name": "2022 update",
-        "detail": "A reworked nose and cabin — the point at which a used one stops feeling like a 2018"
+      "mpg": {
+       "combined": 25,
+       "city": 22,
+       "hwy": 29,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "Front-wheel drive",
+       "src": "https://www.netcarshow.com/chevrolet/2018-equinox/"
       }
+     },
+     {
+      "name": "1.6 Duramax diesel, 2018–2019",
+      "detail": "137 hp and 240 lb-ft, around 32 mpg combined. Offered for 2 model years only, and the most specialized choice in the range",
+      "power": {
+       "hp": 137,
+       "note": "240 lb-ft"
+      },
+      "weight": {
+       "kg": 1724,
+       "lb": 3800,
+       "approx": true,
+       "note": "Car and Driver's estimate: 3,750 to 3,850 lb",
+       "src": "https://autos.yahoo.com/2018-chevrolet-equinox-diesel-142000109.html"
+      },
+      "zero60": {
+       "sec": 10.5,
+       "kind": "estimated",
+       "note": "Car and Driver's estimate: 10.5 to 10.6 sec",
+       "src": "https://autos.yahoo.com/2018-chevrolet-equinox-diesel-142000109.html"
+      },
+      "mpg": {
+       "combined": 32,
+       "city": 28,
+       "hwy": 39,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "Front-wheel drive; all-wheel drive drops the highway figure to 38",
+       "src": "https://www.fueleconomy.gov/feg/PowerSearch.do"
+      }
+     },
+     {
+      "name": "2022 update",
+      "detail": "A reworked nose and cabin — the point at which a used one stops feeling like a 2018",
+      "power": {
+       "hp": 170,
+       "note": "A facelift on the same mechanical car"
+      },
+      "weight": {
+       "kg": 1510,
+       "lb": 3330,
+       "note": "A facelift on the same mechanical car"
+      },
+      "zero60": {
+       "sec": 8.0,
+       "kind": "tested",
+       "note": "A facelift on the same mechanical car",
+       "src": "https://www.0-60specs.com/chevrolet/equinox-0-60-times"
+      },
+      "mpg": {
+       "combined": 28,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "A facelift on the same mechanical car"
+      }
+     }
     ],
     "story": [
       "The 2018 redesign took about 4 inches of length, 5 inches of wheelbase and roughly 400 lb out of the Equinox, and turned it into the most anonymous and by far the most numerous version of the car. Its virtues are unglamorous: a genuinely roomy back seat, parts everywhere, and a price now low enough that the savings against a newer car buy a great deal of maintenance.",
@@ -75053,26 +76172,63 @@ const CARS = [
     "mpg": {"na": "EPA testing methodology changed during this car's life, so published figures are not comparable across the run"},
     "built": {"na": "GM published no Equinox-only production total"},
     "versions": [
-      {
-        "name": "3.4 V6",
-        "detail": "185 hp and 210 lb-ft through a 5-speed Aisin automatic — standard on every Equinox for the whole run, when most rivals sold you a four"
+     {
+      "name": "3.4 V6",
+      "detail": "185 hp and 210 lb-ft through a 5-speed Aisin automatic — standard on every Equinox for the whole run, when most rivals sold you a four"
+     },
+     {
+      "name": "Sport, 2008–2009",
+      "detail": "A 3.6-liter V6 with 264 hp and 250 lb-ft, a 6-speed automatic, stiffer suspension, a lower ride height and hydraulic steering in place of the electric system",
+      "power": {
+       "hp": 264,
+       "note": "250 lb-ft"
       },
-      {
-        "name": "Sport, 2008–2009",
-        "detail": "A 3.6-liter V6 with 264 hp and 250 lb-ft, a 6-speed automatic, stiffer suspension, a lower ride height and hydraulic steering in place of the electric system",
-        "power": {
-          "hp": 264,
-          "note": "250 lb-ft"
-        }
+      "weight": {
+       "kg": 1720,
+       "lb": 3790,
+       "note": "The published figure is for the body; GM did not break curb weight out by engine"
       },
-      {
-        "name": "2007 update",
-        "detail": "Added standard safety equipment and a better interior — the dividing line between early and late cars"
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
       },
-      {
-        "name": "Multi-Flex",
-        "detail": "The sliding rear bench, which bought either legroom or cargo space depending on which you needed that day"
+      "mpg": {
+       "na": "No separate EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "2007 update",
+      "detail": "Added standard safety equipment and a better interior — the dividing line between early and late cars",
+      "power": {
+       "hp": 185,
+       "note": "A facelift on the same mechanical car"
+      },
+      "weight": {
+       "kg": 1720,
+       "lb": 3790,
+       "note": "A facelift on the same mechanical car"
+      },
+      "zero60": {
+       "sec": 8.5,
+       "note": "A facelift on the same mechanical car"
+      }
+     },
+     {
+      "name": "Multi-Flex",
+      "detail": "The sliding rear bench, which bought either legroom or cargo space depending on which you needed that day",
+      "power": {
+       "hp": 185,
+       "note": "A sliding-seat package on the same mechanical car"
+      },
+      "weight": {
+       "kg": 1720,
+       "lb": 3790,
+       "note": "A sliding-seat package on the same mechanical car"
+      },
+      "zero60": {
+       "sec": 8.5,
+       "note": "A sliding-seat package on the same mechanical car"
+      }
+     }
     ],
     "story": [
       "The first Equinox arrived for 2005 as Chevrolet's answer to a question the market had only just started asking: what if an SUV drove like a car? Built on GM's Theta architecture and related to the Pontiac Torrent, the Saturn Vue and the Suzuki XL7, it was unibody, car-like and aimed squarely at families who wanted the shape without the manners.",
@@ -78016,7 +79172,103 @@ const CARS = [
     "top": {"mph": 119, "kind": "tested", "note": "192 km/h for a 2006 4.2 AWD. The SS, geared and powered differently, is quoted higher but has no instrumented figure we trust", "src": "https://auto-data.net/en/chevrolet-trailblazer-i-4.2-i-24v-awd-273hp-14405"},
     "mpg": {"combined": 16, "city": 14, "hwy": 20, "unit": "mpg", "kind": "epa", "note": "2002 4.2 six, on the EPA methodology of its day. A 2009 LT was rated 17 combined", "src": "https://www.kbb.com/chevrolet/trailblazer/2002/specs"},
     "built": {"na": "GM published no generation total"},
-    "versions": [{"name": "4.2 Vortec 4200 six", "detail": "All-aluminum, double-overhead-cam, 24 valves and variable valve timing — the first engine in GM's Atlas family, which later produced the fours and fives used in the Colorado, Canyon and Hummer H3", "power": {"hp": 270}, "zero60": {"sec": 9.5, "kind": "tested", "note": "Car and Driver, 2002 EXT LTZ", "src": "https://www.0-60specs.com/index.php/chevrolet/trailblazer-0-60-times"}, "top": {"mph": 119, "kind": "tested", "note": "2006 4.2 AWD"}, "mpg": {"combined": 16, "city": 14, "hwy": 20, "unit": "mpg", "kind": "epa", "note": "2002, on the methodology of its day"}}, {"name": "TrailBlazer SS, 2006–2009", "detail": "The LS2 6.0-liter V8 from the Corvette family, 395 hp and 400 lb-ft through a heavy-duty 4-speed. The first SUV to wear Chevrolet's SS badge, on 20-inch flangeless wheels. Published figures vary between 390 and 395 by source and drivetrain", "power": {"hp": 395}, "zero60": {"sec": 5.5, "kind": "tested", "note": "Car and Driver", "src": "https://www.0-60specs.com/index.php/chevrolet/trailblazer-0-60-times"}, "weight": {"lb": 4652, "kg": 2110}}, {"name": "5.3 V8", "detail": "Offered on the regular TrailBlazer and dropped for 2009, when the US range was pared to LT and SS", "power": {"hp": 300, "note": "2008, the last year it was offered on the regular TrailBlazer"}}, {"name": "EXT", "detail": "The extended, third-row version. Shares the 4.2 six and 5.3 V8 of the standard-length cars"}],
+    "versions": [
+     {
+      "name": "4.2 Vortec 4200 six",
+      "detail": "All-aluminum, double-overhead-cam, 24 valves and variable valve timing — the first engine in GM's Atlas family, which later produced the fours and fives used in the Colorado, Canyon and Hummer H3",
+      "power": {
+       "hp": 270
+      },
+      "zero60": {
+       "sec": 9.5,
+       "kind": "tested",
+       "note": "Car and Driver, 2002 EXT LTZ",
+       "src": "https://www.0-60specs.com/index.php/chevrolet/trailblazer-0-60-times"
+      },
+      "top": {
+       "mph": 119,
+       "kind": "tested",
+       "note": "2006 4.2 AWD"
+      },
+      "mpg": {
+       "combined": 16,
+       "city": 14,
+       "hwy": 20,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "2002, on the methodology of its day"
+      }
+     },
+     {
+      "name": "TrailBlazer SS, 2006–2009",
+      "detail": "The LS2 6.0-liter V8 from the Corvette family, 395 hp and 400 lb-ft through a heavy-duty 4-speed. The first SUV to wear Chevrolet's SS badge, on 20-inch flangeless wheels. Published figures vary between 390 and 395 by source and drivetrain",
+      "power": {
+       "hp": 395
+      },
+      "zero60": {
+       "sec": 5.5,
+       "kind": "tested",
+       "note": "Car and Driver",
+       "src": "https://www.0-60specs.com/index.php/chevrolet/trailblazer-0-60-times"
+      },
+      "weight": {
+       "lb": 4652,
+       "kg": 2110
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for this version"
+      }
+     },
+     {
+      "name": "5.3 V8",
+      "detail": "Offered on the regular TrailBlazer and dropped for 2009, when the US range was pared to LT and SS",
+      "power": {
+       "hp": 300,
+       "note": "2008, the last year it was offered on the regular TrailBlazer"
+      },
+      "weight": {
+       "lb": 4652,
+       "kg": 2110,
+       "note": "The published figure is for the body; GM did not break curb weight out by engine",
+       "src": "https://auto-data.net/en/chevrolet-trailblazer-i-6.0-i-v8-16v-ss-400hp-14415"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for this version"
+      }
+     },
+     {
+      "name": "EXT",
+      "detail": "The extended, third-row version. Shares the 4.2 six and 5.3 V8 of the standard-length cars",
+      "power": {
+       "hp": 270,
+       "note": "The stretched body on the same drivetrain"
+      },
+      "weight": {
+       "lb": 4652,
+       "kg": 2110,
+       "note": "The stretched body on the same drivetrain",
+       "src": "https://auto-data.net/en/chevrolet-trailblazer-i-6.0-i-v8-16v-ss-400hp-14415"
+      },
+      "zero60": {
+       "sec": 5.5,
+       "kind": "tested",
+       "note": "The stretched body on the same drivetrain",
+       "src": "https://www.0-60specs.com/index.php/chevrolet/trailblazer-0-60-times"
+      },
+      "mpg": {
+       "combined": 16,
+       "city": 14,
+       "hwy": 20,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "The stretched body on the same drivetrain",
+       "src": "https://www.kbb.com/chevrolet/trailblazer/2002/specs"
+      }
+     }
+    ],
     "story": [
       "Chevrolet built this to take the midsize SUV segment away from the Ford Explorer, and the notable thing about it was the absence of a V6 or a V8 in the standard car. In their place sat the Vortec 4200: an all-aluminum, twin-cam, 24-valve straight-six with variable valve timing, making 270 hp and 275 lb-ft at launch with most of the torque available from 1,800 rpm. Jeep's comparable pushrod six in the Wrangler made 190.",
       "The engine was the first of GM's Atlas family and went on to appear under the Oldsmobile Bravada, Buick Rainier, Isuzu Ascender, GMC Envoy and the Saab 9-7X. When the TrailBlazer was discontinued after 2009, the 4.2 went with it, and America lost one of its last mass-market straight-sixes.",
@@ -78074,63 +79326,65 @@ const CARS = [
     },
     "mpg": {"combined": 21, "city": 18, "hwy": 26, "unit": "mpg", "kind": "epa", "note": "V6 with all-wheel drive. The V6 front-drive car rates 22 combined; the 2.0 turbo rates 25 front-drive and 24 with all-wheel drive", "src": "https://www.fueleconomy.gov/feg/bymodel/2024_Chevrolet_Blazer.shtml"},
     "versions": [
-      {
-        "name": "2025 Blazer RS, 3.6 V6, all-wheel drive",
-        "power": {
-          "hp": 308,
-          "note": "With 270 lb-ft"
-        },
-        "zero60": {
-          "sec": 6.6,
-          "kind": "tested",
-          "src": "https://www.0-60specs.com/chevrolet/blazer-0-60-times"
-        },
-        "mpg": {
-          "combined": 21,
-          "city": 18,
-          "hwy": 26,
-          "unit": "mpg",
-          "kind": "epa"
-        },
-        "note": "The only configuration with Advanced Twin-Clutch AWD from 2021 onward"
+     {
+      "name": "2025 Blazer RS, 3.6 V6, all-wheel drive",
+      "power": {
+       "hp": 308,
+       "note": "With 270 lb-ft"
       },
-      {
-        "name": "2.0 turbo, front-wheel drive",
-        "power": {
-          "hp": 228,
-          "note": "With 258 lb-ft from 1,500 rpm"
-        },
-        "mpg": {
-          "combined": 25,
-          "city": 22,
-          "hwy": 29,
-          "unit": "mpg",
-          "kind": "epa"
-        },
-        "note": "Standard engine from 2022. No instrumented 0-60 time has been published"
+      "zero60": {
+       "sec": 6.6,
+       "kind": "tested",
+       "src": "https://www.0-60specs.com/chevrolet/blazer-0-60-times"
       },
-      {
-        "name": "2.5 four, front-wheel drive (2019–2021)",
-        "power": {
-          "hp": 193,
-          "note": "With 188 lb-ft"
-        },
-        "zero60": {
-          "sec": 8.1,
-          "kind": "tested",
-          "src": "https://www.0-60specs.com/chevrolet/blazer-0-60-times"
-        },
-        "mpg": {
-          "combined": 23,
-          "city": 21,
-          "hwy": 27,
-          "unit": "mpg",
-          "kind": "epa"
-        },
-        "note": "Front-drive only, L and 1LT trims, dropped after 2021"
+      "mpg": {
+       "combined": 21,
+       "city": 18,
+       "hwy": 26,
+       "unit": "mpg",
+       "kind": "epa"
+      },
+      "note": "The only configuration with Advanced Twin-Clutch AWD from 2021 onward"
+     },
+     {
+      "name": "2.0 turbo, front-wheel drive",
+      "power": {
+       "hp": 228,
+       "note": "With 258 lb-ft from 1,500 rpm"
+      },
+      "mpg": {
+       "combined": 25,
+       "city": 22,
+       "hwy": 29,
+       "unit": "mpg",
+       "kind": "epa"
+      },
+      "note": "Standard engine from 2022. No instrumented 0-60 time has been published",
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
       }
-    ]
-  },
+     },
+     {
+      "name": "2.5 four, front-wheel drive (2019–2021)",
+      "power": {
+       "hp": 193,
+       "note": "With 188 lb-ft"
+      },
+      "zero60": {
+       "sec": 8.1,
+       "kind": "tested",
+       "src": "https://www.0-60specs.com/chevrolet/blazer-0-60-times"
+      },
+      "mpg": {
+       "combined": 23,
+       "city": 21,
+       "hwy": 27,
+       "unit": "mpg",
+       "kind": "epa"
+      },
+      "note": "Front-drive only, L and 1LT trims, dropped after 2021"
+     }
+    ]},
   {
     "id": "chevrolet-blazer-k5",
     "family": {"id": "chevrolet-blazer", "name": "Chevrolet Blazer"},
@@ -78167,24 +79421,33 @@ const CARS = [
     },
     "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "versions": [
-      {
-        "name": "1969 K5 Blazer, 350 four-barrel V8",
-        "power": {
-          "hp": 255,
-          "note": "With 355 lb-ft"
-        },
-        "note": "Full convertible roof, removable from windshield to tailgate"
+     {
+      "name": "1969 K5 Blazer, 350 four-barrel V8",
+      "power": {
+       "hp": 255,
+       "note": "With 355 lb-ft"
       },
-      {
-        "name": "1976–1991 half-cab",
-        "note": "Fixed roof over the front seats, removable rear section"
-      },
-      {
-        "name": "1992–1994 GMT400",
-        "note": "The final full-size Blazer, replaced by the Tahoe for 1995"
+      "note": "Full convertible roof, removable from windshield to tailgate"
+     },
+     {
+      "name": "1976–1991 half-cab",
+      "note": "Fixed roof over the front seats, removable rear section",
+      "power": {
+       "hp": 255,
+       "note": "A trim or body variant on the same drivetrain",
+       "src": "https://www.caranddriver.com/features/a15079063/chevrolets-k5-blazer-changed-the-world/"
       }
-    ]
-  },
+     },
+     {
+      "name": "1992–1994 GMT400",
+      "note": "The final full-size Blazer, replaced by the Tahoe for 1995",
+      "power": {
+       "hp": 255,
+       "note": "A trim or body variant on the same drivetrain",
+       "src": "https://www.caranddriver.com/features/a15079063/chevrolets-k5-blazer-changed-the-world/"
+      }
+     }
+    ]},
   {
     "id": "chevrolet-blazer-s10",
     "family": {"id": "chevrolet-blazer", "name": "Chevrolet Blazer"},
@@ -78219,34 +79482,57 @@ const CARS = [
     },
     "mpg": {"combined": 17, "city": 15, "hwy": 19, "unit": "mpg", "kind": "epa", "note": "1995 four-wheel drive, on the EPA methodology of its day", "src": "https://www.kbb.com/chevrolet/blazer/1995/"},
     "versions": [
-      {
-        "name": "1995 S-10 Blazer LT, 4.3 V6, four-wheel drive",
-        "power": {
-          "hp": 200,
-          "note": "With 260 lb-ft"
-        },
-        "zero60": {
-          "sec": 9.1,
-          "kind": "tested",
-          "src": "https://www.0-60specs.com/chevrolet/blazer-0-60-times"
-        },
-        "mpg": {
-          "combined": 17,
-          "city": 15,
-          "hwy": 19,
-          "unit": "mpg",
-          "kind": "epa"
-        },
-        "note": "Rated to tow 5,500 lb"
+     {
+      "name": "1995 S-10 Blazer LT, 4.3 V6, four-wheel drive",
+      "power": {
+       "hp": 200,
+       "note": "With 260 lb-ft"
       },
-      {
-        "name": "1983–1994 first generation",
-        "note": "14.5 inches shorter and 14.9 inches narrower than the full-size K5"
+      "zero60": {
+       "sec": 9.1,
+       "kind": "tested",
+       "src": "https://www.0-60specs.com/chevrolet/blazer-0-60-times"
       },
-      {
-        "name": "1995–2005 second generation",
-        "note": "Replaced by the Equinox and the TrailBlazer; the GMC version became the Envoy"
+      "mpg": {
+       "combined": 17,
+       "city": 15,
+       "hwy": 19,
+       "unit": "mpg",
+       "kind": "epa"
+      },
+      "note": "Rated to tow 5,500 lb"
+     },
+     {
+      "name": "1983–1994 first generation",
+      "note": "14.5 inches shorter and 14.9 inches narrower than the full-size K5",
+      "power": {
+       "na": "Output varied across the run; no single figure applies"
+      },
+      "weight": {
+       "na": "No separate curb weight published for this version"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for this version"
       }
-    ]
-  }
+     },
+     {
+      "name": "1995–2005 second generation",
+      "note": "Replaced by the Equinox and the TrailBlazer; the GMC version became the Envoy",
+      "power": {
+       "na": "Output varied across the run; no single figure applies"
+      },
+      "weight": {
+       "na": "No separate curb weight published for this version"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for this version"
+      }
+     }
+    ]}
 ];

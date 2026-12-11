@@ -36534,23 +36534,79 @@ const CARS = [
       "src": "https://v8sho.com/SHO/RevisedSHOProductionNumbers.htm"
     },
     "versions": [
-      {
-        "name": "1989",
-        "built": {"count": 15519},
-        "detail": "15,519 built; the debut, 5-speed only"
+     {
+      "name": "1989",
+      "built": {
+       "count": 15519
       },
-      {
-        "name": "1990",
-        "built": {"count": 8302},
-        "power": {"hp": 220, "note": "Unchanged Yamaha V6"},
-        "detail": "8,302 built; driver airbag added"
+      "detail": "15,519 built; the debut, 5-speed only"
+     },
+     {
+      "name": "1990",
+      "built": {
+       "count": 8302
       },
-      {
-        "name": "1991 and the Plus package",
-        "built": {"count": 8916},
-        "power": {"hp": 220, "note": "Unchanged Yamaha V6"},
-        "detail": "8,916 built; 6-spoke wheels, last of the first shape"
+      "power": {
+       "hp": 220,
+       "note": "The same 220-hp Yamaha V6 as the 1989 car",
+       "src": "https://www.caranddriver.com/reviews/a15142141/1989-ford-taurus-sho-road-test/"
+      },
+      "detail": "8,302 built; driver airbag added",
+      "weight": {
+       "kg": 1519,
+       "lb": 3348,
+       "note": "Mechanically the 1989 car; the 1990 added equipment but no quoted weight change",
+       "src": "https://www.caranddriver.com/reviews/a15142141/1989-ford-taurus-sho-road-test/"
+      },
+      "zero60": {
+       "sec": 6.7,
+       "kind": "tested",
+       "note": "Mechanically the 1989 car, with the same 220-hp V6 and 5-speed",
+       "src": "https://www.caranddriver.com/reviews/a15142141/1989-ford-taurus-sho-road-test/"
+      },
+      "mpg": {
+       "combined": 19,
+       "city": 16,
+       "hwy": 24,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/ws/rest/vehicle/5725",
+       "note": "Mechanically the 1989 car"
       }
+     },
+     {
+      "name": "1991 and the Plus package",
+      "built": {
+       "count": 8916
+      },
+      "power": {
+       "hp": 220,
+       "note": "The same 220-hp Yamaha V6 as the 1989 car",
+       "src": "https://www.caranddriver.com/reviews/a15142141/1989-ford-taurus-sho-road-test/"
+      },
+      "detail": "8,916 built; 6-spoke wheels, last of the first shape",
+      "weight": {
+       "kg": 1519,
+       "lb": 3348,
+       "note": "Mechanically the 1989 car; the 1991 added equipment but no quoted weight change",
+       "src": "https://www.caranddriver.com/reviews/a15142141/1989-ford-taurus-sho-road-test/"
+      },
+      "zero60": {
+       "sec": 6.7,
+       "kind": "tested",
+       "note": "Mechanically the 1989 car, with the same 220-hp V6 and 5-speed",
+       "src": "https://www.caranddriver.com/reviews/a15142141/1989-ford-taurus-sho-road-test/"
+      },
+      "mpg": {
+       "combined": 19,
+       "city": 16,
+       "hwy": 24,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/ws/rest/vehicle/5725",
+       "note": "Mechanically the 1989 car"
+      }
+     }
     ],
     "predecessor": null,
     "successor": {
@@ -38231,20 +38287,28 @@ const CARS = [
       "na": "Ford published no generation total"
     },
     "versions": [
-      {
-        "name": "3.8 LX and GL",
-        "detail": "155 hp; nearly all of them",
-        "specsFor": "1995 LX, 3.8"
+     {
+      "name": "3.8 LX and GL",
+      "detail": "155 hp; nearly all of them",
+      "specsFor": "1995 LX, 3.8"
+     },
+     {
+      "name": "3.0",
+      "detail": "The short-lived base engine",
+      "power": {
+       "hp": 150,
+       "note": "3.0 Vulcan V6"
       },
-      {
-        "name": "3.0",
-        "detail": "The short-lived base engine",
-        "power": {
-          "hp": 150,
-          "note": "3.0 Vulcan V6"
-        },
-        "zero60": null
+      "zero60": {
+       "na": "No instrumented or estimated figure sourced for the 3.0"
+      },
+      "weight": {
+       "na": "No separate curb weight published for the short-lived 3.0; the 3.8 van is 3,800 lb"
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for the 3.0; the 3.8 is rated 18 combined"
       }
+     }
     ],
     "predecessor": {
       "name": "Ford Aerostar",
@@ -40248,37 +40312,56 @@ const CARS = [
       "na": "Ford reported F-Series output only by year; no first-generation total is published"
     },
     "versions": [
-      {
-        "name": "226 six",
-        "detail": "95 hp flathead six, the base engine",
-        "power": {
-          "hp": 95,
-          "note": "226-cubic-inch flathead six",
-          "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
-        }
-      },
-      {
-        "name": "239 V8",
-        "power": {"hp": 100, "note": "239-cubic-inch flathead V8", "src": "https://en.wikipedia.org/wiki/Ford_F-Series"},
-        "weight": {"kg": 1428, "lb": 3148, "note": "Shipping weight, period Ford literature, approximate"},
-        "zero60": {"sec": 21.0, "kind": "estimated", "note": "Period road tests of flathead V8 light trucks ran roughly 19–24 seconds"},
-        "top": {"mph": 78, "kind": "estimated", "note": "Period reports; roughly 75–80 mph"},
-        "detail": "100 hp flathead V8, the one most people wanted"
-      },
-      {
-        "name": "215 six",
-        "detail": "Overhead-valve six for 1952, the last year",
-        "power": {
-          "hp": 101,
-          "note": "215-cubic-inch overhead-valve six, 1952",
-          "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
-        },
-        "weight": {
-          "kg": 1420,
-          "lb": 3131,
-          "note": "Shipping weight, approximate"
-        }
+     {
+      "name": "226 six",
+      "detail": "95 hp flathead six, the base engine",
+      "power": {
+       "hp": 95,
+       "note": "226-cubic-inch flathead six",
+       "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
       }
+     },
+     {
+      "name": "239 V8",
+      "power": {
+       "hp": 100,
+       "note": "239-cubic-inch flathead V8",
+       "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
+      },
+      "weight": {
+       "kg": 1428,
+       "lb": 3148,
+       "note": "Shipping weight, period Ford literature, approximate"
+      },
+      "zero60": {
+       "sec": 21.0,
+       "kind": "estimated",
+       "note": "Period road tests of flathead V8 light trucks ran roughly 19–24 seconds"
+      },
+      "top": {
+       "mph": 78,
+       "kind": "estimated",
+       "note": "Period reports; roughly 75–80 mph"
+      },
+      "detail": "100 hp flathead V8, the one most people wanted"
+     },
+     {
+      "name": "215 six",
+      "detail": "Overhead-valve six for 1952, the last year",
+      "power": {
+       "hp": 101,
+       "note": "215-cubic-inch overhead-valve six, 1952",
+       "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
+      },
+      "weight": {
+       "kg": 1420,
+       "lb": 3131,
+       "note": "Shipping weight, approximate"
+      },
+      "zero60": {
+       "na": "No period road test sourced for the 1952 overhead-valve six"
+      }
+     }
     ],
     "predecessor": null,
     "successor": {
@@ -41005,6 +41088,12 @@ const CARS = [
        "kind": "epa",
        "src": "https://www.fueleconomy.gov/",
        "note": "EPA combined, 1985, automatic, 4x4"
+      },
+      "weight": {
+       "na": "No published curb weight sourced for this engine; it varies by cab, bed and drive"
+      },
+      "zero60": {
+       "na": "Period 0-60 figures for these trucks survive only as a 9.5 to 12 sec range across the whole engine lineup; no figure for this engine alone is on record"
       }
      },
      {
@@ -41029,6 +41118,9 @@ const CARS = [
        "hp": 150,
        "note": "5.0 (302) V8, carbureted",
        "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
+      },
+      "mpg": {
+       "na": "Light trucks were not EPA-rated for most of this run; fueleconomy.gov begins with 1984 models"
       }
      },
      {
@@ -41193,6 +41285,12 @@ const CARS = [
        "kind": "epa",
        "src": "https://www.fueleconomy.gov/",
        "note": "EPA combined, 1990, 4-speed automatic, 4x4"
+      },
+      "weight": {
+       "na": "No published curb weight sourced for this engine; it varies by cab, bed and drive"
+      },
+      "zero60": {
+       "na": "Period 0-60 figures for these trucks survive only as a 9.5 to 12 sec range across the whole engine lineup; no figure for this engine alone is on record"
       }
      },
      {
@@ -41217,6 +41315,9 @@ const CARS = [
        "hp": 210,
        "note": "5.8 V8, fuel-injected",
        "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for the 5.8 of this generation"
       }
      }
     ],
@@ -41351,6 +41452,15 @@ const CARS = [
        "kind": "epa",
        "src": "https://www.fueleconomy.gov/",
        "note": "EPA combined, 1993, automatic, 4x4"
+      },
+      "weight": {
+       "kg": 1806,
+       "lb": 3982,
+       "note": "1995 regular cab 4x4. An Eddie Bauer SuperCab runs 4,186 lb",
+       "src": "https://www.edmunds.com/ford/f-150/1995/regular-cab/features-specs/"
+      },
+      "zero60": {
+       "na": "Period 0-60 figures for these trucks survive only as a 9.5 to 12 sec range across the whole engine lineup; no figure for this engine alone is on record"
       }
      },
      {
@@ -41524,6 +41634,18 @@ const CARS = [
        "kind": "epa",
        "src": "https://www.fueleconomy.gov/",
        "note": "EPA combined, 2000, automatic, 4x4"
+      },
+      "weight": {
+       "kg": 1837,
+       "lb": 4050,
+       "note": "XL regular cab with the 5-speed manual",
+       "src": "https://www.060specs.com/ford/f-150/1998"
+      },
+      "zero60": {
+       "sec": 9.5,
+       "kind": "estimated",
+       "note": "XL regular cab, 5-speed manual. No instrumented magazine test sourced",
+       "src": "https://www.060specs.com/ford/f-150/1998"
       }
      },
      {
@@ -41686,6 +41808,24 @@ const CARS = [
        "hp": 202,
        "note": "4.2-liter V6",
        "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
+      },
+      "weight": {
+       "kg": 2158,
+       "lb": 4758,
+       "note": "The lightest configuration of the generation; a loaded crew cab reaches 5,875 lb",
+       "src": "https://en.wikipedia.org/wiki/Ford_F-Series_(eleventh_generation)"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for the base V6 of this generation"
+      },
+      "mpg": {
+       "combined": 17,
+       "city": 15,
+       "hwy": 20,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "Carried over from the previous generation, which Consumer Guide recorded at 17/22",
+       "src": "https://consumerguide.com/used/1997-04-ford-f-150/"
       }
      },
      {
@@ -41847,6 +41987,27 @@ const CARS = [
        "hp": 320,
        "note": "5.4 Triton, 3 valves",
        "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
+      },
+      "weight": {
+       "kg": 2578,
+       "lb": 5683,
+       "note": "SuperCrew 4x4. Fastestlaps records 5,880 to 5,919 lb for other bodies",
+       "src": "https://www.edmunds.com/ford/f-150/2009/supercrew/features-specs/"
+      },
+      "zero60": {
+       "sec": 7.5,
+       "kind": "estimated",
+       "note": "The quick end of the 7.5 to 9.5 sec range recorded across the 2009 engine lineup. No instrumented test sourced",
+       "src": "https://vincheck.info/report/ford/f150/2009"
+      },
+      "mpg": {
+       "combined": 15,
+       "city": 14,
+       "hwy": 18,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "5.4 3-valve Triton, 4x4",
+       "src": "https://www.thecarconnection.com/specifications/ford_f-150_2009_4wd-supercab-163-xlt"
       }
      },
      {
@@ -53284,22 +53445,64 @@ const CARS = [
       "src": "https://classicandsportscar.com/guides/classic-cars-a-to-z/ford-v8-40"
     },
     "versions": [
-      {
-        "name": "1933 Model 40 V8",
-        "detail": "221-cu-in flathead V8, 75 hp; 112-inch wheelbase"
+     {
+      "name": "1933 Model 40 V8",
+      "detail": "221-cu-in flathead V8, 75 hp; 112-inch wheelbase"
+     },
+     {
+      "name": "1934 Model 40 V8",
+      "detail": "85 hp with a dual-choke carburetor; revised grille",
+      "power": {
+       "hp": 85,
+       "note": "With the dual-choke carburetor for 1934",
+       "src": "https://www.conceptcarz.com/s17923/ford-model-40.aspx"
       },
-      {
-        "name": "1934 Model 40 V8",
-        "detail": "85 hp with a dual-choke carburetor; revised grille"
+      "weight": {
+       "na": "Pre-war Ford did not publish curb weights by body style in a form that survives consistently"
       },
-      {
-        "name": "Model B four",
-        "detail": "201-cu-in 4-cylinder, 50 hp, the cheaper choice in both years"
+      "zero60": {
+       "na": "No period road test sourced for this body style"
       },
-      {
-        "name": "Deluxe 3-window coupe",
-        "detail": "15,894 built for 1933; the standard version was dropped for 1934"
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings by four decades"
       }
+     },
+     {
+      "name": "Model B four",
+      "detail": "201-cu-in 4-cylinder, 50 hp, the cheaper choice in both years",
+      "power": {
+       "hp": 50,
+       "note": "The 201-cu-in four, the cheaper choice",
+       "src": "https://www.conceptcarz.com/s17923/ford-model-40.aspx"
+      },
+      "weight": {
+       "na": "Pre-war Ford did not publish curb weights by body style in a form that survives consistently"
+      },
+      "zero60": {
+       "na": "No period road test sourced for this body style"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings by four decades"
+      }
+     },
+     {
+      "name": "Deluxe 3-window coupe",
+      "detail": "15,894 built for 1933; the standard version was dropped for 1934",
+      "weight": {
+       "na": "Pre-war Ford did not publish curb weights by body style in a form that survives consistently"
+      },
+      "zero60": {
+       "na": "No period road test sourced for this body style"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings by four decades"
+      },
+      "power": {
+       "hp": 75,
+       "note": "The 221-cu-in flathead V8 as fitted for 1933",
+       "src": "https://www.conceptcarz.com/s17923/ford-model-40.aspx"
+      }
+     }
     ],
     "predecessor": {
       "name": "Ford Model 18 and Model B (1932)",
@@ -53443,30 +53646,102 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Ford_GT40"
     },
     "versions": [
-      {
-        "name": "Mk III",
-        "detail": "Road car with 4 headlights and a 306-hp 289; 7 built"
+     {
+      "name": "Mk III",
+      "detail": "Road car with 4 headlights and a 306-hp 289; 7 built"
+     },
+     {
+      "name": "Prototypes",
+      "detail": "1964; 4.2-liter V8, 12 built",
+      "weight": {
+       "na": "Competition cars were weighed to race regulations rather than road-tested; no consistent published figure for this variant"
       },
-      {
-        "name": "Prototypes",
-        "detail": "1964; 4.2-liter V8, 12 built"
+      "zero60": {
+       "na": "No instrumented road test exists for a competition car of this variant"
       },
-      {
-        "name": "Mk I",
-        "detail": "4.7-liter 289 V8, about 390 bhp in race trim; also sold as a road car"
+      "mpg": {
+       "na": "Never EPA-rated; a competition car"
       },
-      {
-        "name": "Mk II",
-        "detail": "7.0-liter 427 V8, about 485 bhp; won Le Mans in 1966"
-      },
-      {
-        "name": "J-car and Mk IV",
-        "detail": "Bonded aluminum honeycomb tub, 427 V8; the Mk IV won Le Mans in 1967"
-      },
-      {
-        "name": "Gulf Mk I",
-        "detail": "J.W. Automotive's 4.9-liter cars, about 425 hp; chassis 1075 won Le Mans in 1968 and 1969"
+      "power": {
+       "na": "No output published for the 1964 4.2-liter prototypes, of which 12 were built"
       }
+     },
+     {
+      "name": "Mk I",
+      "detail": "4.7-liter 289 V8, about 390 bhp in race trim; also sold as a road car",
+      "power": {
+       "hp": 390,
+       "approx": true,
+       "note": "About 390 bhp in race trim from the 4.7-liter 289",
+       "src": "https://en.wikipedia.org/wiki/Ford_GT40"
+      },
+      "weight": {
+       "na": "Competition cars were weighed to race regulations rather than road-tested; no consistent published figure for this variant"
+      },
+      "zero60": {
+       "na": "No instrumented road test exists for a competition car of this variant"
+      },
+      "mpg": {
+       "na": "Never EPA-rated; a competition car"
+      }
+     },
+     {
+      "name": "Mk II",
+      "detail": "7.0-liter 427 V8, about 485 bhp; won Le Mans in 1966",
+      "power": {
+       "hp": 485,
+       "approx": true,
+       "note": "About 485 bhp from the 7.0-liter 427",
+       "src": "https://en.wikipedia.org/wiki/Ford_GT40"
+      },
+      "weight": {
+       "na": "Competition cars were weighed to race regulations rather than road-tested; no consistent published figure for this variant"
+      },
+      "zero60": {
+       "na": "No instrumented road test exists for a competition car of this variant"
+      },
+      "mpg": {
+       "na": "Never EPA-rated; a competition car"
+      }
+     },
+     {
+      "name": "J-car and Mk IV",
+      "detail": "Bonded aluminum honeycomb tub, 427 V8; the Mk IV won Le Mans in 1967",
+      "weight": {
+       "na": "Competition cars were weighed to race regulations rather than road-tested; no consistent published figure for this variant"
+      },
+      "zero60": {
+       "na": "No instrumented road test exists for a competition car of this variant"
+      },
+      "mpg": {
+       "na": "Never EPA-rated; a competition car"
+      },
+      "power": {
+       "hp": 485,
+       "approx": true,
+       "note": "The same 7.0-liter 427 as the Mk II",
+       "src": "https://en.wikipedia.org/wiki/Ford_GT40"
+      }
+     },
+     {
+      "name": "Gulf Mk I",
+      "detail": "J.W. Automotive's 4.9-liter cars, about 425 hp; chassis 1075 won Le Mans in 1968 and 1969",
+      "power": {
+       "hp": 425,
+       "approx": true,
+       "note": "About 425 hp from J.W. Automotive's 4.9-liter cars",
+       "src": "https://en.wikipedia.org/wiki/Ford_GT40"
+      },
+      "weight": {
+       "na": "Competition cars were weighed to race regulations rather than road-tested; no consistent published figure for this variant"
+      },
+      "zero60": {
+       "na": "No instrumented road test exists for a competition car of this variant"
+      },
+      "mpg": {
+       "na": "Never EPA-rated; a competition car"
+      }
+     }
     ],
     "predecessor": {
       "name": "Lola Mk6 GT",
@@ -56243,39 +56518,44 @@ const CARS = [
       "src": "https://www.goodcarbadcar.net/ford-cmax-sales-figures/"
     },
     "versions": [
-      {
-        "name": "Hybrid",
-        "detail": "The Prius-fighter — 188 hp net, quicker than any Prius, and the car at the center of the 47-mpg affair"
+     {
+      "name": "Hybrid",
+      "detail": "The Prius-fighter — 188 hp net, quicker than any Prius, and the car at the center of the 47-mpg affair"
+     },
+     {
+      "name": "Energi plug-in",
+      "detail": "The same drivetrain with a 7.6-kWh battery — 19 miles of EV range and a $33,745 sticker",
+      "weight": {
+       "kg": 1769,
+       "lb": 3899,
+       "note": "Curb weight, Energi",
+       "src": "https://www.topspeed.com/cars/ford/2013-ford-c-max-ar157330.html"
       },
-      {
-        "name": "Energi plug-in",
-        "detail": "The same drivetrain with a 7.6-kWh battery — 19 miles of EV range and a $33,745 sticker",
-        "weight": {
-          "kg": 1769,
-          "lb": 3899,
-          "note": "Curb weight, Energi",
-          "src": "https://www.topspeed.com/cars/ford/2013-ford-c-max-ar157330.html"
-        },
-        "zero60": {
-          "sec": 7.9,
-          "kind": "tested",
-          "note": "Car and Driver — the battery weight helped it launch",
-          "src": "https://www.0-60specs.com/ford/c-max-0-60-times"
-        },
-        "top": {
-          "mph": 102,
-          "kind": "tested",
-          "note": "MotorWeek; up to 85 mph on electricity alone",
-          "src": "https://motorweek.org/road_tests/2013_ford_c_max_energi/"
-        },
-        "mpg": {
-          "combined": 38,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://capedge.com/filing/37996/0000037996-14-000034/F-8K/file/2",
-          "note": "Gas-only, after the 2014 re-rating, with 88 MPGe and 19 miles of EV range; the original sticker said 43, 100 MPGe and 21 miles"
-        }
+      "zero60": {
+       "sec": 7.9,
+       "kind": "tested",
+       "note": "Car and Driver — the battery weight helped it launch",
+       "src": "https://www.0-60specs.com/ford/c-max-0-60-times"
+      },
+      "top": {
+       "mph": 102,
+       "kind": "tested",
+       "note": "MotorWeek; up to 85 mph on electricity alone",
+       "src": "https://motorweek.org/road_tests/2013_ford_c_max_energi/"
+      },
+      "mpg": {
+       "combined": 38,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://capedge.com/filing/37996/0000037996-14-000034/F-8K/file/2",
+       "note": "Gas-only, after the 2014 re-rating, with 88 MPGe and 19 miles of EV range; the original sticker said 43, 100 MPGe and 21 miles"
+      },
+      "power": {
+       "hp": 188,
+       "note": "The same 188-hp net hybrid drivetrain as the standard C-Max, with a larger battery",
+       "src": "https://www.caranddriver.com/reviews/a15142141/1989-ford-taurus-sho-road-test/"
       }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -62748,14 +63028,19 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Ford_Model_B_(1932)"
     },
     "versions": [
-      {
-        "name": "Model 18",
-        "detail": "The flathead V8, 65 hp"
-      },
-      {
-        "name": "Model B",
-        "detail": "The 4-cylinder, 50 hp"
+     {
+      "name": "Model 18",
+      "detail": "The flathead V8, 65 hp"
+     },
+     {
+      "name": "Model B",
+      "detail": "The 4-cylinder, 50 hp",
+      "power": {
+       "hp": 50,
+       "note": "The 4-cylinder alternative to the V8",
+       "src": "https://en.wikipedia.org/wiki/Ford_Model_B_(1932)"
       }
+     }
     ],
     "predecessor": {
       "name": "Ford Model A",

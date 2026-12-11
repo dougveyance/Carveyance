@@ -35084,49 +35084,129 @@ const CARS = [
       "na": "Honda publishes no single first-generation total; the Japan-only NSX-R run was 483 cars"
     },
     "versions": [
-      {
-        "name": "NSX (NA1)",
-        "detail": "1991–1996; 3.0-liter, 270 hp manual or 252 hp automatic; 3,010 lb (1,365 kg); 5.2 s to 60; 162 mph; EPA 18 city/24 highway as first rated"
+     {
+      "name": "NSX (NA1)",
+      "detail": "1991–1996; 3.0-liter, 270 hp manual or 252 hp automatic; 3,010 lb (1,365 kg); 5.2 s to 60; 162 mph; EPA 18 city/24 highway as first rated"
+     },
+     {
+      "name": "NSX-R (NA1)",
+      "built": {
+       "count": 483,
+       "note": "Japan only, 1992–1995"
       },
-      {
-        "name": "NSX-R (NA1)",
-        "built": {"count": 483, "note": "Japan only, 1992–1995"},
-        "power": {"hp": 276, "note": "280 PS official"},
-        "weight": {"kg": 1230, "lb": 2712},
-        "zero60": {"sec": 4.9, "kind": "estimated", "note": "Published estimate"},
-        "top": {"mph": 168, "kind": "estimated", "note": "Published estimate"},
-        "mpg": {"combined": 21.6, "unit": "mpg", "kind": "estimated", "note": "US gallons, from Japan's 10–15-mode test"},
-        "specsFor": "NSX-R, Japanese market",
-        "detail": "1992–1995; 483 built, Japan only; 276 hp; 2,712 lb (1,230 kg); about 4.9 s and 168 mph, published estimates; 21.6 mpg US from Japan's 10–15-mode test"
+      "power": {
+       "hp": 276,
+       "note": "280 PS official"
       },
-      {
-        "name": "NSX-T",
-        "power": {"hp": 270},
-        "weight": {"kg": 1425, "lb": 3142},
-        "zero60": {"sec": 5.2, "kind": "tested", "note": "Period US tests"},
-        "top": {"mph": 168, "kind": "estimated", "note": "Published estimate"},
-        "specsFor": "1995 NSX-T, US market",
-        "detail": "1995 on; removable targa roof; 270 hp; 3,142 lb (1,425 kg); 5.2 s to 60"
+      "weight": {
+       "kg": 1230,
+       "lb": 2712
       },
-      {
-        "name": "NSX / NSX-T 3.2",
-        "power": {"hp": 290, "note": "3.2-liter, 6-speed manual"},
-        "weight": {"kg": 1435, "lb": 3164},
-        "zero60": {"sec": 5.0, "kind": "tested", "note": "Car and Driver"},
-        "top": {"mph": 168, "kind": "estimated", "note": "Published estimate"},
-        "specsFor": "1997 NSX-T 3.2, manual",
-        "detail": "1997–2005; 290 hp 6-speed manual, 3,164 lb (1,435 kg), 5.0 s to 60 by Car and Driver, 168 mph; the automatic kept the 3.0 and 252 hp throughout"
+      "zero60": {
+       "sec": 4.9,
+       "kind": "estimated",
+       "note": "Published estimate"
       },
-      {
-        "name": "NSX-R (NA2)",
-        "power": {"hp": 276, "note": "280 PS official, 3.2-liter"},
-        "weight": {"kg": 1270, "lb": 2800},
-        "zero60": {"sec": 4.9, "kind": "estimated", "note": "Published estimate"},
-        "top": {"mph": 174, "kind": "estimated", "note": "Published estimate"},
-        "mpg": {"combined": 20.2, "unit": "mpg", "kind": "estimated", "note": "US gallons, from Japan's 10–15-mode test"},
-        "specsFor": "NSX-R (NA2), Japanese market",
-        "detail": "2002–2005; 3.2-liter, officially still 276 hp (280 PS); 2,800 lb (1,270 kg); about 4.9 s and 174 mph, published estimates; 20.2 mpg US from the 10–15-mode test"
+      "top": {
+       "mph": 168,
+       "kind": "estimated",
+       "note": "Published estimate"
+      },
+      "mpg": {
+       "combined": 21.6,
+       "unit": "mpg",
+       "kind": "estimated",
+       "note": "US gallons, from Japan's 10–15-mode test"
+      },
+      "specsFor": "NSX-R, Japanese market",
+      "detail": "1992–1995; 483 built, Japan only; 276 hp; 2,712 lb (1,230 kg); about 4.9 s and 168 mph, published estimates; 21.6 mpg US from Japan's 10–15-mode test"
+     },
+     {
+      "name": "NSX-T",
+      "power": {
+       "hp": 270
+      },
+      "weight": {
+       "kg": 1425,
+       "lb": 3142
+      },
+      "zero60": {
+       "sec": 5.2,
+       "kind": "tested",
+       "note": "Period US tests"
+      },
+      "top": {
+       "mph": 168,
+       "kind": "estimated",
+       "note": "Published estimate"
+      },
+      "specsFor": "1995 NSX-T, US market",
+      "detail": "1995 on; removable targa roof; 270 hp; 3,142 lb (1,425 kg); 5.2 s to 60",
+      "mpg": {
+       "combined": 18,
+       "city": 16,
+       "hwy": 22,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/7446.shtml",
+       "note": "The same drivetrain in a different body"
       }
+     },
+     {
+      "name": "NSX / NSX-T 3.2",
+      "power": {
+       "hp": 290,
+       "note": "3.2-liter, 6-speed manual"
+      },
+      "weight": {
+       "kg": 1435,
+       "lb": 3164
+      },
+      "zero60": {
+       "sec": 5.0,
+       "kind": "tested",
+       "note": "Car and Driver"
+      },
+      "top": {
+       "mph": 168,
+       "kind": "estimated",
+       "note": "Published estimate"
+      },
+      "specsFor": "1997 NSX-T 3.2, manual",
+      "detail": "1997–2005; 290 hp 6-speed manual, 3,164 lb (1,435 kg), 5.0 s to 60 by Car and Driver, 168 mph; the automatic kept the 3.0 and 252 hp throughout",
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     },
+     {
+      "name": "NSX-R (NA2)",
+      "power": {
+       "hp": 276,
+       "note": "280 PS official, 3.2-liter"
+      },
+      "weight": {
+       "kg": 1270,
+       "lb": 2800
+      },
+      "zero60": {
+       "sec": 4.9,
+       "kind": "estimated",
+       "note": "Published estimate"
+      },
+      "top": {
+       "mph": 174,
+       "kind": "estimated",
+       "note": "Published estimate"
+      },
+      "mpg": {
+       "combined": 20.2,
+       "unit": "mpg",
+       "kind": "estimated",
+       "note": "US gallons, from Japan's 10–15-mode test"
+      },
+      "specsFor": "NSX-R (NA2), Japanese market",
+      "detail": "2002–2005; 3.2-liter, officially still 276 hp (280 PS); 2,800 lb (1,270 kg); about 4.9 s and 174 mph, published estimates; 20.2 mpg US from the 10–15-mode test"
+     }
     ],
     "predecessor": null,
     "successor": {
@@ -37766,30 +37846,61 @@ const CARS = [
       "na": "Honda published no generation total"
     },
     "versions": [
-      {
-        "name": "2.7 sedan and coupe",
-        "detail": "1987–1990; 161 hp",
-        "specsFor": "1988 Legend Coupe L"
+     {
+      "name": "2.7 sedan and coupe",
+      "detail": "1987–1990; 161 hp",
+      "specsFor": "1988 Legend Coupe L"
+     },
+     {
+      "name": "2.5 sedan",
+      "detail": "1986–1987; the launch car",
+      "power": {
+       "hp": 151,
+       "note": "2.5-liter V6"
       },
-      {
-        "name": "2.5 sedan",
-        "detail": "1986–1987; the launch car",
-        "power": {
-          "hp": 151,
-          "note": "2.5-liter V6"
-        },
-        "zero60": null,
-        "top": null,
-        "weight": null
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
       },
-      {
-        "name": "LS",
-        "detail": "The loaded trim; same 2.7",
-        "power": {
-          "hp": 161,
-          "note": "2.7-liter V6"
-        }
+      "top": null,
+      "weight": {
+       "kg": 1470,
+       "lb": 3240,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.caranddriver.com/reviews/comparison-test/a15143749/1988-luxury-coupe-comparison/"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
       }
+     },
+     {
+      "name": "LS",
+      "detail": "The loaded trim; same 2.7",
+      "power": {
+       "hp": 161,
+       "note": "2.7-liter V6"
+      },
+      "weight": {
+       "kg": 1470,
+       "lb": 3240,
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.caranddriver.com/reviews/comparison-test/a15143749/1988-luxury-coupe-comparison/"
+      },
+      "zero60": {
+       "sec": 9.6,
+       "kind": "tested",
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.caranddriver.com/reviews/comparison-test/a15143749/1988-luxury-coupe-comparison/"
+      },
+      "mpg": {
+       "combined": 19,
+       "city": 17,
+       "hwy": 22,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/ws/rest/vehicle/4361",
+       "note": "A trim or appearance package on the same mechanical car"
+      }
+     }
     ],
     "predecessor": null,
     "successor": {
@@ -52324,22 +52435,69 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Volkswagen_Jetta_(A1)"
     },
     "versions": [
-      {
-        "name": "1.6 (US)",
-        "detail": "The 76-hp gasoline car of 1980"
+     {
+      "name": "1.6 (US)",
+      "detail": "The 76-hp gasoline car of 1980"
+     },
+     {
+      "name": "GLI",
+      "detail": "1984 US sport sedan with the GTI's 90-hp 1.8",
+      "power": {
+       "na": "No separate output figure sourced for this version"
       },
-      {
-        "name": "GLI",
-        "detail": "1984 US sport sedan with the GTI's 90-hp 1.8"
+      "weight": {
+       "kg": 862,
+       "lb": 1900,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://hagerty.com/media/?p=451804"
       },
-      {
-        "name": "Diesel",
-        "detail": "1.6-liter diesel, later also turbocharged"
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
       },
-      {
-        "name": "2-door",
-        "detail": "Offered alongside the 4-door"
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
       }
+     },
+     {
+      "name": "Diesel",
+      "detail": "1.6-liter diesel, later also turbocharged",
+      "power": {
+       "na": "No separate output figure sourced for this version"
+      },
+      "weight": {
+       "kg": 862,
+       "lb": 1900,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://hagerty.com/media/?p=451804"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
+      }
+     },
+     {
+      "name": "2-door",
+      "detail": "Offered alongside the 4-door",
+      "power": {
+       "hp": 76,
+       "note": "The same drivetrain in a different body",
+       "src": "https://en.wikipedia.org/wiki/Volkswagen_Jetta_(A1)"
+      },
+      "weight": {
+       "kg": 862,
+       "lb": 1900,
+       "note": "The same drivetrain in a different body",
+       "src": "https://hagerty.com/media/?p=451804"
+      },
+      "zero60": {
+       "sec": 12.1,
+       "kind": "tested",
+       "note": "The same drivetrain in a different body",
+       "src": "https://www.0-60specs.com/volkswagen/jetta-0-60-times"
+      }
+     }
     ],
     "predecessor": null,
     "successor": {
@@ -52421,22 +52579,55 @@ const CARS = [
       "src": "https://www.hagerty.co.uk/articles/the-volkswagen-type-2-at-75/"
     },
     "versions": [
-      {
-        "name": "Samba (Deluxe)",
-        "detail": "2-tone paint, skylights, fabric sunroof; 23 windows, 21 from 1965"
+     {
+      "name": "Samba (Deluxe)",
+      "detail": "2-tone paint, skylights, fabric sunroof; 23 windows, 21 from 1965"
+     },
+     {
+      "name": "Kombi",
+      "detail": "Windowed van with removable seats",
+      "power": {
+       "hp": 40,
+       "note": "The same drivetrain in a different body",
+       "src": "https://www.conceptcarz.com/s9573/volkswagen-transporter.aspx"
       },
-      {
-        "name": "Kombi",
-        "detail": "Windowed van with removable seats"
-      },
-      {
-        "name": "Panel van",
-        "detail": "The original 1950 commercial"
-      },
-      {
-        "name": "Pickup",
-        "detail": "Single cab from 1952, later a double cab"
+      "weight": {
+       "kg": 1043,
+       "lb": 2300,
+       "note": "The same drivetrain in a different body",
+       "src": "https://www.conceptcarz.com/s9573/volkswagen-transporter.aspx"
       }
+     },
+     {
+      "name": "Panel van",
+      "detail": "The original 1950 commercial",
+      "power": {
+       "hp": 40,
+       "note": "The same drivetrain in a different body",
+       "src": "https://www.conceptcarz.com/s9573/volkswagen-transporter.aspx"
+      },
+      "weight": {
+       "kg": 1043,
+       "lb": 2300,
+       "note": "The same drivetrain in a different body",
+       "src": "https://www.conceptcarz.com/s9573/volkswagen-transporter.aspx"
+      }
+     },
+     {
+      "name": "Pickup",
+      "detail": "Single cab from 1952, later a double cab",
+      "power": {
+       "hp": 40,
+       "note": "The same drivetrain in a different body",
+       "src": "https://www.conceptcarz.com/s9573/volkswagen-transporter.aspx"
+      },
+      "weight": {
+       "kg": 1043,
+       "lb": 2300,
+       "note": "The same drivetrain in a different body",
+       "src": "https://www.conceptcarz.com/s9573/volkswagen-transporter.aspx"
+      }
+     }
     ],
     "predecessor": null,
     "successor": {
@@ -52522,18 +52713,50 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Volkswagen_Beetle"
     },
     "versions": [
-      {
-        "name": "1200",
-        "detail": "The 40-hp car of the early 1960s"
+     {
+      "name": "1200",
+      "detail": "The 40-hp car of the early 1960s"
+     },
+     {
+      "name": "Convertible",
+      "detail": "Built by Karmann in Osnabrück until 1980",
+      "power": {
+       "hp": 40,
+       "note": "The same drivetrain in a different body",
+       "src": "https://www.conceptcarz.com/s7533/Volkswagen-Beetle.aspx"
       },
-      {
-        "name": "Convertible",
-        "detail": "Built by Karmann in Osnabrück until 1980"
+      "weight": {
+       "kg": 726,
+       "lb": 1600,
+       "note": "The same drivetrain in a different body",
+       "src": "https://www.conceptcarz.com/s7533/Volkswagen-Beetle.aspx"
       },
-      {
-        "name": "Super Beetle",
-        "detail": "1302/1303 with MacPherson strut front suspension"
+      "zero60": {
+       "sec": 29.5,
+       "kind": "tested",
+       "note": "The same drivetrain in a different body",
+       "src": "https://www.0-60specs.com/volkswagen/beetle-0-60-times"
       }
+     },
+     {
+      "name": "Super Beetle",
+      "detail": "1302/1303 with MacPherson strut front suspension",
+      "power": {
+       "na": "No separate output figure sourced for this version"
+      },
+      "weight": {
+       "kg": 726,
+       "lb": 1600,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.conceptcarz.com/s7533/Volkswagen-Beetle.aspx"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
+      }
+     }
     ],
     "predecessor": null,
     "successor": {
@@ -52631,22 +52854,67 @@ const CARS = [
       "src": "https://www.press.bmwgroup.com/united-kingdom/article/detail/T0329849EN_GB/mini-timeline-2001-2026"
     },
     "versions": [
-      {
-        "name": "Cooper S",
-        "detail": "Supercharged 1.6 with hood scoop and center exhausts; 163 hp at launch"
+     {
+      "name": "Cooper S",
+      "detail": "Supercharged 1.6 with hood scoop and center exhausts; 163 hp at launch"
+     },
+     {
+      "name": "Cooper S Convertible (R52)",
+      "detail": "Soft-top version, announced in 2004",
+      "power": {
+       "na": "No separate output figure sourced for this version"
       },
-      {
-        "name": "Cooper S Convertible (R52)",
-        "detail": "Soft-top version, announced in 2004"
+      "weight": {
+       "kg": 1215,
+       "lb": 2678,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://parkers.co.uk/mini/cooper-s/hatchback-2002/16-3d-(02)/specs"
       },
-      {
-        "name": "John Cooper Works kit",
-        "detail": "Dealer-fitted tuning package with more power, brakes and suspension"
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
       },
-      {
-        "name": "John Cooper Works GP",
-        "detail": "2006 lightweight 2-seater, 215 hp, run of 2,000 cars"
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "John Cooper Works kit",
+      "detail": "Dealer-fitted tuning package with more power, brakes and suspension",
+      "power": {
+       "na": "No separate output figure sourced for this version"
+      },
+      "weight": {
+       "kg": 1215,
+       "lb": 2678,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://parkers.co.uk/mini/cooper-s/hatchback-2002/16-3d-(02)/specs"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     },
+     {
+      "name": "John Cooper Works GP",
+      "detail": "2006 lightweight 2-seater, 215 hp, run of 2,000 cars",
+      "power": {
+       "na": "No separate output figure sourced for this version"
+      },
+      "weight": {
+       "kg": 1215,
+       "lb": 2678,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://parkers.co.uk/mini/cooper-s/hatchback-2002/16-3d-(02)/specs"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     }
     ],
     "predecessor": {
       "name": "Mini Cooper S (original)",
@@ -52742,26 +53010,97 @@ const CARS = [
       "src": "https://www.press.bmwgroup.com/united-kingdom/article/detail/T0329849EN_GB/mini-timeline-2001-2026"
     },
     "versions": [
-      {
-        "name": "Cooper S",
-        "detail": "2.0-liter turbo 4-cylinder, 189 hp"
+     {
+      "name": "Cooper S",
+      "detail": "2.0-liter turbo 4-cylinder, 189 hp"
+     },
+     {
+      "name": "Cooper",
+      "detail": "1.5-liter turbo 3-cylinder, 134 hp",
+      "power": {
+       "na": "No separate output figure sourced for this version"
       },
-      {
-        "name": "Cooper",
-        "detail": "1.5-liter turbo 3-cylinder, 134 hp"
+      "weight": {
+       "kg": 1268,
+       "lb": 2795,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.autoblog.com/news/2014-mini-cooper-s-review"
       },
-      {
-        "name": "John Cooper Works",
-        "detail": "From 2015, 228 hp"
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
       },
-      {
-        "name": "John Cooper Works GP",
-        "detail": "2020, 302 hp, limited to 3,000 cars"
-      },
-      {
-        "name": "Cooper SE",
-        "detail": "Battery-electric version from 2020, 181 hp"
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "John Cooper Works",
+      "detail": "From 2015, 228 hp",
+      "power": {
+       "na": "No separate output figure sourced for this version"
+      },
+      "weight": {
+       "kg": 1268,
+       "lb": 2795,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.autoblog.com/news/2014-mini-cooper-s-review"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     },
+     {
+      "name": "John Cooper Works GP",
+      "detail": "2020, 302 hp, limited to 3,000 cars",
+      "power": {
+       "hp": 189,
+       "note": "A lightened, more powerful version of the John Cooper Works",
+       "src": "https://www.autoblog.com/news/2014-mini-cooper-s-review"
+      },
+      "weight": {
+       "kg": 1268,
+       "lb": 2795,
+       "note": "A lightened, more powerful version of the John Cooper Works",
+       "src": "https://www.autoblog.com/news/2014-mini-cooper-s-review"
+      },
+      "zero60": {
+       "sec": 6.4,
+       "kind": "claimed",
+       "note": "A lightened, more powerful version of the John Cooper Works",
+       "src": "https://www.autoblog.com/news/2014-mini-cooper-s-review"
+      },
+      "mpg": {
+       "combined": 29,
+       "city": 26,
+       "hwy": 34,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "A lightened, more powerful version of the John Cooper Works",
+       "src": "https://www.fueleconomy.gov/feg/noframes/34858.shtml"
+      }
+     },
+     {
+      "name": "Cooper SE",
+      "detail": "Battery-electric version from 2020, 181 hp",
+      "power": {
+       "na": "No separate output figure sourced for this version"
+      },
+      "weight": {
+       "kg": 1268,
+       "lb": 2795,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.autoblog.com/news/2014-mini-cooper-s-review"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     }
     ],
     "predecessor": {
       "name": "MINI Hardtop (R56)",
@@ -52860,22 +53199,67 @@ const CARS = [
       "na": "Still in production; no total published"
     },
     "versions": [
-      {
-        "name": "John Cooper Works",
-        "detail": "2.0-liter turbo, 228 hp and 280 lb-ft; red brake calipers and red bumper inlets"
+     {
+      "name": "John Cooper Works",
+      "detail": "2.0-liter turbo, 228 hp and 280 lb-ft; red brake calipers and red bumper inlets"
+     },
+     {
+      "name": "Cooper (Cooper C)",
+      "detail": "1.5-liter turbo 3-cylinder; 161 hp in North America, 156 PS in Europe",
+      "power": {
+       "na": "No separate output figure sourced for this version"
       },
-      {
-        "name": "Cooper (Cooper C)",
-        "detail": "1.5-liter turbo 3-cylinder; 161 hp in North America, 156 PS in Europe"
+      "weight": {
+       "kg": 1382,
+       "lb": 3047,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.cars.com/research/mini-hardtop-2025/specs/468765/"
       },
-      {
-        "name": "Cooper S",
-        "detail": "2.0-liter turbo 4-cylinder, 201 hp"
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
       },
-      {
-        "name": "Convertible (F67) and 4-door (F65)",
-        "detail": "Soft-top and 5-door versions of the same car"
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "Cooper S",
+      "detail": "2.0-liter turbo 4-cylinder, 201 hp",
+      "power": {
+       "na": "No separate output figure sourced for this version"
+      },
+      "weight": {
+       "kg": 1382,
+       "lb": 3047,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.cars.com/research/mini-hardtop-2025/specs/468765/"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     },
+     {
+      "name": "Convertible (F67) and 4-door (F65)",
+      "detail": "Soft-top and 5-door versions of the same car",
+      "power": {
+       "na": "No separate output figure sourced for this version"
+      },
+      "weight": {
+       "kg": 1382,
+       "lb": 3047,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.cars.com/research/mini-hardtop-2025/specs/468765/"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     }
     ],
     "predecessor": {
       "name": "MINI Hardtop (F56)",
@@ -56693,26 +57077,86 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Honda_CR-X"
     },
     "versions": [
-      {
-        "name": "Si",
-        "detail": "Sport model with a 1.6-liter: 105 hp in 1988 and 108 hp from 1989; rear disc brakes from 1990"
+     {
+      "name": "Si",
+      "detail": "Sport model with a 1.6-liter: 105 hp in 1988 and 108 hp from 1989; rear disc brakes from 1990"
+     },
+     {
+      "name": "HF",
+      "detail": "Economy model with an 8-valve 1.5-liter and 62 hp; EPA 43 mpg combined for 1990 on today's method",
+      "power": {
+       "na": "No separate output figure sourced for this version"
       },
-      {
-        "name": "HF",
-        "detail": "Economy model with an 8-valve 1.5-liter and 62 hp; EPA 43 mpg combined for 1990 on today's method"
+      "weight": {
+       "kg": 986,
+       "lb": 2174,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://en.wikipedia.org/wiki/Honda_CR-X"
       },
-      {
-        "name": "CRX (base)",
-        "detail": "Fuel-injected 16-valve 1.5-liter, 92 hp; the only version with an automatic"
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
       },
-      {
-        "name": "SiR (Japan)",
-        "detail": "B16A DOHC VTEC 1.6-liter, 160 PS (158 hp), from September 1989; never sold in the US"
-      },
-      {
-        "name": "1.6i-VT (Europe)",
-        "detail": "B16A DOHC VTEC, 150 PS (148 hp), from 1990"
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
       }
+     },
+     {
+      "name": "CRX (base)",
+      "detail": "Fuel-injected 16-valve 1.5-liter, 92 hp; the only version with an automatic",
+      "power": {
+       "na": "No separate output figure sourced for this version"
+      },
+      "weight": {
+       "kg": 986,
+       "lb": 2174,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://en.wikipedia.org/wiki/Honda_CR-X"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
+      }
+     },
+     {
+      "name": "SiR (Japan)",
+      "detail": "B16A DOHC VTEC 1.6-liter, 160 PS (158 hp), from September 1989; never sold in the US",
+      "power": {
+       "na": "No separate output figure sourced for this version"
+      },
+      "weight": {
+       "kg": 986,
+       "lb": 2174,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://en.wikipedia.org/wiki/Honda_CR-X"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
+      }
+     },
+     {
+      "name": "1.6i-VT (Europe)",
+      "detail": "B16A DOHC VTEC, 150 PS (148 hp), from 1990",
+      "power": {
+       "na": "No separate output figure sourced for this version"
+      },
+      "weight": {
+       "kg": 986,
+       "lb": 2174,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://en.wikipedia.org/wiki/Honda_CR-X"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
+      }
+     }
     ],
     "predecessor": {"name": "Honda CRX (first generation)", "id": "honda-crx-1st-gen"},
     "successor": {"name": "Honda Civic del Sol", "id": "honda-civic-del-sol"},
@@ -63222,14 +63666,29 @@ const CARS = [
       "src": "https://www.hagerty.com/media/?p=185725"
     },
     "versions": [
-      {
-        "name": "2000–2001",
-        "detail": "Phoenix Yellow and black pearl join the range; there was no 1999 car"
+     {
+      "name": "2000–2001",
+      "detail": "Phoenix Yellow and black pearl join the range; there was no 1999 car"
+     },
+     {
+      "name": "1997–1998",
+      "detail": "Championship White only",
+      "power": {
+       "na": "No separate output figure sourced for this version"
       },
-      {
-        "name": "1997–1998",
-        "detail": "Championship White only"
+      "weight": {
+       "kg": 1197,
+       "lb": 2639,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://acuranews.com/en-US/releases/release-038578562975f17ab17410004c34c8a5-2001-acura-integra-type-r-specifications"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
       }
+     }
     ],
     "predecessor": null,
     "successor": {
@@ -68443,23 +68902,44 @@ const CARS = [
       "na": "Korean sales began in September 2026; US sales start in early 2027"
     },
     "versions": [
-      {
-        "name": "Hybrid",
-        "detail": "Turbo 1.6 and 2 electric motors"
+     {
+      "name": "Hybrid",
+      "detail": "Turbo 1.6 and 2 electric motors"
+     },
+     {
+      "name": "Gas",
+      "detail": "Replaces the old 2.5-liter; up to 28 mpg combined, per Hyundai",
+      "power": {
+       "hp": 184,
+       "note": "With 195 lb-ft",
+       "src": "https://www.kbb.com/car-news/2027-hyundai-tucson-brings-bold-look-new-tech-rugged-capability/"
       },
-      {
-        "name": "Gas",
-        "detail": "Replaces the old 2.5-liter; up to 28 mpg combined, per Hyundai",
-        "power": {
-          "hp": 184,
-          "note": "With 195 lb-ft",
-          "src": "https://www.kbb.com/car-news/2027-hyundai-tucson-brings-bold-look-new-tech-rugged-capability/"
-        }
+      "weight": {
+       "na": "No separate curb weight published for this version"
       },
-      {
-        "name": "XRT Pro",
-        "detail": "Hybrid only in the US, with just over 8 inches of ground clearance"
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "XRT Pro",
+      "detail": "Hybrid only in the US, with just over 8 inches of ground clearance",
+      "power": {
+       "hp": 233,
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://motorweek.org/this-just-in/2027-hyundai-tucson-revealed-new-looks-retains-multi-powertrain-strategy/"
+      },
+      "mpg": {
+       "combined": 42,
+       "unit": "mpg",
+       "kind": "claimed",
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://motorweek.org/this-just-in/2027-hyundai-tucson-revealed-new-looks-retains-multi-powertrain-strategy/"
+      }
+     }
     ],
     "predecessor": {
       "name": "Hyundai Tucson (NX4)",
@@ -68531,36 +69011,68 @@ const CARS = [
       "na": "Hyundai doesn't split Palisade sales by generation"
     },
     "versions": [
-      {
-        "name": "3.5 V6",
-        "detail": "Tows up to 5,000 lb"
+     {
+      "name": "3.5 V6",
+      "detail": "Tows up to 5,000 lb"
+     },
+     {
+      "name": "Hybrid",
+      "detail": "A 2.5 turbo and 2 electric motors; tows up to 4,000 lb",
+      "power": {
+       "hp": 329,
+       "note": "With 339 lb-ft",
+       "src": "https://en.wikipedia.org/wiki/Hyundai_Palisade"
       },
-      {
-        "name": "Hybrid",
-        "detail": "A 2.5 turbo and 2 electric motors; tows up to 4,000 lb",
-        "power": {
-          "hp": 329,
-          "note": "With 339 lb-ft",
-          "src": "https://en.wikipedia.org/wiki/Hyundai_Palisade"
-        },
-        "zero60": {
-          "sec": 7.4,
-          "kind": "tested",
-          "note": "Edmunds test, Calligraphy Hybrid",
-          "src": "https://www.edmunds.com/car-news/2026-hyundai-palisade-hybrid-first-drive-review-tested.html"
-        },
-        "mpg": {
-          "combined": 34,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "EPA, the most efficient Palisade Hybrid",
-          "src": "https://www.edmunds.com/car-news/2026-hyundai-palisade-hybrid-first-drive-review-tested.html"
-        }
+      "zero60": {
+       "sec": 7.4,
+       "kind": "tested",
+       "note": "Edmunds test, Calligraphy Hybrid",
+       "src": "https://www.edmunds.com/car-news/2026-hyundai-palisade-hybrid-first-drive-review-tested.html"
       },
-      {
-        "name": "XRT Pro",
-        "detail": "Gets 8.4 inches of ground clearance and recovery hooks front and rear"
+      "mpg": {
+       "combined": 34,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "EPA, the most efficient Palisade Hybrid",
+       "src": "https://www.edmunds.com/car-news/2026-hyundai-palisade-hybrid-first-drive-review-tested.html"
+      },
+      "weight": {
+       "kg": 2210,
+       "lb": 4872,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.edmunds.com/hyundai/palisade/2026/features-specs/"
       }
+     },
+     {
+      "name": "XRT Pro",
+      "detail": "Gets 8.4 inches of ground clearance and recovery hooks front and rear",
+      "power": {
+       "hp": 287,
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/hyundai/palisade/2026/features-specs/"
+      },
+      "weight": {
+       "kg": 2210,
+       "lb": 4872,
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/hyundai/palisade/2026/features-specs/"
+      },
+      "zero60": {
+       "sec": 8.8,
+       "kind": "tested",
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/car-news/2026-hyundai-palisade-hybrid-first-drive-review-tested.html"
+      },
+      "mpg": {
+       "combined": 20,
+       "city": 18,
+       "hwy": 24,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/hyundai/palisade/2026/features-specs/"
+      }
+     }
     ],
     "predecessor": {
       "name": "Hyundai Palisade (LX2)",
@@ -68636,34 +69148,67 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Hyundai_Ioniq_5"
     },
     "versions": [
-      {
-        "name": "SEL RWD",
-        "detail": "The 84.0-kWh long-range battery"
+     {
+      "name": "SEL RWD",
+      "detail": "The 84.0-kWh long-range battery"
+     },
+     {
+      "name": "XRT",
+      "detail": "Off-road trim with 2 motors, from the 2025 model year",
+      "power": {
+       "hp": 320,
+       "note": "Dual motors",
+       "src": "https://en.wikipedia.org/wiki/Hyundai_Ioniq_5"
       },
-      {
-        "name": "XRT",
-        "detail": "Off-road trim with 2 motors, from the 2025 model year",
-        "power": {
-          "hp": 320,
-          "note": "Dual motors",
-          "src": "https://en.wikipedia.org/wiki/Hyundai_Ioniq_5"
-        }
+      "weight": {
+       "kg": 2007,
+       "lb": 4425,
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/hyundai/ioniq-5/2026/features-specs/"
       },
-      {
-        "name": "Ioniq 5 N",
-        "detail": "Makes 601 hp normally; $59,900 before destination",
-        "power": {
-          "hp": 641,
-          "note": "With N Grin Boost, for 10 seconds",
-          "src": "https://en.wikipedia.org/wiki/Hyundai_Ioniq_5"
-        },
-        "top": {
-          "mph": 162,
-          "kind": "claimed",
-          "note": "260 km/h",
-          "src": "https://en.wikipedia.org/wiki/Hyundai_Ioniq_5"
-        }
+      "zero60": {
+       "sec": 7.4,
+       "kind": "tested",
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://cars.usnews.com/cars-trucks/hyundai/ioniq-5/performance"
+      },
+      "mpg": {
+       "combined": 114,
+       "city": 129,
+       "hwy": 100,
+       "unit": "MPGe",
+       "kind": "epa",
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/hyundai/ioniq-5/2026/features-specs/"
       }
+     },
+     {
+      "name": "Ioniq 5 N",
+      "detail": "Makes 601 hp normally; $59,900 before destination",
+      "power": {
+       "hp": 641,
+       "note": "With N Grin Boost, for 10 seconds",
+       "src": "https://en.wikipedia.org/wiki/Hyundai_Ioniq_5"
+      },
+      "top": {
+       "mph": 162,
+       "kind": "claimed",
+       "note": "260 km/h",
+       "src": "https://en.wikipedia.org/wiki/Hyundai_Ioniq_5"
+      },
+      "weight": {
+       "kg": 2007,
+       "lb": 4425,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.edmunds.com/hyundai/ioniq-5/2026/features-specs/"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -68741,40 +69286,61 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Hyundai_Ioniq_6"
     },
     "versions": [
-      {
-        "name": "SE Standard Range",
-        "detail": "Single motor and the 53.0-kWh battery"
+     {
+      "name": "SE Standard Range",
+      "detail": "Single motor and the 53.0-kWh battery"
+     },
+     {
+      "name": "AWD Long Range",
+      "detail": "Dual motors and a 77.4-kWh battery, before the facelift",
+      "power": {
+       "hp": 321,
+       "note": "",
+       "src": "https://en.wikipedia.org/wiki/Hyundai_Ioniq_6"
       },
-      {
-        "name": "AWD Long Range",
-        "detail": "Dual motors and a 77.4-kWh battery, before the facelift",
-        "power": {
-          "hp": 321,
-          "note": "",
-          "src": "https://en.wikipedia.org/wiki/Hyundai_Ioniq_6"
-        }
+      "weight": {
+       "kg": 1785,
+       "lb": 3935,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.edmunds.com/hyundai/ioniq-6/2025/features-specs/"
       },
-      {
-        "name": "Ioniq 6 N",
-        "detail": "Makes 601 hp normally; US sales start in spring 2027",
-        "power": {
-          "hp": 641,
-          "note": "With N Grin Boost, for up to 10 seconds",
-          "src": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001068"
-        },
-        "zero60": {
-          "sec": 3.2,
-          "kind": "claimed",
-          "note": "Hyundai's estimate, with N Launch Control and N Grin Boost",
-          "src": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001068"
-        },
-        "top": {
-          "mph": 160,
-          "kind": "claimed",
-          "note": "Hyundai's figure",
-          "src": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001068"
-        }
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "Ioniq 6 N",
+      "detail": "Makes 601 hp normally; US sales start in spring 2027",
+      "power": {
+       "hp": 641,
+       "note": "With N Grin Boost, for up to 10 seconds",
+       "src": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001068"
+      },
+      "zero60": {
+       "sec": 3.2,
+       "kind": "claimed",
+       "note": "Hyundai's estimate, with N Launch Control and N Grin Boost",
+       "src": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001068"
+      },
+      "top": {
+       "mph": 160,
+       "kind": "claimed",
+       "note": "Hyundai's figure",
+       "src": "https://www.hyundai.com/worldwide/en/newsroom/detail/0000001068"
+      },
+      "weight": {
+       "kg": 1785,
+       "lb": 3935,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.edmunds.com/hyundai/ioniq-6/2025/features-specs/"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -68831,23 +69397,35 @@ const CARS = [
       "na": "Korean sales began in August 2026; no totals yet"
     },
     "versions": [
-      {
-        "name": "2.0 gas",
-        "detail": "Carried over from the last Elantra"
-      },
-      {
-        "name": "Hybrid",
-        "detail": "Sold as a 2028 model in the US, with a 6-speed dual-clutch",
-        "power": {
-          "hp": 155,
-          "note": "Combined",
-          "src": "https://www.autoevolution.com/news/2027-hyundai-elantra-officially-unveiled-in-los-angeles-it-s-longer-wider-taller-smarter-278696.html"
-        }
-      },
-      {
-        "name": "Elantra N",
-        "detail": "Planned, with a new turbocharged 2.5-liter 4-cylinder"
+     {
+      "name": "2.0 gas",
+      "detail": "Carried over from the last Elantra"
+     },
+     {
+      "name": "Hybrid",
+      "detail": "Sold as a 2028 model in the US, with a 6-speed dual-clutch",
+      "power": {
+       "hp": 155,
+       "note": "Combined",
+       "src": "https://www.autoevolution.com/news/2027-hyundai-elantra-officially-unveiled-in-los-angeles-it-s-longer-wider-taller-smarter-278696.html"
       }
+     },
+     {
+      "name": "Elantra N",
+      "detail": "Planned, with a new turbocharged 2.5-liter 4-cylinder",
+      "power": {
+       "na": "No separate output figure sourced for this version"
+      },
+      "weight": {
+       "na": "No separate curb weight published for this version"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     }
     ],
     "predecessor": {
       "name": "Hyundai Elantra (CN7)",
@@ -68921,28 +69499,49 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Genesis_GV80"
     },
     "versions": [
-      {
-        "name": "3.5T",
-        "detail": "Turbo V6"
+     {
+      "name": "3.5T",
+      "detail": "Turbo V6"
+     },
+     {
+      "name": "2.5T",
+      "detail": "Turbo 4-cylinder",
+      "power": {
+       "hp": 300,
+       "note": "",
+       "src": "https://en.wikipedia.org/wiki/Genesis_GV80"
       },
-      {
-        "name": "2.5T",
-        "detail": "Turbo 4-cylinder",
-        "power": {
-          "hp": 300,
-          "note": "",
-          "src": "https://en.wikipedia.org/wiki/Genesis_GV80"
-        }
+      "weight": {
+       "na": "Genesis publishes a range of 4,464 to 4,861 lb for the 2.5T rather than one figure"
       },
-      {
-        "name": "GV80 Coupe 3.5T e-S/C",
-        "detail": "Adds a 48-volt electric supercharger",
-        "power": {
-          "hp": 409,
-          "note": "",
-          "src": "https://en.wikipedia.org/wiki/Genesis_GV80"
-        }
+      "zero60": {
+       "na": "No instrumented test sourced for the 2.5T"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for the GV80 2.5T"
       }
+     },
+     {
+      "name": "GV80 Coupe 3.5T e-S/C",
+      "detail": "Adds a 48-volt electric supercharger",
+      "power": {
+       "hp": 409,
+       "note": "",
+       "src": "https://en.wikipedia.org/wiki/Genesis_GV80"
+      },
+      "weight": {
+       "kg": 2418,
+       "lb": 5330,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.edmunds.com/genesis/gv80/2026/features-specs/"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -69013,28 +69612,57 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Genesis_GV70"
     },
     "versions": [
-      {
-        "name": "2.5T",
-        "detail": "Turbo 4-cylinder"
+     {
+      "name": "2.5T",
+      "detail": "Turbo 4-cylinder"
+     },
+     {
+      "name": "3.5T",
+      "detail": "Turbo V6",
+      "power": {
+       "hp": 375,
+       "note": "",
+       "src": "https://en.wikipedia.org/wiki/Genesis_GV70"
       },
-      {
-        "name": "3.5T",
-        "detail": "Turbo V6",
-        "power": {
-          "hp": 375,
-          "note": "",
-          "src": "https://en.wikipedia.org/wiki/Genesis_GV70"
-        }
+      "weight": {
+       "kg": 2106,
+       "lb": 4643,
+       "note": "GV70 3.5T as tested by Car and Driver",
+       "src": "https://fastestlaps.com/models/genesis-gv70-3-5t"
       },
-      {
-        "name": "Electrified GV70",
-        "detail": "Battery grew from 77.4 to 84 kWh in 2024",
-        "power": {
-          "hp": 429,
-          "note": "Dual motors",
-          "src": "https://en.wikipedia.org/wiki/Genesis_GV70"
-        }
+      "zero60": {
+       "na": "No instrumented test sourced for the 3.5T"
+      },
+      "mpg": {
+       "combined": 21,
+       "city": 18,
+       "hwy": 25,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://fastestlaps.com/models/genesis-gv70-3-5t"
       }
+     },
+     {
+      "name": "Electrified GV70",
+      "detail": "Battery grew from 77.4 to 84 kWh in 2024",
+      "power": {
+       "hp": 429,
+       "note": "Dual motors",
+       "src": "https://en.wikipedia.org/wiki/Genesis_GV70"
+      },
+      "weight": {
+       "kg": 1965,
+       "lb": 4332,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.edmunds.com/genesis/gv70/2026/features-specs/"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -69105,28 +69733,57 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Genesis_G70"
     },
     "versions": [
-      {
-        "name": "3.3T",
-        "detail": "Turbo V6; 365 hp before the facelift"
+     {
+      "name": "3.3T",
+      "detail": "Turbo V6; 365 hp before the facelift"
+     },
+     {
+      "name": "2.5T",
+      "detail": "Replaced the 2.0T from 2023",
+      "power": {
+       "hp": 300,
+       "note": "",
+       "src": "https://en.wikipedia.org/wiki/Genesis_G70"
       },
-      {
-        "name": "2.5T",
-        "detail": "Replaced the 2.0T from 2023",
-        "power": {
-          "hp": 300,
-          "note": "",
-          "src": "https://en.wikipedia.org/wiki/Genesis_G70"
-        }
+      "weight": {
+       "kg": 1781,
+       "lb": 3926,
+       "note": "2.5T all-wheel drive; the rear-drive car is 3,691 lb",
+       "src": "https://www.edmunds.com/genesis/g70/2026/st-402070441/features-specs/"
       },
-      {
-        "name": "2.0T",
-        "detail": "Offered with a 6-speed manual and rear drive in North America until the 2022 model year",
-        "power": {
-          "hp": 252,
-          "note": "",
-          "src": "https://en.wikipedia.org/wiki/Genesis_G70"
-        }
+      "zero60": {
+       "sec": 5.7,
+       "kind": "estimated",
+       "src": "https://auto.ae/blog/car/overview/genesis/genesis-g70/genesis-g70-2-5t-specs/83604/"
+      },
+      "mpg": {
+       "combined": 23,
+       "city": 21,
+       "hwy": 29,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "All-wheel drive; rear-wheel drive is rated 24 combined",
+       "src": "https://www.kbb.com/genesis/g70/"
       }
+     },
+     {
+      "name": "2.0T",
+      "detail": "Offered with a 6-speed manual and rear drive in North America until the 2022 model year",
+      "power": {
+       "hp": 252,
+       "note": "",
+       "src": "https://en.wikipedia.org/wiki/Genesis_G70"
+      },
+      "weight": {
+       "na": "The 2.0T and 2.5T sedans share a published range of 3,516 to 3,920 lb; no separate 2.0T figure"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for the 2.0T"
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for the 2.0T"
+      }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -69197,28 +69854,55 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Genesis_G80"
     },
     "versions": [
-      {
-        "name": "3.5T",
-        "detail": "Turbo V6"
+     {
+      "name": "3.5T",
+      "detail": "Turbo V6"
+     },
+     {
+      "name": "2.5T",
+      "detail": "Turbo 4-cylinder",
+      "power": {
+       "hp": 300,
+       "note": "",
+       "src": "https://en.wikipedia.org/wiki/Genesis_G80"
       },
-      {
-        "name": "2.5T",
-        "detail": "Turbo 4-cylinder",
-        "power": {
-          "hp": 300,
-          "note": "",
-          "src": "https://en.wikipedia.org/wiki/Genesis_G80"
-        }
+      "weight": {
+       "kg": 1879,
+       "lb": 4142,
+       "note": "G80 2.5T",
+       "src": "https://auto.ae/blog/car/overview/genesis/genesis-g80/genesis-g80-2-5-t/83619/"
       },
-      {
-        "name": "Electrified G80",
-        "detail": "Dual motors; dropped in August 2025",
-        "power": {
-          "hp": 365,
-          "note": "",
-          "src": "https://en.wikipedia.org/wiki/Genesis_G80"
-        }
+      "zero60": {
+       "sec": 5.7,
+       "kind": "estimated",
+       "note": "Quarter mile 14.1 sec",
+       "src": "https://auto.ae/blog/car/overview/genesis/genesis-g80/genesis-g80-2-5-t/83619/"
+      },
+      "mpg": {
+       "na": "No EPA combined figure sourced for the G80 2.5T"
       }
+     },
+     {
+      "name": "Electrified G80",
+      "detail": "Dual motors; dropped in August 2025",
+      "power": {
+       "hp": 365,
+       "note": "",
+       "src": "https://en.wikipedia.org/wiki/Genesis_G80"
+      },
+      "weight": {
+       "kg": 2095,
+       "lb": 4619,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.edmunds.com/genesis/g80/2026/features-specs/"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     }
     ],
     "predecessor": {
       "name": "Genesis G80 (DH)",
@@ -69278,18 +69962,42 @@ const CARS = [
       "na": "Launched in Korea in November 2026; no totals yet"
     },
     "versions": [
-      {
-        "name": "GV90",
-        "detail": "Seats 7; about 311 miles of range, per Genesis"
+     {
+      "name": "GV90",
+      "detail": "Seats 7; about 311 miles of range, per Genesis"
+     },
+     {
+      "name": "GV90 Neolun",
+      "detail": "Coach doors; up to 286 miles (460 km) of range on 24-inch wheels, per Genesis",
+      "power": {
+       "na": "No separate output figure sourced for this version"
       },
-      {
-        "name": "GV90 Neolun",
-        "detail": "Coach doors; up to 286 miles (460 km) of range on 24-inch wheels, per Genesis"
+      "weight": {
+       "na": "No separate curb weight published for this version"
       },
-      {
-        "name": "Neolun Executive Suite",
-        "detail": "Seats 4"
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "Neolun Executive Suite",
+      "detail": "Seats 4",
+      "power": {
+       "na": "No separate output figure sourced for this version"
+      },
+      "weight": {
+       "na": "No separate curb weight published for this version"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -69360,28 +70068,52 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Genesis_GV60"
     },
     "versions": [
-      {
-        "name": "Advanced AWD",
-        "detail": "Dual motors and an 84.0-kWh battery"
+     {
+      "name": "Advanced AWD",
+      "detail": "Dual motors and an 84.0-kWh battery"
+     },
+     {
+      "name": "Performance AWD",
+      "detail": "The quickest GV60 before the Magma",
+      "power": {
+       "hp": 429,
+       "note": "",
+       "src": "https://en.wikipedia.org/wiki/Genesis_GV60"
       },
-      {
-        "name": "Performance AWD",
-        "detail": "The quickest GV60 before the Magma",
-        "power": {
-          "hp": 429,
-          "note": "",
-          "src": "https://en.wikipedia.org/wiki/Genesis_GV60"
-        }
+      "weight": {
+       "kg": 2173,
+       "lb": 4791,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.edmunds.com/genesis/gv60/2026/features-specs/"
       },
-      {
-        "name": "GV60 Magma",
-        "detail": "About 600 hp normally; from $69,950",
-        "power": {
-          "hp": 641,
-          "note": "With Boost",
-          "src": "https://www.theautochannel.com/news/2026/07/29/1697666-genesis-reveals-u-s-pricing-for-gv60-magma-brand-s.html"
-        }
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "GV60 Magma",
+      "detail": "About 600 hp normally; from $69,950",
+      "power": {
+       "hp": 641,
+       "note": "With Boost",
+       "src": "https://www.theautochannel.com/news/2026/07/29/1697666-genesis-reveals-u-s-pricing-for-gv60-magma-brand-s.html"
+      },
+      "weight": {
+       "kg": 2173,
+       "lb": 4791,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.edmunds.com/genesis/gv60/2026/features-specs/"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -69454,23 +70186,55 @@ const CARS = [
       "na": "Deliveries began in early 2026; Kia reports Telluride sales as one total"
     },
     "versions": [
-      {
-        "name": "2.5 turbo",
-        "detail": "Replaced the old 3.8 V6; tows up to 5,000 lb"
+     {
+      "name": "2.5 turbo",
+      "detail": "Replaced the old 3.8 V6; tows up to 5,000 lb"
+     },
+     {
+      "name": "Hybrid",
+      "detail": "The same turbo 4-cylinder hybrid as the Hyundai Palisade",
+      "power": {
+       "hp": 329,
+       "note": "With 339 lb-ft",
+       "src": "https://en.wikipedia.org/wiki/Kia_Telluride"
       },
-      {
-        "name": "Hybrid",
-        "detail": "The same turbo 4-cylinder hybrid as the Hyundai Palisade",
-        "power": {
-          "hp": 329,
-          "note": "With 339 lb-ft",
-          "src": "https://en.wikipedia.org/wiki/Kia_Telluride"
-        }
+      "weight": {
+       "kg": 2152,
+       "lb": 4744,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.edmunds.com/kia/telluride/2027/features-specs/"
       },
-      {
-        "name": "X-Pro",
-        "detail": "Off-road package with 9.1 inches of ground clearance; not offered on the hybrid"
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "X-Pro",
+      "detail": "Off-road package with 9.1 inches of ground clearance; not offered on the hybrid",
+      "power": {
+       "hp": 274,
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/kia/telluride/2027/features-specs/"
+      },
+      "weight": {
+       "kg": 2152,
+       "lb": 4744,
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/kia/telluride/2027/features-specs/"
+      },
+      "mpg": {
+       "combined": 20,
+       "city": 18,
+       "hwy": 24,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/kia/telluride/2027/features-specs/"
+      }
+     }
     ],
     "predecessor": {
       "name": "Kia Telluride (first generation)",
@@ -69551,23 +70315,50 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Kia_EV9"
     },
     "versions": [
-      {
-        "name": "GT-Line AWD",
-        "detail": "Dual motors and the 99.8-kWh battery"
+     {
+      "name": "GT-Line AWD",
+      "detail": "Dual motors and the 99.8-kWh battery"
+     },
+     {
+      "name": "Standard Range RWD",
+      "detail": "Single motor and a 76.1-kWh battery",
+      "power": {
+       "hp": 215,
+       "note": "",
+       "src": "https://en.wikipedia.org/wiki/Kia_EV9"
       },
-      {
-        "name": "Standard Range RWD",
-        "detail": "Single motor and a 76.1-kWh battery",
-        "power": {
-          "hp": 215,
-          "note": "",
-          "src": "https://en.wikipedia.org/wiki/Kia_EV9"
-        }
+      "weight": {
+       "kg": 2636,
+       "lb": 5811,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.edmunds.com/kia/ev9/2026/features-specs/"
       },
-      {
-        "name": "GT",
-        "detail": "The high-performance version, released in November 2024"
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "GT",
+      "detail": "The high-performance version, released in November 2024",
+      "power": {
+       "na": "No separate output figure sourced for this version"
+      },
+      "weight": {
+       "kg": 2636,
+       "lb": 5811,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.edmunds.com/kia/ev9/2026/features-specs/"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -69639,34 +70430,58 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Kia_EV6"
     },
     "versions": [
-      {
-        "name": "Light Long Range RWD",
-        "detail": "Single motor and the 84.0-kWh battery"
+     {
+      "name": "Light Long Range RWD",
+      "detail": "Single motor and the 84.0-kWh battery"
+     },
+     {
+      "name": "Long Range AWD",
+      "detail": "Dual motors, before the facelift",
+      "power": {
+       "hp": 321,
+       "note": "",
+       "src": "https://en.wikipedia.org/wiki/Kia_EV6"
       },
-      {
-        "name": "Long Range AWD",
-        "detail": "Dual motors, before the facelift",
-        "power": {
-          "hp": 321,
-          "note": "",
-          "src": "https://en.wikipedia.org/wiki/Kia_EV6"
-        }
+      "weight": {
+       "kg": 2050,
+       "lb": 4520,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.edmunds.com/kia/ev6/2026/features-specs/"
       },
-      {
-        "name": "GT",
-        "detail": "Built only in Korea",
-        "power": {
-          "hp": 577,
-          "note": "",
-          "src": "https://en.wikipedia.org/wiki/Kia_EV6"
-        },
-        "top": {
-          "mph": 162,
-          "kind": "claimed",
-          "note": "260 km/h",
-          "src": "https://en.wikipedia.org/wiki/Kia_EV6"
-        }
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "GT",
+      "detail": "Built only in Korea",
+      "power": {
+       "hp": 577,
+       "note": "",
+       "src": "https://en.wikipedia.org/wiki/Kia_EV6"
+      },
+      "top": {
+       "mph": 162,
+       "kind": "claimed",
+       "note": "260 km/h",
+       "src": "https://en.wikipedia.org/wiki/Kia_EV6"
+      },
+      "weight": {
+       "kg": 2050,
+       "lb": 4520,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.edmunds.com/kia/ev6/2026/features-specs/"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -69736,32 +70551,44 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Kia_EV3"
     },
     "versions": [
-      {
-        "name": "Wind FWD",
-        "detail": "The 81.4-kWh battery; 321 miles of range, per Kia"
+     {
+      "name": "Wind FWD",
+      "detail": "The 81.4-kWh battery; 321 miles of range, per Kia"
+     },
+     {
+      "name": "Light",
+      "detail": "A 58.3-kWh battery and 221 miles of range; $31,385 with delivery",
+      "power": {
+       "na": "No separate output figure sourced for this version"
       },
-      {
-        "name": "Light",
-        "detail": "A 58.3-kWh battery and 221 miles of range; $31,385 with delivery"
+      "weight": {
+       "na": "No separate curb weight published for this version"
       },
-      {
-        "name": "AWD",
-        "detail": "Dual motors on Wind, Land and GT-Line",
-        "power": {
-          "hp": 261,
-          "note": "With 284 lb-ft",
-          "src": "https://motorweek.org/this-just-in/2027-kia-ev3-starts-at-31385-top-trim-gt-at-47385/"
-        }
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
       },
-      {
-        "name": "GT",
-        "detail": "The top version, at $47,385 with delivery",
-        "power": {
-          "hp": 288,
-          "note": "With 345 lb-ft",
-          "src": "https://motorweek.org/this-just-in/2027-kia-ev3-starts-at-31385-top-trim-gt-at-47385/"
-        }
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "AWD",
+      "detail": "Dual motors on Wind, Land and GT-Line",
+      "power": {
+       "hp": 261,
+       "note": "With 284 lb-ft",
+       "src": "https://motorweek.org/this-just-in/2027-kia-ev3-starts-at-31385-top-trim-gt-at-47385/"
+      }
+     },
+     {
+      "name": "GT",
+      "detail": "The top version, at $47,385 with delivery",
+      "power": {
+       "hp": 288,
+       "note": "With 345 lb-ft",
+       "src": "https://motorweek.org/this-just-in/2027-kia-ev3-starts-at-31385-top-trim-gt-at-47385/"
+      }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -69833,23 +70660,61 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Kia_K4"
     },
     "versions": [
-      {
-        "name": "2.0",
-        "detail": "With a CVT"
+     {
+      "name": "2.0",
+      "detail": "With a CVT"
+     },
+     {
+      "name": "1.6 turbo",
+      "detail": "GT-Line Turbo sedan and hatchback, with an 8-speed automatic",
+      "power": {
+       "hp": 190,
+       "note": "",
+       "src": "https://en.wikipedia.org/wiki/Kia_K4"
       },
-      {
-        "name": "1.6 turbo",
-        "detail": "GT-Line Turbo sedan and hatchback, with an 8-speed automatic",
-        "power": {
-          "hp": 190,
-          "note": "",
-          "src": "https://en.wikipedia.org/wiki/Kia_K4"
-        }
+      "weight": {
+       "kg": 1341,
+       "lb": 2956,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.edmunds.com/kia/k4/2026/features-specs/"
       },
-      {
-        "name": "Hatchback",
-        "detail": "Sold in North America from the 2026 model year"
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "Hatchback",
+      "detail": "Sold in North America from the 2026 model year",
+      "power": {
+       "hp": 147,
+       "note": "The same drivetrain in a different body",
+       "src": "https://www.edmunds.com/kia/k4/2026/features-specs/"
+      },
+      "weight": {
+       "kg": 1341,
+       "lb": 2956,
+       "note": "The same drivetrain in a different body",
+       "src": "https://www.edmunds.com/kia/k4/2026/features-specs/"
+      },
+      "zero60": {
+       "sec": 9.6,
+       "kind": "tested",
+       "note": "The same drivetrain in a different body",
+       "src": "https://carbuzz.com/ranked-quickest-cars-tested-in-2025-from-0-60/"
+      },
+      "mpg": {
+       "combined": 33,
+       "city": 29,
+       "hwy": 39,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "The same drivetrain in a different body",
+       "src": "https://www.edmunds.com/kia/k4/2026/features-specs/"
+      }
+     }
     ],
     "predecessor": {
       "name": "Kia Forte",
@@ -69924,26 +70789,35 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Kia_Carnival"
     },
     "versions": [
-      {
-        "name": "3.5 V6",
-        "detail": "From $37,490 for the LX"
+     {
+      "name": "3.5 V6",
+      "detail": "From $37,490 for the LX"
+     },
+     {
+      "name": "Hybrid",
+      "detail": "From the 2025 model year; from $41,490",
+      "power": {
+       "hp": 242,
+       "note": "Combined",
+       "src": "https://www.autoevolution.com/news/2027-kia-carnival-arrives-soon-in-america-with-minor-changes-and-an-even-subtler-price-increase-272476.html"
       },
-      {
-        "name": "Hybrid",
-        "detail": "From the 2025 model year; from $41,490",
-        "power": {
-          "hp": 242,
-          "note": "Combined",
-          "src": "https://www.autoevolution.com/news/2027-kia-carnival-arrives-soon-in-america-with-minor-changes-and-an-even-subtler-price-increase-272476.html"
-        },
-        "mpg": {
-          "combined": 32,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "EPA combined",
-          "src": "https://www.autoevolution.com/news/2027-kia-carnival-arrives-soon-in-america-with-minor-changes-and-an-even-subtler-price-increase-272476.html"
-        }
+      "mpg": {
+       "combined": 32,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "EPA combined",
+       "src": "https://www.autoevolution.com/news/2027-kia-carnival-arrives-soon-in-america-with-minor-changes-and-an-even-subtler-price-increase-272476.html"
+      },
+      "weight": {
+       "kg": 2143,
+       "lb": 4725,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.edmunds.com/kia/carnival/2027/features-specs/"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
       }
+     }
     ],
     "predecessor": {
       "name": "Kia Sedona",
@@ -70012,18 +70886,48 @@ const CARS = [
       "na": "Just launched; Kia hasn't published totals"
     },
     "versions": [
-      {
-        "name": "2.0",
-        "detail": "With a CVT; from $24,990"
+     {
+      "name": "2.0",
+      "detail": "With a CVT; from $24,990"
+     },
+     {
+      "name": "1.6 turbo",
+      "detail": "X-Line SX AWD, with an 8-speed automatic",
+      "power": {
+       "na": "No separate output figure sourced for this version"
       },
-      {
-        "name": "1.6 turbo",
-        "detail": "X-Line SX AWD, with an 8-speed automatic"
+      "weight": {
+       "kg": 1625,
+       "lb": 3583,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.edmunds.com/kia/seltos/2027/features-specs/"
       },
-      {
-        "name": "Hybrid",
-        "detail": "A 1.6 hybrid with a 6-speed dual-clutch, due in North America from late 2026"
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "Hybrid",
+      "detail": "A 1.6 hybrid with a 6-speed dual-clutch, due in North America from late 2026",
+      "power": {
+       "na": "No separate output figure sourced for this version"
+      },
+      "weight": {
+       "kg": 1625,
+       "lb": 3583,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.edmunds.com/kia/seltos/2027/features-specs/"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     }
     ],
     "predecessor": {
       "name": "Kia Seltos (first generation)",
@@ -70098,18 +71002,59 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Subaru_Forester"
     },
     "versions": [
-      {
-        "name": "2.5",
-        "detail": "From $29,995"
+     {
+      "name": "2.5",
+      "detail": "From $29,995"
+     },
+     {
+      "name": "Hybrid",
+      "detail": "On sale from February 2025; a Hybrid Wilderness follows for 2027",
+      "power": {
+       "na": "No separate output figure sourced for this version"
       },
-      {
-        "name": "Hybrid",
-        "detail": "On sale from February 2025; a Hybrid Wilderness follows for 2027"
+      "weight": {
+       "kg": 1619,
+       "lb": 3569,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.edmunds.com/subaru/forester/2026/features-specs/"
       },
-      {
-        "name": "Wilderness",
-        "detail": "Gets 9.3 inches of ground clearance, all-terrain tires and a 3,500-lb tow rating"
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "Wilderness",
+      "detail": "Gets 9.3 inches of ground clearance, all-terrain tires and a 3,500-lb tow rating",
+      "power": {
+       "hp": 180,
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/subaru/forester/2026/features-specs/"
+      },
+      "weight": {
+       "kg": 1619,
+       "lb": 3569,
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/subaru/forester/2026/features-specs/"
+      },
+      "zero60": {
+       "sec": 8.5,
+       "kind": "tested",
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.zeroto60times.com/vehicle-make/subaru-0-60-mph-times/a-z/"
+      },
+      "mpg": {
+       "combined": 29,
+       "city": 26,
+       "hwy": 33,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/subaru/forester/2026/features-specs/"
+      }
+     }
     ],
     "predecessor": {
       "name": "Subaru Forester (SK)",
@@ -70184,23 +71129,61 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Subaru_Crosstrek"
     },
     "versions": [
-      {
-        "name": "2.5",
-        "detail": "Rated at 182 hp through 2025 and 180 hp from 2026"
+     {
+      "name": "2.5",
+      "detail": "Rated at 182 hp through 2025 and 180 hp from 2026"
+     },
+     {
+      "name": "Hybrid",
+      "detail": "New for 2026, built in Japan",
+      "power": {
+       "hp": 194,
+       "note": "Combined",
+       "src": "https://en.wikipedia.org/wiki/Subaru_Crosstrek"
       },
-      {
-        "name": "Hybrid",
-        "detail": "New for 2026, built in Japan",
-        "power": {
-          "hp": 194,
-          "note": "Combined",
-          "src": "https://en.wikipedia.org/wiki/Subaru_Crosstrek"
-        }
+      "weight": {
+       "kg": 1499,
+       "lb": 3304,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.edmunds.com/subaru/crosstrek/2026/features-specs/"
       },
-      {
-        "name": "Wilderness",
-        "detail": "Gets 9.3 inches of ground clearance and a 3,500-lb tow rating"
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "Wilderness",
+      "detail": "Gets 9.3 inches of ground clearance and a 3,500-lb tow rating",
+      "power": {
+       "hp": 180,
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/subaru/crosstrek/2026/features-specs/"
+      },
+      "weight": {
+       "kg": 1499,
+       "lb": 3304,
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/subaru/crosstrek/2026/features-specs/"
+      },
+      "zero60": {
+       "sec": 7.8,
+       "kind": "tested",
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.zeroto60times.com/vehicle-make/subaru-0-60-mph-times/a-z/"
+      },
+      "mpg": {
+       "combined": 29,
+       "city": 26,
+       "hwy": 33,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/subaru/crosstrek/2026/features-specs/"
+      }
+     }
     ],
     "predecessor": {
       "name": "Subaru Crosstrek (second generation)",
@@ -70269,23 +71252,55 @@ const CARS = [
       "na": "On sale since late 2025; no generation total yet"
     },
     "versions": [
-      {
-        "name": "2.5",
-        "detail": "From $34,995"
+     {
+      "name": "2.5",
+      "detail": "From $34,995"
+     },
+     {
+      "name": "2.4 turbo",
+      "detail": "XT and Wilderness models",
+      "power": {
+       "hp": 260,
+       "note": "With 277 lb-ft",
+       "src": "https://media.subaru.com/pressrelease/2309/1/subaru-debuts-all-new-2026-outback-bold-new"
       },
-      {
-        "name": "2.4 turbo",
-        "detail": "XT and Wilderness models",
-        "power": {
-          "hp": 260,
-          "note": "With 277 lb-ft",
-          "src": "https://media.subaru.com/pressrelease/2309/1/subaru-debuts-all-new-2026-outback-bold-new"
-        }
+      "weight": {
+       "kg": 1697,
+       "lb": 3741,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.edmunds.com/subaru/outback/2026/features-specs/"
       },
-      {
-        "name": "Wilderness",
-        "detail": "Turbo only, with all-terrain tires and a 3,500-lb tow rating"
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "Wilderness",
+      "detail": "Turbo only, with all-terrain tires and a 3,500-lb tow rating",
+      "power": {
+       "hp": 180,
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/subaru/outback/2026/features-specs/"
+      },
+      "weight": {
+       "kg": 1697,
+       "lb": 3741,
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/subaru/outback/2026/features-specs/"
+      },
+      "mpg": {
+       "combined": 27,
+       "city": 25,
+       "hwy": 31,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/subaru/outback/2026/features-specs/"
+      }
+     }
     ],
     "predecessor": {
       "name": "Subaru Outback (sixth generation)",
@@ -70425,19 +71440,34 @@ const CARS = [
       "na": "On sale since early 2026; Subaru hasn't published totals"
     },
     "versions": [
-      {
-        "name": "Premium FWD",
-        "detail": "Single motor; from $34,995"
+     {
+      "name": "Premium FWD",
+      "detail": "Single motor; from $34,995"
+     },
+     {
+      "name": "Sport and GT",
+      "detail": "Dual motors and all-wheel drive; under 5 seconds to 60 mph, per Subaru; from $39,795",
+      "power": {
+       "hp": 338,
+       "note": "",
+       "src": "https://media.subaru.com/pressrelease/2403/1/all-new-2026-subaru-uncharted-ev-arrives-more"
       },
-      {
-        "name": "Sport and GT",
-        "detail": "Dual motors and all-wheel drive; under 5 seconds to 60 mph, per Subaru; from $39,795",
-        "power": {
-          "hp": 338,
-          "note": "",
-          "src": "https://media.subaru.com/pressrelease/2403/1/all-new-2026-subaru-uncharted-ev-arrives-more"
-        }
+      "weight": {
+       "kg": 1880,
+       "lb": 4145,
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/subaru/uncharted/2026/features-specs/"
+      },
+      "mpg": {
+       "combined": 129,
+       "city": 140,
+       "hwy": 118,
+       "unit": "MPGe",
+       "kind": "epa",
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/subaru/uncharted/2026/features-specs/"
       }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -70511,19 +71541,40 @@ const CARS = [
       "na": "No sourced total"
     },
     "versions": [
-      {
-        "name": "Premium",
-        "detail": "From $38,495"
+     {
+      "name": "Premium",
+      "detail": "From $38,495"
+     },
+     {
+      "name": "XT",
+      "detail": "Stronger motors, new for the 2026 facelift",
+      "power": {
+       "hp": 338,
+       "note": "",
+       "src": "https://en.wikipedia.org/wiki/Subaru_Solterra"
       },
-      {
-        "name": "XT",
-        "detail": "Stronger motors, new for the 2026 facelift",
-        "power": {
-          "hp": 338,
-          "note": "",
-          "src": "https://en.wikipedia.org/wiki/Subaru_Solterra"
-        }
+      "weight": {
+       "kg": 1994,
+       "lb": 4395,
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/subaru/solterra/2026/features-specs/"
+      },
+      "zero60": {
+       "sec": 6.1,
+       "kind": "tested",
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.sportsubarusouth.com/blog/what-is-the-fastest-subaru-0-60-times-ranked/"
+      },
+      "mpg": {
+       "combined": 120,
+       "city": 131,
+       "hwy": 109,
+       "unit": "MPGe",
+       "kind": "epa",
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/subaru/solterra/2026/features-specs/"
       }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -70600,14 +71651,40 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Subaru_BRZ"
     },
     "versions": [
-      {
-        "name": "tS",
-        "detail": "Manual only; added for 2024"
+     {
+      "name": "tS",
+      "detail": "Manual only; added for 2024"
+     },
+     {
+      "name": "Limited",
+      "detail": "From $35,860 with the manual",
+      "power": {
+       "hp": 228,
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/subaru/brz/2026/features-specs/"
       },
-      {
-        "name": "Limited",
-        "detail": "From $35,860 with the manual"
+      "weight": {
+       "kg": 1293,
+       "lb": 2851,
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/subaru/brz/2026/features-specs/"
+      },
+      "zero60": {
+       "sec": 5.4,
+       "kind": "tested",
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.zeroto60times.com/vehicle-make/subaru-0-60-mph-times/a-z/"
+      },
+      "mpg": {
+       "combined": 22,
+       "city": 20,
+       "hwy": 27,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/subaru/brz/2026/features-specs/"
       }
+     }
     ],
     "predecessor": {
       "name": "Subaru BRZ (first generation)",
@@ -70687,14 +71764,40 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Subaru_WRX"
     },
     "versions": [
-      {
-        "name": "Premium",
-        "detail": "With the 6-speed manual"
+     {
+      "name": "Premium",
+      "detail": "With the 6-speed manual"
+     },
+     {
+      "name": "tS",
+      "detail": "Tuned by STI, with Brembo brakes; replaced the TR for 2025; $44,995",
+      "power": {
+       "hp": 271,
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/subaru/wrx/2026/features-specs/"
       },
-      {
-        "name": "tS",
-        "detail": "Tuned by STI, with Brembo brakes; replaced the TR for 2025; $44,995"
+      "weight": {
+       "kg": 1520,
+       "lb": 3351,
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/subaru/wrx/2026/features-specs/"
+      },
+      "zero60": {
+       "sec": 5.4,
+       "kind": "tested",
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.sportsubarusouth.com/blog/what-is-the-fastest-subaru-0-60-times-ranked/"
+      },
+      "mpg": {
+       "combined": 22,
+       "city": 19,
+       "hwy": 26,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/subaru/wrx/2026/features-specs/"
       }
+     }
     ],
     "predecessor": {
       "name": "Subaru WRX (VA)",
@@ -71564,14 +72667,34 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Volkswagen_Jetta"
     },
     "versions": [
-      {
-        "name": "SE",
-        "detail": "The most popular trim"
+     {
+      "name": "SE",
+      "detail": "The most popular trim"
+     },
+     {
+      "name": "GLI",
+      "detail": "The sporty version, with a 2.0-liter turbo",
+      "power": {
+       "hp": 158,
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/volkswagen/jetta/2026/features-specs/"
       },
-      {
-        "name": "GLI",
-        "detail": "The sporty version, with a 2.0-liter turbo"
+      "weight": {
+       "kg": 1387,
+       "lb": 3058,
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/volkswagen/jetta/2026/features-specs/"
+      },
+      "mpg": {
+       "combined": 33,
+       "city": 29,
+       "hwy": 40,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/volkswagen/jetta/2026/features-specs/"
       }
+     }
     ],
     "predecessor": {
       "name": "Volkswagen Jetta (Mk6)",
@@ -71645,14 +72768,29 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Volkswagen_ID._Buzz"
     },
     "versions": [
-      {
-        "name": "AWD",
-        "detail": "Dual motors; the 1st Edition started at $69,995"
+     {
+      "name": "AWD",
+      "detail": "Dual motors; the 1st Edition started at $69,995"
+     },
+     {
+      "name": "RWD",
+      "detail": "Single motor; from $59,995 for the Pro S",
+      "power": {
+       "na": "No separate output figure sourced for this version"
       },
-      {
-        "name": "RWD",
-        "detail": "Single motor; from $59,995 for the Pro S"
+      "weight": {
+       "kg": 2811,
+       "lb": 6197,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.edmunds.com/volkswagen/id-buzz/2025/features-specs/"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
       }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -71720,14 +72858,40 @@ const CARS = [
       "na": "Volkswagen doesn't split Tiguan sales by generation"
     },
     "versions": [
-      {
-        "name": "SEL R-Line Turbo",
-        "detail": "The most powerful US version"
+     {
+      "name": "SEL R-Line Turbo",
+      "detail": "The most powerful US version"
+     },
+     {
+      "name": "S",
+      "detail": "The base version; from $30,805",
+      "power": {
+       "hp": 268,
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/volkswagen/tiguan/2026/features-specs/"
       },
-      {
-        "name": "S",
-        "detail": "The base version; from $30,805"
+      "weight": {
+       "kg": 1819,
+       "lb": 4010,
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/volkswagen/tiguan/2026/features-specs/"
+      },
+      "zero60": {
+       "sec": 6.6,
+       "kind": "tested",
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.0-60specs.com/volkswagen/tiguan-0-60-times"
+      },
+      "mpg": {
+       "combined": 25,
+       "city": 22,
+       "hwy": 29,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/volkswagen/tiguan/2026/features-specs/"
       }
+     }
     ],
     "predecessor": {
       "name": "Volkswagen Tiguan (second generation)",
@@ -71872,19 +73036,40 @@ const CARS = [
       "na": "Volkswagen doesn't publish a Golf R total"
     },
     "versions": [
-      {
-        "name": "Mk8.5",
-        "detail": "Facelifted in the second half of 2024; automatic only"
+     {
+      "name": "Mk8.5",
+      "detail": "Facelifted in the second half of 2024; automatic only"
+     },
+     {
+      "name": "Mk8",
+      "detail": "The original, with a 6-speed manual offered in North America",
+      "power": {
+       "hp": 315,
+       "note": "",
+       "src": "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk8"
       },
-      {
-        "name": "Mk8",
-        "detail": "The original, with a 6-speed manual offered in North America",
-        "power": {
-          "hp": 315,
-          "note": "",
-          "src": "https://en.wikipedia.org/wiki/Volkswagen_Golf_Mk8"
-        }
+      "weight": {
+       "kg": 1570,
+       "lb": 3461,
+       "note": "The same car this card is specified to",
+       "src": "https://www.edmunds.com/volkswagen/golf-r/2026/features-specs/"
+      },
+      "zero60": {
+       "sec": 4.1,
+       "kind": "tested",
+       "note": "The same car this card is specified to",
+       "src": "https://www.zeroto60times.com/vehicle-make/volkswagen-0-60-mph-times/"
+      },
+      "mpg": {
+       "combined": 25,
+       "city": 22,
+       "hwy": 31,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "The same car this card is specified to",
+       "src": "https://www.edmunds.com/volkswagen/golf-r/2026/features-specs/"
       }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -71965,25 +73150,31 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Acura_Integra"
     },
     "versions": [
-      {
-        "name": "1.5 turbo",
-        "detail": "From $33,400"
+     {
+      "name": "1.5 turbo",
+      "detail": "From $33,400"
+     },
+     {
+      "name": "Type S",
+      "detail": "Rev-matching 6-speed manual only, a body 2.8 inches wider and $53,900",
+      "power": {
+       "hp": 320,
+       "note": "With 310 lb-ft",
+       "src": "https://acuranews.com/en-US/releases/release-13f25e90cfe47cd58453f1f7100e339f-2024-integra-type-s-press-kit"
       },
-      {
-        "name": "Type S",
-        "detail": "Rev-matching 6-speed manual only, a body 2.8 inches wider and $53,900",
-        "power": {
-          "hp": 320,
-          "note": "With 310 lb-ft",
-          "src": "https://acuranews.com/en-US/releases/release-13f25e90cfe47cd58453f1f7100e339f-2024-integra-type-s-press-kit"
-        },
-        "weight": {
-          "kg": 1460,
-          "lb": 3219,
-          "note": "Curb",
-          "src": "https://acuranews.com/en-US/releases/release-13f25e90cfe47cd58453f1f7100e339f-2024-integra-type-s-press-kit"
-        }
+      "weight": {
+       "kg": 1460,
+       "lb": 3219,
+       "note": "Curb",
+       "src": "https://acuranews.com/en-US/releases/release-13f25e90cfe47cd58453f1f7100e339f-2024-integra-type-s-press-kit"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
       }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -72055,14 +73246,29 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Acura_MDX"
     },
     "versions": [
-      {
-        "name": "3.5 V6",
-        "detail": "From $51,800"
+     {
+      "name": "3.5 V6",
+      "detail": "From $51,800"
+     },
+     {
+      "name": "Type S",
+      "detail": "A 3.0-liter turbo V6, Brembo front brakes and all-wheel drive; $75,850 with the Advance Package",
+      "power": {
+       "na": "No separate output figure sourced for this version"
       },
-      {
-        "name": "Type S",
-        "detail": "A 3.0-liter turbo V6, Brembo front brakes and all-wheel drive; $75,850 with the Advance Package"
+      "weight": {
+       "kg": 2061,
+       "lb": 4544,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.edmunds.com/acura/mdx/2026/features-specs/"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
       }
+     }
     ],
     "predecessor": {
       "name": "Acura MDX (third generation)",
@@ -72133,14 +73339,40 @@ const CARS = [
       "na": "Acura hasn't published a total"
     },
     "versions": [
-      {
-        "name": "AWD A-Spec Advance",
-        "detail": "The most popular version; $44,000"
+     {
+      "name": "AWD A-Spec Advance",
+      "detail": "The most popular version; $44,000"
+     },
+     {
+      "name": "FWD",
+      "detail": "From $35,000",
+      "power": {
+       "hp": 190,
+       "note": "The same engine with front-wheel drive rather than all-wheel drive",
+       "src": "https://www.edmunds.com/acura/adx/2026/features-specs/"
       },
-      {
-        "name": "FWD",
-        "detail": "From $35,000"
+      "weight": {
+       "kg": 1638,
+       "lb": 3611,
+       "note": "The same engine with front-wheel drive rather than all-wheel drive",
+       "src": "https://www.edmunds.com/acura/adx/2026/features-specs/"
+      },
+      "zero60": {
+       "sec": 8.2,
+       "kind": "tested",
+       "note": "The same engine with front-wheel drive rather than all-wheel drive",
+       "src": "https://www.0-60specs.com/0-60-times"
+      },
+      "mpg": {
+       "combined": 27,
+       "city": 25,
+       "hwy": 30,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "The same engine with front-wheel drive rather than all-wheel drive",
+       "src": "https://www.edmunds.com/acura/adx/2026/features-specs/"
       }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -74066,30 +75298,52 @@ const CARS = [
     "mpg": {"na": "Never EPA-rated — the i10 has never been sold in the US"},
     "built": {"na": "Millions across 3 generations, built mainly in India and Turkey; Hyundai does not publish a running total"},
     "versions": [
-      {
-        "name": "First generation, 2007–13",
-        "power": {
-          "hp": 66,
-          "note": "1.1"
-        },
-        "detail": "India's default first car for a decade — the body photographed here"
+     {
+      "name": "First generation, 2007–13",
+      "power": {
+       "hp": 66,
+       "note": "1.1"
       },
-      {
-        "name": "Second generation, 2013–19",
-        "power": {
-          "hp": 87,
-          "note": "1.2"
-        },
-        "detail": "European Car of the Year finalist; grew up without growing much"
+      "detail": "India's default first car for a decade — the body photographed here"
+     },
+     {
+      "name": "Second generation, 2013–19",
+      "power": {
+       "hp": 87,
+       "note": "1.2"
       },
-      {
-        "name": "Third generation, 2019–",
-        "power": {
-          "hp": 100,
-          "note": "1.0 turbo in N Line form"
-        },
-        "detail": "Yes, there is a hot one"
+      "detail": "European Car of the Year finalist; grew up without growing much",
+      "weight": {
+       "kg": 860,
+       "lb": 1896,
+       "note": "The published figure is for the body; no separate figure by version"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "Never sold new in the US and so never EPA-rated"
       }
+     },
+     {
+      "name": "Third generation, 2019–",
+      "power": {
+       "hp": 100,
+       "note": "1.0 turbo in N Line form"
+      },
+      "detail": "Yes, there is a hot one",
+      "weight": {
+       "kg": 860,
+       "lb": 1896,
+       "note": "The published figure is for the body; no separate figure by version"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "Never sold new in the US and so never EPA-rated"
+      }
+     }
     ],
     "predecessor": {"name": "Hyundai Atos", "id": null},
     "successor": null,
@@ -74263,30 +75517,52 @@ const CARS = [
     "mpg": {"combined": 21, "unit": "mpg", "kind": "estimated", "note": "Roughly, revised EPA scale"},
     "built": {"na": "7 generations over 36 years; Subaru retired the nameplate after 2025"},
     "versions": [
-      {
-        "name": "Wagon years, 1989–2007 (US)",
-        "power": {
-          "hp": 165,
-          "note": "Flat-4s"
-        },
-        "detail": "The body that spawned the Outback and built the brand's America"
+     {
+      "name": "Wagon years, 1989–2007 (US)",
+      "power": {
+       "hp": 165,
+       "note": "Flat-4s"
       },
-      {
-        "name": "Legacy GT, 2005–09",
-        "power": {
-          "hp": 250,
-          "note": "2.5 turbo"
-        },
-        "detail": "A WRX in a suit; manual wagons are the collector call"
+      "detail": "The body that spawned the Outback and built the brand's America"
+     },
+     {
+      "name": "Legacy GT, 2005–09",
+      "power": {
+       "hp": 250,
+       "note": "2.5 turbo"
       },
-      {
-        "name": "Sedan-only era, 2010–25",
-        "power": {
-          "hp": 260,
-          "note": "2.4 turbo XT at the end"
-        },
-        "detail": "Ended quietly in 2025 after 7 generations"
+      "detail": "A WRX in a suit; manual wagons are the collector call",
+      "weight": {
+       "kg": 1455,
+       "lb": 3208,
+       "note": "The published figure is for the body; no separate figure by version"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "Sedan-only era, 2010–25",
+      "power": {
+       "hp": 260,
+       "note": "2.4 turbo XT at the end"
+      },
+      "detail": "Ended quietly in 2025 after 7 generations",
+      "weight": {
+       "kg": 1455,
+       "lb": 3208,
+       "note": "The published figure is for the body; no separate figure by version"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -74384,34 +75660,39 @@ const CARS = [
     "mpg": {"combined": 20, "unit": "mpg", "kind": "epa", "note": "Turbo AWD; the base front-driver rates 25", "src": "https://www.fueleconomy.gov/"},
     "built": {"na": "Built in Montgomery alongside the Tucson; sales run at roughly a quarter of the Maverick's pace"},
     "versions": [
-      {
-        "name": "XRT / Limited, 2.5 turbo",
-        "power": {
-          "hp": 281,
-          "note": "AWD, 311 lb-ft"
-        },
-        "detail": "Tows 5,000 lb (2,268 kg); the Limited tops the range at $45,300"
+     {
+      "name": "XRT / Limited, 2.5 turbo",
+      "power": {
+       "hp": 281,
+       "note": "AWD, 311 lb-ft"
       },
-      {
-        "name": "SE / SEL, 2.5",
-        "power": {
-          "hp": 191,
-          "note": "8-speed automatic"
-        },
-        "weight": {
-          "kg": 1779,
-          "lb": 3922,
-          "note": "Curb weight, SE"
-        },
-        "mpg": {
-          "combined": 25,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "Front-drive base engine",
-          "src": "https://www.fueleconomy.gov/"
-        },
-        "detail": "From about $31,100 with destination for 2026; tows 3,500 lb (1,588 kg)"
+      "detail": "Tows 5,000 lb (2,268 kg); the Limited tops the range at $45,300"
+     },
+     {
+      "name": "SE / SEL, 2.5",
+      "power": {
+       "hp": 191,
+       "note": "8-speed automatic"
+      },
+      "weight": {
+       "kg": 1779,
+       "lb": 3922,
+       "note": "Curb weight, SE"
+      },
+      "mpg": {
+       "combined": 25,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "Front-drive base engine",
+       "src": "https://www.fueleconomy.gov/"
+      },
+      "detail": "From about $31,100 with destination for 2026; tows 3,500 lb (1,588 kg)",
+      "zero60": {
+       "sec": 6.1,
+       "kind": "estimated",
+       "note": "The naturally aspirated 2.5, as on this card"
       }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -75382,18 +76663,46 @@ const CARS = [
     "mpg": {"na": "Old-method EPA figures don't translate — the HF was the era's mileage champion"},
     "built": {"na": "Honda published no US generation total"},
     "versions": [
-      {
-        "name": "Si (1985–)",
-        "detail": "The fuel-injected one — 91 hp, 1,840 lb, and the start of a letter that still matters"
+     {
+      "name": "Si (1985–)",
+      "detail": "The fuel-injected one — 91 hp, 1,840 lb, and the start of a letter that still matters"
+     },
+     {
+      "name": "HF",
+      "detail": "High Fuel — the economy special that chased 50-mpg stickers on the old EPA method",
+      "power": {
+       "na": "No separate output figure sourced for this version"
       },
-      {
-        "name": "HF",
-        "detail": "High Fuel — the economy special that chased 50-mpg stickers on the old EPA method"
+      "weight": {
+       "kg": 835,
+       "lb": 1840,
+       "note": "The published figure is for the body; no separate figure by version"
       },
-      {
-        "name": "DX",
-        "detail": "The base 2-seater"
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
       }
+     },
+     {
+      "name": "DX",
+      "detail": "The base 2-seater",
+      "power": {
+       "na": "No separate output figure sourced for this version"
+      },
+      "weight": {
+       "kg": 835,
+       "lb": 1840,
+       "note": "The published figure is for the body; no separate figure by version"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
+      }
+     }
     ],
     "story": [
       "The CRX was Honda's 2-seat answer to a question nobody had asked: what if an economy car were simply light? Launched for 1984 on third-generation Civic running gear, it weighed well under a ton, and the spring-1985 Si added PGM-FI fuel injection and 91 hp — modest numbers that felt like twice that in a car this small.",
@@ -75443,22 +76752,52 @@ const CARS = [
     "mpg": {"combined": 26, "unit": "mpg", "kind": "estimated", "note": "VTEC, 5-speed — the S and Si rated higher"},
     "built": {"na": "Honda published no US total; production ended in 1997"},
     "versions": [
-      {
-        "name": "VTEC (1994–)",
-        "detail": "The 160-hp B16A3 one — the only del Sol the forums argue about"
+     {
+      "name": "VTEC (1994–)",
+      "detail": "The 160-hp B16A3 one — the only del Sol the forums argue about"
+     },
+     {
+      "name": "Si",
+      "detail": "125 hp from the Civic Si's 1.6, the sensible middle",
+      "power": {
+       "hp": 125,
+       "note": "D16 SOHC VTEC"
       },
-      {
-        "name": "Si",
-        "detail": "125 hp from the Civic Si's 1.6, the sensible middle",
-        "power": {
-          "hp": 125,
-          "note": "D16 SOHC VTEC"
-        }
+      "weight": {
+       "kg": 1088,
+       "lb": 2400,
+       "note": "A trim or appearance package on the same mechanical car"
       },
-      {
-        "name": "S",
-        "detail": "The 1.5-liter base car"
+      "zero60": {
+       "sec": 7.3,
+       "kind": "estimated",
+       "note": "A trim or appearance package on the same mechanical car"
+      },
+      "mpg": {
+       "combined": 26,
+       "unit": "mpg",
+       "kind": "estimated",
+       "note": "A trim or appearance package on the same mechanical car"
       }
+     },
+     {
+      "name": "S",
+      "detail": "The 1.5-liter base car",
+      "power": {
+       "na": "No separate output figure sourced for this version"
+      },
+      "weight": {
+       "kg": 1088,
+       "lb": 2400,
+       "note": "The published figure is for the body; no separate figure by version"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
+      }
+     }
     ],
     "story": [
       "The del Sol replaced the CRX for 1993 and committed the one sin the internet never forgave: it was heavier, softer and happier. A targa panel stowed in the trunk lid, the rear window powered down, and Honda aimed it at sunshine rather than lap times — then renamed it simply del Sol from 1995.",
@@ -75619,14 +76958,28 @@ const CARS = [
     "mpg": {"combined": 24, "unit": "mpg", "kind": "epa", "note": "21 city / 29 highway"},
     "built": {"na": "6 model years across coupe and sedan — the longest Si run"},
     "versions": [
-      {
-        "name": "Si coupe (FG2)",
-        "detail": "The 2006 original — first 6-speed, first standard LSD"
+     {
+      "name": "Si coupe (FG2)",
+      "detail": "The 2006 original — first 6-speed, first standard LSD"
+     },
+     {
+      "name": "Si sedan (FA5, 2007–)",
+      "detail": "The first 4-door Si — same 197 hp, 2 more doors, and eventually the bigger seller",
+      "power": {
+       "na": "No separate output figure sourced for this version"
       },
-      {
-        "name": "Si sedan (FA5, 2007–)",
-        "detail": "The first 4-door Si — same 197 hp, 2 more doors, and eventually the bigger seller"
+      "weight": {
+       "kg": 1305,
+       "lb": 2877,
+       "note": "The published figure is for the body; no separate figure by version"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
       }
+     }
     ],
     "story": [
       "The eighth-generation Si is where the badge peaked as a naturally aspirated idea: the K20Z3 making 197 hp at 7,800 rpm with an 8,000-rpm redline, through the Si's first 6-speed manual and first standard limited-slip differential. For 2007 Honda added the first Si sedan, and the formula sold 2 body styles for 6 years.",
@@ -75728,14 +77081,35 @@ const CARS = [
     "mpg": {"combined": 25, "unit": "mpg", "kind": "epa", "note": "22 city / 31 highway"},
     "built": {"na": "Coupe and sedan, 4 model years; the 2014 refresh sharpened the styling"},
     "versions": [
-      {
-        "name": "Si coupe",
-        "detail": "The 2.4 era begins — 201 hp, 170 lb-ft, LSD standard"
+     {
+      "name": "Si coupe",
+      "detail": "The 2.4 era begins — 201 hp, 170 lb-ft, LSD standard"
+     },
+     {
+      "name": "Si sedan",
+      "detail": "Same drivetrain, 4 doors, the commuter's Si",
+      "power": {
+       "hp": 201,
+       "note": "The same drivetrain in a different body",
+       "src": "https://hondanews.com/en-US/honda-automobiles/releases/release-5d911be38cf30e49d54f6cb4520829b7-honda-civic-si-timeline-and-milestones"
       },
-      {
-        "name": "Si sedan",
-        "detail": "Same drivetrain, 4 doors, the commuter's Si"
+      "weight": {
+       "kg": 1315,
+       "lb": 2899,
+       "note": "The same drivetrain in a different body"
+      },
+      "zero60": {
+       "sec": 6.3,
+       "kind": "tested",
+       "note": "The same drivetrain in a different body"
+      },
+      "mpg": {
+       "combined": 25,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "The same drivetrain in a different body"
       }
+     }
     ],
     "story": [
       "The ninth Si traded the scream for the shove: the 2.4-liter K24Z7 made 201 hp and — the real headline — 170 lb-ft, torque the K20 cars never had, with the 6-speed and limited-slip carrying over. The 2014 refresh gave it the sharper nose and a small power-delivery cleanup.",

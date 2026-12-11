@@ -34730,18 +34730,24 @@ const CARS = [
       "src": "https://www.sportscarmarket.com/?p=2062"
     },
     "versions": [
-      {
-        "name": "8C 2300 Lungo and Corto",
-        "detail": "Long and short chassis"
-      },
-      {
-        "name": "8C 2300 Le Mans",
-        "detail": "The 4-time Le Mans winner"
-      },
-      {
-        "name": "8C 2300 Monza",
-        "detail": "The shortened Grand Prix 2-seater, named for the 1931 Italian GP win"
+     {
+      "name": "8C 2300 Lungo and Corto",
+      "detail": "Long and short chassis"
+     },
+     {
+      "name": "8C 2300 Le Mans",
+      "detail": "The 4-time Le Mans winner",
+      "power": {
+       "na": "A works racing car: the supercharged 2.3 was retuned race by race, so no one rating describes it"
       }
+     },
+     {
+      "name": "8C 2300 Monza",
+      "detail": "The shortened Grand Prix 2-seater, named for the 1931 Italian GP win",
+      "power": {
+       "na": "A Grand Prix car rather than a catalogued model; output rose through the 1931-34 seasons"
+      }
+     }
     ],
     "predecessor": null,
     "successor": {
@@ -34949,43 +34955,139 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Lamborghini_Countach"
     },
     "versions": [
-      {
-        "name": "LP400",
-        "built": {"count": 157},
-        "power": {"hp": 370, "note": "375 PS DIN"},
-        "weight": null,
-        "zero60": null,
-        "top": null,
-        "mpg": null,
-        "detail": "1974–1978; 157 built; the purest shape, with the periscope mirror tunnel"
+     {
+      "name": "LP400",
+      "built": {
+       "count": 157
       },
-      {
-        "name": "LP400 S",
-        "built": {"count": 235},
-        "power": {"hp": 350, "note": "355 PS DIN"},
-        "detail": "1978–1982; 235 built; fender flares and the optional wing"
+      "power": {
+       "hp": 370,
+       "note": "375 PS DIN"
       },
-      {
-        "name": "LP500 S (5000 S)",
-        "built": {"count": 321},
-        "power": {"hp": 370, "note": "4,754 cc, DIN"},
-        "weight": {"kg": 1480, "lb": 3263, "note": "Dry"},
-        "zero60": {"sec": 5.7, "kind": "claimed", "note": "An estimate"},
-        "top": {"mph": 182, "kind": "claimed"},
-        "detail": "1982–1985; 321 built; 4.8 liters"
+      "weight": null,
+      "zero60": null,
+      "top": null,
+      "mpg": null,
+      "detail": "1974–1978; 157 built; the purest shape, with the periscope mirror tunnel"
+     },
+     {
+      "name": "LP400 S",
+      "built": {
+       "count": 235
       },
-      {
-        "name": "5000 QV",
-        "built": {"count": 610, "approx": true},
-        "power": {"hp": 449, "note": "455 PS European; US injected cars listed 420"},
-        "detail": "1985–1988; 4 valves per cylinder, 455 hp in European trim"
+      "power": {
+       "hp": 350,
+       "note": "355 PS DIN"
       },
-      {
-        "name": "25th Anniversary",
-        "built": {"count": 657},
-        "power": {"hp": 449, "note": "455 PS European"},
-        "detail": "1988–1990; 657 built; restyled by Horacio Pagani"
+      "detail": "1978–1982; 235 built; fender flares and the optional wing",
+      "weight": {
+       "kg": 1351,
+       "lb": 2978,
+       "note": "Kerb weight; the LP400 before it was 2,867 lb",
+       "src": "https://en.wikipedia.org/wiki/Lamborghini_Countach"
+      },
+      "zero60": {
+       "sec": 6.0,
+       "kind": "tested",
+       "note": "1980 LP 400 S, 353 hp as tested; quarter mile 14.6 sec",
+       "src": "https://www.0-60specs.com/lamborghini/countach-0-60-times"
+      },
+      "mpg": {
+       "na": "No EPA rating: fueleconomy.gov begins with the 1984 model year"
       }
+     },
+     {
+      "name": "LP500 S (5000 S)",
+      "built": {
+       "count": 321
+      },
+      "power": {
+       "hp": 370,
+       "note": "4,754 cc, DIN"
+      },
+      "weight": {
+       "kg": 1480,
+       "lb": 3263,
+       "note": "Dry"
+      },
+      "zero60": {
+       "sec": 5.7,
+       "kind": "claimed",
+       "note": "An estimate"
+      },
+      "top": {
+       "mph": 182,
+       "kind": "claimed"
+      },
+      "detail": "1982–1985; 321 built; 4.8 liters",
+      "mpg": {
+       "na": "No EPA rating: fueleconomy.gov begins with the 1984 model year"
+      }
+     },
+     {
+      "name": "5000 QV",
+      "built": {
+       "count": 610,
+       "approx": true
+      },
+      "power": {
+       "hp": 449,
+       "note": "455 PS European; US injected cars listed 420"
+      },
+      "detail": "1985–1988; 4 valves per cylinder, 455 hp in European trim",
+      "weight": {
+       "kg": 1488,
+       "lb": 3280,
+       "note": "Kerb weight, 400 lb more than the LP400",
+       "src": "https://en.wikipedia.org/wiki/Lamborghini_Countach"
+      },
+      "zero60": {
+       "sec": 4.7,
+       "kind": "tested",
+       "note": "1987 car, 449 hp as tested",
+       "src": "https://www.0-60specs.com/lamborghini/countach-0-60-times"
+      },
+      "mpg": {
+       "combined": 7,
+       "city": 6,
+       "hwy": 10,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "EPA city and highway as recorded for the 455-hp car",
+       "src": "https://www.0-60specs.com/lamborghini/countach-0-60-times"
+      }
+     },
+     {
+      "name": "25th Anniversary",
+      "built": {
+       "count": 657
+      },
+      "power": {
+       "hp": 449,
+       "note": "455 PS European"
+      },
+      "detail": "1988–1990; 657 built; restyled by Horacio Pagani",
+      "weight": {
+       "kg": 1490,
+       "lb": 3285,
+       "note": "Mechanically the 5000 QV under Pagani’s restyle",
+       "src": "https://www.0-60specs.com/lamborghini/countach-0-60-times"
+      },
+      "zero60": {
+       "sec": 4.2,
+       "kind": "tested",
+       "note": "1990 25th Anniversary, the quickest Countach on record",
+       "src": "https://www.0-60specs.com/lamborghini/countach-0-60-times"
+      },
+      "mpg": {
+       "combined": 7,
+       "city": 6,
+       "hwy": 10,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.0-60specs.com/lamborghini/countach-0-60-times"
+      }
+     }
     ],
     "predecessor": {
       "name": "Lamborghini Miura",
@@ -40431,24 +40533,27 @@ const CARS = [
       "src": "https://www.4enthusiasts.com/1-car-specs-data"
     },
     "versions": [
-      {
-        "name": "SZ",
-        "detail": "1989–1991; 1,036 built, all red",
-        "specsFor": "1990 SZ"
+     {
+      "name": "SZ",
+      "detail": "1989–1991; 1,036 built, all red",
+      "specsFor": "1990 SZ"
+     },
+     {
+      "name": "RZ",
+      "detail": "1992–1993; the roadster; yellow, red or black",
+      "power": {
+       "hp": 207,
+       "note": "Same Busso 3.0"
       },
-      {
-        "name": "RZ",
-        "detail": "1992–1993; the roadster; yellow, red or black",
-        "power": {
-          "hp": 207,
-          "note": "Same Busso 3.0"
-        },
-        "built": {
-          "count": 278,
-          "approx": true,
-          "note": "Commonly cited"
-        }
+      "built": {
+       "count": 278,
+       "approx": true,
+       "note": "Commonly cited"
+      },
+      "weight": {
+       "na": "Alfa Romeo published no separate figure for the 278-car RZ roadster; the SZ coupe is 2,778 lb"
       }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -54092,26 +54197,118 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Bentley_Turbo_R"
     },
     "versions": [
-      {
-        "name": "Turbo R",
-        "detail": "1985 original; fuel injection and ABS from 1987"
+     {
+      "name": "Turbo R",
+      "detail": "1985 original; fuel injection and ABS from 1987"
+     },
+     {
+      "name": "Turbo R long wheelbase",
+      "detail": "About 4 inches more rear legroom",
+      "power": {
+       "hp": 296,
+       "note": "Mechanically the standard Turbo R; Bentley published no separate figure",
+       "src": "https://en.wikipedia.org/wiki/Bentley_Turbo_R"
       },
-      {
-        "name": "Turbo R long wheelbase",
-        "detail": "About 4 inches more rear legroom"
+      "weight": {
+       "kg": 2450,
+       "lb": 5400,
+       "note": "The published figure is for the standard-wheelbase car",
+       "src": "https://en.wikipedia.org/wiki/Bentley_Turbo_R"
       },
-      {
-        "name": "New Turbo R",
-        "detail": "1995 update with new engine management"
+      "zero60": {
+       "sec": 6.6,
+       "kind": "tested",
+       "note": "Mechanically the standard Turbo R; Bentley published no separate figure",
+       "src": "https://www.retromotor.co.uk/?p=5318"
       },
-      {
-        "name": "Turbo S",
-        "detail": "1995 limited run of about 60 cars, about 408 hp"
-      },
-      {
-        "name": "Turbo RT",
-        "detail": "1997–1998 run-out model, 400 bhp, 252 built"
+      "mpg": {
+       "combined": 10,
+       "city": 9,
+       "hwy": 12,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "Mechanically the standard Turbo R; Bentley published no separate figure",
+       "src": "https://raw.githubusercontent.com/hadley/fueleconomy/master/data-raw/vehicles.csv"
       }
+     },
+     {
+      "name": "New Turbo R",
+      "detail": "1995 update with new engine management",
+      "power": {
+       "hp": 296,
+       "note": "Mechanically the standard Turbo R; Bentley published no separate figure",
+       "src": "https://en.wikipedia.org/wiki/Bentley_Turbo_R"
+      },
+      "weight": {
+       "kg": 2450,
+       "lb": 5400,
+       "note": "Mechanically the standard Turbo R; Bentley published no separate figure",
+       "src": "https://en.wikipedia.org/wiki/Bentley_Turbo_R"
+      },
+      "zero60": {
+       "sec": 6.6,
+       "kind": "tested",
+       "note": "Mechanically the standard Turbo R; Bentley published no separate figure",
+       "src": "https://www.retromotor.co.uk/?p=5318"
+      },
+      "mpg": {
+       "combined": 10,
+       "city": 9,
+       "hwy": 12,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "Mechanically the standard Turbo R; Bentley published no separate figure",
+       "src": "https://raw.githubusercontent.com/hadley/fueleconomy/master/data-raw/vehicles.csv"
+      }
+     },
+     {
+      "name": "Turbo S",
+      "detail": "1995 limited run of about 60 cars, about 408 hp",
+      "power": {
+       "hp": 408,
+       "note": "About 408 hp; a 1995 run of roughly 60 cars",
+       "src": "https://en.wikipedia.org/wiki/Bentley_Turbo_R"
+      },
+      "weight": {
+       "na": "No separate curb weight published for the 60-car Turbo S; the Turbo R is 5,400 lb"
+      },
+      "zero60": {
+       "na": "No instrumented run sourced for the Turbo S"
+      },
+      "mpg": {
+       "combined": 10,
+       "city": 9,
+       "hwy": 12,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "Mechanically the standard Turbo R; Bentley published no separate figure",
+       "src": "https://raw.githubusercontent.com/hadley/fueleconomy/master/data-raw/vehicles.csv"
+      }
+     },
+     {
+      "name": "Turbo RT",
+      "detail": "1997–1998 run-out model, 400 bhp, 252 built",
+      "power": {
+       "hp": 400,
+       "note": "400 bhp in the 1997-98 run-out model; 252 built",
+       "src": "https://en.wikipedia.org/wiki/Bentley_Turbo_R"
+      },
+      "weight": {
+       "na": "No separate curb weight published for the Turbo RT; the Turbo R is 5,400 lb"
+      },
+      "zero60": {
+       "na": "No instrumented run sourced for the Turbo RT"
+      },
+      "mpg": {
+       "combined": 10,
+       "city": 9,
+       "hwy": 12,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "Mechanically the standard Turbo R; Bentley published no separate figure",
+       "src": "https://raw.githubusercontent.com/hadley/fueleconomy/master/data-raw/vehicles.csv"
+      }
+     }
     ],
     "predecessor": {
       "name": "Bentley Mulsanne Turbo",
@@ -54384,30 +54581,70 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Alfa_Romeo_6C"
     },
     "versions": [
-      {
-        "name": "Gran Sport",
-        "detail": "1930–1933; supercharged, 85 hp; the Mille Miglia car"
+     {
+      "name": "Gran Sport",
+      "detail": "1930–1933; supercharged, 85 hp; the Mille Miglia car"
+     },
+     {
+      "name": "Turismo",
+      "detail": "Single-cam touring car, 46 bhp",
+      "power": {
+       "hp": 46,
+       "note": "Single-cam touring engine",
+       "src": "https://en.wikipedia.org/wiki/Alfa_Romeo_6C"
       },
-      {
-        "name": "Turismo",
-        "detail": "Single-cam touring car, 46 bhp"
-      },
-      {
-        "name": "Sport and Gran Turismo",
-        "detail": "Twin-cam, 55 bhp, unsupercharged; the Gran Turismo replaced the Sport in 1930"
-      },
-      {
-        "name": "Super Sport",
-        "detail": "1929; twin-cam, 64 bhp, or 85 bhp with a supercharger"
-      },
-      {
-        "name": "Testa Fissa",
-        "detail": "Fixed-head racing engine, 102 bhp; 6 built"
-      },
-      {
-        "name": "Flying Star",
-        "detail": "1931 Touring spider, a one-off; Coppa d'Oro at Villa d'Este"
+      "weight": {
+       "na": "Alfa Romeo quoted chassis weights for these cars, not curb weights: each was bodied by an outside coachbuilder"
       }
+     },
+     {
+      "name": "Sport and Gran Turismo",
+      "detail": "Twin-cam, 55 bhp, unsupercharged; the Gran Turismo replaced the Sport in 1930",
+      "power": {
+       "hp": 55,
+       "note": "Twin-cam, unsupercharged",
+       "src": "https://en.wikipedia.org/wiki/Alfa_Romeo_6C"
+      },
+      "weight": {
+       "na": "Alfa Romeo quoted chassis weights for these cars, not curb weights: each was bodied by an outside coachbuilder"
+      }
+     },
+     {
+      "name": "Super Sport",
+      "detail": "1929; twin-cam, 64 bhp, or 85 bhp with a supercharger",
+      "power": {
+       "hp": 85,
+       "note": "Twin-cam with a supercharger; 64 bhp without",
+       "src": "https://en.wikipedia.org/wiki/Alfa_Romeo_6C"
+      },
+      "weight": {
+       "na": "Alfa Romeo quoted chassis weights for these cars, not curb weights: each was bodied by an outside coachbuilder"
+      }
+     },
+     {
+      "name": "Testa Fissa",
+      "detail": "Fixed-head racing engine, 102 bhp; 6 built",
+      "power": {
+       "hp": 102,
+       "note": "Fixed-head racing engine; 6 built",
+       "src": "https://en.wikipedia.org/wiki/Alfa_Romeo_6C"
+      },
+      "weight": {
+       "na": "Alfa Romeo quoted chassis weights for these cars, not curb weights: each was bodied by an outside coachbuilder"
+      }
+     },
+     {
+      "name": "Flying Star",
+      "detail": "1931 Touring spider, a one-off; Coppa d'Oro at Villa d'Este",
+      "power": {
+       "hp": 85,
+       "note": "A one-off Touring spider on the Super Sport chassis",
+       "src": "https://en.wikipedia.org/wiki/Alfa_Romeo_6C"
+      },
+      "weight": {
+       "na": "Alfa Romeo quoted chassis weights for these cars, not curb weights: each was bodied by an outside coachbuilder"
+      }
+     }
     ],
     "predecessor": {
       "name": "Alfa Romeo 6C 1500",
@@ -64262,26 +64499,44 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Alfa_Romeo_105/115_Series_Coupés"
     },
     "versions": [
-      {
-        "name": "Giulia Sprint GT (1963)",
-        "detail": "The original 1.6-liter step-front coupe"
-      },
-      {
-        "name": "GTA (1965)",
-        "detail": "Aluminum outer panels and a twin-plug head, built for racing"
-      },
-      {
-        "name": "GT 1300 Junior (1966)",
-        "detail": "Smaller engine, the best seller"
-      },
-      {
-        "name": "1750 GTV (1967)",
-        "detail": "1,779 cc, 120 hp"
-      },
-      {
-        "name": "2000 GTV (1971)",
-        "detail": "1,962 cc; SPICA injection in the US"
+     {
+      "name": "Giulia Sprint GT (1963)",
+      "detail": "The original 1.6-liter step-front coupe"
+     },
+     {
+      "name": "GTA (1965)",
+      "detail": "Aluminum outer panels and a twin-plug head, built for racing",
+      "power": {
+       "hp": 113,
+       "note": "115 PS in Stradale trim, up from 106 PS; full race tune reached 170 PS",
+       "src": "https://en.wikipedia.org/wiki/Alfa_Romeo_GTA"
       }
+     },
+     {
+      "name": "GT 1300 Junior (1966)",
+      "detail": "Smaller engine, the best seller",
+      "power": {
+       "hp": 89,
+       "note": "1,290 cc twin-cam, 89 hp and 78 lb-ft; later cars are quoted at 103 PS",
+       "src": "https://lapmeta.com/en/model/1900/alfa-romeo-gt-1300-junior"
+      }
+     },
+     {
+      "name": "1750 GTV (1967)",
+      "detail": "1,779 cc, 120 hp",
+      "power": {
+       "hp": 120,
+       "note": "1,779 cc twin-cam",
+       "src": "https://en.wikipedia.org/wiki/Alfa_Romeo_105/115_Series_Coup%C3%A9s"
+      }
+     },
+     {
+      "name": "2000 GTV (1971)",
+      "detail": "1,962 cc; SPICA injection in the US",
+      "power": {
+       "na": "No single rating covers the 2000 GTV: output differed between carbureted European cars and SPICA-injected US cars, and fell again with emissions equipment"
+      }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -68946,25 +69201,40 @@ const CARS = [
       "na": "Sales figures on record are incomplete"
     },
     "versions": [
-      {
-        "name": "2.0 turbo",
-        "detail": "The volume engine"
+     {
+      "name": "2.0 turbo",
+      "detail": "The volume engine"
+     },
+     {
+      "name": "Quadrifoglio",
+      "detail": "2.9-liter twin-turbo V6; lapped the Nürburgring in 7:32 in 2016",
+      "power": {
+       "hp": 505,
+       "note": "US rating",
+       "src": "https://en.wikipedia.org/wiki/Alfa_Romeo_Giulia_(952)"
       },
-      {
-        "name": "Quadrifoglio",
-        "detail": "2.9-liter twin-turbo V6; lapped the Nürburgring in 7:32 in 2016",
-        "power": {
-          "hp": 505,
-          "note": "US rating",
-          "src": "https://en.wikipedia.org/wiki/Alfa_Romeo_Giulia_(952)"
-        },
-        "zero60": {
-          "sec": 3.6,
-          "kind": "tested",
-          "note": "Car and Driver test",
-          "src": "https://en.wikipedia.org/wiki/Alfa_Romeo_Giulia_(952)"
-        }
+      "zero60": {
+       "sec": 3.6,
+       "kind": "tested",
+       "note": "Car and Driver test",
+       "src": "https://en.wikipedia.org/wiki/Alfa_Romeo_Giulia_(952)"
+      },
+      "weight": {
+       "kg": 1734,
+       "lb": 3822,
+       "note": "Kerb weight; the 2.0 all-wheel-drive car is 3,660 lb",
+       "src": "https://en.wikipedia.org/wiki/Alfa_Romeo_Giulia_(2015)"
+      },
+      "mpg": {
+       "combined": 20,
+       "city": 17,
+       "hwy": 25,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "2020 Quadrifoglio, 505 hp",
+       "src": "https://www.kbb.com/alfa-romeo/giulia/2020/specs/"
       }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -69039,19 +69309,39 @@ const CARS = [
       "na": "No sourced total"
     },
     "versions": [
-      {
-        "name": "2.0 turbo",
-        "detail": "The volume engine"
+     {
+      "name": "2.0 turbo",
+      "detail": "The volume engine"
+     },
+     {
+      "name": "Quadrifoglio",
+      "detail": "Lapped the Nürburgring in 7:51.7 in 2017, a record for a production SUV",
+      "power": {
+       "hp": 505,
+       "note": "US rating",
+       "src": "https://en.wikipedia.org/wiki/Alfa_Romeo_Stelvio"
       },
-      {
-        "name": "Quadrifoglio",
-        "detail": "Lapped the Nürburgring in 7:51.7 in 2017, a record for a production SUV",
-        "power": {
-          "hp": 505,
-          "note": "US rating",
-          "src": "https://en.wikipedia.org/wiki/Alfa_Romeo_Stelvio"
-        }
+      "weight": {
+       "kg": 1956,
+       "lb": 4313,
+       "note": "Curb weight as listed for the 2023 car",
+       "src": "https://www.kbb.com/alfa-romeo/stelvio/2023/quadrifoglio"
+      },
+      "zero60": {
+       "sec": 3.8,
+       "kind": "claimed",
+       "note": "Alfa Romeo's figure; the Giulia Quadrifoglio sedan matches it",
+       "src": "https://www.kbb.com/alfa-romeo/giulia/2020/specs/"
+      },
+      "mpg": {
+       "combined": 19,
+       "city": 17,
+       "hwy": 23,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.kbb.com/alfa-romeo/stelvio/2023/quadrifoglio"
       }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -69126,19 +69416,34 @@ const CARS = [
       "na": "No sourced total"
     },
     "versions": [
-      {
-        "name": "2.0 turbo",
-        "detail": "The 2026 US engine"
+     {
+      "name": "2.0 turbo",
+      "detail": "The 2026 US engine"
+     },
+     {
+      "name": "Plug-in hybrid",
+      "detail": "Combined output",
+      "power": {
+       "hp": 285,
+       "note": "Combined",
+       "src": "https://en.wikipedia.org/wiki/Alfa_Romeo_Tonale"
       },
-      {
-        "name": "Plug-in hybrid",
-        "detail": "Combined output",
-        "power": {
-          "hp": 285,
-          "note": "Combined",
-          "src": "https://en.wikipedia.org/wiki/Alfa_Romeo_Tonale"
-        }
+      "weight": {
+       "na": "No separate curb weight published for the plug-in; the card figure of 3,715 lb is the US car"
+      },
+      "zero60": {
+       "sec": 5.6,
+       "kind": "claimed",
+       "src": "https://www.carhp.com/alfa-romeo/tonale-plug-in-hybrid"
+      },
+      "mpg": {
+       "combined": 60,
+       "unit": "MPGe",
+       "kind": "epa",
+       "note": "60 MPGe combined; 29 mpg on gasoline alone",
+       "src": "https://www.carhp.com/alfa-romeo/tonale-plug-in-hybrid"
       }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -75216,22 +75521,42 @@ const CARS = [
     "mpg": {"combined": 18, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/"},
     "built": {"na": "McLaren does not publish per-model totals"},
     "versions": [
-      {
-        "name": "720S coupe, 2017–23",
-        "power": {
-          "hp": 710,
-          "note": "4.0 TT V8"
-        },
-        "detail": "From about $285,000 new; air brakes and eyeless 'socket' headlights"
+     {
+      "name": "720S coupe, 2017–23",
+      "power": {
+       "hp": 710,
+       "note": "4.0 TT V8"
       },
-      {
-        "name": "720S Spider, 2019–23",
-        "power": {
-          "hp": 710,
-          "note": "4.0 TT V8"
-        },
-        "detail": "Same chassis, 108 lb of folding roof, same violence"
+      "detail": "From about $285,000 new; air brakes and eyeless 'socket' headlights"
+     },
+     {
+      "name": "720S Spider, 2019–23",
+      "power": {
+       "hp": 710,
+       "note": "4.0 TT V8"
+      },
+      "detail": "Same chassis, 108 lb of folding roof, same violence",
+      "weight": {
+       "kg": 1468,
+       "lb": 3236,
+       "note": "Kerb weight; the coupe is 3,128 lb",
+       "src": "https://en.wikipedia.org/wiki/McLaren_720S"
+      },
+      "zero60": {
+       "sec": 2.9,
+       "kind": "claimed",
+       "note": "McLaren's 0-62 figure; the coupe has tested at 2.5 sec",
+       "src": "https://en.wikipedia.org/wiki/McLaren_720S"
+      },
+      "mpg": {
+       "combined": 18,
+       "city": 15,
+       "hwy": 22,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://carbuzz.com/compare/mclaren-600lt-spider-vs-mclaren-720s-spider/"
       }
+     }
     ],
     "predecessor": {"name": "McLaren 650S", "id": null},
     "successor": {"name": "McLaren 750S", "id": null},
@@ -75280,22 +75605,42 @@ const CARS = [
     "mpg": {"combined": 18, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/"},
     "built": {"na": "A limited run McLaren never broke out by number"},
     "versions": [
-      {
-        "name": "600LT coupe, 2018–19",
-        "power": {
-          "hp": 592,
-          "note": "3.8 TT V8"
-        },
-        "detail": "2.9 inches longer than a 570S — the 'Longtail' is mostly attitude and aero"
+     {
+      "name": "600LT coupe, 2018–19",
+      "power": {
+       "hp": 592,
+       "note": "3.8 TT V8"
       },
-      {
-        "name": "600LT Spider, 2019–21",
-        "power": {
-          "hp": 592,
-          "note": "3.8 TT V8"
-        },
-        "detail": "Same wick, open sky, exhausts still aimed at the heavens"
+      "detail": "2.9 inches longer than a 570S — the 'Longtail' is mostly attitude and aero"
+     },
+     {
+      "name": "600LT Spider, 2019–21",
+      "power": {
+       "hp": 592,
+       "note": "3.8 TT V8"
+      },
+      "detail": "Same wick, open sky, exhausts still aimed at the heavens",
+      "weight": {
+       "kg": 1406,
+       "lb": 3099,
+       "note": "Curb weight with fluids",
+       "src": "https://carbuzz.com/compare/mclaren-600lt-spider-vs-mclaren-720s-spider/"
+      },
+      "zero60": {
+       "sec": 2.9,
+       "kind": "claimed",
+       "note": "McLaren's 0-62 figure; fastestlaps records 2.8 sec to 60. Top speed 201 mph",
+       "src": "https://cars.mclaren.com/us-en/sports-series/600lt-spider/specification"
+      },
+      "mpg": {
+       "combined": 19,
+       "city": 14,
+       "hwy": 26,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://carbuzz.com/compare/mclaren-600lt-spider-vs-mclaren-720s-spider/"
       }
+     }
     ],
     "predecessor": {"name": "McLaren 570S", "id": null},
     "successor": {"name": "McLaren 765LT", "id": null},
@@ -83231,28 +83576,67 @@ const CARS = [
      "src": "https://www.supercars.net/blog/all-brands/mclaren/mclaren-f1-guide/"
     },
     "versions": [
-      {
-        "name": "F1 road car",
-        "detail": "The original: central driving position, a passenger seat on each side, and a luggage bay in each flank"
+     {
+      "name": "F1 road car",
+      "detail": "The original: central driving position, a passenger seat on each side, and a luggage bay in each flank"
+     },
+     {
+      "name": "F1 LM",
+      "detail": "5 built, to mark the Le Mans win. Race engine, no restrictor, Papaya Orange",
+      "built": {
+       "n": 5
       },
-      {
-        "name": "F1 LM",
-        "detail": "5 built, to mark the Le Mans win. Race engine, no restrictor, Papaya Orange",
-        "built": {
-          "n": 5
-        }
+      "power": {
+       "hp": 680,
+       "note": "Re-mapped S70/2 with no air restrictor, against 627 bhp for the road car",
+       "src": "https://supercarnostalgia.com/blog/mclaren-f1-lm"
       },
-      {
-        "name": "F1 GTR",
-        "detail": "The racing version, which won Le Mans outright on its first attempt in 1995 and took 4 of the top 5 places — in a car designed for the road and raced because customers insisted. 28 were built"
+      "weight": {
+       "kg": 1062,
+       "lb": 2341,
+       "note": "McLaren's quoted weight, 78 kg under the road car",
+       "src": "https://supercarnostalgia.com/blog/mclaren-f1-lm"
       },
-      {
-        "name": "F1 GT",
-        "detail": "The longtail homologation road car. 3 built",
-        "built": {
-          "n": 3
-        }
+      "zero60": {
+       "sec": 3.0,
+       "kind": "claimed",
+       "note": "0-62 mph; the body kit cut top speed from 241 to 225 mph",
+       "src": "https://supercarnostalgia.com/blog/mclaren-f1-lm"
       }
+     },
+     {
+      "name": "F1 GTR",
+      "detail": "The racing version, which won Le Mans outright on its first attempt in 1995 and took 4 of the top 5 places — in a car designed for the road and raced because customers insisted. 28 were built",
+      "power": {
+       "hp": 600,
+       "note": "Air-restricted to meet BPR regulations, down from 627 bhp",
+       "src": "https://supercarnostalgia.com/blog/mclaren-f1-lm"
+      },
+      "weight": {
+       "na": "A race car built to a rulebook: weight changed with the regulations season to season"
+      },
+      "zero60": {
+       "na": "Not a figure race teams publish; the road car ran 3.2 sec"
+      }
+     },
+     {
+      "name": "F1 GT",
+      "detail": "The longtail homologation road car. 3 built",
+      "built": {
+       "n": 3
+      },
+      "power": {
+       "hp": 627,
+       "note": "The road car’s S70/2 tune; the longtail body was the change",
+       "src": "https://en.wikipedia.org/wiki/McLaren_F1"
+      },
+      "weight": {
+       "na": "Only 3 were built and McLaren published no separate weight; the road car is 2,513 lb dry"
+      },
+      "zero60": {
+       "na": "No instrumented test: 3 cars were built"
+      }
+     }
     ],
     "story": [
       "Gordon Murray's brief to himself was not to build the fastest car in the world. It was to build the best driver's car in the world, and the speed came out of the method rather than the goal. The driver sits in the middle, a passenger set slightly back on either side. There is no power steering, no traction control, no anti-lock braking and no turbocharging. The engine bay is lined with gold because gold is the best heat reflector available and Murray did not care what it cost.",
@@ -83307,17 +83691,28 @@ const CARS = [
      "src": "https://en.wikipedia.org/wiki/McLaren_Senna"
     },
     "versions": [
-      {
-        "name": "Senna coupe",
-        "detail": "The standard car, with an active rear wing and double-skinned dihedral doors glazed in the lower half"
+     {
+      "name": "Senna coupe",
+      "detail": "The standard car, with an active rear wing and double-skinned dihedral doors glazed in the lower half"
+     },
+     {
+      "name": "Senna GTR",
+      "detail": "The track-only version, free of road-car regulation and said to generate around 1,000 kg of downforce",
+      "built": {
+       "n": 75
       },
-      {
-        "name": "Senna GTR",
-        "detail": "The track-only version, free of road-car regulation and said to generate around 1,000 kg of downforce",
-        "built": {
-          "n": 75
-        }
+      "power": {
+       "hp": 814,
+       "note": "M840TR, 825 PS, against 789 bhp for the road Senna",
+       "src": "https://en.wikipedia.org/wiki/McLaren_M840T_engine"
+      },
+      "weight": {
+       "na": "Track-only and never homologated, so McLaren published no curb weight; the road Senna is 2,641 lb"
+      },
+      "zero60": {
+       "na": "No instrumented run published for the track-only GTR"
       }
+     }
     ],
     "story": [
       "Every line on this car exists for a reason that has nothing to do with how it looks. The Senna was designed around downforce and cooling, and where those demands conflicted with proportion, the demands won. The reaction on release was blunt, and McLaren's response was blunter: it was never styled to be admired standing still.",

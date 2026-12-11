@@ -31422,57 +31422,68 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Porsche_911_(930)"
     },
     "versions": [
-      {
-        "name": "3.0-liter",
-        "detail": "1975–1977; 260 PS in Europe, 234 hp in the US"
+     {
+      "name": "3.0-liter",
+      "detail": "1975–1977; 260 PS in Europe, 234 hp in the US"
+     },
+     {
+      "name": "3.3-liter, US market",
+      "detail": "1986–1989; back in the US with 282 hp",
+      "specsFor": "1986 Porsche 911 Turbo, 4-speed manual, US market (Car and Driver test)",
+      "power": {
+       "hp": 282,
+       "note": "3.3-liter turbocharged flat-6 with intercooler",
+       "src": "https://www.0-60specs.com/porsche/911-0-60-times"
       },
-      {
-        "name": "3.3-liter, US market",
-        "detail": "1986–1989; back in the US with 282 hp",
-        "specsFor": "1986 Porsche 911 Turbo, 4-speed manual, US market (Car and Driver test)",
-        "power": {
-          "hp": 282,
-          "note": "3.3-liter turbocharged flat-6 with intercooler",
-          "src": "https://www.0-60specs.com/porsche/911-0-60-times"
-        },
-        "weight": {
-          "kg": 1297,
-          "lb": 2860,
-          "note": "Test weight, 1986 Turbo",
-          "src": "https://www.0-60specs.com/porsche/911-0-60-times"
-        },
-        "zero60": {
-          "sec": 4.6,
-          "kind": "tested",
-          "note": "Car and Driver test, 1986 Turbo",
-          "src": "https://www.0-60specs.com/porsche/911-0-60-times"
-        },
-        "top": {
-          "na": "No figure on record"
-        },
-        "mpg": {
-          "combined": 17,
-          "city": 15,
-          "hwy": 20,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/1737.shtml",
-          "note": "EPA combined, 1986 Turbo, 4-speed manual"
-        }
+      "weight": {
+       "kg": 1297,
+       "lb": 2860,
+       "note": "Test weight, 1986 Turbo",
+       "src": "https://www.0-60specs.com/porsche/911-0-60-times"
       },
-      {
-        "name": "3.3-liter, 5-speed",
-        "detail": "1989 only",
-        "mpg": {
-          "combined": 15,
-          "city": 13,
-          "hwy": 19,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/5290.shtml",
-          "note": "EPA combined, 1989 Turbo, 5-speed manual"
-        }
+      "zero60": {
+       "sec": 4.6,
+       "kind": "tested",
+       "note": "Car and Driver test, 1986 Turbo",
+       "src": "https://www.0-60specs.com/porsche/911-0-60-times"
+      },
+      "top": {
+       "na": "No figure on record"
+      },
+      "mpg": {
+       "combined": 17,
+       "city": 15,
+       "hwy": 20,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/1737.shtml",
+       "note": "EPA combined, 1986 Turbo, 4-speed manual"
       }
+     },
+     {
+      "name": "3.3-liter, 5-speed",
+      "detail": "1989 only",
+      "mpg": {
+       "combined": 15,
+       "city": 13,
+       "hwy": 19,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/5290.shtml",
+       "note": "EPA combined, 1989 Turbo, 5-speed manual"
+      },
+      "power": {
+       "hp": 282,
+       "note": "Unchanged from the 4-speed car; 1989 added the G50 5-speed gearbox",
+       "src": "https://www.0-60specs.com/porsche/911-0-60-times"
+      },
+      "weight": {
+       "na": "Porsche published no separate figure for the 1989 5-speed car; the 1986 Turbo tested at 2,860 lb"
+      },
+      "zero60": {
+       "na": "No instrumented run sourced for the 1989 5-speed car; the 4-speed ran 4.6 sec"
+      }
+     }
     ],
     "predecessor": null,
     "successor": {
@@ -31569,211 +31580,245 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Porsche_911_(964)"
     },
     "versions": [
-      {
-        "name": "Carrera 2",
-        "detail": "1990 on; rear-wheel drive; 18,219 coupes, 34,398 with the Targas and cabriolets"
+     {
+      "name": "Carrera 2",
+      "detail": "1990 on; rear-wheel drive; 18,219 coupes, 34,398 with the Targas and cabriolets"
+     },
+     {
+      "name": "Carrera 4",
+      "detail": "1989 on; all-wheel drive; 13,353 coupes, 20,395 in all",
+      "specsFor": "1989 Porsche 911 Carrera 4 coupe, 5-speed manual, US market (Car and Driver test)",
+      "power": {
+       "hp": 247,
+       "note": "3.6-liter flat-6",
+       "src": "https://www.0-60specs.com/porsche/911-0-60-times"
       },
-      {
-        "name": "Carrera 4",
-        "detail": "1989 on; all-wheel drive; 13,353 coupes, 20,395 in all",
-        "specsFor": "1989 Porsche 911 Carrera 4 coupe, 5-speed manual, US market (Car and Driver test)",
-        "power": {
-          "hp": 247,
-          "note": "3.6-liter flat-6",
-          "src": "https://www.0-60specs.com/porsche/911-0-60-times"
-        },
-        "weight": {
-          "kg": 1450,
-          "lb": 3197,
-          "note": "Test weight, 1989 Carrera 4",
-          "src": "https://www.0-60specs.com/porsche/911-0-60-times"
-        },
-        "zero60": {
-          "sec": 4.8,
-          "kind": "tested",
-          "note": "Car and Driver test, 1989 Carrera 4",
-          "src": "https://www.0-60specs.com/porsche/911-0-60-times"
-        },
-        "top": {
-          "mph": 162,
-          "kind": "claimed",
-          "note": "Porsche's figure",
-          "src": "https://stuttcars.com/?p=434815"
-        },
-        "mpg": {
-          "combined": 16,
-          "city": 14,
-          "hwy": 20,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/5289.shtml",
-          "note": "EPA combined, 1989 Carrera 4, manual"
-        }
+      "weight": {
+       "kg": 1450,
+       "lb": 3197,
+       "note": "Test weight, 1989 Carrera 4",
+       "src": "https://www.0-60specs.com/porsche/911-0-60-times"
       },
-      {
-        "name": "Turbo 3.3",
-        "detail": "1991–1992; 3,660 built, though Porsche has also published 3,871",
-        "specsFor": "1991 Porsche 911 Turbo, 5-speed manual, US market (Car and Driver test)",
-        "power": {
-          "hp": 315,
-          "note": "3.3-liter turbocharged flat-6",
-          "src": "https://www.0-60specs.com/porsche/911-0-60-times"
-        },
-        "weight": {
-          "kg": 1486,
-          "lb": 3275,
-          "note": "Test weight, 1991 Turbo",
-          "src": "https://www.0-60specs.com/porsche/911-0-60-times"
-        },
-        "zero60": {
-          "sec": 4.4,
-          "kind": "tested",
-          "note": "Car and Driver test, 1991 Turbo",
-          "src": "https://www.0-60specs.com/porsche/911-0-60-times"
-        },
-        "top": {
-          "mph": 168,
-          "kind": "claimed",
-          "note": "Porsche's figure",
-          "src": "https://stuttcars.com/?p=434815"
-        },
-        "mpg": {
-          "combined": 14,
-          "city": 12,
-          "hwy": 20,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/7510.shtml",
-          "note": "EPA combined, 1991 Turbo"
-        }
+      "zero60": {
+       "sec": 4.8,
+       "kind": "tested",
+       "note": "Car and Driver test, 1989 Carrera 4",
+       "src": "https://www.0-60specs.com/porsche/911-0-60-times"
       },
-      {
-        "name": "Turbo 3.6",
-        "detail": "1994; 1,437 built",
-        "specsFor": "1994 Porsche 911 Turbo 3.6, 5-speed manual, US market (Car and Driver test)",
-        "power": {
-          "hp": 360,
-          "note": "3.6-liter turbocharged flat-6",
-          "src": "https://www.0-60specs.com/porsche/911-0-60-times"
-        },
-        "weight": {
-          "kg": 1497,
-          "lb": 3300,
-          "note": "Test weight, 1994 Turbo",
-          "src": "https://www.0-60specs.com/porsche/911-0-60-times"
-        },
-        "zero60": {
-          "sec": 4.0,
-          "kind": "tested",
-          "note": "Car and Driver test, 1994 Turbo",
-          "src": "https://www.0-60specs.com/porsche/911-0-60-times"
-        },
-        "top": {
-          "mph": 174,
-          "kind": "claimed",
-          "note": "Porsche's figure",
-          "src": "https://stuttcars.com/?p=434815"
-        },
-        "mpg": {
-          "combined": 14,
-          "city": 12,
-          "hwy": 20,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/10665.shtml",
-          "note": "EPA combined, 1994 Turbo"
-        }
+      "top": {
+       "mph": 162,
+       "kind": "claimed",
+       "note": "Porsche's figure",
+       "src": "https://stuttcars.com/?p=434815"
       },
-      {
-        "name": "Carrera RS",
-        "detail": "1992; Europe only; 2,282 built",
-        "top": {
-          "mph": 162,
-          "kind": "claimed",
-          "note": "Porsche's figure",
-          "src": "https://stuttcars.com/?p=434815"
-        }
-      },
-      {
-        "name": "Carrera RS 3.8",
-        "built": {"count": 55},
-        "power": {"hp": 296, "note": "300 PS, 3.8-liter"},
-        "detail": "1993; 55 built; wide body and a 3.8-liter engine"
-      },
-      {
-        "name": "RS America",
-        "detail": "1993–1994; 701 built",
-        "specsFor": "1993 Porsche 911 RS America, 5-speed manual (MotorWeek test)",
-        "power": {
-          "hp": 247,
-          "note": "3.6-liter flat-6",
-          "src": "https://www.0-60specs.com/porsche/911-0-60-times"
-        },
-        "weight": {
-          "kg": 1350,
-          "lb": 2976,
-          "note": "Test weight, 1993 RS America",
-          "src": "https://www.0-60specs.com/porsche/911-0-60-times"
-        },
-        "zero60": {
-          "sec": 5.4,
-          "kind": "tested",
-          "note": "MotorWeek test, 1993 RS America",
-          "src": "https://www.0-60specs.com/porsche/911-0-60-times"
-        },
-        "top": {
-          "mph": 162,
-          "kind": "claimed",
-          "note": "Porsche's figure, the same as the Carrera 2's",
-          "src": null
-        },
-        "mpg": {
-          "combined": 18,
-          "city": 15,
-          "hwy": 23,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/9660.shtml",
-          "note": "EPA combined, 1993 Carrera 2, manual"
-        }
-      },
-      {
-        "name": "Speedster",
-        "detail": "1994; usually counted as 936, though Porsche's own account gives 930 plus 15 Turbo-Look cars",
-        "specsFor": "1993 Porsche 911 Speedster, 5-speed manual (Car and Driver test)",
-        "power": {
-          "hp": 247,
-          "note": "3.6-liter flat-6",
-          "src": "https://www.0-60specs.com/porsche/911-0-60-times"
-        },
-        "weight": {
-          "kg": 1393,
-          "lb": 3070,
-          "note": "Test weight, 1993 Speedster",
-          "src": "https://www.0-60specs.com/porsche/911-0-60-times"
-        },
-        "zero60": {
-          "sec": 5.0,
-          "kind": "tested",
-          "note": "Car and Driver test, 1993 Speedster",
-          "src": "https://www.0-60specs.com/porsche/911-0-60-times"
-        },
-        "top": {
-          "mph": 162,
-          "kind": "claimed",
-          "note": "Porsche's figure",
-          "src": "https://stuttcars.com/?p=434815"
-        },
-        "mpg": {
-          "combined": 18,
-          "city": 15,
-          "hwy": 23,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/10646.shtml",
-          "note": "EPA combined, 1994 Carrera 2 2-seater, manual"
-        }
+      "mpg": {
+       "combined": 16,
+       "city": 14,
+       "hwy": 20,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/5289.shtml",
+       "note": "EPA combined, 1989 Carrera 4, manual"
       }
+     },
+     {
+      "name": "Turbo 3.3",
+      "detail": "1991–1992; 3,660 built, though Porsche has also published 3,871",
+      "specsFor": "1991 Porsche 911 Turbo, 5-speed manual, US market (Car and Driver test)",
+      "power": {
+       "hp": 315,
+       "note": "3.3-liter turbocharged flat-6",
+       "src": "https://www.0-60specs.com/porsche/911-0-60-times"
+      },
+      "weight": {
+       "kg": 1486,
+       "lb": 3275,
+       "note": "Test weight, 1991 Turbo",
+       "src": "https://www.0-60specs.com/porsche/911-0-60-times"
+      },
+      "zero60": {
+       "sec": 4.4,
+       "kind": "tested",
+       "note": "Car and Driver test, 1991 Turbo",
+       "src": "https://www.0-60specs.com/porsche/911-0-60-times"
+      },
+      "top": {
+       "mph": 168,
+       "kind": "claimed",
+       "note": "Porsche's figure",
+       "src": "https://stuttcars.com/?p=434815"
+      },
+      "mpg": {
+       "combined": 14,
+       "city": 12,
+       "hwy": 20,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/7510.shtml",
+       "note": "EPA combined, 1991 Turbo"
+      }
+     },
+     {
+      "name": "Turbo 3.6",
+      "detail": "1994; 1,437 built",
+      "specsFor": "1994 Porsche 911 Turbo 3.6, 5-speed manual, US market (Car and Driver test)",
+      "power": {
+       "hp": 360,
+       "note": "3.6-liter turbocharged flat-6",
+       "src": "https://www.0-60specs.com/porsche/911-0-60-times"
+      },
+      "weight": {
+       "kg": 1497,
+       "lb": 3300,
+       "note": "Test weight, 1994 Turbo",
+       "src": "https://www.0-60specs.com/porsche/911-0-60-times"
+      },
+      "zero60": {
+       "sec": 4.0,
+       "kind": "tested",
+       "note": "Car and Driver test, 1994 Turbo",
+       "src": "https://www.0-60specs.com/porsche/911-0-60-times"
+      },
+      "top": {
+       "mph": 174,
+       "kind": "claimed",
+       "note": "Porsche's figure",
+       "src": "https://stuttcars.com/?p=434815"
+      },
+      "mpg": {
+       "combined": 14,
+       "city": 12,
+       "hwy": 20,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/10665.shtml",
+       "note": "EPA combined, 1994 Turbo"
+      }
+     },
+     {
+      "name": "Carrera RS",
+      "detail": "1992; Europe only; 2,282 built",
+      "top": {
+       "mph": 162,
+       "kind": "claimed",
+       "note": "Porsche's figure",
+       "src": "https://stuttcars.com/?p=434815"
+      },
+      "power": {
+       "hp": 260,
+       "note": "3.6-liter M64/03, 260 PS; a European-market car",
+       "src": "https://en.wikipedia.org/wiki/Porsche_911_(964)"
+      },
+      "weight": {
+       "kg": 1230,
+       "lb": 2712,
+       "note": "Lightweight Carrera RS; the Carrera 2 it is based on is 1,375 kg",
+       "src": "https://en.wikipedia.org/wiki/Porsche_911_(964)"
+      },
+      "zero60": {
+       "na": "No instrumented US test: the Carrera RS was never sold new here"
+      },
+      "mpg": {
+       "na": "Never EPA-rated: the 964 Carrera RS was not sold new in the US"
+      }
+     },
+     {
+      "name": "Carrera RS 3.8",
+      "built": {
+       "count": 55
+      },
+      "power": {
+       "hp": 296,
+       "note": "300 PS, 3.8-liter"
+      },
+      "detail": "1993; 55 built; wide body and a 3.8-liter engine",
+      "weight": {
+       "kg": 1210,
+       "lb": 2668,
+       "note": "55 cars built",
+       "src": "https://www.elferspot.com/en/magazine/porsche-964-portrait-facts-specifications/"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced; only 55 were built"
+      },
+      "mpg": {
+       "na": "Never EPA-rated: the RS 3.8 was not sold new in the US"
+      }
+     },
+     {
+      "name": "RS America",
+      "detail": "1993–1994; 701 built",
+      "specsFor": "1993 Porsche 911 RS America, 5-speed manual (MotorWeek test)",
+      "power": {
+       "hp": 247,
+       "note": "3.6-liter flat-6",
+       "src": "https://www.0-60specs.com/porsche/911-0-60-times"
+      },
+      "weight": {
+       "kg": 1350,
+       "lb": 2976,
+       "note": "Test weight, 1993 RS America",
+       "src": "https://www.0-60specs.com/porsche/911-0-60-times"
+      },
+      "zero60": {
+       "sec": 5.4,
+       "kind": "tested",
+       "note": "MotorWeek test, 1993 RS America",
+       "src": "https://www.0-60specs.com/porsche/911-0-60-times"
+      },
+      "top": {
+       "mph": 162,
+       "kind": "claimed",
+       "note": "Porsche's figure, the same as the Carrera 2's",
+       "src": null
+      },
+      "mpg": {
+       "combined": 18,
+       "city": 15,
+       "hwy": 23,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/9660.shtml",
+       "note": "EPA combined, 1993 Carrera 2, manual"
+      }
+     },
+     {
+      "name": "Speedster",
+      "detail": "1994; usually counted as 936, though Porsche's own account gives 930 plus 15 Turbo-Look cars",
+      "specsFor": "1993 Porsche 911 Speedster, 5-speed manual (Car and Driver test)",
+      "power": {
+       "hp": 247,
+       "note": "3.6-liter flat-6",
+       "src": "https://www.0-60specs.com/porsche/911-0-60-times"
+      },
+      "weight": {
+       "kg": 1393,
+       "lb": 3070,
+       "note": "Test weight, 1993 Speedster",
+       "src": "https://www.0-60specs.com/porsche/911-0-60-times"
+      },
+      "zero60": {
+       "sec": 5.0,
+       "kind": "tested",
+       "note": "Car and Driver test, 1993 Speedster",
+       "src": "https://www.0-60specs.com/porsche/911-0-60-times"
+      },
+      "top": {
+       "mph": 162,
+       "kind": "claimed",
+       "note": "Porsche's figure",
+       "src": "https://stuttcars.com/?p=434815"
+      },
+      "mpg": {
+       "combined": 18,
+       "city": 15,
+       "hwy": 23,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/10646.shtml",
+       "note": "EPA combined, 1994 Carrera 2 2-seater, manual"
+      }
+     }
     ],
     "predecessor": {
       "name": "Porsche 911 Carrera 3.2",
@@ -33168,19 +33213,30 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Mercedes-Benz_540K"
     },
     "versions": [
-      {
-        "name": "540 K",
-        "detail": "1936–1940; 419 built"
-      },
-      {
-        "name": "500 K",
-        "detail": "1934–1936; 342 built; 5.0 liters, 160 hp with the supercharger engaged"
-      },
-      {
-        "name": "Special Roadster",
-        "built": {"count": 26, "note": "540 K Special Roadsters"},
-        "detail": "The long-tail Sindelfingen body; 29 on the 500 K chassis, and about 26 more on the 540 K"
+     {
+      "name": "540 K",
+      "detail": "1936–1940; 419 built"
+     },
+     {
+      "name": "500 K",
+      "detail": "1934–1936; 342 built; 5.0 liters, 160 hp with the supercharger engaged",
+      "power": {
+       "hp": 160,
+       "note": "5.0-liter supercharged inline-8, 160 hp with the Roots blower engaged",
+       "src": "https://en.wikipedia.org/wiki/Mercedes-Benz_500K"
       }
+     },
+     {
+      "name": "Special Roadster",
+      "built": {
+       "count": 26,
+       "note": "540 K Special Roadsters"
+      },
+      "detail": "The long-tail Sindelfingen body; 29 on the 500 K chassis, and about 26 more on the 540 K",
+      "power": {
+       "na": "The Special Roadster is a body, not an engine: 180 hp on the 540 K chassis, 160 hp on the 500 K"
+      }
+     }
     ],
     "predecessor": {
       "name": "Mercedes-Benz 380 (W22)",
@@ -33476,45 +33532,60 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Mercedes-Benz_W126"
     },
     "versions": [
-      {
-        "name": "560 SEL",
-        "detail": "1986–1991; the US flagship"
+     {
+      "name": "560 SEL",
+      "detail": "1986–1991; the US flagship"
+     },
+     {
+      "name": "500 SEL",
+      "detail": "Europe from 1980; US 1984–1985",
+      "specsFor": "1985 Mercedes-Benz 500 SEL, US market",
+      "power": {
+       "hp": 184,
+       "note": "5.0-liter M117 V8, US tune",
+       "src": "https://en.wikipedia.org/wiki/Mercedes-Benz_W126"
       },
-      {
-        "name": "500 SEL",
-        "detail": "Europe from 1980; US 1984–1985",
-        "specsFor": "1985 Mercedes-Benz 500 SEL, US market",
-        "power": {
-          "hp": 184,
-          "note": "5.0-liter M117 V8, US tune",
-          "src": "https://en.wikipedia.org/wiki/Mercedes-Benz_W126"
-        },
-        "mpg": {
-          "combined": 14,
-          "city": 13,
-          "hwy": 15,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/483.shtml",
-          "note": "EPA combined, 1985 500 SEL"
-        }
+      "mpg": {
+       "combined": 14,
+       "city": 13,
+       "hwy": 15,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/483.shtml",
+       "note": "EPA combined, 1985 500 SEL"
       },
-      {
-        "name": "AMG 6.0 (pre-merger conversion)",
-        "detail": "5,953 cc and AMG's 32-valve heads; about 385 hp",
-        "specsFor": "Mercedes-Benz 560 SEC AMG 6.0, AMG's figures",
-        "power": {
-          "hp": 385,
-          "note": "AMG 6.0-liter, 32-valve M117 V8",
-          "src": "https://amgclassic.com/forum/viewtopic.php?p=16244"
-        },
-        "top": {
-          "mph": 179,
-          "kind": "claimed",
-          "note": "For the 560 SEC AMG 6.0 widebody",
-          "src": "https://www.0-60info.com/brands/mercedes-benz/hl6uhx7oilx7kKyMQOeBD9"
-        }
+      "weight": {
+       "na": "Mercedes published no separate US curb weight for the 500 SEL; the 560 SEL on the same long wheelbase is 4,098 lb"
+      },
+      "zero60": {
+       "na": "No instrumented run sourced for the 184-hp US 500 SEL"
       }
+     },
+     {
+      "name": "AMG 6.0 (pre-merger conversion)",
+      "detail": "5,953 cc and AMG's 32-valve heads; about 385 hp",
+      "specsFor": "Mercedes-Benz 560 SEC AMG 6.0, AMG's figures",
+      "power": {
+       "hp": 385,
+       "note": "AMG 6.0-liter, 32-valve M117 V8",
+       "src": "https://amgclassic.com/forum/viewtopic.php?p=16244"
+      },
+      "top": {
+       "mph": 179,
+       "kind": "claimed",
+       "note": "For the 560 SEC AMG 6.0 widebody",
+       "src": "https://www.0-60info.com/brands/mercedes-benz/hl6uhx7oilx7kKyMQOeBD9"
+      },
+      "weight": {
+       "na": "A conversion, not a catalogued model: weight depended on which W126 the engine went into"
+      },
+      "zero60": {
+       "na": "No instrumented run sourced for the AMG 6.0 conversion"
+      },
+      "mpg": {
+       "na": "Never EPA-rated: AMG built these as conversions, not as catalogued models"
+      }
+     }
     ],
     "predecessor": {
       "name": "Mercedes-Benz S-Class (W116)",
@@ -33760,25 +33831,61 @@ const CARS = [
       "src": "https://mercedesheritage.com/?p=3546"
     },
     "versions": [
-      {
-        "name": "Evolution II",
-        "detail": "1990; 502 built"
+     {
+      "name": "Evolution II",
+      "detail": "1990; 502 built"
+     },
+     {
+      "name": "Evolution",
+      "power": {
+       "hp": 194,
+       "note": "Evo I, 2.5-16 base"
       },
-      {
-        "name": "Evolution",
-        "power": {"hp": 194, "note": "Evo I, 2.5-16 base"},
-        "detail": "1989; 502 built; the first homologation step"
+      "detail": "1989; 502 built; the first homologation step",
+      "weight": {
+       "na": "Mercedes never published a separate figure for the 502-car Evolution I; the 2.5-16 it is based on is 2,866 lb"
       },
-      {
-        "name": "2.5-16",
-        "power": {"hp": 194, "note": "Without catalyst; 185 with"},
-        "detail": "1988 on; the regular 16-valve car"
-      },
-      {
-        "name": "2.3-16",
-        "power": {"hp": 185, "note": "European tune"},
-        "detail": "1984 on; the original Cosworth-developed 16-valve"
+      "zero60": {
+       "na": "No instrumented run sourced for the Evolution I"
       }
+     },
+     {
+      "name": "2.5-16",
+      "power": {
+       "hp": 194,
+       "note": "Without catalyst; 185 with"
+      },
+      "detail": "1988 on; the regular 16-valve car",
+      "weight": {
+       "kg": 1300,
+       "lb": 2866,
+       "note": "194 PS at 6,750 rpm and 143 mph",
+       "src": "https://www.ultimatespecs.com/car-specs/Mercedes-Benz/2222/Mercedes-Benz-W201-190E-25-16.html"
+      },
+      "zero60": {
+       "na": "No instrumented 0-60 run sourced for the 2.5-16"
+      }
+     },
+     {
+      "name": "2.3-16",
+      "power": {
+       "hp": 185,
+       "note": "European tune"
+      },
+      "detail": "1984 on; the original Cosworth-developed 16-valve",
+      "weight": {
+       "kg": 1230,
+       "lb": 2712,
+       "note": "DIN curb weight; AutoZeitung weighed a test car at 1,260 kg",
+       "src": "https://zeperfs.com/en/fiche1341-mercedes-190-e-2-3-16.htm"
+      },
+      "zero60": {
+       "sec": 7.8,
+       "kind": "tested",
+       "note": "0-100 km/h as tested by AutoZeitung; the US 167-hp car was slower",
+       "src": "https://fastestlaps.com/models/mercedes-benz-190e-2-3-16"
+      }
+     }
     ],
     "predecessor": {
       "name": "Mercedes-Benz 190 E 2.5-16 Evolution",
@@ -33861,73 +33968,95 @@ const CARS = [
       "na": "Mercedes publishes no single R230 total; the SL 65 AMG Black Series alone was limited to 350 cars, 175 of them for the US"
     },
     "versions": [
-      {
-        "name": "SL500",
-        "detail": "2001–2006; 302 hp; the SL550 from 2007 had a 382-hp 5.5"
+     {
+      "name": "SL500",
+      "detail": "2001–2006; 302 hp; the SL550 from 2007 had a 382-hp 5.5"
+     },
+     {
+      "name": "SL 55 AMG",
+      "detail": "2002–2008; supercharged 5.4-liter V8",
+      "specsFor": "2003 Mercedes-Benz SL55 AMG (Car and Driver test)",
+      "power": {
+       "hp": 493,
+       "note": "Supercharged 5.4-liter M113K V8",
+       "src": "https://www.0-60specs.com/mercedes-benz/sl55-amg-0-60-times"
       },
-      {
-        "name": "SL 55 AMG",
-        "detail": "2002–2008; supercharged 5.4-liter V8",
-        "specsFor": "2003 Mercedes-Benz SL55 AMG (Car and Driver test)",
-        "power": {
-          "hp": 493,
-          "note": "Supercharged 5.4-liter M113K V8",
-          "src": "https://www.0-60specs.com/mercedes-benz/sl55-amg-0-60-times"
-        },
-        "weight": {
-          "kg": 1905,
-          "lb": 4200,
-          "note": "Autoblog's figure",
-          "src": "https://www.autoblog.com/buy/2005-Mercedes_Benz-SL_Class/review/"
-        },
-        "zero60": {
-          "sec": 4.5,
-          "kind": "tested",
-          "note": "Car and Driver test, 2003 SL55 AMG",
-          "src": "https://www.0-60specs.com/mercedes-benz/sl55-amg-0-60-times"
-        },
-        "top": {
-          "mph": 155,
-          "kind": "claimed",
-          "note": "Electronically limited",
-          "src": "https://www.kbb.com/mercedes-benz/sl-class/2003/specs"
-        },
-        "mpg": {
-          "combined": 14,
-          "city": 12,
-          "hwy": 18,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/18324.shtml",
-          "note": "EPA combined, 2003 SL55 AMG"
-        }
+      "weight": {
+       "kg": 1905,
+       "lb": 4200,
+       "note": "Autoblog's figure",
+       "src": "https://www.autoblog.com/buy/2005-Mercedes_Benz-SL_Class/review/"
       },
-      {
-        "name": "SL600",
-        "detail": "2004–2011; twin-turbocharged 5.5-liter V12",
-        "mpg": {
-          "combined": 14,
-          "city": 11,
-          "hwy": 18,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/20495.shtml",
-          "note": "EPA combined, 2005 SL600"
-        }
+      "zero60": {
+       "sec": 4.5,
+       "kind": "tested",
+       "note": "Car and Driver test, 2003 SL55 AMG",
+       "src": "https://www.0-60specs.com/mercedes-benz/sl55-amg-0-60-times"
       },
-      {
-        "name": "SL 65 AMG",
-        "detail": "2005–2011; twin-turbocharged 6.0-liter V12, 604 hp; the 661-hp 2009 Black Series was limited to 350 cars",
-        "mpg": {
-          "combined": 13,
-          "city": 11,
-          "hwy": 18,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/20496.shtml",
-          "note": "EPA combined, 2005 SL65 AMG"
-        }
+      "top": {
+       "mph": 155,
+       "kind": "claimed",
+       "note": "Electronically limited",
+       "src": "https://www.kbb.com/mercedes-benz/sl-class/2003/specs"
+      },
+      "mpg": {
+       "combined": 14,
+       "city": 12,
+       "hwy": 18,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/18324.shtml",
+       "note": "EPA combined, 2003 SL55 AMG"
       }
+     },
+     {
+      "name": "SL600",
+      "detail": "2004–2011; twin-turbocharged 5.5-liter V12",
+      "mpg": {
+       "combined": 14,
+       "city": 11,
+       "hwy": 18,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/20495.shtml",
+       "note": "EPA combined, 2005 SL600"
+      },
+      "power": {
+       "hp": 493,
+       "note": "5,513 cc M275 twin-turbo V12, 500 PS and 590 lb-ft; raised to 510 hp for 2007",
+       "src": "https://en.wikipedia.org/wiki/Mercedes-Benz_SL-Class_(R230)"
+      },
+      "zero60": {
+       "sec": 3.6,
+       "kind": "tested",
+       "note": "Quickest of 2 recorded tests, which run from 3.6 to 5.7 sec",
+       "src": "https://www.0-60specs.com/mercedes-benz/sl600-0-60-times"
+      }
+     },
+     {
+      "name": "SL 65 AMG",
+      "detail": "2005–2011; twin-turbocharged 6.0-liter V12, 604 hp; the 661-hp 2009 Black Series was limited to 350 cars",
+      "mpg": {
+       "combined": 13,
+       "city": 11,
+       "hwy": 18,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/20496.shtml",
+       "note": "EPA combined, 2005 SL65 AMG"
+      },
+      "power": {
+       "hp": 604,
+       "note": "6.0-liter M275 twin-turbo V12; the 2009 Black Series made 661",
+       "src": "https://www.0-60specs.com/mercedes-benz/sl65-amg-0-60-times"
+      },
+      "zero60": {
+       "sec": 3.8,
+       "kind": "tested",
+       "note": "R230 average across 4 tests; the 2010 Black Series ran 3.6",
+       "src": "https://www.0-60specs.com/mercedes-benz/sl65-amg-0-60-times"
+      }
+     }
     ],
     "predecessor": {
       "name": "Mercedes-Benz SL500 (R129)",
@@ -34021,28 +34150,54 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Mercedes-Benz_500_E"
     },
     "versions": [
-      {
-        "name": "500 E",
-        "detail": "1991–1993"
+     {
+      "name": "500 E",
+      "detail": "1991–1993"
+     },
+     {
+      "name": "E 500",
+      "detail": "1993–1995; the facelift name; the last 120 were built in 1995",
+      "mpg": {
+       "combined": 16,
+       "city": 14,
+       "hwy": 18,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/10936.shtml",
+       "note": "EPA combined, 1994 E500"
       },
-      {
-        "name": "E 500",
-        "detail": "1993–1995; the facelift name; the last 120 were built in 1995",
-        "mpg": {
-          "combined": 16,
-          "city": 14,
-          "hwy": 18,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/10936.shtml",
-          "note": "EPA combined, 1994 E500"
-        }
+      "power": {
+       "hp": 322,
+       "note": "5.0-liter M119 V8, the same engine as the 500 SL",
+       "src": "https://en.wikipedia.org/wiki/Mercedes-Benz_500_E"
       },
-      {
-        "name": "E 60 AMG",
-        "power": {"hp": 376, "note": "381 PS"},
-        "detail": "1994–1995; enlarged to 6.0 liters, 381 hp; built in very small numbers"
+      "weight": {
+       "kg": 1710,
+       "lb": 3770,
+       "note": "Curb weight, 500 E",
+       "src": "https://en.wikipedia.org/wiki/Mercedes-Benz_500_E"
+      },
+      "zero60": {
+       "na": "No instrumented run sourced for the renamed E 500 of 1994-95"
       }
+     },
+     {
+      "name": "E 60 AMG",
+      "power": {
+       "hp": 376,
+       "note": "381 PS"
+      },
+      "detail": "1994–1995; enlarged to 6.0 liters, 381 hp; built in very small numbers",
+      "weight": {
+       "na": "AMG built the E 60 in very small numbers from 1994 to 1995 and published no curb weight; the 500 E is 3,770 lb"
+      },
+      "zero60": {
+       "na": "No instrumented run sourced for the E 60 AMG"
+      },
+      "mpg": {
+       "na": "No EPA rating; the E 60 AMG was never sold new in the US"
+      }
+     }
     ],
     "predecessor": {
       "name": "AMG Hammer (W124)",
@@ -54530,18 +54685,32 @@ const CARS = [
     "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {"count": 90, "approx": false, "note": "550s, prototypes included; about 40 550As followed", "src": "https://en.wikipedia.org/wiki/Porsche_550"},
     "versions": [
-      {
-        "name": "550 Spyder",
-        "detail": "Customer cars from 1954; 110-PS Type 547 4-cam engine"
+     {
+      "name": "550 Spyder",
+      "detail": "Customer cars from 1954; 110-PS Type 547 4-cam engine"
+     },
+     {
+      "name": "550 prototypes",
+      "detail": "1953 coupes with removable hardtops; class 1-2 at Le Mans",
+      "power": {
+       "na": "The 1953 prototypes ran pushrod 1.5-liter engines, not the Type 547 4-cam; outputs varied car to car"
       },
-      {
-        "name": "550 prototypes",
-        "detail": "1953 coupes with removable hardtops; class 1-2 at Le Mans"
-      },
-      {
-        "name": "550A",
-        "detail": "1956; spaceframe chassis, 5-speed, about 135 hp; won the 1956 Targa Florio"
+      "weight": {
+       "na": "Hand-built prototypes with no published curb weight; the customer cars are about 550 kg"
       }
+     },
+     {
+      "name": "550A",
+      "detail": "1956; spaceframe chassis, 5-speed, about 135 hp; won the 1956 Targa Florio",
+      "power": {
+       "hp": 133,
+       "note": "About 135 hp, per the card detail; 1.5-liter Type 547",
+       "src": "https://en.wikipedia.org/wiki/Porsche_550"
+      },
+      "weight": {
+       "na": "Porsche published no separate figure for the 550A spaceframe car; the 550 is about 550 kg"
+      }
+     }
     ],
     "predecessor": {"name": "Porsche 356 SL", "id": "porsche-356-sl"},
     "successor": {"name": "Porsche 718 (RSK, RS 60 and RS 61)", "id": "porsche-718-rs"},
@@ -54877,18 +55046,49 @@ const CARS = [
       "src": "https://www.ferrari.com/en-EN/auto/mondial-t-cabriolet"
     },
     "versions": [
-      {
-        "name": "Mondial t",
-        "detail": "2+2 coupe; 858 built"
+     {
+      "name": "Mondial t",
+      "detail": "2+2 coupe; 858 built"
+     },
+     {
+      "name": "Mondial t Cabriolet",
+      "detail": "2+2 convertible; 1,017 built",
+      "power": {
+       "hp": 300,
+       "note": "3,405 cc V8, 304 PS, with 229 lb-ft",
+       "src": "https://www.automobile-catalog.com/car/1992/1495880/ferrari_mondial_t_cabriolet.html"
       },
-      {
-        "name": "Mondial t Cabriolet",
-        "detail": "2+2 convertible; 1,017 built"
+      "weight": {
+       "na": "No separate curb weight published for the Cabriolet; the coupe is 3,300 lb"
       },
-      {
-        "name": "Valeo",
-        "detail": "Late option: an electronically worked clutch, so gears change without a clutch pedal"
+      "zero60": {
+       "sec": 6.2,
+       "kind": "estimated",
+       "note": "automobile-catalog's estimate, not an instrumented run",
+       "src": "https://www.automobile-catalog.com/car/1992/1495880/ferrari_mondial_t_cabriolet.html"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for the Mondial t Cabriolet"
       }
+     },
+     {
+      "name": "Valeo",
+      "detail": "Late option: an electronically worked clutch, so gears change without a clutch pedal",
+      "power": {
+       "hp": 300,
+       "note": "Same 3.4-liter V8; the Valeo was a clutchless manual option",
+       "src": "https://www.automobile-catalog.com/car/1992/1495880/ferrari_mondial_t_cabriolet.html"
+      },
+      "weight": {
+       "na": "An option, not a model: the Valeo clutch added no published weight over the 3,300 lb coupe"
+      },
+      "zero60": {
+       "na": "No instrumented run sourced for the Valeo cars"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for the Valeo cars"
+      }
+     }
     ],
     "predecessor": {
       "name": "Ferrari Mondial 3.2",
@@ -55372,18 +55572,46 @@ const CARS = [
       "src": "https://mbpassion.de/2022/01/s-klasse-coupe-der-baureihe-140-feierte-vor-30-jahren-seine-premiere/"
     },
     "versions": [
-      {
-        "name": "600 SEC / S 600 Coupe / CL 600",
-        "detail": "6.0-liter V12; 8,573 built"
+     {
+      "name": "600 SEC / S 600 Coupe / CL 600",
+      "detail": "6.0-liter V12; 8,573 built"
+     },
+     {
+      "name": "500 SEC / S 500 Coupe / CL 500",
+      "detail": "5.0-liter V8; 14,953 built",
+      "power": {
+       "hp": 315,
+       "note": "5.0-liter M119 V8, 320 PS in Europe",
+       "src": "https://en.wikipedia.org/wiki/Mercedes-Benz_C140"
       },
-      {
-        "name": "500 SEC / S 500 Coupe / CL 500",
-        "detail": "5.0-liter V8; 14,953 built"
+      "weight": {
+       "na": "Mercedes published no separate figure for the V8 coupe; the V12 is 2,240 kg (4,938 lb)"
       },
-      {
-        "name": "S 420 Coupe / CL 420",
-        "detail": "4.2-liter V8, added in 1994; 2,496 built"
+      "zero60": {
+       "na": "No instrumented run sourced for the V8 coupe"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for the 500 SEC"
       }
+     },
+     {
+      "name": "S 420 Coupe / CL 420",
+      "detail": "4.2-liter V8, added in 1994; 2,496 built",
+      "power": {
+       "hp": 275,
+       "note": "4.2-liter M119 V8, 279 PS in Europe",
+       "src": "https://en.wikipedia.org/wiki/Mercedes-Benz_C140"
+      },
+      "weight": {
+       "na": "Mercedes published no separate figure for the 4.2 coupe; the V12 is 2,240 kg (4,938 lb)"
+      },
+      "zero60": {
+       "na": "No instrumented run sourced for the S 420 Coupe"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for the S 420 Coupe"
+      }
+     }
     ],
     "predecessor": {
       "name": "Mercedes-Benz SEC (C126)",
@@ -63772,22 +64000,64 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Ferrari_F355"
     },
     "versions": [
-      {
-        "name": "Berlinetta",
-        "detail": "Fixed-roof coupe, 4,871 built"
+     {
+      "name": "Berlinetta",
+      "detail": "Fixed-roof coupe, 4,871 built"
+     },
+     {
+      "name": "GTS",
+      "detail": "Removable targa roof panel, 2,577 built",
+      "power": {
+       "hp": 375,
+       "note": "3.5-liter V8, unchanged across the body styles",
+       "src": "https://en.wikipedia.org/wiki/Ferrari_F355"
       },
-      {
-        "name": "GTS",
-        "detail": "Removable targa roof panel, 2,577 built"
+      "weight": {
+       "na": "Ferrari published a range of 3,270 to 3,300 lb across the F355 range rather than a figure per body style"
       },
-      {
-        "name": "Spider",
-        "detail": "Convertible, 3,717 built"
+      "zero60": {
+       "na": "No instrumented run sourced for this body style; the Berlinetta ran 4.6 sec"
       },
-      {
-        "name": "F1 (1997)",
-        "detail": "Automated manual with paddles behind the wheel"
+      "mpg": {
+       "na": "The EPA rated the F355 at 11 mpg combined with no split by body style"
       }
+     },
+     {
+      "name": "Spider",
+      "detail": "Convertible, 3,717 built",
+      "power": {
+       "hp": 375,
+       "note": "3.5-liter V8, unchanged across the body styles",
+       "src": "https://en.wikipedia.org/wiki/Ferrari_F355"
+      },
+      "weight": {
+       "na": "Ferrari published a range of 3,270 to 3,300 lb across the F355 range rather than a figure per body style"
+      },
+      "zero60": {
+       "na": "No instrumented run sourced for this body style; the Berlinetta ran 4.6 sec"
+      },
+      "mpg": {
+       "na": "The EPA rated the F355 at 11 mpg combined with no split by body style"
+      }
+     },
+     {
+      "name": "F1 (1997)",
+      "detail": "Automated manual with paddles behind the wheel",
+      "power": {
+       "hp": 375,
+       "note": "3.5-liter V8, unchanged across the body styles",
+       "src": "https://en.wikipedia.org/wiki/Ferrari_F355"
+      },
+      "weight": {
+       "na": "Ferrari published a range of 3,270 to 3,300 lb across the F355 range rather than a figure per body style"
+      },
+      "zero60": {
+       "na": "No instrumented run sourced for this body style; the Berlinetta ran 4.6 sec"
+      },
+      "mpg": {
+       "na": "The EPA rated the F355 at 11 mpg combined with no split by body style"
+      }
+     }
     ],
     "predecessor": {
       "name": "Ferrari 348",
@@ -63870,22 +64140,55 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Ferrari_308_GTB/GTS"
     },
     "versions": [
-      {
-        "name": "Quattrovalvole (1982)",
-        "detail": "4 valves per cylinder; power back up to 240 hp"
+     {
+      "name": "Quattrovalvole (1982)",
+      "detail": "4 valves per cylinder; power back up to 240 hp"
+     },
+     {
+      "name": "GTB (1975)",
+      "detail": "Carburetors; the first 808 had fiberglass bodies",
+      "zero60": {
+       "na": "No instrumented US test sourced for this version"
       },
-      {
-        "name": "GTB (1975)",
-        "detail": "Carburetors; the first 808 had fiberglass bodies"
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings for most of its run; no rating sourced"
       },
-      {
-        "name": "GTS (1977)",
-        "detail": "Removable targa roof panel"
-      },
-      {
-        "name": "GTBi / GTSi (1980)",
-        "detail": "Bosch fuel injection, less power"
+      "power": {
+       "hp": 237,
+       "note": "Carbureted F106 AB V8 at 6,600 rpm, US tune; European cars made 255 PS (252 bhp)",
+       "src": "https://en.wikipedia.org/wiki/Ferrari_308GTB"
       }
+     },
+     {
+      "name": "GTS (1977)",
+      "detail": "Removable targa roof panel",
+      "zero60": {
+       "na": "No instrumented US test sourced for this version"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings for most of its run; no rating sourced"
+      },
+      "power": {
+       "hp": 237,
+       "note": "Carbureted F106 AB V8 at 6,600 rpm, US tune; European cars made 255 PS (252 bhp)",
+       "src": "https://en.wikipedia.org/wiki/Ferrari_308GTB"
+      }
+     },
+     {
+      "name": "GTBi / GTSi (1980)",
+      "detail": "Bosch fuel injection, less power",
+      "zero60": {
+       "na": "No instrumented US test sourced for this version"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings for most of its run; no rating sourced"
+      },
+      "power": {
+       "hp": 202,
+       "note": "Bosch K-Jetronic injection cost power: 205 PS (202 hp) federalized, 214 PS (211 bhp) in Europe",
+       "src": "https://en.wikipedia.org/wiki/Ferrari_308GTB"
+      }
+     }
     ],
     "predecessor": {
       "name": "Dino 246 GT",
@@ -73451,40 +73754,55 @@ const CARS = [
       "na": "Porsche doesn't split Macan sales between electric and gas"
     },
     "versions": [
-      {
-        "name": "Macan Electric",
-        "detail": "From $82,650"
+     {
+      "name": "Macan Electric",
+      "detail": "From $82,650"
+     },
+     {
+      "name": "Macan 4S Electric",
+      "detail": "Dual motors; from $92,250",
+      "power": {
+       "hp": 442,
+       "note": "",
+       "src": "https://www.kbb.com/porsche/macan-electric/2026/"
       },
-      {
-        "name": "Macan 4S Electric",
-        "detail": "Dual motors; from $92,250",
-        "power": {
-          "hp": 442,
-          "note": "",
-          "src": "https://www.kbb.com/porsche/macan-electric/2026/"
-        },
-        "zero60": {
-          "sec": 3.9,
-          "kind": "claimed",
-          "note": "Porsche's figure (via KBB)",
-          "src": "https://www.kbb.com/porsche/macan-electric/2026/"
-        }
+      "zero60": {
+       "sec": 3.9,
+       "kind": "claimed",
+       "note": "Porsche's figure (via KBB)",
+       "src": "https://www.kbb.com/porsche/macan-electric/2026/"
       },
-      {
-        "name": "Macan Turbo Electric",
-        "detail": "From $115,050",
-        "power": {
-          "hp": 576,
-          "note": "",
-          "src": "https://www.kbb.com/porsche/macan-electric/2026/"
-        },
-        "zero60": {
-          "sec": 3.1,
-          "kind": "claimed",
-          "note": "Porsche's figure (via KBB)",
-          "src": "https://www.kbb.com/porsche/macan-electric/2026/"
-        }
+      "weight": {
+       "na": "No separate curb weight published; the single-motor car is 5,137 lb and the Turbo 5,393 lb"
+      },
+      "mpg": {
+       "na": "Porsche rates the Macan Electric range at 290 to 332 miles by version; no separate MPGe for the 4S"
       }
+     },
+     {
+      "name": "Macan Turbo Electric",
+      "detail": "From $115,050",
+      "power": {
+       "hp": 576,
+       "note": "",
+       "src": "https://www.kbb.com/porsche/macan-electric/2026/"
+      },
+      "zero60": {
+       "sec": 3.1,
+       "kind": "claimed",
+       "note": "Porsche's figure (via KBB)",
+       "src": "https://www.kbb.com/porsche/macan-electric/2026/"
+      },
+      "weight": {
+       "kg": 2446,
+       "lb": 5393,
+       "note": "Macan Electric Turbo curb weight",
+       "src": "https://rennlist.com/how-tos/slideshows/9-heaviest-porsche-production-cars-to-date-1004232"
+      },
+      "mpg": {
+       "na": "Porsche rates the Macan Electric range at 290 to 332 miles by version; no separate MPGe for the Turbo"
+      }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -73560,34 +73878,49 @@ const CARS = [
       "na": "Production began in February 2026; Porsche hasn't published totals"
     },
     "versions": [
-      {
-        "name": "Cayenne Electric",
-        "detail": "From $111,350"
+     {
+      "name": "Cayenne Electric",
+      "detail": "From $111,350"
+     },
+     {
+      "name": "Cayenne S Electric",
+      "detail": "From $128,650",
+      "power": {
+       "hp": 657,
+       "note": "",
+       "src": "https://en.wikipedia.org/wiki/Porsche_Cayenne"
       },
-      {
-        "name": "Cayenne S Electric",
-        "detail": "From $128,650",
-        "power": {
-          "hp": 657,
-          "note": "",
-          "src": "https://en.wikipedia.org/wiki/Porsche_Cayenne"
-        }
+      "weight": {
+       "na": "No separate curb weight published; the base Cayenne Electric is 5,604 lb"
       },
-      {
-        "name": "Cayenne Turbo Electric",
-        "detail": "The most powerful Porsche road car yet; from $165,350",
-        "power": {
-          "hp": 1139,
-          "note": "With launch control",
-          "src": "https://www.kbb.com/porsche/cayenne-electric/2027/"
-        },
-        "zero60": {
-          "sec": 2.4,
-          "kind": "claimed",
-          "note": "Porsche's figure (via KBB)",
-          "src": "https://www.kbb.com/porsche/cayenne-electric/2027/"
-        }
+      "mpg": {
+       "na": "Porsche rates the Cayenne Electric range at 303 to 325 miles by version; no separate MPGe by trim"
+      },
+      "zero60": {
+       "na": "No 0-60 figure published for the S; the base car claims 4.5 sec and the Turbo 2.4"
       }
+     },
+     {
+      "name": "Cayenne Turbo Electric",
+      "detail": "The most powerful Porsche road car yet; from $165,350",
+      "power": {
+       "hp": 1139,
+       "note": "With launch control",
+       "src": "https://www.kbb.com/porsche/cayenne-electric/2027/"
+      },
+      "zero60": {
+       "sec": 2.4,
+       "kind": "claimed",
+       "note": "Porsche's figure (via KBB)",
+       "src": "https://www.kbb.com/porsche/cayenne-electric/2027/"
+      },
+      "weight": {
+       "na": "No separate curb weight published; the base Cayenne Electric is 5,604 lb"
+      },
+      "mpg": {
+       "na": "Porsche rates the Cayenne Electric range at 303 to 325 miles by version; no separate MPGe by trim"
+      }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -73666,19 +73999,40 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Porsche_Taycan"
     },
     "versions": [
-      {
-        "name": "Taycan",
-        "detail": "From $105,800"
+     {
+      "name": "Taycan",
+      "detail": "From $105,800"
+     },
+     {
+      "name": "Turbo GT",
+      "detail": "Makes 780 hp normally; $243,700",
+      "power": {
+       "hp": 1020,
+       "note": "With launch control",
+       "src": "https://en.wikipedia.org/wiki/Porsche_Taycan"
       },
-      {
-        "name": "Turbo GT",
-        "detail": "Makes 780 hp normally; $243,700",
-        "power": {
-          "hp": 1020,
-          "note": "With launch control",
-          "src": "https://en.wikipedia.org/wiki/Porsche_Taycan"
-        }
+      "weight": {
+       "kg": 2309,
+       "lb": 5090,
+       "note": "Porsche's own figure; the Weissach car is lighter",
+       "src": "https://www.porsche.com/usa/models/taycan/taycan-models/taycan-turbo-gt/"
+      },
+      "zero60": {
+       "sec": 2.2,
+       "kind": "claimed",
+       "note": "Porsche figure with launch control; top speed 180 mph",
+       "src": "https://www.encycarpedia.com/us/porsche/24-taycan-turbo-gt-sedan"
+      },
+      "mpg": {
+       "combined": 82,
+       "city": 86,
+       "hwy": 78,
+       "unit": "MPGe",
+       "kind": "epa",
+       "note": "encyCARpedia lists 119.4 MPGe combined on the European cycle",
+       "src": "https://carghor.com/porsche-taycan-turbo-gt"
       }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -74439,22 +74793,31 @@ const CARS = [
     "mpg": {"na": "Predates EPA ratings"},
     "built": {"count": 3258, "kind": "official", "note": "1,400 Gullwing coupes and 1,858 Roadsters", "src": "https://en.wikipedia.org/wiki/Mercedes-Benz_300_SL"},
     "versions": [
-      {
-        "name": "Gullwing coupe, 1954–57",
-        "power": {
-          "hp": 215,
-          "note": "3.0 inline-6"
-        },
-        "detail": "The doors that named the car — the spaceframe's deep sills made normal doors impossible"
+     {
+      "name": "Gullwing coupe, 1954–57",
+      "power": {
+       "hp": 215,
+       "note": "3.0 inline-6"
       },
-      {
-        "name": "Roadster, 1957–63",
-        "power": {
-          "hp": 215,
-          "note": "3.0 inline-6"
-        },
-        "detail": "Conventional doors, revised rear axle, disc brakes from 1961"
+      "detail": "The doors that named the car — the spaceframe's deep sills made normal doors impossible"
+     },
+     {
+      "name": "Roadster, 1957–63",
+      "power": {
+       "hp": 215,
+       "note": "3.0 inline-6"
+      },
+      "detail": "Conventional doors, revised rear axle, disc brakes from 1961",
+      "weight": {
+       "kg": 1330,
+       "lb": 2930,
+       "note": "Kerb weight; 1,370 kg from 1961. Some references give a heavier set, 1,560 kg for the roadster",
+       "src": "https://en.wikipedia.org/wiki/Mercedes-Benz_300_SL"
+      },
+      "zero60": {
+       "na": "No instrumented period test sourced for the roadster"
       }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -74582,22 +74945,31 @@ const CARS = [
     "mpg": {"combined": 22, "unit": "mpg", "kind": "epa", "note": "Gas only; 67 MPGe combined as a plug-in", "src": "https://www.fueleconomy.gov/"},
     "built": {"count": 918, "kind": "official", "note": "Sold out by December 2014", "src": "https://en.wikipedia.org/wiki/Porsche_918_Spyder"},
     "versions": [
-      {
-        "name": "918 Spyder",
-        "power": {
-          "hp": 887,
-          "note": "Hybrid total"
-        },
-        "detail": "From $845,000 (about $1.2 million in 2026 dollars)"
+     {
+      "name": "918 Spyder",
+      "power": {
+       "hp": 887,
+       "note": "Hybrid total"
       },
-      {
-        "name": "Weissach Package",
-        "power": {
-          "hp": 887,
-          "note": "Hybrid total"
-        },
-        "detail": "Magnesium wheels and stripped trim; the 6:57 Nürburgring car"
+      "detail": "From $845,000 (about $1.2 million in 2026 dollars)"
+     },
+     {
+      "name": "Weissach Package",
+      "power": {
+       "hp": 887,
+       "note": "Hybrid total"
+      },
+      "detail": "Magnesium wheels and stripped trim; the 6:57 Nürburgring car",
+      "weight": {
+       "na": "Porsche quoted roughly 90 lb less than the standard car, which is 3,602 lb; it published no separate figure"
+      },
+      "zero60": {
+       "na": "No separate instrumented run sourced; the standard car ran 2.2 sec"
+      },
+      "mpg": {
+       "na": "The EPA rated the 918 as one model, at 67 MPGe combined, with no separate Weissach rating"
       }
+     }
     ],
     "predecessor": {"name": "Porsche Carrera GT", "id": null},
     "successor": null,

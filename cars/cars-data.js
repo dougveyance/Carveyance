@@ -40762,6 +40762,62 @@ const CARS_INDEX = [
   }
  },
  {
+  "id": "chevrolet-silverado-hd-k2",
+  "name": "Chevrolet Silverado HD (2015–2019)",
+  "aka": [
+   "Silverado 2500HD",
+   "Silverado 3500HD",
+   "Silverado HD High Country"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Flint, Michigan)",
+  "years": "2015–2019",
+  "start": 2015,
+  "body": "2- and 4-door heavy-duty pickup — 2500 and 3500, single and dual rear wheels",
+  "engine": "6.0-liter Vortec gas V8 or 6.6-liter Duramax turbodiesel V8",
+  "country": "United States",
+  "quick": "The old-architecture heavy-duty Silverado, and the one that got the engine that mattered: the L5P Duramax arrived for 2017 with 445 hp and 910 lb-ft, on a Denso injection pump rather than the Bosch CP4 of the LML before it.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or four-wheel drive",
+  "gearbox": "6-speed automatics (Allison with the Duramax)",
+  "specsFor": "2017 Silverado 2500HD Crew Cab 4WD, 6.6 Duramax",
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-silverado-hd/",
+   "title": "The Chevrolet Silverado HD Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 445,
+  "kg": 3447,
+  "kgNote": "Approximate; diesel Crew Cab 4WD",
+  "lbs": 7600,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": "gmc-sierra-hd-k2",
+    "name": "GMC Sierra HD (2015–2019)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Silverado HD (2007–2014)"
+  },
+  "next": {
+   "id": "chevrolet-silverado-hd-t1",
+   "name": "Chevrolet Silverado HD (2020–present)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-silverado-hd-k2.jpg?v=bf69f19d",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
   "id": "chevrolet-silverado-hd-t1",
   "name": "Chevrolet Silverado HD (2020–present)",
   "aka": [
@@ -40785,8 +40841,8 @@ const CARS_INDEX = [
   "gearbox": "10-speed automatic",
   "specsFor": "2026 Silverado 2500HD LT Crew Cab 4WD, 6.6 gas V8",
   "guide": {
-   "url": "/fitdrive/guides/chevrolet-silverado/hd-and-ev/",
-   "title": "The Chevrolet Silverado Buyer's Guide"
+   "url": "/fitdrive/guides/chevrolet-silverado-hd/",
+   "title": "The Chevrolet Silverado HD Buyer's Guide"
   },
   "shop": null,
   "hp": 401,
@@ -40804,7 +40860,7 @@ const CARS_INDEX = [
    }
   ],
   "prev": {
-   "id": null,
+   "id": "chevrolet-silverado-hd-k2",
    "name": "Chevrolet Silverado HD (2015–2019)"
   },
   "next": null,

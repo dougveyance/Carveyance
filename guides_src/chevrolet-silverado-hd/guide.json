@@ -1,0 +1,198 @@
+{
+ "id": "chevrolet-silverado-hd",
+ "make": "Chevrolet",
+ "model": "Silverado HD",
+ "years": "2017–2026",
+ "byline": "Douglas James",
+ "published": "2026-12-10",
+ "updated": "2026-12-10",
+ "cars": [
+  "chevrolet-silverado-hd-t1",
+  "chevrolet-silverado-hd-k2"
+ ],
+ "chapters": [
+  "the-three-eras",
+  "the-gas-truck",
+  "the-duramax",
+  "the-transmissions",
+  "towing-and-payload",
+  "trims-and-zr2",
+  "used-checklist",
+  "the-rivals"
+ ],
+ "series": {
+  "g60": {
+   "name": "6.0 Vortec gas, 2017–2019",
+   "color": "#9aa5b1"
+  },
+  "g66": {
+   "name": "6.6 L8T gas, 2020–2026",
+   "color": "#2E6E96"
+  },
+  "d910": {
+   "name": "6.6 L5P Duramax, 2017–2023",
+   "color": "#4a9b8c"
+  },
+  "d975": {
+   "name": "6.6 L5P Duramax, 2024–2026",
+   "color": "#e05c2a"
+  }
+ },
+ "charts": {
+  "torque": {
+   "n": 1,
+   "title": "The gap the diesel premium is buying",
+   "sub": "Peak torque, lb-ft. The gasoline V8 gained 84 lb-ft when the 6.6 L8T replaced the 6.0 for 2020. The Duramax started 446 lb-ft clear of it and the 2024 update widened the gap again — which is the case for diesel, and also the case for being honest about whether you need it.",
+   "source": "Chevrolet specifications via Car and Driver, 2017–2026",
+   "bars": [
+    [
+     "g60",
+     380,
+     "6.0 gas - 380 lb-ft"
+    ],
+    [
+     "g66",
+     464,
+     "6.6 gas - 464 lb-ft"
+    ],
+    [
+     "d910",
+     910,
+     "Duramax to 2023 - 910 lb-ft"
+    ],
+    [
+     "d975",
+     975,
+     "Duramax 2024 on - 975 lb-ft"
+    ]
+   ]
+  }
+ },
+ "photos": {
+  "hub-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Silverado HD"
+  },
+  "ch0-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Silverado HD"
+  },
+  "ch1-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Silverado HD"
+  },
+  "ch2-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Silverado HD"
+  },
+  "ch3-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Silverado HD"
+  },
+  "ch4-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Silverado HD"
+  },
+  "ch5-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Silverado HD"
+  },
+  "ch6-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Silverado HD"
+  },
+  "ch7-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Silverado HD"
+  }
+ },
+ "find": {
+  "picker": [
+   {
+    "model": "Silverado 2500HD",
+    "years": "2017–2026",
+    "ch": "the-three-eras"
+   }
+  ],
+  "terms": {
+   "": [
+    "Silverado HD",
+    "2500HD",
+    "3500HD",
+    "heavy duty",
+    "Duramax",
+    "Allison"
+   ],
+   "the-three-eras": [
+    "2017",
+    "2020 redesign",
+    "2024",
+    "L5P",
+    "L8T",
+    "6.0 Vortec"
+   ],
+   "the-gas-truck": [
+    "6.0 Vortec",
+    "6.6 L8T",
+    "401 hp",
+    "gas V8",
+    "6-speed",
+    "10-speed"
+   ],
+   "the-duramax": [
+    "L5P",
+    "Duramax",
+    "910 lb-ft",
+    "975 lb-ft",
+    "DEF",
+    "DPF",
+    "CP4",
+    "emissions"
+   ],
+   "the-transmissions": [
+    "Allison",
+    "6-speed",
+    "10-speed",
+    "24V797",
+    "26V083",
+    "shudder",
+    "harsh shift"
+   ],
+   "towing-and-payload": [
+    "towing",
+    "22,500 lb",
+    "payload",
+    "pin weight",
+    "fifth wheel",
+    "door jamb",
+    "3500HD"
+   ],
+   "trims-and-zr2": [
+    "Work Truck",
+    "LT",
+    "LTZ",
+    "High Country",
+    "ZR2",
+    "Bison",
+    "AEV",
+    "35-inch tires"
+   ],
+   "used-checklist": [
+    "recalls",
+    "24V060",
+    "24V894",
+    "tailgate",
+    "inspection",
+    "VIN"
+   ],
+   "the-rivals": [
+    "Super Duty",
+    "Ram 2500",
+    "F-250",
+    "rivals",
+    "3500HD",
+    "solid axle"
+   ]
+  }
+ }
+}

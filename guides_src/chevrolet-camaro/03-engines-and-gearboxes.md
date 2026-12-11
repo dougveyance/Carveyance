@@ -51,3 +51,34 @@ So the correct framing for a buyer is not "the 8-speed is the bad one." It is th
 Two 6-speeds, the TR-3160 in the four- and six-cylinder cars and the stouter TR-6060 behind the V8s. They give an old-fashioned mechanical connection to the engine and reward unhurried shifting.
 
 They also sidestep both automatic issues entirely, which is an unglamorous argument in their favor on a used car — and a reason manual examples tend to command a premium that goes beyond sentiment.
+## The automatic is a build-sheet question, and the two are not the same
+
+This is the part of a Camaro listing most likely to be wrong, and the part with the largest repair consequence.
+
+**Automatic choices vary by engine and by year.** The generation used an **8-speed** and, on certain versions, a **10-speed**. Which one a given car has is settled by the build sheet, not by the model year and not by the engine alone.
+
+Why it matters:
+
+**The 8-speed has a documented history of torque-converter shudder complaints** across GM vehicles, Camaros included. It is a known pattern with a known remedy, and the question on any specific car is whether it has been addressed and whether the paperwork exists.
+
+**The 10-speed is not an 8-speed with two more ratios.** It is a different transmission, and it should not be assigned the earlier gearbox's reputation — in either direction. A seller telling you "these all shudder" is wrong about a 10-speed car, and a seller telling you "that was fixed on the later ones" is telling you something that depends entirely on which unit is actually in the car.
+
+**So establish which transmission you are looking at before you evaluate anything about it.**
+
+## How to test either one
+
+- **Cold and fully warm.** Shudder behavior changes with temperature and a warm-car test drive can miss it entirely.
+- **Light throttle at a steady cruise**, 25 to 45 mph. This is where converter shudder shows itself — a low-frequency vibration like a rumble strip that comes and goes with load.
+- **Highway cruising**, long enough for the transmission to settle into top gear and stay there.
+- **Ask about fluid service**, at the correct specification, with invoices.
+
+## And the manual
+
+The 6-speed manual delivers an old-fashioned, mechanical link to the engine and rewards patient shifting rather than fast shifting. It is the enthusiast's answer and it sidesteps the whole conversation above.
+
+On the used market it also commands a premium, which is worth factoring in honestly: you are paying for engagement, not for avoided risk, because a well-documented automatic is not a liability.
+
+## One more availability note
+
+**The four-cylinder disappeared for the final 2024 model year.** Engine availability on this generation is a by-year question rather than an assumption — check what was actually offered in the year you are shopping before you go looking for a configuration that did not exist.
+

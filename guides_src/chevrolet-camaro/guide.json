@@ -1,363 +1,368 @@
 {
-  "id": "chevrolet-camaro",
-  "make": "Chevrolet",
-  "model": "Camaro",
-  "years": "2017–2024",
-  "byline": "Douglas James",
-  "published": "2026-12-10",
-  "updated": "2026-12-10",
-  "cars": [
-    "chevrolet-camaro-6th-gen"
-  ],
-  "chapters": [
-    "2017-2024",
-    "the-lt1-problem",
-    "engines-and-gearboxes",
-    "1le-and-zl1",
-    "used-checklist",
-    "the-end"
-  ],
-  "series": {
-    "e20": {
-      "name": "2.0 turbo, 275 hp",
-      "color": "#9aa5b1"
-    },
-    "e36": {
-      "name": "3.6 V6, 335 hp",
-      "color": "#4a9b8c"
-    },
-    "elt1": {
-      "name": "6.2 LT1, 455 hp",
-      "color": "#2E6E96"
-    },
-    "elt4": {
-      "name": "6.2 supercharged LT4, 650 hp",
-      "color": "#e05c2a"
-    },
-    "w20": {
-      "name": "2.0 LT",
-      "color": "#9aa5b1"
-    },
-    "w36": {
-      "name": "3.6 LT",
-      "color": "#9aa5b1"
-    },
-    "wlt1": {
-      "name": "LT1",
-      "color": "#2E6E96"
-    },
-    "wss": {
-      "name": "SS",
-      "color": "#2E6E96"
-    },
-    "wzl1": {
-      "name": "ZL1",
-      "color": "#e05c2a"
-    },
-    "wz1le": {
-      "name": "ZL1 1LE",
-      "color": "#e05c2a"
-    },
-    "pls": {
-      "name": "LS",
-      "color": "#9aa5b1"
-    },
-    "plt": {
-      "name": "LT",
-      "color": "#9aa5b1"
-    },
-    "plt1": {
-      "name": "LT1",
-      "color": "#2E6E96"
-    },
-    "pss": {
-      "name": "SS",
-      "color": "#2E6E96"
-    },
-    "pzl1": {
-      "name": "ZL1",
-      "color": "#e05c2a"
-    },
-    "up17": {
-      "name": "2017",
-      "color": "#9aa5b1"
-    },
-    "up18": {
-      "name": "2018",
-      "color": "#9aa5b1"
-    },
-    "up19": {
-      "name": "2019",
-      "color": "#9aa5b1"
-    },
-    "up20": {
-      "name": "2020",
-      "color": "#9aa5b1"
-    },
-    "up21": {
-      "name": "2021",
-      "color": "#2E6E96"
-    },
-    "up22": {
-      "name": "2022",
-      "color": "#2E6E96"
-    },
-    "up23": {
-      "name": "2023",
-      "color": "#2E6E96"
-    },
-    "up24": {
-      "name": "2024",
-      "color": "#2E6E96"
-    }
+ "id": "chevrolet-camaro",
+ "make": "Chevrolet",
+ "model": "Camaro",
+ "years": "2017–2024",
+ "byline": "Douglas James",
+ "published": "2026-12-10",
+ "updated": "2026-12-10",
+ "cars": [
+  "chevrolet-camaro-6th-gen"
+ ],
+ "chapters": [
+  "2017-2024",
+  "the-lt1-problem",
+  "engines-and-gearboxes",
+  "1le-and-zl1",
+  "used-checklist",
+  "the-end",
+  "living-with-it"
+ ],
+ "series": {
+  "e20": {
+   "name": "2.0 turbo, 275 hp",
+   "color": "#9aa5b1"
   },
-  "charts": {
-    "power": {
-      "n": 2,
-      "title": "Four engines, four arguments",
-      "sub": "Factory ratings, 2023. The 2.0-liter turbo was dropped for 2024, so which engines existed is a question of model year, not of trim.",
-      "source": "Chevrolet 2023 Camaro specifications",
-      "bars": [
-        [
-          "e20",
-          275,
-          "2.0 turbo - 275 hp, 295 lb-ft"
-        ],
-        [
-          "e36",
-          335,
-          "3.6 V6 - 335 hp, 284 lb-ft"
-        ],
-        [
-          "elt1",
-          455,
-          "6.2 LT1 - 455 hp, 455 lb-ft"
-        ],
-        [
-          "elt4",
-          650,
-          "6.2 LT4 - 650 hp, 650 lb-ft"
-        ]
-      ]
-    },
-    "weight": {
-      "n": 3,
-      "title": "The track car is the lighter one",
-      "sub": "Curb weight in pounds. The ZL1 1LE weighs 60 lb less than the ZL1 it is based on - the aero and the dampers came with weight taken out elsewhere.",
-      "source": "Chevrolet specifications via Wikipedia",
-      "bars": [
-        [
-          "w20",
-          3339,
-          "2.0 LT - 3,339 lb"
-        ],
-        [
-          "w36",
-          3435,
-          "3.6 LT - 3,435 lb"
-        ],
-        [
-          "wlt1",
-          3618,
-          "LT1 - 3,618 lb"
-        ],
-        [
-          "wss",
-          3685,
-          "SS - 3,685 lb"
-        ],
-        [
-          "wz1le",
-          3820,
-          "ZL1 1LE - 3,820 lb"
-        ],
-        [
-          "wzl1",
-          3880,
-          "ZL1 - 3,880 lb"
-        ]
-      ]
-    },
-    "price": {
-      "n": 4,
-      "title": "What it cost new",
-      "sub": "2020 starting prices. The LT1 slotted $3,000 below the SS and is the cheapest route to the V8 - which is exactly why its name causes trouble.",
-      "source": "Chevrolet 2020 pricing via Schumacher",
-      "bars": [
-        [
-          "pls",
-          25995,
-          "LS - $25,995"
-        ],
-        [
-          "plt",
-          26495,
-          "LT - $26,495"
-        ],
-        [
-          "plt1",
-          34995,
-          "LT1 - $34,995"
-        ],
-        [
-          "pss",
-          37995,
-          "SS - $37,995"
-        ],
-        [
-          "pzl1",
-          64695,
-          "ZL1 - $64,695"
-        ]
-      ]
-    },
-    "usedprice": {
-      "n": 1,
-      "title": "What they actually ask",
-      "sub": "Average advertised price by model year, national listings. The 2018 bar sits above 2019 and 2020 — that is trim mix, not age. Big-engine cars survive in the listings at a higher rate than base ones, so a single year's average can rise while the cars get older.",
-      "source": "CarGurus national listings, December 10, 2026. Figures exclude additional dealer fees.",
-      "bars": [
-        [
-          "up17",
-          23083,
-          "2017 - $23,083"
-        ],
-        [
-          "up18",
-          28758,
-          "2018 - $28,758"
-        ],
-        [
-          "up19",
-          25804,
-          "2019 - $25,804"
-        ],
-        [
-          "up20",
-          25578,
-          "2020 - $25,578"
-        ],
-        [
-          "up21",
-          32706,
-          "2021 - $32,706"
-        ],
-        [
-          "up22",
-          39381,
-          "2022 - $39,381"
-        ],
-        [
-          "up23",
-          37700,
-          "2023 - $37,700"
-        ],
-        [
-          "up24",
-          42368,
-          "2024 - $42,368"
-        ]
-      ]
-    }
+  "e36": {
+   "name": "3.6 V6, 335 hp",
+   "color": "#4a9b8c"
   },
-  "photos": {
-    "hub-hero": {
-      "want": "A sixth-generation Camaro",
-      "credit": "Chevrolet",
-      "alt": "A Chevrolet Camaro ZL1"
-    },
-    "ch1-hero": {
-      "want": "A sixth-generation Camaro on road or track",
-      "credit": "Chevrolet",
-      "alt": "A Chevrolet Camaro 1LE"
-    },
-    "ch2-hero": {
-      "want": "A V8 Camaro, SS or LT1",
-      "credit": "Chevrolet",
-      "alt": "A Chevrolet Camaro SS"
-    },
-    "ch3-hero": {
-      "want": "The turbo four, ideally the Turbo 1LE",
-      "credit": "Chevrolet",
-      "alt": "A Chevrolet Camaro Turbo 1LE"
-    },
-    "ch4-hero": {
-      "want": "A ZL1 1LE",
-      "credit": "Chevrolet",
-      "alt": "A Chevrolet Camaro ZL1 1LE"
-    },
-    "ch5-hero": {
-      "want": "A Camaro for the inspection chapter",
-      "credit": "Chevrolet",
-      "alt": "A Chevrolet Camaro 1LE"
-    },
-    "ch6-hero": {
-      "want": "The 2024 Collector's Edition",
-      "credit": "Chevrolet",
-      "alt": "The 2024 Camaro ZL1 Collector's Edition"
-    }
+  "elt1": {
+   "name": "6.2 LT1, 455 hp",
+   "color": "#2E6E96"
   },
-  "find": {
-    "picker": [
-      {
-        "model": "Camaro",
-        "years": "2017–2024",
-        "ch": "2017-2024"
-      }
-    ],
-    "terms": {
-      "": [
-        "Camaro",
-        "Chevy Camaro",
-        "muscle car",
-        "pony car",
-        "V8 coupe"
-      ],
-      "2017-2024": [
-        "sixth generation",
-        "Alpha platform",
-        "2019 facelift",
-        "last Camaro"
-      ],
-      "the-lt1-problem": [
-        "LT1",
-        "LT1 trim",
-        "SS",
-        "1SS",
-        "2SS",
-        "V8 Camaro"
-      ],
-      "engines-and-gearboxes": [
-        "2.0 turbo",
-        "3.6 V6",
-        "LT1",
-        "LT4",
-        "8-speed",
-        "10-speed",
-        "TR-6060"
-      ],
-      "1le-and-zl1": [
-        "1LE",
-        "ZL1",
-        "ZL1 1LE",
-        "Multimatic",
-        "DSSV",
-        "track package"
-      ],
-      "used-checklist": [
-        "21V211",
-        "19V086",
-        "25V175",
-        "25V148",
-        "shudder",
-        "used Camaro"
-      ],
-      "the-end": [
-        "Collector's Edition",
-        "Panther",
-        "last Camaro",
-        "production ended"
-      ]
-    }
+  "elt4": {
+   "name": "6.2 supercharged LT4, 650 hp",
+   "color": "#e05c2a"
+  },
+  "w20": {
+   "name": "2.0 LT",
+   "color": "#9aa5b1"
+  },
+  "w36": {
+   "name": "3.6 LT",
+   "color": "#9aa5b1"
+  },
+  "wlt1": {
+   "name": "LT1",
+   "color": "#2E6E96"
+  },
+  "wss": {
+   "name": "SS",
+   "color": "#2E6E96"
+  },
+  "wzl1": {
+   "name": "ZL1",
+   "color": "#e05c2a"
+  },
+  "wz1le": {
+   "name": "ZL1 1LE",
+   "color": "#e05c2a"
+  },
+  "pls": {
+   "name": "LS",
+   "color": "#9aa5b1"
+  },
+  "plt": {
+   "name": "LT",
+   "color": "#9aa5b1"
+  },
+  "plt1": {
+   "name": "LT1",
+   "color": "#2E6E96"
+  },
+  "pss": {
+   "name": "SS",
+   "color": "#2E6E96"
+  },
+  "pzl1": {
+   "name": "ZL1",
+   "color": "#e05c2a"
+  },
+  "up17": {
+   "name": "2017",
+   "color": "#9aa5b1"
+  },
+  "up18": {
+   "name": "2018",
+   "color": "#9aa5b1"
+  },
+  "up19": {
+   "name": "2019",
+   "color": "#9aa5b1"
+  },
+  "up20": {
+   "name": "2020",
+   "color": "#9aa5b1"
+  },
+  "up21": {
+   "name": "2021",
+   "color": "#2E6E96"
+  },
+  "up22": {
+   "name": "2022",
+   "color": "#2E6E96"
+  },
+  "up23": {
+   "name": "2023",
+   "color": "#2E6E96"
+  },
+  "up24": {
+   "name": "2024",
+   "color": "#2E6E96"
   }
+ },
+ "charts": {
+  "power": {
+   "n": 2,
+   "title": "Four engines, four arguments",
+   "sub": "Factory ratings, 2023. The 2.0-liter turbo was dropped for 2024, so which engines existed is a question of model year, not of trim.",
+   "source": "Chevrolet 2023 Camaro specifications",
+   "bars": [
+    [
+     "e20",
+     275,
+     "2.0 turbo - 275 hp, 295 lb-ft"
+    ],
+    [
+     "e36",
+     335,
+     "3.6 V6 - 335 hp, 284 lb-ft"
+    ],
+    [
+     "elt1",
+     455,
+     "6.2 LT1 - 455 hp, 455 lb-ft"
+    ],
+    [
+     "elt4",
+     650,
+     "6.2 LT4 - 650 hp, 650 lb-ft"
+    ]
+   ]
+  },
+  "weight": {
+   "n": 3,
+   "title": "The track car is the lighter one",
+   "sub": "Curb weight in pounds. The ZL1 1LE weighs 60 lb less than the ZL1 it is based on - the aero and the dampers came with weight taken out elsewhere.",
+   "source": "Chevrolet specifications via Wikipedia",
+   "bars": [
+    [
+     "w20",
+     3339,
+     "2.0 LT - 3,339 lb"
+    ],
+    [
+     "w36",
+     3435,
+     "3.6 LT - 3,435 lb"
+    ],
+    [
+     "wlt1",
+     3618,
+     "LT1 - 3,618 lb"
+    ],
+    [
+     "wss",
+     3685,
+     "SS - 3,685 lb"
+    ],
+    [
+     "wz1le",
+     3820,
+     "ZL1 1LE - 3,820 lb"
+    ],
+    [
+     "wzl1",
+     3880,
+     "ZL1 - 3,880 lb"
+    ]
+   ]
+  },
+  "price": {
+   "n": 4,
+   "title": "What it cost new",
+   "sub": "2020 starting prices. The LT1 slotted $3,000 below the SS and is the cheapest route to the V8 - which is exactly why its name causes trouble.",
+   "source": "Chevrolet 2020 pricing via Schumacher",
+   "bars": [
+    [
+     "pls",
+     25995,
+     "LS - $25,995"
+    ],
+    [
+     "plt",
+     26495,
+     "LT - $26,495"
+    ],
+    [
+     "plt1",
+     34995,
+     "LT1 - $34,995"
+    ],
+    [
+     "pss",
+     37995,
+     "SS - $37,995"
+    ],
+    [
+     "pzl1",
+     64695,
+     "ZL1 - $64,695"
+    ]
+   ]
+  },
+  "usedprice": {
+   "n": 1,
+   "title": "What they actually ask",
+   "sub": "Average advertised price by model year, national listings. The 2018 bar sits above 2019 and 2020 — that is trim mix, not age. Big-engine cars survive in the listings at a higher rate than base ones, so a single year's average can rise while the cars get older.",
+   "source": "CarGurus national listings, December 10, 2026. Figures exclude additional dealer fees.",
+   "bars": [
+    [
+     "up17",
+     23083,
+     "2017 - $23,083"
+    ],
+    [
+     "up18",
+     28758,
+     "2018 - $28,758"
+    ],
+    [
+     "up19",
+     25804,
+     "2019 - $25,804"
+    ],
+    [
+     "up20",
+     25578,
+     "2020 - $25,578"
+    ],
+    [
+     "up21",
+     32706,
+     "2021 - $32,706"
+    ],
+    [
+     "up22",
+     39381,
+     "2022 - $39,381"
+    ],
+    [
+     "up23",
+     37700,
+     "2023 - $37,700"
+    ],
+    [
+     "up24",
+     42368,
+     "2024 - $42,368"
+    ]
+   ]
+  }
+ },
+ "photos": {
+  "hub-hero": {
+   "want": "A sixth-generation Camaro",
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Camaro ZL1"
+  },
+  "ch1-hero": {
+   "want": "A sixth-generation Camaro on road or track",
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Camaro 1LE"
+  },
+  "ch2-hero": {
+   "want": "A V8 Camaro, SS or LT1",
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Camaro SS"
+  },
+  "ch3-hero": {
+   "want": "The turbo four, ideally the Turbo 1LE",
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Camaro Turbo 1LE"
+  },
+  "ch4-hero": {
+   "want": "A ZL1 1LE",
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Camaro ZL1 1LE"
+  },
+  "ch5-hero": {
+   "want": "A Camaro for the inspection chapter",
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Camaro 1LE"
+  },
+  "ch6-hero": {
+   "want": "The 2024 Collector's Edition",
+   "credit": "Chevrolet",
+   "alt": "The 2024 Camaro ZL1 Collector's Edition"
+  },
+  "ch7-hero": {
+   "credit": "Chevrolet",
+   "alt": "A sixth-generation Chevrolet Camaro"
+  }
+ },
+ "find": {
+  "picker": [
+   {
+    "model": "Camaro",
+    "years": "2017–2024",
+    "ch": "2017-2024"
+   }
+  ],
+  "terms": {
+   "": [
+    "Camaro",
+    "Chevy Camaro",
+    "muscle car",
+    "pony car",
+    "V8 coupe"
+   ],
+   "2017-2024": [
+    "sixth generation",
+    "Alpha platform",
+    "2019 facelift",
+    "last Camaro"
+   ],
+   "the-lt1-problem": [
+    "LT1",
+    "LT1 trim",
+    "SS",
+    "1SS",
+    "2SS",
+    "V8 Camaro"
+   ],
+   "engines-and-gearboxes": [
+    "2.0 turbo",
+    "3.6 V6",
+    "LT1",
+    "LT4",
+    "8-speed",
+    "10-speed",
+    "TR-6060"
+   ],
+   "1le-and-zl1": [
+    "1LE",
+    "ZL1",
+    "ZL1 1LE",
+    "Multimatic",
+    "DSSV",
+    "track package"
+   ],
+   "used-checklist": [
+    "21V211",
+    "19V086",
+    "25V175",
+    "25V148",
+    "shudder",
+    "used Camaro"
+   ],
+   "the-end": [
+    "Collector's Edition",
+    "Panther",
+    "last Camaro",
+    "production ended"
+   ]
+  }
+ }
 }

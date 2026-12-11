@@ -35,3 +35,25 @@ Everything in this guide is a used car. There is no successor to wait for and no
 That changes the calculus in two directions at once. Supply is finite and will only shrink, which supports values on the desirable configurations — manual cars, 1LE packages, documented low-mileage examples. And ordinary high-mileage cars have no new-model pressure pushing them down either.
 
 The practical advice is unchanged by any of it. Identify exactly which car you are looking at, confirm the campaigns against the VIN, inspect it as a performance car rather than a commuter, and buy the one whose history makes the next 10,000 miles predictable. The nameplate ending is a reason to choose carefully, not a reason to hurry.
+## What the Collector's Edition actually is
+
+Chevrolet formally ended sixth-generation production with the 2024 model year, and marked it with a Collector's Edition.
+
+It is worth being precise about what that car is, because the language around final editions tends to inflate.
+
+The Collector's Edition used **styling details and the car's early "Panther" development identity** to commemorate the nameplate. **It did not create a wholly new powertrain.** The mechanical car underneath is the mechanical car that was already being sold.
+
+That distinction will matter to future collectors weighing **provenance against driving value** — and the two are genuinely different things to buy.
+
+If you want the artifact, the Collector's Edition is the artifact, and its appeal is real and will likely hold. If you want the driving experience, an ordinary SS 1LE or ZL1 delivers all of it for less, and will continue to.
+
+Neither is the wrong answer. They are just different purchases, and conflating them is how people overpay.
+
+## What this generation actually achieved
+
+Strip away the ending and the achievement is simpler than the nostalgia suggests.
+
+**It pushed the Camaro closer to the best-handling sports coupes on the market while keeping the big-engine spectacle that made people love the badge in the first place.** Those two things had historically been in tension on this nameplate, and the sixth-generation car largely resolved them.
+
+It never solved visibility or practical packaging, and [that chapter](/fitdrive/guides/chevrolet-camaro/living-with-it/) does not pretend otherwise. But the compromises bought something tangible at the steering wheel, which is not something every car asking you to accept them can claim.
+

@@ -65,6 +65,26 @@ A full module scan, underbody photography, paint measurements, transmission eval
 
 Agree a consumables budget before purchase, not after the first expensive track day. The best used Camaro is rarely the cheapest advertised one. It is the one whose condition and history make the next 10,000 miles predictable.
 
+## The recall to check by VIN
+
+**NHTSA campaign 21V211** covers a driver airbag emblem issue on GM Camaros. Confirm it by VIN and confirm the remedy was performed — an airbag campaign is not one to take on trust from a seller's recollection.
+
+Run a current VIN search rather than relying on a printout the seller has had for months. Campaign applicability is VIN-specific, and lists can be extended after the fact.
+
+## Buying one that has been tracked
+
+This generation was good enough on a circuit that a meaningful number of them went to one, and track use is the kind of wear an odometer does not record.
+
+Signs worth looking for, in order:
+
+- **Brake hardware.** Heat-cracked rotors, glazed or part-worn track pads, and aftermarket lines all tell a story. So does a fresh set of everything, which can mean recent care or recent damage.
+- **Tire wear across the tread**, especially the outer shoulders, and whether the fitted tires are a track compound.
+- **Fluid history.** A tracked car should show more frequent brake-fluid and oil changes, and if it does not, that is worse news than the track use itself.
+- **The seat bolsters and the steering wheel**, which wear faster than mileage suggests on a car used hard.
+- **Harness-bar or roll-bar mounting points**, and any evidence of removed equipment.
+
+Track use is not disqualifying. A car maintained properly for track work is often better cared for than a road car. **A tracked car with no supporting paperwork is the one to walk away from.**
+
 ## Sources
 
 - NHTSA recall database, Chevrolet Camaro campaign records for model years 2017, 2019 and 2022 — https://www.nhtsa.gov/recalls

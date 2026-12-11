@@ -1,352 +1,469 @@
 {
-  "id": "chevrolet-traverse",
-  "make": "Chevrolet",
-  "model": "Traverse",
-  "years": "2017–2026",
-  "byline": "Douglas James",
-  "published": "2026-12-09",
-  "updated": "2026-12-09",
-  "cars": [
-    "chevrolet-traverse-2nd-gen",
-    "chevrolet-traverse-3rd-gen"
-  ],
-  "chapters": [
-    "2024-2026",
-    "2018-2023",
-    "the-two-2024s",
-    "engines",
-    "space-and-seats",
-    "used-checklist"
-  ],
-  "series": {
-    "y17": {
-      "name": "2017",
-      "color": "#9aa5b1"
-    },
-    "y18": {
-      "name": "2018",
-      "color": "#9aa5b1"
-    },
-    "y19": {
-      "name": "2019",
-      "color": "#9aa5b1"
-    },
-    "y20": {
-      "name": "2020",
-      "color": "#9aa5b1"
-    },
-    "y21": {
-      "name": "2021",
-      "color": "#9aa5b1"
-    },
-    "y22": {
-      "name": "2022",
-      "color": "#2E6E96"
-    },
-    "y23": {
-      "name": "2023",
-      "color": "#2E6E96"
-    },
-    "y24": {
-      "name": "2024 (both cars)",
-      "color": "#e05c2a"
-    },
-    "y25": {
-      "name": "2025",
-      "color": "#e05c2a"
-    },
-    "y26": {
-      "name": "2026",
-      "color": "#e05c2a"
-    },
-    "e36a": {
-      "name": "3.6 V6, 2017",
-      "color": "#9aa5b1"
-    },
-    "e20t": {
-      "name": "2.0 turbo, RS only",
-      "color": "#4a9b8c"
-    },
-    "e36b": {
-      "name": "3.6 V6, 2018–2024 Limited",
-      "color": "#2E6E96"
-    },
-    "e25t": {
-      "name": "2.5 turbo, 2024-on",
-      "color": "#e05c2a"
-    },
-    "tlt": {
-      "name": "LT",
-      "color": "#9aa5b1"
-    },
-    "tz71": {
-      "name": "Z71",
-      "color": "#2E6E96"
-    },
-    "thc": {
-      "name": "High Country",
-      "color": "#e05c2a"
-    },
-    "trs": {
-      "name": "RS",
-      "color": "#e05c2a"
-    },
-    "up17": {
-      "name": "2017",
-      "color": "#9aa5b1"
-    },
-    "up18": {
-      "name": "2018",
-      "color": "#4a9b8c"
-    },
-    "up19": {
-      "name": "2019",
-      "color": "#4a9b8c"
-    },
-    "up20": {
-      "name": "2020",
-      "color": "#4a9b8c"
-    },
-    "up21": {
-      "name": "2021",
-      "color": "#4a9b8c"
-    },
-    "up22": {
-      "name": "2022",
-      "color": "#4a9b8c"
-    },
-    "up23": {
-      "name": "2023",
-      "color": "#4a9b8c"
-    },
-    "up24": {
-      "name": "2024",
-      "color": "#2E6E96"
-    },
-    "up25": {
-      "name": "2025",
-      "color": "#2E6E96"
-    },
-    "up26": {
-      "name": "2026",
-      "color": "#2E6E96"
-    }
+ "id": "chevrolet-traverse",
+ "make": "Chevrolet",
+ "model": "Traverse",
+ "years": "2017–2026",
+ "byline": "Douglas James",
+ "published": "2026-12-09",
+ "updated": "2026-12-10",
+ "cars": [
+  "chevrolet-traverse-2nd-gen",
+  "chevrolet-traverse-3rd-gen"
+ ],
+ "chapters": [
+  "2024-2026",
+  "2018-2023",
+  "the-two-2024s",
+  "engines",
+  "space-and-seats",
+  "used-checklist",
+  "what-it-costs-to-keep",
+  "or-a-minivan"
+ ],
+ "series": {
+  "y17": {
+   "name": "2017",
+   "color": "#9aa5b1"
   },
-  "charts": {
-    "usedprice": {
-      "n": 1,
-      "title": "What they actually ask",
-      "sub": "Average advertised price by model year, national listings. 2017 to 2018 is about $4,600 — the move to the new platform. Note that 2024 covers two different Traverses, which is the trap this guide exists for.",
-      "source": "CarGurus national listings, December 10, 2026. Figures exclude additional dealer fees.",
-      "bars": [
-        [
-          "up17",
-          9756,
-          "2017 - $9,756"
-        ],
-        [
-          "up18",
-          14401,
-          "2018 - $14,401"
-        ],
-        [
-          "up19",
-          16581,
-          "2019 - $16,581"
-        ],
-        [
-          "up20",
-          18169,
-          "2020 - $18,169"
-        ],
-        [
-          "up21",
-          20086,
-          "2021 - $20,086"
-        ],
-        [
-          "up22",
-          23378,
-          "2022 - $23,378"
-        ],
-        [
-          "up23",
-          28202,
-          "2023 - $28,202"
-        ],
-        [
-          "up24",
-          36383,
-          "2024 - $36,383"
-        ],
-        [
-          "up25",
-          38376,
-          "2025 - $38,376"
-        ],
-        [
-          "up26",
-          40256,
-          "2026 - $40,256"
-        ]
-      ]
-    },
-    "power": {
-      "n": 2,
-      "title": "Four engines wearing one badge",
-      "sub": "Peak horsepower. The 2.0 turbo was an RS-only curiosity for 2018 and part of 2019 — and it is the one most likely to be misidentified in a listing.",
-      "source": "Chevrolet specifications and brochures",
-      "bars": [
-        [
-          "e20t",
-          257,
-          "257 hp"
-        ],
-        [
-          "e36a",
-          281,
-          "281 hp"
-        ],
-        [
-          "e36b",
-          310,
-          "310 hp"
-        ],
-        [
-          "e25t",
-          328,
-          "328 hp"
-        ]
-      ]
-    },
-    "price": {
-      "n": 3,
-      "title": "The 2026 ladder",
-      "sub": "Starting prices before the $1,995 destination charge. The Z71 is the only trim with all-wheel drive as standard; the LT is the only one that seats 8.",
-      "source": "Chevrolet via dealer pricing sheets, December 2026",
-      "bars": [
-        [
-          "tlt",
-          40800,
-          "LT - $40,800"
-        ],
-        [
-          "tz71",
-          48900,
-          "Z71 - $48,900"
-        ],
-        [
-          "thc",
-          55100,
-          "High Country - $55,100"
-        ],
-        [
-          "trs",
-          55400,
-          "RS - $55,400"
-        ]
-      ]
-    }
+  "y18": {
+   "name": "2018",
+   "color": "#9aa5b1"
   },
-  "photos": {
-    "hub-hero": {
-      "want": "A current Traverse outside",
-      "credit": "Chevrolet",
-      "alt": "A 2024 Chevrolet Traverse RS"
-    },
-    "ch1-hero": {
-      "want": "A 2024-on Traverse",
-      "credit": "Chevrolet",
-      "alt": "A 2024 Chevrolet Traverse Z71"
-    },
-    "ch2-hero": {
-      "want": "A 2018-2023 Traverse",
-      "credit": "Chevrolet",
-      "alt": "A 2023 Chevrolet Traverse"
-    },
-    "ch3-hero": {
-      "want": "Two Traverses together",
-      "credit": "Chevrolet",
-      "alt": "Two Chevrolet Traverses side by side"
-    },
-    "ch4-hero": {
-      "want": "A Traverse driving",
-      "credit": "Chevrolet",
-      "alt": "A Chevrolet Traverse Z71 on a dirt road"
-    },
-    "ch5-hero": {
-      "want": "The cargo area with seats folded",
-      "credit": "Chevrolet",
-      "alt": "The cargo area of a Chevrolet Traverse"
-    },
-    "ch6-hero": {
-      "want": "The dashboard and screen",
-      "credit": "Chevrolet",
-      "alt": "The dashboard of a 2024 Chevrolet Traverse RS"
-    }
+  "y19": {
+   "name": "2019",
+   "color": "#9aa5b1"
   },
-  "find": {
-    "picker": [
-      {
-        "model": "Traverse",
-        "years": "2024–2026",
-        "ch": "2024-2026"
-      },
-      {
-        "model": "Traverse",
-        "years": "2018–2023",
-        "ch": "2018-2023"
-      }
-    ],
-    "terms": {
-      "": [
-        "Traverse",
-        "Chevy Traverse",
-        "3-row SUV",
-        "crossover"
-      ],
-      "2024-2026": [
-        "2.5 turbo",
-        "Z71",
-        "High Country",
-        "Super Cruise",
-        "17.7-inch screen"
-      ],
-      "2018-2023": [
-        "3.6 V6",
-        "9-speed",
-        "Shift to Park",
-        "RS turbo",
-        "2022 refresh"
-      ],
-      "the-two-2024s": [
-        "Traverse Limited",
-        "2024 Traverse",
-        "carryover",
-        "redesign"
-      ],
-      "engines": [
-        "3.6 V6",
-        "2.0 turbo",
-        "2.5 turbo",
-        "LTG",
-        "LK0"
-      ],
-      "space-and-seats": [
-        "7 seats",
-        "8 seats",
-        "captain's chairs",
-        "third row",
-        "22.9 cu ft"
-      ],
-      "used-checklist": [
-        "used Traverse",
-        "Traverse problems",
-        "20V668",
-        "22V210",
-        "26V696",
-        "shift to park"
-      ]
-    }
+  "y20": {
+   "name": "2020",
+   "color": "#9aa5b1"
+  },
+  "y21": {
+   "name": "2021",
+   "color": "#9aa5b1"
+  },
+  "y22": {
+   "name": "2022",
+   "color": "#2E6E96"
+  },
+  "y23": {
+   "name": "2023",
+   "color": "#2E6E96"
+  },
+  "y24": {
+   "name": "2024 (both cars)",
+   "color": "#e05c2a"
+  },
+  "y25": {
+   "name": "2025",
+   "color": "#e05c2a"
+  },
+  "y26": {
+   "name": "2026",
+   "color": "#e05c2a"
+  },
+  "e36a": {
+   "name": "3.6 V6, 2017",
+   "color": "#9aa5b1"
+  },
+  "e20t": {
+   "name": "2.0 turbo, RS only",
+   "color": "#4a9b8c"
+  },
+  "e36b": {
+   "name": "3.6 V6, 2018–2024 Limited",
+   "color": "#2E6E96"
+  },
+  "e25t": {
+   "name": "2.5 turbo, 2024-on",
+   "color": "#e05c2a"
+  },
+  "tlt": {
+   "name": "LT",
+   "color": "#9aa5b1"
+  },
+  "tz71": {
+   "name": "Z71",
+   "color": "#2E6E96"
+  },
+  "thc": {
+   "name": "High Country",
+   "color": "#e05c2a"
+  },
+  "trs": {
+   "name": "RS",
+   "color": "#e05c2a"
+  },
+  "up17": {
+   "name": "2017",
+   "color": "#9aa5b1"
+  },
+  "up18": {
+   "name": "2018",
+   "color": "#4a9b8c"
+  },
+  "up19": {
+   "name": "2019",
+   "color": "#4a9b8c"
+  },
+  "up20": {
+   "name": "2020",
+   "color": "#4a9b8c"
+  },
+  "up21": {
+   "name": "2021",
+   "color": "#4a9b8c"
+  },
+  "up22": {
+   "name": "2022",
+   "color": "#4a9b8c"
+  },
+  "up23": {
+   "name": "2023",
+   "color": "#4a9b8c"
+  },
+  "up24": {
+   "name": "2024",
+   "color": "#2E6E96"
+  },
+  "up25": {
+   "name": "2025",
+   "color": "#2E6E96"
+  },
+  "up26": {
+   "name": "2026",
+   "color": "#2E6E96"
+  },
+  "mvtv": {
+   "name": "Chevrolet Traverse",
+   "color": "#e05c2a"
+  },
+  "mvod": {
+   "name": "Honda Odyssey",
+   "color": "#2E6E96"
+  },
+  "mvsi": {
+   "name": "Toyota Sienna",
+   "color": "#4a9b8c"
   }
+ },
+ "charts": {
+  "usedprice": {
+   "n": 1,
+   "title": "What they actually ask",
+   "sub": "Average advertised price by model year, national listings. 2017 to 2018 is about $4,600 — the move to the new platform. Note that 2024 covers two different Traverses, which is the trap this guide exists for.",
+   "source": "CarGurus national listings, December 10, 2026. Figures exclude additional dealer fees.",
+   "bars": [
+    [
+     "up17",
+     9756,
+     "2017 - $9,756"
+    ],
+    [
+     "up18",
+     14401,
+     "2018 - $14,401"
+    ],
+    [
+     "up19",
+     16581,
+     "2019 - $16,581"
+    ],
+    [
+     "up20",
+     18169,
+     "2020 - $18,169"
+    ],
+    [
+     "up21",
+     20086,
+     "2021 - $20,086"
+    ],
+    [
+     "up22",
+     23378,
+     "2022 - $23,378"
+    ],
+    [
+     "up23",
+     28202,
+     "2023 - $28,202"
+    ],
+    [
+     "up24",
+     36383,
+     "2024 - $36,383"
+    ],
+    [
+     "up25",
+     38376,
+     "2025 - $38,376"
+    ],
+    [
+     "up26",
+     40256,
+     "2026 - $40,256"
+    ]
+   ]
+  },
+  "power": {
+   "n": 2,
+   "title": "Four engines wearing one badge",
+   "sub": "Peak horsepower. The 2.0 turbo was an RS-only curiosity for 2018 and part of 2019 — and it is the one most likely to be misidentified in a listing.",
+   "source": "Chevrolet specifications and brochures",
+   "bars": [
+    [
+     "e20t",
+     257,
+     "257 hp"
+    ],
+    [
+     "e36a",
+     281,
+     "281 hp"
+    ],
+    [
+     "e36b",
+     310,
+     "310 hp"
+    ],
+    [
+     "e25t",
+     328,
+     "328 hp"
+    ]
+   ]
+  },
+  "price": {
+   "n": 3,
+   "title": "The 2026 ladder",
+   "sub": "Starting prices before the $1,995 destination charge. The Z71 is the only trim with all-wheel drive as standard; the LT is the only one that seats 8.",
+   "source": "Chevrolet via dealer pricing sheets, December 2026",
+   "bars": [
+    [
+     "tlt",
+     40800,
+     "LT - $40,800"
+    ],
+    [
+     "tz71",
+     48900,
+     "Z71 - $48,900"
+    ],
+    [
+     "thc",
+     55100,
+     "High Country - $55,100"
+    ],
+    [
+     "trs",
+     55400,
+     "RS - $55,400"
+    ]
+   ]
+  },
+  "mileage": {
+   "n": 4,
+   "title": "What the asking price buys in miles",
+   "sub": "Median listed mileage by model year, national dealer listings. The drop from 2022 to 2023 is nearly 30,000 miles — the largest step anywhere in the range, and the cheapest per mile.",
+   "source": "CarWhere national dealer-listing snapshot, November 14, 2026. Advertised medians across trims, mileage and condition.",
+   "bars": [
+    [
+     "up17",
+     124632,
+     "2017 - 124,632 mi"
+    ],
+    [
+     "up18",
+     114940,
+     "2018 - 114,940 mi"
+    ],
+    [
+     "up19",
+     104095,
+     "2019 - 104,095 mi"
+    ],
+    [
+     "up20",
+     97086,
+     "2020 - 97,086 mi"
+    ],
+    [
+     "up21",
+     86414,
+     "2021 - 86,414 mi"
+    ],
+    [
+     "up22",
+     74130,
+     "2022 - 74,130 mi"
+    ],
+    [
+     "up23",
+     44526,
+     "2023 - 44,526 mi"
+    ],
+    [
+     "up24",
+     35974,
+     "2024 - 35,974 mi"
+    ],
+    [
+     "up25",
+     29750,
+     "2025 - 29,750 mi"
+    ],
+    [
+     "up26",
+     19264,
+     "2026 - 19,264 mi"
+    ]
+   ]
+  },
+  "thirdrow": {
+   "n": 5,
+   "title": "Behind an occupied third row",
+   "sub": "Cargo volume with all 3 rows in use — the only cargo measurement that matters on the days you need 3 rows. Manufacturer-published figures, current generations.",
+   "source": "Chevrolet, Honda and Toyota specifications, December 2026",
+   "bars": [
+    [
+     "mvtv",
+     22.9,
+     "Traverse - 22.9 cu ft"
+    ],
+    [
+     "mvod",
+     32.8,
+     "Odyssey - 32.8 cu ft"
+    ],
+    [
+     "mvsi",
+     33.5,
+     "Sienna - 33.5 cu ft"
+    ]
+   ]
+  }
+ },
+ "photos": {
+  "hub-hero": {
+   "want": "A current Traverse outside",
+   "credit": "Chevrolet",
+   "alt": "A 2024 Chevrolet Traverse RS"
+  },
+  "ch1-hero": {
+   "want": "A 2024-on Traverse",
+   "credit": "Chevrolet",
+   "alt": "A 2024 Chevrolet Traverse Z71"
+  },
+  "ch2-hero": {
+   "want": "A 2018-2023 Traverse",
+   "credit": "Chevrolet",
+   "alt": "A 2023 Chevrolet Traverse"
+  },
+  "ch3-hero": {
+   "want": "Two Traverses together",
+   "credit": "Chevrolet",
+   "alt": "Two Chevrolet Traverses side by side"
+  },
+  "ch4-hero": {
+   "want": "A Traverse driving",
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Traverse Z71 on a dirt road"
+  },
+  "ch5-hero": {
+   "want": "The cargo area with seats folded",
+   "credit": "Chevrolet",
+   "alt": "The cargo area of a Chevrolet Traverse"
+  },
+  "ch6-hero": {
+   "want": "The dashboard and screen",
+   "credit": "Chevrolet",
+   "alt": "The dashboard of a 2024 Chevrolet Traverse RS"
+  },
+  "ch8-hero": {
+   "want": "A Traverse with its load bay or rear doors open",
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Traverse"
+  }
+ },
+ "find": {
+  "picker": [
+   {
+    "model": "Traverse",
+    "years": "2024–2026",
+    "ch": "2024-2026"
+   },
+   {
+    "model": "Traverse",
+    "years": "2018–2023",
+    "ch": "2018-2023"
+   }
+  ],
+  "terms": {
+   "": [
+    "Traverse",
+    "Chevy Traverse",
+    "3-row SUV",
+    "crossover"
+   ],
+   "2024-2026": [
+    "2.5 turbo",
+    "Z71",
+    "High Country",
+    "Super Cruise",
+    "17.7-inch screen"
+   ],
+   "2018-2023": [
+    "3.6 V6",
+    "9-speed",
+    "Shift to Park",
+    "RS turbo",
+    "2022 refresh"
+   ],
+   "the-two-2024s": [
+    "Traverse Limited",
+    "2024 Traverse",
+    "carryover",
+    "redesign"
+   ],
+   "engines": [
+    "3.6 V6",
+    "2.0 turbo",
+    "2.5 turbo",
+    "LTG",
+    "LK0"
+   ],
+   "space-and-seats": [
+    "7 seats",
+    "8 seats",
+    "captain's chairs",
+    "third row",
+    "22.9 cu ft"
+   ],
+   "used-checklist": [
+    "used Traverse",
+    "Traverse problems",
+    "20V668",
+    "22V210",
+    "26V696",
+    "shift to park"
+   ],
+   "what-it-costs-to-keep": [
+    "mpg",
+    "fuel economy",
+    "running costs",
+    "tires",
+    "22-inch wheels",
+    "mileage",
+    "price per mile"
+   ],
+   "or-a-minivan": [
+    "minivan",
+    "Odyssey",
+    "Sienna",
+    "sliding doors",
+    "third row cargo",
+    "van"
+   ]
+  }
+ }
 }

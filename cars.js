@@ -38692,27 +38692,51 @@ const CARS = [
       "src": "https://motogallery.com/blogs/automotive-resource-library/1968-chevelle-ss396"
     },
     "versions": [
-      {
-        "name": "L35, 325 hp",
-        "detail": "The standard SS 396",
-        "specsFor": "1968 SS 396 L35"
+     {
+      "name": "L35, 325 hp",
+      "detail": "The standard SS 396",
+      "specsFor": "1968 SS 396 L35"
+     },
+     {
+      "name": "L34, 350 hp",
+      "detail": "The step up",
+      "power": {
+       "hp": 350,
+       "note": "L34 396"
       },
-      {
-        "name": "L34, 350 hp",
-        "detail": "The step up",
-        "power": {
-          "hp": 350,
-          "note": "L34 396"
-        }
+      "weight": {
+       "kg": 1724,
+       "lb": 3800,
+       "note": "The published figure is for the body; Chevrolet did not break curb weight out by engine",
+       "src": "https://motogallery.com/blogs/automotive-resource-library/1968-chevelle-ss396"
       },
-      {
-        "name": "L78, 375 hp",
-        "detail": "Solid lifters; the serious one",
-        "power": {
-          "hp": 375,
-          "note": "L78 396"
-        }
+      "zero60": {
+       "na": "No instrumented period road test sourced for this version"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
       }
+     },
+     {
+      "name": "L78, 375 hp",
+      "detail": "Solid lifters; the serious one",
+      "power": {
+       "hp": 375,
+       "note": "L78 396"
+      },
+      "weight": {
+       "kg": 1724,
+       "lb": 3800,
+       "note": "The published figure is for the body; Chevrolet did not break curb weight out by engine",
+       "src": "https://motogallery.com/blogs/automotive-resource-library/1968-chevelle-ss396"
+      },
+      "zero60": {
+       "na": "No instrumented period road test sourced for this version"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
+      }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -51852,22 +51876,100 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Chevrolet_C/K_(fourth_generation)"
     },
     "versions": [
-      {
-        "name": "454 SS",
-        "detail": "1990–1993 C1500 with the 7.4-liter big-block"
+     {
+      "name": "454 SS",
+      "detail": "1990–1993 C1500 with the 7.4-liter big-block"
+     },
+     {
+      "name": "Extended cab",
+      "detail": "Offered from the first year",
+      "power": {
+       "hp": 230,
+       "note": "The same engines in a different cab or body",
+       "src": "https://en.wikipedia.org/wiki/Chevrolet_C/K_(fourth_generation)"
       },
-      {
-        "name": "Extended cab",
-        "detail": "Offered from the first year"
+      "weight": {
+       "kg": 2041,
+       "lb": 4500,
+       "note": "The same engines in a different cab or body",
+       "src": "https://itstillruns.com/1990-ss-454-pickup-specs-7415705.html"
       },
-      {
-        "name": "Crew cab",
-        "detail": "From 1992, at first on the 3500 only"
+      "zero60": {
+       "sec": 7.7,
+       "kind": "tested",
+       "note": "The same engines in a different cab or body",
+       "src": "https://www.motorious.com/articles/highlights/chevrolet-c1500-454-ss-motorweek/"
       },
-      {
-        "name": "Z71",
-        "detail": "Off-road package for the K1500 from 1989"
+      "mpg": {
+       "combined": 9,
+       "city": 9,
+       "hwy": 10,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "The same engines in a different cab or body",
+       "src": "https://www.fueleconomy.gov/feg/noframes/7022.shtml"
       }
+     },
+     {
+      "name": "Crew cab",
+      "detail": "From 1992, at first on the 3500 only",
+      "power": {
+       "hp": 230,
+       "note": "The same engines in a different cab or body",
+       "src": "https://en.wikipedia.org/wiki/Chevrolet_C/K_(fourth_generation)"
+      },
+      "weight": {
+       "kg": 2041,
+       "lb": 4500,
+       "note": "The same engines in a different cab or body",
+       "src": "https://itstillruns.com/1990-ss-454-pickup-specs-7415705.html"
+      },
+      "zero60": {
+       "sec": 7.7,
+       "kind": "tested",
+       "note": "The same engines in a different cab or body",
+       "src": "https://www.motorious.com/articles/highlights/chevrolet-c1500-454-ss-motorweek/"
+      },
+      "mpg": {
+       "combined": 9,
+       "city": 9,
+       "hwy": 10,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "The same engines in a different cab or body",
+       "src": "https://www.fueleconomy.gov/feg/noframes/7022.shtml"
+      }
+     },
+     {
+      "name": "Z71",
+      "detail": "Off-road package for the K1500 from 1989",
+      "power": {
+       "hp": 230,
+       "note": "An appearance or equipment package on the same mechanical car",
+       "src": "https://en.wikipedia.org/wiki/Chevrolet_C/K_(fourth_generation)"
+      },
+      "weight": {
+       "kg": 2041,
+       "lb": 4500,
+       "note": "An appearance or equipment package on the same mechanical car",
+       "src": "https://itstillruns.com/1990-ss-454-pickup-specs-7415705.html"
+      },
+      "zero60": {
+       "sec": 7.7,
+       "kind": "tested",
+       "note": "An appearance or equipment package on the same mechanical car",
+       "src": "https://www.motorious.com/articles/highlights/chevrolet-c1500-454-ss-motorweek/"
+      },
+      "mpg": {
+       "combined": 9,
+       "city": 9,
+       "hwy": 10,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "An appearance or equipment package on the same mechanical car",
+       "src": "https://www.fueleconomy.gov/feg/noframes/7022.shtml"
+      }
+     }
     ],
     "predecessor": {"name": "Chevrolet C/K (square body)", "id": "chevrolet-ck-square-body"},
     "successor": {
@@ -63306,22 +63408,61 @@ const CARS = [
       "na": "Sources don't agree on Bel Air-only totals"
     },
     "versions": [
-      {
-        "name": "1955",
-        "detail": "Egg-crate grille; the 265 V8 debuts"
+     {
+      "name": "1955",
+      "detail": "Egg-crate grille; the 265 V8 debuts"
+     },
+     {
+      "name": "1956",
+      "detail": "Wider grille, two-tone side trim",
+      "power": {
+       "na": "Output varied by engine across these years; no single figure applies"
       },
-      {
-        "name": "1956",
-        "detail": "Wider grille, two-tone side trim"
+      "weight": {
+       "na": "Curb weight varied by body and engine across these years; no single figure applies"
       },
-      {
-        "name": "1957",
-        "detail": "Tail fins; 283 V8 with optional fuel injection"
+      "zero60": {
+       "na": "No period road test sourced for these years"
       },
-      {
-        "name": "Nomad",
-        "detail": "2-door wagon with its own roofline and trim"
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
       }
+     },
+     {
+      "name": "1957",
+      "detail": "Tail fins; 283 V8 with optional fuel injection",
+      "power": {
+       "na": "Output varied by engine across these years; no single figure applies"
+      },
+      "weight": {
+       "na": "Curb weight varied by body and engine across these years; no single figure applies"
+      },
+      "zero60": {
+       "na": "No period road test sourced for these years"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
+      }
+     },
+     {
+      "name": "Nomad",
+      "detail": "2-door wagon with its own roofline and trim",
+      "weight": {
+       "kg": 1568,
+       "lb": 3456,
+       "note": "The published figure is for the body; Chevrolet did not break curb weight out by engine",
+       "src": "https://en.wikipedia.org/wiki/Chevrolet_Bel_Air"
+      },
+      "zero60": {
+       "na": "No instrumented period road test sourced for this version"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
+      },
+      "power": {
+       "na": "No output figure sourced for this version"
+      }
+     }
     ],
     "predecessor": {
       "name": "Chevrolet Bel Air (1953–1954)",
@@ -64224,6 +64365,23 @@ const CARS = [
       "kind": "epa",
       "note": "EPA; 259-mile range",
       "src": "https://cleanfleetreport.com/road-test-2022-chevrolet-bolt-ev-2lt/"
+     },
+     "power": {
+      "hp": 200,
+      "note": "A facelift on the same mechanical car",
+      "src": "https://cleanfleetreport.com/road-test-2022-chevrolet-bolt-ev-2lt/"
+     },
+     "weight": {
+      "kg": 1644,
+      "lb": 3624,
+      "note": "A facelift on the same mechanical car",
+      "src": "https://cleanfleetreport.com/road-test-2022-chevrolet-bolt-ev-2lt/"
+     },
+     "zero60": {
+      "sec": 6.4,
+      "kind": "tested",
+      "note": "A facelift on the same mechanical car",
+      "src": "https://www.0-60specs.com/chevrolet/bolt-ev-0-60-times"
      }
     },
     {
@@ -64233,6 +64391,24 @@ const CARS = [
       "sec": 6.4,
       "kind": "tested",
       "note": "Clean Fleet Report",
+      "src": "https://cleanfleetreport.com/road-test-2022-chevrolet-bolt-ev-2lt/"
+     },
+     "power": {
+      "hp": 200,
+      "note": "Unchanged by the facelift",
+      "src": "https://cleanfleetreport.com/road-test-2022-chevrolet-bolt-ev-2lt/"
+     },
+     "weight": {
+      "kg": 1644,
+      "lb": 3624,
+      "note": "A facelift on the same mechanical car",
+      "src": "https://cleanfleetreport.com/road-test-2022-chevrolet-bolt-ev-2lt/"
+     },
+     "mpg": {
+      "combined": 120,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "A facelift on the same mechanical car",
       "src": "https://cleanfleetreport.com/road-test-2022-chevrolet-bolt-ev-2lt/"
      }
     }
@@ -64329,6 +64505,24 @@ const CARS = [
       "kind": "tested",
       "note": "MotorTrend; quarter mile 15.2 sec at 92.5 mph",
       "src": "https://www.0-60specs.com/chevrolet/bolt-euv-0-60-times"
+     },
+     "power": {
+      "hp": 200,
+      "note": "A trim or appearance package on the same mechanical car",
+      "src": "https://cleanfleetreport.com/road-test-2022-chevrolet-bolt-ev-2lt/"
+     },
+     "weight": {
+      "kg": 1669,
+      "lb": 3679,
+      "note": "A trim or appearance package on the same mechanical car",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Bolt_EUV"
+     },
+     "mpg": {
+      "combined": 115,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "A trim or appearance package on the same mechanical car",
+      "src": "https://www.edmunds.com/chevrolet/bolt-euv/2022/st-401844467/features-specs/"
      }
     }
    ],
@@ -65447,15 +65641,78 @@ const CARS = [
       "kind": "epa",
       "note": "LT hatchback with the 1.8. The 1.4 turbo Premier hatchback is rated 30 combined",
       "src": "https://www.kbb.com/chevrolet/sonic/2017/specs"
+     },
+     "power": {
+      "hp": 138,
+      "note": "The same engines in the hatchback body",
+      "src": "https://www.edmunds.com/chevrolet/sonic/2017/trims/"
+     },
+     "zero60": {
+      "sec": 8.1,
+      "kind": "tested",
+      "note": "The same engines in the hatchback body",
+      "src": "https://blog.consumerguide.com/chris-pooles-test-drive-2012-chevrolet-sonic-ltz-hatchback/"
      }
     },
     {
      "name": "RS",
-     "detail": "Trim and attitude, not a Focus RS. The same mechanical car underneath"
+     "detail": "Trim and attitude, not a Focus RS. The same mechanical car underneath",
+     "power": {
+      "hp": 138,
+      "note": "A trim or appearance package on the same mechanical car",
+      "src": "https://www.edmunds.com/chevrolet/sonic/2017/trims/"
+     },
+     "weight": {
+      "kg": 1267,
+      "lb": 2793,
+      "note": "A trim or appearance package on the same mechanical car",
+      "src": "https://www.automobile-catalog.com/car/2017/2513570/chevrolet_sonic_lt_sedan_1_4l_turbo.html"
+     },
+     "zero60": {
+      "sec": 8.1,
+      "kind": "tested",
+      "note": "A trim or appearance package on the same mechanical car",
+      "src": "https://blog.consumerguide.com/chris-pooles-test-drive-2012-chevrolet-sonic-ltz-hatchback/"
+     },
+     "mpg": {
+      "combined": 31,
+      "city": 27,
+      "hwy": 38,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "A trim or appearance package on the same mechanical car",
+      "src": "https://www.automobile-catalog.com/car/2017/2513570/chevrolet_sonic_lt_sedan_1_4l_turbo.html"
+     }
     },
     {
      "name": "2017 facelift",
-     "detail": "A new face and a conventional dashboard, replacing the motorcycle-style instrument pod"
+     "detail": "A new face and a conventional dashboard, replacing the motorcycle-style instrument pod",
+     "power": {
+      "hp": 138,
+      "note": "A trim or appearance package on the same mechanical car",
+      "src": "https://www.edmunds.com/chevrolet/sonic/2017/trims/"
+     },
+     "weight": {
+      "kg": 1267,
+      "lb": 2793,
+      "note": "A trim or appearance package on the same mechanical car",
+      "src": "https://www.automobile-catalog.com/car/2017/2513570/chevrolet_sonic_lt_sedan_1_4l_turbo.html"
+     },
+     "zero60": {
+      "sec": 8.1,
+      "kind": "tested",
+      "note": "A trim or appearance package on the same mechanical car",
+      "src": "https://blog.consumerguide.com/chris-pooles-test-drive-2012-chevrolet-sonic-ltz-hatchback/"
+     },
+     "mpg": {
+      "combined": 31,
+      "city": 27,
+      "hwy": 38,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "A trim or appearance package on the same mechanical car",
+      "src": "https://www.automobile-catalog.com/car/2017/2513570/chevrolet_sonic_lt_sedan_1_4l_turbo.html"
+     }
     }
    ],
    "predecessor": {
@@ -73199,41 +73456,63 @@ const CARS = [
     "mpg": {"combined": 19, "unit": "mpg", "kind": "epa", "note": "SS automatic; the 2.0 turbo rates 25", "src": "https://www.fueleconomy.gov/"},
     "built": {"na": "Built at Lansing Grand River through December 2024; GM doesn't publish a generation total"},
     "versions": [
-      {
-        "name": "SS / LT1",
-        "power": {
-          "hp": 455,
-          "note": "6.2 LT1 V8"
-        },
-        "detail": "The volume V8; the 2021-on LT1 trim brought it to a lower sticker"
+     {
+      "name": "SS / LT1",
+      "power": {
+       "hp": 455,
+       "note": "6.2 LT1 V8"
       },
-      {
-        "name": "1LS / LT",
-        "power": {
-          "hp": 275,
-          "note": "2.0 turbo; the 3.6 V6 makes 335"
-        },
-        "mpg": {
-          "combined": 25,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "2.0 turbo automatic"
-        },
-        "detail": "The handling-first entry on the same chassis"
+      "detail": "The volume V8; the 2021-on LT1 trim brought it to a lower sticker"
+     },
+     {
+      "name": "1LS / LT",
+      "power": {
+       "hp": 275,
+       "note": "2.0 turbo; the 3.6 V6 makes 335"
       },
-      {
-        "name": "ZL1",
-        "power": {
-          "hp": 650,
-          "note": "Supercharged 6.2 LT4, 650 lb-ft"
-        },
-        "mpg": {
-          "combined": 16,
-          "unit": "mpg",
-          "kind": "epa"
-        },
-        "detail": "With the 1LE package, one of the great track cars of its era"
+      "mpg": {
+       "combined": 25,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "2.0 turbo automatic"
+      },
+      "detail": "The handling-first entry on the same chassis",
+      "weight": {
+       "kg": 1671,
+       "lb": 3685,
+       "note": "The entry car on the same chassis"
+      },
+      "zero60": {
+       "sec": 4.0,
+       "kind": "estimated",
+       "note": "The entry car on the same chassis"
       }
+     },
+     {
+      "name": "ZL1",
+      "power": {
+       "hp": 650,
+       "note": "Supercharged 6.2 LT4, 650 lb-ft"
+      },
+      "mpg": {
+       "combined": 16,
+       "unit": "mpg",
+       "kind": "epa"
+      },
+      "detail": "With the 1LE package, one of the great track cars of its era",
+      "weight": {
+       "kg": 1761,
+       "lb": 3883,
+       "note": "ZL1 coupe with the 6-speed manual",
+       "src": "https://www.edmunds.com/chevrolet/camaro/2017/zl1/features-specs/"
+      },
+      "zero60": {
+       "sec": 4.0,
+       "kind": "tested",
+       "note": "650 hp. Quarter mile 11.7 sec at 127 mph",
+       "src": "https://www.motormatchup.com/catalog/Chevrolet/Camaro/2017/ZL1-2DR-Coupe"
+      }
+     }
     ],
     "predecessor": {"name": "Chevrolet Camaro (fifth generation)", "id": "chevrolet-camaro-5th-gen"},
     "successor": null,
@@ -73644,18 +73923,36 @@ const CARS = [
     "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "built": {"na": "GM published no model-line total; survivors are the market"},
     "versions": [
-      {
-        "name": "C10 / K10",
-        "detail": "Half-ton, 2WD or 4WD — the collector core"
+     {
+      "name": "C10 / K10",
+      "detail": "Half-ton, 2WD or 4WD — the collector core"
+     },
+     {
+      "name": "CST (1967–)",
+      "detail": "Custom Sport Truck — the first whisper of the comfortable pickup",
+      "power": {
+       "hp": 255,
+       "note": "An appearance or equipment package on the same mechanical car"
       },
-      {
-        "name": "CST (1967–)",
-        "detail": "Custom Sport Truck — the first whisper of the comfortable pickup"
-      },
-      {
-        "name": "Cheyenne (1971–)",
-        "detail": "The trim that named the idea: carpet, trim, comfort in a work truck"
+      "weight": {
+       "kg": 1724,
+       "lb": 3800,
+       "note": "An appearance or equipment package on the same mechanical car"
       }
+     },
+     {
+      "name": "Cheyenne (1971–)",
+      "detail": "The trim that named the idea: carpet, trim, comfort in a work truck",
+      "power": {
+       "hp": 255,
+       "note": "An appearance or equipment package on the same mechanical car"
+      },
+      "weight": {
+       "kg": 1724,
+       "lb": 3800,
+       "note": "An appearance or equipment package on the same mechanical car"
+      }
+     }
     ],
     "story": [
       "The 1967–1972 C/K — the Action Line — is the truck that made pickups pretty: a lower stance, a glasshouse cab, and bedsides with an actual waistline. Mid-run, Chevrolet discovered the idea that would eventually produce the High Country: the CST package, then the 1971 Cheyenne, put carpet and comfort in a vehicle built for hay.",
@@ -73701,18 +73998,41 @@ const CARS = [
     "mpg": {"na": "Figures of the era don't translate to modern method"},
     "built": {"na": "GM published no model-line total across the 15-year run"},
     "versions": [
-      {
-        "name": "Silverado (1975–)",
-        "detail": "Where the name began — the top trim before it was the truck"
+     {
+      "name": "Silverado (1975–)",
+      "detail": "Where the name began — the top trim before it was the truck"
+     },
+     {
+      "name": "Cheyenne / Scottsdale / Custom Deluxe",
+      "detail": "The ladder below it, in era-correct two-tones",
+      "power": {
+       "hp": 165,
+       "note": "An appearance or equipment package on the same mechanical car"
       },
-      {
-        "name": "Cheyenne / Scottsdale / Custom Deluxe",
-        "detail": "The ladder below it, in era-correct two-tones"
-      },
-      {
-        "name": "6.2 diesel (1982–)",
-        "detail": "The economy diesel — slow, durable, and the start of a long GM diesel story"
+      "weight": {
+       "kg": 1950,
+       "lb": 4300,
+       "note": "An appearance or equipment package on the same mechanical car"
       }
+     },
+     {
+      "name": "6.2 diesel (1982–)",
+      "detail": "The economy diesel — slow, durable, and the start of a long GM diesel story",
+      "weight": {
+       "kg": 1950,
+       "lb": 4300,
+       "note": "The published figure is for the body; Chevrolet did not break curb weight out by engine"
+      },
+      "zero60": {
+       "na": "No instrumented period road test sourced for this version"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
+      },
+      "power": {
+       "na": "No output figure sourced for this version"
+      }
+     }
     ],
     "story": [
       "The square body ran 15 years — 1973 to 1987 — the longest a C/K shape ever lasted, and somewhere in the middle of it the modern truck was invented: in 1975, Chevrolet needed a name for the plushest trim and chose Silverado. The badge spent 24 years as a trim level before becoming the truck itself in 1999.",
@@ -75756,19 +76076,104 @@ const CARS = [
       "hp": 137,
       "note": "240 lb-ft",
       "src": "https://en.wikipedia.org/wiki/Chevrolet_Cruze"
+     },
+     "weight": {
+      "kg": 1302,
+      "lb": 2870,
+      "note": "LT diesel sedan",
+      "src": "https://www.mycarspecs.com/car/2017-chevrolet-cruze-base-lt-diesel"
+     },
+     "zero60": {
+      "sec": 9.8,
+      "kind": "estimated",
+      "note": "137 hp. No instrumented magazine test sourced",
+      "src": "https://www.mycarspecs.com/car/2017-chevrolet-cruze-base-lt-diesel"
+     },
+     "mpg": {
+      "combined": 37,
+      "city": 31,
+      "hwy": 47,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "Diesel sedan with the automatic; the manual is rated up to 52 mpg highway",
+      "src": "https://www.fueleconomy.gov/"
      }
     },
     {
      "name": "Hatchback",
-     "detail": "Joined for 2017. A tall opening and folding rear seat the sedan's trunk cannot match"
+     "detail": "Joined for 2017. A tall opening and folding rear seat the sedan's trunk cannot match",
+     "power": {
+      "hp": 153,
+      "note": "The same engines in the hatchback body",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Cruze"
+     },
+     "weight": {
+      "kg": 1353,
+      "lb": 2982,
+      "note": "The same engines in the hatchback body",
+      "src": "https://www.thecarconnection.com/specifications/chevrolet_cruze_2017"
+     },
+     "zero60": {
+      "sec": 8.5,
+      "kind": "tested",
+      "note": "The same engines in the hatchback body",
+      "src": "https://www.consumerreports.org/cars/chevrolet/cruze/2017/road-test-report"
+     },
+     "mpg": {
+      "combined": 31,
+      "city": 28,
+      "hwy": 37,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "The same engines in the hatchback body",
+      "src": "https://www.thecarconnection.com/specifications/chevrolet_cruze_2017"
+     }
     },
     {
      "name": "2019 facelift",
-     "detail": "Revised fascias, new wheels, newer infotainment. The manual was dropped"
+     "detail": "Revised fascias, new wheels, newer infotainment. The manual was dropped",
+     "power": {
+      "hp": 153,
+      "note": "A facelift on the same mechanical car",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Cruze"
+     },
+     "weight": {
+      "kg": 1353,
+      "lb": 2982,
+      "note": "A facelift on the same mechanical car",
+      "src": "https://www.thecarconnection.com/specifications/chevrolet_cruze_2017"
+     },
+     "zero60": {
+      "sec": 8.5,
+      "kind": "tested",
+      "note": "A facelift on the same mechanical car",
+      "src": "https://www.consumerreports.org/cars/chevrolet/cruze/2017/road-test-report"
+     },
+     "mpg": {
+      "combined": 31,
+      "city": 28,
+      "hwy": 37,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "A facelift on the same mechanical car",
+      "src": "https://www.thecarconnection.com/specifications/chevrolet_cruze_2017"
+     }
     },
     {
      "name": "Cruze Limited (2016)",
-     "detail": "Not this car. The first generation, carried over for 2016 at 138 hp and sold to retail and fleet buyers"
+     "detail": "Not this car. The first generation, carried over for 2016 at 138 hp and sold to retail and fleet buyers",
+     "power": {
+      "na": "The first-generation car sold alongside this one; its figures are on that card"
+     },
+     "weight": {
+      "na": "See the first-generation Cruze card"
+     },
+     "zero60": {
+      "na": "See the first-generation Cruze card"
+     },
+     "mpg": {
+      "na": "See the first-generation Cruze card"
+     }
     }
    ],
    "predecessor": {
@@ -76866,22 +77271,59 @@ const CARS = [
     "mpg": {"na": "Predates EPA fuel economy testing"},
     "built": {"na": "Roughly 700,000 across the 3 model years"},
     "versions": [
-      {
-        "name": "Z/28",
-        "detail": "A 302 V8 built to fit Trans-Am's 305-cubic-inch limit, introduced mid-1967. Rated at 290 hp, and the reason the Camaro was ever taken seriously as a racing car"
+     {
+      "name": "Z/28",
+      "detail": "A 302 V8 built to fit Trans-Am's 305-cubic-inch limit, introduced mid-1967. Rated at 290 hp, and the reason the Camaro was ever taken seriously as a racing car"
+     },
+     {
+      "name": "SS",
+      "detail": "The performance package — 350 or 396, up to the 375-hp L78 big-block",
+      "weight": {
+       "kg": 1450,
+       "lb": 3200,
+       "note": "The published figure is for the body; Chevrolet did not break curb weight out by engine"
       },
-      {
-        "name": "SS",
-        "detail": "The performance package — 350 or 396, up to the 375-hp L78 big-block"
+      "zero60": {
+       "na": "No instrumented period road test sourced for this version"
       },
-      {
-        "name": "RS",
-        "detail": "An appearance package with hidden headlights, and combinable with the SS, which is why RS/SS cars exist and confuse people"
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
       },
-      {
-        "name": "COPO 427",
-        "detail": "Central Office Production Order cars built around the 427, ordered through dealers like Yenko to get a big-block past Chevrolet's own displacement rules"
+      "power": {
+       "na": "No output figure sourced for this version"
       }
+     },
+     {
+      "name": "RS",
+      "detail": "An appearance package with hidden headlights, and combinable with the SS, which is why RS/SS cars exist and confuse people",
+      "power": {
+       "hp": 290,
+       "note": "An appearance or equipment package on the same mechanical car"
+      },
+      "weight": {
+       "kg": 1450,
+       "lb": 3200,
+       "note": "An appearance or equipment package on the same mechanical car"
+      }
+     },
+     {
+      "name": "COPO 427",
+      "detail": "Central Office Production Order cars built around the 427, ordered through dealers like Yenko to get a big-block past Chevrolet's own displacement rules",
+      "weight": {
+       "kg": 1450,
+       "lb": 3200,
+       "note": "The published figure is for the body; Chevrolet did not break curb weight out by engine"
+      },
+      "zero60": {
+       "na": "No instrumented period road test sourced for this version"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
+      },
+      "power": {
+       "na": "No output figure sourced for this version"
+      }
+     }
     ],
     "story": [
       "Chevrolet had no answer to the Mustang for 2 years, and when asked what a Camaro was, a company spokesman reportedly described it as a small vicious animal that eats Mustangs. The car arrived on September 29, 1966 for the 1967 model year, developed on the new F-body platform in about 17 months and shared with the Pontiac Firebird.",
@@ -76931,18 +77373,44 @@ const CARS = [
     "mpg": {"na": "EPA testing began mid-generation and is not comparable across the run"},
     "built": {"na": "GM published no generation total"},
     "versions": [
-      {
-        "name": "Z/28 LT-1",
-        "detail": "Arrived February 26, 1970 — the car collectors call the 1970½. RPO Z28 cost $572.95, about $4,800 in 2026 money, and brought the LT-1 350 at 360 hp gross, and it was the first Z/28 you could order with an automatic"
+     {
+      "name": "Z/28 LT-1",
+      "detail": "Arrived February 26, 1970 — the car collectors call the 1970½. RPO Z28 cost $572.95, about $4,800 in 2026 money, and brought the LT-1 350 at 360 hp gross, and it was the first Z/28 you could order with an automatic"
+     },
+     {
+      "name": "SS 396",
+      "detail": "The 1970 big-block at 350 hp. Two 454s were listed on early spec sheets and in some brochures, and never reached production",
+      "power": {
+       "hp": 350,
+       "note": "The 1970 big-block",
+       "src": ""
       },
-      {
-        "name": "SS 396",
-        "detail": "The 1970 big-block at 350 hp. Two 454s were listed on early spec sheets and in some brochures, and never reached production"
+      "weight": {
+       "kg": 1540,
+       "lb": 3400,
+       "note": "The published figure is for the body; Chevrolet did not break curb weight out by engine"
       },
-      {
-        "name": "1981 Z28",
-        "detail": "A 350 making 175 hp, automatic only. The same badge, 11 years and roughly half the power later"
+      "zero60": {
+       "na": "No instrumented period road test sourced for this version"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
       }
+     },
+     {
+      "name": "1981 Z28",
+      "detail": "A 350 making 175 hp, automatic only. The same badge, 11 years and roughly half the power later",
+      "power": {
+       "hp": 175,
+       "note": "A 350 with the automatic only",
+       "src": ""
+      },
+      "weight": {
+       "kg": 1540,
+       "lb": 3400,
+       "note": "The published figure is for the body; Chevrolet did not break curb weight out by year"
+      }
+     }
     ],
     "story": [
       "The second-generation Camaro arrived halfway through the 1970 model year, in February, which is why collectors call the early cars 1970½. It was longer, lower and far more European-looking than the car it replaced, and the split-bumper front end on the early cars is among the best-resolved shapes General Motors has ever signed off.",
@@ -76992,22 +77460,66 @@ const CARS = [
     "mpg": {"na": "EPA methodology changed during this generation"},
     "built": {"na": "173,000 sold in the United States in 1982 alone"},
     "versions": [
-      {
-        "name": "Z28",
-        "detail": "Motor Trend's Car of the Year for 1982, and the Indianapolis 500 pace car that year. The LG4 305 at 145 hp, or the Cross-Fire injected LU5 at 165"
+     {
+      "name": "Z28",
+      "detail": "Motor Trend's Car of the Year for 1982, and the Indianapolis 500 pace car that year. The LG4 305 at 145 hp, or the Cross-Fire injected LU5 at 165"
+     },
+     {
+      "name": "IROC-Z, from 1985",
+      "detail": "Named for the International Race of Champions series, and the version that defines the decade's idea of a Camaro",
+      "weight": {
+       "kg": 1430,
+       "lb": 3150,
+       "note": "The published figure is for the body; Chevrolet did not break curb weight out by engine"
       },
-      {
-        "name": "IROC-Z, from 1985",
-        "detail": "Named for the International Race of Champions series, and the version that defines the decade's idea of a Camaro"
+      "zero60": {
+       "na": "No instrumented period road test sourced for this version"
       },
-      {
-        "name": "The 350 TPI cars",
-        "detail": "Tuned Port Injection took the generation to 245 hp by the end — a 69 percent gain over where it started"
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
       },
-      {
-        "name": "The 2.5 four",
-        "detail": "Yes, really. The base engine was an Iron Duke 4-cylinder, which is the single most 1982 fact about this car"
+      "power": {
+       "na": "No output figure sourced for this version"
       }
+     },
+     {
+      "name": "The 350 TPI cars",
+      "detail": "Tuned Port Injection took the generation to 245 hp by the end — a 69 percent gain over where it started",
+      "power": {
+       "hp": 245,
+       "note": "Tuned Port Injection",
+       "src": ""
+      },
+      "weight": {
+       "kg": 1430,
+       "lb": 3150,
+       "note": "The published figure is for the body; Chevrolet did not break curb weight out by engine"
+      },
+      "zero60": {
+       "na": "No instrumented period road test sourced for this version"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
+      }
+     },
+     {
+      "name": "The 2.5 four",
+      "detail": "Yes, really. The base engine was an Iron Duke 4-cylinder, which is the single most 1982 fact about this car",
+      "weight": {
+       "kg": 1430,
+       "lb": 3150,
+       "note": "The published figure is for the body; Chevrolet did not break curb weight out by engine"
+      },
+      "zero60": {
+       "na": "No instrumented period road test sourced for this version"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
+      },
+      "power": {
+       "na": "No output figure sourced for this version"
+      }
+     }
     ],
     "story": [
       "The third-generation Camaro went on sale in December 1981 and looked like nothing before it: a wedge with a huge glass hatch, far lighter and more aerodynamic than the heavy second-generation car. It was named Motor Trend's Car of the Year for 1982 and paced the Indianapolis 500 that year.",
@@ -77058,22 +77570,61 @@ const CARS = [
     "mpg": {"na": "EPA methodology from this era is not comparable with current figures"},
     "built": {"na": "GM published no generation total"},
     "versions": [
-      {
-        "name": "Z28 LT1",
-        "detail": "The 1993 car at 275 hp and 325 lb-ft, using the second-generation small-block. A Z28 paced the 1993 Indianapolis 500 and replicas cost $995 extra, about $2,200 in 2026 money"
+     {
+      "name": "Z28 LT1",
+      "detail": "The 1993 car at 275 hp and 325 lb-ft, using the second-generation small-block. A Z28 paced the 1993 Indianapolis 500 and replicas cost $995 extra, about $2,200 in 2026 money"
+     },
+     {
+      "name": "Z28 LS1, from 1998",
+      "detail": "The third-generation small-block arrived, the same engine family as the C5 Corvette, at 305 hp and rising",
+      "power": {
+       "hp": 305,
+       "note": "The third-generation small-block",
+       "src": ""
       },
-      {
-        "name": "Z28 LS1, from 1998",
-        "detail": "The third-generation small-block arrived, the same engine family as the C5 Corvette, at 305 hp and rising"
+      "weight": {
+       "kg": 1540,
+       "lb": 3400,
+       "note": "The published figure is for the body; Chevrolet did not break curb weight out by engine"
       },
-      {
-        "name": "SS",
-        "detail": "Built with SLP, above the Z28, and the quickest version of the generation"
+      "zero60": {
+       "na": "No instrumented period road test sourced for this version"
       },
-      {
-        "name": "35th Anniversary, 2002",
-        "detail": "The send-off, for a nameplate that would then be absent for 8 model years"
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
       }
+     },
+     {
+      "name": "SS",
+      "detail": "Built with SLP, above the Z28, and the quickest version of the generation",
+      "weight": {
+       "kg": 1540,
+       "lb": 3400,
+       "note": "The published figure is for the body; Chevrolet did not break curb weight out by engine"
+      },
+      "zero60": {
+       "na": "No instrumented period road test sourced for this version"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
+      },
+      "power": {
+       "na": "No output figure sourced for this version"
+      }
+     },
+     {
+      "name": "35th Anniversary, 2002",
+      "detail": "The send-off, for a nameplate that would then be absent for 8 model years",
+      "power": {
+       "hp": 275,
+       "note": "An appearance or equipment package on the same mechanical car"
+      },
+      "weight": {
+       "kg": 1540,
+       "lb": 3400,
+       "note": "An appearance or equipment package on the same mechanical car"
+      }
+     }
     ],
     "story": [
       "The fourth-generation Camaro arrived in January 1993 with production moved to Sainte-Thérèse, Quebec, and it did what the third generation had spent a decade climbing toward: it made the Camaro properly quick again. The Z28's LT1 350 made 275 hp, a Z28 paced the Indianapolis 500 that year, and from 1998 the LS1 arrived — the same engine family that transformed the Corvette.",
@@ -77124,34 +77675,95 @@ const CARS = [
     "mpg": {"combined": 19, "unit": "mpg", "kind": "epa", "note": "EPA combined, 6.2 V8"},
     "built": {"na": "GM published no generation total"},
     "versions": [
-      {
-        "name": "SS, LS3",
-        "detail": "426 hp and 420 lb-ft, manual only, with no cylinder deactivation — the engine from the C6 Corvette"
+     {
+      "name": "SS, LS3",
+      "detail": "426 hp and 420 lb-ft, manual only, with no cylinder deactivation — the engine from the C6 Corvette"
+     },
+     {
+      "name": "SS, L99",
+      "detail": "400 hp and 410 lb-ft, automatic only, with Active Fuel Management. A different engine rather than a detuned LS3, which is the detail most listings miss",
+      "power": {
+       "hp": 400,
+       "note": "410 lb-ft"
       },
-      {
-        "name": "SS, L99",
-        "detail": "400 hp and 410 lb-ft, automatic only, with Active Fuel Management. A different engine rather than a detuned LS3, which is the detail most listings miss",
-        "power": {
-          "hp": 400,
-          "note": "410 lb-ft"
-        }
+      "weight": {
+       "kg": 1785,
+       "lb": 3935,
+       "note": "SS with the 6-speed automatic",
+       "src": "https://www.060specs.com/chevrolet/camaro/2014"
       },
-      {
-        "name": "ZL1, 2012–2015",
-        "detail": "The supercharged 6.2 LSA at 580 hp and 556 lb-ft, Magnetic Ride Control and a 7:41 Nürburgring lap — the fastest and most powerful factory Camaro to that point",
-        "power": {
-          "hp": 580,
-          "note": "Supercharged LSA; 556 lb-ft"
-        }
+      "zero60": {
+       "sec": 4.5,
+       "kind": "tested",
+       "note": "The manual SS ran 4.4 sec",
+       "src": "https://www.060specs.com/chevrolet/camaro/2014"
       },
-      {
-        "name": "Z/28, 2014–2015",
-        "detail": "The 7.0-liter LS7 from the C6 Corvette Z06 at 505 hp, in roughly 1,800 road cars. Stripped, track-focused and the most single-minded Camaro ever sold",
-        "power": {
-          "hp": 505,
-          "note": "LS7 7.0-liter; 481 lb-ft"
-        }
+      "mpg": {
+       "combined": 19,
+       "city": 16,
+       "hwy": 25,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.060specs.com/chevrolet/camaro/2014"
       }
+     },
+     {
+      "name": "ZL1, 2012–2015",
+      "detail": "The supercharged 6.2 LSA at 580 hp and 556 lb-ft, Magnetic Ride Control and a 7:41 Nürburgring lap — the fastest and most powerful factory Camaro to that point",
+      "power": {
+       "hp": 580,
+       "note": "Supercharged LSA; 556 lb-ft"
+      },
+      "weight": {
+       "kg": 1869,
+       "lb": 4120,
+       "note": "ZL1 coupe",
+       "src": "https://www.060specs.com/chevrolet/camaro/2014"
+      },
+      "zero60": {
+       "sec": 4.1,
+       "kind": "tested",
+       "note": "Manual; the automatic ran 3.7 sec. Quarter mile 12.4 sec",
+       "src": "https://www.060specs.com/chevrolet/camaro/2014"
+      },
+      "mpg": {
+       "combined": 16,
+       "city": 14,
+       "hwy": 19,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "Manual; the automatic is rated 14 combined",
+       "src": "https://www.060specs.com/chevrolet/camaro/2014"
+      }
+     },
+     {
+      "name": "Z/28, 2014–2015",
+      "detail": "The 7.0-liter LS7 from the C6 Corvette Z06 at 505 hp, in roughly 1,800 road cars. Stripped, track-focused and the most single-minded Camaro ever sold",
+      "power": {
+       "hp": 505,
+       "note": "LS7 7.0-liter; 481 lb-ft"
+      },
+      "weight": {
+       "kg": 1740,
+       "lb": 3837,
+       "note": "The lightest of the fifth-generation V8 cars",
+       "src": "https://www.060specs.com/chevrolet/camaro/2014"
+      },
+      "zero60": {
+       "sec": 3.9,
+       "kind": "tested",
+       "note": "505 hp from the 7.0-liter LS7",
+       "src": "https://www.060specs.com/chevrolet/camaro/2014"
+      },
+      "mpg": {
+       "combined": 15,
+       "city": 13,
+       "hwy": 19,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.060specs.com/chevrolet/camaro/2014"
+      }
+     }
     ],
     "story": [
       "The Camaro came back for 2010 after 8 years away, on General Motors' Zeta platform — the only Zeta car ever built in North America, assembled in Oshawa, Ontario. It was unapologetically retro, enormously heavy, and it sold in numbers that justified the whole exercise.",
@@ -77388,18 +78000,42 @@ const CARS = [
     "mpg": {"na": "Predates EPA testing"},
     "built": {"na": "Roughly 22,000 across the 3 Tri-Five years — a small fraction of Chevrolet's wagon output"},
     "versions": [
-      {
-        "name": "1957 Bel Air Nomad",
-        "detail": "The last and best known of the Tri-Five Nomads, and the one the shape is remembered by"
+     {
+      "name": "1957 Bel Air Nomad",
+      "detail": "The last and best known of the Tri-Five Nomads, and the one the shape is remembered by"
+     },
+     {
+      "name": "1955 Bel Air Nomad",
+      "detail": "The first year, derived from a 1954 Motorama show car that originally wore a Corvette nose",
+      "power": {
+       "na": "Output varied by engine across these years; no single figure applies"
       },
-      {
-        "name": "1955 Bel Air Nomad",
-        "detail": "The first year, derived from a 1954 Motorama show car that originally wore a Corvette nose"
+      "weight": {
+       "na": "Curb weight varied by body and engine across these years; no single figure applies"
       },
-      {
-        "name": "1958–1961",
-        "detail": "The name survived as the Bel Air and Impala wagon counterpart, but the 2-door hardtop wagon body did not"
+      "zero60": {
+       "na": "No period road test sourced for these years"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
       }
+     },
+     {
+      "name": "1958–1961",
+      "detail": "The name survived as the Bel Air and Impala wagon counterpart, but the 2-door hardtop wagon body did not",
+      "power": {
+       "na": "Output varied by engine across these years; no single figure applies"
+      },
+      "weight": {
+       "na": "Curb weight varied by body and engine across these years; no single figure applies"
+      },
+      "zero60": {
+       "na": "No period road test sourced for these years"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
+      }
+     }
     ],
     "story": [
       "The Nomad began as a 1954 Motorama show car — a station wagon with a Corvette front end, which sounds like a committee's bad afternoon and was in fact rather lovely. The reception was strong enough that General Motors approved it for production, and for 1955 the Nomad arrived as the halo model of Chevrolet's wagon line, built on the Bel Air.",
@@ -77493,6 +78129,26 @@ const CARS = [
       "hp": 197,
       "note": "At 6,300 rpm",
       "src": "https://en.wikipedia.org/wiki/Chevrolet_Impala"
+     },
+     "weight": {
+      "kg": 1670,
+      "lb": 3681,
+      "note": "2.5 with the 6-speed automatic",
+      "src": "https://www.060specs.com/chevrolet/impala/2017"
+     },
+     "zero60": {
+      "sec": 8.3,
+      "kind": "tested",
+      "note": "Quarter mile 16.0 sec; another run recorded 8.7",
+      "src": "https://www.060specs.com/chevrolet/impala/2017"
+     },
+     "mpg": {
+      "combined": 25,
+      "city": 22,
+      "hwy": 30,
+      "unit": "mpg",
+      "kind": "epa",
+      "src": "https://driveclean.ca.gov/"
      }
     },
     {
@@ -77502,11 +78158,38 @@ const CARS = [
       "hp": 182,
       "note": "197 hp combined",
       "src": "https://en.wikipedia.org/wiki/Chevrolet_Impala"
+     },
+     "mpg": {
+      "combined": 28,
+      "city": 24,
+      "hwy": 35,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "The mild hybrid, 2.4-liter",
+      "src": "https://driveclean.ca.gov/"
+     },
+     "weight": {
+      "na": "No separate curb weight published for the eAssist"
+     },
+     "zero60": {
+      "na": "No instrumented test sourced for the eAssist"
      }
     },
     {
      "name": "Impala Limited (2014–2016)",
-     "detail": "Not this car. The previous W-body generation, rebadged and sold to fleets only until May 2016"
+     "detail": "Not this car. The previous W-body generation, rebadged and sold to fleets only until May 2016",
+     "power": {
+      "na": "The previous W-body car sold alongside this one; its figures are on that card"
+     },
+     "weight": {
+      "na": "See the W-body Impala card"
+     },
+     "zero60": {
+      "na": "See the W-body Impala card"
+     },
+     "mpg": {
+      "na": "See the W-body Impala card"
+     }
     }
    ],
    "predecessor": {
@@ -77577,22 +78260,58 @@ const CARS = [
     "mpg": {"na": "EPA methodology from this era is not comparable with current figures"},
     "built": {"na": "Among the best-selling nameplates in American history"},
     "versions": [
-      {
-        "name": "1994–1996 Impala SS",
-        "detail": "A Corvette-derived LT1 in a police-chassis Caprice body, usually painted black. The car that made 1990s Chevrolet interesting"
+     {
+      "name": "1994–1996 Impala SS",
+      "detail": "A Corvette-derived LT1 in a police-chassis Caprice body, usually painted black. The car that made 1990s Chevrolet interesting"
+     },
+     {
+      "name": "1958, as a Bel Air trim",
+      "detail": "The Impala arrived as the top-of-the-line Bel Air and became its own model for 1959",
+      "power": {
+       "na": "Output varied by engine across these years; no single figure applies"
       },
-      {
-        "name": "1958, as a Bel Air trim",
-        "detail": "The Impala arrived as the top-of-the-line Bel Air and became its own model for 1959"
+      "weight": {
+       "na": "Curb weight varied by body and engine across these years; no single figure applies"
       },
-      {
-        "name": "The 1960s cars",
-        "detail": "Coupe, sedan, convertible or wagon, with anything from a modest six to a 425-hp big-block. The volume years"
+      "zero60": {
+       "na": "No period road test sourced for these years"
       },
-      {
-        "name": "2000–2020",
-        "detail": "Front-wheel drive, aimed at fleets and families. The same badge and an entirely different intention"
+      "mpg": {
+       "na": "Fuel economy varied across these years; no single EPA rating applies"
       }
+     },
+     {
+      "name": "The 1960s cars",
+      "detail": "Coupe, sedan, convertible or wagon, with anything from a modest six to a 425-hp big-block. The volume years",
+      "power": {
+       "na": "Output varied by engine across these years; no single figure applies"
+      },
+      "weight": {
+       "na": "Curb weight varied by body and engine across these years; no single figure applies"
+      },
+      "zero60": {
+       "na": "No period road test sourced for these years"
+      },
+      "mpg": {
+       "na": "Fuel economy varied across these years; no single EPA rating applies"
+      }
+     },
+     {
+      "name": "2000–2020",
+      "detail": "Front-wheel drive, aimed at fleets and families. The same badge and an entirely different intention",
+      "power": {
+       "na": "Output varied by engine across these years; no single figure applies"
+      },
+      "weight": {
+       "na": "Curb weight varied by body and engine across these years; no single figure applies"
+      },
+      "zero60": {
+       "na": "No period road test sourced for these years"
+      },
+      "mpg": {
+       "na": "Fuel economy varied across these years; no single EPA rating applies"
+      }
+     }
     ],
     "story": [
       "The Impala began in 1958 as the top trim on a Bel Air and became its own model the following year, which is the pattern Chevrolet would repeat with the Malibu and the Caprice: start as a trim, outgrow the parent, replace it.",
@@ -77643,22 +78362,58 @@ const CARS = [
     "mpg": {"na": "EPA methodology changed during the nameplate's life"},
     "built": {"na": "GM published no nameplate total"},
     "versions": [
-      {
-        "name": "El Camino SS",
-        "detail": "The muscle-car version, which at its peak carried the same big-blocks as the Chevelle SS — a cargo bed attached to a street racer"
+     {
+      "name": "El Camino SS",
+      "detail": "The muscle-car version, which at its peak carried the same big-blocks as the Chevelle SS — a cargo bed attached to a street racer"
+     },
+     {
+      "name": "1959–1960",
+      "detail": "Based on the full-size Chevrolet and built for only 2 model years. A car-based pickup rather than a converted truck, and a commercial failure",
+      "power": {
+       "na": "Output varied by engine across these years; no single figure applies"
       },
-      {
-        "name": "1959–1960",
-        "detail": "Based on the full-size Chevrolet and built for only 2 model years. A car-based pickup rather than a converted truck, and a commercial failure"
+      "weight": {
+       "na": "Curb weight varied by body and engine across these years; no single figure applies"
       },
-      {
-        "name": "1964–1967",
-        "detail": "Reintroduced on the mid-size Chevelle platform after a 4-year absence, which is where the idea finally worked"
+      "zero60": {
+       "na": "No period road test sourced for these years"
       },
-      {
-        "name": "1978–1987",
-        "detail": "Downsized onto the G-body and sold to the end, by which point the format had no remaining competitors"
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
       }
+     },
+     {
+      "name": "1964–1967",
+      "detail": "Reintroduced on the mid-size Chevelle platform after a 4-year absence, which is where the idea finally worked",
+      "power": {
+       "na": "Output varied by engine across these years; no single figure applies"
+      },
+      "weight": {
+       "na": "Curb weight varied by body and engine across these years; no single figure applies"
+      },
+      "zero60": {
+       "na": "No period road test sourced for these years"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
+      }
+     },
+     {
+      "name": "1978–1987",
+      "detail": "Downsized onto the G-body and sold to the end, by which point the format had no remaining competitors",
+      "power": {
+       "na": "Output varied by engine across these years; no single figure applies"
+      },
+      "weight": {
+       "na": "Curb weight varied by body and engine across these years; no single figure applies"
+      },
+      "zero60": {
+       "na": "No period road test sourced for these years"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
+      }
+     }
     ],
     "story": [
       "Chevrolet built the first El Camino for 1959 in response to Ford's Ranchero: a full-size Chevrolet with the back half replaced by a cargo bed. It was a car, not a truck, and it was produced for only 2 model years before Chevrolet gave up.",
@@ -77703,22 +78458,60 @@ const CARS = [
     "mpg": {"na": "EPA methodology changed across the nameplate's life"},
     "built": {"na": "GM published no nameplate total"},
     "versions": [
-      {
-        "name": "1970 Monte Carlo SS 454",
-        "detail": "The first year's performance version, with the LS5 big-block under the longest hood Chevrolet had then built"
+     {
+      "name": "1970 Monte Carlo SS 454",
+      "detail": "The first year's performance version, with the LS5 big-block under the longest hood Chevrolet had then built"
+     },
+     {
+      "name": "1978 downsizing",
+      "detail": "Smaller but still a mid-size coupe, on the platform redesignated G-body in 1982",
+      "power": {
+       "na": "Output varied by engine across these years; no single figure applies"
       },
-      {
-        "name": "1978 downsizing",
-        "detail": "Smaller but still a mid-size coupe, on the platform redesignated G-body in 1982"
+      "weight": {
+       "na": "Curb weight varied by body and engine across these years; no single figure applies"
       },
-      {
-        "name": "Monte Carlo SS, 1983–1988",
-        "detail": "The aero-nosed version built to make the shape competitive in NASCAR, and the one enthusiasts want"
+      "zero60": {
+       "na": "No period road test sourced for these years"
       },
-      {
-        "name": "1995–2007",
-        "detail": "Front-wheel drive, which settled the argument about whether the name or the layout mattered more"
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
       }
+     },
+     {
+      "name": "Monte Carlo SS, 1983–1988",
+      "detail": "The aero-nosed version built to make the shape competitive in NASCAR, and the one enthusiasts want",
+      "weight": {
+       "kg": 1720,
+       "lb": 3790,
+       "note": "The published figure is for the body; Chevrolet did not break curb weight out by engine"
+      },
+      "zero60": {
+       "na": "No instrumented period road test sourced for this version"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
+      },
+      "power": {
+       "na": "No output figure sourced for this version"
+      }
+     },
+     {
+      "name": "1995–2007",
+      "detail": "Front-wheel drive, which settled the argument about whether the name or the layout mattered more",
+      "power": {
+       "na": "Output varied by engine across these years; no single figure applies"
+      },
+      "weight": {
+       "na": "Curb weight varied by body and engine across these years; no single figure applies"
+      },
+      "zero60": {
+       "na": "No period road test sourced for these years"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
+      }
+     }
     ],
     "story": [
       "The Monte Carlo arrived for 1970 as Chevrolet's answer to a question the market was asking loudly: what if a family coupe were quiet, comfortable and faintly expensive-looking, without being an actual luxury car? It had a long hood, a short deck and a price far below the Cadillac it was imitating.",
@@ -77765,22 +78558,47 @@ const CARS = [
      "na": "No published production total found"
     },
     "versions": [
-      {
-        "name": "LS6",
-        "detail": "Solid lifters, 11.25:1 compression and an 800-CFM Holley, for 450 hp and 500 lb-ft. The option cost $263.30, about $2,300 in 2026 money"
+     {
+      "name": "LS6",
+      "detail": "Solid lifters, 11.25:1 compression and an 800-CFM Holley, for 450 hp and 500 lb-ft. The option cost $263.30, about $2,300 in 2026 money"
+     },
+     {
+      "name": "LS5",
+      "detail": "The hydraulic-lifter 454 at 360 hp — the other, far more common SS 454, and a much easier car to live with",
+      "power": {
+       "hp": 360,
+       "note": "Hydraulic lifters"
       },
-      {
-        "name": "LS5",
-        "detail": "The hydraulic-lifter 454 at 360 hp — the other, far more common SS 454, and a much easier car to live with",
-        "power": {
-          "hp": 360,
-          "note": "Hydraulic lifters"
-        }
+      "weight": {
+       "kg": 1740,
+       "lb": 3836,
+       "note": "The published figure is for the body; Chevrolet did not break curb weight out by engine"
       },
-      {
-        "name": "RPO Z15",
-        "detail": "The SS Equipment option the 454 required. There is no such thing as an SS 454 that is not a Z15 car, which matters when verifying one"
+      "zero60": {
+       "na": "No instrumented period road test sourced for this version"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
       }
+     },
+     {
+      "name": "RPO Z15",
+      "detail": "The SS Equipment option the 454 required. There is no such thing as an SS 454 that is not a Z15 car, which matters when verifying one",
+      "weight": {
+       "kg": 1740,
+       "lb": 3836,
+       "note": "The published figure is for the body; Chevrolet did not break curb weight out by engine"
+      },
+      "zero60": {
+       "na": "No instrumented period road test sourced for this version"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
+      },
+      "power": {
+       "na": "No output figure sourced for this version"
+      }
+     }
     ],
     "story": [
       "1970 was the peak, and everyone involved seems to have known it. Chevrolet put a 454 in the mid-size Chevelle, and in its most serious form — the solid-lifter, 11.25:1 LS6, ordered under the Z15 SS Equipment option — rated it at 450 hp and 500 lb-ft. That is the highest factory figure General Motors ever gave a mid-size car, and the number every Chevelle conversation eventually returns to.",
@@ -77831,22 +78649,42 @@ const CARS = [
     "mpg": {"na": "EPA testing began mid-production and is not comparable with current methodology"},
     "built": {"na": "Produced in very large numbers at Lordstown, Ohio"},
     "versions": [
-      {
-        "name": "Vega 2300",
-        "detail": "The standard car, named for the engine's displacement in cubic centimeters — a notably un-American way to name an American car"
+     {
+      "name": "Vega 2300",
+      "detail": "The standard car, named for the engine's displacement in cubic centimeters — a notably un-American way to name an American car"
+     },
+     {
+      "name": "Cosworth Vega, 1975–1976",
+      "detail": "A twin-cam 16-valve head developed with Cosworth, electronic fuel injection and black paint with gold striping. About 3,500 were built, and it is the only Vega anyone collects",
+      "power": {
+       "hp": 110,
+       "note": "Twin-cam, fuel-injected"
       },
-      {
-        "name": "Cosworth Vega, 1975–1976",
-        "detail": "A twin-cam 16-valve head developed with Cosworth, electronic fuel injection and black paint with gold striping. About 3,500 were built, and it is the only Vega anyone collects",
-        "power": {
-          "hp": 110,
-          "note": "Twin-cam, fuel-injected"
-        }
+      "weight": {
+       "kg": 1070,
+       "lb": 2360,
+       "note": "The published figure is for the body; Chevrolet did not break curb weight out by engine"
       },
-      {
-        "name": "Kammback wagon",
-        "detail": "The best-looking body, and the one most likely to have dissolved"
+      "zero60": {
+       "na": "No instrumented period road test sourced for this version"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
       }
+     },
+     {
+      "name": "Kammback wagon",
+      "detail": "The best-looking body, and the one most likely to have dissolved",
+      "power": {
+       "hp": 90,
+       "note": "The same engines in the wagon body"
+      },
+      "weight": {
+       "kg": 1070,
+       "lb": 2360,
+       "note": "The same engines in the wagon body"
+      }
+     }
     ],
     "story": [
       "The Vega was supposed to be the answer to imported small cars, and on paper it was clever. An aluminum-block 2.3-liter four, a light body, handsome styling, and a purpose-built plant at Lordstown designed to run faster than any assembly line in America. Motor Trend named it Car of the Year for 1971.",
@@ -77892,18 +78730,39 @@ const CARS = [
     "mpg": {"na": "EPA methodology from this era is not comparable with current figures"},
     "built": {"na": "GM published no nameplate total"},
     "versions": [
-      {
-        "name": "1991–1996 Caprice Classic",
-        "detail": "The rounded body enthusiasts call the whale, and the one that got the LT1 — the basis for the Impala SS"
+     {
+      "name": "1991–1996 Caprice Classic",
+      "detail": "The rounded body enthusiasts call the whale, and the one that got the LT1 — the basis for the Impala SS"
+     },
+     {
+      "name": "1965, as an Impala trim",
+      "detail": "The Caprice arrived as a luxury option on the Impala and became its own series for 1966, repeating the Impala's own history exactly",
+      "power": {
+       "na": "Output varied by engine across these years; no single figure applies"
       },
-      {
-        "name": "1965, as an Impala trim",
-        "detail": "The Caprice arrived as a luxury option on the Impala and became its own series for 1966, repeating the Impala's own history exactly"
+      "weight": {
+       "na": "Curb weight varied by body and engine across these years; no single figure applies"
       },
-      {
-        "name": "9C1 police package",
-        "detail": "The reason so many survive with hard lives and heavy-duty parts. A 9C1 car is a different proposition from a civilian one and should be bought knowingly"
+      "zero60": {
+       "na": "No period road test sourced for these years"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
       }
+     },
+     {
+      "name": "9C1 police package",
+      "detail": "The reason so many survive with hard lives and heavy-duty parts. A 9C1 car is a different proposition from a civilian one and should be bought knowingly",
+      "power": {
+       "hp": 260,
+       "note": "An appearance or equipment package on the same mechanical car"
+      },
+      "weight": {
+       "kg": 1900,
+       "lb": 4190,
+       "note": "An appearance or equipment package on the same mechanical car"
+      }
+     }
     ],
     "story": [
       "The Caprice appeared in 1965 as a luxury trim on the Impala, then became its own series for 1966 — the same trick the Impala had played on the Bel Air a few years earlier. For 3 decades it was Chevrolet's full-size flagship, which in practice meant it was the car that carried American families, American taxi passengers and a great many American police officers.",
@@ -77952,22 +78811,36 @@ const CARS = [
     "mpg": {"na": "EPA methodology from this era is not comparable with current figures"},
     "built": {"na": "Sold in very large numbers in its first year, then collapsed"},
     "versions": [
-      {
-        "name": "Citation",
-        "detail": "The standard car, Chevrolet's first front-wheel-drive compact and the volume version"
+     {
+      "name": "Citation",
+      "detail": "The standard car, Chevrolet's first front-wheel-drive compact and the volume version"
+     },
+     {
+      "name": "X-11",
+      "detail": "The performance version, with a high-output 2.8 V6, firmer suspension and a domed hood. The only Citation with a following",
+      "power": {
+       "hp": 135,
+       "note": "High-output 2.8 V6"
       },
-      {
-        "name": "X-11",
-        "detail": "The performance version, with a high-output 2.8 V6, firmer suspension and a domed hood. The only Citation with a following",
-        "power": {
-          "hp": 135,
-          "note": "High-output 2.8 V6"
-        }
-      },
-      {
-        "name": "Citation II, 1984–1985",
-        "detail": "A renaming exercise after the recalls, which fooled nobody"
+      "weight": {
+       "kg": 1130,
+       "lb": 2500,
+       "note": "A trim or appearance package on the same mechanical car"
       }
+     },
+     {
+      "name": "Citation II, 1984–1985",
+      "detail": "A renaming exercise after the recalls, which fooled nobody",
+      "power": {
+       "hp": 115,
+       "note": "A trim or appearance package on the same mechanical car"
+      },
+      "weight": {
+       "kg": 1130,
+       "lb": 2500,
+       "note": "A trim or appearance package on the same mechanical car"
+      }
+     }
     ],
     "story": [
       "The Citation was General Motors' first front-wheel-drive compact, and when it arrived for 1980 it looked like the future: transverse engine, hatchback practicality, far more interior room than its footprint suggested. Motor Trend made it Car of the Year, and buyers took hundreds of thousands of them in the first year alone.",
@@ -78011,18 +78884,39 @@ const CARS = [
     "mpg": {"na": "EPA methodology changed during this car's life"},
     "built": {"na": "Produced in enormous volume across 23 model years"},
     "versions": [
-      {
-        "name": "Z24",
-        "detail": "The sporting version — V6 early, then a twin-cam 2.4 four — with firmer suspension and body addenda. The only Cavalier anyone chose rather than settled for"
+     {
+      "name": "Z24",
+      "detail": "The sporting version — V6 early, then a twin-cam 2.4 four — with firmer suspension and body addenda. The only Cavalier anyone chose rather than settled for"
+     },
+     {
+      "name": "Convertible",
+      "detail": "Sold across much of the run, and the reason a surprising number survive in warm states",
+      "power": {
+       "hp": 150,
+       "note": "The same engines in the convertible body"
       },
-      {
-        "name": "Convertible",
-        "detail": "Sold across much of the run, and the reason a surprising number survive in warm states"
-      },
-      {
-        "name": "1995 redesign",
-        "detail": "The second generation, which carried the car to 2005 with steadily less development as GM's attention moved elsewhere"
+      "weight": {
+       "kg": 1200,
+       "lb": 2650,
+       "note": "The same engines in the convertible body"
       }
+     },
+     {
+      "name": "1995 redesign",
+      "detail": "The second generation, which carried the car to 2005 with steadily less development as GM's attention moved elsewhere",
+      "power": {
+       "na": "Output varied by engine across these years; no single figure applies"
+      },
+      "weight": {
+       "na": "Curb weight varied by body and engine across these years; no single figure applies"
+      },
+      "zero60": {
+       "na": "No period road test sourced for these years"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
+      }
+     }
     ],
     "story": [
       "The Cavalier arrived in 1982 on General Motors' J-body platform and did a job rather than making an argument. It was cheap, front-wheel drive, available in almost every body style anyone could want, and for long stretches of the 1980s and 1990s it was among the best-selling cars in the United States.",
@@ -78117,6 +79011,20 @@ const CARS = [
       "hp": 250,
       "note": "260 lb-ft",
       "src": "https://en.wikipedia.org/wiki/Chevrolet_Malibu"
+     },
+     "mpg": {
+      "combined": 26,
+      "city": 22,
+      "hwy": 33,
+      "unit": "mpg",
+      "kind": "epa",
+      "src": "https://cdn.dealereprocess.org/cdn/brochures/chevrolet/2017-malibu.pdf"
+     },
+     "weight": {
+      "na": "No separate curb weight published for the 2.0 turbo"
+     },
+     "zero60": {
+      "na": "No instrumented test sourced for the 2.0 turbo"
      }
     },
     {
@@ -78126,11 +79034,51 @@ const CARS = [
       "hp": 182,
       "note": "System output",
       "src": "https://en.wikipedia.org/wiki/Chevrolet_Malibu"
+     },
+     "mpg": {
+      "combined": 46,
+      "city": 49,
+      "hwy": 43,
+      "unit": "mpg",
+      "kind": "epa",
+      "src": "https://cdn.dealereprocess.org/cdn/brochures/chevrolet/2017-malibu.pdf"
+     },
+     "weight": {
+      "na": "No separate curb weight published for the Hybrid"
+     },
+     "zero60": {
+      "na": "No instrumented test sourced for the Hybrid"
      }
     },
     {
      "name": "Redline Edition",
-     "detail": "The blacked-out appearance package, offered on the gasoline cars"
+     "detail": "The blacked-out appearance package, offered on the gasoline cars",
+     "power": {
+      "hp": 163,
+      "note": "A trim or appearance package on the same mechanical car",
+      "src": "https://cdn.dealereprocess.org/cdn/brochures/chevrolet/2017-malibu.pdf"
+     },
+     "weight": {
+      "kg": 1418,
+      "lb": 3126,
+      "note": "A trim or appearance package on the same mechanical car",
+      "src": "https://www.edmunds.com/chevrolet/malibu/2017/features-specs/"
+     },
+     "zero60": {
+      "sec": 9.1,
+      "kind": "estimated",
+      "note": "A trim or appearance package on the same mechanical car",
+      "src": "https://www.carspecs.us/cars/2017/chevrolet/malibu/74235"
+     },
+     "mpg": {
+      "combined": 30,
+      "city": 27,
+      "hwy": 36,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "A trim or appearance package on the same mechanical car",
+      "src": "https://cdn.dealereprocess.org/cdn/brochures/chevrolet/2017-malibu.pdf"
+     }
     }
    ],
    "predecessor": {
@@ -78196,22 +79144,58 @@ const CARS = [
     "mpg": {"na": "EPA methodology changed repeatedly across this nameplate's life"},
     "built": {"na": "GM published no nameplate total"},
     "versions": [
-      {
-        "name": "Malibu SS, 1964–1965",
-        "detail": "The Super Sport package on the upscale Chevelle Malibu, before the SS 396 became its own series. 201 of the 1965 cars got RPO Z16 with a 375-hp 396"
+     {
+      "name": "Malibu SS, 1964–1965",
+      "detail": "The Super Sport package on the upscale Chevelle Malibu, before the SS 396 became its own series. 201 of the 1965 cars got RPO Z16 with a 375-hp 396"
+     },
+     {
+      "name": "1978–1983",
+      "detail": "The Malibu replaced the Chevelle name entirely on the downsized cars, finishing the takeover it had started as a trim level",
+      "power": {
+       "na": "Output varied by engine across these years; no single figure applies"
       },
-      {
-        "name": "1978–1983",
-        "detail": "The Malibu replaced the Chevelle name entirely on the downsized cars, finishing the takeover it had started as a trim level"
+      "weight": {
+       "na": "Curb weight varied by body and engine across these years; no single figure applies"
       },
-      {
-        "name": "1997 revival",
-        "detail": "Front-wheel drive, mid-size, and aimed squarely at the Camry. Competent and anonymous, which was the brief"
+      "zero60": {
+       "na": "No period road test sourced for these years"
       },
-      {
-        "name": "The last ones",
-        "detail": "Production ran to 2026, by which point it was the last Chevrolet sedan standing in a range otherwise made of crossovers and trucks"
+      "mpg": {
+       "na": "Fuel economy varied across these years; no single EPA rating applies"
       }
+     },
+     {
+      "name": "1997 revival",
+      "detail": "Front-wheel drive, mid-size, and aimed squarely at the Camry. Competent and anonymous, which was the brief",
+      "power": {
+       "na": "Output varied by engine across these years; no single figure applies"
+      },
+      "weight": {
+       "na": "Curb weight varied by body and engine across these years; no single figure applies"
+      },
+      "zero60": {
+       "na": "No period road test sourced for these years"
+      },
+      "mpg": {
+       "na": "Fuel economy varied across these years; no single EPA rating applies"
+      }
+     },
+     {
+      "name": "The last ones",
+      "detail": "Production ran to 2026, by which point it was the last Chevrolet sedan standing in a range otherwise made of crossovers and trucks",
+      "power": {
+       "na": "Output varied by engine across these years; no single figure applies"
+      },
+      "weight": {
+       "na": "Curb weight varied by body and engine across these years; no single figure applies"
+      },
+      "zero60": {
+       "na": "No period road test sourced for these years"
+      },
+      "mpg": {
+       "na": "Fuel economy varied across these years; no single EPA rating applies"
+      }
+     }
     ],
     "story": [
       "The Malibu started in 1964 as the upscale trim on the new Chevelle, and the early Malibu SS cars are genuine muscle — the Super Sport package, and from 1965 the 350-hp L79 327, with 201 cars getting the Z16 option and its 375-hp 396. For a few years the word Malibu meant something quick.",
@@ -78334,18 +79318,26 @@ const CARS = [
     "mpg": {"na": "Predates fuel economy testing"},
     "built": {"na": "13,605 in 1915, rising to about 115,000 a year by 1919"},
     "versions": [
-      {
-        "name": "Touring car",
-        "detail": "The volume body, and the one the $490 price — about $15,700 in 2026 money — referred to"
-      },
-      {
-        "name": "With electric starting and lighting",
-        "detail": "A $60 option — about $1,900 in 2026 money — and the difference between the advertised price and what most people paid"
-      },
-      {
-        "name": "Light delivery, from 1918",
-        "detail": "Chevrolet's first light commercial models were built on the 490 passenger-car chassis"
+     {
+      "name": "Touring car",
+      "detail": "The volume body, and the one the $490 price — about $15,700 in 2026 money — referred to"
+     },
+     {
+      "name": "With electric starting and lighting",
+      "detail": "A $60 option — about $1,900 in 2026 money — and the difference between the advertised price and what most people paid",
+      "power": {
+       "hp": 20,
+       "note": "An appearance or equipment package on the same mechanical car"
       }
+     },
+     {
+      "name": "Light delivery, from 1918",
+      "detail": "Chevrolet's first light commercial models were built on the 490 passenger-car chassis",
+      "power": {
+       "hp": 20,
+       "note": "An appearance or equipment package on the same mechanical car"
+      }
+     }
     ],
     "story": [
       "The name was the price, and the price was a weapon. Durant launched the 490 at the New York Motor Show in January 1915 and set it at $490 — about $15,700 in 2026 money — because that was what a Ford Model T touring car cost. Ford's answer was immediate: he cut the Model T to $440, around $14,100 in 2026 money.",
@@ -78398,18 +79390,26 @@ const CARS = [
      "na": "No published production total found"
     },
     "versions": [
-      {
-        "name": "Phaeton",
-        "detail": "The entry point at $525 — about $10,000 in 2026 money"
-      },
-      {
-        "name": "Convertible Landau",
-        "detail": "The top of the range at $725, about $13,800 in 2026 money"
-      },
-      {
-        "name": "The engine",
-        "detail": "The 194 six became the Stovebolt, named for quarter-inch bolts of the kind used on woodstoves. It stayed in production in North America until 1962, and in Brazil until 1979"
+     {
+      "name": "Phaeton",
+      "detail": "The entry point at $525 — about $10,000 in 2026 money"
+     },
+     {
+      "name": "Convertible Landau",
+      "detail": "The top of the range at $725, about $13,800 in 2026 money",
+      "power": {
+       "hp": 46,
+       "note": "An appearance or equipment package on the same mechanical car"
       }
+     },
+     {
+      "name": "The engine",
+      "detail": "The 194 six became the Stovebolt, named for quarter-inch bolts of the kind used on woodstoves. It stayed in production in North America until 1962, and in Brazil until 1979",
+      "power": {
+       "hp": 46,
+       "note": "An appearance or equipment package on the same mechanical car"
+      }
+     }
     ],
     "story": [
       "Chevrolet had not built a six since the Classic Six of 1915. For 1929 it built one again, put it in an ordinary low-priced car, and advertised the result as a six for the price of a four. The claim was close to literal: the AC International cost $10 more than the four-cylinder car it replaced, about $190 in 2026 money.",
@@ -78455,18 +79455,26 @@ const CARS = [
     "mpg": {"na": "Predates EPA testing"},
     "built": {"na": "Production fell sharply with the market; Chevrolet built the car for one model year only"},
     "versions": [
-      {
-        "name": "Sport roadster",
-        "detail": "The open body, with sidemounted spares and wire wheels — the best-looking Confederate and the rarest"
-      },
-      {
-        "name": "Standard and Deluxe",
-        "detail": "Most body styles came both ways, the Deluxe adding trim and equipment"
-      },
-      {
-        "name": "The feature list",
-        "detail": "Synchromesh, four-wheel mechanical brakes, free-wheeling, a counter-balanced crankshaft, a downdraft carburetor and a frame with five cross-members — all borrowed from cars that cost far more"
+     {
+      "name": "Sport roadster",
+      "detail": "The open body, with sidemounted spares and wire wheels — the best-looking Confederate and the rarest"
+     },
+     {
+      "name": "Standard and Deluxe",
+      "detail": "Most body styles came both ways, the Deluxe adding trim and equipment",
+      "power": {
+       "hp": 60,
+       "note": "An appearance or equipment package on the same mechanical car"
       }
+     },
+     {
+      "name": "The feature list",
+      "detail": "Synchromesh, four-wheel mechanical brakes, free-wheeling, a counter-balanced crankshaft, a downdraft carburetor and a frame with five cross-members — all borrowed from cars that cost far more",
+      "power": {
+       "hp": 60,
+       "note": "An appearance or equipment package on the same mechanical car"
+      }
+     }
     ],
     "story": [
       "Chevrolet called the 1932 cars The Great American Value, which was both a slogan and an accurate description of the strategy. The Confederate, or Series BA to use its engineering name, carried synchromesh gears, four-wheel brakes, free-wheeling, a counter-balanced crankshaft and a downdraft carburetor — a list of features that belonged on cars costing several times as much.",
@@ -78578,18 +79586,42 @@ const CARS = [
     "mpg": {"na": "Predates EPA testing"},
     "built": {"na": "Chevrolet reported 1948 production up 3.7 percent as postwar demand ran ahead of supply"},
     "versions": [
-      {
-        "name": "Convertible",
-        "detail": "The body that paced Indianapolis in 1948, with Wilbur Shaw driving"
+     {
+      "name": "Convertible",
+      "detail": "The body that paced Indianapolis in 1948, with Wilbur Shaw driving"
+     },
+     {
+      "name": "Fleetline sub-series",
+      "detail": "The fastback companion: the Sport Master sedan at $1,490 and the 2-door Aero Sedan at $1,435 — about $20,000 and $19,200 in 2026 money",
+      "power": {
+       "na": "Output varied by engine across these years; no single figure applies"
       },
-      {
-        "name": "Fleetline sub-series",
-        "detail": "The fastback companion: the Sport Master sedan at $1,490 and the 2-door Aero Sedan at $1,435 — about $20,000 and $19,200 in 2026 money"
+      "weight": {
+       "na": "Curb weight varied by body and engine across these years; no single figure applies"
       },
-      {
-        "name": "1948 changes",
-        "detail": "A new vertical-bar grille and a new hood ornament and emblem. That was essentially the whole update, because the engineers were working on the 1949 cars"
+      "zero60": {
+       "na": "No period road test sourced for these years"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
       }
+     },
+     {
+      "name": "1948 changes",
+      "detail": "A new vertical-bar grille and a new hood ornament and emblem. That was essentially the whole update, because the engineers were working on the 1949 cars",
+      "power": {
+       "na": "Output varied by engine across these years; no single figure applies"
+      },
+      "weight": {
+       "na": "Curb weight varied by body and engine across these years; no single figure applies"
+      },
+      "zero60": {
+       "na": "No period road test sourced for these years"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
+      }
+     }
     ],
     "story": [
       "When civilian production restarted after the war, nobody needed a new design to sell cars — there were more buyers than vehicles, and warmed-over prewar bodies went out of showrooms as fast as they could be built. The Fleetmaster was Chevrolet's top offering in that market, and for 1948 it got a new grille, a new hood ornament, and almost nothing else, because the real work was going into the 1949 cars.",
@@ -78641,18 +79673,34 @@ const CARS = [
      "na": "No published production total found"
     },
     "versions": [
-      {
-        "name": "Styleline Deluxe Bel Air",
-        "detail": "The only way to get the name in 1950: a pillarless hardtop grouped with the Deluxe Styleline cars, combining features of the convertible and the sport coupe"
-      },
-      {
-        "name": "With Powerglide",
-        "detail": "A $159 option — about $2,130 in 2026 money — and the first automatic transmission in the low-priced field. Deluxe series only"
-      },
-      {
-        "name": "1951–1952",
-        "detail": "Higher, squarer rear fenders across the range, with the usual annual grille and trim changes"
+     {
+      "name": "Styleline Deluxe Bel Air",
+      "detail": "The only way to get the name in 1950: a pillarless hardtop grouped with the Deluxe Styleline cars, combining features of the convertible and the sport coupe"
+     },
+     {
+      "name": "With Powerglide",
+      "detail": "A $159 option — about $2,130 in 2026 money — and the first automatic transmission in the low-priced field. Deluxe series only",
+      "power": {
+       "hp": 105,
+       "note": "The same engine with the optional automatic"
       }
+     },
+     {
+      "name": "1951–1952",
+      "detail": "Higher, squarer rear fenders across the range, with the usual annual grille and trim changes",
+      "power": {
+       "na": "Output varied by engine across these years; no single figure applies"
+      },
+      "weight": {
+       "na": "Curb weight varied by body and engine across these years; no single figure applies"
+      },
+      "zero60": {
+       "na": "No period road test sourced for these years"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
+      }
+     }
     ],
     "story": [
       "Say Bel Air and most people picture a 1957 with fins and a V8. But the name arrived in 1950, and for its first 3 years it meant one specific thing: Chevrolet's 2-door pillarless hardtop, a closed car styled to look like a convertible with the top up. Buick, Cadillac and Oldsmobile had introduced the idea in 1949. Chevrolet was the first to bring it to a price ordinary people paid, and neither Ford nor Chrysler had an answer that year.",
@@ -79107,21 +80155,42 @@ const CARS = [
     "mpg": {"na": "Varies by model year and drive configuration"},
     "built": {"na": "GM published no generation total"},
     "versions": [
-      {
-        "name": "2022 Trax",
-        "detail": "The final year and the strongest: a revised 1.4 turbo at 155 hp and 177 lb-ft, which makes it the most powerful Trax ever sold in the United States",
-        "power": {
-          "hp": 155
-        }
-      },
-      {
-        "name": "2015–2021 Trax",
-        "detail": "The same turbocharged 1.4 in its earlier state of tune, around 138 hp"
-      },
-      {
-        "name": "All-wheel drive",
-        "detail": "Available throughout the generation — and the reason to shop these cars at all, since no second-generation Trax offers it"
+     {
+      "name": "2022 Trax",
+      "detail": "The final year and the strongest: a revised 1.4 turbo at 155 hp and 177 lb-ft, which makes it the most powerful Trax ever sold in the United States",
+      "power": {
+       "hp": 155
       }
+     },
+     {
+      "name": "2015–2021 Trax",
+      "detail": "The same turbocharged 1.4 in its earlier state of tune, around 138 hp",
+      "power": {
+       "hp": 138,
+       "note": "The same turbocharged 1.4 in its earlier state of tune",
+       "src": ""
+      },
+      "zero60": {
+       "sec": 9.3,
+       "kind": "tested",
+       "note": "The same turbocharged 1.4",
+       "src": "https://www.0-60specs.com/chevrolet/trax-0-60-times"
+      }
+     },
+     {
+      "name": "All-wheel drive",
+      "detail": "Available throughout the generation — and the reason to shop these cars at all, since no second-generation Trax offers it",
+      "power": {
+       "hp": 155,
+       "note": "The same turbocharged 1.4"
+      },
+      "zero60": {
+       "sec": 9.3,
+       "kind": "tested",
+       "note": "The same turbocharged 1.4",
+       "src": "https://www.0-60specs.com/chevrolet/trax-0-60-times"
+      }
+     }
     ],
     "story": [
       "The first Trax was built to a price and it showed. Short, tall and narrow inside, it put buyers into a new Chevrolet crossover at the lowest monthly figure the company could manage, and asked nothing of them afterward. Very few people formed an opinion about it.",

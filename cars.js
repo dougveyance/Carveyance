@@ -36449,20 +36449,37 @@ const CARS = [
       "na": "GM published no first-generation Prizm total"
     },
     "versions": [
-      {
-        "name": "Prizm",
-        "power": {"hp": 102, "note": "4A-FE"},
-        "zero60": null,
-        "top": null,
-        "detail": "102 hp 4A-FE; sedan or 5-door hatch"
+     {
+      "name": "Prizm",
+      "power": {
+       "hp": 102,
+       "note": "4A-FE"
       },
-      {
-        "name": "Prizm GSi",
-        "power": {"hp": 130, "note": "4A-GE twin-cam"},
-        "zero60": {"sec": 9.4, "kind": "estimated", "note": "Modeled figure"},
-        "top": {"mph": 117, "kind": "claimed", "note": "Published figure"},
-        "detail": "130 hp 4A-GE twin-cam, the Corolla GT-S engine; about 9.4 s to 60 and 117 mph"
+      "zero60": null,
+      "top": null,
+      "detail": "102 hp 4A-FE; sedan or 5-door hatch"
+     },
+     {
+      "name": "Prizm GSi",
+      "power": {
+       "hp": 130,
+       "note": "4A-GE twin-cam"
+      },
+      "zero60": {
+       "sec": 9.4,
+       "kind": "estimated",
+       "note": "Modeled figure"
+      },
+      "top": {
+       "mph": 117,
+       "kind": "claimed",
+       "note": "Published figure"
+      },
+      "detail": "130 hp 4A-GE twin-cam, the Corolla GT-S engine; about 9.4 s to 60 and 117 mph",
+      "mpg": {
+       "na": "No separate EPA rating sourced for the GSi; the Prizm range is rated 27 combined"
       }
+     }
     ],
     "predecessor": null,
     "successor": {
@@ -37305,20 +37322,66 @@ const CARS = [
       "na": "GM published no Tracker-only totals"
     },
     "versions": [
-      {
-        "name": "Convertible",
-        "detail": "The point of the whole exercise"
+     {
+      "name": "Convertible",
+      "detail": "The point of the whole exercise"
+     },
+     {
+      "name": "Hardtop",
+      "power": {
+       "hp": 80,
+       "note": "Same 1.6"
       },
-      {
-        "name": "Hardtop",
-        "power": {"hp": 80, "note": "Same 1.6"},
-        "detail": "For the practical"
+      "detail": "For the practical",
+      "weight": {
+       "kg": 1188,
+       "lb": 2619,
+       "note": "1997 2-wheel-drive 4-door hardtop",
+       "src": "https://www.automobile-catalog.com/car/1997/481715/geo_tracker_2wd_hardtop.html"
       },
-      {
-        "name": "2WD",
-        "power": {"hp": 80, "note": "Same 1.6"},
-        "detail": "The boulevard version, lighter and cheaper"
+      "zero60": {
+       "sec": 10.9,
+       "kind": "tested",
+       "note": "1997 4-door hardtop LSi, 95 hp from the 1.6",
+       "src": "https://www.carspecs.us/cars/1997/geo/tracker/70132"
+      },
+      "mpg": {
+       "combined": 25,
+       "city": 24,
+       "hwy": 26,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.carspecs.us/cars/1997/geo/tracker/70132"
       }
+     },
+     {
+      "name": "2WD",
+      "power": {
+       "hp": 80,
+       "note": "Same 1.6"
+      },
+      "detail": "The boulevard version, lighter and cheaper",
+      "weight": {
+       "kg": 1104,
+       "lb": 2434,
+       "note": "1996 2-wheel-drive hardtop, lighter than the 4-wheel-drive car",
+       "src": "https://www.automobile-catalog.com/car/1996/481595/geo_tracker_2wd_hardtop.html"
+      },
+      "zero60": {
+       "sec": 10.9,
+       "kind": "tested",
+       "note": "2-wheel-drive 4-door, 95 hp",
+       "src": "https://www.carspecs.us/cars/1997/geo/tracker/70132"
+      },
+      "mpg": {
+       "combined": 25,
+       "city": 24,
+       "hwy": 26,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.automobile-catalog.com/car/1996/481595/geo_tracker_2wd_hardtop.html"
+      }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -40357,40 +40420,46 @@ const CARS = [
       "src": "https://www.volvocars.com/us/cars/legacy-models/p1800/"
     },
     "versions": [
-      {
-        "name": "P1800 / 1800S",
-        "detail": "1961–1969; 100 hp, Jensen then Sweden",
-        "specsFor": "1961 P1800"
+     {
+      "name": "P1800 / 1800S",
+      "detail": "1961–1969; 100 hp, Jensen then Sweden",
+      "specsFor": "1961 P1800"
+     },
+     {
+      "name": "1800E",
+      "detail": "1970–1972; Bosch injection, 4-wheel discs",
+      "power": {
+       "hp": 130,
+       "note": "Injected B20E"
       },
-      {
-        "name": "1800E",
-        "detail": "1970–1972; Bosch injection, 4-wheel discs",
-        "power": {
-          "hp": 130,
-          "note": "Injected B20E"
-        }
-      },
-      {
-        "name": "1800ES",
-        "detail": "1972–1973; the glass-tailed shooting brake; 8,078 built",
-        "power": {
-          "hp": 125,
-          "note": "B20F"
-        },
-        "weight": {
-          "kg": 1270,
-          "lb": 2795
-        },
-        "top": {
-          "mph": 112,
-          "kind": "claimed",
-          "note": "Volvo's figure"
-        },
-        "built": {
-          "count": 8078,
-          "note": "1972–1973"
-        }
+      "weight": {
+       "kg": 1175,
+       "lb": 2590,
+       "note": "Bosch injection added weight; 130 gross hp, 120 hp DIN",
+       "src": "https://ateupwithmotor.com/model-histories/volvo-p1800-history/4/"
       }
+     },
+     {
+      "name": "1800ES",
+      "detail": "1972–1973; the glass-tailed shooting brake; 8,078 built",
+      "power": {
+       "hp": 125,
+       "note": "B20F"
+      },
+      "weight": {
+       "kg": 1270,
+       "lb": 2795
+      },
+      "top": {
+       "mph": 112,
+       "kind": "claimed",
+       "note": "Volvo's figure"
+      },
+      "built": {
+       "count": 8078,
+       "note": "1972–1973"
+      }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -52349,22 +52418,62 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Volvo_Amazon"
     },
     "versions": [
-      {
-        "name": "122S",
-        "detail": "Twin-carburetor version; the US model"
+     {
+      "name": "122S",
+      "detail": "Twin-carburetor version; the US model"
+     },
+     {
+      "name": "121",
+      "detail": "Single-carburetor base car",
+      "power": {
+       "hp": 81,
+       "note": "Single-carburetor B20A, 82 PS; a 100-PS version was also offered",
+       "src": "https://www.carfolio.com/volvo-123-gt-400444"
       },
-      {
-        "name": "121",
-        "detail": "Single-carburetor base car"
+      "weight": {
+       "kg": 1070,
+       "lb": 2359,
+       "note": "2-door saloon",
+       "src": "https://www.carfolio.com/volvo-123-gt-400444"
       },
-      {
-        "name": "123GT",
-        "detail": "Late sporting 2-door with the high-compression B18"
-      },
-      {
-        "name": "Wagon (220 series)",
-        "detail": "5-door wagon added in 1962"
+      "zero60": {
+       "na": "No instrumented period test sourced for the single-carburetor 121"
       }
+     },
+     {
+      "name": "123GT",
+      "detail": "Late sporting 2-door with the high-compression B18",
+      "power": {
+       "hp": 115,
+       "note": "High-compression B18B at 6,000 rpm, 112 lb-ft",
+       "src": "https://www.encycarpedia.com/us/volvo/67-123gt-amazon-sedan"
+      },
+      "weight": {
+       "kg": 1100,
+       "lb": 2425,
+       "note": "2-door",
+       "src": "https://www.encycarpedia.com/us/volvo/67-123gt-amazon-sedan"
+      },
+      "zero60": {
+       "sec": 11.1,
+       "kind": "tested",
+       "note": "Top speed 106 mph, 20 mpg",
+       "src": "https://www.encycarpedia.com/us/volvo/67-123gt-amazon-sedan"
+      }
+     },
+     {
+      "name": "Wagon (220 series)",
+      "detail": "5-door wagon added in 1962",
+      "power": {
+       "na": "A body, not an engine: the wagon took the same B18 and B20 fours as the saloons"
+      },
+      "weight": {
+       "na": "Volvo published no separate figure for the 220 wagon; the saloon is about 2,400 lb"
+      },
+      "zero60": {
+       "na": "No instrumented period test sourced for the wagon"
+      }
+     }
     ],
     "predecessor": {
       "name": "Volvo PV444/544",
@@ -55675,26 +55784,84 @@ const CARS = [
       "src": "https://www.panthercarclub.com/PCC_panther_car_history.php"
     },
     "versions": [
-      {
-        "name": "2.8 and 2.8i",
-        "detail": "Ford V6, carbureted and later fuel-injected"
+     {
+      "name": "2.8 and 2.8i",
+      "detail": "Ford V6, carbureted and later fuel-injected"
+     },
+     {
+      "name": "1.6",
+      "detail": "Ford CVH 4-cylinder with a 4-speed manual",
+      "power": {
+       "hp": 95,
+       "note": "Ford CVH, 96 PS DIN at 6,000 rpm; later cars were rated 92 hp",
+       "src": "https://www.automobile-catalog.com/car/1985/2552030/panther_kallista_1_6.html"
       },
-      {
-        "name": "1.6",
-        "detail": "Ford CVH 4-cylinder with a 4-speed manual"
+      "weight": {
+       "kg": 900,
+       "lb": 1984,
+       "note": "The lightest Kallista",
+       "src": "https://www.automobile-catalog.com/car/1985/2552030/panther_kallista_1_6.html"
       },
-      {
-        "name": "2.9i",
-        "detail": "Later Ford V6, manual or automatic"
+      "zero60": {
+       "sec": 9.5,
+       "kind": "estimated",
+       "note": "Not an instrumented run; published estimates run from 9.3 to 10.3 sec",
+       "src": "https://www.automobile-catalog.com/car/1985/2552030/panther_kallista_1_6.html"
       },
-      {
-        "name": "2.3 (US)",
-        "detail": "Ford 4-cylinder for US export from 1985"
-      },
-      {
-        "name": "SsangYong Kallista",
-        "detail": "Korean-built 1991–1993, fiberglass body on a wider chassis"
+      "mpg": {
+       "na": "Never EPA-rated in this form; European figures for the range run from 16 to 23 mpg US"
       }
+     },
+     {
+      "name": "2.9i",
+      "detail": "Later Ford V6, manual or automatic",
+      "power": {
+       "hp": 148,
+       "note": "Ford Cologne V6, 150 PS; the 2.8 before it made the same",
+       "src": "https://en.wikipedia.org/wiki/Panther_Kallista"
+      },
+      "weight": {
+       "na": "Panther built the Kallista in small numbers and published no figure for this version; the 2.8 V6 car is about 2,127 lb"
+      },
+      "zero60": {
+       "na": "No instrumented run sourced for the 2.9i; the 2.8 V6 is quoted at 7.5 sec"
+      },
+      "mpg": {
+       "na": "Never EPA-rated; European figures for the range run from 16 to 23 mpg US"
+      }
+     },
+     {
+      "name": "2.3 (US)",
+      "detail": "Ford 4-cylinder for US export from 1985",
+      "power": {
+       "na": "Panther published no rating for the US 2.3; the Ford four it used was rated below the 1.6 CVH in European trim"
+      },
+      "weight": {
+       "na": "Panther built the Kallista in small numbers and published no figure for this version; the 2.8 V6 car is about 2,127 lb"
+      },
+      "zero60": {
+       "na": "No instrumented run sourced for the US 2.3"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for the US 2.3, which was sold in very small numbers"
+      }
+     },
+     {
+      "name": "SsangYong Kallista",
+      "detail": "Korean-built 1991–1993, fiberglass body on a wider chassis",
+      "power": {
+       "na": "SsangYong built only the 2.0 DOHC four and the 2.9i V6, and published no ratings of its own"
+      },
+      "weight": {
+       "na": "Only 77 were built, on a wider chassis with a GKN Salisbury axle, and no curb weight was published"
+      },
+      "zero60": {
+       "na": "No instrumented run published for the 77 Korean-built cars"
+      },
+      "mpg": {
+       "na": "Never sold new in the US and so never EPA-rated"
+      }
+     }
     ],
     "predecessor": {
       "name": "Panther Lima",
@@ -57099,34 +57266,79 @@ const CARS = [
       "na": "GM and Isuzu published no Storm total"
     },
     "versions": [
-      {
-        "name": "GSi 1.6",
-        "detail": "1990–1991; 130-hp twin-cam 1.6"
+     {
+      "name": "GSi 1.6",
+      "detail": "1990–1991; 130-hp twin-cam 1.6"
+     },
+     {
+      "name": "Storm",
+      "detail": "95-hp 1.6 SOHC (90 hp for 1993)",
+      "power": {
+       "hp": 95,
+       "note": "1.6 SOHC"
       },
-      {
-        "name": "Storm",
-        "detail": "95-hp 1.6 SOHC (90 hp for 1993)",
-        "power": {
-          "hp": 95,
-          "note": "1.6 SOHC"
-        }
+      "weight": {
+       "kg": 1035,
+       "lb": 2282,
+       "note": "Base 1.6 liftback",
+       "src": "https://en.wikipedia.org/wiki/Geo_Storm"
       },
-      {
-        "name": "GSi 1.8",
-        "detail": "1992–1993; 140-hp twin-cam 1.8",
-        "power": {
-          "hp": 140,
-          "note": "1.8 DOHC"
-        }
+      "zero60": {
+       "sec": 8.5,
+       "kind": "tested",
+       "note": "1990 GSi 1.6; quarter mile 16.6 sec",
+       "src": "https://www.zeroto60times.com/vehicle-make/geo-0-60-mph-times/"
       },
-      {
-        "name": "Wagonback",
-        "detail": "1991–1992; squared-off rear, base engine only",
-        "power": {
-          "hp": 95,
-          "note": "1.6 SOHC"
-        }
+      "mpg": {
+       "na": "No EPA rating sourced for the 95-hp 1.6; the 140-hp GSi is rated 26 combined"
       }
+     },
+     {
+      "name": "GSi 1.8",
+      "detail": "1992–1993; 140-hp twin-cam 1.8",
+      "power": {
+       "hp": 140,
+       "note": "1.8 DOHC"
+      },
+      "weight": {
+       "kg": 1085,
+       "lb": 2392,
+       "note": "1992 GSi 1.8 manual; 1993 cars are listed at 2,469 lb",
+       "src": "https://www.carspecs.us/cars/1992/geo/storm/421"
+      },
+      "zero60": {
+       "sec": 7.6,
+       "kind": "tested",
+       "note": "1992 GSi 1.8 manual; published times for the 1.8 run from 7.1 to 8.6 sec",
+       "src": "https://www.carspecs.us/cars/1992/geo/storm/421"
+      },
+      "mpg": {
+       "combined": 26,
+       "city": 23,
+       "hwy": 31,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "1992 GSi; 1993 cars are rated 21 city and 29 highway",
+       "src": "https://www.automobile-catalog.com/car/1992/477545/geo_storm_gsi.html"
+      }
+     },
+     {
+      "name": "Wagonback",
+      "detail": "1991–1992; squared-off rear, base engine only",
+      "power": {
+       "hp": 95,
+       "note": "1.6 SOHC"
+      },
+      "weight": {
+       "na": "Isuzu published no separate figure for the Wagonback; the base liftback is 2,282 lb"
+      },
+      "zero60": {
+       "na": "No instrumented run sourced for the Wagonback, which came with the base engine only"
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for the Wagonback"
+      }
+     }
     ],
     "predecessor": {
       "name": "Geo Spectrum",
@@ -57932,22 +58144,96 @@ const CARS = [
       "na": "Peugeot published no Mi16 total"
     },
     "versions": [
-      {
-        "name": "Mi16 (1988–1992)",
-        "detail": "The 1.9-liter XU9J4, 160 PS (158 hp) without a catalyst"
+     {
+      "name": "Mi16 (1988–1992)",
+      "detail": "The 1.9-liter XU9J4, 160 PS (158 hp) without a catalyst"
+     },
+     {
+      "name": "Mi16, US market (1989–1991)",
+      "detail": "Catalyzed 1.9-liter, 150 hp, 5-speed manual only",
+      "power": {
+       "hp": 150,
+       "note": "Catalyzed 1,905 cc XU9J4, 152 PS SAE net and 131 lb-ft",
+       "src": "https://www.automobile-catalog.com/make/peugeot/405/405_mi16/1989.html"
       },
-      {
-        "name": "Mi16, US market (1989–1991)",
-        "detail": "Catalyzed 1.9-liter, 150 hp, 5-speed manual only"
+      "weight": {
+       "kg": 1225,
+       "lb": 2700,
+       "note": "As weighed by Car and Driver",
+       "src": "https://fastestlaps.com/models/peugeot-405-mi16-cat"
       },
-      {
-        "name": "Mi16x4 (1990–1992)",
-        "detail": "Permanent 4-wheel drive, Torsen rear differential and hydropneumatic rear suspension"
+      "zero60": {
+       "sec": 9.5,
+       "kind": "tested",
+       "note": "Car and Driver test of the 1989 US car",
+       "src": "https://fastestlaps.com/models/peugeot-405-mi16-cat"
       },
-      {
-        "name": "Mi16 phase 2 (1992–1995)",
-        "detail": "The 2.0-liter XU10J4, 155 PS (153 hp)"
+      "mpg": {
+       "combined": 20,
+       "city": 18,
+       "hwy": 22,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "Published figures for the catalyzed car run from 18 to 22 mpg",
+       "src": "https://fastestlaps.com/models/peugeot-405-mi16-cat"
       }
+     },
+     {
+      "name": "Mi16x4 (1990–1992)",
+      "detail": "Permanent 4-wheel drive, Torsen rear differential and hydropneumatic rear suspension",
+      "power": {
+       "hp": 158,
+       "note": "160 PS from the XU9J4, 178 Nm",
+       "src": "https://www.ultimatespecs.com/car-specs/Peugeot/2013/Peugeot-405-MI-16-X4.html"
+      },
+      "weight": {
+       "kg": 1240,
+       "lb": 2734,
+       "note": "Four-wheel drive added about 130 lb over the front-driver",
+       "src": "https://www.ultimatespecs.com/car-specs/Peugeot/2013/Peugeot-405-MI-16-X4.html"
+      },
+      "zero60": {
+       "sec": 9.8,
+       "kind": "claimed",
+       "note": "0-100 km/h; top speed 215 km/h (134 mph)",
+       "src": "https://www.ultimatespecs.com/car-specs/Peugeot/2013/Peugeot-405-MI-16-X4.html"
+      },
+      "mpg": {
+       "combined": 25,
+       "unit": "mpg",
+       "kind": "estimated",
+       "note": "European cycle, not an EPA rating",
+       "src": "https://www.ultimatespecs.com/car-specs/Peugeot/2013/Peugeot-405-MI-16-X4.html"
+      }
+     },
+     {
+      "name": "Mi16 phase 2 (1992–1995)",
+      "detail": "The 2.0-liter XU10J4, 155 PS (153 hp)",
+      "power": {
+       "hp": 150,
+       "note": "1,998 cc XU10J4, 152 PS ECE and 135 lb-ft",
+       "src": "https://www.automobile-catalog.com/make/peugeot/405/405_mi16/1995.html"
+      },
+      "weight": {
+       "kg": 1180,
+       "lb": 2601,
+       "note": "Phase 2 saloon",
+       "src": "https://www.automobile-catalog.com/make/peugeot/405/405_mi16/1995.html"
+      },
+      "zero60": {
+       "sec": 8.9,
+       "kind": "claimed",
+       "note": "0-100 km/h, Peugeot's figure; top speed 215 km/h (134 mph)",
+       "src": "https://www.automobile-catalog.com/make/peugeot/405/405_mi16/1995.html"
+      },
+      "mpg": {
+       "combined": 26,
+       "unit": "mpg",
+       "kind": "estimated",
+       "note": "European cycle, not an EPA rating; the phase 2 was never sold new in the US",
+       "src": "https://www.automobile-catalog.com/make/peugeot/405/405_mi16/1995.html"
+      }
+     }
     ],
     "predecessor": null,
     "successor": {
@@ -84135,25 +84421,89 @@ const CARS = [
     },
     "built": {"na": "Produced in comparatively small numbers against established rivals"},
     "versions": [
-      {
-        "name": "Grand Touring",
-        "detail": "The volume performance trim, and the one that made Lucid's range figures famous"
+     {
+      "name": "Grand Touring",
+      "detail": "The volume performance trim, and the one that made Lucid's range figures famous"
+     },
+     {
+      "name": "Dream Edition",
+      "detail": "The launch car, limited and fully equipped",
+      "power": {
+       "hp": 1111,
+       "note": "Dream Edition Performance; the Dream Edition Range traded output for distance",
+       "src": "https://en.wikipedia.org/wiki/Lucid_Air"
       },
-      {
-        "name": "Dream Edition",
-        "detail": "The launch car, limited and fully equipped"
+      "weight": {
+       "na": "Lucid published no separate figure for the 520-car launch edition; the Grand Touring it is based on is 5,204 lb"
       },
-      {
-        "name": "Sapphire",
-        "detail": "Tri-motor, rated at 1,234 hp, and among the quickest 4-door cars ever sold",
-        "power": {
-          "hp": 1234
-        }
+      "zero60": {
+       "sec": 2.5,
+       "kind": "claimed",
+       "note": "Dream Edition Performance",
+       "src": "https://en.wikipedia.org/wiki/Lucid_Air"
       },
-      {
-        "name": "Pure and Touring",
-        "detail": "The lower trims, which brought the entry price down substantially"
+      "mpg": {
+       "na": "No separate EPA rating sourced for the launch edition; the Grand Touring is rated 123 MPGe"
       }
+     },
+     {
+      "name": "Sapphire",
+      "detail": "Tri-motor, rated at 1,234 hp, and among the quickest 4-door cars ever sold",
+      "power": {
+       "hp": 1234
+      },
+      "weight": {
+       "kg": 2420,
+       "lb": 5336,
+       "note": "Lucid's own figure for the tri-motor car",
+       "src": "https://lucidmotors.com/media/document/lucid-air-sapphire-technical-specs-2024.pdf"
+      },
+      "zero60": {
+       "sec": 1.89,
+       "kind": "claimed",
+       "note": "Quarter mile 8.95 sec at 158 mph, top speed 205 mph, 1,430 lb-ft",
+       "src": "https://lucidmotors.com/media/document/lucid-air-sapphire-technical-specs-2024.pdf"
+      },
+      "mpg": {
+       "combined": 105,
+       "city": 108,
+       "hwy": 101,
+       "unit": "MPGe",
+       "kind": "epa",
+       "note": "427 miles of EPA range",
+       "src": "https://www.kbb.com/lucid/air/2026/specs"
+      }
+     },
+     {
+      "name": "Pure and Touring",
+      "detail": "The lower trims, which brought the entry price down substantially",
+      "power": {
+       "hp": 430,
+       "note": "Pure, rear-wheel drive; the dual-motor Touring makes 620 hp",
+       "src": "https://www.kbb.com/lucid/air/2026/specs"
+      },
+      "weight": {
+       "kg": 2070,
+       "lb": 4564,
+       "note": "Pure; the Touring is 5,009 lb",
+       "src": "https://www.kbb.com/lucid/air/2026/specs"
+      },
+      "zero60": {
+       "sec": 4.5,
+       "kind": "claimed",
+       "note": "Pure; the Touring claims 3.4 sec",
+       "src": "https://www.kbb.com/lucid/air/2026/specs"
+      },
+      "mpg": {
+       "combined": 146,
+       "city": 149,
+       "hwy": 142,
+       "unit": "MPGe",
+       "kind": "epa",
+       "note": "Pure, with 420 miles of range; the Touring is 134 MPGe and 431 miles",
+       "src": "https://www.kbb.com/lucid/air/2026/specs"
+      }
+     }
     ],
     "story": [
       "Lucid's engineering argument was efficiency rather than battery size. By making the motors, inverters and power electronics unusually compact and unusually efficient, the Air extracted more range from a given pack than anything else on sale, and for a period it held the longest EPA range rating of any electric car.",

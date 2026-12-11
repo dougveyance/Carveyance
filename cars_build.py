@@ -244,13 +244,31 @@ VKEYS = ("power", "weight", "zero60", "top", "mpg")
 
 def version_cars(c):
     """One car dict per engine version. The first version is the car's own figures, which it can override;
-    later versions show a dash for any figure they don't give. Built is the same for every version."""
+    later versions show a dash for any figure they don't give. Built is the same for every version.
+
+    A later version never inherits the card's *number* — that figure belongs to the car the card's
+    specsFor line names. It does inherit the card's explanation when the card has one, so a stat that
+    is unpublished for the whole car says why on every engine tab instead of reading "Not on record"."""
     vs = c.get("versions") or []
     out = []
     for i, v in enumerate(vs):
         vc = dict(c)
         for k in VKEYS:
-            vc[k] = v[k] if k in v else (c.get(k) if i == 0 else None)
+            if k in v:
+                vc[k] = v[k]
+            elif i == 0:
+                vc[k] = c.get(k)
+            else:
+                cv = c.get(k)
+                if isinstance(cv, dict) and "na" in cv:
+                    vc[k] = cv
+                elif cv:
+                    # The card has a figure, but it belongs to the version specsFor names.
+                    # Say that plainly rather than "Not on record", which claims the number
+                    # does not exist anywhere.
+                    vc[k] = {"na": "No separate figure for this version"}
+                else:
+                    vc[k] = None
         if "built" in v:
             vc["built"] = v["built"]
         vc["specsFor"] = v.get("specsFor") or (c.get("specsFor", "") if i == 0 else "")

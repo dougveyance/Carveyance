@@ -64325,11 +64325,47 @@ const CARS = [
       "hp": 138,
       "note": "125 lb-ft at 3,800 rpm",
       "src": "https://www.edmunds.com/chevrolet/sonic/2017/trims/"
+     },
+     "weight": {
+      "kg": 1287,
+      "lb": 2837,
+      "note": "2017 Sonic sedan with the automatic. The LT hatchback is 2,894 lb",
+      "src": "https://www.carspecs.us/cars/2017/chevrolet/sonic/74307"
+     },
+     "zero60": {
+      "sec": 9.4,
+      "kind": "estimated",
+      "note": "Sedan with the 6-speed automatic. No instrumented magazine test sourced",
+      "src": "https://www.carspecs.us/cars/2017/chevrolet/sonic/74307"
+     },
+     "mpg": {
+      "combined": 28,
+      "city": 24,
+      "hwy": 34,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "1.8 with the automatic. The 5-speed manual is rated 30 combined (26 city, 35 highway)",
+      "src": "https://www.fueleconomy.gov/feg/noframes/37903.shtml"
      }
     },
     {
      "name": "Hatchback",
-     "detail": "The more useful body. LT and Premier at the end"
+     "detail": "The more useful body. LT and Premier at the end",
+     "weight": {
+      "kg": 1313,
+      "lb": 2894,
+      "note": "LT hatchback with the 1.8. The 1.4 turbo Premier hatchback is 2,915 lb",
+      "src": "https://www.kbb.com/chevrolet/sonic/2017/specs"
+     },
+     "mpg": {
+      "combined": 28,
+      "city": 24,
+      "hwy": 34,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "LT hatchback with the 1.8. The 1.4 turbo Premier hatchback is rated 30 combined",
+      "src": "https://www.kbb.com/chevrolet/sonic/2017/specs"
+     }
     },
     {
      "name": "RS",

@@ -73015,6 +73015,122 @@ const CARS = [
    ]
   },
   {
+   "id": "chevrolet-cruze-2nd-gen",
+   "family": null,
+   "name": "Chevrolet Cruze (2016–2019)",
+   "aka": [
+    "Cruze LS",
+    "Cruze LT",
+    "Cruze Premier",
+    "Cruze RS",
+    "Cruze Diesel",
+    "Cruze Hatchback"
+   ],
+   "make": "Chevrolet",
+   "maker": "General Motors (Lordstown, Ohio; Ramos Arizpe, Mexico)",
+   "country": "United States",
+   "years": "2016–2019",
+   "start": 2016,
+   "end": 2019,
+   "shop": null,
+   "body": "4-door compact sedan; 5-door hatchback from 2017",
+   "engine": "1.4-liter turbo four; 1.6-liter turbodiesel four",
+   "drive": "Front-wheel drive",
+   "gearbox": "6-speed manual or automatic; 9-speed automatic on the diesel",
+   "specsFor": "2017 Cruze Premier, 1.4 turbo",
+   "power": {
+    "hp": 153,
+    "note": "1.4 turbo, with 177 lb-ft; the 1.6 diesel makes 137 hp and 240 lb-ft",
+    "src": "https://en.wikipedia.org/wiki/Chevrolet_Cruze"
+   },
+   "weight": {
+    "na": "No sourced curb weight; the redesign shed over 250 lb against the first generation"
+   },
+   "zero60": {
+    "sec": 8.0,
+    "kind": "estimated",
+    "note": "Down from about 9 seconds for the first generation",
+    "src": "https://gmauthority.com/blog/gm/chevrolet/cruze/"
+   },
+   "top": {
+    "na": "No manufacturer limiter figure published"
+   },
+   "mpg": {
+    "combined": 35,
+    "unit": "mpg",
+    "kind": "tested",
+    "note": "CarGurus averaged 35 mpg in a 2016 test; highway ratings approach 40",
+    "src": "https://jobs.cargurus.com/research/articles/chevrolet-cruze-buying-guide"
+   },
+   "built": {
+    "na": "No sourced second-generation production total"
+   },
+   "versions": [
+    {
+     "name": "1.4 turbo gasoline",
+     "detail": "153 hp and 177 lb-ft, the mainstream engine, every year",
+     "power": {
+      "hp": 153,
+      "note": "177 lb-ft",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Cruze"
+     }
+    },
+    {
+     "name": "1.6 turbodiesel",
+     "detail": "137 hp and 240 lb-ft, 2017–2019, with a 9-speed automatic or a 6-speed manual",
+     "power": {
+      "hp": 137,
+      "note": "240 lb-ft",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Cruze"
+     }
+    },
+    {
+     "name": "Hatchback",
+     "detail": "Joined for 2017. A tall opening and folding rear seat the sedan's trunk cannot match"
+    },
+    {
+     "name": "2019 facelift",
+     "detail": "Revised fascias, new wheels, newer infotainment. The manual was dropped"
+    },
+    {
+     "name": "Cruze Limited (2016)",
+     "detail": "Not this car. The first generation, carried over for 2016 at 138 hp and sold to retail and fleet buyers"
+    }
+   ],
+   "predecessor": {
+    "name": "Chevrolet Cruze (2011–2015)",
+    "id": null
+   },
+   "successor": null,
+   "alongside": [
+    {
+     "name": "Buick Verano",
+     "id": null
+    }
+   ],
+   "quick": "The compact Chevrolet that left just as it got interesting: 250 lb lighter than the car before it, available as a genuinely useful hatchback from 2017, and briefly with a 240-lb-ft diesel. The last one was built at Lordstown on March 6, 2019.",
+   "story": [
+    "The second-generation Cruze launched in May 2016 on GM's D2XX platform, and the engineering was real: relentless re-engineering pared over 250 lb off the car, dropping 0-60 from about 9 seconds to about 8 and pushing highway economy toward 40 mpg. The 1.4-liter turbo gasoline four makes 153 hp and 177 lb-ft through a 6-speed manual or automatic. For 2017 a 5-door hatchback joined the sedan, and so did an Opel-sourced 1.6-liter turbodiesel making 137 hp and 240 lb-ft, with a 9-speed automatic unique to diesel models. Sedans came from Lordstown, Ohio; hatchbacks from Ramos Arizpe, Mexico.",
+    "For 2016 Chevrolet sold 2 different Cruzes at once: this car, and the first generation carried over as the Cruze Limited at 138 hp, available to retail as well as fleet customers. The 2019 facelift brought revised fascias, new wheels and newer infotainment, and dropped the manual. Then Chevrolet left the segment: the last North American Cruze rolled off the Lordstown line on March 6, 2019, and today no American automaker sells a small car as a traditional sedan. In reliability terms the second generation has performed better than average, and the enthusiast attention that props up its Japanese rivals never arrived — which is why it is cheaper used than it deserves to be."
+   ],
+   "articles": [],
+   "photo": {
+    "credit": "Chevrolet"
+   },
+   "guide": {
+    "url": "/fitdrive/guides/chevrolet-cruze/",
+    "title": "The Chevrolet Cruze Buyer's Guide",
+    "blurb": "The 2016 split year, gas against diesel, sedan or hatch, the 3 transmissions, the cooling system and the used checklist, in 7 chapters."
+   },
+   "match": [
+    "Cruze",
+    "Cruze Diesel",
+    "Cruze Hatchback",
+    "Cruze Premier",
+    "1.4 turbo"
+   ]
+  },
+  {
    "id": "chevrolet-equinox-ev",
    "family": {
     "id": "chevrolet-equinox",

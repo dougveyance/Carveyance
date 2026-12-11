@@ -48186,6 +48186,73 @@ const CARS_INDEX = [
   }
  },
  {
+  "id": "chevrolet-cruze-2nd-gen",
+  "name": "Chevrolet Cruze (2016–2019)",
+  "aka": [
+   "Cruze LS",
+   "Cruze LT",
+   "Cruze Premier",
+   "Cruze RS",
+   "Cruze Diesel",
+   "Cruze Hatchback"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Lordstown, Ohio; Ramos Arizpe, Mexico)",
+  "years": "2016–2019",
+  "start": 2016,
+  "body": "4-door compact sedan; 5-door hatchback from 2017",
+  "engine": "1.4-liter turbo four; 1.6-liter turbodiesel four",
+  "country": "United States",
+  "quick": "The compact Chevrolet that left just as it got interesting: 250 lb lighter than the car before it, available as a genuinely useful hatchback from 2017, and briefly with a 240-lb-ft diesel. The last one was built at Lordstown on March 6, 2019.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "6-speed manual or automatic; 9-speed automatic on the diesel",
+  "specsFor": "2017 Cruze Premier, 1.4 turbo",
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-cruze/",
+   "title": "The Chevrolet Cruze Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 153,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": {
+   "sec": 8.0,
+   "kind": "estimated",
+   "note": "Down from about 9 seconds for the first generation"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 35,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "tested",
+   "note": "CarGurus averaged 35 mpg in a 2016 test; highway ratings approach 40"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Buick Verano"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Cruze (2011–2015)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-cruze-2nd-gen.jpg?v=eaf3dbd4",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
   "id": "chevrolet-equinox-ev",
   "name": "Chevrolet Equinox EV",
   "aka": [

@@ -40,3 +40,30 @@ Inspect tires for uneven wear and look for collision repair hidden under fresh p
 ## And then pay someone
 
 An independent inspection earns its fee on a vehicle in this price bracket, particularly on a front-drive car where the CVT is the component with the most to prove. Buy the specific vehicle and its documented history — not the nameplate, which on this badge has meant two completely unrelated things.
+## Inspect the engine cold
+
+Not warm. Cold, from the first turn of the key, because that is when a small turbocharged three-cylinder tells you the truth.
+
+Listen for irregular running in the first thirty seconds. Watch the temperature gauge as it comes up — it should rise steadily and settle. Look underneath for fluid and smell for coolant, which has a sweetness you will recognize.
+
+Then confirm the oil service intervals from the records, and confirm the **correct engine specification** was used. On a small-displacement turbo engine run hard by a previous owner, oil history is not a formality.
+
+## Test the right things for the right transmission
+
+The two gearboxes fail differently, so the test differs. [Which one you are looking at](/fitdrive/guides/chevrolet-trailblazer/the-transmission-trap/) is the first thing to establish.
+
+**On a front-drive car with the CVT:** pay attention pulling away from rest. You are looking for abnormal shudder, a persistent rev flare where the engine climbs without the car gathering speed, or any diagnostic warning. Then take it on a highway — with the air conditioning on and at least one passenger aboard, which is the condition that exposes a marginal powertrain and the one almost no test drive includes.
+
+**On an all-wheel-drive car with the 9-speed:** work it at low speed. Harsh gear engagement and odd behavior in parking-lot maneuvers are the tell, along with repeated shifts at road speed. A conventional automatic that thumps when cold and smooths out later is worth asking about.
+
+## And the ordinary things, done properly
+
+- **Rear-seat access and the cargo floor.** Operate the floor panel, fold the seats, and put your actual cargo in it.
+- **Child-seat fit**, if relevant, with your own seat rather than a measurement.
+- **Visibility over the rear quarters**, which is the car's weakest point.
+- **The climate controls** — can you work them without looking?
+- **Wireless phone integration or Bluetooth**, paired and used for a few minutes rather than connected once.
+- **Tire wear and evidence of collision repair**, with the same scrutiny you would give an expensive car.
+
+One caution on research. Online complaint volume is a **signal to investigate, not a failure rate** — forums collect problems, not populations. And a recall affecting an overlapping vehicle population does not necessarily apply to your individual car. Check the VIN at NHTSA and ask whether the campaigns were actually completed.
+

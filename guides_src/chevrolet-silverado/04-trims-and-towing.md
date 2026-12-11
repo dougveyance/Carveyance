@@ -37,6 +37,25 @@ LT 5.3 for the family default, Custom Trail Boss for the best capability-per-dol
 
 [[chart:tow]]
 
+## The torque numbers, since towing is what they are for
+
+Horsepower sells trucks; torque moves trailers. The figures, by engine:
+
+| Engine | Power | Torque |
+|---|---|---|
+| 2.7 turbo, 2019 launch tune | 310 hp | 348 lb-ft |
+| 2.7 TurboMax, 2022 on | 310 hp | 430 lb-ft |
+| 5.3 V8 | 355 hp | 383 lb-ft |
+| 6.2 V8 | 420 hp | 460 lb-ft |
+| 3.0 Duramax, LM2 | 277 hp | 460 lb-ft |
+| 3.0 Duramax, LZ0 (2023 on) | 305 hp | 495 lb-ft |
+
+Two things fall out of that table.
+
+The **2.7's 2022 retune is the single biggest change in the range** — same horsepower, 82 lb-ft more torque. A 2019-2021 2.7 and a 2022-on TurboMax are different trucks to tow with, and nothing on the outside says which you are looking at. Verify by VIN, especially on carryover trucks built around the changeover.
+
+And the **LM2 Duramax matches the 6.2 V8 on torque** at 460 lb-ft while using far less fuel. That is the quiet argument for the diesel, and it gets stronger with the LZ0's 495.
+
 ## Sources
 
 - [US News: 2026 Silverado 1500 pricing by trim](https://cars.usnews.com/cars-trucks/chevrolet/silverado-1500)

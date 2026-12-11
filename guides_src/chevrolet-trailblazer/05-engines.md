@@ -37,3 +37,13 @@ The modern car makes 137 or 155 hp from 3 cylinders. That is not a criticism of 
 There is not yet enough published long-term evidence to declare any particular model year a durability champion, and the later cars have the shorter service history. What can be said is that the recipe is conservative on the all-wheel-drive side — a small turbo engine and a conventional automatic — and that the front-drive CVT is the component with the most to prove over high mileage.
 
 Online complaints are signals to investigate, not a failure-rate table. A technical bulletin tells a technician what to look at when a symptom appears; it does not tell you that your car has the problem.
+## Tires will do more than the badge
+
+Worth saying in the engine chapter because it is where people make the decision.
+
+The 1.3 with all-wheel drive is the complete version of this car for anyone facing wet or wintry roads, and a conventional 9-speed automatic is part of why. But it is not a rock crawler, and no trim on this car guarantees generous ground clearance or underbody armor.
+
+**Good all-weather or winter tires on a front-drive car beat all-season tires on an all-wheel-drive one more often than buyers expect.** If your budget forces a choice between the AWD car and a set of proper winter tires on the front-drive one, the tires are frequently the better purchase.
+
+The 1.2 front-drive car remains a sensible urban value on those terms. Its modest output is matched honestly to the job, and a buyer who never carries heavy loads or climbs long grades will not miss the extra torque. Just test it the way you will use it — loaded, with the air conditioning running, on a highway on-ramp — rather than empty around the block.
+

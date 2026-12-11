@@ -59,3 +59,11 @@ Start with the mission, not the badge. A daily driver, a weekend car, a track to
 For most drivers a documented Stingray is the simplest way into the story. The Grand Sport is the most compelling blend of naturally aspirated response and chassis ambition. Buy a Z06 for its deliberate excess, not because the badge sounds like better value than it is. Buy a ZR1 only with expert help and a specialist's budget.
 
 What none of them is, is the one with the biggest number in the search results.
+## The performance exhaust is worth 5 hp and a different car
+
+A detail that decides a lot of C7 listings: the base LT1 Stingray made **455 hp and 460 lb-ft**, and **with the available performance exhaust that rises to 460 hp and 465 lb-ft**.
+
+The 5 hp is irrelevant. The exhaust is not — it changes the car's voice completely, and on the used market cars fitted with it command a premium that has nothing to do with the output figure.
+
+So when a listing says "460 hp," it is telling you the car has the performance exhaust, which is useful shorthand. And when two otherwise identical Stingrays are priced apart, this is often why.
+

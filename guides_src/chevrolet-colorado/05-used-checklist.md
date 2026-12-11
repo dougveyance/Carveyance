@@ -34,6 +34,22 @@ Cold start first: smoke, coolant loss, warning lights, rough running, oil leaks.
 
 There isn't a defensible single answer, and the lists that claim otherwise are guessing. Even the strongest candidate can have had a hard commercial life, towed beyond its intent, or missed its oil changes — and an early truck with meticulous records can be safer money than a later one with a suspicious history. Prioritize documented maintenance, the quality of prior repairs and the result of a professional inspection over broad internet rankings.
 
+## The shudder test, done properly
+
+This is the one defect on the old V6 worth organizing a test drive around, so do it deliberately rather than hoping it shows up.
+
+Get the truck fully warm. Find a flat road where you can hold a **steady 25 to 45 mph** on light, constant throttle — no acceleration, no coasting. What you are feeling for is a low-frequency vibration through the floor and the seat, like driving over a rumble strip, that comes and goes with load rather than with road surface.
+
+If it is there, it is the torque converter. It is a known characteristic rather than a mystery, it has a documented remedy, and the question becomes whether this specific truck has had it done. Ask for the invoice.
+
+A truck that shudders and has no paperwork is not automatically a walk-away — it is a negotiation, and you should price the repair in rather than hope.
+
+## And on the new truck, test the screen like it is a mechanical component
+
+Twenty minutes, not two. Pair a phone. Run the navigation. Open every camera view including the trailering ones if fitted. Work the climate through the display. Cycle the drive modes. Check every driver-assistance setting turns on and off and reports what it should.
+
+On a truck this screen-dependent, a fault in any of that is as real a defect as a noise from the driveline, and it is far more likely to be present on a used example than most buyers assume.
+
 ## Sources
 
 - [GM bulletin 18-NA-177: 8-speed torque-converter shudder](https://static.nhtsa.gov/odi/tsbs/2019/MC-10158827-9999.pdf)

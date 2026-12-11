@@ -20,6 +20,22 @@ Need a long box, an extended cab, or the lowest entry price: the old truck, boug
 
 It is too early to call the new engine reliably better than the old V6 on lifetime repair cost, and anyone who tells you otherwise is selling something. Buy the generation whose compromises match your life, then buy the specific truck whose paperwork survives scrutiny. On this nameplate more than most, the documented example beats the newer one.
 
+## What each generation is actually for
+
+Stripped of nostalgia, the two Colorados serve different people, and the split is cleaner than most generational changes.
+
+**The 2017–2022 truck is for someone who wants a pickup.** Choice of engines, choice of cabs, choice of boxes, controls that work without a menu, and a price that has finished falling. It is the later part of the second generation introduced for 2015, and its work-truck roots are visible in the cabin plastics — which is a fair trade at current money. Its smaller footprint is a benefit, not a defect: it parks in a structure without a three-point turn.
+
+**The 2023–2026 truck is for someone who wants a vehicle that happens to have a bed.** Chevrolet built it after working out how many midsize buyers were choosing a pickup for recreation rather than work. More torque, a far better dashboard, modern driver assistance, and real off-road credibility across three trims rather than one.
+
+That reframing explains the deletions. The long box and the extended cab went because the recreational buyer does not order them. The engine menu collapsed to one family because the recreational buyer wants torque and does not care how it is made.
+
+## And one honest caution about the new one
+
+More electronics, more integrated screen functions, more features whose operation needs testing before you sign anything. That is not a complaint about the design — it is a change in what a used-truck inspection has to cover.
+
+On a 2015 Colorado you checked mechanical things. On a 2025 one you check mechanical things and then spend twenty minutes working every screen function, every camera, every driver-assistance setting and every connectivity feature, because any of them can be broken in a way that a test drive around the block will not reveal.
+
 ## Sources
 
 - [Chevrolet: Colorado specifications by model year](https://www.chevrolet.com/trucks/colorado)

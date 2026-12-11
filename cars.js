@@ -35907,15 +35907,30 @@ const CARS = [
       "src": "https://corvettestory.com/specs/1990-Corvette-specs-options.php"
     },
     "versions": [
-      {
-        "name": "ZR-1, 375 hp",
-        "detail": "1990–1992; 3,049 built in 1990 alone; 4.6 s to 60 and 176 mph in Car and Driver's test"
+     {
+      "name": "ZR-1, 375 hp",
+      "detail": "1990–1992; 3,049 built in 1990 alone; 4.6 s to 60 and 176 mph in Car and Driver's test"
+     },
+     {
+      "name": "ZR-1, 405 hp",
+      "power": {
+       "hp": 405,
+       "note": "New heads and cams from 1993"
       },
-      {
-        "name": "ZR-1, 405 hp",
-        "power": {"hp": 405, "note": "New heads and cams from 1993"},
-        "detail": "1993–1995; new heads and cams; 448 a year by the end"
+      "detail": "1993–1995; new heads and cams; 448 a year by the end",
+      "zero60": {
+       "sec": 4.4,
+       "kind": "tested",
+       "note": "Period tests of the ZR-1. Quarter mile 12.9 sec at 111 mph",
+       "src": "https://www.corvsport.com/corvette-lists/the-fastest-corvettes/"
+      },
+      "weight": {
+       "na": "No separate curb weight published for the 405-hp cars"
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for the 405-hp cars"
       }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -38465,152 +38480,155 @@ const CARS = [
       "src": "https://corvetteactioncenter.com/specs/totalprod.html"
     },
     "versions": [
-      {
-        "name": "Blue Flame six",
-        "detail": "1953–1955; 300 built in 1953, all Polo White, Powerglide only",
-        "specsFor": "1954 Blue Flame 235",
-        "power": {
-          "hp": 155,
-          "note": "150–155 by year"
-        },
-        "weight": {
-          "kg": 1293,
-          "lb": 2850,
-          "note": "Factory curb"
-        },
-        "zero60": {
-          "sec": 11.1,
-          "kind": "tested",
-          "note": "Period test"
-        },
-        "top": {
-          "mph": 107,
-          "kind": "tested",
-          "note": "Period test"
-        },
-        "mpg": {
-          "combined": 18,
-          "unit": "mpg",
-          "kind": "estimated",
-          "note": "16–20 in period tests",
-          "src": "https://corvetteactioncenter.com/specs/totalprod.html"
-        }
+     {
+      "name": "Blue Flame six",
+      "detail": "1953–1955; 300 built in 1953, all Polo White, Powerglide only",
+      "specsFor": "1954 Blue Flame 235",
+      "power": {
+       "hp": 155,
+       "note": "150–155 by year"
       },
-      {
-        "name": "265 V8",
-        "detail": "1955; the rescue engine; 195 hp, then 210–240 in 1956",
-        "specsFor": "1955 265 V8",
-        "power": {
-          "hp": 195,
-          "note": "1955"
-        },
-        "weight": {
-          "kg": 1247,
-          "lb": 2750,
-          "note": "Factory"
-        },
-        "zero60": {
-          "sec": 8.7,
-          "kind": "tested",
-          "note": "Road & Track, 1955"
-        },
-        "top": {
-          "mph": 119,
-          "kind": "tested",
-          "note": "Period test"
-        }
+      "weight": {
+       "kg": 1293,
+       "lb": 2850,
+       "note": "Factory curb"
       },
-      {
-        "name": "283 dual-quad",
-        "detail": "1957; 270 hp on twin 4-barrels",
-        "specsFor": "1957 283, dual-quad",
-        "power": {
-          "hp": 270
-        },
-        "weight": {
-          "kg": 1343,
-          "lb": 2960,
-          "note": "Period test weight"
-        },
-        "zero60": {
-          "sec": 6.8,
-          "kind": "tested",
-          "note": "Period test"
-        },
-        "top": {
-          "mph": 123,
-          "kind": "tested",
-          "note": "Period test"
-        },
-        "mpg": {
-          "combined": 13.8,
-          "unit": "mpg",
-          "kind": "estimated",
-          "note": "Period driving test",
-          "src": "https://corvetteactioncenter.com/specs/totalprod.html"
-        }
+      "zero60": {
+       "sec": 11.1,
+       "kind": "tested",
+       "note": "Period test"
       },
-      {
-        "name": "283 fuel injection",
-        "detail": "1957 on; 1 hp per cubic inch at launch, 315 hp by 1961",
-        "specsFor": "1957 283 FI, 4-speed",
-        "power": {
-          "hp": 283,
-          "note": "1957; up to 315 by 1961"
-        },
-        "weight": {
-          "kg": 1306,
-          "lb": 2880,
-          "note": "Period test weight"
-        },
-        "zero60": {
-          "sec": 5.7,
-          "kind": "tested",
-          "note": "Period test"
-        },
-        "top": {
-          "mph": 132,
-          "kind": "tested",
-          "note": "Period test"
-        },
-        "mpg": {
-          "combined": 16,
-          "unit": "mpg",
-          "kind": "estimated",
-          "note": "11–16 in period tests",
-          "src": "https://corvetteactioncenter.com/specs/totalprod.html"
-        }
+      "top": {
+       "mph": 107,
+       "kind": "tested",
+       "note": "Period test"
       },
-      {
-        "name": "327 fuel injection",
-        "detail": "1962; the C1's sendoff; 250, 300, 340 or 360 hp",
-        "specsFor": "1962 327 FI, 360 hp",
-        "power": {
-          "hp": 360
-        },
-        "weight": {
-          "kg": 1423,
-          "lb": 3137,
-          "note": "Period test weight"
-        },
-        "zero60": {
-          "sec": 5.9,
-          "kind": "tested",
-          "note": "Period test"
-        },
-        "top": {
-          "mph": 132,
-          "kind": "tested",
-          "note": "Period figure; gearing-dependent"
-        },
-        "mpg": {
-          "combined": 14,
-          "unit": "mpg",
-          "kind": "estimated",
-          "note": "11–14 in period tests",
-          "src": "https://corvetteactioncenter.com/specs/totalprod.html"
-        }
+      "mpg": {
+       "combined": 18,
+       "unit": "mpg",
+       "kind": "estimated",
+       "note": "16–20 in period tests",
+       "src": "https://corvetteactioncenter.com/specs/totalprod.html"
       }
+     },
+     {
+      "name": "265 V8",
+      "detail": "1955; the rescue engine; 195 hp, then 210–240 in 1956",
+      "specsFor": "1955 265 V8",
+      "power": {
+       "hp": 195,
+       "note": "1955"
+      },
+      "weight": {
+       "kg": 1247,
+       "lb": 2750,
+       "note": "Factory"
+      },
+      "zero60": {
+       "sec": 8.7,
+       "kind": "tested",
+       "note": "Road & Track, 1955"
+      },
+      "top": {
+       "mph": 119,
+       "kind": "tested",
+       "note": "Period test"
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for this version"
+      }
+     },
+     {
+      "name": "283 dual-quad",
+      "detail": "1957; 270 hp on twin 4-barrels",
+      "specsFor": "1957 283, dual-quad",
+      "power": {
+       "hp": 270
+      },
+      "weight": {
+       "kg": 1343,
+       "lb": 2960,
+       "note": "Period test weight"
+      },
+      "zero60": {
+       "sec": 6.8,
+       "kind": "tested",
+       "note": "Period test"
+      },
+      "top": {
+       "mph": 123,
+       "kind": "tested",
+       "note": "Period test"
+      },
+      "mpg": {
+       "combined": 13.8,
+       "unit": "mpg",
+       "kind": "estimated",
+       "note": "Period driving test",
+       "src": "https://corvetteactioncenter.com/specs/totalprod.html"
+      }
+     },
+     {
+      "name": "283 fuel injection",
+      "detail": "1957 on; 1 hp per cubic inch at launch, 315 hp by 1961",
+      "specsFor": "1957 283 FI, 4-speed",
+      "power": {
+       "hp": 283,
+       "note": "1957; up to 315 by 1961"
+      },
+      "weight": {
+       "kg": 1306,
+       "lb": 2880,
+       "note": "Period test weight"
+      },
+      "zero60": {
+       "sec": 5.7,
+       "kind": "tested",
+       "note": "Period test"
+      },
+      "top": {
+       "mph": 132,
+       "kind": "tested",
+       "note": "Period test"
+      },
+      "mpg": {
+       "combined": 16,
+       "unit": "mpg",
+       "kind": "estimated",
+       "note": "11–16 in period tests",
+       "src": "https://corvetteactioncenter.com/specs/totalprod.html"
+      }
+     },
+     {
+      "name": "327 fuel injection",
+      "detail": "1962; the C1's sendoff; 250, 300, 340 or 360 hp",
+      "specsFor": "1962 327 FI, 360 hp",
+      "power": {
+       "hp": 360
+      },
+      "weight": {
+       "kg": 1423,
+       "lb": 3137,
+       "note": "Period test weight"
+      },
+      "zero60": {
+       "sec": 5.9,
+       "kind": "tested",
+       "note": "Period test"
+      },
+      "top": {
+       "mph": 132,
+       "kind": "tested",
+       "note": "Period figure; gearing-dependent"
+      },
+      "mpg": {
+       "combined": 14,
+       "unit": "mpg",
+       "kind": "estimated",
+       "note": "11–14 in period tests",
+       "src": "https://corvetteactioncenter.com/specs/totalprod.html"
+      }
+     }
     ],
     "predecessor": null,
     "successor": {
@@ -54394,18 +54412,41 @@ const CARS = [
       "src": "https://gmauthority.com/blog/2023/10/rare-1995-chevy-camaro-callaway-c8-mecum-las-vegas-bound/"
     },
     "versions": [
-      {
-        "name": "C8 coupe",
-        "detail": "13 built"
+     {
+      "name": "C8 coupe",
+      "detail": "13 built"
+     },
+     {
+      "name": "C8 convertible",
+      "detail": "5 built",
+      "power": {
+       "hp": 404,
+       "note": "The same drivetrain in a different body",
+       "src": "https://www.hagerty.com/media/car-profiles/callaway-c8-camaro-was-a-supercar/"
       },
-      {
-        "name": "C8 convertible",
-        "detail": "5 built"
-      },
-      {
-        "name": "C8 Commemorative Edition",
-        "detail": "2 cars on 1998–2002 Camaros with LS-based engines"
+      "zero60": {
+       "sec": 4.7,
+       "kind": "estimated",
+       "note": "The same drivetrain in a different body",
+       "src": "https://www.conceptcarz.com/s10189/callaway-camaro-c8.aspx"
       }
+     },
+     {
+      "name": "C8 Commemorative Edition",
+      "detail": "2 cars on 1998–2002 Camaros with LS-based engines",
+      "weight": {
+       "na": "No separate curb weight published for this version"
+      },
+      "zero60": {
+       "na": "No instrumented period road test sourced for this version"
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for this version"
+      },
+      "power": {
+       "na": "No single output figure applies to this version"
+      }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -63538,18 +63579,50 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C3)"
     },
     "versions": [
-      {
-        "name": "1974 L48",
-        "detail": "The base 350 in the year of the new rear bumper"
+     {
+      "name": "1974 L48",
+      "detail": "The base 350 in the year of the new rear bumper"
+     },
+     {
+      "name": "1968",
+      "detail": "Mako Shark styling, T-tops, 427 big-blocks",
+      "weight": {
+       "kg": 1597,
+       "lb": 3520,
+       "note": "The published figure is for the body; Chevrolet did not break curb weight out by engine",
+       "src": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C3)"
       },
-      {
-        "name": "1968",
-        "detail": "Mako Shark styling, T-tops, 427 big-blocks"
+      "zero60": {
+       "na": "No instrumented period road test sourced for this version"
       },
-      {
-        "name": "1970 LT-1",
-        "detail": "High-revving 350 small-block, 370 hp gross"
+      "mpg": {
+       "na": "No separate EPA rating sourced for this version"
+      },
+      "power": {
+       "na": "No single output figure applies to this version"
       }
+     },
+     {
+      "name": "1970 LT-1",
+      "detail": "High-revving 350 small-block, 370 hp gross",
+      "power": {
+       "hp": 370,
+       "note": "Gross rating for the high-revving 350",
+       "src": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C3)"
+      },
+      "weight": {
+       "kg": 1597,
+       "lb": 3520,
+       "note": "The published figure is for the body; Chevrolet did not break curb weight out by engine",
+       "src": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C3)"
+      },
+      "zero60": {
+       "na": "No instrumented period road test sourced for this version"
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for this version"
+      }
+     }
     ],
     "predecessor": {
       "name": "Chevrolet Corvette (C2) Sting Ray",
@@ -64081,23 +64154,37 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C8)"
     },
     "versions": [
-      {
-        "name": "Stingray Z51",
-        "detail": "The standard car with the performance package"
+     {
+      "name": "Stingray Z51",
+      "detail": "The standard car with the performance package"
+     },
+     {
+      "name": "E-Ray (2024)",
+      "detail": "Hybrid with an electric front axle, all-wheel drive",
+      "power": {
+       "hp": 655,
+       "note": "Combined"
       },
-      {
-        "name": "E-Ray (2024)",
-        "detail": "Hybrid with an electric front axle, all-wheel drive",
-        "power": {
-          "hp": 655,
-          "note": "Combined"
-        },
-        "zero60": {
-          "sec": 2.5,
-          "kind": "claimed",
-          "note": "Chevrolet's figure"
-        }
+      "zero60": {
+       "sec": 2.5,
+       "kind": "claimed",
+       "note": "Chevrolet's figure"
+      },
+      "weight": {
+       "kg": 1712,
+       "lb": 3774,
+       "note": "E-Ray coupe. Wikipedia quotes 3,965 lb for later cars",
+       "src": "https://www.vetteregistry.net/corvette-stats-2024-e-ray-coupe/"
+      },
+      "mpg": {
+       "combined": 19,
+       "city": 16,
+       "hwy": 24,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/PowerSearch.do"
       }
+     }
     ],
     "predecessor": {
       "name": "Chevrolet Corvette (C7)",
@@ -76695,34 +76782,67 @@ const CARS = [
     "mpg": {"combined": 19, "unit": "mpg", "kind": "epa", "note": "EPA combined, Stingray with the 8-speed automatic"},
     "built": {"na": "GM published no C7-only production total"},
     "versions": [
-      {
-        "name": "Stingray",
-        "detail": "The LT1 at 455 hp, or 460 with the performance exhaust. The Z51 package adds brakes, a limited-slip differential, cooling, suspension and dry-sump lubrication — and a Stingray is not automatically a Z51"
+     {
+      "name": "Stingray",
+      "detail": "The LT1 at 455 hp, or 460 with the performance exhaust. The Z51 package adds brakes, a limited-slip differential, cooling, suspension and dry-sump lubrication — and a Stingray is not automatically a Z51"
+     },
+     {
+      "name": "Grand Sport, 2017–2019",
+      "detail": "460 hp naturally aspirated, with the Z06's wide body, wider tires, extra cooling and Magnetic Ride Control. The generation's capability-per-dollar leader, and the one this guide would buy",
+      "power": {
+       "hp": 460,
+       "note": "Naturally aspirated LT1"
       },
-      {
-        "name": "Grand Sport, 2017–2019",
-        "detail": "460 hp naturally aspirated, with the Z06's wide body, wider tires, extra cooling and Magnetic Ride Control. The generation's capability-per-dollar leader, and the one this guide would buy",
-        "power": {
-          "hp": 460,
-          "note": "Naturally aspirated LT1"
-        }
+      "weight": {
+       "na": "No published curb weight for the Grand Sport; it sits between the 3,444 lb Z51 and the 3,523 lb Z06"
       },
-      {
-        "name": "Z06",
-        "detail": "The supercharged LT4 at 650 hp and 650 lb-ft. The 2017–2019 cars got the revised hood and cooling that addressed the earlier car's track overheating, which makes them the ones to own",
-        "power": {
-          "hp": 650,
-          "note": "Supercharged LT4; 650 lb-ft"
-        }
+      "zero60": {
+       "na": "No instrumented test sourced for the C7 Grand Sport"
       },
-      {
-        "name": "ZR1, 2019 only",
-        "detail": "The supercharged LT5 at 755 hp and 715 lb-ft, with a reworked cooling package and available high-downforce aero. The only C7 that now sells for far more than it cost new",
-        "power": {
-          "hp": 755,
-          "note": "Supercharged LT5; 715 lb-ft"
-        }
+      "mpg": {
+       "na": "No separate EPA rating sourced for the C7 Grand Sport"
       }
+     },
+     {
+      "name": "Z06",
+      "detail": "The supercharged LT4 at 650 hp and 650 lb-ft. The 2017–2019 cars got the revised hood and cooling that addressed the earlier car's track overheating, which makes them the ones to own",
+      "power": {
+       "hp": 650,
+       "note": "Supercharged LT4; 650 lb-ft"
+      },
+      "weight": {
+       "kg": 1598,
+       "lb": 3523,
+       "note": "Z06 coupe",
+       "src": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C7)"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for the C7 Z06"
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for the C7 Z06"
+      }
+     },
+     {
+      "name": "ZR1, 2019 only",
+      "detail": "The supercharged LT5 at 755 hp and 715 lb-ft, with a reworked cooling package and available high-downforce aero. The only C7 that now sells for far more than it cost new",
+      "power": {
+       "hp": 755,
+       "note": "Supercharged LT5; 715 lb-ft"
+      },
+      "weight": {
+       "kg": 1615,
+       "lb": 3560,
+       "note": "ZR1 coupe",
+       "src": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C7)"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for the C7 ZR1"
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for the C7 ZR1"
+      }
+     }
     ],
     "story": [
       "In 2017 the formula looked permanently settled: a long hood, a pushrod V8 behind the front axle, 2 seats and rear-wheel drive. By 2019 it was the end of the front-engine Corvette as Chevrolet had built it since 1953. The C7 is best judged not as the car before the future but as the final refinement of a particular American argument — that startling V8 performance should not require buying a European exotic.",
@@ -76783,30 +76903,71 @@ const CARS = [
      "src": "https://www.corvsport.com/corvette-research/corvette-production-numbers/"
     },
     "versions": [
-      {
-        "name": "427 L71",
-        "detail": "The 1967 Tri-Power big-block at 435 hp gross — the generation's peak, and the one the shape is remembered for",
-        "power": {
-          "hp": 435,
-          "note": "Gross"
-        }
-      },
-      {
-        "name": "327 small-block",
-        "detail": "The volume engine across the run, from 250 hp up to the 375-hp fuel-injected L84"
-      },
-      {
-        "name": "L88, 1967",
-        "detail": "Rated at 430 hp and understood to make far more. Built in tiny numbers, and now among the most valuable American cars of any era",
-        "power": {
-          "hp": 430,
-          "note": "Deliberately understated"
-        }
-      },
-      {
-        "name": "1963 split-window coupe",
-        "detail": "One model year only. Chevrolet removed the divided rear glass for 1964 on visibility grounds, which is precisely why the 1963 is the one collectors want"
+     {
+      "name": "427 L71",
+      "detail": "The 1967 Tri-Power big-block at 435 hp gross — the generation's peak, and the one the shape is remembered for",
+      "power": {
+       "hp": 435,
+       "note": "Gross"
       }
+     },
+     {
+      "name": "327 small-block",
+      "detail": "The volume engine across the run, from 250 hp up to the 375-hp fuel-injected L84",
+      "power": {
+       "hp": 250,
+       "note": "The base rating; the 327 ran from 250 hp up through the run",
+       "src": ""
+      },
+      "weight": {
+       "kg": 1410,
+       "lb": 3110,
+       "note": "The published figure is for the body; Chevrolet did not break curb weight out by engine"
+      },
+      "zero60": {
+       "na": "No instrumented period road test sourced for this version"
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for this version"
+      }
+     },
+     {
+      "name": "L88, 1967",
+      "detail": "Rated at 430 hp and understood to make far more. Built in tiny numbers, and now among the most valuable American cars of any era",
+      "power": {
+       "hp": 430,
+       "note": "Deliberately understated"
+      },
+      "weight": {
+       "kg": 1410,
+       "lb": 3110,
+       "note": "The published figure is for the body; Chevrolet did not break curb weight out by engine"
+      },
+      "zero60": {
+       "na": "No instrumented period road test sourced for this version"
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for this version"
+      }
+     },
+     {
+      "name": "1963 split-window coupe",
+      "detail": "One model year only. Chevrolet removed the divided rear glass for 1964 on visibility grounds, which is precisely why the 1963 is the one collectors want",
+      "weight": {
+       "kg": 1410,
+       "lb": 3110,
+       "note": "The published figure is for the body; Chevrolet did not break curb weight out by engine"
+      },
+      "zero60": {
+       "na": "No instrumented period road test sourced for this version"
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for this version"
+      },
+      "power": {
+       "na": "No single output figure applies to this version"
+      }
+     }
     ],
     "story": [
       "The second-generation Corvette arrived for 1963 and settled the argument about what the car was. The C1 had been a pretty boulevard machine that took most of a decade to find a V8 and a purpose. The Sting Ray was a sports car from the first drawing, and it brought the Corvette's first independent rear suspension — a change that mattered far more to how it drove than any horsepower figure.",
@@ -76857,30 +77018,90 @@ const CARS = [
      "src": "https://www.corvsport.com/corvette-research/corvette-production-numbers/"
     },
     "versions": [
-      {
-        "name": "L98",
-        "detail": "The Tuned Port Injection 5.7, 230 hp from 1985 and rising through the run — the engine most C4s have"
+     {
+      "name": "L98",
+      "detail": "The Tuned Port Injection 5.7, 230 hp from 1985 and rising through the run — the engine most C4s have"
+     },
+     {
+      "name": "L83, 1984",
+      "detail": "The launch engine at 205 hp. Chevrolet skipped the 1983 model year entirely, so there is no such thing as a 1983 Corvette",
+      "power": {
+       "hp": 205,
+       "note": "The launch engine",
+       "src": ""
       },
-      {
-        "name": "L83, 1984",
-        "detail": "The launch engine at 205 hp. Chevrolet skipped the 1983 model year entirely, so there is no such thing as a 1983 Corvette"
+      "weight": {
+       "kg": 1500,
+       "lb": 3310,
+       "note": "The published figure is for the body; Chevrolet did not break curb weight out by engine"
       },
-      {
-        "name": "LT1 and LT4",
-        "detail": "The second-generation small-block from 1992, reaching 330 hp in the 1996 LT4 — the strongest non-ZR-1 C4"
+      "zero60": {
+       "na": "No instrumented period road test sourced for this version"
       },
-      {
-        "name": "ZR-1, 1990–1995",
-        "detail": "The LT5, a DOHC 32-valve V8 developed with Lotus: 375 hp, rising to 405 from 1993. It has its own Index card",
-        "power": {
-          "hp": 405,
-          "note": "LT5, from 1993"
-        }
-      },
-      {
-        "name": "Callaway Twin Turbo B2K",
-        "detail": "A factory-sanctioned option offering 345 hp and later as much as 450, ordered through Chevrolet dealers and carrying full GM warranty coverage — a remarkable arrangement that no manufacturer would permit today"
+      "mpg": {
+       "na": "No separate EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "LT1 and LT4",
+      "detail": "The second-generation small-block from 1992, reaching 330 hp in the 1996 LT4 — the strongest non-ZR-1 C4",
+      "power": {
+       "hp": 330,
+       "note": "The LT1 from 1992; the LT4 raised it further",
+       "src": ""
+      },
+      "weight": {
+       "kg": 1500,
+       "lb": 3310,
+       "note": "The published figure is for the body; Chevrolet did not break curb weight out by engine"
+      },
+      "zero60": {
+       "na": "No instrumented period road test sourced for this version"
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for this version"
+      }
+     },
+     {
+      "name": "ZR-1, 1990–1995",
+      "detail": "The LT5, a DOHC 32-valve V8 developed with Lotus: 375 hp, rising to 405 from 1993. It has its own Index card",
+      "power": {
+       "hp": 405,
+       "note": "LT5, from 1993"
+      },
+      "weight": {
+       "kg": 1572,
+       "lb": 3466,
+       "note": "1990 ZR-1 targa",
+       "src": "https://www.encycarpedia.com/us/chevrolet/90-corvette-zr-1-targa"
+      },
+      "zero60": {
+       "sec": 4.7,
+       "kind": "tested",
+       "note": "1990 ZR-1 at 375 hp; the later 405-hp cars ran 4.4 sec",
+       "src": "https://www.encycarpedia.com/us/chevrolet/90-corvette-zr-1-targa"
+      }
+     },
+     {
+      "name": "Callaway Twin Turbo B2K",
+      "detail": "A factory-sanctioned option offering 345 hp and later as much as 450, ordered through Chevrolet dealers and carrying full GM warranty coverage — a remarkable arrangement that no manufacturer would permit today",
+      "power": {
+       "hp": 345,
+       "note": "The factory-sanctioned twin-turbo option",
+       "src": ""
+      },
+      "weight": {
+       "kg": 1500,
+       "lb": 3310,
+       "note": "The published figure is for the body; Chevrolet did not break curb weight out by engine"
+      },
+      "zero60": {
+       "na": "No instrumented period road test sourced for this version"
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for this version"
+      }
+     }
     ],
     "story": [
       "The C4 is where the Corvette rejoined the modern world. It abandoned the body-on-frame construction the first 3 generations had used for GM's unibody Y-body platform, and it arrived with a digital dashboard that looked like the future in 1984 and like 1984 ever since.",
@@ -76936,26 +77157,66 @@ const CARS = [
      "src": "https://www.corvsport.com/corvette-research/corvette-production-numbers/"
     },
     "versions": [
-      {
-        "name": "LS1",
-        "detail": "345 hp at launch, later 350. The first of GM's third-generation small-blocks, and the engine that made the LS family a household name among enthusiasts"
+     {
+      "name": "LS1",
+      "detail": "345 hp at launch, later 350. The first of GM's third-generation small-blocks, and the engine that made the LS family a household name among enthusiasts"
+     },
+     {
+      "name": "Z06, 2001–2004",
+      "detail": "The LS6 at 385 hp and then 405, in the fixed-roof body for stiffness. It has its own Index card",
+      "power": {
+       "hp": 405,
+       "note": "LS6, 2002–2004"
       },
-      {
-        "name": "Z06, 2001–2004",
-        "detail": "The LS6 at 385 hp and then 405, in the fixed-roof body for stiffness. It has its own Index card",
-        "power": {
-          "hp": 405,
-          "note": "LS6, 2002–2004"
-        }
+      "weight": {
+       "kg": 1439,
+       "lb": 3172,
+       "note": "The fixed-roof hardtop body the Z06 used",
+       "src": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C5)"
       },
-      {
-        "name": "Fixed-roof coupe, 1999–2001",
-        "detail": "A lighter, stiffer, cheaper hardtop that became the basis for the Z06"
-      },
-      {
-        "name": "Convertible, from 1998",
-        "detail": "Which regained a trunk lid — the first Corvette convertible since 1962 that you could load without tipping the seats"
+      "zero60": {
+       "sec": 3.9,
+       "kind": "tested",
+       "note": "385 hp, then 405. Quarter mile 12.4 sec at 116 mph",
+       "src": "https://www.corvsport.com/corvette-lists/the-fastest-corvettes/"
       }
+     },
+     {
+      "name": "Fixed-roof coupe, 1999–2001",
+      "detail": "A lighter, stiffer, cheaper hardtop that became the basis for the Z06",
+      "power": {
+       "hp": 345,
+       "note": "The same drivetrain in a different body"
+      },
+      "weight": {
+       "kg": 1439,
+       "lb": 3172,
+       "note": "The lightest C5 body",
+       "src": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C5)"
+      },
+      "zero60": {
+       "sec": 4.7,
+       "note": "The same drivetrain in a different body"
+      }
+     },
+     {
+      "name": "Convertible, from 1998",
+      "detail": "Which regained a trunk lid — the first Corvette convertible since 1962 that you could load without tipping the seats",
+      "power": {
+       "hp": 345,
+       "note": "The same drivetrain in a different body"
+      },
+      "weight": {
+       "kg": 1473,
+       "lb": 3247,
+       "note": "C5 convertible",
+       "src": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C5)"
+      },
+      "zero60": {
+       "sec": 4.7,
+       "note": "The same drivetrain in a different body"
+      }
+     }
     ],
     "story": [
       "The C5 is the most quietly important Corvette of the modern era. It was the first GM vehicle to carry the third-generation small-block, the LS1, an engine family that went on to power almost everything the company made and became the default swap for a generation of enthusiasts. Every LS-swapped project car in the world traces back to this.",
@@ -77011,34 +77272,90 @@ const CARS = [
      "src": "https://www.corvsport.com/corvette-research/corvette-production-numbers/"
     },
     "versions": [
-      {
-        "name": "LS3",
-        "detail": "The 6.2 from 2008 at 430 hp, or 436 with the performance exhaust — the engine in most of the good ones"
+     {
+      "name": "LS3",
+      "detail": "The 6.2 from 2008 at 430 hp, or 436 with the performance exhaust — the engine in most of the good ones"
+     },
+     {
+      "name": "LS2, 2005–2007",
+      "detail": "The 6.0 launch engine at 400 hp",
+      "power": {
+       "hp": 400,
+       "note": "The 6.0 launch engine",
+       "src": ""
       },
-      {
-        "name": "LS2, 2005–2007",
-        "detail": "The 6.0 launch engine at 400 hp"
+      "weight": {
+       "kg": 1440,
+       "lb": 3180,
+       "note": "The published figure is for the body; Chevrolet did not break curb weight out by engine"
       },
-      {
-        "name": "Z06, from 2006",
-        "detail": "The LS7, a 7.0-liter naturally aspirated V8 making 505 hp, in an aluminum-intensive chassis. Still the largest-displacement engine of the modern Corvette era",
-        "power": {
-          "hp": 505,
-          "note": "LS7 7.0-liter"
-        }
+      "zero60": {
+       "na": "No instrumented period road test sourced for this version"
       },
-      {
-        "name": "ZR1, 2009–2013",
-        "detail": "The supercharged 6.2 LS9 at 638 hp and 205 mph — the first Corvette with a carbon-fiber roof and a window in the hood to look at the supercharger",
-        "power": {
-          "hp": 638,
-          "note": "Supercharged LS9"
-        }
-      },
-      {
-        "name": "Grand Sport, from 2010",
-        "detail": "The wide Z06 body and chassis hardware with the naturally aspirated LS3 — the same argument the C7 Grand Sport would make, made first here"
+      "mpg": {
+       "na": "No separate EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "Z06, from 2006",
+      "detail": "The LS7, a 7.0-liter naturally aspirated V8 making 505 hp, in an aluminum-intensive chassis. Still the largest-displacement engine of the modern Corvette era",
+      "power": {
+       "hp": 505,
+       "note": "LS7 7.0-liter"
+      },
+      "weight": {
+       "kg": 1427,
+       "lb": 3147,
+       "note": "Z06 coupe. Other sources quote 3,130 to 3,360 lb depending on year and options",
+       "src": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C6)"
+      },
+      "zero60": {
+       "sec": 3.7,
+       "kind": "estimated",
+       "note": "505 hp from the 7.0-liter LS7",
+       "src": "https://vettesofatlanta.com/c6-corvette-deep-dive-the-return-to-simplicity/"
+      }
+     },
+     {
+      "name": "ZR1, 2009–2013",
+      "detail": "The supercharged 6.2 LS9 at 638 hp and 205 mph — the first Corvette with a carbon-fiber roof and a window in the hood to look at the supercharger",
+      "power": {
+       "hp": 638,
+       "note": "Supercharged LS9"
+      },
+      "weight": {
+       "kg": 1520,
+       "lb": 3350,
+       "note": "ZR1 coupe; corvsport quotes 3,324 lb",
+       "src": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C6)"
+      },
+      "zero60": {
+       "sec": 3.4,
+       "kind": "estimated",
+       "note": "638 hp from the supercharged LS9, and 205 mph",
+       "src": "https://vettesofatlanta.com/c6-corvette-deep-dive-the-return-to-simplicity/"
+      }
+     },
+     {
+      "name": "Grand Sport, from 2010",
+      "detail": "The wide Z06 body and chassis hardware with the naturally aspirated LS3 — the same argument the C7 Grand Sport would make, made first here",
+      "power": {
+       "hp": 430,
+       "note": "The naturally aspirated LS3, as on this card"
+      },
+      "weight": {
+       "kg": 1501,
+       "lb": 3309,
+       "note": "Grand Sport coupe",
+       "src": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C6)"
+      },
+      "zero60": {
+       "sec": 4.0,
+       "kind": "estimated",
+       "note": "436 hp from the naturally aspirated LS3",
+       "src": "https://vettesofatlanta.com/c6-corvette-deep-dive-the-return-to-simplicity/"
+      }
+     }
     ],
     "story": [
       "The C6 gave the Corvette exposed headlights for the first time since 1962, which sounds cosmetic and was not: it signaled a car that had stopped apologizing. Underneath, it was tighter, smaller outside and roomier inside than the C5, and it escalated harder than any Corvette before it.",
@@ -77083,18 +77400,45 @@ const CARS = [
     "mpg": {"na": "EPA methodology changed during this generation"},
     "built": {"na": "Produced across 8 model years; annual figures ranged from a few hundred to several thousand"},
     "versions": [
-      {
-        "name": "LS7",
-        "detail": "7.0 liters, 505 hp and 470 lb-ft, hand-assembled with a dry-sump oiling system and titanium connecting rods"
+     {
+      "name": "LS7",
+      "detail": "7.0 liters, 505 hp and 470 lb-ft, hand-assembled with a dry-sump oiling system and titanium connecting rods"
+     },
+     {
+      "name": "Z07 package, from 2011",
+      "detail": "Carbon-ceramic brakes, Magnetic Ride Control and more aggressive aero — the closest a road Z06 came to the ZR1's hardware",
+      "power": {
+       "hp": 505,
+       "note": "An option on the same car, which does not change the drivetrain"
       },
-      {
-        "name": "Z07 package, from 2011",
-        "detail": "Carbon-ceramic brakes, Magnetic Ride Control and more aggressive aero — the closest a road Z06 came to the ZR1's hardware"
+      "weight": {
+       "kg": 1394,
+       "lb": 3073,
+       "note": "Z06 with the Z07 package, the lightest of the C6 family",
+       "src": "https://en.wikipedia.org/wiki/Chevrolet_Corvette_(C6)"
       },
-      {
-        "name": "Carbon Limited Edition, 2011",
-        "detail": "252 built, with carbon-fiber bodywork and the Z07 hardware"
+      "zero60": {
+       "sec": 3.7,
+       "note": "An option on the same car, which does not change the drivetrain"
       }
+     },
+     {
+      "name": "Carbon Limited Edition, 2011",
+      "detail": "252 built, with carbon-fiber bodywork and the Z07 hardware",
+      "power": {
+       "hp": 505,
+       "note": "An option on the same car, which does not change the drivetrain"
+      },
+      "weight": {
+       "kg": 1420,
+       "lb": 3130,
+       "note": "An option on the same car, which does not change the drivetrain"
+      },
+      "zero60": {
+       "sec": 3.7,
+       "note": "An option on the same car, which does not change the drivetrain"
+      }
+     }
     ],
     "story": [
       "The 2006 Z06 is the car that made people stop treating the Corvette as a cheap alternative to something European. Chevrolet gave it a 7.0-liter LS7, hand-assembled, dry-sumped and rated at 505 hp — still the largest-displacement engine of the modern Corvette era, and a naturally aspirated one at that.",
@@ -77145,18 +77489,44 @@ const CARS = [
      "na": "No published production total found"
     },
     "versions": [
-      {
-        "name": "LS3",
-        "detail": "430 hp, or 436 with the NPP performance exhaust — the standard C6 engine, not a detuned Z06 unit"
+     {
+      "name": "LS3",
+      "detail": "430 hp, or 436 with the NPP performance exhaust — the standard C6 engine, not a detuned Z06 unit"
+     },
+     {
+      "name": "Manual coupe",
+      "detail": "Which got a dry-sump oiling system the automatic cars did not, making it the one to seek",
+      "power": {
+       "hp": 430,
+       "note": "The same drivetrain as the car this card is specified to"
       },
-      {
-        "name": "Manual coupe",
-        "detail": "Which got a dry-sump oiling system the automatic cars did not, making it the one to seek"
+      "weight": {
+       "kg": 1460,
+       "lb": 3220,
+       "note": "The same drivetrain as the car this card is specified to"
       },
-      {
-        "name": "Convertible",
-        "detail": "Offered alongside the coupe, unlike the Z06 and ZR1, which were coupe-only"
+      "zero60": {
+       "sec": 4.2,
+       "note": "The same drivetrain as the car this card is specified to"
       }
+     },
+     {
+      "name": "Convertible",
+      "detail": "Offered alongside the coupe, unlike the Z06 and ZR1, which were coupe-only",
+      "power": {
+       "hp": 430,
+       "note": "The same drivetrain in a different body"
+      },
+      "weight": {
+       "kg": 1460,
+       "lb": 3220,
+       "note": "The same drivetrain in a different body"
+      },
+      "zero60": {
+       "sec": 4.2,
+       "note": "The same drivetrain in a different body"
+      }
+     }
     ],
     "story": [
       "The Grand Sport returned for 2010 doing something Chevrolet has now done 3 times: taking the wide body and chassis hardware from the hardest version and fitting the ordinary engine. The Z06 shell, the wider track, the bigger brakes and the suspension, with a naturally aspirated LS3 making 430 hp rather than a 505-hp LS7.",
@@ -77208,18 +77578,44 @@ const CARS = [
      "na": "No published production total found"
     },
     "versions": [
-      {
-        "name": "LS9",
-        "detail": "A supercharged 6.2 with an Eaton TVS blower: 638 hp and 604 lb-ft, hand-built"
+     {
+      "name": "LS9",
+      "detail": "A supercharged 6.2 with an Eaton TVS blower: 638 hp and 604 lb-ft, hand-built"
+     },
+     {
+      "name": "Carbon-ceramic brakes",
+      "detail": "Standard, and a serious part of why it could use the performance",
+      "power": {
+       "hp": 638,
+       "note": "An option on the same car, which does not change the drivetrain"
       },
-      {
-        "name": "Carbon-ceramic brakes",
-        "detail": "Standard, and a serious part of why it could use the performance"
+      "weight": {
+       "kg": 1520,
+       "lb": 3350,
+       "note": "An option on the same car, which does not change the drivetrain"
       },
-      {
-        "name": "The hood window",
-        "detail": "A clear polycarbonate panel over the supercharger — the most quietly confident design decision in Corvette history"
+      "zero60": {
+       "sec": 3.4,
+       "note": "An option on the same car, which does not change the drivetrain"
       }
+     },
+     {
+      "name": "The hood window",
+      "detail": "A clear polycarbonate panel over the supercharger — the most quietly confident design decision in Corvette history",
+      "power": {
+       "hp": 638,
+       "note": "An option on the same car, which does not change the drivetrain"
+      },
+      "weight": {
+       "kg": 1520,
+       "lb": 3350,
+       "note": "An option on the same car, which does not change the drivetrain"
+      },
+      "zero60": {
+       "sec": 3.4,
+       "note": "An option on the same car, which does not change the drivetrain"
+      }
+     }
     ],
     "story": [
       "The 2009 ZR1 was the moment the Corvette stopped arguing about value. A supercharged 6.2-liter LS9 making 638 hp and 604 lb-ft, carbon-fiber bodywork, carbon-ceramic brakes and a 205-mph top speed, at $103,300 — about $156,000 in 2026 money, and the first Corvette to carry a 6-figure price.",
@@ -77811,30 +78207,61 @@ const CARS = [
      "na": "No published production total found"
     },
     "versions": [
-      {
-        "name": "1987 specification",
-        "detail": "345 hp and 465 lb-ft, 178 mph, at a little over $50,000 — roughly $145,000 in 2026 money"
+     {
+      "name": "1987 specification",
+      "detail": "345 hp and 465 lb-ft, 178 mph, at a little over $50,000 — roughly $145,000 in 2026 money"
+     },
+     {
+      "name": "1991 specification",
+      "detail": "403 hp and 575 lb-ft. 62 were ordered in that final year, and 1991 was the last year of the L98 engine the conversion was built around",
+      "power": {
+       "hp": 403,
+       "note": "575 lb-ft"
       },
-      {
-        "name": "1991 specification",
-        "detail": "403 hp and 575 lb-ft. 62 were ordered in that final year, and 1991 was the last year of the L98 engine the conversion was built around",
-        "power": {
-          "hp": 403,
-          "note": "575 lb-ft"
-        }
+      "weight": {
+       "kg": 1540,
+       "lb": 3400,
+       "note": "The published figure is for the body; Chevrolet did not break curb weight out by engine"
       },
-      {
-        "name": "AeroBody",
-        "detail": "Callaway's reshaped bodywork, designed by Paul Deutschman and derived from the Sledgehammer. The cars in most photographs wear it"
+      "zero60": {
+       "na": "No instrumented period road test sourced for this version"
       },
-      {
-        "name": "Sledgehammer",
-        "detail": "The one-off that made 898 hp and 772 lb-ft and ran 255 mph while remaining emissions compliant",
-        "power": {
-          "hp": 898,
-          "note": "One-off; 772 lb-ft"
-        }
+      "mpg": {
+       "na": "No separate EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "AeroBody",
+      "detail": "Callaway's reshaped bodywork, designed by Paul Deutschman and derived from the Sledgehammer. The cars in most photographs wear it",
+      "power": {
+       "hp": 345,
+       "note": "Reshaped bodywork on the same twin-turbo drivetrain"
+      },
+      "weight": {
+       "kg": 1540,
+       "lb": 3400,
+       "note": "Reshaped bodywork on the same twin-turbo drivetrain"
+      }
+     },
+     {
+      "name": "Sledgehammer",
+      "detail": "The one-off that made 898 hp and 772 lb-ft and ran 255 mph while remaining emissions compliant",
+      "power": {
+       "hp": 898,
+       "note": "One-off; 772 lb-ft"
+      },
+      "weight": {
+       "kg": 1540,
+       "lb": 3400,
+       "note": "The published figure is for the body; Chevrolet did not break curb weight out by engine"
+      },
+      "zero60": {
+       "na": "No instrumented period road test sourced for this version"
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for this version"
+      }
+     }
     ],
     "story": [
       "In the mid-1980s the Corvette had handling and technology and not much power. Callaway Cars, working out of Old Lyme, Connecticut, fixed that in the most improbable way imaginable: by persuading General Motors to sell the conversion as a factory option.",
@@ -77890,18 +78317,29 @@ const CARS = [
     "mpg": {"na": "Not separately rated"},
     "built": {"na": "Built to order; Callaway publishes no running total"},
     "versions": [
-      {
-        "name": "SC630",
-        "detail": "630 hp, built on the naturally aspirated SS and its LT1 V8 — which makes it a supercharged car where Chevrolet sold none"
+     {
+      "name": "SC630",
+      "detail": "630 hp, built on the naturally aspirated SS and its LT1 V8 — which makes it a supercharged car where Chevrolet sold none"
+     },
+     {
+      "name": "SC750",
+      "detail": "750 hp, built on the already supercharged ZL1, taking its LT4 past what Chevrolet was willing to warrant",
+      "power": {
+       "hp": 750,
+       "note": "On the ZL1's supercharged LT4"
       },
-      {
-        "name": "SC750",
-        "detail": "750 hp, built on the already supercharged ZL1, taking its LT4 past what Chevrolet was willing to warrant",
-        "power": {
-          "hp": 750,
-          "note": "On the ZL1's supercharged LT4"
-        }
+      "weight": {
+       "kg": 1680,
+       "lb": 3700,
+       "note": "The published figure is for the body; Chevrolet did not break curb weight out by engine"
+      },
+      "zero60": {
+       "na": "No instrumented period road test sourced for this version"
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for this version"
       }
+     }
     ],
     "story": [
       "Callaway's relationship with General Motors did not end with the C4 Corvette. The same company has gone on building supercharged versions of Chevrolet's performance cars for nearly 40 years, and the sixth-generation Camaro got 2 of them.",

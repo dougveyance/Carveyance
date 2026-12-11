@@ -1,0 +1,154 @@
+{
+ "id": "chevrolet-city-express",
+ "make": "Chevrolet",
+ "model": "City Express",
+ "years": "2017–2018",
+ "byline": "Douglas James",
+ "published": "2026-12-10",
+ "updated": "2026-12-10",
+ "cars": [
+  "chevrolet-city-express"
+ ],
+ "chapters": [
+  "the-borrowed-platform",
+  "the-cvt",
+  "what-it-carries",
+  "the-recall",
+  "used-checklist",
+  "the-rivals"
+ ],
+ "series": {
+  "ce": {
+   "name": "City Express",
+   "color": "#e05c2a"
+  },
+  "e25": {
+   "name": "Express 2500",
+   "color": "#2E6E96"
+  },
+  "e35": {
+   "name": "Express 3500",
+   "color": "#9aa5b1"
+  }
+ },
+ "charts": {
+  "payload": {
+   "n": 1,
+   "title": "Where it sits in Chevrolet’s van range",
+   "sub": "Maximum payload, pounds. The City Express is not a smaller version of the full-size Express — it carries well under half what the lightest one does. Its advantage is parking where the work is, not capacity. Every figure is configuration-dependent.",
+   "source": "Chevrolet and Edmunds specifications",
+   "bars": [
+    [
+     "ce",
+     1500,
+     "City Express - about 1,500 lb"
+    ],
+    [
+     "e25",
+     3280,
+     "Express 2500 cargo - 3,280 lb"
+    ],
+    [
+     "e35",
+     4280,
+     "Express 3500 cargo - 4,280 lb"
+    ]
+   ]
+  }
+ },
+ "photos": {
+  "hub-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet City Express compact cargo van"
+  },
+  "ch0-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet City Express compact cargo van"
+  },
+  "ch1-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet City Express compact cargo van"
+  },
+  "ch2-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet City Express compact cargo van"
+  },
+  "ch3-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet City Express compact cargo van"
+  },
+  "ch4-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet City Express compact cargo van"
+  },
+  "ch5-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet City Express compact cargo van"
+  }
+ },
+ "find": {
+  "picker": [
+   {
+    "model": "City Express",
+    "years": "2017–2018",
+    "ch": "the-borrowed-platform"
+   }
+  ],
+  "terms": {
+   "": [
+    "City Express",
+    "NV200",
+    "compact van",
+    "cargo van",
+    "131 hp",
+    "CVT"
+   ],
+   "the-borrowed-platform": [
+    "NV200",
+    "Nissan",
+    "rebadge",
+    "badge engineering",
+    "parts",
+    "service"
+   ],
+   "the-cvt": [
+    "CVT",
+    "transmission",
+    "shudder",
+    "surging",
+    "whine",
+    "test drive",
+    "fluid"
+   ],
+   "what-it-carries": [
+    "122.7",
+    "1,500 lb",
+    "payload",
+    "shelving",
+    "doors",
+    "cargo floor"
+   ],
+   "the-recall": [
+    "25V676",
+    "recall",
+    "fuel pump fuse",
+    "stall",
+    "VIN"
+   ],
+   "used-checklist": [
+    "inspection",
+    "price",
+    "$10,443",
+    "first-year cost",
+    "walk away"
+   ],
+   "the-rivals": [
+    "NV200",
+    "Transit Connect",
+    "ProMaster City",
+    "Express",
+    "compact van segment"
+   ]
+  }
+ }
+}

@@ -58921,6 +58921,89 @@ const CARS = [
     }
   },
   {
+   "id": "chevrolet-city-express",
+   "family": null,
+   "name": "Chevrolet City Express (2015–2018)",
+   "aka": [
+    "City Express LS",
+    "City Express LT",
+    "NV200 rebadge"
+   ],
+   "make": "Chevrolet",
+   "maker": "Nissan for General Motors",
+   "country": "United States",
+   "years": "2015–2018",
+   "start": 2015,
+   "end": 2018,
+   "shop": null,
+   "body": "Compact cargo van",
+   "engine": "2.0-liter naturally aspirated inline-4",
+   "drive": "Front-wheel drive",
+   "gearbox": "Continuously variable automatic",
+   "specsFor": "2018 Chevrolet City Express LT",
+   "power": {
+    "hp": 131,
+    "note": "With 139 lb-ft",
+    "src": "https://www.edmunds.com/chevrolet/city-express/2018/features-specs/"
+   },
+   "weight": {
+    "na": "No sourced curb weight; maximum payload is about 1,500 lb"
+   },
+   "zero60": {
+    "na": "No sourced test"
+   },
+   "top": {
+    "na": "No manufacturer limiter figure published"
+   },
+   "mpg": {
+    "combined": 25,
+    "unit": "mpg",
+    "kind": "epa",
+    "note": "EPA: 24 city / 26 highway",
+    "src": "https://www.edmunds.com/chevrolet/city-express/2018/features-specs/"
+   },
+   "built": {
+    "na": "No sourced production total"
+   },
+   "versions": [
+    {
+     "name": "LS",
+     "detail": "The base cargo van"
+    },
+    {
+     "name": "LT",
+     "detail": "The better-equipped cargo van. No other mechanical choice existed"
+    }
+   ],
+   "predecessor": null,
+   "successor": null,
+   "alongside": [
+    {
+     "name": "Chevrolet Express",
+     "id": "chevrolet-express"
+    }
+   ],
+   "quick": "A Nissan NV200 wearing a bow tie. Chevrolet needed a compact work van, Nissan had one, and the result ran 4 model years before being retired after 2018 — 131 hp, a CVT and 122.7 cu ft behind the front seats.",
+   "story": [
+    "General Motors wanted a compact work van for an American market discovering that not every delivery needs a full-size vehicle, and rather than develop one it put its badge, dealer network and commercial offer on the Nissan NV200. The City Express reached dealers for 2015 with a 2.0-liter four making 131 hp and 139 lb-ft, driving the front wheels through a CVT, rated at 24 mpg city and 26 highway. Behind the seats sat 122.7 cu ft of flat floor, twin rear doors and a sliding side door, with a maximum payload around 1,500 lb in LS or LT trim. There was no all-wheel drive, no diesel and no bigger engine.",
+    "Chevrolet retired it after 2018. Its Nissan underpinnings are the most useful thing about it used: a mechanic who knows the NV200's engine, CVT, cooling and suspension will recognize nearly everything, and parts and service information are far more plentiful than the Chevrolet badge suggests — though equivalence is not interchangeability, and Chevrolet warranty and recall paperwork still runs through Chevrolet. The CVT is the mechanical risk worth a 30-minute warm test drive. And in October 2025, 7 years after the van was discontinued, Nissan issued campaign 25V676 covering certain 2015–2018 City Expresses for a fuel-tank-temperature sensor harness that could short the fuel-pump fuse and stall the engine."
+   ],
+   "articles": [],
+   "photo": {
+    "credit": "Chevrolet"
+   },
+   "guide": {
+    "url": "/fitdrive/guides/chevrolet-city-express/",
+    "title": "The Chevrolet City Express Buyer's Guide",
+    "blurb": "The borrowed platform, the CVT test that decides the purchase, what it carries, the 2025 recall and the used checklist, in 6 chapters."
+   },
+   "match": [
+    "City Express",
+    "NV200",
+    "compact van"
+   ]
+  },
+  {
     "id": "gmc-canyon-3rd-gen",
     "family": {
       "id": "gmc-canyon",
@@ -72821,6 +72904,115 @@ const CARS = [
         "id": "gmc-acadia-2nd-gen"
       }
     ]
+  },
+  {
+   "id": "chevrolet-express",
+   "family": null,
+   "name": "Chevrolet Express (1996–present)",
+   "aka": [
+    "Express 2500",
+    "Express 3500",
+    "Express Cargo",
+    "Express Passenger",
+    "Express Cutaway",
+    "Savana"
+   ],
+   "make": "Chevrolet",
+   "maker": "General Motors (Wentzville, Missouri)",
+   "country": "United States",
+   "years": "1996–present",
+   "start": 1996,
+   "end": null,
+   "shop": null,
+   "body": "Full-size van — cargo, passenger and cutaway chassis",
+   "engine": "4.3-liter V6; 6.6-liter V8; earlier 4.8 and 6.0 V8s and a 2.8 Duramax diesel",
+   "drive": "Rear-wheel drive",
+   "gearbox": "8-speed automatic (6-speed on the V8 before 2024)",
+   "specsFor": "2026 Express 2500 Cargo, 4.3 V6",
+   "power": {
+    "hp": 276,
+    "note": "4.3 V6, with 298 lb-ft; the available 6.6 V8 makes 401 hp and 464 lb-ft",
+    "src": "https://www.chevrolet.com/commercial/vans/express-cargo-van"
+   },
+   "weight": {
+    "na": "Varies by body and upfit; 2026 maximum GVWR is 8,600 lb for the 2500, 9,900 lb for the 3500 van and 12,300 lb for the 3500 cutaway"
+   },
+   "zero60": {
+    "na": "No sourced test"
+   },
+   "top": {
+    "na": "No manufacturer limiter figure published"
+   },
+   "mpg": {
+    "na": "Above 8,500 lb GVWR, the 2500 and 3500 are exempt from EPA ratings"
+   },
+   "built": {
+    "na": "Chevrolet does not publish a cumulative Express total"
+   },
+   "versions": [
+    {
+     "name": "Express 2500",
+     "detail": "Max GVWR 8,600 lb, cargo payload up to 3,280 lb"
+    },
+    {
+     "name": "Express 3500",
+     "detail": "Max GVWR 9,900 lb, cargo payload up to 4,280 lb; up to 15 passenger seats extended"
+    },
+    {
+     "name": "Express 3500 Cutaway",
+     "detail": "GVWR up to 12,300 lb; wheelbases 139, 159 and 177 in"
+    },
+    {
+     "name": "2.8 Duramax diesel (to 2022)",
+     "detail": "181 hp and 369 lb-ft; deleted for 2023",
+     "power": {
+      "hp": 181,
+      "note": "369 lb-ft",
+      "src": "https://www.chevrolet.com/commercial/vans/express-cargo-van"
+     }
+    },
+    {
+     "name": "6.6 V8 (2021 on)",
+     "detail": "401 hp and 464 lb-ft, replacing the 6.0",
+     "power": {
+      "hp": 401,
+      "note": "464 lb-ft",
+      "src": "https://www.chevrolet.com/commercial/vans/express-cargo-van"
+     }
+    }
+   ],
+   "predecessor": {
+    "name": "Chevrolet Van / G-series",
+    "id": null
+   },
+   "successor": null,
+   "alongside": [
+    {
+     "name": "GMC Savana",
+     "id": null
+    }
+   ],
+   "quick": "The full-size Chevrolet van that refused to be redesigned. Still rear-drive and body-on-frame three decades on, still carrying plumbers, shuttles and box bodies, and still the only one in its class whose low roof fits a parking structure.",
+   "story": [
+    "The Express arrived for 1996 and has outlasted most of what it competed with, selling alongside its GMC Savana twin with a face that has barely moved since the turn of the century. It is rear-wheel drive and body-on-frame in a segment that has gone front-drive and unibody around it, and that is the proposition rather than an oversight: a familiar layout, a sturdy frame, a low roof that clears a parking garage, and a cab every GM technician already understands.",
+    "The powertrains did move even if the sheet metal did not. A 4.3-liter V6 making 276 hp arrived for 2018 as the mainstream engine; a 6.6-liter V8 with 401 hp replaced the old 6.0 for 2021; the 2.8-liter Duramax diesel was deleted for 2023; and for 2024 the V8 moved from a 6-speed to an 8-speed automatic. Which means a 2024 and a 2020 look identical at the curb and are not the same purchase. The range runs from the 2500 cargo van at 8,600 lb GVWR to a 3500 cutaway rated to 12,300 lb, and what any individual one is worth depends far more on its door label and its upfit than on its badge."
+   ],
+   "articles": [],
+   "photo": {
+    "credit": "Chevrolet"
+   },
+   "guide": {
+    "url": "/fitdrive/guides/chevrolet-express/",
+    "title": "The Chevrolet Express Buyer's Guide",
+    "blurb": "The engine years, 2500 against 3500, the cutaway, passenger vans, the recall file and the used checklist, in 7 chapters."
+   },
+   "match": [
+    "Express 2500",
+    "Express 3500",
+    "cutaway",
+    "full-size van",
+    "Savana"
+   ]
   },
   {
    "id": "chevrolet-equinox-ev",

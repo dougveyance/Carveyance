@@ -1,0 +1,197 @@
+{
+ "id": "chevrolet-express",
+ "make": "Chevrolet",
+ "model": "Express",
+ "years": "2017–2026",
+ "byline": "Douglas James",
+ "published": "2026-12-10",
+ "updated": "2026-12-10",
+ "cars": [
+  "chevrolet-express"
+ ],
+ "chapters": [
+  "the-engine-years",
+  "2500-or-3500",
+  "the-cutaway",
+  "passenger-vans",
+  "the-recalls",
+  "used-checklist",
+  "the-rivals"
+ ],
+ "series": {
+  "p25": {
+   "name": "Express 2500 cargo",
+   "color": "#9aa5b1"
+  },
+  "p35": {
+   "name": "Express 3500 cargo",
+   "color": "#2E6E96"
+  },
+  "g25": {
+   "name": "Express 2500, max GVWR",
+   "color": "#4a9b8c"
+  },
+  "g35": {
+   "name": "Express 3500 cutaway, max GVWR",
+   "color": "#e05c2a"
+  }
+ },
+ "charts": {
+  "payload": {
+   "n": 1,
+   "title": "What the badge is actually selling",
+   "sub": "2026 maximums, pounds. The 3500 buys 1,000 lb of cargo payload over the 2500, and the cutaway buys a different class of vehicle entirely. Every figure is tied to a particular configuration — the door-jamb label governs the van in front of you.",
+   "source": "Chevrolet 2026 Express specifications",
+   "bars": [
+    [
+     "p25",
+     3280,
+     "2500 cargo payload - 3,280 lb"
+    ],
+    [
+     "p35",
+     4280,
+     "3500 cargo payload - 4,280 lb"
+    ],
+    [
+     "g25",
+     8600,
+     "2500 max GVWR - 8,600 lb"
+    ],
+    [
+     "g35",
+     12300,
+     "3500 cutaway max GVWR - 12,300 lb"
+    ]
+   ]
+  }
+ },
+ "photos": {
+  "hub-hero": {
+   "credit": "Chevrolet",
+   "alt": "A white Chevrolet Express cargo van with a city skyline behind it"
+  },
+  "ch0-hero": {
+   "credit": "Chevrolet",
+   "alt": "A white Chevrolet Express van in profile"
+  },
+  "ch1-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Express passenger van and a cargo van with a ladder rack, side by side"
+  },
+  "ch2-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Express cargo van being loaded with parcels at a curb"
+  },
+  "ch3-hero": {
+   "credit": "Chevrolet",
+   "alt": "Passengers with luggage boarding a white Chevrolet Express passenger van"
+  },
+  "ch4-hero": {
+   "credit": "Chevrolet",
+   "alt": "A white Chevrolet Express van with its side doors open"
+  },
+  "ch5-hero": {
+   "credit": "Chevrolet",
+   "alt": "A white Chevrolet Express van with its rear doors open"
+  },
+  "ch6-hero": {
+   "credit": "Chevrolet",
+   "alt": "A silver Chevrolet Express passenger van on a road"
+  }
+ },
+ "find": {
+  "picker": [
+   {
+    "model": "Express 2500",
+    "years": "2017–2026",
+    "ch": "2500-or-3500"
+   },
+   {
+    "model": "Express 3500",
+    "years": "2017–2026",
+    "ch": "2500-or-3500"
+   },
+   {
+    "model": "Express 3500 Cutaway",
+    "years": "2017–2026",
+    "ch": "the-cutaway"
+   }
+  ],
+  "terms": {
+   "": [
+    "Express",
+    "cargo van",
+    "passenger van",
+    "cutaway",
+    "full-size van",
+    "2500",
+    "3500"
+   ],
+   "the-engine-years": [
+    "4.3 V6",
+    "6.6 V8",
+    "4.8",
+    "6.0",
+    "2.8 Duramax",
+    "diesel",
+    "8-speed",
+    "6-speed"
+   ],
+   "2500-or-3500": [
+    "GVWR",
+    "payload",
+    "8,600",
+    "9,900",
+    "3,280",
+    "4,280",
+    "extended",
+    "low roof"
+   ],
+   "the-cutaway": [
+    "cutaway",
+    "12,300",
+    "139",
+    "159",
+    "177",
+    "final-stage label",
+    "liftgate",
+    "box body"
+   ],
+   "passenger-vans": [
+    "12-passenger",
+    "15-passenger",
+    "seats",
+    "belts",
+    "rear air conditioning",
+    "paratransit",
+    "shuttle"
+   ],
+   "the-recalls": [
+    "24V839",
+    "24V702",
+    "26V399",
+    "26V718",
+    "steering gear",
+    "transmission software",
+    "recall"
+   ],
+   "used-checklist": [
+    "inspection",
+    "cold start",
+    "KBB",
+    "price",
+    "budget",
+    "walk away",
+    "shelving"
+   ],
+   "the-rivals": [
+    "Transit",
+    "ProMaster",
+    "Sprinter",
+    "all-wheel drive",
+    "roof height"
+   ]
+  }
+ }
+}

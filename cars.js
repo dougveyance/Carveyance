@@ -72528,6 +72528,96 @@ const CARS = [
     ]
   },
   {
+   "id": "chevrolet-equinox-ev",
+   "family": {
+    "id": "chevrolet-equinox",
+    "name": "Chevrolet Equinox"
+   },
+   "name": "Chevrolet Equinox EV",
+   "aka": [
+    "Equinox EV LT",
+    "Equinox EV RS"
+   ],
+   "make": "Chevrolet",
+   "maker": "General Motors (Ramos Arizpe, Mexico)",
+   "country": "United States / Mexico",
+   "years": "2024–present",
+   "start": 2024,
+   "end": null,
+   "shop": null,
+   "guide": {
+    "url": "/fitdrive/guides/chevrolet-equinox-ev/",
+    "title": "The Chevrolet Equinox EV Buyer's Guide",
+    "blurb": "319 miles for under $35,000, the 22 miles the 2025 all-wheel-drive car got back, and the one decision that was made for you — no CarPlay, in any year, on any trim. In 6 chapters."
+   },
+   "body": "4-door crossover SUV",
+   "engine": "1 or 2 electric motors",
+   "drive": "Front- or all-wheel drive",
+   "gearbox": "Single-speed",
+   "specsFor": "2026 Equinox EV LT, front-wheel drive",
+   "power": {
+    "hp": 213,
+    "note": "With 236 lb-ft; all-wheel drive raises it to 300 hp",
+    "src": "https://www.edmunds.com/chevrolet/equinox-ev/2026/features-specs/"
+   },
+   "weight": {
+    "na": "No sourced curb figure for this configuration"
+   },
+   "zero60": {
+    "na": "No test of this version"
+   },
+   "top": {
+    "na": "No manufacturer limiter figure published"
+   },
+   "mpg": {
+    "combined": 99,
+    "unit": "MPGe",
+    "kind": "epa",
+    "note": "EPA, 2026 LT FWD; 319-mile range",
+    "src": "https://cars.usnews.com/cars-trucks/chevrolet/equinox-ev"
+   },
+   "built": {
+    "na": "No sourced production total"
+   },
+   "versions": [
+    {
+     "name": "LT 1 FWD",
+     "detail": "$34,995 before the $1,800 destination charge; 319 miles",
+     "power": {
+      "hp": 213,
+      "note": "With 236 lb-ft",
+      "src": "https://www.edmunds.com/chevrolet/equinox-ev/2026/features-specs/"
+     }
+    },
+    {
+     "name": "LT 2 FWD",
+     "detail": "$41,795; adds surround-view camera, wireless charging, head-up display access"
+    },
+    {
+     "name": "RS",
+     "detail": "$44,095; 21-inch wheels, and the trim where all-wheel drive costs least to add",
+     "power": {
+      "hp": 300,
+      "note": "All-wheel drive, 2 motors; 307-mile range from 2025",
+      "src": "https://cars.usnews.com/cars-trucks/chevrolet/equinox-ev"
+     }
+    }
+   ],
+   "predecessor": null,
+   "successor": null,
+   "quick": "Chevrolet's electric compact crossover undercuts almost everything with comparable range — 319 miles from under $35,000. It shares a name with the gasoline Equinox and nothing else, including the phone projection.",
+   "story": [
+    "The Equinox EV arrived for 2024 on General Motors' dedicated electric architecture, sharing its bones with the Blazer EV, the Cadillac Optiq and the Honda Prologue rather than with the gasoline Equinox it is named after. The pitch was range per dollar and it landed: a front-wheel-drive car rated at 319 miles, from a starting price under $35,000, in a class where plenty of rivals do not reach 300 miles at any price. Consumer Reports called it possibly the best GM EV yet.",
+    "Two things define a used one. The all-wheel-drive version was rated at 285 miles in 2024 and 307 from 2025, a 22-mile gain with nothing visible changed — so the model year matters enormously on an AWD car and barely at all on a front-drive one. And the Equinox EV has no Apple CarPlay and no Android Auto, in any year or trim, relying instead on a 17.7-inch screen running Google built-in. The gasoline Equinox keeps phone projection; this one never had it."
+   ],
+   "articles": [],
+   "photo": {
+    "credit": "Chevrolet",
+    "caption": "A Chevrolet Equinox EV"
+   },
+   "match": []
+  },
+  {
     "id": "chevrolet-equinox-2nd-gen",
     "family": {"id": "chevrolet-equinox", "name": "Chevrolet Equinox"},
     "name": "Chevrolet Equinox (second generation)",

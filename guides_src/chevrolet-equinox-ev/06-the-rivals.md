@@ -5,6 +5,7 @@ title: The One That Charges Faster, and the One That Keeps Your Phone
 seo: Chevrolet Equinox EV vs Ioniq 5, EV6, ID.4, Model Y and Honda Prologue
 kicker: The cross-shop · Including the car built on the same architecture
 dek: The Equinox EV's case is range per dollar, and it is a strong one. Two rivals beat it decisively on charging speed, and one of them is its own cousin with Apple CarPlay still fitted.
+photo: ch6-hero
 stats: 319 mi = the Equinox EV's argument | Faster = how the Koreans charge | Prologue = same architecture, keeps CarPlay
 ---
 Every one of these is a reasonable car and the differences are real. Here is what each one does that the Equinox EV does not.

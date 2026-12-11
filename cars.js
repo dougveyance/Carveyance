@@ -74463,6 +74463,128 @@ const CARS = [
     ]
   },
   {
+   "id": "chevrolet-impala-10th-gen",
+   "family": {
+    "id": "chevrolet-impala",
+    "name": "Chevrolet Impala"
+   },
+   "name": "Chevrolet Impala (2014–2020)",
+   "aka": [
+    "Impala LS",
+    "Impala LT",
+    "Impala Premier",
+    "Impala LTZ",
+    "Tenth-generation Impala"
+   ],
+   "make": "Chevrolet",
+   "maker": "General Motors (Detroit-Hamtramck, and Oshawa, Ontario)",
+   "country": "United States",
+   "years": "2014–2020",
+   "start": 2014,
+   "end": 2020,
+   "shop": null,
+   "body": "4-door full-size sedan",
+   "engine": "2.5-liter four; 3.6-liter LFX V6; 2.4-liter eAssist four to 2015",
+   "drive": "Front-wheel drive",
+   "gearbox": "6-speed automatic",
+   "specsFor": "2018 Impala Premier, 3.6 V6",
+   "power": {
+    "hp": 305,
+    "note": "3.6 LFX V6 at 6,800 rpm, with 264 lb-ft; the 2.5 four makes 197 hp",
+    "src": "https://en.wikipedia.org/wiki/Chevrolet_Impala"
+   },
+   "weight": {
+    "na": "No sourced curb weight"
+   },
+   "zero60": {
+    "na": "No sourced test"
+   },
+   "top": {
+    "na": "No manufacturer limiter figure published"
+   },
+   "mpg": {
+    "combined": 22,
+    "unit": "mpg",
+    "kind": "epa",
+    "note": "3.6 V6: 19 city / 28 highway. The 2.5 four returns 21 / 31 / 24",
+    "src": "https://en.wikipedia.org/wiki/Chevrolet_Impala"
+   },
+   "built": {
+    "na": "Chevrolet does not break out tenth-generation volumes"
+   },
+   "versions": [
+    {
+     "name": "2.5-liter four",
+     "detail": "196–197 hp and 186–191 lb-ft, 24 mpg combined. Dropped for 2020",
+     "power": {
+      "hp": 197,
+      "note": "At 6,300 rpm",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Impala"
+     }
+    },
+    {
+     "name": "3.6-liter V6",
+     "detail": "305 hp and 264 lb-ft, flex-fuel capable. The only engine for 2020",
+     "power": {
+      "hp": 305,
+      "note": "264 lb-ft at 5,200 rpm",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Impala"
+     }
+    },
+    {
+     "name": "2.4 eAssist (2014–2015)",
+     "detail": "A mild hybrid, 182 hp and 197 hp combined, 28 mpg combined. Dropped for slow sales",
+     "power": {
+      "hp": 182,
+      "note": "197 hp combined",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Impala"
+     }
+    },
+    {
+     "name": "Impala Limited (2014–2016)",
+     "detail": "Not this car. The previous W-body generation, rebadged and sold to fleets only until May 2016"
+    }
+   ],
+   "predecessor": {
+    "name": "Chevrolet Impala (2006–2013)",
+    "id": null
+   },
+   "successor": null,
+   "alongside": [
+    {
+     "name": "Buick LaCrosse",
+     "id": null
+    },
+    {
+     "name": "Cadillac XTS",
+     "id": null
+    }
+   ],
+   "quick": "The last Chevrolet Impala, and a genuinely large one — moved onto the extended Epsilon II platform alongside the Cadillac XTS and Buick LaCrosse, and classified full-size where the car before it was mid-size. The final one was built on February 27, 2020.",
+   "story": [
+    "The tenth-generation Impala arrived for 2014 on GM's extended Epsilon II platform, a sibling to the Cadillac XTS and Buick LaCrosse, and was reclassified full-size after a mid-size predecessor. Three engines were offered at launch: a 2.4-liter four with the eAssist mild-hybrid system at 182 hp, a 2.5-liter four at 196–197 hp, and the 3.6-liter LFX V6 at 305 hp and 264 lb-ft, all through a 6-speed automatic driving the front wheels. The eAssist went in 2015 for slow sales and the 2.5 was dropped for 2020, leaving the V6 in LT and Premier trims for the final year.",
+    "For 2014, 2015 and 2016 Chevrolet sold 2 completely different Impalas at once: this car, and the previous W-body generation rebadged as the Impala Limited and sold only to rental, fleet and police customers until production of that car ended at Oshawa in May 2016 — the last vehicle GM built on the W platform. The tenth generation was assembled at Oshawa and at Detroit-Hamtramck, and the final Impala, a Premier, rolled off the line at Detroit-Hamtramck on February 27, 2020, after which the plant was retooled for electric vehicles."
+   ],
+   "articles": [],
+   "photo": {
+    "credit": "Chevrolet"
+   },
+   "guide": {
+    "url": "/fitdrive/guides/chevrolet-impala/",
+    "title": "The Chevrolet Impala Buyer's Guide",
+    "blurb": "The 2 Impalas sold in 2016, four against six, comfort as a feature, the fleet life and the used checklist, in 7 chapters."
+   },
+   "guide": {"url": "/fitdrive/guides/chevrolet-impala/", "title": "The Chevrolet Impala Buyer's Guide", "blurb": "The tenth generation, 2016–2020: the 2 Impalas sold at once, four against six, and the used checklist."},
+   "guide": {"url": "/fitdrive/guides/chevrolet-impala/", "title": "The Chevrolet Impala Buyer's Guide", "blurb": "The tenth generation, 2016–2020: the 2 Impalas sold at once, four against six, and the used checklist."},
+   "match": [
+    "Impala",
+    "Impala Premier",
+    "Impala LTZ",
+    "3.6 V6",
+    "full-size sedan"
+   ]
+  },
+  {
     "id": "chevrolet-impala",
     "family": null,
     "name": "Chevrolet Impala",
@@ -74514,6 +74636,7 @@ const CARS = [
       "The badge outlived the idea. The 1994–1996 Impala SS put a 260-hp Corvette-derived LT1 into a police-chassis body and briefly made the full-size Chevrolet exciting again. The front-drive cars that carried the name from 2000 to 2020 were competent and anonymous, which is a fair description of what the market had come to want."
     ],
     "photo": {"credit": "Chevrolet", "caption": "A 1996 Chevrolet Impala SS"},
+    "guide": {"url": "/fitdrive/guides/chevrolet-impala/", "title": "The Chevrolet Impala Buyer's Guide", "blurb": "The tenth generation, 2016–2020: the 2 Impalas sold at once, four against six, and the used checklist."},
     "match": [
       "Chevrolet Impala",
       "Impala"

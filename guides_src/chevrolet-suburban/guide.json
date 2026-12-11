@@ -1,421 +1,472 @@
 {
-  "id": "chevrolet-suburban",
-  "make": "Chevrolet",
-  "model": "Suburban",
-  "years": "2017–2026",
-  "byline": "Douglas James",
-  "published": "2026-12-09",
-  "updated": "2026-12-09",
-  "cars": [
-    "chevrolet-suburban-k2xx",
-    "chevrolet-suburban-t1xx"
-  ],
-  "chapters": [
-    "2021-2026",
-    "2017-2020",
-    "space-and-seats",
-    "engines",
-    "the-62-problem",
-    "towing-and-payload",
-    "used-checklist"
-  ],
-  "series": {
-    "g3old": {
-      "name": "2017–2020, behind row 3",
-      "color": "#9aa5b1"
-    },
-    "g3new": {
-      "name": "2021–2026, behind row 3",
-      "color": "#2E6E96"
-    },
-    "gmold": {
-      "name": "2017–2020, rows folded",
-      "color": "#9aa5b1"
-    },
-    "gmnew": {
-      "name": "2021–2026, rows folded",
-      "color": "#2E6E96"
-    },
-    "y17": {
-      "name": "2017",
-      "color": "#9aa5b1"
-    },
-    "y18": {
-      "name": "2018",
-      "color": "#9aa5b1"
-    },
-    "y19": {
-      "name": "2019",
-      "color": "#9aa5b1"
-    },
-    "y20": {
-      "name": "2020",
-      "color": "#9aa5b1"
-    },
-    "y21": {
-      "name": "2021",
-      "color": "#2E6E96"
-    },
-    "y22": {
-      "name": "2022",
-      "color": "#2E6E96"
-    },
-    "y23": {
-      "name": "2023",
-      "color": "#2E6E96"
-    },
-    "y24": {
-      "name": "2024",
-      "color": "#2E6E96"
-    },
-    "y25": {
-      "name": "2025",
-      "color": "#e05c2a"
-    },
-    "sls": {
-      "name": "LS",
-      "color": "#9aa5b1"
-    },
-    "slt": {
-      "name": "LT",
-      "color": "#9aa5b1"
-    },
-    "srst": {
-      "name": "RST",
-      "color": "#2E6E96"
-    },
-    "sz71": {
-      "name": "Z71",
-      "color": "#2E6E96"
-    },
-    "spre": {
-      "name": "Premier",
-      "color": "#e05c2a"
-    },
-    "shc": {
-      "name": "High Country",
-      "color": "#e05c2a"
-    },
-    "w53n": {
-      "name": "5.3, 4WD, no package",
-      "color": "#9aa5b1"
-    },
-    "w53b": {
-      "name": "5.3, 2WD, no package",
-      "color": "#9aa5b1"
-    },
-    "w53m": {
-      "name": "5.3, 4WD, Max Trailering",
-      "color": "#2E6E96"
-    },
-    "w53x": {
-      "name": "5.3, 2WD, Max Trailering",
-      "color": "#e05c2a"
-    },
-    "up15": {
-      "name": "2015",
-      "color": "#9aa5b1"
-    },
-    "up17": {
-      "name": "2017",
-      "color": "#9aa5b1"
-    },
-    "up19": {
-      "name": "2019",
-      "color": "#9aa5b1"
-    },
-    "up20": {
-      "name": "2020",
-      "color": "#9aa5b1"
-    },
-    "up21": {
-      "name": "2021",
-      "color": "#2E6E96"
-    },
-    "up22": {
-      "name": "2022",
-      "color": "#2E6E96"
-    },
-    "up23": {
-      "name": "2023",
-      "color": "#2E6E96"
-    },
-    "up24": {
-      "name": "2024",
-      "color": "#2E6E96"
-    },
-    "up25": {
-      "name": "2025",
-      "color": "#2E6E96"
-    },
-    "up26": {
-      "name": "2026",
-      "color": "#2E6E96"
-    }
+ "id": "chevrolet-suburban",
+ "make": "Chevrolet",
+ "model": "Suburban",
+ "years": "2017–2026",
+ "byline": "Douglas James",
+ "published": "2026-12-09",
+ "updated": "2026-12-10",
+ "cars": [
+  "chevrolet-suburban-k2xx",
+  "chevrolet-suburban-t1xx"
+ ],
+ "chapters": [
+  "2021-2026",
+  "2017-2020",
+  "space-and-seats",
+  "engines",
+  "the-62-problem",
+  "towing-and-payload",
+  "what-it-costs-to-run",
+  "used-checklist"
+ ],
+ "series": {
+  "g3old": {
+   "name": "2017–2020, behind row 3",
+   "color": "#9aa5b1"
   },
-  "charts": {
-    "cargo": {
-      "n": 1,
-      "title": "The number that grew, and the number that didn't",
-      "sub": "Cargo volume, cubic feet. The 2021 redesign transformed the maximum. Behind an occupied third row it changed very little — because the old Suburban was already good at that.",
-      "source": "Chevrolet specifications",
-      "bars": [
-        [
-          "g3old",
-          39.3,
-          "39.3 cu ft"
-        ],
-        [
-          "g3new",
-          41.5,
-          "41.5 cu ft"
-        ],
-        [
-          "gmold",
-          121.7,
-          "121.7 cu ft"
-        ],
-        [
-          "gmnew",
-          144.5,
-          "144.5 cu ft"
-        ]
-      ]
-    },
-    "usedprice": {
-      "n": 2,
-      "title": "What they actually ask",
-      "sub": "Average advertised price by model year, national listings. 2020 to 2021 is about $11,200 in a single year, which is the generation change rather than the calendar.",
-      "source": "CarGurus national listings, December 10, 2026. Figures exclude additional dealer fees.",
-      "bars": [
-        [
-          "up15",
-          15096,
-          "2015 - $15,096"
-        ],
-        [
-          "up17",
-          18591,
-          "2017 - $18,591"
-        ],
-        [
-          "up19",
-          22091,
-          "2019 - $22,091"
-        ],
-        [
-          "up20",
-          24557,
-          "2020 - $24,557"
-        ],
-        [
-          "up21",
-          35740,
-          "2021 - $35,740"
-        ],
-        [
-          "up22",
-          39579,
-          "2022 - $39,579"
-        ],
-        [
-          "up23",
-          45774,
-          "2023 - $45,774"
-        ],
-        [
-          "up24",
-          54877,
-          "2024 - $54,877"
-        ],
-        [
-          "up25",
-          61104,
-          "2025 - $61,104"
-        ],
-        [
-          "up26",
-          67953,
-          "2026 - $67,953"
-        ]
-      ]
-    },
-    "price": {
-      "n": 3,
-      "title": "The 2026 ladder",
-      "sub": "Starting prices before the $2,795 destination charge. 4-wheel drive adds about $3,000; the Z71 has it as standard.",
-      "source": "Chevrolet via dealer pricing sheets, December 2026",
-      "bars": [
-        [
-          "sls",
-          63700,
-          "LS - $63,700"
-        ],
-        [
-          "slt",
-          66700,
-          "LT - $66,700"
-        ],
-        [
-          "srst",
-          71700,
-          "RST - $71,700"
-        ],
-        [
-          "sz71",
-          73700,
-          "Z71 - $73,700"
-        ],
-        [
-          "spre",
-          78600,
-          "Premier - $78,600"
-        ],
-        [
-          "shc",
-          83700,
-          "High Country - $83,700"
-        ]
-      ]
-    },
-    "tow": {
-      "n": 4,
-      "title": "What the Max Trailering Package is worth",
-      "sub": "Maximum conventional towing on the 2026 Suburban, pounds. Same engine throughout — the 500-lb spread is equipment, not power.",
-      "source": "2026 Chevrolet trailering specifications",
-      "bars": [
-        [
-          "w53n",
-          7500,
-          "7,500 lb"
-        ],
-        [
-          "w53b",
-          7700,
-          "7,700 lb"
-        ],
-        [
-          "w53m",
-          8000,
-          "8,000 lb"
-        ],
-        [
-          "w53x",
-          8200,
-          "8,200 lb"
-        ]
-      ]
-    }
+  "g3new": {
+   "name": "2021–2026, behind row 3",
+   "color": "#2E6E96"
   },
-  "photos": {
-    "hub-hero": {
-      "want": "A current Suburban outside",
-      "credit": "Chevrolet",
-      "alt": "Three Chevrolet Suburbans"
-    },
-    "ch1-hero": {
-      "want": "A 2021-on Suburban",
-      "credit": "Chevrolet",
-      "alt": "A 2026 Chevrolet Suburban"
-    },
-    "ch2-hero": {
-      "want": "A 2015-2020 Suburban",
-      "credit": "Chevrolet",
-      "alt": "A 2015-2020 Chevrolet Suburban"
-    },
-    "ch3-hero": {
-      "want": "The Suburban's cabin",
-      "credit": "Chevrolet",
-      "alt": "The interior of a 2025 Chevrolet Suburban"
-    },
-    "ch4-hero": {
-      "want": "A Suburban showing its front end",
-      "credit": "Chevrolet",
-      "alt": "A 2026 Chevrolet Suburban High Country"
-    },
-    "ch5-hero": {
-      "want": "A 2021-2024 Suburban — the L87 recall window",
-      "credit": "Chevrolet",
-      "alt": "A 2023 Chevrolet Suburban"
-    },
-    "ch6-hero": {
-      "want": "A Suburban towing",
-      "credit": "Chevrolet",
-      "alt": "A Chevrolet Suburban towing a boat"
-    },
-    "ch7-hero": {
-      "want": "A used-era Suburban",
-      "credit": "Chevrolet",
-      "alt": "A 2015-2020 Chevrolet Suburban"
-    }
+  "gmold": {
+   "name": "2017–2020, rows folded",
+   "color": "#9aa5b1"
   },
-  "find": {
-    "picker": [
-      {
-        "model": "Suburban",
-        "years": "2021–2026",
-        "ch": "2021-2026"
-      },
-      {
-        "model": "Suburban",
-        "years": "2017–2020",
-        "ch": "2017-2020"
-      }
-    ],
-    "terms": {
-      "": [
-        "Suburban",
-        "Chevy Suburban",
-        "full-size SUV",
-        "8-seater",
-        "9-seater"
-      ],
-      "2021-2026": [
-        "independent rear suspension",
-        "High Country",
-        "Super Cruise",
-        "17.7-inch screen"
-      ],
-      "2017-2020": [
-        "K2XX",
-        "RST Performance",
-        "coil springs",
-        "6L80",
-        "19V645"
-      ],
-      "space-and-seats": [
-        "Suburban cargo",
-        "third row legroom",
-        "captain's chairs",
-        "9 seats",
-        "bench"
-      ],
-      "engines": [
-        "5.3 V8",
-        "6.2 V8",
-        "3.0 Duramax",
-        "L87",
-        "oil pump belt"
-      ],
-      "the-62-problem": [
-        "25V274",
-        "EA26005",
-        "L87 recall",
-        "engine failure"
-      ],
-      "towing-and-payload": [
-        "Suburban towing",
-        "8,200 lb",
-        "Max Trailering",
-        "payload"
-      ],
-      "used-checklist": [
-        "used Suburban",
-        "Suburban problems",
-        "24V797",
-        "air ride",
-        "brake vacuum pump"
-      ]
-    }
+  "gmnew": {
+   "name": "2021–2026, rows folded",
+   "color": "#2E6E96"
+  },
+  "y17": {
+   "name": "2017",
+   "color": "#9aa5b1"
+  },
+  "y18": {
+   "name": "2018",
+   "color": "#9aa5b1"
+  },
+  "y19": {
+   "name": "2019",
+   "color": "#9aa5b1"
+  },
+  "y20": {
+   "name": "2020",
+   "color": "#9aa5b1"
+  },
+  "y21": {
+   "name": "2021",
+   "color": "#2E6E96"
+  },
+  "y22": {
+   "name": "2022",
+   "color": "#2E6E96"
+  },
+  "y23": {
+   "name": "2023",
+   "color": "#2E6E96"
+  },
+  "y24": {
+   "name": "2024",
+   "color": "#2E6E96"
+  },
+  "y25": {
+   "name": "2025",
+   "color": "#e05c2a"
+  },
+  "sls": {
+   "name": "LS",
+   "color": "#9aa5b1"
+  },
+  "slt": {
+   "name": "LT",
+   "color": "#9aa5b1"
+  },
+  "srst": {
+   "name": "RST",
+   "color": "#2E6E96"
+  },
+  "sz71": {
+   "name": "Z71",
+   "color": "#2E6E96"
+  },
+  "spre": {
+   "name": "Premier",
+   "color": "#e05c2a"
+  },
+  "shc": {
+   "name": "High Country",
+   "color": "#e05c2a"
+  },
+  "w53n": {
+   "name": "5.3, 4WD, no package",
+   "color": "#9aa5b1"
+  },
+  "w53b": {
+   "name": "5.3, 2WD, no package",
+   "color": "#9aa5b1"
+  },
+  "w53m": {
+   "name": "5.3, 4WD, Max Trailering",
+   "color": "#2E6E96"
+  },
+  "w53x": {
+   "name": "5.3, 2WD, Max Trailering",
+   "color": "#e05c2a"
+  },
+  "up15": {
+   "name": "2015",
+   "color": "#9aa5b1"
+  },
+  "up17": {
+   "name": "2017",
+   "color": "#9aa5b1"
+  },
+  "up19": {
+   "name": "2019",
+   "color": "#9aa5b1"
+  },
+  "up20": {
+   "name": "2020",
+   "color": "#9aa5b1"
+  },
+  "up21": {
+   "name": "2021",
+   "color": "#2E6E96"
+  },
+  "up22": {
+   "name": "2022",
+   "color": "#2E6E96"
+  },
+  "up23": {
+   "name": "2023",
+   "color": "#2E6E96"
+  },
+  "up24": {
+   "name": "2024",
+   "color": "#2E6E96"
+  },
+  "up25": {
+   "name": "2025",
+   "color": "#2E6E96"
+  },
+  "up26": {
+   "name": "2026",
+   "color": "#2E6E96"
+  },
+  "f53": {
+   "name": "5.3 V8",
+   "color": "#2E6E96"
+  },
+  "f62": {
+   "name": "6.2 V8",
+   "color": "#9aa5b1"
+  },
+  "fdz": {
+   "name": "3.0 Duramax",
+   "color": "#4a9b8c"
   }
+ },
+ "charts": {
+  "cargo": {
+   "n": 1,
+   "title": "The number that grew, and the number that didn't",
+   "sub": "Cargo volume, cubic feet. The 2021 redesign transformed the maximum. Behind an occupied third row it changed very little — because the old Suburban was already good at that.",
+   "source": "Chevrolet specifications",
+   "bars": [
+    [
+     "g3old",
+     39.3,
+     "39.3 cu ft"
+    ],
+    [
+     "g3new",
+     41.5,
+     "41.5 cu ft"
+    ],
+    [
+     "gmold",
+     121.7,
+     "121.7 cu ft"
+    ],
+    [
+     "gmnew",
+     144.5,
+     "144.5 cu ft"
+    ]
+   ]
+  },
+  "usedprice": {
+   "n": 2,
+   "title": "What they actually ask",
+   "sub": "Average advertised price by model year, national listings. 2020 to 2021 is about $11,200 in a single year, which is the generation change rather than the calendar.",
+   "source": "CarGurus national listings, December 10, 2026. Figures exclude additional dealer fees.",
+   "bars": [
+    [
+     "up15",
+     15096,
+     "2015 - $15,096"
+    ],
+    [
+     "up17",
+     18591,
+     "2017 - $18,591"
+    ],
+    [
+     "up19",
+     22091,
+     "2019 - $22,091"
+    ],
+    [
+     "up20",
+     24557,
+     "2020 - $24,557"
+    ],
+    [
+     "up21",
+     35740,
+     "2021 - $35,740"
+    ],
+    [
+     "up22",
+     39579,
+     "2022 - $39,579"
+    ],
+    [
+     "up23",
+     45774,
+     "2023 - $45,774"
+    ],
+    [
+     "up24",
+     54877,
+     "2024 - $54,877"
+    ],
+    [
+     "up25",
+     61104,
+     "2025 - $61,104"
+    ],
+    [
+     "up26",
+     67953,
+     "2026 - $67,953"
+    ]
+   ]
+  },
+  "price": {
+   "n": 3,
+   "title": "The 2026 ladder",
+   "sub": "Starting prices before the $2,795 destination charge. 4-wheel drive adds about $3,000; the Z71 has it as standard.",
+   "source": "Chevrolet via dealer pricing sheets, December 2026",
+   "bars": [
+    [
+     "sls",
+     63700,
+     "LS - $63,700"
+    ],
+    [
+     "slt",
+     66700,
+     "LT - $66,700"
+    ],
+    [
+     "srst",
+     71700,
+     "RST - $71,700"
+    ],
+    [
+     "sz71",
+     73700,
+     "Z71 - $73,700"
+    ],
+    [
+     "spre",
+     78600,
+     "Premier - $78,600"
+    ],
+    [
+     "shc",
+     83700,
+     "High Country - $83,700"
+    ]
+   ]
+  },
+  "tow": {
+   "n": 4,
+   "title": "What the Max Trailering Package is worth",
+   "sub": "Maximum conventional towing on the 2026 Suburban, pounds. Same engine throughout — the 500-lb spread is equipment, not power.",
+   "source": "2026 Chevrolet trailering specifications",
+   "bars": [
+    [
+     "w53n",
+     7500,
+     "7,500 lb"
+    ],
+    [
+     "w53b",
+     7700,
+     "7,700 lb"
+    ],
+    [
+     "w53m",
+     8000,
+     "8,000 lb"
+    ],
+    [
+     "w53x",
+     8200,
+     "8,200 lb"
+    ]
+   ]
+  },
+  "fuel": {
+   "n": 5,
+   "title": "The diesel is the only one that changes the answer",
+   "sub": "EPA combined, 4-wheel drive. The 6.2 returns the same figure as the 5.3 — its extra cost is the grade of fuel, not the amount. The Duramax is 6 mpg clear of both.",
+   "source": "EPA ratings via Chevrolet, Edmunds and Cars.com, December 2026",
+   "bars": [
+    [
+     "f62",
+     16,
+     "6.2 V8 - 16 mpg"
+    ],
+    [
+     "f53",
+     16,
+     "5.3 V8 - 16 mpg"
+    ],
+    [
+     "fdz",
+     22,
+     "3.0 Duramax - 22 mpg"
+    ]
+   ]
+  }
+ },
+ "photos": {
+  "hub-hero": {
+   "want": "A current Suburban outside",
+   "credit": "Chevrolet",
+   "alt": "Three Chevrolet Suburbans"
+  },
+  "ch1-hero": {
+   "want": "A 2021-on Suburban",
+   "credit": "Chevrolet",
+   "alt": "A 2026 Chevrolet Suburban"
+  },
+  "ch2-hero": {
+   "want": "A 2015-2020 Suburban",
+   "credit": "Chevrolet",
+   "alt": "A 2015-2020 Chevrolet Suburban"
+  },
+  "ch3-hero": {
+   "want": "The Suburban's cabin",
+   "credit": "Chevrolet",
+   "alt": "The interior of a 2025 Chevrolet Suburban"
+  },
+  "ch4-hero": {
+   "want": "A Suburban showing its front end",
+   "credit": "Chevrolet",
+   "alt": "A 2026 Chevrolet Suburban High Country"
+  },
+  "ch5-hero": {
+   "want": "A 2021-2024 Suburban — the L87 recall window",
+   "credit": "Chevrolet",
+   "alt": "A 2023 Chevrolet Suburban"
+  },
+  "ch6-hero": {
+   "want": "A Suburban towing",
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Suburban towing a boat"
+  },
+  "ch7-hero": {
+   "want": "A used-era Suburban",
+   "credit": "Chevrolet",
+   "alt": "A 2015-2020 Chevrolet Suburban"
+  },
+  "ch8-hero": {
+   "want": "A Suburban, full vehicle",
+   "credit": "Chevrolet",
+   "alt": "Chevrolet Suburbans in a mountain landscape"
+  }
+ },
+ "find": {
+  "picker": [
+   {
+    "model": "Suburban",
+    "years": "2021–2026",
+    "ch": "2021-2026"
+   },
+   {
+    "model": "Suburban",
+    "years": "2017–2020",
+    "ch": "2017-2020"
+   }
+  ],
+  "terms": {
+   "": [
+    "Suburban",
+    "Chevy Suburban",
+    "full-size SUV",
+    "8-seater",
+    "9-seater"
+   ],
+   "2021-2026": [
+    "independent rear suspension",
+    "High Country",
+    "Super Cruise",
+    "17.7-inch screen"
+   ],
+   "2017-2020": [
+    "K2XX",
+    "RST Performance",
+    "coil springs",
+    "6L80",
+    "19V645"
+   ],
+   "space-and-seats": [
+    "Suburban cargo",
+    "third row legroom",
+    "captain's chairs",
+    "9 seats",
+    "bench"
+   ],
+   "engines": [
+    "5.3 V8",
+    "6.2 V8",
+    "3.0 Duramax",
+    "L87",
+    "oil pump belt"
+   ],
+   "the-62-problem": [
+    "25V274",
+    "EA26005",
+    "L87 recall",
+    "engine failure"
+   ],
+   "towing-and-payload": [
+    "Suburban towing",
+    "8,200 lb",
+    "Max Trailering",
+    "payload"
+   ],
+   "used-checklist": [
+    "used Suburban",
+    "Suburban problems",
+    "24V797",
+    "air ride",
+    "brake vacuum pump"
+   ],
+   "what-it-costs-to-run": [
+    "mpg",
+    "fuel economy",
+    "running costs",
+    "premium fuel",
+    "diesel",
+    "Duramax",
+    "tires",
+    "DEF"
+   ]
+  }
+ }
 }

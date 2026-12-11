@@ -1,0 +1,182 @@
+{
+ "id": "chevrolet-silverado-md",
+ "make": "Chevrolet",
+ "model": "Silverado Medium Duty",
+ "years": "2019–2026",
+ "byline": "Douglas James",
+ "published": "2026-12-10",
+ "updated": "2026-12-10",
+ "cars": [
+  "chevrolet-silverado-md"
+ ],
+ "chapters": [
+  "the-powertrain",
+  "the-weight-math",
+  "the-body",
+  "the-brake-recalls",
+  "used-checklist",
+  "the-rivals"
+ ],
+ "series": {
+  "c4": {
+   "name": "4500HD — Class 4",
+   "color": "#9aa5b1"
+  },
+  "c5": {
+   "name": "5500HD — Class 5",
+   "color": "#2E6E96"
+  },
+  "c6": {
+   "name": "6500HD — Class 6",
+   "color": "#e05c2a"
+  },
+  "p35": {
+   "name": "3500HD pickup, for scale",
+   "color": "#4a9b8c"
+  }
+ },
+ "charts": {
+  "gvwr": {
+   "n": 1,
+   "title": "What you are actually choosing",
+   "sub": "Maximum GVWR, 2026. The engine, gearbox, cab and wheelbase range are identical across all 3 chassis cabs — the rating is the product. A 3500HD pickup is shown for scale, because that is the truck most buyers are stepping up from.",
+   "source": "Chevrolet 2026 chassis cab specifications",
+   "bars": [
+    [
+     "p35",
+     14000,
+     "3500HD pickup - about 14,000 lb"
+    ],
+    [
+     "c4",
+     16500,
+     "4500HD - 16,500 lb"
+    ],
+    [
+     "c5",
+     19500,
+     "5500HD - 19,500 lb"
+    ],
+    [
+     "c6",
+     23500,
+     "6500HD - 23,500 lb"
+    ]
+   ]
+  }
+ },
+ "photos": {
+  "hub-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Silverado medium-duty crew cab at a work site"
+  },
+  "ch0-hero": {
+   "credit": "Chevrolet",
+   "alt": "A red Chevrolet Silverado medium-duty stake-bed truck"
+  },
+  "ch1-hero": {
+   "credit": "Chevrolet",
+   "alt": "A white Chevrolet Silverado medium-duty cab and chassis with a bare deck"
+  },
+  "ch2-hero": {
+   "credit": "Chevrolet",
+   "alt": "A white Chevrolet Silverado medium-duty truck with a service body at a construction site"
+  },
+  "ch3-hero": {
+   "credit": "Chevrolet",
+   "alt": "A red Chevrolet Silverado medium-duty dump truck in profile"
+  },
+  "ch4-hero": {
+   "credit": "Chevrolet",
+   "alt": "A white Chevrolet Silverado medium-duty truck with a landscape body at a demolition site"
+  },
+  "ch5-hero": {
+   "credit": "Chevrolet",
+   "alt": "A red Chevrolet Silverado medium-duty dump truck on a show floor"
+  }
+ },
+ "find": {
+  "picker": [
+   {
+    "model": "Silverado 4500HD",
+    "years": "2019–2026",
+    "ch": "the-weight-math"
+   },
+   {
+    "model": "Silverado 5500HD",
+    "years": "2019–2026",
+    "ch": "the-weight-math"
+   },
+   {
+    "model": "Silverado 6500HD",
+    "years": "2019–2026",
+    "ch": "the-weight-math"
+   }
+  ],
+  "terms": {
+   "": [
+    "4500HD",
+    "5500HD",
+    "6500HD",
+    "chassis cab",
+    "medium duty",
+    "Class 5",
+    "Class 6",
+    "Duramax"
+   ],
+   "the-powertrain": [
+    "350 hp",
+    "750 lb-ft",
+    "Duramax",
+    "Allison",
+    "6-speed",
+    "exhaust brake",
+    "PTO",
+    "Kodiak"
+   ],
+   "the-weight-math": [
+    "GVWR",
+    "payload",
+    "GAWR",
+    "axle",
+    "scale ticket",
+    "GCWR",
+    "37,500",
+    "CDL"
+   ],
+   "the-body": [
+    "upfit",
+    "dump body",
+    "service body",
+    "flatbed",
+    "rollback",
+    "hydraulics",
+    "serial tag"
+   ],
+   "the-brake-recalls": [
+    "23V266",
+    "25V390",
+    "25V768",
+    "brake pressure switch",
+    "recall",
+    "fire"
+   ],
+   "used-checklist": [
+    "engine hours",
+    "PTO hours",
+    "cold start",
+    "inspection",
+    "derate",
+    "walk away"
+   ],
+   "the-rivals": [
+    "F-550",
+    "Ram 5500",
+    "International CV",
+    "Navistar",
+    "production ended",
+    "MSRP"
+   ]
+  }
+ }
+}

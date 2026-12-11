@@ -63040,6 +63040,96 @@ const CARS = [
     "match": []
   },
   {
+   "id": "chevrolet-silverado-md",
+   "family": null,
+   "name": "Chevrolet Silverado Medium Duty (2019–2026)",
+   "aka": [
+    "Silverado 4500HD",
+    "Silverado 5500HD",
+    "Silverado 6500HD",
+    "Silverado chassis cab",
+    "Silverado MD"
+   ],
+   "make": "Chevrolet",
+   "maker": "General Motors with Navistar / International Motors",
+   "country": "United States",
+   "years": "2019–2026",
+   "start": 2019,
+   "end": 2026,
+   "shop": null,
+   "body": "Class 4, 5 and 6 medium-duty chassis cab — regular or crew cab",
+   "engine": "6.6-liter Duramax turbo-diesel V8",
+   "drive": "Rear-wheel drive or four-wheel drive",
+   "gearbox": "Allison 6-speed automatic",
+   "specsFor": "2026 Silverado 5500HD chassis cab",
+   "power": {
+    "hp": 350,
+    "note": "With 750 lb-ft — the commercial rating, not the pickup Duramax's 470",
+    "src": "https://www.chevrolet.com/commercial/silverado/4500hd-5500hd-6500hd-chassis-cab"
+   },
+   "weight": {
+    "na": "A chassis cab has no curb weight until a body is installed; 2026 GVWR runs 14,001–23,500 lb across the 3 models"
+   },
+   "zero60": {
+    "na": "No sourced test"
+   },
+   "top": {
+    "na": "No manufacturer limiter figure published"
+   },
+   "mpg": {
+    "na": "Above 8,500 lb GVWR, these are exempt from EPA fuel-economy ratings"
+   },
+   "built": {
+    "na": "Chevrolet does not break out medium-duty volumes"
+   },
+   "versions": [
+    {
+     "name": "Silverado 4500HD",
+     "detail": "Class 4 — 14,001–16,500 lb GVWR, from $59,585 as a bare chassis in 2026"
+    },
+    {
+     "name": "Silverado 5500HD",
+     "detail": "Class 5 — 17,500–19,500 lb GVWR, from $60,685. The volume answer"
+    },
+    {
+     "name": "Silverado 6500HD",
+     "detail": "Class 6 — 21,000–23,500 lb GVWR, from $65,850. Maximum GCWR 37,500 lb"
+    }
+   ],
+   "predecessor": {
+    "name": "Chevrolet Kodiak (to 2009)",
+    "id": null
+   },
+   "successor": null,
+   "alongside": [
+    {
+     "name": "Chevrolet Silverado HD (2020–present)",
+     "id": "chevrolet-silverado-hd-t1"
+    }
+   ],
+   "quick": "Chevrolet's return to conventional medium-duty trucks, built with Navistar from 2019 until September 2026. One engine — a 350-hp Duramax — one Allison 6-speed, and 3 GVWR ratings from 14,001 to 23,500 lb. What it is worth depends almost entirely on the body somebody else bolted on.",
+   "story": [
+    "Chevrolet had been out of the conventional medium-duty business since the Kodiak ended in 2009. The 4500HD, 5500HD and 6500HD brought it back for 2019 under a program with Navistar, later renamed International Motors, built around a commercial ladder frame, upfitting space and equipment mounted permanently behind the cab. All 3 share one powertrain: the 6.6-liter Duramax at 350 hp and 750 lb-ft through an Allison 6-speed — emphatically not the 445- or 470-hp Duramax and 10-speed of the Silverado 2500HD and 3500HD pickups. Regular or crew cab, 2WD or 4WD, wheelbases from 165 to 243 inches, and a forward-tilting hood with a 50-degree wheel cut.",
+    "What separates the 3 models is almost entirely what they are allowed to weigh: 14,001–16,500 lb for the 4500HD, 17,500–19,500 for the 5500HD and 21,000–23,500 for the 6500HD, with a maximum available GCWR of 37,500 lb. Used, the body dominates everything — a 2022 5500HD flatbed advertised at $51,645 with 76,900 miles against a 2021 dump with 2,700 miles at $70,000, on the same November 2026 day. Three overlapping brake-pressure-switch recalls run through the range, one of which exists because an earlier recall repair was performed incorrectly. Production ended in September 2026 with no successor from the partnership."
+   ],
+   "articles": [],
+   "photo": {
+    "credit": "Chevrolet"
+   },
+   "guide": {
+    "url": "/fitdrive/guides/chevrolet-silverado-md/",
+    "title": "The Chevrolet Silverado Medium Duty Buyer's Guide",
+    "blurb": "4500HD, 5500HD and 6500HD: the powertrain, the weight math, the upfit that decides everything, the 3 brake recalls and the used checklist, in 6 chapters."
+   },
+   "match": [
+    "4500HD",
+    "5500HD",
+    "6500HD",
+    "chassis cab",
+    "medium duty"
+   ]
+  },
+  {
    "id": "chevrolet-silverado-hd-k2",
    "family": null,
    "name": "Chevrolet Silverado HD (2015–2019)",

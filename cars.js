@@ -43466,7 +43466,9 @@ const CARS = [
     "weight": {"kg": 3630, "lb": 8003, "note": "Curb weight, diesel crew cab 4x4, approximate"},
     "zero60": {"sec": 7.0, "kind": "estimated", "note": "Instrumented tests of the 2020-on 475-hp diesel ran roughly 6.8–7.4 seconds"},
     "top": {"mph": 98, "kind": "estimated", "note": "Electronically limited; commonly reported"},
-    "mpg": {"na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"},
+    "mpg": {
+     "na": "Above 8,500 lb GVWR, heavy-duty trucks are exempt from EPA fuel-economy ratings"
+    },
     "built": {"na": "Ford reports Super Duty sales only inside the F-Series total"},
     "versions": [
      {
@@ -43621,7 +43623,9 @@ const CARS = [
     "weight": {"kg": 3900, "lb": 8598, "note": "Curb weight, High Output crew cab 4x4, approximate"},
     "zero60": {"sec": 6.4, "kind": "estimated", "note": "Instrumented tests of the 500-hp High Output ran in the low-to-mid 6s"},
     "top": {"mph": 98, "kind": "estimated", "note": "Electronically limited; commonly reported"},
-    "mpg": {"na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"},
+    "mpg": {
+     "na": "Above 8,500 lb GVWR, heavy-duty trucks are exempt from EPA fuel-economy ratings"
+    },
     "built": {"na": "Ford reports Super Duty sales only inside the F-Series total"},
     "versions": [
      {
@@ -57378,7 +57382,7 @@ const CARS = [
       "note": "Governed"
     },
     "mpg": {
-      "na": "Above 8,500 lb GVWR, heavy-duty pickups are exempt from EPA ratings"
+     "na": "Above 8,500 lb GVWR, heavy-duty trucks are exempt from EPA fuel-economy ratings"
     },
     "built": {
       "na": "GM folds HD volumes into total Sierra sales; 2024's split put HDs at 108,127 of 324,734"
@@ -63463,7 +63467,10 @@ const CARS = [
       "src": "https://www.edmunds.com/chevrolet/blazer-ev/2026/features-specs/"
     },
     "zero60": {
-      "na": "No test of this version"
+     "sec": 5.7,
+     "kind": "tested",
+     "note": "Blazer EV RS rear-drive, the tested trim. Quarter mile 14.2 sec; the 557-hp SS has run 3.3 and the LT is slower than both",
+     "src": "https://www.zeroto60times.com/vehicle-make/chevrolet-0-60-mph-times/"
     },
     "top": {
       "na": "No sourced figure"
@@ -63805,13 +63812,16 @@ const CARS = [
       "src": "https://www.edmunds.com/chevrolet/silverado-2500hd/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 6.5,
+     "kind": "tested",
+     "note": "Motor Trend, 2500HD with the 445-hp Duramax and the 10-speed",
+     "src": "https://www.motorbiscuit.com/how-the-new-chevrolet-silverado-2500-hd-performed-in-motortrends-testing/"
     },
     "top": {
       "na": "No sourced figure"
     },
     "mpg": {
-      "na": "Above 8,500 lb GVWR, heavy-duty pickups are exempt from EPA ratings"
+     "na": "Above 8,500 lb GVWR, heavy-duty trucks are exempt from EPA fuel-economy ratings"
     },
     "built": {
       "na": "Chevrolet folds HD sales into the Silverado total"
@@ -64542,7 +64552,10 @@ const CARS = [
       "src": "https://www.edmunds.com/chevrolet/traverse/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 7.4,
+     "kind": "tested",
+     "note": "CarBuzz, Traverse RS with the 2.5 turbo. The third generation averages 7.35 sec across its tests",
+     "src": "https://carbuzz.com/quickest-cars-we-tested-2024-from-0-60/"
     },
     "top": {
       "na": "No sourced figure"
@@ -65152,7 +65165,12 @@ const CARS = [
     "specsFor": "2026 Ram 1500 Big Horn Crew Cab 4WD, 3.6 V6",
     "power": {"hp": 305, "note": "3.6 V6 mild hybrid, with 269 lb-ft", "src": "https://www.edmunds.com/ram/1500/2026/features-specs/"},
     "weight": {"kg": 2260, "lb": 4982, "note": "Curb, Big Horn Crew Cab 4WD", "src": "https://www.edmunds.com/ram/1500/2026/features-specs/"},
-    "zero60": {"na": "No sourced test"},
+    "zero60": {
+     "sec": 8.1,
+     "kind": "tested",
+     "note": "Ram 1500 Big Horn Crew Cab 4x4 with the 3.6 V6. Quarter mile 16.3 sec; the Hemi version ran 4.8",
+     "src": "https://www.zeroto60times.com/vehicle-make/ram-0-60-mph-times/"
+    },
     "top": {"na": "No sourced figure"},
     "mpg": {"combined": 21, "city": 19, "hwy": 24, "unit": "mpg", "kind": "epa", "note": "EPA, 2026 Big Horn 4WD, 3.6 V6 (via Edmunds)", "src": "https://www.edmunds.com/ram/1500/2026/features-specs/"},
     "built": {"na": "Ram reports 1500 and heavy-duty sales together"},
@@ -65233,13 +65251,16 @@ const CARS = [
       "src": "https://www.edmunds.com/ram/2500/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 7.5,
+     "kind": "tested",
+     "note": "Ram 2500 HD Rebel Crew Cab 4x4 with the 6.4 Hemi. Quarter mile 15.8 sec",
+     "src": "https://www.zeroto60times.com/vehicle-make/ram-0-60-mph-times/"
     },
     "top": {
       "na": "No sourced figure"
     },
     "mpg": {
-      "na": "Above 8,500 lb GVWR, heavy-duty pickups are exempt from EPA ratings"
+     "na": "Above 8,500 lb GVWR, heavy-duty trucks are exempt from EPA fuel-economy ratings"
     },
     "built": {
       "na": "Ram reports 1500 and heavy-duty sales together"
@@ -65418,7 +65439,10 @@ const CARS = [
       "src": "https://www.edmunds.com/chrysler/pacifica/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 7.6,
+     "kind": "tested",
+     "note": "Pacifica eHybrid Pinnacle, the tested version. Quarter mile 15.8 sec; the plain 3.6 V6 is close behind",
+     "src": "https://www.zeroto60times.com/body-style/green/"
     },
     "top": {
       "na": "No sourced figure"
@@ -65559,7 +65583,10 @@ const CARS = [
       "src": "https://www.edmunds.com/alfa-romeo/giulia/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test of this version"
+     "sec": 5.2,
+     "kind": "tested",
+     "note": "Giulia Ti Sport Q4, the 2.0 turbo with all-wheel drive. Quarter mile 13.8 sec; the Quadrifoglio has run 3.4",
+     "src": "https://www.zeroto60times.com/vehicle-make/alfa-romeo-0-60-mph-times/"
     },
     "top": {
       "na": "No sourced figure"
@@ -65643,10 +65670,16 @@ const CARS = [
       "src": "https://www.edmunds.com/alfa-romeo/stelvio/2026/features-specs/"
     },
     "weight": {
-      "na": "Edmunds lists only gross weight"
+     "kg": 1660,
+     "lb": 3660,
+     "note": "Kerb weight with fluids, 2.0 turbo. Alfa's figure, 145 kg lighter than an equivalent BMW X3",
+     "src": "https://en.wikipedia.org/wiki/Alfa_Romeo_Stelvio"
     },
     "zero60": {
-      "na": "No sourced test of this version"
+     "sec": 5.4,
+     "kind": "tested",
+     "note": "Stelvio Ti Sport Q4, the 2.0 turbo. Quarter mile 14.0 sec; the Quadrifoglio has run 3.3",
+     "src": "https://www.0-60specs.com/alfa-romeo/stelvio-0-60-times"
     },
     "top": {
       "na": "No sourced figure"
@@ -65730,7 +65763,10 @@ const CARS = [
       "src": "https://www.edmunds.com/alfa-romeo/tonale/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 6.0,
+     "kind": "tested",
+     "note": "Motor Trend, Tonale Veloce with the 2.0 turbo. Quarter mile 14.7 sec at 93.8 mph; the European plug-in hybrid ran 5.5 for Car and Driver",
+     "src": "https://www.0-60specs.com/alfa-romeo/tonale-0-60-times"
     },
     "top": {
       "na": "No sourced figure"
@@ -65996,7 +66032,10 @@ const CARS = [
       "src": "https://www.edmunds.com/hyundai/ioniq-5/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced figure for this version"
+     "sec": 7.4,
+     "kind": "tested",
+     "note": "Rear-drive with the 84-kWh pack. The SE Standard Range takes 8.5 sec and the dual-motor Limited 4.6",
+     "src": "https://cars.usnews.com/cars-trucks/hyundai/ioniq-5/performance"
     },
     "top": {
       "na": "No sourced figure for this version"
@@ -66098,7 +66137,10 @@ const CARS = [
       "src": "https://www.edmunds.com/hyundai/ioniq-6/2025/features-specs/"
     },
     "zero60": {
-      "na": "No sourced figure for this version"
+     "sec": 6.1,
+     "kind": "tested",
+     "note": "Ioniq 6 SE Long Range, the tested trim. Quarter mile 14.7 sec; the 53-kWh Standard Range is slower",
+     "src": "https://www.zeroto60times.com/electric-cars-0-60-mph-times/"
     },
     "top": {
       "na": "No sourced figure for this version"
@@ -66905,7 +66947,10 @@ const CARS = [
       "src": "https://www.edmunds.com/kia/ev9/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 4.5,
+     "kind": "tested",
+     "note": "EV9 GT-Line AWD. Quarter mile 13.3 sec",
+     "src": "https://www.zeroto60times.com/electric-cars-0-60-mph-times/"
     },
     "top": {
       "na": "Kia hasn't published one"
@@ -67184,7 +67229,10 @@ const CARS = [
       "src": "https://www.edmunds.com/kia/k4/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 9.6,
+     "kind": "tested",
+     "note": "CarBuzz, K4 GT-Line with the 147-hp 2.0. The turbo is quicker",
+     "src": "https://carbuzz.com/ranked-quickest-cars-tested-in-2025-from-0-60/"
     },
     "top": {
       "na": "Kia hasn't published one"
@@ -69558,7 +69606,10 @@ const CARS = [
       "src": "https://www.edmunds.com/porsche/taycan/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced figure for this version"
+     "sec": 4.1,
+     "kind": "tested",
+     "note": "Base rear-drive Taycan, 402 hp. Quarter mile 12.5 sec at 113 mph; the Turbo GT Weissach has run 1.89",
+     "src": "https://www.0-60specs.com/porsche/taycan-0-60-times"
     },
     "top": {
       "na": "No sourced figure for this version"
@@ -69638,7 +69689,10 @@ const CARS = [
       "src": "https://www.edmunds.com/cadillac/optiq/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 5.9,
+     "kind": "tested",
+     "note": "Edmunds track test, dual-motor AWD. Road & Track estimated 6.3 sec",
+     "src": "https://www.edmunds.com/cadillac/optiq/2025/"
     },
     "top": {
       "na": "Cadillac hasn't published one"
@@ -69714,7 +69768,10 @@ const CARS = [
       "src": "https://www.edmunds.com/cadillac/escalade/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced figure for this version"
+     "sec": 6.0,
+     "kind": "tested",
+     "note": "Escalade 6.2 V8. Quarter mile 14.5 sec at 97 mph; the supercharged Escalade-V has run 4.3",
+     "src": "https://www.0-60specs.com/cadillac/escalade-0-60-times"
     },
     "top": {
       "na": "Cadillac hasn't published one"
@@ -69811,7 +69868,10 @@ const CARS = [
       "src": "https://www.edmunds.com/buick/enclave/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 7.7,
+     "kind": "tested",
+     "note": "CarBuzz measured 7.65 sec on a 2026 car and 7.79 on a 2025",
+     "src": "https://carbuzz.com/ranked-quickest-cars-tested-in-2025-from-0-60/"
     },
     "top": {
       "na": "Buick hasn't published one"
@@ -69990,7 +70050,11 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Ferrari_Purosangue"
     },
     "mpg": {
-      "na": "No sourced EPA figure"
+     "combined": 12,
+     "unit": "mpg",
+     "kind": "epa",
+     "note": "The least efficient car in its EPA size class for 2026",
+     "src": "https://www.fueleconomy.gov/feg/best/bestworstNF.shtml"
     },
     "built": {
       "na": "Ferrari doesn't publish model totals"
@@ -76779,7 +76843,13 @@ const CARS = [
     "weight": {"kg": 2360, "lb": 5203, "note": "Approximate, Grand Touring"},
     "zero60": {"sec": 3.0, "note": "Grand Touring; the Sapphire is quoted under 2 seconds"},
     "top": {"na": "Varies by trim and tire fitment"},
-    "mpg": {"na": "An EV — rated in miles of range and kWh per 100 miles rather than mpg"},
+    "mpg": {
+     "combined": 123,
+     "unit": "MPGe",
+     "kind": "epa",
+     "note": "Air Touring AWD on 20-inch wheels: 126 city, 121 highway, 27 kWh per 100 miles",
+     "src": "https://www.fueleconomy.gov/feg/PowerSearch.do"
+    },
     "built": {"na": "Produced in comparatively small numbers against established rivals"},
     "versions": [
       {
@@ -76844,7 +76914,15 @@ const CARS = [
     "weight": {"kg": 1785, "lb": 3935, "note": "Approximate, 540i sedan"},
     "zero60": {"sec": 4.7, "note": "Manufacturer figure for the 540i xDrive"},
     "top": {"mph": 155, "note": "Electronically limited"},
-    "mpg": {"na": "Varies widely across the engine range"},
+    "mpg": {
+     "combined": 25,
+     "city": 22,
+     "hwy": 29,
+     "unit": "mpg",
+     "kind": "epa",
+     "note": "540i xDrive. The rear-drive 540i is rated 27 combined",
+     "src": "https://afdc.energy.gov/vehicles/search/results"
+    },
     "versions": [{"name": "540i", "detail": "The B58 turbocharged inline-six, and the sweet spot of the range — smooth, quick and far less expensive to run than the V8"}, {"name": "530i", "detail": "The 2.0-liter four, which is the volume car and better than its specification suggests"}, {"name": "M550i xDrive", "detail": "The 4.4-liter V8, quick enough to make the M5 a question rather than an obvious answer"}, {"name": "M550d xDrive", "detail": "A quad-turbocharged 3.0-liter diesel six sold in Europe and not in the United States — one of the most unusual engines BMW has put in a 5 Series"}, {"name": "530e", "detail": "The plug-in hybrid"}, {"name": "G31 Touring", "detail": "The wagon, which was not sold in the United States — the reason enthusiasts there talk about it the way they do"}],
     "built": {"na": "BMW published no generation total"},
     "story": [

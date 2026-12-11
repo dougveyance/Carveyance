@@ -40745,7 +40745,11 @@ const CARS_INDEX = [
   "kg": 2272,
   "kgNote": "Curb",
   "lbs": 5009,
-  "z60": null,
+  "z60": {
+   "sec": 5.7,
+   "kind": "tested",
+   "note": "Blazer EV RS rear-drive, the tested trim. Quarter mile 14.2 sec; the 557-hp SS has run 3.3 and the LT is slower than both"
+  },
   "top": null,
   "mpg": {
    "combined": 104,
@@ -40965,7 +40969,11 @@ const CARS_INDEX = [
   "kg": 3033,
   "kgNote": "Curb, LT Crew Cab 4WD",
   "lbs": 6686,
-  "z60": null,
+  "z60": {
+   "sec": 6.5,
+   "kind": "tested",
+   "note": "Motor Trend, 2500HD with the 445-hp Duramax and the 10-speed"
+  },
   "top": null,
   "mpg": null,
   "built": null,
@@ -41490,7 +41498,11 @@ const CARS_INDEX = [
   "kg": 2043,
   "kgNote": "Curb, LT FWD",
   "lbs": 4504,
-  "z60": null,
+  "z60": {
+   "sec": 7.4,
+   "kind": "tested",
+   "note": "CarBuzz, Traverse RS with the 2.5 turbo. The third generation averages 7.35 sec across its tests"
+  },
   "top": null,
   "mpg": {
    "combined": 22,
@@ -41890,7 +41902,11 @@ const CARS_INDEX = [
   "kg": 2260,
   "kgNote": "Curb, Big Horn Crew Cab 4WD",
   "lbs": 4982,
-  "z60": null,
+  "z60": {
+   "sec": 8.1,
+   "kind": "tested",
+   "note": "Ram 1500 Big Horn Crew Cab 4x4 with the 3.6 V6. Quarter mile 16.3 sec; the Hemi version ran 4.8"
+  },
   "top": null,
   "mpg": {
    "combined": 21,
@@ -41955,7 +41971,11 @@ const CARS_INDEX = [
   "kg": 3058,
   "kgNote": "Curb, Big Horn Crew Cab 4WD",
   "lbs": 6742,
-  "z60": null,
+  "z60": {
+   "sec": 7.5,
+   "kind": "tested",
+   "note": "Ram 2500 HD Rebel Crew Cab 4x4 with the 6.4 Hemi. Quarter mile 15.8 sec"
+  },
   "top": null,
   "mpg": null,
   "built": null,
@@ -42062,7 +42082,11 @@ const CARS_INDEX = [
   "kg": 2051,
   "kgNote": "Curb, Select",
   "lbs": 4521,
-  "z60": null,
+  "z60": {
+   "sec": 7.6,
+   "kind": "tested",
+   "note": "Pacifica eHybrid Pinnacle, the tested version. Quarter mile 15.8 sec; the plain 3.6 V6 is close behind"
+  },
   "top": null,
   "mpg": {
    "combined": 22,
@@ -42164,7 +42188,11 @@ const CARS_INDEX = [
   "kg": 1647,
   "kgNote": "Curb",
   "lbs": 3632,
-  "z60": null,
+  "z60": {
+   "sec": 5.2,
+   "kind": "tested",
+   "note": "Giulia Ti Sport Q4, the 2.0 turbo with all-wheel drive. Quarter mile 13.8 sec; the Quadrifoglio has run 3.4"
+  },
   "top": null,
   "mpg": {
    "combined": 26,
@@ -42214,10 +42242,14 @@ const CARS_INDEX = [
   "guide": null,
   "shop": null,
   "hp": 280,
-  "kg": null,
-  "kgNote": "",
-  "lbs": null,
-  "z60": null,
+  "kg": 1660,
+  "kgNote": "Kerb weight with fluids, 2.0 turbo. Alfa's figure, 145 kg lighter than an equivalent BMW X3",
+  "lbs": 3660,
+  "z60": {
+   "sec": 5.4,
+   "kind": "tested",
+   "note": "Stelvio Ti Sport Q4, the 2.0 turbo. Quarter mile 14.0 sec; the Quadrifoglio has run 3.3"
+  },
   "top": null,
   "mpg": {
    "combined": 24,
@@ -42270,7 +42302,11 @@ const CARS_INDEX = [
   "kg": 1685,
   "kgNote": "Curb",
   "lbs": 3715,
-  "z60": null,
+  "z60": {
+   "sec": 6.0,
+   "kind": "tested",
+   "note": "Motor Trend, Tonale Veloce with the 2.0 turbo. Quarter mile 14.7 sec at 93.8 mph; the European plug-in hybrid ran 5.5 for Car and Driver"
+  },
   "top": null,
   "mpg": {
    "combined": 24,
@@ -42430,7 +42466,11 @@ const CARS_INDEX = [
   "kg": 2007,
   "kgNote": "Curb, SEL RWD",
   "lbs": 4425,
-  "z60": null,
+  "z60": {
+   "sec": 7.4,
+   "kind": "tested",
+   "note": "Rear-drive with the 84-kWh pack. The SE Standard Range takes 8.5 sec and the dual-motor Limited 4.6"
+  },
   "top": null,
   "mpg": {
    "combined": 114,
@@ -42487,7 +42527,11 @@ const CARS_INDEX = [
   "kg": 1785,
   "kgNote": "Curb",
   "lbs": 3935,
-  "z60": null,
+  "z60": {
+   "sec": 6.1,
+   "kind": "tested",
+   "note": "Ioniq 6 SE Long Range, the tested trim. Quarter mile 14.7 sec; the 53-kWh Standard Range is slower"
+  },
   "top": null,
   "mpg": {
    "combined": 135,
@@ -42964,7 +43008,11 @@ const CARS_INDEX = [
   "kg": 2636,
   "kgNote": "Curb, GT-Line AWD",
   "lbs": 5811,
-  "z60": null,
+  "z60": {
+   "sec": 4.5,
+   "kind": "tested",
+   "note": "EV9 GT-Line AWD. Quarter mile 13.3 sec"
+  },
   "top": null,
   "mpg": {
    "combined": 82,
@@ -43126,7 +43174,11 @@ const CARS_INDEX = [
   "kg": 1341,
   "kgNote": "Curb, LXS sedan",
   "lbs": 2956,
-  "z60": null,
+  "z60": {
+   "sec": 9.6,
+   "kind": "tested",
+   "note": "CarBuzz, K4 GT-Line with the 147-hp 2.0. The turbo is quicker"
+  },
   "top": null,
   "mpg": {
    "combined": 33,
@@ -44699,7 +44751,11 @@ const CARS_INDEX = [
   "kg": 2100,
   "kgNote": "Curb, base sedan",
   "lbs": 4630,
-  "z60": null,
+  "z60": {
+   "sec": 4.1,
+   "kind": "tested",
+   "note": "Base rear-drive Taycan, 402 hp. Quarter mile 12.5 sec at 113 mph; the Turbo GT Weissach has run 1.89"
+  },
   "top": null,
   "mpg": {
    "combined": 91,
@@ -44750,7 +44806,11 @@ const CARS_INDEX = [
   "kg": 2355,
   "kgNote": "Curb, Sport",
   "lbs": 5192,
-  "z60": null,
+  "z60": {
+   "sec": 5.9,
+   "kind": "tested",
+   "note": "Edmunds track test, dual-motor AWD. Road & Track estimated 6.3 sec"
+  },
   "top": null,
   "mpg": {
    "combined": 105,
@@ -44802,7 +44862,11 @@ const CARS_INDEX = [
   "kg": 2752,
   "kgNote": "Curb, Platinum Sport 4WD",
   "lbs": 6067,
-  "z60": null,
+  "z60": {
+   "sec": 6.0,
+   "kind": "tested",
+   "note": "Escalade 6.2 V8. Quarter mile 14.5 sec at 97 mph; the supercharged Escalade-V has run 4.3"
+  },
   "top": null,
   "mpg": {
    "combined": 16,
@@ -44863,7 +44927,11 @@ const CARS_INDEX = [
   "kg": 2058,
   "kgNote": "Curb, Preferred",
   "lbs": 4537,
-  "z60": null,
+  "z60": {
+   "sec": 7.7,
+   "kind": "tested",
+   "note": "CarBuzz measured 7.65 sec on a 2026 car and 7.79 on a 2025"
+  },
   "top": null,
   "mpg": {
    "combined": 22,
@@ -44988,7 +45056,14 @@ const CARS_INDEX = [
    "kind": "claimed",
    "note": "Over 310 km/h"
   },
-  "mpg": null,
+  "mpg": {
+   "combined": 12,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "The least efficient car in its EPA size class for 2026"
+  },
   "built": null,
   "alongside": [],
   "prev": null,
@@ -51015,7 +51090,14 @@ const CARS_INDEX = [
    "note": "Grand Touring; the Sapphire is quoted under 2 seconds"
   },
   "top": null,
-  "mpg": null,
+  "mpg": {
+   "combined": 123,
+   "city": null,
+   "hwy": null,
+   "unit": "MPGe",
+   "kind": "epa",
+   "note": "Air Touring AWD on 20-inch wheels: 126 city, 121 highway, 27 kWh per 100 miles"
+  },
   "built": null,
   "alongside": [],
   "prev": null,
@@ -51074,7 +51156,14 @@ const CARS_INDEX = [
    "kind": null,
    "note": "Electronically limited"
   },
-  "mpg": null,
+  "mpg": {
+   "combined": 25,
+   "city": 22,
+   "hwy": 29,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "540i xDrive. The rear-drive 540i is rated 27 combined"
+  },
   "built": null,
   "alongside": [
    {

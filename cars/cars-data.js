@@ -40762,6 +40762,61 @@ const CARS_INDEX = [
   }
  },
  {
+  "id": "chevrolet-silverado-md",
+  "name": "Chevrolet Silverado Medium Duty (2019–2026)",
+  "aka": [
+   "Silverado 4500HD",
+   "Silverado 5500HD",
+   "Silverado 6500HD",
+   "Silverado chassis cab",
+   "Silverado MD"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors with Navistar / International Motors",
+  "years": "2019–2026",
+  "start": 2019,
+  "body": "Class 4, 5 and 6 medium-duty chassis cab — regular or crew cab",
+  "engine": "6.6-liter Duramax turbo-diesel V8",
+  "country": "United States",
+  "quick": "Chevrolet's return to conventional medium-duty trucks, built with Navistar from 2019 until September 2026. One engine — a 350-hp Duramax — one Allison 6-speed, and 3 GVWR ratings from 14,001 to 23,500 lb. What it is worth depends almost entirely on the body somebody else bolted on.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or four-wheel drive",
+  "gearbox": "Allison 6-speed automatic",
+  "specsFor": "2026 Silverado 5500HD chassis cab",
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-silverado-md/",
+   "title": "The Chevrolet Silverado Medium Duty Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 350,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": "chevrolet-silverado-hd-t1",
+    "name": "Chevrolet Silverado HD (2020–present)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Kodiak (to 2009)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-silverado-md.jpg?v=73bbb068",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
   "id": "chevrolet-silverado-hd-k2",
   "name": "Chevrolet Silverado HD (2015–2019)",
   "aka": [

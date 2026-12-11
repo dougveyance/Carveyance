@@ -35211,35 +35211,97 @@ const CARS = [
       "src": "https://australia.nissannews.com/en-AU/releases/godzillas-last-stand-iconic-nissan-gt-r-roars-into-the-history-books-as-a-record-smashing-performance-car-legend"
     },
     "versions": [
-      {
-        "name": "GT-R",
-        "power": {"hp": 276, "note": "280 PS official"},
-        "weight": {"kg": 1540, "lb": 3395},
-        "zero60": null,
-        "top": {"mph": 155, "kind": "claimed", "note": "Factory limiter"},
-        "specsFor": "1999 GT-R, Japanese market",
-        "detail": "The base car, 1,540 kg"
+     {
+      "name": "GT-R",
+      "power": {
+       "hp": 276,
+       "note": "280 PS official"
       },
-      {
-        "name": "V-Spec and V-Spec II",
-        "power": {"hp": 276, "note": "280 PS official"},
-        "weight": {"kg": 1560, "lb": 3439},
-        "zero60": {"sec": 4.9, "kind": "tested", "note": "Wheels (Australia), 0–100 km/h"},
-        "top": {"mph": 155, "kind": "claimed", "note": "Factory limiter"},
-        "detail": "Firmer, with active rear differential and extra aero"
+      "weight": {
+       "kg": 1540,
+       "lb": 3395
       },
-      {
-        "name": "M-Spec",
-        "power": {"hp": 276, "note": "280 PS official"},
-        "top": {"mph": 155, "kind": "claimed", "note": "Factory limiter"},
-        "detail": "The chief engineer's softer-sprung version"
+      "zero60": null,
+      "top": {
+       "mph": 155,
+       "kind": "claimed",
+       "note": "Factory limiter"
       },
-      {
-        "name": "Nür editions",
-        "power": {"hp": 276, "note": "Official; the N1 engine was built for more"},
-        "top": {"mph": 155, "kind": "claimed", "note": "Factory limiter"},
-        "detail": "2002 send-offs with the N1 racing engine"
+      "specsFor": "1999 GT-R, Japanese market",
+      "detail": "The base car, 1,540 kg"
+     },
+     {
+      "name": "V-Spec and V-Spec II",
+      "power": {
+       "hp": 276,
+       "note": "280 PS official"
+      },
+      "weight": {
+       "kg": 1560,
+       "lb": 3439
+      },
+      "zero60": {
+       "sec": 4.9,
+       "kind": "tested",
+       "note": "Wheels (Australia), 0–100 km/h"
+      },
+      "top": {
+       "mph": 155,
+       "kind": "claimed",
+       "note": "Factory limiter"
+      },
+      "detail": "Firmer, with active rear differential and extra aero"
+     },
+     {
+      "name": "M-Spec",
+      "power": {
+       "hp": 276,
+       "note": "280 PS official"
+      },
+      "top": {
+       "mph": 155,
+       "kind": "claimed",
+       "note": "Factory limiter"
+      },
+      "detail": "The chief engineer's softer-sprung version",
+      "weight": {
+       "kg": 1560,
+       "lb": 3439,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.whichcar.com.au/?p=565453"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "Never sold new in the US and never EPA-rated"
       }
+     },
+     {
+      "name": "Nür editions",
+      "power": {
+       "hp": 276,
+       "note": "Official; the N1 engine was built for more"
+      },
+      "top": {
+       "mph": 155,
+       "kind": "claimed",
+       "note": "Factory limiter"
+      },
+      "detail": "2002 send-offs with the N1 racing engine",
+      "weight": {
+       "kg": 1560,
+       "lb": 3439,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.whichcar.com.au/?p=565453"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "Never sold new in the US and never EPA-rated"
+      }
+     }
     ],
     "predecessor": {
       "name": "Nissan Skyline GT-R (R33)",
@@ -37030,20 +37092,47 @@ const CARS = [
       "src": "https://www.hagerty.com/media/market-trends/1984-91-jeep-grand-wagoneer-prices-are-on-an-ever-rising-tear/"
     },
     "versions": [
-      {
-        "name": "Grand Wagoneer",
-        "detail": "1984–1991; the full-boat SJ"
+     {
+      "name": "Grand Wagoneer",
+      "detail": "1984–1991; the full-boat SJ"
+     },
+     {
+      "name": "Final Edition",
+      "built": {
+       "count": 1560,
+       "note": "1991 only"
       },
-      {
-        "name": "Final Edition",
-        "built": {"count": 1560, "note": "1991 only"},
-        "power": {"hp": 144, "note": "Same 5.9 V8"},
-        "detail": "1991; 1,560 built, badge on the dash"
+      "power": {
+       "hp": 144,
+       "note": "Same 5.9 V8"
       },
-      {
-        "name": "Wagoneer and Cherokee SJ",
-        "detail": "The 1963-on ancestors beneath it"
+      "detail": "1991; 1,560 built, badge on the dash",
+      "weight": {
+       "na": "No separate curb weight published for this version"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
       }
+     },
+     {
+      "name": "Wagoneer and Cherokee SJ",
+      "detail": "The 1963-on ancestors beneath it",
+      "power": {
+       "na": "Output varied across the 1963-on cars; no single figure applies"
+      },
+      "weight": {
+       "na": "No separate curb weight published for this version"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings"
+      }
+     }
     ],
     "predecessor": null,
     "successor": {
@@ -37320,29 +37409,52 @@ const CARS = [
       "na": "Nissan published no generation total"
     },
     "versions": [
-      {
-        "name": "SE, VG30E",
-        "detail": "1989–1991; 160 hp, the 5-speed car",
-        "specsFor": "1989 Maxima SE, 5-speed"
+     {
+      "name": "SE, VG30E",
+      "detail": "1989–1991; 160 hp, the 5-speed car",
+      "specsFor": "1989 Maxima SE, 5-speed"
+     },
+     {
+      "name": "GXE",
+      "detail": "The comfort tune, automatic, digital dash",
+      "power": {
+       "hp": 160,
+       "note": "Same VG30E"
       },
-      {
-        "name": "GXE",
-        "detail": "The comfort tune, automatic, digital dash",
-        "power": {
-          "hp": 160,
-          "note": "Same VG30E"
-        },
-        "zero60": null,
-        "top": null
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
       },
-      {
-        "name": "SE, VE30DE",
-        "detail": "1992–1994; the 190-hp twin-cam built only for this car",
-        "power": {
-          "hp": 190,
-          "note": "VE30DE twin-cam"
-        }
+      "top": null,
+      "weight": {
+       "kg": 1433,
+       "lb": 3160,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.caranddriver.com/reviews/a65440200/1989-audi-100-bmw-525i-nissan-maxima-se-comparison-test/"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "SE, VE30DE",
+      "detail": "1992–1994; the 190-hp twin-cam built only for this car",
+      "power": {
+       "hp": 190,
+       "note": "VE30DE twin-cam"
+      },
+      "weight": {
+       "kg": 1433,
+       "lb": 3160,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.caranddriver.com/reviews/a65440200/1989-audi-100-bmw-525i-nissan-maxima-se-comparison-test/"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     }
     ],
     "predecessor": null,
     "successor": {
@@ -37762,27 +37874,60 @@ const CARS = [
       "na": "Nissan published no US total"
     },
     "versions": [
-      {
-        "name": "KA24E",
-        "detail": "1989–1990; 140 hp SOHC",
-        "specsFor": "1990 240SX SE, 5-speed"
+     {
+      "name": "KA24E",
+      "detail": "1989–1990; 140 hp SOHC",
+      "specsFor": "1990 240SX SE, 5-speed"
+     },
+     {
+      "name": "KA24DE",
+      "detail": "1991–1994; twin-cam head, 155 hp",
+      "power": {
+       "hp": 155,
+       "note": "KA24DE twin-cam"
       },
-      {
-        "name": "KA24DE",
-        "detail": "1991–1994; twin-cam head, 155 hp",
-        "power": {
-          "hp": 155,
-          "note": "KA24DE twin-cam"
-        }
+      "weight": {
+       "kg": 1269,
+       "lb": 2798,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.caranddriver.com/reviews/a15141963/nissan-240sx-road-test/"
       },
-      {
-        "name": "Convertible",
-        "detail": "1992–1994; automatic only at first",
-        "power": {
-          "hp": 155,
-          "note": "KA24DE twin-cam"
-        }
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "Convertible",
+      "detail": "1992–1994; automatic only at first",
+      "power": {
+       "hp": 155,
+       "note": "KA24DE twin-cam"
+      },
+      "weight": {
+       "kg": 1269,
+       "lb": 2798,
+       "note": "The same drivetrain in a different body",
+       "src": "https://www.caranddriver.com/reviews/a15141963/nissan-240sx-road-test/"
+      },
+      "zero60": {
+       "sec": 8.6,
+       "kind": "tested",
+       "note": "The same drivetrain in a different body",
+       "src": "https://www.caranddriver.com/reviews/a15141963/nissan-240sx-road-test/"
+      },
+      "mpg": {
+       "combined": 20,
+       "city": 18,
+       "hwy": 24,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/ws/rest/vehicle/6429",
+       "note": "The same drivetrain in a different body"
+      }
+     }
     ],
     "predecessor": null,
     "successor": {
@@ -38170,29 +38315,52 @@ const CARS = [
       "na": "Chrysler published no generation total"
     },
     "versions": [
-      {
-        "name": "DOHC",
-        "detail": "150 hp; the Sport and ACR engine",
-        "specsFor": "1995 Sport Coupe, 5-speed"
+     {
+      "name": "DOHC",
+      "detail": "150 hp; the Sport and ACR engine",
+      "specsFor": "1995 Sport Coupe, 5-speed"
+     },
+     {
+      "name": "SOHC",
+      "detail": "132 hp; the volume engine",
+      "power": {
+       "hp": 132,
+       "note": "SOHC 2.0"
       },
-      {
-        "name": "SOHC",
-        "detail": "132 hp; the volume engine",
-        "power": {
-          "hp": 132,
-          "note": "SOHC 2.0"
-        },
-        "zero60": null,
-        "top": null
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
       },
-      {
-        "name": "ACR",
-        "detail": "The Competition package: stiffer dampers, quicker rack, no A/C",
-        "power": {
-          "hp": 150,
-          "note": "DOHC 2.0"
-        }
+      "top": null,
+      "weight": {
+       "kg": 1145,
+       "lb": 2524,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.caranddriver.com/reviews/a34757779/tested-1995-dodge-neon-sport-coupe/"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "ACR",
+      "detail": "The Competition package: stiffer dampers, quicker rack, no A/C",
+      "power": {
+       "hp": 150,
+       "note": "DOHC 2.0"
+      },
+      "weight": {
+       "kg": 1145,
+       "lb": 2524,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.caranddriver.com/reviews/a34757779/tested-1995-dodge-neon-sport-coupe/"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     }
     ],
     "predecessor": null,
     "successor": {
@@ -55335,22 +55503,100 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Jeep_Wrangler_(YJ)"
     },
     "versions": [
-      {
-        "name": "Sahara",
-        "detail": "Dress-up trim from 1988"
+     {
+      "name": "Sahara",
+      "detail": "Dress-up trim from 1988"
+     },
+     {
+      "name": "Islander",
+      "detail": "Sunset graphics and body-color flares, 1988–1993",
+      "power": {
+       "hp": 180,
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.hagerty.com/media/?p=6942"
       },
-      {
-        "name": "Islander",
-        "detail": "Sunset graphics and body-color flares, 1988–1993"
+      "weight": {
+       "kg": 1334,
+       "lb": 2940,
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.quadratec.com/c/reference/1991-jeep-wrangler-yj-specs"
       },
-      {
-        "name": "Renegade",
-        "detail": "4.0 six standard, finished by Autostyle in Detroit, 1991–1994"
+      "zero60": {
+       "sec": 9.7,
+       "kind": "claimed",
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://consumerguide.com/used/1990-95-jeep-wrangler"
       },
-      {
-        "name": "S",
-        "detail": "Stripped base model from 1990"
+      "mpg": {
+       "combined": 17,
+       "city": 15,
+       "hwy": 20,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.fueleconomy.gov/feg/noframes/8492.shtml"
       }
+     },
+     {
+      "name": "Renegade",
+      "detail": "4.0 six standard, finished by Autostyle in Detroit, 1991–1994",
+      "power": {
+       "hp": 180,
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.hagerty.com/media/?p=6942"
+      },
+      "weight": {
+       "kg": 1334,
+       "lb": 2940,
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.quadratec.com/c/reference/1991-jeep-wrangler-yj-specs"
+      },
+      "zero60": {
+       "sec": 9.7,
+       "kind": "claimed",
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://consumerguide.com/used/1990-95-jeep-wrangler"
+      },
+      "mpg": {
+       "combined": 17,
+       "city": 15,
+       "hwy": 20,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.fueleconomy.gov/feg/noframes/8492.shtml"
+      }
+     },
+     {
+      "name": "S",
+      "detail": "Stripped base model from 1990",
+      "power": {
+       "hp": 180,
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.hagerty.com/media/?p=6942"
+      },
+      "weight": {
+       "kg": 1334,
+       "lb": 2940,
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.quadratec.com/c/reference/1991-jeep-wrangler-yj-specs"
+      },
+      "zero60": {
+       "sec": 9.7,
+       "kind": "claimed",
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://consumerguide.com/used/1990-95-jeep-wrangler"
+      },
+      "mpg": {
+       "combined": 17,
+       "city": 15,
+       "hwy": 20,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.fueleconomy.gov/feg/noframes/8492.shtml"
+      }
+     }
     ],
     "predecessor": {
       "name": "Jeep CJ-7",
@@ -55432,34 +55678,70 @@ const CARS = [
       "na": "Chrysler published no first-generation Stratus total"
     },
     "versions": [
-      {
-        "name": "2.4",
-        "detail": "150-hp twin-cam 4-cylinder, automatic only"
+     {
+      "name": "2.4",
+      "detail": "150-hp twin-cam 4-cylinder, automatic only"
+     },
+     {
+      "name": "2.0",
+      "detail": "132-hp SOHC 4-cylinder shared with the Neon; manual or automatic",
+      "power": {
+       "hp": 132,
+       "note": "2.0 SOHC"
       },
-      {
-        "name": "2.0",
-        "detail": "132-hp SOHC 4-cylinder shared with the Neon; manual or automatic",
-        "power": {
-          "hp": 132,
-          "note": "2.0 SOHC"
-        }
+      "weight": {
+       "kg": 1433,
+       "lb": 3160,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.theautochannel.com/vehicles/new/reviews/wk9535.html"
       },
-      {
-        "name": "ES V6",
-        "detail": "2.5-liter Mitsubishi V6, 164 to 168 hp; Autostick from 1996",
-        "power": {
-          "hp": 168,
-          "note": "2.5 V6, later rating"
-        }
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
       },
-      {
-        "name": "R/T (Mexico)",
-        "detail": "Mexico-only turbocharged 2.4 with 168 hp and Autostick",
-        "power": {
-          "hp": 168,
-          "note": "2.4 turbo"
-        }
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "ES V6",
+      "detail": "2.5-liter Mitsubishi V6, 164 to 168 hp; Autostick from 1996",
+      "power": {
+       "hp": 168,
+       "note": "2.5 V6, later rating"
+      },
+      "weight": {
+       "kg": 1433,
+       "lb": 3160,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.theautochannel.com/vehicles/new/reviews/wk9535.html"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     },
+     {
+      "name": "R/T (Mexico)",
+      "detail": "Mexico-only turbocharged 2.4 with 168 hp and Autostick",
+      "power": {
+       "hp": 168,
+       "note": "2.4 turbo"
+      },
+      "weight": {
+       "kg": 1433,
+       "lb": 3160,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.theautochannel.com/vehicles/new/reviews/wk9535.html"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     }
     ],
     "predecessor": {
       "name": "Dodge Spirit",
@@ -55554,34 +55836,70 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Dodge_Spirit"
     },
     "versions": [
-      {
-        "name": "R/T",
-        "detail": "1991–1992; 224-hp 2.2 Turbo III, 5-speed only; 1,399 sold in the US"
+     {
+      "name": "R/T",
+      "detail": "1991–1992; 224-hp 2.2 Turbo III, 5-speed only; 1,399 sold in the US"
+     },
+     {
+      "name": "2.5",
+      "detail": "100-hp throttle-body 4-cylinder; the volume engine",
+      "power": {
+       "hp": 100,
+       "note": "2.5 TBI"
       },
-      {
-        "name": "2.5",
-        "detail": "100-hp throttle-body 4-cylinder; the volume engine",
-        "power": {
-          "hp": 100,
-          "note": "2.5 TBI"
-        }
+      "weight": {
+       "kg": 1434,
+       "lb": 3162,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.theautopian.com/the-dodge-spirit-r-t-was-the-fastest-sedan-built-in-america-and-nearly-as-quick-as-a-bmw-m5-holy-grails/"
       },
-      {
-        "name": "ES Turbo",
-        "detail": "150-hp 2.5 Turbo, 1989–1992",
-        "power": {
-          "hp": 150,
-          "note": "2.5 turbo"
-        }
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
       },
-      {
-        "name": "3.0 V6",
-        "detail": "141-hp Mitsubishi V6 with automatic",
-        "power": {
-          "hp": 141,
-          "note": "3.0 V6"
-        }
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "ES Turbo",
+      "detail": "150-hp 2.5 Turbo, 1989–1992",
+      "power": {
+       "hp": 150,
+       "note": "2.5 turbo"
+      },
+      "weight": {
+       "kg": 1434,
+       "lb": 3162,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.theautopian.com/the-dodge-spirit-r-t-was-the-fastest-sedan-built-in-america-and-nearly-as-quick-as-a-bmw-m5-holy-grails/"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     },
+     {
+      "name": "3.0 V6",
+      "detail": "141-hp Mitsubishi V6 with automatic",
+      "power": {
+       "hp": 141,
+       "note": "3.0 V6"
+      },
+      "weight": {
+       "kg": 1434,
+       "lb": 3162,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.theautopian.com/the-dodge-spirit-r-t-was-the-fastest-sedan-built-in-america-and-nearly-as-quick-as-a-bmw-m5-holy-grails/"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     }
     ],
     "predecessor": {
       "name": "Dodge Aries",
@@ -55667,42 +55985,113 @@ const CARS = [
       "na": "Chrysler published no Caravan-only total for this generation"
     },
     "versions": [
-      {
-        "name": "3.3 V6",
-        "detail": "150 hp, then 162 hp from 1994; 4-speed automatic only"
+     {
+      "name": "3.3 V6",
+      "detail": "150 hp, then 162 hp from 1994; 4-speed automatic only"
+     },
+     {
+      "name": "2.5",
+      "detail": "100-hp 4-cylinder, base regular-length vans; automatic or, from 1992, 5-speed manual",
+      "power": {
+       "hp": 100,
+       "note": "2.5 I4"
       },
-      {
-        "name": "2.5",
-        "detail": "100-hp 4-cylinder, base regular-length vans; automatic or, from 1992, 5-speed manual",
-        "power": {
-          "hp": 100,
-          "note": "2.5 I4"
-        }
+      "weight": {
+       "kg": 1499,
+       "lb": 3305,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://en.wikipedia.org/wiki/Chrysler_minivans_(AS)"
       },
-      {
-        "name": "3.0 V6",
-        "detail": "142-hp Mitsubishi V6, regular-length vans",
-        "power": {
-          "hp": 142,
-          "note": "3.0 V6"
-        }
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
       },
-      {
-        "name": "3.8 V6",
-        "detail": "1994–1995; 162 hp and 213 lb-ft",
-        "power": {
-          "hp": 162,
-          "note": "3.8 V6"
-        }
-      },
-      {
-        "name": "Grand Caravan",
-        "detail": "119-inch wheelbase long version"
-      },
-      {
-        "name": "AWD",
-        "detail": "All-wheel drive, new for this generation; Grand only from 1994"
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "3.0 V6",
+      "detail": "142-hp Mitsubishi V6, regular-length vans",
+      "power": {
+       "hp": 142,
+       "note": "3.0 V6"
+      },
+      "weight": {
+       "kg": 1499,
+       "lb": 3305,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://en.wikipedia.org/wiki/Chrysler_minivans_(AS)"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     },
+     {
+      "name": "3.8 V6",
+      "detail": "1994–1995; 162 hp and 213 lb-ft",
+      "power": {
+       "hp": 162,
+       "note": "3.8 V6"
+      },
+      "weight": {
+       "kg": 1499,
+       "lb": 3305,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://en.wikipedia.org/wiki/Chrysler_minivans_(AS)"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     },
+     {
+      "name": "Grand Caravan",
+      "detail": "119-inch wheelbase long version",
+      "power": {
+       "hp": 162,
+       "note": "The 119-inch long-wheelbase body on the same engines",
+       "src": "https://en.wikipedia.org/wiki/Chrysler_minivans_(AS)"
+      },
+      "weight": {
+       "kg": 1499,
+       "lb": 3305,
+       "note": "The 119-inch long-wheelbase body on the same engines",
+       "src": "https://en.wikipedia.org/wiki/Chrysler_minivans_(AS)"
+      },
+      "mpg": {
+       "combined": 18,
+       "city": 16,
+       "hwy": 22,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "The 119-inch long-wheelbase body on the same engines",
+       "src": "https://www.fueleconomy.gov/ws/rest/vehicle/12406"
+      }
+     },
+     {
+      "name": "AWD",
+      "detail": "All-wheel drive, new for this generation; Grand only from 1994",
+      "power": {
+       "na": "No separate output figure sourced for this version"
+      },
+      "weight": {
+       "kg": 1499,
+       "lb": 3305,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://en.wikipedia.org/wiki/Chrysler_minivans_(AS)"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     }
     ],
     "predecessor": {
       "name": "Dodge Caravan (first generation)",
@@ -56001,18 +56390,30 @@ const CARS = [
       "src": "https://curbsideclassic.com/curbside-classics-asian/curbside-classic-1991-95-nissan-nx-not-that-hard-a-pill-to-swallow"
     },
     "versions": [
-      {
-        "name": "NX2000",
-        "detail": "140-hp SR20DE from the Sentra SE-R, viscous limited-slip differential, 4-wheel discs"
+     {
+      "name": "NX2000",
+      "detail": "140-hp SR20DE from the Sentra SE-R, viscous limited-slip differential, 4-wheel discs"
+     },
+     {
+      "name": "NX1600",
+      "detail": "110-hp 1.6 twin-cam, disc/drum brakes; about $11,000 new",
+      "power": {
+       "hp": 110,
+       "note": "GA16DE"
       },
-      {
-        "name": "NX1600",
-        "detail": "110-hp 1.6 twin-cam, disc/drum brakes; about $11,000 new",
-        "power": {
-          "hp": 110,
-          "note": "GA16DE"
-        }
+      "weight": {
+       "kg": 1116,
+       "lb": 2461,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.edmunds.com/nissan/nx/1991/st-1567/features-specs"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
       }
+     }
     ],
     "predecessor": {
       "name": "Nissan Pulsar NX",
@@ -66734,34 +67135,55 @@ const CARS = [
       "na": "Jeep hasn't published sales for these models"
     },
     "versions": [
-      {
-        "name": "Wagoneer (3.0)",
-        "detail": "The mainstream model, sold until the 2026 rename"
+     {
+      "name": "Wagoneer (3.0)",
+      "detail": "The mainstream model, sold until the 2026 rename"
+     },
+     {
+      "name": "Grand Wagoneer (3.0 high output)",
+      "detail": "The luxury model: 510 hp, then 540 for 2025",
+      "power": {
+       "hp": 540,
+       "note": "2025 high-output engine",
+       "src": "https://en.wikipedia.org/wiki/Jeep_Wagoneer_(WS)"
       },
-      {
-        "name": "Grand Wagoneer (3.0 high output)",
-        "detail": "The luxury model: 510 hp, then 540 for 2025",
-        "power": {
-          "hp": 540,
-          "note": "2025 high-output engine",
-          "src": "https://en.wikipedia.org/wiki/Jeep_Wagoneer_(WS)"
-        }
+      "weight": {
+       "kg": 2703,
+       "lb": 5960,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.edmunds.com/jeep/wagoneer/2025/features-specs/"
       },
-      {
-        "name": "Grand Wagoneer REV",
-        "detail": "Range-extended EV with a 3.6 V6 generator and 92-kWh battery",
-        "power": {
-          "hp": 647,
-          "note": "Jeep's estimate; its 2026 LA show display quoted 670",
-          "src": "https://www.cars.com/articles/refreshed-2026-jeep-grand-wagoneers-base-price-plummets-to-64740-517266"
-        },
-        "zero60": {
-          "sec": 5.0,
-          "kind": "claimed",
-          "note": "Jeep's estimate",
-          "src": "https://www.cars.com/articles/refreshed-2026-jeep-grand-wagoneers-base-price-plummets-to-64740-517266"
-        }
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "Grand Wagoneer REV",
+      "detail": "Range-extended EV with a 3.6 V6 generator and 92-kWh battery",
+      "power": {
+       "hp": 647,
+       "note": "Jeep's estimate; its 2026 LA show display quoted 670",
+       "src": "https://www.cars.com/articles/refreshed-2026-jeep-grand-wagoneers-base-price-plummets-to-64740-517266"
+      },
+      "zero60": {
+       "sec": 5.0,
+       "kind": "claimed",
+       "note": "Jeep's estimate",
+       "src": "https://www.cars.com/articles/refreshed-2026-jeep-grand-wagoneers-base-price-plummets-to-64740-517266"
+      },
+      "weight": {
+       "kg": 2703,
+       "lb": 5960,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.edmunds.com/jeep/wagoneer/2025/features-specs/"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     }
     ],
     "predecessor": {
       "name": "Jeep Grand Wagoneer (SJ)",
@@ -66838,32 +67260,87 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Jeep_Grand_Cherokee_(WL)"
     },
     "versions": [
-      {
-        "name": "2.0 turbo",
-        "detail": "The step-up engine for 2026"
+     {
+      "name": "2.0 turbo",
+      "detail": "The step-up engine for 2026"
+     },
+     {
+      "name": "3.6 V6",
+      "detail": "The base engine on Laredo trims",
+      "power": {
+       "hp": 290,
+       "note": "Pentastar V6",
+       "src": "https://en.wikipedia.org/wiki/Jeep_Grand_Cherokee_(WL)"
       },
-      {
-        "name": "3.6 V6",
-        "detail": "The base engine on Laredo trims",
-        "power": {
-          "hp": 290,
-          "note": "Pentastar V6",
-          "src": "https://en.wikipedia.org/wiki/Jeep_Grand_Cherokee_(WL)"
-        }
+      "weight": {
+       "kg": 1922,
+       "lb": 4238,
+       "note": "3.6 V6, rear-wheel drive",
+       "src": "https://carbuzz.com/compare/jeep-grand-cherokee-vs-jeep-wrangler-rubicon-392/"
       },
-      {
-        "name": "4xe",
-        "detail": "Plug-in hybrid",
-        "power": {
-          "hp": 375,
-          "note": "Combined",
-          "src": "https://en.wikipedia.org/wiki/Jeep_Grand_Cherokee_(WL)"
-        }
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
       },
-      {
-        "name": "Grand Cherokee L",
-        "detail": "The longer 3-row version, revealed first"
+      "mpg": {
+       "combined": 22,
+       "city": 19,
+       "hwy": 26,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://carbuzz.com/compare/jeep-grand-cherokee-vs-jeep-wrangler-rubicon-392/"
       }
+     },
+     {
+      "name": "4xe",
+      "detail": "Plug-in hybrid",
+      "power": {
+       "hp": 375,
+       "note": "Combined",
+       "src": "https://en.wikipedia.org/wiki/Jeep_Grand_Cherokee_(WL)"
+      },
+      "weight": {
+       "kg": 1935,
+       "lb": 4266,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.edmunds.com/jeep/grand-cherokee/2026/features-specs/"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     },
+     {
+      "name": "Grand Cherokee L",
+      "detail": "The longer 3-row version, revealed first",
+      "power": {
+       "hp": 324,
+       "note": "The longer 3-row body on the same drivetrains",
+       "src": "https://www.edmunds.com/jeep/grand-cherokee/2026/features-specs/"
+      },
+      "weight": {
+       "kg": 1935,
+       "lb": 4266,
+       "note": "The longer 3-row body on the same drivetrains",
+       "src": "https://www.edmunds.com/jeep/grand-cherokee/2026/features-specs/"
+      },
+      "zero60": {
+       "sec": 6.5,
+       "kind": "tested",
+       "note": "The longer 3-row body on the same drivetrains",
+       "src": "https://www.zeroto60times.com/vehicle-make/jeep-0-60-mph-times/"
+      },
+      "mpg": {
+       "combined": 22,
+       "city": 20,
+       "hwy": 25,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "The longer 3-row body on the same drivetrains",
+       "src": "https://www.edmunds.com/jeep/grand-cherokee/2026/features-specs/"
+      }
+     }
     ],
     "predecessor": {
       "name": "Jeep Grand Cherokee (WK2)",
@@ -66998,28 +67475,62 @@ const CARS = [
       "na": "No sourced sales total"
     },
     "versions": [
-      {
-        "name": "3.6 V6",
-        "detail": "The standard engine; a manual is still offered"
+     {
+      "name": "3.6 V6",
+      "detail": "The standard engine; a manual is still offered"
+     },
+     {
+      "name": "4xe (2021)",
+      "detail": "Plug-in hybrid; dropped in the US in 2025",
+      "power": {
+       "hp": 375,
+       "note": "Combined",
+       "src": "https://en.wikipedia.org/wiki/Jeep_Wrangler_(JL)"
       },
-      {
-        "name": "4xe (2021)",
-        "detail": "Plug-in hybrid; dropped in the US in 2025",
-        "power": {
-          "hp": 375,
-          "note": "Combined",
-          "src": "https://en.wikipedia.org/wiki/Jeep_Wrangler_(JL)"
-        }
+      "weight": {
+       "kg": 2348,
+       "lb": 5176,
+       "note": "4-door Rubicon 4xe",
+       "src": "https://www.jlwranglerforums.com/forum/threads/official-2024-wrangler-curb-weights-by-doors-motor-transmission.137164/"
       },
-      {
-        "name": "Rubicon 392 (2021)",
-        "detail": "6.4 Hemi V8",
-        "power": {
-          "hp": 470,
-          "note": "With 470 lb-ft",
-          "src": "https://en.wikipedia.org/wiki/Jeep_Wrangler_(JL)"
-        }
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "combined": 50,
+       "unit": "MPGe",
+       "kind": "claimed",
+       "note": "Jeep's figure, with 25 miles of electric range",
+       "src": "https://maynardsgarage.com/2021/07/27/2021-jeep-wrangler-rubicon-392/"
       }
+     },
+     {
+      "name": "Rubicon 392 (2021)",
+      "detail": "6.4 Hemi V8",
+      "power": {
+       "hp": 470,
+       "note": "With 470 lb-ft",
+       "src": "https://en.wikipedia.org/wiki/Jeep_Wrangler_(JL)"
+      },
+      "weight": {
+       "kg": 2315,
+       "lb": 5103,
+       "note": "2021 Rubicon 392; later cars on 35-inch tires reach 5,268 lb",
+       "src": "https://maynardsgarage.com/2021/07/27/2021-jeep-wrangler-rubicon-392/"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "combined": 14,
+       "city": 13,
+       "hwy": 17,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "Premium fuel required",
+       "src": "https://maynardsgarage.com/2021/07/27/2021-jeep-wrangler-rubicon-392/"
+      }
+     }
     ],
     "predecessor": {
       "name": "Jeep Wrangler (JK)",
@@ -67101,23 +67612,61 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Jeep_Gladiator_(JT)"
     },
     "versions": [
-      {
-        "name": "Rubicon",
-        "detail": "Lockers and the disconnecting sway bar"
+     {
+      "name": "Rubicon",
+      "detail": "Lockers and the disconnecting sway bar"
+     },
+     {
+      "name": "Mojave",
+      "detail": "The first Desert-Rated Jeep, with FOX shocks",
+      "power": {
+       "hp": 285,
+       "note": "An off-road package on the same drivetrain",
+       "src": "https://www.edmunds.com/jeep/gladiator/2026/features-specs/"
       },
-      {
-        "name": "Mojave",
-        "detail": "The first Desert-Rated Jeep, with FOX shocks"
+      "weight": {
+       "kg": 2130,
+       "lb": 4695,
+       "note": "An off-road package on the same drivetrain",
+       "src": "https://www.edmunds.com/jeep/gladiator/2026/features-specs/"
       },
-      {
-        "name": "3.0 EcoDiesel",
-        "detail": "Offered 2021–2023",
-        "power": {
-          "hp": 260,
-          "note": "With 442 lb-ft",
-          "src": "https://en.wikipedia.org/wiki/Jeep_Gladiator_(JT)"
-        }
+      "zero60": {
+       "sec": 7.9,
+       "kind": "tested",
+       "note": "An off-road package on the same drivetrain",
+       "src": "https://www.zeroto60times.com/vehicle-make/jeep-0-60-mph-times/"
+      },
+      "mpg": {
+       "combined": 19,
+       "city": 17,
+       "hwy": 22,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "An off-road package on the same drivetrain",
+       "src": "https://www.edmunds.com/jeep/gladiator/2026/features-specs/"
       }
+     },
+     {
+      "name": "3.0 EcoDiesel",
+      "detail": "Offered 2021–2023",
+      "power": {
+       "hp": 260,
+       "note": "With 442 lb-ft",
+       "src": "https://en.wikipedia.org/wiki/Jeep_Gladiator_(JT)"
+      },
+      "weight": {
+       "kg": 2130,
+       "lb": 4695,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.edmunds.com/jeep/gladiator/2026/features-specs/"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -67355,37 +67904,70 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Dodge_Charger_(2024)"
     },
     "versions": [
-      {
-        "name": "Scat Pack (gas)",
-        "detail": "550-hp high-output Hurricane"
+     {
+      "name": "Scat Pack (gas)",
+      "detail": "550-hp high-output Hurricane"
+     },
+     {
+      "name": "R/T (gas)",
+      "detail": "Standard-output Hurricane",
+      "power": {
+       "hp": 420,
+       "note": "",
+       "src": "https://en.wikipedia.org/wiki/Dodge_Charger_(2024)"
       },
-      {
-        "name": "R/T (gas)",
-        "detail": "Standard-output Hurricane",
-        "power": {
-          "hp": 420,
-          "note": "",
-          "src": "https://en.wikipedia.org/wiki/Dodge_Charger_(2024)"
-        }
+      "weight": {
+       "kg": 2185,
+       "lb": 4816,
+       "note": "The Sixpack, with the Hurricane inline-six",
+       "src": "https://en.wikipedia.org/wiki/Dodge_Charger_(2024)"
       },
-      {
-        "name": "Daytona Scat Pack (electric)",
-        "detail": "Dual motors and the Fratzonic exhaust",
-        "power": {
-          "hp": 670,
-          "note": "",
-          "src": "https://en.wikipedia.org/wiki/Dodge_Charger_(2024)"
-        }
-      },
-      {
-        "name": "Daytona R/T (electric)",
-        "detail": "",
-        "power": {
-          "hp": 496,
-          "note": "",
-          "src": "https://en.wikipedia.org/wiki/Dodge_Charger_(2024)"
-        }
+      "mpg": {
+       "na": "No EPA rating sourced for the Hurricane-engined car"
       }
+     },
+     {
+      "name": "Daytona Scat Pack (electric)",
+      "detail": "Dual motors and the Fratzonic exhaust",
+      "power": {
+       "hp": 670,
+       "note": "",
+       "src": "https://en.wikipedia.org/wiki/Dodge_Charger_(2024)"
+      },
+      "weight": {
+       "kg": 2648,
+       "lb": 5838,
+       "note": "The same body and battery as the Daytona R/T",
+       "src": "https://en.wikipedia.org/wiki/Dodge_Charger_(2024)"
+      },
+      "mpg": {
+       "na": "No separate EPA MPGe rating sourced for the Scat Pack"
+      }
+     },
+     {
+      "name": "Daytona R/T (electric)",
+      "detail": "",
+      "power": {
+       "hp": 496,
+       "note": "",
+       "src": "https://en.wikipedia.org/wiki/Dodge_Charger_(2024)"
+      },
+      "weight": {
+       "kg": 2648,
+       "lb": 5838,
+       "note": "Daytona R/T",
+       "src": "https://en.wikipedia.org/wiki/Dodge_Charger_(2024)"
+      },
+      "mpg": {
+       "combined": 98,
+       "city": 104,
+       "hwy": 91,
+       "unit": "MPGe",
+       "kind": "epa",
+       "note": "308 miles of EPA range",
+       "src": "https://driveclean.ca.gov/"
+      }
+     }
     ],
     "predecessor": {
       "name": "Dodge Charger (LD)",
@@ -70184,18 +70766,70 @@ const CARS = [
       "na": "Nissan doesn't publish a total for this generation"
     },
     "versions": [
-      {
-        "name": "PRO-4X",
-        "detail": "Bilstein shocks and a locking rear differential"
+     {
+      "name": "PRO-4X",
+      "detail": "Bilstein shocks and a locking rear differential"
+     },
+     {
+      "name": "Sport Edition",
+      "detail": "New for 2027, on the SV, with all-terrain tires and a skid plate",
+      "power": {
+       "hp": 310,
+       "note": "An off-road package on the same drivetrain",
+       "src": "https://www.edmunds.com/nissan/frontier/2026/features-specs/"
       },
-      {
-        "name": "Sport Edition",
-        "detail": "New for 2027, on the SV, with all-terrain tires and a skid plate"
+      "weight": {
+       "kg": 2160,
+       "lb": 4763,
+       "note": "An off-road package on the same drivetrain",
+       "src": "https://www.edmunds.com/nissan/frontier/2026/features-specs/"
       },
-      {
-        "name": "PRO-4X R package",
-        "detail": "New for 2027, with more aggressive all-terrain tires"
+      "zero60": {
+       "sec": 7.3,
+       "kind": "tested",
+       "note": "An off-road package on the same drivetrain",
+       "src": "https://www.0-60specs.com/nissan/frontier-0-60-times"
+      },
+      "mpg": {
+       "combined": 18,
+       "city": 16,
+       "hwy": 20,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "An off-road package on the same drivetrain",
+       "src": "https://www.edmunds.com/nissan/frontier/2026/features-specs/"
       }
+     },
+     {
+      "name": "PRO-4X R package",
+      "detail": "New for 2027, with more aggressive all-terrain tires",
+      "power": {
+       "hp": 310,
+       "note": "An off-road package on the same drivetrain",
+       "src": "https://www.edmunds.com/nissan/frontier/2026/features-specs/"
+      },
+      "weight": {
+       "kg": 2160,
+       "lb": 4763,
+       "note": "An off-road package on the same drivetrain",
+       "src": "https://www.edmunds.com/nissan/frontier/2026/features-specs/"
+      },
+      "zero60": {
+       "sec": 7.3,
+       "kind": "tested",
+       "note": "An off-road package on the same drivetrain",
+       "src": "https://www.0-60specs.com/nissan/frontier-0-60-times"
+      },
+      "mpg": {
+       "combined": 18,
+       "city": 16,
+       "hwy": 20,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "An off-road package on the same drivetrain",
+       "src": "https://www.edmunds.com/nissan/frontier/2026/features-specs/"
+      }
+     }
     ],
     "predecessor": {
       "name": "Nissan Frontier (D40)",
@@ -70268,22 +70902,89 @@ const CARS = [
       "na": "Nissan doesn't publish a total for this generation"
     },
     "versions": [
-      {
-        "name": "Platinum Reserve",
-        "detail": "The top luxury version"
+     {
+      "name": "Platinum Reserve",
+      "detail": "The top luxury version"
+     },
+     {
+      "name": "PRO-4X",
+      "detail": "Four-wheel drive only, with a 33-degree approach angle",
+      "power": {
+       "hp": 425,
+       "note": "An off-road package on the same drivetrain",
+       "src": "https://www.edmunds.com/nissan/armada/2026/features-specs/"
       },
-      {
-        "name": "PRO-4X",
-        "detail": "Four-wheel drive only, with a 33-degree approach angle"
+      "weight": {
+       "kg": 2757,
+       "lb": 6078,
+       "note": "An off-road package on the same drivetrain",
+       "src": "https://www.edmunds.com/nissan/armada/2026/features-specs/"
       },
-      {
-        "name": "NISMO",
-        "detail": "The first NISMO sold in North America; $79,530"
+      "zero60": {
+       "sec": 5.9,
+       "kind": "tested",
+       "note": "An off-road package on the same drivetrain",
+       "src": "https://www.zeroto60times.com/vehicle-make/nissan-0-60-mph-times/fast-slow-0-60/"
       },
-      {
-        "name": "Patrol PRO-4X",
-        "detail": "New for 2027, with NISMO rock sliders and a roof rack; $81,265 with delivery"
+      "mpg": {
+       "combined": 17,
+       "city": 16,
+       "hwy": 19,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "An off-road package on the same drivetrain",
+       "src": "https://www.edmunds.com/nissan/armada/2026/features-specs/"
       }
+     },
+     {
+      "name": "NISMO",
+      "detail": "The first NISMO sold in North America; $79,530",
+      "power": {
+       "na": "No separate output figure sourced for this version"
+      },
+      "weight": {
+       "kg": 2757,
+       "lb": 6078,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.edmunds.com/nissan/armada/2026/features-specs/"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     },
+     {
+      "name": "Patrol PRO-4X",
+      "detail": "New for 2027, with NISMO rock sliders and a roof rack; $81,265 with delivery",
+      "power": {
+       "hp": 425,
+       "note": "An off-road package on the same drivetrain",
+       "src": "https://www.edmunds.com/nissan/armada/2026/features-specs/"
+      },
+      "weight": {
+       "kg": 2757,
+       "lb": 6078,
+       "note": "An off-road package on the same drivetrain",
+       "src": "https://www.edmunds.com/nissan/armada/2026/features-specs/"
+      },
+      "zero60": {
+       "sec": 5.9,
+       "kind": "tested",
+       "note": "An off-road package on the same drivetrain",
+       "src": "https://www.zeroto60times.com/vehicle-make/nissan-0-60-mph-times/fast-slow-0-60/"
+      },
+      "mpg": {
+       "combined": 17,
+       "city": 16,
+       "hwy": 19,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "An off-road package on the same drivetrain",
+       "src": "https://www.edmunds.com/nissan/armada/2026/features-specs/"
+      }
+     }
     ],
     "predecessor": {
       "name": "Nissan Armada (second generation)",
@@ -70355,14 +71056,40 @@ const CARS = [
       "na": "On sale since late 2025; no generation total yet"
     },
     "versions": [
-      {
-        "name": "SV",
-        "detail": "The most popular trim"
+     {
+      "name": "SV",
+      "detail": "The most popular trim"
+     },
+     {
+      "name": "SR Midnight Edition",
+      "detail": "New for 2027: dark trim, 18-inch wheels and a two-tone body",
+      "power": {
+       "hp": 149,
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/nissan/sentra/2026/features-specs/"
       },
-      {
-        "name": "SR Midnight Edition",
-        "detail": "New for 2027: dark trim, 18-inch wheels and a two-tone body"
+      "weight": {
+       "kg": 1405,
+       "lb": 3097,
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/nissan/sentra/2026/features-specs/"
+      },
+      "zero60": {
+       "sec": 9.3,
+       "kind": "estimated",
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.automobile-catalog.com/performance/2025/3275435/nissan_sentra_sv.html"
+      },
+      "mpg": {
+       "combined": 33,
+       "city": 30,
+       "hwy": 38,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/nissan/sentra/2026/features-specs/"
       }
+     }
     ],
     "predecessor": {
       "name": "Nissan Sentra (eighth generation)",
@@ -70436,14 +71163,40 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Nissan_Pathfinder"
     },
     "versions": [
-      {
-        "name": "Platinum",
-        "detail": "Tows up to 6,000 lb"
+     {
+      "name": "Platinum",
+      "detail": "Tows up to 6,000 lb"
+     },
+     {
+      "name": "Rock Creek",
+      "detail": "Off-road trim since the 2023 model year",
+      "power": {
+       "hp": 284,
+       "note": "An off-road package on the same drivetrain",
+       "src": "https://www.edmunds.com/nissan/pathfinder/2026/features-specs/"
       },
-      {
-        "name": "Rock Creek",
-        "detail": "Off-road trim since the 2023 model year"
+      "weight": {
+       "kg": 2105,
+       "lb": 4641,
+       "note": "An off-road package on the same drivetrain",
+       "src": "https://www.edmunds.com/nissan/pathfinder/2026/features-specs/"
+      },
+      "zero60": {
+       "sec": 6.8,
+       "kind": "tested",
+       "note": "An off-road package on the same drivetrain",
+       "src": "https://www.0-60specs.com/nissan/pathfinder-0-60-times"
+      },
+      "mpg": {
+       "combined": 22,
+       "city": 20,
+       "hwy": 25,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "An off-road package on the same drivetrain",
+       "src": "https://www.edmunds.com/nissan/pathfinder/2026/features-specs/"
       }
+     }
     ],
     "predecessor": {
       "name": "Nissan Pathfinder (R52)",
@@ -70517,18 +71270,59 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Nissan_Kicks"
     },
     "versions": [
-      {
-        "name": "FWD",
-        "detail": "From $22,730"
+     {
+      "name": "FWD",
+      "detail": "From $22,730"
+     },
+     {
+      "name": "AWD",
+      "detail": "Offered outside Japan for the first time; from $24,230",
+      "power": {
+       "na": "No separate output figure sourced for this version"
       },
-      {
-        "name": "AWD",
-        "detail": "Offered outside Japan for the first time; from $24,230"
+      "weight": {
+       "kg": 1372,
+       "lb": 3024,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.edmunds.com/nissan/kicks/2026/features-specs/"
       },
-      {
-        "name": "Rock Creek",
-        "detail": "Rugged-look version shown for 2027"
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "Rock Creek",
+      "detail": "Rugged-look version shown for 2027",
+      "power": {
+       "hp": 141,
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/nissan/kicks/2026/features-specs/"
+      },
+      "weight": {
+       "kg": 1372,
+       "lb": 3024,
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/nissan/kicks/2026/features-specs/"
+      },
+      "zero60": {
+       "sec": 8.7,
+       "kind": "tested",
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.zeroto60times.com/vehicle-make/nissan-0-60-mph-times/fast-slow-0-60/"
+      },
+      "mpg": {
+       "combined": 31,
+       "city": 28,
+       "hwy": 35,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "A trim or appearance package on the same mechanical car",
+       "src": "https://www.edmunds.com/nissan/kicks/2026/features-specs/"
+      }
+     }
     ],
     "predecessor": {
       "name": "Nissan Kicks (first generation)",
@@ -70675,19 +71469,31 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Nissan_Z_(RZ34)"
     },
     "versions": [
-      {
-        "name": "Performance",
-        "detail": "With the 6-speed manual"
+     {
+      "name": "Performance",
+      "detail": "With the 6-speed manual"
+     },
+     {
+      "name": "Nismo",
+      "detail": "From the 2024 model year; a manual became available for 2026",
+      "power": {
+       "hp": 420,
+       "note": "With 384 lb-ft",
+       "src": "https://en.wikipedia.org/wiki/Nissan_Z_(RZ34)"
       },
-      {
-        "name": "Nismo",
-        "detail": "From the 2024 model year; a manual became available for 2026",
-        "power": {
-          "hp": 420,
-          "note": "With 384 lb-ft",
-          "src": "https://en.wikipedia.org/wiki/Nissan_Z_(RZ34)"
-        }
+      "weight": {
+       "kg": 1604,
+       "lb": 3536,
+       "note": "The published figure is for the body; no separate figure by version",
+       "src": "https://www.edmunds.com/nissan/z/2026/features-specs/"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
       }
+     }
     ],
     "predecessor": {
       "name": "Nissan 370Z",
@@ -72469,22 +73275,33 @@ const CARS = [
     "mpg": {"combined": 19, "unit": "mpg", "kind": "estimated", "note": "Roughly, on the revised EPA scale"},
     "built": {"count": 329000, "kind": "approximate", "note": "The best-selling Z generation worldwide", "src": "https://en.wikipedia.org/wiki/Nissan_300ZX"},
     "versions": [
-      {
-        "name": "300ZX, 1984–89",
-        "power": {
-          "hp": 160,
-          "note": "VG30E V6"
-        },
-        "detail": "Nissan's first V6 Z; digital-dash GL and 2+2 bodies on the menu"
+     {
+      "name": "300ZX, 1984–89",
+      "power": {
+       "hp": 160,
+       "note": "VG30E V6"
       },
-      {
-        "name": "300ZX Turbo, 1984–89",
-        "power": {
-          "hp": 200,
-          "note": "VG30ET"
-        },
-        "detail": "3-way adjustable shocks from 1984, a 50th Anniversary edition for 1984's birthday"
+      "detail": "Nissan's first V6 Z; digital-dash GL and 2+2 bodies on the menu"
+     },
+     {
+      "name": "300ZX Turbo, 1984–89",
+      "power": {
+       "hp": 200,
+       "note": "VG30ET"
+      },
+      "detail": "3-way adjustable shocks from 1984, a 50th Anniversary edition for 1984's birthday",
+      "weight": {
+       "kg": 1420,
+       "lb": 3130,
+       "note": "The published figure is for the body; no separate figure by version"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
       }
+     }
     ],
     "predecessor": {"name": "Datsun 280ZX", "id": null},
     "successor": {"name": "Nissan 300ZX (Z32)", "id": null},
@@ -72923,22 +73740,31 @@ const CARS = [
     "mpg": {"na": "Never EPA-rated; never sold at all"},
     "built": {"count": 1, "kind": "official", "note": "1 factory road car, plus 8 race chassis across 1997–98; a race car was privately street-converted decades later", "src": "https://en.wikipedia.org/wiki/Nissan_R390"},
     "versions": [
-      {
-        "name": "Road car, 1997–98",
-        "power": {
-          "hp": 550,
-          "note": "3.5 TT V8"
-        },
-        "detail": "Built first to satisfy Le Mans GT1 rules; red in 1997, rebuilt blue with the long tail in 1998"
+     {
+      "name": "Road car, 1997–98",
+      "power": {
+       "hp": 550,
+       "note": "3.5 TT V8"
       },
-      {
-        "name": "Race car, 1997–98",
-        "power": {
-          "hp": 641,
-          "note": "Race trim"
-        },
-        "detail": "3rd overall at Le Mans in 1998 — Nissan's best finish there"
+      "detail": "Built first to satisfy Le Mans GT1 rules; red in 1997, rebuilt blue with the long tail in 1998"
+     },
+     {
+      "name": "Race car, 1997–98",
+      "power": {
+       "hp": 641,
+       "note": "Race trim"
+      },
+      "detail": "3rd overall at Le Mans in 1998 — Nissan's best finish there",
+      "weight": {
+       "na": "A Le Mans GT1 car weighed to race regulations rather than road specification"
+      },
+      "zero60": {
+       "na": "No road test exists for the race car"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
       }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -74024,55 +74850,82 @@ const CARS = [
     "mpg": {"combined": 17, "unit": "mpg", "kind": "epa", "note": "6.4 automatic; the 3.6 rates 23", "src": "https://www.fueleconomy.gov/"},
     "built": {"na": "Built at Brampton, Ontario, through December 2023; Stellantis doesn't publish a generation total"},
     "versions": [
-      {
-        "name": "R/T Scat Pack",
-        "power": {
-          "hp": 485,
-          "note": "6.4 (392) Hemi"
-        },
-        "detail": "The value king of modern muscle: Hellcat theater at Mustang GT money"
+     {
+      "name": "R/T Scat Pack",
+      "power": {
+       "hp": 485,
+       "note": "6.4 (392) Hemi"
       },
-      {
-        "name": "SXT / GT",
-        "power": {
-          "hp": 305,
-          "note": "3.6 Pentastar V6"
-        },
-        "mpg": {
-          "combined": 23,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "Rear-wheel drive"
-        },
-        "detail": "The only all-wheel-drive muscle coupe of its era, as the GT AWD"
+      "detail": "The value king of modern muscle: Hellcat theater at Mustang GT money"
+     },
+     {
+      "name": "SXT / GT",
+      "power": {
+       "hp": 305,
+       "note": "3.6 Pentastar V6"
       },
-      {
-        "name": "R/T",
-        "power": {
-          "hp": 375,
-          "note": "5.7 Hemi"
-        },
-        "mpg": {
-          "combined": 19,
-          "unit": "mpg",
-          "kind": "epa"
-        },
-        "detail": "The entry V8, manual available to the end"
+      "mpg": {
+       "combined": 23,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "Rear-wheel drive"
       },
-      {
-        "name": "SRT Hellcat / Demon",
-        "power": {
-          "hp": 807,
-          "note": "Supercharged 6.2, Redeye spec; the 2015 original made 707, the 2023 Demon 170 1,025 on E85"
-        },
-        "mpg": {
-          "combined": 15,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "Hellcat automatic"
-        },
-        "detail": "The horsepower war's artillery, ended by the 2023 Last Call editions"
+      "detail": "The only all-wheel-drive muscle coupe of its era, as the GT AWD",
+      "weight": {
+       "kg": 1787,
+       "lb": 3940,
+       "note": "Dodge's figure for the SXT; the all-wheel-drive SXT is 4,210 lb and the GT 4,039 lb",
+       "src": "https://www.autoevolution.com/pdf/news_attachements/2024-dodge-charger-coupe-vs-2023-dodge-challenger-comparison-big-changes-ahead-230345.pdf"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
       }
+     },
+     {
+      "name": "R/T",
+      "power": {
+       "hp": 375,
+       "note": "5.7 Hemi"
+      },
+      "mpg": {
+       "combined": 19,
+       "unit": "mpg",
+       "kind": "epa"
+      },
+      "detail": "The entry V8, manual available to the end",
+      "weight": {
+       "kg": 1938,
+       "lb": 4273,
+       "note": "Dodge's figure for the R/T",
+       "src": "https://www.autoevolution.com/pdf/news_attachements/2024-dodge-charger-coupe-vs-2023-dodge-challenger-comparison-big-changes-ahead-230345.pdf"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      }
+     },
+     {
+      "name": "SRT Hellcat / Demon",
+      "power": {
+       "hp": 807,
+       "note": "Supercharged 6.2, Redeye spec; the 2015 original made 707, the 2023 Demon 170 1,025 on E85"
+      },
+      "mpg": {
+       "combined": 15,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "Hellcat automatic"
+      },
+      "detail": "The horsepower war's artillery, ended by the 2023 Last Call editions",
+      "weight": {
+       "kg": 2029,
+       "lb": 4473,
+       "note": "SRT Hellcat Widebody with the automatic; the Redeye Widebody is 4,481 lb",
+       "src": "https://www.autoevolution.com/pdf/news_attachements/2024-dodge-charger-coupe-vs-2023-dodge-challenger-comparison-big-changes-ahead-230345.pdf"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      }
+     }
     ],
     "predecessor": {"name": "Dodge Challenger (1970–1974)", "id": null},
     "successor": {"name": "Dodge Charger (2024 on)", "id": "dodge-charger-2024"},

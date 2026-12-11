@@ -46172,6 +46172,63 @@ const CARS_INDEX = [
   }
  },
  {
+  "id": "chevrolet-brightdrop",
+  "name": "Chevrolet BrightDrop (2022–2026)",
+  "aka": [
+   "BrightDrop EV600",
+   "BrightDrop EV410",
+   "BrightDrop Zevo 600",
+   "BrightDrop Zevo 400",
+   "BrightDrop 400",
+   "BrightDrop 600"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (CAMI Assembly, Ingersoll, Ontario)",
+  "years": "2022–2026",
+  "start": 2022,
+  "body": "Electric walk-in delivery van — 400 and 600 cargo bodies",
+  "engine": "1 or 2 Ultium Drive units; 121 or 173 kWh battery",
+  "country": "Canada",
+  "quick": "GM's purpose-built electric delivery van, made at CAMI in Ontario in a plant tooled for 30,000 a year. It shipped 497 in 2023 and was cancelled in October 2025 — leaving a few hundred nearly new vans on American lots at about half their original price.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "Single-speed",
+  "specsFor": "2025 Chevrolet BrightDrop 600 AWD",
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-brightdrop/",
+   "title": "The Chevrolet BrightDrop Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 300,
+  "kg": 3547,
+  "kgNote": "Curb, 600 AWD standard battery; a Max Range 600 AWD reaches 8,520 lb",
+  "lbs": 7820,
+  "z60": null,
+  "top": {
+   "mph": 65,
+   "kind": "limited",
+   "note": "Factory speed governor"
+  },
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Chevrolet Express"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-brightdrop.jpg?v=a0242a91",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
   "id": "chevrolet-camaro-6th-gen",
   "name": "Chevrolet Camaro (sixth generation)",
   "aka": [

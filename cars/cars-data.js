@@ -38087,18 +38087,18 @@ const CARS_INDEX = [
   },
   "shop": null,
   "hp": 131,
-  "kg": null,
-  "kgNote": "",
-  "lbs": null,
+  "kg": 1479,
+  "kgNote": "2017 LS. The LT is 3,263 lb",
+  "lbs": 3260,
   "z60": null,
   "top": null,
   "mpg": {
    "combined": 25,
-   "city": null,
-   "hwy": null,
+   "city": 24,
+   "hwy": 26,
    "unit": "mpg",
    "kind": "epa",
-   "note": "EPA: 24 city / 26 highway"
+   "note": null
   },
   "built": null,
   "alongside": [
@@ -40905,7 +40905,11 @@ const CARS_INDEX = [
   "kg": 3447,
   "kgNote": "Approximate; diesel Crew Cab 4WD",
   "lbs": 7600,
-  "z60": null,
+  "z60": {
+   "sec": 6.2,
+   "kind": "tested",
+   "note": "Car and Driver, 2017 2500HD LT Duramax Double Cab. Quarter mile 14.8 sec at 93 mph"
+  },
   "top": null,
   "mpg": null,
   "built": null,
@@ -41265,19 +41269,30 @@ const CARS_INDEX = [
   "dates": [],
   "drive": "Front-wheel drive",
   "gearbox": "6-speed manual or 6-speed automatic",
-  "specsFor": "2017 Sonic LT, 1.4 turbo",
+  "specsFor": "2017 Sonic LT, 1.4 turbo, 6-speed manual",
   "guide": {
    "url": "/fitdrive/guides/chevrolet-sonic/",
    "title": "The Chevrolet Sonic Buyer's Guide"
   },
   "shop": null,
   "hp": 138,
-  "kg": null,
-  "kgNote": "",
-  "lbs": null,
-  "z60": null,
+  "kg": 1267,
+  "kgNote": "2017 Sonic LT sedan, 1.4 turbo",
+  "lbs": 2793,
+  "z60": {
+   "sec": 8.1,
+   "kind": "tested",
+   "note": "Motor Trend and Car and Driver both observed 8.1–8.2 sec with the 1.4 turbo. Motor Trend recorded 8.7 sec for a 2014 Sonic RS Turbo sedan"
+  },
   "top": null,
-  "mpg": null,
+  "mpg": {
+   "combined": 31,
+   "city": 27,
+   "hwy": 38,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "2017 LT 1.4 turbo with the manual. The 2020 automatic is rated 26/34/29"
+  },
   "built": null,
   "alongside": [
    {
@@ -46377,7 +46392,7 @@ const CARS_INDEX = [
   "top": {
    "mph": 65,
    "kind": "limited",
-   "note": "Factory speed governor"
+   "note": "Factory speed governor per GM build data. One specification database lists 75 mph instead"
   },
   "mpg": null,
   "built": null,
@@ -48216,9 +48231,9 @@ const CARS_INDEX = [
   },
   "shop": null,
   "hp": 276,
-  "kg": null,
-  "kgNote": "",
-  "lbs": null,
+  "kg": 2770,
+  "kgNote": "2017 Express 2500, 4.8 V8. Varies widely by body and upfit",
+  "lbs": 6108,
   "z60": null,
   "top": null,
   "mpg": null,
@@ -48265,29 +48280,29 @@ const CARS_INDEX = [
   "dates": [],
   "drive": "Front-wheel drive",
   "gearbox": "6-speed manual or automatic; 9-speed automatic on the diesel",
-  "specsFor": "2017 Cruze Premier, 1.4 turbo",
+  "specsFor": "2017 Cruze LT hatchback, 1.4 turbo",
   "guide": {
    "url": "/fitdrive/guides/chevrolet-cruze/",
    "title": "The Chevrolet Cruze Buyer's Guide"
   },
   "shop": null,
   "hp": 153,
-  "kg": null,
-  "kgNote": "",
-  "lbs": null,
+  "kg": 1353,
+  "kgNote": "2017 LT hatchback. The LS sedan with the manual is 2,835 lb",
+  "lbs": 2982,
   "z60": {
-   "sec": 8.0,
-   "kind": "estimated",
-   "note": "Down from about 9 seconds for the first generation"
+   "sec": 8.5,
+   "kind": "tested",
+   "note": "Consumer Reports instrumented test. The 1.6 diesel took 9.1 sec"
   },
   "top": null,
   "mpg": {
-   "combined": 35,
-   "city": null,
-   "hwy": null,
+   "combined": 31,
+   "city": 28,
+   "hwy": 37,
    "unit": "mpg",
-   "kind": "tested",
-   "note": "CarGurus averaged 35 mpg in a 2016 test; highway ratings approach 40"
+   "kind": "epa",
+   "note": "2017 LT hatchback. The diesel sedan is rated up to 52 mpg highway, the best of any non-hybrid, non-EV sold in America at the time"
   },
   "built": null,
   "alongside": [
@@ -49712,10 +49727,14 @@ const CARS_INDEX = [
   },
   "shop": null,
   "hp": 305,
-  "kg": null,
-  "kgNote": "",
-  "lbs": null,
-  "z60": null,
+  "kg": 1734,
+  "kgNote": "As tested by Car and Driver, 3.6 V6",
+  "lbs": 3823,
+  "z60": {
+   "sec": 6.0,
+   "kind": "tested",
+   "note": "Car and Driver, 3.6 V6. Quarter mile 14.8 sec at 97 mph"
+  },
   "top": null,
   "mpg": {
    "combined": 22,
@@ -50129,25 +50148,29 @@ const CARS_INDEX = [
   "dates": [],
   "drive": "Front-wheel drive",
   "gearbox": "6-speed, CVT, 8-speed or 9-speed automatic by engine and year",
-  "specsFor": "2017 Malibu Premier, 2.0-liter turbo",
+  "specsFor": "2017 Malibu LT, 1.5-liter turbo",
   "guide": {
    "url": "/fitdrive/guides/chevrolet-malibu/",
    "title": "The Chevrolet Malibu Buyer's Guide"
   },
   "shop": null,
-  "hp": 250,
-  "kg": null,
-  "kgNote": "",
-  "lbs": null,
-  "z60": null,
+  "hp": 163,
+  "kg": 1418,
+  "kgNote": "2017 Malibu, 1.5 turbo",
+  "lbs": 3126,
+  "z60": {
+   "sec": 9.1,
+   "kind": "estimated",
+   "note": "1.5 turbo. No instrumented magazine test sourced for this engine"
+  },
   "top": null,
   "mpg": {
-   "combined": 46,
-   "city": null,
-   "hwy": null,
+   "combined": 30,
+   "city": 27,
+   "hwy": 36,
    "unit": "mpg",
    "kind": "epa",
-   "note": "Hybrid, combined. The gasoline cars are lower"
+   "note": "1.5 turbo, per Chevrolet's 2017 brochure. The 2.0 turbo is rated 22/33 and the Hybrid 49/43"
   },
   "built": {
    "count": 227881,

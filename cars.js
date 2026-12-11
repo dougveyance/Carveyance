@@ -58947,20 +58947,24 @@ const CARS = [
     "src": "https://www.edmunds.com/chevrolet/city-express/2018/features-specs/"
    },
    "weight": {
-    "na": "No sourced curb weight; maximum payload is about 1,500 lb"
+    "kg": 1479,
+    "lb": 3260,
+    "note": "2017 LS. The LT is 3,263 lb",
+    "src": "https://www.edmunds.com/chevrolet/city-express/2017/features-specs/"
    },
    "zero60": {
-    "na": "No sourced test"
+    "na": "No instrumented test published. Compact commercial vans are not routinely tested by the major outlets"
    },
    "top": {
     "na": "No manufacturer limiter figure published"
    },
    "mpg": {
     "combined": 25,
+    "city": 24,
+    "hwy": 26,
     "unit": "mpg",
     "kind": "epa",
-    "note": "EPA: 24 city / 26 highway",
-    "src": "https://www.edmunds.com/chevrolet/city-express/2018/features-specs/"
+    "src": "https://www.kbb.com/chevrolet/city-express/2017/specs/"
    },
    "built": {
     "na": "No sourced production total"
@@ -63154,7 +63158,7 @@ const CARS = [
     "na": "A chassis cab has no curb weight until a body is installed; 2026 GVWR runs 14,001–23,500 lb across the 3 models"
    },
    "zero60": {
-    "na": "No sourced test"
+    "na": "No instrumented test published. Medium-duty chassis cabs are not tested by the major outlets, and the figure would depend on the body fitted"
    },
    "top": {
     "na": "No manufacturer limiter figure published"
@@ -63244,18 +63248,30 @@ const CARS = [
     "note": "Approximate; diesel Crew Cab 4WD"
    },
    "zero60": {
-    "na": "No sourced test"
+    "sec": 6.2,
+    "kind": "tested",
+    "note": "Car and Driver, 2017 2500HD LT Duramax Double Cab. Quarter mile 14.8 sec at 93 mph",
+    "src": "https://www.0-60specs.com/chevrolet/silverado-2500hd-0-60-times"
    },
    "top": {
     "na": "No sourced figure"
    },
    "mpg": {
-    "na": "Above 8,500 lb GVWR, heavy-duty pickups are exempt from EPA ratings"
+    "na": "Above 8,500 lb GVWR, heavy-duty pickups are exempt from EPA ratings. Consumer Reports measured 14 mpg overall on a 2016 2500HD diesel"
    },
    "built": {
     "na": "Chevrolet folds HD sales into the Silverado total"
    },
    "versions": [
+    {
+     "name": "Duramax L5P (2017–19)",
+     "detail": "445 hp and 910 lb-ft, on a Denso pump rather than the Bosch CP4",
+     "power": {
+      "hp": 445,
+      "note": "910 lb-ft",
+      "src": "https://en.wikipedia.org/wiki/GMT_K2XX"
+     }
+    },
     {
      "name": "6.0 Vortec gas",
      "detail": "The fleet engine, and the simpler one to keep",
@@ -63271,15 +63287,6 @@ const CARS = [
      "power": {
       "hp": 397,
       "note": "765 lb-ft",
-      "src": "https://en.wikipedia.org/wiki/GMT_K2XX"
-     }
-    },
-    {
-     "name": "Duramax L5P (2017–19)",
-     "detail": "445 hp and 910 lb-ft, on a Denso pump rather than the Bosch CP4",
-     "power": {
-      "hp": 445,
-      "note": "910 lb-ft",
       "src": "https://en.wikipedia.org/wiki/GMT_K2XX"
      }
     }
@@ -63749,43 +63756,55 @@ const CARS = [
    "engine": "1.8-liter four; 1.4-liter turbo four",
    "drive": "Front-wheel drive",
    "gearbox": "6-speed manual or 6-speed automatic",
-   "specsFor": "2017 Sonic LT, 1.4 turbo",
+   "specsFor": "2017 Sonic LT, 1.4 turbo, 6-speed manual",
    "power": {
     "hp": 138,
     "note": "Both engines make 138 hp; the turbo adds 148 lb-ft against the 1.8's 125",
     "src": "https://www.edmunds.com/chevrolet/sonic/2017/trims/"
    },
    "weight": {
-    "na": "No sourced curb weight"
+    "kg": 1267,
+    "lb": 2793,
+    "note": "2017 Sonic LT sedan, 1.4 turbo",
+    "src": "https://www.automobile-catalog.com/car/2017/2513570/chevrolet_sonic_lt_sedan_1_4l_turbo.html"
    },
    "zero60": {
-    "na": "No sourced test"
+    "sec": 8.1,
+    "kind": "tested",
+    "note": "Motor Trend and Car and Driver both observed 8.1–8.2 sec with the 1.4 turbo. Motor Trend recorded 8.7 sec for a 2014 Sonic RS Turbo sedan",
+    "src": "https://blog.consumerguide.com/chris-pooles-test-drive-2012-chevrolet-sonic-ltz-hatchback/"
    },
    "top": {
     "na": "No manufacturer limiter figure published"
    },
    "mpg": {
-    "na": "No sourced combined figure; the turbo is generally the more efficient of the 2 in ordinary use"
+    "combined": 31,
+    "city": 27,
+    "hwy": 38,
+    "unit": "mpg",
+    "kind": "epa",
+    "note": "2017 LT 1.4 turbo with the manual. The 2020 automatic is rated 26/34/29",
+    "src": "https://www.automobile-catalog.com/car/2017/2513570/chevrolet_sonic_lt_sedan_1_4l_turbo.html"
    },
    "built": {
-    "na": "No sourced production total; GM dealers delivered 16 leftover units as late as calendar 2022"
+    "na": "Chevrolet never published a Sonic production total. Sales fell steadily from 2014, and dealers delivered 16 leftover units as late as calendar 2022"
    },
    "versions": [
-    {
-     "name": "1.8-liter",
-     "detail": "138 hp and 125 lb-ft at 3,800 rpm. Mechanically simple, and gone after 2018",
-     "power": {
-      "hp": 138,
-      "note": "125 lb-ft at 3,800 rpm",
-      "src": "https://www.edmunds.com/chevrolet/sonic/2017/trims/"
-     }
-    },
     {
      "name": "1.4-liter turbo (LUV)",
      "detail": "138 hp and 148 lb-ft from about 1,850 to 4,900 rpm. The only engine from 2019",
      "power": {
       "hp": 138,
       "note": "148 lb-ft, 1,850–4,900 rpm",
+      "src": "https://www.edmunds.com/chevrolet/sonic/2017/trims/"
+     }
+    },
+    {
+     "name": "1.8-liter",
+     "detail": "138 hp and 125 lb-ft at 3,800 rpm. Mechanically simple, and gone after 2018",
+     "power": {
+      "hp": 138,
+      "note": "125 lb-ft at 3,800 rpm",
       "src": "https://www.edmunds.com/chevrolet/sonic/2017/trims/"
      }
     },
@@ -71127,19 +71146,19 @@ const CARS = [
     "src": "https://en.wikipedia.org/wiki/Chevrolet_BrightDrop"
    },
    "zero60": {
-    "na": "No sourced test"
+    "na": "No instrumented test published. Commercial delivery vans are not tested by the major outlets"
    },
    "top": {
     "mph": 65,
     "kind": "limited",
-    "note": "Factory speed governor",
+    "note": "Factory speed governor per GM build data. One specification database lists 75 mph instead",
     "src": "https://www.galpinmazda.com/models/2025/BrightDrop/Zevo_600/eAWD_600/"
    },
    "mpg": {
-    "na": "No published MPGe. GM estimates about 177–179 miles combined on Standard Range and 272 miles on AWD Max Range"
+    "na": "Class 2b and 3 vehicles carry no EPA fuel-economy requirement, so there is no MPGe rating. GM's own figure for the AWD Max Range is about 1.6 miles per kWh"
    },
    "built": {
-    "na": "No cumulative total published; about 497 shipped in 2023, under 2,000 in 2024 and roughly 4,000 in 2025"
+    "na": "GM never published a cumulative total. About 497 shipped in 2023, under 2,000 across the US and Canada in 2024 and roughly 4,000 in 2025"
    },
    "versions": [
     {
@@ -73043,16 +73062,19 @@ const CARS = [
     "src": "https://www.chevrolet.com/commercial/vans/express-cargo-van"
    },
    "weight": {
-    "na": "Varies by body and upfit; 2026 maximum GVWR is 8,600 lb for the 2500, 9,900 lb for the 3500 van and 12,300 lb for the 3500 cutaway"
+    "kg": 2770,
+    "lb": 6108,
+    "note": "2017 Express 2500, 4.8 V8. Varies widely by body and upfit",
+    "src": "https://www.edmunds.com/chevrolet/express/2017/van/st-401706465/features-specs/"
    },
    "zero60": {
-    "na": "No sourced test"
+    "na": "No instrumented test published for the gasoline vans. Motor Matchup records 11.3 sec for a 2017 2500 passenger van with the 2.8 Duramax"
    },
    "top": {
     "na": "No manufacturer limiter figure published"
    },
    "mpg": {
-    "na": "Above 8,500 lb GVWR, the 2500 and 3500 are exempt from EPA ratings"
+    "na": "Cargo vans above 8,500 lb GVWR are exempt from EPA ratings. The 2500 passenger van is rated 11 city / 16 highway / 13 combined"
    },
    "built": {
     "na": "Chevrolet does not publish a cumulative Express total"
@@ -73145,33 +73167,38 @@ const CARS = [
    "engine": "1.4-liter turbo four; 1.6-liter turbodiesel four",
    "drive": "Front-wheel drive",
    "gearbox": "6-speed manual or automatic; 9-speed automatic on the diesel",
-   "specsFor": "2017 Cruze Premier, 1.4 turbo",
+   "specsFor": "2017 Cruze LT hatchback, 1.4 turbo",
    "power": {
     "hp": 153,
     "note": "1.4 turbo, with 177 lb-ft; the 1.6 diesel makes 137 hp and 240 lb-ft",
     "src": "https://en.wikipedia.org/wiki/Chevrolet_Cruze"
    },
    "weight": {
-    "na": "No sourced curb weight; the redesign shed over 250 lb against the first generation"
+    "kg": 1353,
+    "lb": 2982,
+    "note": "2017 LT hatchback. The LS sedan with the manual is 2,835 lb",
+    "src": "https://www.thecarconnection.com/specifications/chevrolet_cruze_2017"
    },
    "zero60": {
-    "sec": 8.0,
-    "kind": "estimated",
-    "note": "Down from about 9 seconds for the first generation",
-    "src": "https://gmauthority.com/blog/gm/chevrolet/cruze/"
+    "sec": 8.5,
+    "kind": "tested",
+    "note": "Consumer Reports instrumented test. The 1.6 diesel took 9.1 sec",
+    "src": "https://www.consumerreports.org/cars/chevrolet/cruze/2017/road-test-report"
    },
    "top": {
     "na": "No manufacturer limiter figure published"
    },
    "mpg": {
-    "combined": 35,
+    "combined": 31,
+    "city": 28,
+    "hwy": 37,
     "unit": "mpg",
-    "kind": "tested",
-    "note": "CarGurus averaged 35 mpg in a 2016 test; highway ratings approach 40",
-    "src": "https://jobs.cargurus.com/research/articles/chevrolet-cruze-buying-guide"
+    "kind": "epa",
+    "note": "2017 LT hatchback. The diesel sedan is rated up to 52 mpg highway, the best of any non-hybrid, non-EV sold in America at the time",
+    "src": "https://www.thecarconnection.com/specifications/chevrolet_cruze_2017"
    },
    "built": {
-    "na": "No sourced second-generation production total"
+    "na": "Chevrolet never published a second-generation Cruze production total"
    },
    "versions": [
     {
@@ -74718,10 +74745,16 @@ const CARS = [
     "src": "https://en.wikipedia.org/wiki/Chevrolet_Impala"
    },
    "weight": {
-    "na": "No sourced curb weight"
+    "kg": 1734,
+    "lb": 3823,
+    "note": "As tested by Car and Driver, 3.6 V6",
+    "src": "https://www.caranddriver.com/"
    },
    "zero60": {
-    "na": "No sourced test"
+    "sec": 6.0,
+    "kind": "tested",
+    "note": "Car and Driver, 3.6 V6. Quarter mile 14.8 sec at 97 mph",
+    "src": "https://www.caranddriver.com/"
    },
    "top": {
     "na": "No manufacturer limiter figure published"
@@ -74738,20 +74771,20 @@ const CARS = [
    },
    "versions": [
     {
-     "name": "2.5-liter four",
-     "detail": "196–197 hp and 186–191 lb-ft, 24 mpg combined. Dropped for 2020",
-     "power": {
-      "hp": 197,
-      "note": "At 6,300 rpm",
-      "src": "https://en.wikipedia.org/wiki/Chevrolet_Impala"
-     }
-    },
-    {
      "name": "3.6-liter V6",
      "detail": "305 hp and 264 lb-ft, flex-fuel capable. The only engine for 2020",
      "power": {
       "hp": 305,
       "note": "264 lb-ft at 5,200 rpm",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Impala"
+     }
+    },
+    {
+     "name": "2.5-liter four",
+     "detail": "196–197 hp and 186–191 lb-ft, 24 mpg combined. Dropped for 2020",
+     "power": {
+      "hp": 197,
+      "note": "At 6,300 rpm",
       "src": "https://en.wikipedia.org/wiki/Chevrolet_Impala"
      }
     },
@@ -75322,27 +75355,35 @@ const CARS = [
    "engine": "1.5-liter turbo four; 2.0-liter turbo four; 1.8-liter hybrid",
    "drive": "Front-wheel drive",
    "gearbox": "6-speed, CVT, 8-speed or 9-speed automatic by engine and year",
-   "specsFor": "2017 Malibu Premier, 2.0-liter turbo",
+   "specsFor": "2017 Malibu LT, 1.5-liter turbo",
    "power": {
-    "hp": 250,
-    "note": "2.0 turbo, with 260 lb-ft; the 1.5 turbo makes 163 hp and the Hybrid 182 hp combined",
-    "src": "https://en.wikipedia.org/wiki/Chevrolet_Malibu"
+    "hp": 163,
+    "note": "163 hp with 184 lb-ft on the 2016–2018 cars, per Chevrolet's own brochure. GM re-rated the same LFV engine to 160 hp for 2019 and after. The 2.0 turbo makes 250 hp and the Hybrid 182 hp combined",
+    "src": "https://cdn.dealereprocess.org/cdn/brochures/chevrolet/2017-malibu.pdf"
    },
    "weight": {
-    "na": "No sourced curb weight; the ninth generation shed close to 300 lb against the eighth"
+    "kg": 1418,
+    "lb": 3126,
+    "note": "2017 Malibu, 1.5 turbo",
+    "src": "https://www.edmunds.com/chevrolet/malibu/2017/features-specs/"
    },
    "zero60": {
-    "na": "No sourced test"
+    "sec": 9.1,
+    "kind": "estimated",
+    "note": "1.5 turbo. No instrumented magazine test sourced for this engine",
+    "src": "https://www.carspecs.us/cars/2017/chevrolet/malibu/74235"
    },
    "top": {
     "na": "No manufacturer limiter figure published"
    },
    "mpg": {
-    "combined": 46,
+    "combined": 30,
+    "city": 27,
+    "hwy": 36,
     "unit": "mpg",
     "kind": "epa",
-    "note": "Hybrid, combined. The gasoline cars are lower",
-    "src": "https://en.wikipedia.org/wiki/Chevrolet_Malibu"
+    "note": "1.5 turbo, per Chevrolet's 2017 brochure. The 2.0 turbo is rated 22/33 and the Hybrid 49/43",
+    "src": "https://cdn.dealereprocess.org/cdn/brochures/chevrolet/2017-malibu.pdf"
    },
    "built": {
     "count": 227881,
@@ -75353,11 +75394,11 @@ const CARS = [
    "versions": [
     {
      "name": "1.5 turbo",
-     "detail": "163 hp. Every year of the generation, and the only engine from 2023",
+     "detail": "163 hp and 184 lb-ft through 2018, re-rated to 160 hp from 2019. Every year of the generation, and the only engine from 2023",
      "power": {
       "hp": 163,
-      "note": "The 2017 brochure figure",
-      "src": "https://en.wikipedia.org/wiki/Chevrolet_Malibu"
+      "note": "184 lb-ft at 2,500–3,000 rpm. 160 hp from 2019",
+      "src": "https://cdn.dealereprocess.org/cdn/brochures/chevrolet/2017-malibu.pdf"
      }
     },
     {

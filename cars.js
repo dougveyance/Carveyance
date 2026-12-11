@@ -63981,7 +63981,10 @@ const CARS = [
       "src": "https://www.edmunds.com/chevrolet/equinox/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 8.9,
+     "kind": "tested",
+     "note": "MotorWeek, 1.5 turbo. Quarter mile 16.7 sec at 84 mph; the RS has run 8.6",
+     "src": "https://motorweek.org/road-tests/2025-chevrolet-equinox/"
     },
     "top": {
       "na": "No sourced figure"
@@ -64800,7 +64803,10 @@ const CARS = [
       "src": "https://www.edmunds.com/jeep/grand-cherokee/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 6.5,
+     "kind": "tested",
+     "note": "Grand Cherokee 4xe, the 2.0 turbo plug-in. Quarter mile 15.0 sec",
+     "src": "https://www.zeroto60times.com/vehicle-make/jeep-0-60-mph-times/"
     },
     "top": {
       "na": "No sourced figure"
@@ -64960,7 +64966,10 @@ const CARS = [
       "src": "https://www.edmunds.com/jeep/wrangler/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 7.3,
+     "kind": "tested",
+     "note": "Wrangler Unlimited, the 4-door 3.6. Quarter mile 15.5 sec; the lighter 2-door Sport manual ran 6.1",
+     "src": "https://www.zeroto60times.com/vehicle-make/jeep-0-60-mph-times/"
     },
     "top": {
       "na": "No sourced figure"
@@ -65057,7 +65066,10 @@ const CARS = [
       "src": "https://www.edmunds.com/jeep/gladiator/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 7.9,
+     "kind": "tested",
+     "note": "Gladiator Sport Crew Cab 4x4 with the manual. Quarter mile 16.3 sec; the EcoDiesel ran 7.6",
+     "src": "https://www.zeroto60times.com/vehicle-make/jeep-0-60-mph-times/"
     },
     "top": {
       "na": "No sourced figure"
@@ -66263,7 +66275,10 @@ const CARS = [
       "src": "https://www.edmunds.com/genesis/gv80/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 6.0,
+     "kind": "tested",
+     "note": "GV80 3.5T Prestige AWD. Quarter mile 14.4 sec; Motor Trend recorded 6.0 for the 3.5T and 6.4 for the 2.5T",
+     "src": "https://www.zeroto60times.com/vehicle-make/genesis-motors-0-60-mph-times/"
     },
     "top": {
       "na": "Genesis hasn't published one"
@@ -66352,7 +66367,10 @@ const CARS = [
       "src": "https://www.edmunds.com/genesis/gv70/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 5.7,
+     "kind": "tested",
+     "note": "GV70 2.5T Advanced AWD. Quarter mile 14.3 sec; the 3.5T Sport Prestige has run as quick as 4.6",
+     "src": "https://www.zeroto60times.com/vehicle-make/genesis-motors-0-60-mph-times/"
     },
     "top": {
       "na": "Genesis hasn't published one"
@@ -66441,7 +66459,10 @@ const CARS = [
       "src": "https://www.edmunds.com/genesis/g70/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 4.4,
+     "kind": "tested",
+     "note": "Car and Driver, G70 3.3T Sport. Quarter mile 13.0 sec at 109 mph; the 23-test average across all G70s is 5.4",
+     "src": "https://www.0-60specs.com/genesis/g70-0-60-times"
     },
     "top": {
       "na": "Genesis hasn't published one"
@@ -66530,7 +66551,10 @@ const CARS = [
       "src": "https://www.edmunds.com/genesis/g80/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 4.7,
+     "kind": "tested",
+     "note": "G80 3.5T Sport Prestige AWD. Quarter mile 13.2 sec; the non-Sport 3.5T Prestige AWD ran 5.2",
+     "src": "https://www.zeroto60times.com/vehicle-make/genesis-motors-0-60-mph-times/"
     },
     "top": {
       "na": "Genesis hasn't published one"
@@ -66690,7 +66714,10 @@ const CARS = [
       "src": "https://www.edmunds.com/genesis/gv60/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 5.1,
+     "kind": "tested",
+     "note": "Consumer Reports road test. The GV60 Magma claims 3.4 sec",
+     "src": "https://pressroom.consumerreports.org/cars/genesis/gv60/2026/road-test-report"
     },
     "top": {
       "na": "Genesis hasn't published one"
@@ -66963,7 +66990,10 @@ const CARS = [
       "src": "https://www.edmunds.com/kia/ev6/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced figure for this version"
+     "sec": 7.3,
+     "kind": "claimed",
+     "note": "Kia's figure for the Light Long Range rear-drive. Clean Fleet Report road-tested the same 225-hp powertrain at 7.2 sec; the dual-motor AWD claims 5.0 and the GT has tested at 3.2",
+     "src": "https://www.michigancitykia.com/kia-ev6-0-60.htm"
     },
     "top": {
       "na": "No sourced figure for this version"
@@ -67242,7 +67272,10 @@ const CARS = [
       "src": "https://www.edmunds.com/kia/carnival/2027/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 7.7,
+     "kind": "tested",
+     "note": "Carnival EX, 3.5 V6. Quarter mile 15.8 sec; the SX ran 7.0",
+     "src": "https://www.zeroto60times.com/vehicle-make/kia-0-60-mph-times/"
     },
     "top": {
       "na": "Kia hasn't published one"
@@ -67413,7 +67446,10 @@ const CARS = [
       "src": "https://www.edmunds.com/subaru/forester/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 8.5,
+     "kind": "tested",
+     "note": "Forester 2.5. Quarter mile 16.6 sec; the Sport Hybrid runs 8.6",
+     "src": "https://www.zeroto60times.com/vehicle-make/subaru-0-60-mph-times/a-z/"
     },
     "top": {
       "na": "Subaru hasn't published one"
@@ -67496,7 +67532,10 @@ const CARS = [
       "src": "https://www.edmunds.com/subaru/crosstrek/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 7.8,
+     "kind": "tested",
+     "note": "Crosstrek Premium with the 2.5. The earlier 2.0 Premium took 9.5 sec",
+     "src": "https://www.zeroto60times.com/vehicle-make/subaru-0-60-mph-times/a-z/"
     },
     "top": {
       "na": "Subaru hasn't published one"
@@ -67823,7 +67862,10 @@ const CARS = [
       "src": "https://www.edmunds.com/subaru/solterra/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 6.1,
+     "kind": "tested",
+     "note": "2025 Solterra AWD. The 2026 revision raised output and is quicker again",
+     "src": "https://www.sportsubarusouth.com/blog/what-is-the-fastest-subaru-0-60-times-ranked/"
     },
     "top": {
       "na": "Subaru hasn't published one"
@@ -67906,7 +67948,10 @@ const CARS = [
       "src": "https://www.edmunds.com/subaru/brz/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 5.4,
+     "kind": "tested",
+     "note": "BRZ tS, 2.4 flat-four, 6-speed manual. Quarter mile 13.9 sec",
+     "src": "https://www.zeroto60times.com/vehicle-make/subaru-0-60-mph-times/a-z/"
     },
     "top": {
       "na": "Subaru hasn't published one"
@@ -67990,7 +68035,10 @@ const CARS = [
       "src": "https://www.edmunds.com/subaru/wrx/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 5.4,
+     "kind": "tested",
+     "note": "WRX with the 2.4 turbo. The TR runs 5.6 and the old STI managed 4.6",
+     "src": "https://www.sportsubarusouth.com/blog/what-is-the-fastest-subaru-0-60-times-ranked/"
     },
     "top": {
       "na": "Subaru hasn't published one"
@@ -68069,7 +68117,10 @@ const CARS = [
       "src": "https://www.edmunds.com/nissan/frontier/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 7.3,
+     "kind": "tested",
+     "note": "Frontier PRO-4X Crew Cab. Quarter mile 15.7 sec at 89 mph; a second run recorded 7.6",
+     "src": "https://www.0-60specs.com/nissan/frontier-0-60-times"
     },
     "top": {
       "na": "Nissan hasn't published one"
@@ -68150,7 +68201,10 @@ const CARS = [
       "src": "https://www.edmunds.com/nissan/armada/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 5.9,
+     "kind": "tested",
+     "note": "Armada Platinum Reserve 4x4. Quarter mile 14.4 sec",
+     "src": "https://www.zeroto60times.com/vehicle-make/nissan-0-60-mph-times/fast-slow-0-60/"
     },
     "top": {
       "na": "Nissan hasn't published one"
@@ -68234,7 +68288,10 @@ const CARS = [
       "src": "https://www.edmunds.com/nissan/sentra/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 9.3,
+     "kind": "estimated",
+     "note": "Sentra SV with the CVT. No instrumented magazine test sourced",
+     "src": "https://www.automobile-catalog.com/performance/2025/3275435/nissan_sentra_sv.html"
     },
     "top": {
       "na": "Nissan hasn't published one"
@@ -68309,7 +68366,10 @@ const CARS = [
       "src": "https://www.edmunds.com/nissan/pathfinder/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 6.8,
+     "kind": "tested",
+     "note": "Car and Driver, Pathfinder Platinum. Quarter mile 15.3 sec at 92 mph; the 2022 Platinum ran 6.6",
+     "src": "https://www.0-60specs.com/nissan/pathfinder-0-60-times"
     },
     "top": {
       "na": "Nissan hasn't published one"
@@ -68387,7 +68447,10 @@ const CARS = [
       "src": "https://www.edmunds.com/nissan/kicks/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 8.7,
+     "kind": "tested",
+     "note": "Kicks SR front-drive, the closest tested trim. The AWD version took 9.7 sec",
+     "src": "https://www.zeroto60times.com/vehicle-make/nissan-0-60-mph-times/fast-slow-0-60/"
     },
     "top": {
       "na": "Nissan hasn't published one"
@@ -68542,7 +68605,10 @@ const CARS = [
       "src": "https://www.edmunds.com/nissan/z/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 4.9,
+     "kind": "tested",
+     "note": "Z with the 6-speed manual, tested by CarBuzz. Car and Driver recorded 3.9 sec for the 420-hp NISMO automatic",
+     "src": "https://carbuzz.com/ranked-quickest-cars-tested-in-2025-from-0-60/"
     },
     "top": {
       "na": "Nissan hasn't published one"
@@ -68703,7 +68769,10 @@ const CARS = [
       "src": "https://www.edmunds.com/volkswagen/id-buzz/2025/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 5.5,
+     "kind": "tested",
+     "note": "ID. Buzz Pro S Plus 4MOTION, the dual-motor van. Quarter mile 14.2 sec",
+     "src": "https://www.zeroto60times.com/vehicle-make/volkswagen-0-60-mph-times/"
     },
     "top": {
       "na": "No sourced figure"
@@ -68778,7 +68847,10 @@ const CARS = [
       "src": "https://www.edmunds.com/volkswagen/tiguan/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 6.6,
+     "kind": "tested",
+     "note": "Car and Driver, Tiguan SEL R-Line Turbo 4MOTION. Runs have ranged 6.6 to 7.0 sec",
+     "src": "https://www.0-60specs.com/volkswagen/tiguan-0-60-times"
     },
     "top": {
       "na": "No sourced figure"
@@ -68924,7 +68996,10 @@ const CARS = [
       "src": "https://www.edmunds.com/volkswagen/golf-r/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced 0-60 mph figure"
+     "sec": 4.1,
+     "kind": "tested",
+     "note": "Golf R, 328 hp. Quarter mile 12.6 sec; Edmunds recorded 4.5 sec and Car and Driver 3.9 for a 2022 car",
+     "src": "https://www.zeroto60times.com/vehicle-make/volkswagen-0-60-mph-times/"
     },
     "top": {
       "mph": 155,
@@ -69014,7 +69089,10 @@ const CARS = [
       "src": "https://www.edmunds.com/acura/integra/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 7.3,
+     "kind": "tested",
+     "note": "Integra A-Spec with the CVT. Quarter mile 15.7 sec; the Type S runs 5.1",
+     "src": "https://www.zeroto60times.com/2020s-car-0-60-specs/"
     },
     "top": {
       "na": "Acura hasn't published one"
@@ -69101,7 +69179,10 @@ const CARS = [
       "src": "https://www.edmunds.com/acura/mdx/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 6.0,
+     "kind": "tested",
+     "note": "MDX A-Spec SH-AWD, 3.5 V6 and the 10-speed. Quarter mile 14.7 sec; a 2025 test recorded 7.6 and the Type S runs 5.4",
+     "src": "https://www.zeroto60times.com/2020s-car-0-60-specs/"
     },
     "top": {
       "na": "Acura hasn't published one"
@@ -69179,7 +69260,10 @@ const CARS = [
       "src": "https://www.edmunds.com/acura/adx/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 8.2,
+     "kind": "tested",
+     "note": "Motor Trend, ADX AWD with the CVT. Quarter mile 16.4 sec at 87.8 mph; a second run recorded 8.4",
+     "src": "https://www.0-60specs.com/0-60-times"
     },
     "top": {
       "na": "Acura hasn't published one"
@@ -73748,7 +73832,10 @@ const CARS = [
     "na": "No sourced curb figure for this configuration"
    },
    "zero60": {
-    "na": "No test of this version"
+    "sec": 7.4,
+    "kind": "tested",
+    "note": "Equinox EV LT front-drive, 220 hp. Quarter mile 15.9 sec at 88 mph; the dual-motor 2LT ran 5.8",
+    "src": "https://www.0-60specs.com/chevrolet/equinox-ev-0-60-times"
    },
    "top": {
     "na": "No manufacturer limiter figure published"

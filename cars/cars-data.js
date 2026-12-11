@@ -41085,7 +41085,11 @@ const CARS_INDEX = [
   "kg": 1555,
   "kgNote": "Curb",
   "lbs": 3428,
-  "z60": null,
+  "z60": {
+   "sec": 8.9,
+   "kind": "tested",
+   "note": "MotorWeek, 1.5 turbo. Quarter mile 16.7 sec at 84 mph; the RS has run 8.6"
+  },
   "top": null,
   "mpg": {
    "combined": 27,
@@ -41653,7 +41657,11 @@ const CARS_INDEX = [
   "kg": 1935,
   "kgNote": "Curb, Limited 4WD",
   "lbs": 4266,
-  "z60": null,
+  "z60": {
+   "sec": 6.5,
+   "kind": "tested",
+   "note": "Grand Cherokee 4xe, the 2.0 turbo plug-in. Quarter mile 15.0 sec"
+  },
   "top": null,
   "mpg": {
    "combined": 22,
@@ -41758,7 +41766,11 @@ const CARS_INDEX = [
   "kg": 1944,
   "kgNote": "Curb, Sport S 4-door",
   "lbs": 4285,
-  "z60": null,
+  "z60": {
+   "sec": 7.3,
+   "kind": "tested",
+   "note": "Wrangler Unlimited, the 4-door 3.6. Quarter mile 15.5 sec; the lighter 2-door Sport manual ran 6.1"
+  },
   "top": null,
   "mpg": {
    "combined": 19,
@@ -41815,7 +41827,11 @@ const CARS_INDEX = [
   "kg": 2130,
   "kgNote": "Curb, Sport S",
   "lbs": 4695,
-  "z60": null,
+  "z60": {
+   "sec": 7.9,
+   "kind": "tested",
+   "note": "Gladiator Sport Crew Cab 4x4 with the manual. Quarter mile 16.3 sec; the EcoDiesel ran 7.6"
+  },
   "top": null,
   "mpg": {
    "combined": 19,
@@ -42566,7 +42582,11 @@ const CARS_INDEX = [
   "kg": 2418,
   "kgNote": "Curb, 3.5T Prestige AWD, as listed by Edmunds",
   "lbs": 5330,
-  "z60": null,
+  "z60": {
+   "sec": 6.0,
+   "kind": "tested",
+   "note": "GV80 3.5T Prestige AWD. Quarter mile 14.4 sec; Motor Trend recorded 6.0 for the 3.5T and 6.4 for the 2.5T"
+  },
   "top": null,
   "mpg": {
    "combined": 19,
@@ -42617,7 +42637,11 @@ const CARS_INDEX = [
   "kg": 1965,
   "kgNote": "Curb, 2.5T Advanced",
   "lbs": 4332,
-  "z60": null,
+  "z60": {
+   "sec": 5.7,
+   "kind": "tested",
+   "note": "GV70 2.5T Advanced AWD. Quarter mile 14.3 sec; the 3.5T Sport Prestige has run as quick as 4.6"
+  },
   "top": null,
   "mpg": {
    "combined": 22,
@@ -42668,7 +42692,11 @@ const CARS_INDEX = [
   "kg": 1843,
   "kgNote": "Curb, 3.3T Sport Prestige AWD",
   "lbs": 4063,
-  "z60": null,
+  "z60": {
+   "sec": 4.4,
+   "kind": "tested",
+   "note": "Car and Driver, G70 3.3T Sport. Quarter mile 13.0 sec at 109 mph; the 23-test average across all G70s is 5.4"
+  },
   "top": null,
   "mpg": {
    "combined": 19,
@@ -42719,7 +42747,11 @@ const CARS_INDEX = [
   "kg": 2095,
   "kgNote": "Curb, 3.5T Sport Prestige",
   "lbs": 4619,
-  "z60": null,
+  "z60": {
+   "sec": 4.7,
+   "kind": "tested",
+   "note": "G80 3.5T Sport Prestige AWD. Quarter mile 13.2 sec; the non-Sport 3.5T Prestige AWD ran 5.2"
+  },
   "top": null,
   "mpg": {
    "combined": 19,
@@ -42814,7 +42846,11 @@ const CARS_INDEX = [
   "kg": 2173,
   "kgNote": "Curb",
   "lbs": 4791,
-  "z60": null,
+  "z60": {
+   "sec": 5.1,
+   "kind": "tested",
+   "note": "Consumer Reports road test. The GV60 Magma claims 3.4 sec"
+  },
   "top": null,
   "mpg": {
    "combined": 96,
@@ -42980,7 +43016,11 @@ const CARS_INDEX = [
   "kg": 2050,
   "kgNote": "Curb, Light Long Range",
   "lbs": 4520,
-  "z60": null,
+  "z60": {
+   "sec": 7.3,
+   "kind": "claimed",
+   "note": "Kia's figure for the Light Long Range rear-drive. Clean Fleet Report road-tested the same 225-hp powertrain at 7.2 sec; the dual-motor AWD claims 5.0 and the GT has tested at 3.2"
+  },
   "top": null,
   "mpg": {
    "combined": 114,
@@ -43141,7 +43181,11 @@ const CARS_INDEX = [
   "kg": 2143,
   "kgNote": "Curb, EX",
   "lbs": 4725,
-  "z60": null,
+  "z60": {
+   "sec": 7.7,
+   "kind": "tested",
+   "note": "Carnival EX, 3.5 V6. Quarter mile 15.8 sec; the SX ran 7.0"
+  },
   "top": null,
   "mpg": {
    "combined": 21,
@@ -43247,7 +43291,11 @@ const CARS_INDEX = [
   "kg": 1619,
   "kgNote": "Curb, Premium",
   "lbs": 3569,
-  "z60": null,
+  "z60": {
+   "sec": 8.5,
+   "kind": "tested",
+   "note": "Forester 2.5. Quarter mile 16.6 sec; the Sport Hybrid runs 8.6"
+  },
   "top": null,
   "mpg": {
    "combined": 29,
@@ -43302,7 +43350,11 @@ const CARS_INDEX = [
   "kg": 1499,
   "kgNote": "Curb, Premium",
   "lbs": 3304,
-  "z60": null,
+  "z60": {
+   "sec": 7.8,
+   "kind": "tested",
+   "note": "Crosstrek Premium with the 2.5. The earlier 2.0 Premium took 9.5 sec"
+  },
   "top": null,
   "mpg": {
    "combined": 29,
@@ -43515,7 +43567,11 @@ const CARS_INDEX = [
   "kg": 1994,
   "kgNote": "Curb, Premium",
   "lbs": 4395,
-  "z60": null,
+  "z60": {
+   "sec": 6.1,
+   "kind": "tested",
+   "note": "2025 Solterra AWD. The 2026 revision raised output and is quicker again"
+  },
   "top": null,
   "mpg": {
    "combined": 120,
@@ -43567,7 +43623,11 @@ const CARS_INDEX = [
   "kg": 1293,
   "kgNote": "Curb, tS",
   "lbs": 2851,
-  "z60": null,
+  "z60": {
+   "sec": 5.4,
+   "kind": "tested",
+   "note": "BRZ tS, 2.4 flat-four, 6-speed manual. Quarter mile 13.9 sec"
+  },
   "top": null,
   "mpg": {
    "combined": 22,
@@ -43626,7 +43686,11 @@ const CARS_INDEX = [
   "kg": 1520,
   "kgNote": "Curb, Premium",
   "lbs": 3351,
-  "z60": null,
+  "z60": {
+   "sec": 5.4,
+   "kind": "tested",
+   "note": "WRX with the 2.4 turbo. The TR runs 5.6 and the old STI managed 4.6"
+  },
   "top": null,
   "mpg": {
    "combined": 22,
@@ -43681,7 +43745,11 @@ const CARS_INDEX = [
   "kg": 2160,
   "kgNote": "Curb, PRO-4X Crew Cab, short bed",
   "lbs": 4763,
-  "z60": null,
+  "z60": {
+   "sec": 7.3,
+   "kind": "tested",
+   "note": "Frontier PRO-4X Crew Cab. Quarter mile 15.7 sec at 89 mph; a second run recorded 7.6"
+  },
   "top": null,
   "mpg": {
    "combined": 18,
@@ -43733,7 +43801,11 @@ const CARS_INDEX = [
   "kg": 2757,
   "kgNote": "Curb, Platinum Reserve 4WD",
   "lbs": 6078,
-  "z60": null,
+  "z60": {
+   "sec": 5.9,
+   "kind": "tested",
+   "note": "Armada Platinum Reserve 4x4. Quarter mile 14.4 sec"
+  },
   "top": null,
   "mpg": {
    "combined": 17,
@@ -43784,7 +43856,11 @@ const CARS_INDEX = [
   "kg": 1405,
   "kgNote": "Curb, SV",
   "lbs": 3097,
-  "z60": null,
+  "z60": {
+   "sec": 9.3,
+   "kind": "estimated",
+   "note": "Sentra SV with the CVT. No instrumented magazine test sourced"
+  },
   "top": null,
   "mpg": {
    "combined": 33,
@@ -43834,7 +43910,11 @@ const CARS_INDEX = [
   "kg": 2105,
   "kgNote": "Curb, Platinum 4WD",
   "lbs": 4641,
-  "z60": null,
+  "z60": {
+   "sec": 6.8,
+   "kind": "tested",
+   "note": "Car and Driver, Pathfinder Platinum. Quarter mile 15.3 sec at 92 mph; the 2022 Platinum ran 6.6"
+  },
   "top": null,
   "mpg": {
    "combined": 22,
@@ -43888,7 +43968,11 @@ const CARS_INDEX = [
   "kg": 1372,
   "kgNote": "Curb, SV FWD",
   "lbs": 3024,
-  "z60": null,
+  "z60": {
+   "sec": 8.7,
+   "kind": "tested",
+   "note": "Kicks SR front-drive, the closest tested trim. The AWD version took 9.7 sec"
+  },
   "top": null,
   "mpg": {
    "combined": 31,
@@ -43994,7 +44078,11 @@ const CARS_INDEX = [
   "kg": 1604,
   "kgNote": "Curb, Performance manual",
   "lbs": 3536,
-  "z60": null,
+  "z60": {
+   "sec": 4.9,
+   "kind": "tested",
+   "note": "Z with the 6-speed manual, tested by CarBuzz. Car and Driver recorded 3.9 sec for the 420-hp NISMO automatic"
+  },
   "top": null,
   "mpg": {
    "combined": 20,
@@ -44102,7 +44190,11 @@ const CARS_INDEX = [
   "kg": 2811,
   "kgNote": "Curb, 1st Edition AWD",
   "lbs": 6197,
-  "z60": null,
+  "z60": {
+   "sec": 5.5,
+   "kind": "tested",
+   "note": "ID. Buzz Pro S Plus 4MOTION, the dual-motor van. Quarter mile 14.2 sec"
+  },
   "top": null,
   "mpg": {
    "combined": 80,
@@ -44153,7 +44245,11 @@ const CARS_INDEX = [
   "kg": 1819,
   "kgNote": "Curb, SEL R-Line Turbo AWD",
   "lbs": 4010,
-  "z60": null,
+  "z60": {
+   "sec": 6.6,
+   "kind": "tested",
+   "note": "Car and Driver, Tiguan SEL R-Line Turbo 4MOTION. Runs have ranged 6.6 to 7.0 sec"
+  },
   "top": null,
   "mpg": {
    "combined": 25,
@@ -44250,7 +44346,11 @@ const CARS_INDEX = [
   "kg": 1570,
   "kgNote": "Curb",
   "lbs": 3461,
-  "z60": null,
+  "z60": {
+   "sec": 4.1,
+   "kind": "tested",
+   "note": "Golf R, 328 hp. Quarter mile 12.6 sec; Edmunds recorded 4.5 sec and Car and Driver 3.9 for a 2022 car"
+  },
   "top": {
    "mph": 155,
    "kind": "claimed",
@@ -44307,7 +44407,11 @@ const CARS_INDEX = [
   "kg": 1429,
   "kgNote": "Curb, A-Spec with Technology, CVT",
   "lbs": 3150,
-  "z60": null,
+  "z60": {
+   "sec": 7.3,
+   "kind": "tested",
+   "note": "Integra A-Spec with the CVT. Quarter mile 15.7 sec; the Type S runs 5.1"
+  },
   "top": null,
   "mpg": {
    "combined": 32,
@@ -44359,7 +44463,11 @@ const CARS_INDEX = [
   "kg": 2061,
   "kgNote": "Curb, AWD with Advance Package",
   "lbs": 4544,
-  "z60": null,
+  "z60": {
+   "sec": 6.0,
+   "kind": "tested",
+   "note": "MDX A-Spec SH-AWD, 3.5 V6 and the 10-speed. Quarter mile 14.7 sec; a 2025 test recorded 7.6 and the Type S runs 5.4"
+  },
   "top": null,
   "mpg": {
    "combined": 21,
@@ -44413,7 +44521,11 @@ const CARS_INDEX = [
   "kg": 1638,
   "kgNote": "Curb, AWD with A-Spec and Advance packages",
   "lbs": 3611,
-  "z60": null,
+  "z60": {
+   "sec": 8.2,
+   "kind": "tested",
+   "note": "Motor Trend, ADX AWD with the CVT. Quarter mile 16.4 sec at 87.8 mph; a second run recorded 8.4"
+  },
   "top": null,
   "mpg": {
    "combined": 27,
@@ -48353,7 +48465,11 @@ const CARS_INDEX = [
   "kg": null,
   "kgNote": "",
   "lbs": null,
-  "z60": null,
+  "z60": {
+   "sec": 7.4,
+   "kind": "tested",
+   "note": "Equinox EV LT front-drive, 220 hp. Quarter mile 15.9 sec at 88 mph; the dual-motor 2LT ran 5.8"
+  },
   "top": null,
   "mpg": {
    "combined": 99,

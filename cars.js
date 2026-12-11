@@ -63040,6 +63040,113 @@ const CARS = [
     "match": []
   },
   {
+   "id": "chevrolet-silverado-hd-k2",
+   "family": null,
+   "name": "Chevrolet Silverado HD (2015–2019)",
+   "aka": [
+    "Silverado 2500HD",
+    "Silverado 3500HD",
+    "Silverado HD High Country"
+   ],
+   "make": "Chevrolet",
+   "maker": "General Motors (Flint, Michigan)",
+   "country": "United States",
+   "years": "2015–2019",
+   "start": 2015,
+   "end": 2019,
+   "shop": null,
+   "body": "2- and 4-door heavy-duty pickup — 2500 and 3500, single and dual rear wheels",
+   "engine": "6.0-liter Vortec gas V8 or 6.6-liter Duramax turbodiesel V8",
+   "drive": "Rear-wheel drive or four-wheel drive",
+   "gearbox": "6-speed automatics (Allison with the Duramax)",
+   "specsFor": "2017 Silverado 2500HD Crew Cab 4WD, 6.6 Duramax",
+   "power": {
+    "hp": 445,
+    "note": "L5P Duramax, with 910 lb-ft — new for 2017",
+    "src": "https://en.wikipedia.org/wiki/GMT_K2XX"
+   },
+   "weight": {
+    "kg": 3447,
+    "lb": 7600,
+    "note": "Approximate; diesel Crew Cab 4WD"
+   },
+   "zero60": {
+    "na": "No sourced test"
+   },
+   "top": {
+    "na": "No sourced figure"
+   },
+   "mpg": {
+    "na": "Above 8,500 lb GVWR, heavy-duty pickups are exempt from EPA ratings"
+   },
+   "built": {
+    "na": "Chevrolet folds HD sales into the Silverado total"
+   },
+   "versions": [
+    {
+     "name": "6.0 Vortec gas",
+     "detail": "The fleet engine, and the simpler one to keep",
+     "power": {
+      "hp": 360,
+      "note": "380 lb-ft",
+      "src": "https://en.wikipedia.org/wiki/GMT_K2XX"
+     }
+    },
+    {
+     "name": "Duramax LML (2015–16)",
+     "detail": "397 hp and 765 lb-ft — the engine the CP4 stories belong to",
+     "power": {
+      "hp": 397,
+      "note": "765 lb-ft",
+      "src": "https://en.wikipedia.org/wiki/GMT_K2XX"
+     }
+    },
+    {
+     "name": "Duramax L5P (2017–19)",
+     "detail": "445 hp and 910 lb-ft, on a Denso pump rather than the Bosch CP4",
+     "power": {
+      "hp": 445,
+      "note": "910 lb-ft",
+      "src": "https://en.wikipedia.org/wiki/GMT_K2XX"
+     }
+    }
+   ],
+   "predecessor": {
+    "name": "Chevrolet Silverado HD (2007–2014)",
+    "id": null
+   },
+   "successor": {
+    "name": "Chevrolet Silverado HD (2020–present)",
+    "id": "chevrolet-silverado-hd-t1"
+   },
+   "alongside": [
+    {
+     "name": "GMC Sierra HD (2015–2019)",
+     "id": "gmc-sierra-hd-k2"
+    }
+   ],
+   "quick": "The old-architecture heavy-duty Silverado, and the one that got the engine that mattered: the L5P Duramax arrived for 2017 with 445 hp and 910 lb-ft, on a Denso injection pump rather than the Bosch CP4 of the LML before it.",
+   "story": [
+    "Chevrolet's heavy-duty trucks moved onto the K2 platform for 2015 wearing the previous generation's upright cabin architecture, and for 2 model years carried over the LML Duramax at 397 hp and 765 lb-ft. The change that organizes the used market came for 2017, when the clean-sheet L5P Duramax brought 445 hp and 910 lb-ft, a stronger block and a Denso high-pressure pump in place of the Bosch CP4 that gave the preceding engine its reputation. Gas buyers kept the 6.0 Vortec at 360 hp and 380 lb-ft. Both engines ran 6-speed automatics, the diesel's an Allison.",
+    "These are the cheapest trucks in the current buyer's-guide window, and the ones where the service file does the most work. The frame, cooling system and transfer case are a decade old whatever the engine badge says, and a documented history is worth more here than any specification. A 2017-or-later diesel is the configuration the Duramax faithful point at; a well-kept 6.0 is the one that asks least of you between services."
+   ],
+   "articles": [],
+   "photo": {
+    "credit": "Chevrolet"
+   },
+   "guide": {
+    "url": "/fitdrive/guides/chevrolet-silverado-hd/",
+    "title": "The Chevrolet Silverado HD Buyer's Guide",
+    "blurb": "The 3 eras, gas against Duramax, the gearbox that decides everything, towing arithmetic, ZR2, and the full recall file, in 8 chapters."
+   },
+   "match": [
+    "Silverado 2500HD",
+    "Silverado HD Duramax",
+    "L5P",
+    "LML"
+   ]
+  },
+  {
     "id": "chevrolet-silverado-hd-t1",
     "family": null,
     "name": "Chevrolet Silverado HD (2020–present)",
@@ -63108,7 +63215,7 @@ const CARS = [
     ],
     "predecessor": {
       "name": "Chevrolet Silverado HD (2015–2019)",
-      "id": null
+      "id": "chevrolet-silverado-hd-k2"
     },
     "successor": null,
     "alongside": [
@@ -63127,7 +63234,7 @@ const CARS = [
       "credit": "Carveyance",
       "caption": "A blue Silverado 2500HD at the 2026 Los Angeles Auto Show"
     },
-    "guide": {"url": "/fitdrive/guides/chevrolet-silverado/hd-and-ev/", "title": "The Chevrolet Silverado Buyer's Guide", "blurb": "The HD chapter: gas or Duramax, what they tow, and the diesel paperwork that matters."},
+    "guide": {"url": "/fitdrive/guides/chevrolet-silverado-hd/", "title": "The Chevrolet Silverado HD Buyer's Guide", "blurb": "The 3 eras, gas against Duramax, the gearbox that decides everything, towing arithmetic, ZR2, and the full recall file, in 8 chapters."},
     "match": []
   },
   {

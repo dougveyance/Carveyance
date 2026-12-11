@@ -71049,8 +71049,8 @@ const CARS = [
       "The Silverado EV was GM's first electric Chevy truck, launched for 2024 on the Ultium skateboard with a MidGate pass-through that swallows 9-foot lumber and a front trunk where the engine used to be.",
       "Its headline is range: with the roughly 205-kWh Max Range battery, a Work Truck carries an EPA-estimated 492 miles — the longest of any electric pickup sold in America. Sales are still a rounding error against the gas truck, which makes used examples rare but sharply depreciated."
     ],
-    "photo": null,
-    "guide": {"url": "/fitdrive/guides/chevrolet-silverado/hd-and-ev/", "title": "The Chevrolet Silverado Buyer's Guide", "blurb": "The EV chapter: trims, the 492-mile Max Range, and the honest caveats."},
+    "photo": {"credit": "Chevrolet", "caption": "A Chevrolet Silverado EV Trail Boss"},
+    "guide": {"url": "/fitdrive/guides/chevrolet-silverado-ev/", "title": "The Chevrolet Silverado EV Buyer's Guide", "blurb": "Up to 493 miles, up to 760 hp, and a towing table that punishes the biggest battery \u2014 the Max Range LT tows 7,000 lb and the Extended Range LT tows 12,500. In 7 chapters."},
     "match": [
       "Silverado EV",
       "Chevrolet Silverado EV"

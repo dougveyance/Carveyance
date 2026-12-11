@@ -1,0 +1,226 @@
+{
+ "id": "chevrolet-silverado-ev",
+ "make": "Chevrolet",
+ "model": "Silverado EV",
+ "years": "2024–2026",
+ "byline": "Douglas James",
+ "published": "2026-12-10",
+ "updated": "2026-12-10",
+ "cars": [
+  "chevrolet-silverado-ev"
+ ],
+ "chapters": [
+  "the-years",
+  "the-towing-paradox",
+  "range-and-charging",
+  "the-trims",
+  "the-worksite",
+  "used-checklist",
+  "the-rivals"
+ ],
+ "series": {
+  "tmaxlt": {
+   "name": "Max Range LT",
+   "color": "#9aa5b1"
+  },
+  "tmaxtb": {
+   "name": "Max Range Trail Boss",
+   "color": "#9aa5b1"
+  },
+  "textprem": {
+   "name": "Extended Range LT, Premium Package",
+   "color": "#4a9b8c"
+  },
+  "textlt": {
+   "name": "Extended Range LT",
+   "color": "#e05c2a"
+  },
+  "rstd": {
+   "name": "Standard Range WT",
+   "color": "#9aa5b1"
+  },
+  "rext": {
+   "name": "Extended Range WT",
+   "color": "#2E6E96"
+  },
+  "rmax": {
+   "name": "Max Range WT",
+   "color": "#e05c2a"
+  },
+  "rtest": {
+   "name": "Max Range WT, Edmunds tested",
+   "color": "#4a9b8c"
+  }
+ },
+ "charts": {
+  "towing": {
+   "n": 1,
+   "title": "The biggest battery tows the least",
+   "sub": "Maximum conventional towing, 2026 configurations. Moving from the Extended Range battery to Max Range on an LT gains about 85 miles of range and gives up 5,500 lb of towing. The Premium Package costs another 1,900 lb on its own.",
+   "source": "Chevrolet 2026 Silverado EV maximum trailering configurations",
+   "bars": [
+    [
+     "tmaxlt",
+     7000,
+     "Max Range LT - 7,000 lb"
+    ],
+    [
+     "tmaxtb",
+     10200,
+     "Max Range Trail Boss - 10,200 lb"
+    ],
+    [
+     "textprem",
+     10600,
+     "Extended LT, Premium Pkg - 10,600 lb"
+    ],
+    [
+     "textlt",
+     12500,
+     "Extended Range LT - 12,500 lb"
+    ]
+   ]
+  },
+  "range": {
+   "n": 2,
+   "title": "A very large tank on a thirsty machine",
+   "sub": "EPA range by battery on the 2026 Work Truck, with the figure Edmunds actually achieved on a 2025 Max Range WT over its mixed-use route. The truck travels a long way because the battery is enormous, not because it is efficient.",
+   "source": "Chevrolet EPA figures; Edmunds instrumented range test",
+   "bars": [
+    [
+     "rstd",
+     286,
+     "Standard Range - 286 mi"
+    ],
+    [
+     "rext",
+     422,
+     "Extended Range - 422 mi"
+    ],
+    [
+     "rmax",
+     493,
+     "Max Range - 493 mi"
+    ],
+    [
+     "rtest",
+     539,
+     "Max Range, tested - 539 mi"
+    ]
+   ]
+  }
+ },
+ "photos": {
+  "hub-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Silverado EV"
+  },
+  "ch1-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Silverado EV"
+  },
+  "ch2-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Silverado EV"
+  },
+  "ch3-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Silverado EV"
+  },
+  "ch4-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Silverado EV"
+  },
+  "ch5-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Silverado EV"
+  },
+  "ch6-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Silverado EV"
+  },
+  "ch7-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Silverado EV"
+  }
+ },
+ "find": {
+  "picker": [
+   {
+    "model": "Silverado EV",
+    "years": "2024–2026",
+    "ch": "the-years"
+   }
+  ],
+  "terms": {
+   "": [
+    "Silverado EV",
+    "electric truck",
+    "electric pickup",
+    "Chevy Silverado EV"
+   ],
+   "the-years": [
+    "2024 Silverado EV",
+    "2025",
+    "2026",
+    "RST First Edition",
+    "Work Truck",
+    "LT",
+    "Trail Boss"
+   ],
+   "the-towing-paradox": [
+    "towing",
+    "12,500 lb",
+    "7,000 lb",
+    "Max Range",
+    "Extended Range",
+    "payload",
+    "tongue weight"
+   ],
+   "range-and-charging": [
+    "493 miles",
+    "539 miles",
+    "350 kW",
+    "DC fast charging",
+    "19.2 kW",
+    "range test"
+   ],
+   "the-trims": [
+    "WT",
+    "LT",
+    "RST",
+    "Trail Boss",
+    "760 hp",
+    "midgate",
+    "Multi-Flex",
+    "four-wheel steering"
+   ],
+   "the-worksite": [
+    "off-board power",
+    "10.2 kW",
+    "eTrunk",
+    "frunk",
+    "vehicle-to-home",
+    "V2H",
+    "PowerShift"
+   ],
+   "used-checklist": [
+    "recalls",
+    "24V320",
+    "26V494",
+    "26V496",
+    "VIN",
+    "inspection",
+    "air suspension"
+   ],
+   "the-rivals": [
+    "F-150 Lightning",
+    "Rivian R1T",
+    "Cybertruck",
+    "Sierra EV",
+    "gas Silverado",
+    "rivals"
+   ]
+  }
+ }
+}

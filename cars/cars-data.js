@@ -46380,8 +46380,8 @@ const CARS_INDEX = [
   "gearbox": "Single-speed",
   "specsFor": "2025 Silverado EV RST Max Range",
   "guide": {
-   "url": "/fitdrive/guides/chevrolet-silverado/hd-and-ev/",
-   "title": "The Chevrolet Silverado Buyer's Guide"
+   "url": "/fitdrive/guides/chevrolet-silverado-ev/",
+   "title": "The Chevrolet Silverado EV Buyer's Guide"
   },
   "shop": null,
   "hp": 754,
@@ -46424,7 +46424,7 @@ const CARS_INDEX = [
   "prev": null,
   "next": null,
   "photo": {
-   "card": "/assets/images/cars/chevrolet-silverado-ev.jpg?v=0a5fd067",
+   "card": "/assets/images/cars/chevrolet-silverado-ev.jpg?v=cb1a8f95",
    "pos": "",
    "fit": ""
   }

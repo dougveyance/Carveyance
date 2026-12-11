@@ -1089,44 +1089,44 @@ const CARS = [
       "src": "https://www.fueleconomy.gov/feg/noframes/22.shtml"
     },
     "versions": [
-      {
-        "name": "12A",
-        "detail": "1.1-liter twin-rotor"
+     {
+      "name": "12A",
+      "detail": "1.1-liter twin-rotor"
+     },
+     {
+      "name": "13B, GSL-SE",
+      "detail": "1.3-liter fuel-injected twin-rotor, 1984–1985",
+      "specsFor": "1984 Mazda RX-7 GSL-SE, US market (Car and Driver test)",
+      "power": {
+       "hp": 135,
+       "note": "13B rotary",
+       "src": "https://www.0-60specs.com/mazda/rx-7-0-60-times"
       },
-      {
-        "name": "13B, GSL-SE",
-        "detail": "1.3-liter fuel-injected twin-rotor, 1984–1985",
-        "specsFor": "1984 Mazda RX-7 GSL-SE, US market (Car and Driver test)",
-        "power": {
-          "hp": 135,
-          "note": "13B rotary",
-          "src": "https://www.0-60specs.com/mazda/rx-7-0-60-times"
-        },
-        "weight": {
-          "kg": 1179,
-          "note": "Curb weight, 1984 GSL-SE",
-          "src": "https://www.0-60specs.com/mazda/rx-7-0-60-times",
-          "lb": 2600
-        },
-        "zero60": {
-          "sec": 7.8,
-          "kind": "tested",
-          "note": "Car and Driver test, 1984 GSL-SE",
-          "src": "https://www.0-60specs.com/mazda/rx-7-0-60-times"
-        },
-        "top": {
-         "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
-        },
-        "mpg": {
-          "combined": 17,
-          "city": 15,
-          "hwy": 22,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/23.shtml",
-          "note": "EPA combined, 1985 GSL-SE 13B, 5-speed manual"
-        }
+      "weight": {
+       "kg": 1179,
+       "note": "Curb weight, 1984 GSL-SE",
+       "src": "https://www.0-60specs.com/mazda/rx-7-0-60-times",
+       "lb": 2600
+      },
+      "zero60": {
+       "sec": 7.8,
+       "kind": "tested",
+       "note": "Car and Driver test, 1984 GSL-SE",
+       "src": "https://www.0-60specs.com/mazda/rx-7-0-60-times"
+      },
+      "top": {
+       "na": "No figure on record"
+      },
+      "mpg": {
+       "combined": 17,
+       "city": 15,
+       "hwy": 22,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/23.shtml",
+       "note": "EPA combined, 1985 GSL-SE 13B, 5-speed manual"
       }
+     }
     ],
     "built": {
       "count": 471018,
@@ -1139,7 +1139,9 @@ const CARS = [
       "note": "about",
       "src": "article:the-middle-child"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "zero60": {
       "sec": 9.2,
       "kind": "tested",
@@ -6433,78 +6435,78 @@ const CARS = [
     "country": "Germany",
     "drive": "Front-wheel drive",
     "versions": [
-      {
-        "name": "2.0 16-valve",
-        "detail": "Europe"
+     {
+      "name": "2.0 16-valve",
+      "detail": "Europe"
+     },
+     {
+      "name": "2.0 8-valve, US",
+      "detail": "4-cylinder",
+      "specsFor": "1996 Volkswagen GTI, US market (Motor Trend test)",
+      "power": {
+       "hp": 115,
+       "note": "2.0-liter 8-valve",
+       "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times"
       },
-      {
-        "name": "2.0 8-valve, US",
-        "detail": "4-cylinder",
-        "specsFor": "1996 Volkswagen GTI, US market (Motor Trend test)",
-        "power": {
-          "hp": 115,
-          "note": "2.0-liter 8-valve",
-          "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times"
-        },
-        "weight": {
-          "kg": 1247,
-          "note": "Curb weight, 1996 GTI",
-          "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times",
-          "lb": 2750
-        },
-        "zero60": {
-          "sec": 9.8,
-          "kind": "tested",
-          "note": "Motor Trend test, 1996 GTI",
-          "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times"
-        },
-        "top": {
-         "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
-        },
-        "mpg": {
-          "combined": 23,
-          "city": 20,
-          "hwy": 28,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/12793.shtml",
-          "note": "EPA combined, 1996 Golf and GTI 2.0, 5-speed manual"
-        }
+      "weight": {
+       "kg": 1247,
+       "note": "Curb weight, 1996 GTI",
+       "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times",
+       "lb": 2750
       },
-      {
-        "name": "VR6",
-        "detail": "2.8-liter V6",
-        "specsFor": "1995 Volkswagen GTI VR6, US market (Car and Driver test)",
-        "power": {
-          "hp": 172,
-          "note": "2.8-liter VR6",
-          "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times"
-        },
-        "weight": {
-          "kg": 1315,
-          "note": "Curb weight, 1995 GTI VR6",
-          "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times",
-          "lb": 2900
-        },
-        "zero60": {
-          "sec": 6.7,
-          "kind": "tested",
-          "note": "Car and Driver test, 1995 GTI VR6",
-          "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times"
-        },
-        "top": {
-          "na": "No figure on record"
-        },
-        "mpg": {
-          "combined": 19,
-          "city": 17,
-          "hwy": 23,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/11929.shtml",
-          "note": "EPA combined, 1995 GTI VR6, 5-speed manual"
-        }
+      "zero60": {
+       "sec": 9.8,
+       "kind": "tested",
+       "note": "Motor Trend test, 1996 GTI",
+       "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times"
+      },
+      "top": {
+       "na": "No figure on record"
+      },
+      "mpg": {
+       "combined": 23,
+       "city": 20,
+       "hwy": 28,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/12793.shtml",
+       "note": "EPA combined, 1996 Golf and GTI 2.0, 5-speed manual"
       }
+     },
+     {
+      "name": "VR6",
+      "detail": "2.8-liter V6",
+      "specsFor": "1995 Volkswagen GTI VR6, US market (Car and Driver test)",
+      "power": {
+       "hp": 172,
+       "note": "2.8-liter VR6",
+       "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times"
+      },
+      "weight": {
+       "kg": 1315,
+       "note": "Curb weight, 1995 GTI VR6",
+       "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times",
+       "lb": 2900
+      },
+      "zero60": {
+       "sec": 6.7,
+       "kind": "tested",
+       "note": "Car and Driver test, 1995 GTI VR6",
+       "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times"
+      },
+      "top": {
+       "na": "No figure on record"
+      },
+      "mpg": {
+       "combined": 19,
+       "city": 17,
+       "hwy": 23,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/11929.shtml",
+       "note": "EPA combined, 1995 GTI VR6, 5-speed manual"
+      }
+     }
     ],
     "mpg": {
       "combined": 23,
@@ -6527,7 +6529,9 @@ const CARS = [
       "note": "Curb weight, 1996 US GTI 2.0, Motor Trend test car",
       "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "zero60": {
       "sec": 8.8,
       "kind": "claimed",
@@ -6588,44 +6592,44 @@ const CARS = [
       "src": "https://www.fueleconomy.gov/feg/noframes/17641.shtml"
     },
     "versions": [
-      {
-        "name": "1.8-liter turbo",
-        "detail": "4-cylinder"
+     {
+      "name": "1.8-liter turbo",
+      "detail": "4-cylinder"
+     },
+     {
+      "name": "2.8-liter VR6",
+      "detail": "V6 (12-valve to 2001, 24-valve and 200 hp from 2002)",
+      "specsFor": "2000 Volkswagen GTI GLX VR6, US market (Car and Driver test)",
+      "power": {
+       "hp": 174,
+       "note": "2.8-liter VR6, 12-valve",
+       "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times"
       },
-      {
-        "name": "2.8-liter VR6",
-        "detail": "V6 (12-valve to 2001, 24-valve and 200 hp from 2002)",
-        "specsFor": "2000 Volkswagen GTI GLX VR6, US market (Car and Driver test)",
-        "power": {
-          "hp": 174,
-          "note": "2.8-liter VR6, 12-valve",
-          "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times"
-        },
-        "weight": {
-          "kg": 1397,
-          "note": "Curb weight, 2000 GTI GLX VR6",
-          "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times",
-          "lb": 3080
-        },
-        "zero60": {
-          "sec": 7.6,
-          "kind": "tested",
-          "note": "Car and Driver test, 2000 GTI GLX VR6",
-          "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times"
-        },
-        "top": {
-         "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
-        },
-        "mpg": {
-          "combined": 21,
-          "city": 18,
-          "hwy": 26,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/15858.shtml",
-          "note": "EPA combined, 2000 GTI VR6, 5-speed manual"
-        }
+      "weight": {
+       "kg": 1397,
+       "note": "Curb weight, 2000 GTI GLX VR6",
+       "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times",
+       "lb": 3080
+      },
+      "zero60": {
+       "sec": 7.6,
+       "kind": "tested",
+       "note": "Car and Driver test, 2000 GTI GLX VR6",
+       "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times"
+      },
+      "top": {
+       "na": "No figure on record"
+      },
+      "mpg": {
+       "combined": 21,
+       "city": 18,
+       "hwy": 26,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/15858.shtml",
+       "note": "EPA combined, 2000 GTI VR6, 5-speed manual"
       }
+     }
     ],
     "built": {
       "count": 60995,
@@ -6639,7 +6643,9 @@ const CARS = [
       "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times",
       "lb": 2900
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "zero60": {
       "sec": 7.3,
       "kind": "tested",

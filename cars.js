@@ -35672,7 +35672,22 @@ const CARS = [
       "built": {
        "count": 9399
       },
-      "detail": "1968–1971; 9,399 built; the original 2.8-liter car"
+      "detail": "1968–1971; 9,399 built; the original 2.8-liter car",
+      "power": {
+       "na": "No separate output figure sourced for this version"
+      },
+      "weight": {
+       "kg": 1400,
+       "lb": 3086,
+       "note": "The published figure is for the body; BMW did not break curb weight out by version",
+       "src": "https://www.conceptcarz.com/s13292/news.aspx"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
      },
      {
       "name": "3.0 CSi",
@@ -35683,7 +35698,19 @@ const CARS = [
        "hp": 197,
        "note": "200 PS, Bosch injection"
       },
-      "detail": "1971–1975; 8,199 built; Bosch injection, 200 PS"
+      "detail": "1971–1975; 8,199 built; Bosch injection, 200 PS",
+      "weight": {
+       "kg": 1400,
+       "lb": 3086,
+       "note": "The published figure is for the body; BMW did not break curb weight out by version",
+       "src": "https://www.conceptcarz.com/s13292/news.aspx"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
      },
      {
       "name": "3.0 CSL",
@@ -35696,7 +35723,19 @@ const CARS = [
        "hp": 206,
        "note": "Final 3.2-liter spec"
       },
-      "detail": "1971–1975; the lightweight homologation car, winged 'Batmobile' at the end; roughly 1,100–1,265 built, counts vary"
+      "detail": "1971–1975; the lightweight homologation car, winged 'Batmobile' at the end; roughly 1,100–1,265 built, counts vary",
+      "weight": {
+       "kg": 1400,
+       "lb": 3086,
+       "note": "The published figure is for the body; BMW did not break curb weight out by version",
+       "src": "https://www.conceptcarz.com/s13292/news.aspx"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
      },
      {
       "name": "2.5 CS",
@@ -35707,7 +35746,19 @@ const CARS = [
        "hp": 150,
        "note": "DIN"
       },
-      "detail": "1974–1976; 844 built; the energy-crisis economy run-out"
+      "detail": "1974–1976; 844 built; the energy-crisis economy run-out",
+      "weight": {
+       "kg": 1400,
+       "lb": 3086,
+       "note": "The published figure is for the body; BMW did not break curb weight out by version",
+       "src": "https://www.conceptcarz.com/s13292/news.aspx"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
      }
     ],
     "predecessor": {
@@ -51798,18 +51849,50 @@ const CARS = [
       "src": "https://newsroom.bmwgroup.com/global/the-electric-pioneer-on-the-home-stretch-production-of-the-bmw-i3-comes-to-a-close-with-an-anniversary-and-the-exclusive-homerun-edition"
     },
     "versions": [
-      {
-        "name": "i3s",
-        "detail": "From 2018: 181 hp, wider track, sport suspension"
+     {
+      "name": "i3s",
+      "detail": "From 2018: 181 hp, wider track, sport suspension"
+     },
+     {
+      "name": "i3",
+      "detail": "Battery-electric, 170 hp in its final form",
+      "power": {
+       "hp": 170,
+       "note": "Battery-electric, in its final form",
+       "src": "https://newsroom.bmwgroup.com/americas/the-new-2019-bmw-i3-120ah-and-i3s-120ah"
       },
-      {
-        "name": "i3",
-        "detail": "Battery-electric, 170 hp in its final form"
+      "weight": {
+       "kg": 1376,
+       "lb": 3034,
+       "note": "The published figure is for the body; BMW did not break curb weight out by version",
+       "src": "https://newsroom.bmwgroup.com/americas/the-new-2019-bmw-i3-120ah-and-i3s-120ah"
       },
-      {
-        "name": "i3 REx",
-        "detail": "Adds a 647-cc 2-cylinder generator for longer trips"
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "i3 REx",
+      "detail": "Adds a 647-cc 2-cylinder generator for longer trips",
+      "power": {
+       "na": "No separate output figure sourced for this version"
+      },
+      "weight": {
+       "kg": 1376,
+       "lb": 3034,
+       "note": "The published figure is for the body; BMW did not break curb weight out by version",
+       "src": "https://newsroom.bmwgroup.com/americas/the-new-2019-bmw-i3-120ah-and-i3s-120ah"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -52718,26 +52801,102 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/BMW_M3"
     },
     "versions": [
-      {
-        "name": "M3 Coupe",
-        "detail": "The core model, 333 hp in US trim"
+     {
+      "name": "M3 Coupe",
+      "detail": "The core model, 333 hp in US trim"
+     },
+     {
+      "name": "M3 Convertible",
+      "detail": "Soft-top version on the same drivetrain",
+      "power": {
+       "hp": 333,
+       "note": "The same drivetrain in a different body",
+       "src": "https://motorweek.org/road_tests/2001_bmw_m3_program_2101"
       },
-      {
-        "name": "M3 Convertible",
-        "detail": "Soft-top version on the same drivetrain"
+      "weight": {
+       "kg": 1565,
+       "lb": 3450,
+       "note": "The same drivetrain in a different body",
+       "src": "https://en.wikipedia.org/wiki/BMW_M3"
       },
-      {
-        "name": "M3 CSL",
-        "detail": "2004 lightweight coupe, about 110 kg lighter, 1,383 built; never sold in North America"
+      "zero60": {
+       "sec": 5.0,
+       "kind": "tested",
+       "note": "The same drivetrain in a different body",
+       "src": "https://motorweek.org/road_tests/2001_bmw_m3_program_2101"
       },
-      {
-        "name": "Competition Package",
-        "detail": "From late 2004; ZCP in the US, CS in the UK"
-      },
-      {
-        "name": "M3 GTR",
-        "detail": "V8 homologation special for racing, built in tiny numbers"
+      "mpg": {
+       "combined": 17,
+       "city": 15,
+       "hwy": 22,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "The same drivetrain in a different body",
+       "src": "https://www.fueleconomy.gov/feg/noframes/16498.shtml"
       }
+     },
+     {
+      "name": "M3 CSL",
+      "detail": "2004 lightweight coupe, about 110 kg lighter, 1,383 built; never sold in North America",
+      "power": {
+       "na": "No separate output figure sourced for this version"
+      },
+      "weight": {
+       "na": "About 110 kg lighter than the standard coupe; no single published curb weight sourced"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     },
+     {
+      "name": "Competition Package",
+      "detail": "From late 2004; ZCP in the US, CS in the UK",
+      "power": {
+       "hp": 333,
+       "note": "The ZCP package, which changes wheels, brakes and steering rather than the engine",
+       "src": "https://motorweek.org/road_tests/2001_bmw_m3_program_2101"
+      },
+      "weight": {
+       "kg": 1565,
+       "lb": 3450,
+       "note": "The ZCP package, which changes wheels, brakes and steering rather than the engine",
+       "src": "https://en.wikipedia.org/wiki/BMW_M3"
+      },
+      "zero60": {
+       "sec": 5.0,
+       "kind": "tested",
+       "note": "The ZCP package, which changes wheels, brakes and steering rather than the engine",
+       "src": "https://motorweek.org/road_tests/2001_bmw_m3_program_2101"
+      },
+      "mpg": {
+       "combined": 17,
+       "city": 15,
+       "hwy": 22,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "The ZCP package, which changes wheels, brakes and steering rather than the engine",
+       "src": "https://www.fueleconomy.gov/feg/noframes/16498.shtml"
+      }
+     },
+     {
+      "name": "M3 GTR",
+      "detail": "V8 homologation special for racing, built in tiny numbers",
+      "power": {
+       "na": "No separate output figure sourced for this version"
+      },
+      "weight": {
+       "na": "A racing homologation car built in tiny numbers and never separately weighed for the road"
+      },
+      "zero60": {
+       "na": "No road test exists for the GTR"
+      },
+      "mpg": {
+       "na": "Never EPA-rated"
+      }
+     }
     ],
     "predecessor": {
       "name": "BMW M3 (E36)",
@@ -52834,30 +52993,106 @@ const CARS = [
       "src": "https://newsroom.bmwgroup.com/global/the-success-story-of-a-global-trendsetter-five-generations-of-the-bmw-3-series"
     },
     "versions": [
-      {
-        "name": "325i / 325is",
-        "detail": "2.5-liter inline-6, 168 hp; the 325is added sportier trim"
+     {
+      "name": "325i / 325is",
+      "detail": "2.5-liter inline-6, 168 hp; the 325is added sportier trim"
+     },
+     {
+      "name": "318i",
+      "detail": "4-cylinder entry model",
+      "power": {
+       "na": "No separate output figure sourced for this version"
       },
-      {
-        "name": "318i",
-        "detail": "4-cylinder entry model"
+      "weight": {
+       "na": "The E30 range ran 1,080 to 1,200 kg (2,380 to 2,650 lb); no separate figure is published for this version"
       },
-      {
-        "name": "325e",
-        "detail": "Economy-tuned 2.7-liter “eta” inline-6, 121 hp"
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
       },
-      {
-        "name": "325iX",
-        "detail": "All-wheel-drive sedan and Touring"
-      },
-      {
-        "name": "Convertible and Touring",
-        "detail": "Factory soft top from 1985, wagon from 1987"
-      },
-      {
-        "name": "M3",
-        "detail": "1986–1991 homologation special, 2.3-liter S14 4-cylinder, 192 hp in US trim, 17,970 built"
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "325e",
+      "detail": "Economy-tuned 2.7-liter “eta” inline-6, 121 hp",
+      "power": {
+       "hp": 121,
+       "note": "The economy-tuned 2.7-liter eta six",
+       "src": "https://www.e30info.com/pages/84.htm"
+      },
+      "weight": {
+       "na": "The E30 range ran 1,080 to 1,200 kg (2,380 to 2,650 lb); no separate figure is published for this version"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     },
+     {
+      "name": "325iX",
+      "detail": "All-wheel-drive sedan and Touring",
+      "power": {
+       "hp": 168,
+       "note": "170 PS from the 2.5-liter six",
+       "src": "https://www.ultimatespecs.com/car-specs/BMW/1487/BMW--325iX.html"
+      },
+      "weight": {
+       "kg": 1370,
+       "lb": 3020,
+       "note": "All-wheel-drive sedan; other sources quote 2,866 lb",
+       "src": "https://www.ultimatespecs.com/car-specs/BMW/1487/BMW--325iX.html"
+      },
+      "zero60": {
+       "sec": 9.2,
+       "kind": "estimated",
+       "note": "0-62 mph",
+       "src": "https://www.ultimatespecs.com/car-specs/BMW/1487/BMW-E30-3-Series-325iX.html"
+      },
+      "mpg": {
+       "combined": 22,
+       "unit": "mpg",
+       "kind": "estimated",
+       "note": "Manufacturer combined figure, not an EPA rating",
+       "src": "https://www.ultimatespecs.com/car-specs/BMW/1487/BMW--325iX.html"
+      }
+     },
+     {
+      "name": "Convertible and Touring",
+      "detail": "Factory soft top from 1985, wagon from 1987",
+      "power": {
+       "na": "No separate output figure sourced for this version"
+      },
+      "weight": {
+       "na": "The E30 range ran 1,080 to 1,200 kg (2,380 to 2,650 lb); no separate figure is published for this version"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     },
+     {
+      "name": "M3",
+      "detail": "1986–1991 homologation special, 2.3-liter S14 4-cylinder, 192 hp in US trim, 17,970 built",
+      "power": {
+       "hp": 192,
+       "note": "The 2.3-liter S14 four",
+       "src": "https://www.e30info.com/pages/84.htm"
+      },
+      "weight": {
+       "na": "The E30 range ran 1,080 to 1,200 kg (2,380 to 2,650 lb); no separate figure is published for this version"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     }
     ],
     "predecessor": {
       "name": "BMW 3 Series (E21)",
@@ -52990,30 +53225,92 @@ const CARS = [
     "mpg": {"combined": 16, "city": 14, "hwy": 21, "unit": "mpg", "kind": "epa", "note": "EPA combined, 1989 535i manual", "src": "https://www.fueleconomy.gov/feg/noframes/6643.shtml"},
     "built": {"count": 1333412, "approx": false, "note": "All E34 sedans and Tourings", "src": "https://en.wikipedia.org/wiki/BMW_5_Series_(E34)"},
     "versions": [
-      {
-        "name": "535i",
-        "detail": "3.4-liter M30 inline-6, 208 hp"
+     {
+      "name": "535i",
+      "detail": "3.4-liter M30 inline-6, 208 hp"
+     },
+     {
+      "name": "525i",
+      "detail": "2.5-liter inline-6, the volume model",
+      "power": {
+       "na": "No separate output figure sourced for this version"
       },
-      {
-        "name": "525i",
-        "detail": "2.5-liter inline-6, the volume model"
+      "weight": {
+       "na": "The E34 range ran 1,440 to 1,800 kg (3,175 to 3,968 lb); no separate figure is published for this version"
       },
-      {
-        "name": "530i / 540i",
-        "detail": "V8 models added late in the run"
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
       },
-      {
-        "name": "525iX",
-        "detail": "All-wheel drive"
-      },
-      {
-        "name": "Touring",
-        "detail": "5-door wagon"
-      },
-      {
-        "name": "M5",
-        "detail": "3.6-liter then 3.8-liter inline-6, up to 340 PS (335 hp)"
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "530i / 540i",
+      "detail": "V8 models added late in the run",
+      "power": {
+       "na": "No separate output figure sourced for this version"
+      },
+      "weight": {
+       "na": "The E34 range ran 1,440 to 1,800 kg (3,175 to 3,968 lb); no separate figure is published for this version"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     },
+     {
+      "name": "525iX",
+      "detail": "All-wheel drive",
+      "power": {
+       "na": "No separate output figure sourced for this version"
+      },
+      "weight": {
+       "na": "The E34 range ran 1,440 to 1,800 kg (3,175 to 3,968 lb); no separate figure is published for this version"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     },
+     {
+      "name": "Touring",
+      "detail": "5-door wagon",
+      "power": {
+       "na": "No separate output figure sourced for this version"
+      },
+      "weight": {
+       "na": "The E34 range ran 1,440 to 1,800 kg (3,175 to 3,968 lb); no separate figure is published for this version"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     },
+     {
+      "name": "M5",
+      "detail": "3.6-liter then 3.8-liter inline-6, up to 340 PS (335 hp)",
+      "power": {
+       "hp": 335,
+       "note": "Up to 340 PS from the 3.8-liter six",
+       "src": "https://www.auto123.com/en/news/1989-1995-bmw-5-series-sedan-pre-owned/44219/?page=2"
+      },
+      "weight": {
+       "na": "The E34 range ran 1,440 to 1,800 kg (3,175 to 3,968 lb); no separate figure is published for this version"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     }
     ],
     "predecessor": {"name": "BMW 5 Series (E28)", "id": null},
     "successor": {"name": "BMW 5 Series (E39)", "id": null},
@@ -63005,22 +63302,64 @@ const CARS = [
     "mpg": {"na": "Sold before the EPA's current ratings began"},
     "built": {"count": 339092, "approx": false, "note": "Standard 2002 sedans; tii, Turbo and Touring counted separately", "src": "https://en.wikipedia.org/wiki/BMW_02_Series"},
     "versions": [
-      {
-        "name": "2002 (1968)",
-        "detail": "Single carburetor, 100 hp"
+     {
+      "name": "2002 (1968)",
+      "detail": "Single carburetor, 100 hp"
+     },
+     {
+      "name": "2002ti",
+      "detail": "Twin carburetors, 120 PS",
+      "power": {
+       "hp": 118,
+       "note": "120 PS from twin carburetors",
+       "src": "https://www.motorsportmagazine.com/archive/article/september-1968/42/road-impressions-of-the-bmw-2002/"
       },
-      {
-        "name": "2002ti",
-        "detail": "Twin carburetors, 120 PS"
+      "weight": {
+       "na": "No separate curb weight published for this version"
       },
-      {
-        "name": "2002tii (1971)",
-        "detail": "Mechanical fuel injection, 130 PS; 38,703 built"
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
       },
-      {
-        "name": "2002 Turbo (1973)",
-        "detail": "170 PS; 1,672 built"
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
       }
+     },
+     {
+      "name": "2002tii (1971)",
+      "detail": "Mechanical fuel injection, 130 PS; 38,703 built",
+      "power": {
+       "hp": 128,
+       "note": "130 PS from mechanical fuel injection",
+       "src": "https://www.motorsportmagazine.com/archive/article/september-1968/42/road-impressions-of-the-bmw-2002/"
+      },
+      "weight": {
+       "na": "No separate curb weight published for this version"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     },
+     {
+      "name": "2002 Turbo (1973)",
+      "detail": "170 PS; 1,672 built",
+      "power": {
+       "hp": 168,
+       "note": "170 PS; 1,672 built",
+       "src": "https://www.motorsportmagazine.com/archive/article/september-1968/42/road-impressions-of-the-bmw-2002/"
+      },
+      "weight": {
+       "na": "No separate curb weight published for this version"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     }
     ],
     "predecessor": {"name": "BMW 1600-2", "id": null},
     "successor": {"name": "BMW 3 Series (E21)", "id": null},
@@ -71642,14 +71981,40 @@ const CARS = [
       "na": "BMW hasn't published a total for this generation"
     },
     "versions": [
-      {
-        "name": "Sedan",
-        "detail": "From $123,300"
+     {
+      "name": "Sedan",
+      "detail": "From $123,300"
+     },
+     {
+      "name": "M5 Touring",
+      "detail": "The first M5 wagon sold in North America; from $125,300",
+      "power": {
+       "hp": 717,
+       "note": "The same drivetrain in a different body",
+       "src": "https://www.edmunds.com/bmw/m5/2026/features-specs/"
       },
-      {
-        "name": "M5 Touring",
-        "detail": "The first M5 wagon sold in North America; from $125,300"
+      "weight": {
+       "kg": 2445,
+       "lb": 5390,
+       "note": "The same drivetrain in a different body",
+       "src": "https://www.edmunds.com/bmw/m5/2026/features-specs/"
+      },
+      "zero60": {
+       "sec": 3.4,
+       "kind": "claimed",
+       "note": "The same drivetrain in a different body",
+       "src": "https://www.edmunds.com/bmw/m5/2026/features-specs/"
+      },
+      "mpg": {
+       "combined": 14,
+       "city": 12,
+       "hwy": 19,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "The same drivetrain in a different body",
+       "src": "https://www.edmunds.com/bmw/m5/2026/features-specs/"
       }
+     }
     ],
     "predecessor": {
       "name": "BMW M5 (F90)",
@@ -80539,7 +80904,117 @@ const CARS = [
      "note": "540i xDrive. The rear-drive 540i is rated 27 combined",
      "src": "https://afdc.energy.gov/vehicles/search/results"
     },
-    "versions": [{"name": "540i", "detail": "The B58 turbocharged inline-six, and the sweet spot of the range — smooth, quick and far less expensive to run than the V8"}, {"name": "530i", "detail": "The 2.0-liter four, which is the volume car and better than its specification suggests"}, {"name": "M550i xDrive", "detail": "The 4.4-liter V8, quick enough to make the M5 a question rather than an obvious answer"}, {"name": "M550d xDrive", "detail": "A quad-turbocharged 3.0-liter diesel six sold in Europe and not in the United States — one of the most unusual engines BMW has put in a 5 Series"}, {"name": "530e", "detail": "The plug-in hybrid"}, {"name": "G31 Touring", "detail": "The wagon, which was not sold in the United States — the reason enthusiasts there talk about it the way they do"}],
+    "versions": [
+     {
+      "name": "540i",
+      "detail": "The B58 turbocharged inline-six, and the sweet spot of the range — smooth, quick and far less expensive to run than the V8"
+     },
+     {
+      "name": "530i",
+      "detail": "The 2.0-liter four, which is the volume car and better than its specification suggests",
+      "power": {
+       "hp": 248,
+       "note": "The 2.0-liter B46/B48 four, 258 lb-ft",
+       "src": "https://dreambmw.com/chassis/G30"
+      },
+      "weight": {
+       "kg": 1708,
+       "lb": 3765,
+       "note": "US 530i. The European car is quoted at 3,560 lb",
+       "src": "https://dreambmw.com/chassis/G30"
+      },
+      "zero60": {
+       "sec": 5.9,
+       "kind": "estimated",
+       "note": "After the 2021 update; encyCARpedia quotes 6.0 sec for the earlier car",
+       "src": "https://dreambmw.com/chassis/G30"
+      },
+      "mpg": {
+       "na": "No EPA combined figure sourced for the US 530i"
+      }
+     },
+     {
+      "name": "M550i xDrive",
+      "detail": "The 4.4-liter V8, quick enough to make the M5 a question rather than an obvious answer",
+      "power": {
+       "hp": 523,
+       "note": "The 4.4-liter V8 after the 2021 update, with 553 lb-ft",
+       "src": "https://dreambmw.com/chassis/G30"
+      },
+      "zero60": {
+       "sec": 3.6,
+       "kind": "estimated",
+       "src": "https://dreambmw.com/chassis/G30"
+      },
+      "weight": {
+       "na": "No separate curb weight sourced for the M550i"
+      },
+      "mpg": {
+       "na": "No EPA combined figure sourced for the M550i"
+      }
+     },
+     {
+      "name": "M550d xDrive",
+      "detail": "A quad-turbocharged 3.0-liter diesel six sold in Europe and not in the United States — one of the most unusual engines BMW has put in a 5 Series",
+      "power": {
+       "na": "A European-market diesel; no US figure published"
+      },
+      "weight": {
+       "kg": 1785,
+       "lb": 3935,
+       "note": "The published figure is for the body; BMW did not break curb weight out by version"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
+     },
+     {
+      "name": "530e",
+      "detail": "The plug-in hybrid",
+      "power": {
+       "hp": 248,
+       "note": "Combined output of the 2.0 turbo and electric motor, 310 lb-ft",
+       "src": "https://www.encycarpedia.com/us/bmw/17-530e-iperformance-sedan"
+      },
+      "weight": {
+       "kg": 1770,
+       "lb": 3902,
+       "note": "530e iPerformance",
+       "src": "https://www.encycarpedia.com/us/bmw/17-530e-iperformance-sedan"
+      },
+      "zero60": {
+       "sec": 6.0,
+       "kind": "estimated",
+       "src": "https://www.encycarpedia.com/us/bmw/17-530e-iperformance-sedan"
+      },
+      "mpg": {
+       "combined": 122,
+       "unit": "MPGe",
+       "kind": "epa",
+       "note": "encyCARpedia's figure for electric-mode running",
+       "src": "https://www.encycarpedia.com/us/bmw/17-530e-iperformance-sedan"
+      }
+     },
+     {
+      "name": "G31 Touring",
+      "detail": "The wagon, which was not sold in the United States — the reason enthusiasts there talk about it the way they do",
+      "power": {
+       "na": "No separate output figure sourced for this version"
+      },
+      "weight": {
+       "na": "The wagon was not sold in the United States; no US curb weight published"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this version"
+      },
+      "mpg": {
+       "na": "Never EPA-rated: the wagon was not sold in the United States"
+      }
+     }
+    ],
     "built": {"na": "BMW published no generation total"},
     "story": [
       "The G30 arrived in 2017 as the kind of car BMW had spent decades getting right: a mid-size sedan that was comfortable without being soft, quick without being loud, and built well enough that nothing about it drew attention to itself. The 540i's B58 inline-six is the version most people should want — smooth, strong, and markedly cheaper to live with than the V8 above it.",

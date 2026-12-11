@@ -70811,6 +70811,104 @@ const CARS = [
     ]
   },
   {
+   "id": "chevrolet-brightdrop",
+   "family": null,
+   "name": "Chevrolet BrightDrop (2022–2026)",
+   "aka": [
+    "BrightDrop EV600",
+    "BrightDrop EV410",
+    "BrightDrop Zevo 600",
+    "BrightDrop Zevo 400",
+    "BrightDrop 400",
+    "BrightDrop 600"
+   ],
+   "make": "Chevrolet",
+   "maker": "General Motors (CAMI Assembly, Ingersoll, Ontario)",
+   "country": "Canada",
+   "years": "2022–2026",
+   "start": 2022,
+   "end": 2026,
+   "shop": null,
+   "body": "Electric walk-in delivery van — 400 and 600 cargo bodies",
+   "engine": "1 or 2 Ultium Drive units; 121 or 173 kWh battery",
+   "drive": "Front-wheel drive or all-wheel drive",
+   "gearbox": "Single-speed",
+   "specsFor": "2025 Chevrolet BrightDrop 600 AWD",
+   "power": {
+    "hp": 300,
+    "note": "All-wheel drive, with 390 lb-ft; 240 hp in front-wheel drive",
+    "src": "https://en.wikipedia.org/wiki/Chevrolet_BrightDrop"
+   },
+   "weight": {
+    "kg": 3547,
+    "lb": 7820,
+    "note": "Curb, 600 AWD standard battery; a Max Range 600 AWD reaches 8,520 lb",
+    "src": "https://en.wikipedia.org/wiki/Chevrolet_BrightDrop"
+   },
+   "zero60": {
+    "na": "No sourced test"
+   },
+   "top": {
+    "mph": 65,
+    "kind": "limited",
+    "note": "Factory speed governor",
+    "src": "https://www.galpinmazda.com/models/2025/BrightDrop/Zevo_600/eAWD_600/"
+   },
+   "mpg": {
+    "na": "No published MPGe. GM estimates about 177–179 miles combined on Standard Range and 272 miles on AWD Max Range"
+   },
+   "built": {
+    "na": "No cumulative total published; about 497 shipped in 2023, under 2,000 in 2024 and roughly 4,000 in 2025"
+   },
+   "versions": [
+    {
+     "name": "BrightDrop 400",
+     "detail": "The short body — 412.1 cu ft, and the best payload in the family at up to 3,710 lb"
+    },
+    {
+     "name": "BrightDrop 600",
+     "detail": "The long body — 614.7 cu ft, about 290 in long, up to 3,350 lb payload"
+    },
+    {
+     "name": "Standard Range",
+     "detail": "121 kWh; about 177–179 mi combined, and the better payload"
+    },
+    {
+     "name": "Max Range",
+     "detail": "173 kWh; 272 mi combined AWD, at a cost of about 700 lb of payload on a 600 AWD"
+    }
+   ],
+   "predecessor": null,
+   "successor": null,
+   "alongside": [
+    {
+     "name": "Chevrolet Express",
+     "id": "chevrolet-express"
+    }
+   ],
+   "quick": "GM's purpose-built electric delivery van, made at CAMI in Ontario in a plant tooled for 30,000 a year. It shipped 497 in 2023 and was cancelled in October 2025 — leaving a few hundred nearly new vans on American lots at about half their original price.",
+   "story": [
+    "BrightDrop was spun out of GM's Global Innovation organization in early 2021 as an electric-first delivery van rather than a converted gas one: a standing-height walk-in cargo area, a low step for a driver who gets out 200 times a shift, and 2 body lengths named for their cubic feet rather than their batteries. The 400 holds 412.1 cu ft and the 600 holds 614.7. Power is 240 hp in front-wheel drive or 300 hp with the rear motor added, from a 121 or 173 kWh Ultium pack, and the whole thing is governed to 65 mph. Zevo 600 production began at CAMI Assembly on December 5, 2022; the badge changed from BrightDrop to Chevrolet for 2025.",
+    "The engineering was never the problem. CAMI was retooled for 30,000 vans a year with an ambition of 50,000, and it shipped 497 in 2023, fewer than 2,000 across the US and Canada in 2024, and roughly 4,000 in its best year, 2025. Walmart had reserved 5,000 and FedEx had added 2,000 to its order; the reservations did not convert. GM ended production on October 21, 2025 and did not move it elsewhere. What that leaves is strange and interesting: 391 used listings nationally in December 2026 at an average asking price of $37,592, against a 2025 Zevo 600's $76,800 list — and an average 400 on those lots showing 341 miles."
+   ],
+   "articles": [],
+   "photo": {
+    "credit": "Chevrolet"
+   },
+   "guide": {
+    "url": "/fitdrive/guides/chevrolet-brightdrop/",
+    "title": "The Chevrolet BrightDrop Buyer's Guide",
+    "blurb": "The 4 badges, 400 against 600, the payload the big battery costs you, charging, the cancellation, and the full recall file, in 7 chapters."
+   },
+   "match": [
+    "BrightDrop",
+    "Zevo 600",
+    "Zevo 400",
+    "EV600",
+    "electric delivery van"
+   ]
+  },
+  {
     "id": "chevrolet-camaro-6th-gen",
     "family": {"id": "chevrolet-camaro", "name": "Chevrolet Camaro"},
     "name": "Chevrolet Camaro (sixth generation)",

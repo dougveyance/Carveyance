@@ -1,0 +1,185 @@
+{
+ "id": "chevrolet-brightdrop",
+ "make": "Chevrolet",
+ "model": "BrightDrop",
+ "years": "2022–2026",
+ "byline": "Douglas James",
+ "published": "2026-12-10",
+ "updated": "2026-12-10",
+ "cars": [
+  "chevrolet-brightdrop"
+ ],
+ "chapters": [
+  "the-name",
+  "400-or-600",
+  "range-and-charging",
+  "the-cab",
+  "the-discontinuation",
+  "used-checklist",
+  "the-rivals"
+ ],
+ "series": {
+  "plan": {
+   "name": "CAMI annual capacity built",
+   "color": "#9aa5b1"
+  },
+  "y23": {
+   "name": "2023 shipped",
+   "color": "#2E6E96"
+  },
+  "y24": {
+   "name": "2024, US and Canada",
+   "color": "#4a9b8c"
+  },
+  "y25": {
+   "name": "2025, the best year",
+   "color": "#e05c2a"
+  }
+ },
+ "charts": {
+  "scale": {
+   "n": 1,
+   "title": "The gap that closed the factory",
+   "sub": "CAMI Assembly was retooled for 30,000 BrightDrops a year, with a stated ambition of 50,000 by 2025. It never reached a seventh of the lower figure. The vehicle was not the problem; the volume was.",
+   "source": "GM, Electrek and TechCrunch reporting, 2023–2025",
+   "bars": [
+    [
+     "plan",
+     30000,
+     "Capacity built - 30,000/yr"
+    ],
+    [
+     "y23",
+     497,
+     "2023 - 497 shipped"
+    ],
+    [
+     "y24",
+     2000,
+     "2024 - under 2,000"
+    ],
+    [
+     "y25",
+     4000,
+     "2025 - about 4,000"
+    ]
+   ]
+  }
+ },
+ "photos": {
+  "hub-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet BrightDrop van on a road at sunrise with a city skyline behind it"
+  },
+  "ch0-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet BrightDrop electric delivery van"
+  },
+  "ch1-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet BrightDrop electric delivery van"
+  },
+  "ch2-hero": {
+   "credit": "Chevrolet",
+   "alt": "A charging cable being plugged into a BrightDrop van"
+  },
+  "ch3-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet BrightDrop electric delivery van"
+  },
+  "ch4-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet BrightDrop electric delivery van"
+  },
+  "ch5-hero": {
+   "credit": "Chevrolet",
+   "alt": "The BrightDrop dashboard with the surround-view camera display active"
+  },
+  "ch6-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet BrightDrop electric delivery van"
+  }
+ },
+ "find": {
+  "picker": [
+   {
+    "model": "BrightDrop 400",
+    "years": "2024–2026",
+    "ch": "400-or-600"
+   },
+   {
+    "model": "BrightDrop 600",
+    "years": "2022–2026",
+    "ch": "400-or-600"
+   }
+  ],
+  "terms": {
+   "": [
+    "BrightDrop",
+    "Zevo",
+    "EV600",
+    "EV410",
+    "electric delivery van",
+    "CAMI"
+   ],
+   "the-name": [
+    "EV600",
+    "Zevo 600",
+    "Zevo 400",
+    "EV410",
+    "2026",
+    "badges",
+    "model years"
+   ],
+   "400-or-600": [
+    "cargo volume",
+    "412",
+    "614",
+    "payload",
+    "Max Range",
+    "GVWR",
+    "3,710 lb"
+   ],
+   "range-and-charging": [
+    "range",
+    "272 miles",
+    "303 miles",
+    "177 miles",
+    "charging",
+    "depot",
+    "DC fast"
+   ],
+   "the-cab": [
+    "low step",
+    "walk-in",
+    "ergonomics",
+    "upfit",
+    "shelving",
+    "cameras"
+   ],
+   "the-discontinuation": [
+    "discontinued",
+    "CAMI",
+    "Ingersoll",
+    "production ended",
+    "parts",
+    "service"
+   ],
+   "used-checklist": [
+    "24V014",
+    "25V156",
+    "recall",
+    "inspection",
+    "battery health",
+    "VIN"
+   ],
+   "the-rivals": [
+    "E-Transit",
+    "Rivian",
+    "Express",
+    "used prices",
+    "listings"
+   ]
+  }
+ }
+}

@@ -49914,6 +49914,73 @@ const CARS_INDEX = [
   }
  },
  {
+  "id": "chevrolet-malibu-9th-gen",
+  "name": "Chevrolet Malibu (2016–2025)",
+  "aka": [
+   "Malibu 1.5T",
+   "Malibu 2.0T",
+   "Malibu Hybrid",
+   "Malibu Premier",
+   "Malibu RS",
+   "Malibu XL"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Fairfax Assembly, Kansas City, Kansas)",
+  "years": "2016–2025",
+  "start": 2016,
+  "body": "4-door mid-size sedan",
+  "engine": "1.5-liter turbo four; 2.0-liter turbo four; 1.8-liter hybrid",
+  "country": "United States",
+  "quick": "The ninth and last Malibu: lighter, longer-wheelbase and genuinely better than the car it replaced, launched into a market already walking away from sedans. US sales peaked at 227,881 in its first year and never came close again.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "6-speed, CVT, 8-speed or 9-speed automatic by engine and year",
+  "specsFor": "2017 Malibu Premier, 2.0-liter turbo",
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-malibu/",
+   "title": "The Chevrolet Malibu Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 250,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 46,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "Hybrid, combined. The gasoline cars are lower"
+  },
+  "built": {
+   "count": 227881,
+   "approx": false,
+   "note": "US sales in 2016, the best year; 117,319 in 2024, the last full one"
+  },
+  "alongside": [
+   {
+    "id": null,
+    "name": "Chevrolet Impala"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Malibu (2013–2015)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-malibu-9th-gen.jpg?v=de360ff5",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
   "id": "chevrolet-malibu",
   "name": "Chevrolet Malibu",
   "aka": [
@@ -49923,7 +49990,7 @@ const CARS_INDEX = [
   ],
   "make": "Chevrolet",
   "maker": "General Motors",
-  "years": "1964–1983, 1997–2026",
+  "years": "1964–1983, 1997–2025",
   "start": 1964,
   "body": "Coupe, sedan, convertible and station wagon",
   "engine": "Inline-six through 396 V8 early; fours and V6s later",
@@ -49940,7 +50007,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive to 1983; front-wheel drive from 1997",
   "gearbox": "Manual or automatic by era",
   "specsFor": "1965 Chevelle Malibu SS, 327 V8",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-malibu/",
+   "title": "The Chevrolet Malibu Buyer's Guide"
+  },
   "shop": null,
   "hp": 350,
   "kg": 1450,

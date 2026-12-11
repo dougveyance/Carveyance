@@ -1,0 +1,204 @@
+{
+ "id": "chevrolet-malibu",
+ "make": "Chevrolet",
+ "model": "Malibu",
+ "years": "2016–2025",
+ "byline": "Douglas James",
+ "published": "2026-12-10",
+ "updated": "2026-12-10",
+ "cars": [
+  "chevrolet-malibu-9th-gen",
+  "chevrolet-malibu"
+ ],
+ "chapters": [
+  "the-three-malibus",
+  "the-transmissions",
+  "the-2019-refresh",
+  "the-hybrid",
+  "the-recalls",
+  "used-checklist",
+  "the-rivals"
+ ],
+ "series": {
+  "pk": {
+   "name": "2016, the peak",
+   "color": "#e05c2a"
+  },
+  "dc": {
+   "name": "The decline",
+   "color": "#2E6E96"
+  },
+  "cs": {
+   "name": "2021, the chip shortage",
+   "color": "#9aa5b1"
+  },
+  "fn": {
+   "name": "2024, the last full year",
+   "color": "#4a9b8c"
+  }
+ },
+ "charts": {
+  "sales": {
+   "n": 1,
+   "title": "The arc of the last Chevrolet sedan",
+   "sub": "US sales by calendar year. The 2016 redesign produced the best year the Malibu would ever have, and it never came close again. The 2021 figure is not a demand story — Fairfax was idled for long stretches during the semiconductor shortage, which is why 2021 cars are scarce used.",
+   "source": "GM Authority and Wikipedia US sales data, 2016–2024",
+   "bars": [
+    [
+     "pk",
+     227881,
+     "2016 - 227,881"
+    ],
+    [
+     "dc",
+     185857,
+     "2017 - 185,857"
+    ],
+    [
+     "dc",
+     145709,
+     "2018 - 145,709"
+    ],
+    [
+     "cs",
+     39376,
+     "2021 - 39,376"
+    ],
+    [
+     "dc",
+     130342,
+     "2023 - 130,342"
+    ],
+    [
+     "fn",
+     117319,
+     "2024 - 117,319"
+    ]
+   ]
+  }
+ },
+ "photos": {
+  "hub-hero": {
+   "credit": "Chevrolet",
+   "alt": "A white Chevrolet Malibu on a coastal road at sunrise"
+  },
+  "ch0-hero": {
+   "credit": "Chevrolet",
+   "alt": "A dark blue Chevrolet Malibu in motion"
+  },
+  "ch1-hero": {
+   "credit": "Chevrolet",
+   "alt": "A white Chevrolet Malibu in motion on a city street"
+  },
+  "ch2-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Malibu after the 2019 refresh"
+  },
+  "ch3-hero": {
+   "credit": "Chevrolet",
+   "alt": "A white Chevrolet Malibu in profile"
+  },
+  "ch4-hero": {
+   "credit": "Chevrolet",
+   "alt": "A red Chevrolet Malibu on a street"
+  },
+  "ch5-hero": {
+   "credit": "Chevrolet",
+   "alt": "The Chevrolet Malibu dashboard and front cabin"
+  },
+  "ch6-hero": {
+   "credit": "Chevrolet",
+   "alt": "A silver Chevrolet Malibu on a coastal highway"
+  }
+ },
+ "find": {
+  "picker": [
+   {
+    "model": "Malibu 1.5T",
+    "years": "2016–2025",
+    "ch": "the-three-malibus"
+   },
+   {
+    "model": "Malibu 2.0T",
+    "years": "2016–2022",
+    "ch": "the-three-malibus"
+   },
+   {
+    "model": "Malibu Hybrid",
+    "years": "2016–2019",
+    "ch": "the-hybrid"
+   }
+  ],
+  "terms": {
+   "": [
+    "Malibu",
+    "ninth generation",
+    "sedan",
+    "1.5T",
+    "2.0T",
+    "Hybrid",
+    "Premier"
+   ],
+   "the-three-malibus": [
+    "163 hp",
+    "250 hp",
+    "182 hp",
+    "1.5 turbo",
+    "2.0 turbo",
+    "E2 platform",
+    "2016 redesign"
+   ],
+   "the-transmissions": [
+    "CVT",
+    "6-speed",
+    "8-speed",
+    "9-speed",
+    "9T50",
+    "judder",
+    "flare",
+    "scan"
+   ],
+   "the-2019-refresh": [
+    "2019",
+    "refresh",
+    "facelift",
+    "IntelliBeam",
+    "parking assist",
+    "window sticker"
+   ],
+   "the-hybrid": [
+    "Hybrid",
+    "1.8",
+    "1.5 kWh",
+    "46 mpg",
+    "battery",
+    "high voltage",
+    "12-volt"
+   ],
+   "the-recalls": [
+    "19V642",
+    "26V212",
+    "recall",
+    "VIN",
+    "rearview camera",
+    "engine software"
+   ],
+   "used-checklist": [
+    "rental",
+    "fleet",
+    "inspection",
+    "seat bolsters",
+    "scan",
+    "test drive"
+   ],
+   "the-rivals": [
+    "Accord",
+    "Camry",
+    "Mazda6",
+    "Sonata",
+    "sedan",
+    "depreciation"
+   ]
+  }
+ }
+}

@@ -22357,78 +22357,78 @@ const CARS = [
       "src": "https://www.goodcarbadcar.net/honda-clarity-sales-figures/"
     },
     "versions": [
-      {
-        "name": "Plug-in Hybrid",
-        "detail": "2018–2021; sold nationwide"
+     {
+      "name": "Plug-in Hybrid",
+      "detail": "2018–2021; sold nationwide"
+     },
+     {
+      "name": "Electric",
+      "detail": "2017–2019; leased in California and Oregon",
+      "specsFor": "2017 Honda Clarity Electric, US market (Honda and EPA figures)",
+      "power": {
+       "hp": 161,
+       "note": "120-kW electric motor, 221 lb-ft",
+       "src": "https://hondanews.com/en-US/releases/release-79a636b2660e457fbeecb5603a9b9ce2-2017-clarity-electric-specifications-features"
       },
-      {
-        "name": "Electric",
-        "detail": "2017–2019; leased in California and Oregon",
-        "specsFor": "2017 Honda Clarity Electric, US market (Honda and EPA figures)",
-        "power": {
-          "hp": 161,
-          "note": "120-kW electric motor, 221 lb-ft",
-          "src": "https://hondanews.com/en-US/releases/release-79a636b2660e457fbeecb5603a9b9ce2-2017-clarity-electric-specifications-features"
-        },
-        "weight": {
-          "kg": 1825,
-          "lb": 4024,
-          "note": "Curb weight (Honda figure)",
-          "src": "https://hondanews.com/en-US/releases/release-79a636b2660e457fbeecb5603a9b9ce2-2017-clarity-electric-specifications-features"
-        },
-        "zero60": {
-          "na": "No test on record"
-        },
-        "top": {
-          "na": "No US figure from Honda"
-        },
-        "mpg": {
-          "combined": 114,
-          "city": 126,
-          "hwy": 103,
-          "unit": "MPGe",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/39191.shtml",
-          "note": "EPA combined; 89-mile range"
-        }
+      "weight": {
+       "kg": 1825,
+       "lb": 4024,
+       "note": "Curb weight (Honda figure)",
+       "src": "https://hondanews.com/en-US/releases/release-79a636b2660e457fbeecb5603a9b9ce2-2017-clarity-electric-specifications-features"
       },
-      {
-        "name": "Fuel Cell",
-        "detail": "2017–2021; leased in California",
-        "specsFor": "2017 Honda Clarity Fuel Cell, US market (Car and Driver test)",
-        "power": {
-          "hp": 174,
-          "note": "130-kW electric motor, 221 lb-ft",
-          "src": "https://hondanews.com/en-US/releases/release-fdf2b7a7fd6542489b0d45ede2248a55-2017-honda-clarity-fuel-cell-specifications"
-        },
-        "weight": {
-          "kg": 1882,
-          "lb": 4148,
-          "note": "Curb weight, 2017, as tested",
-          "src": "https://www.yahoo.com/news/2017-honda-clarity-fuel-cell-203700284.html"
-        },
-        "zero60": {
-          "sec": 8.1,
-          "kind": "tested",
-          "note": "Car and Driver test, 2017",
-          "src": "https://www.yahoo.com/news/2017-honda-clarity-fuel-cell-203700284.html"
-        },
-        "top": {
-          "mph": 105,
-          "kind": "tested",
-          "note": "Car and Driver test, governor-limited",
-          "src": "https://www.yahoo.com/news/2017-honda-clarity-fuel-cell-203700284.html"
-        },
-        "mpg": {
-          "combined": 68,
-          "city": 69,
-          "hwy": 67,
-          "unit": "MPGe",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/47526.shtml",
-          "note": "EPA combined, 2017–2018; 366-mile range (360 from 2019)"
-        }
+      "zero60": {
+       "na": "No instrumented run on record for the battery-electric Clarity"
+      },
+      "top": {
+       "na": "No US figure from Honda"
+      },
+      "mpg": {
+       "combined": 114,
+       "city": 126,
+       "hwy": 103,
+       "unit": "MPGe",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/39191.shtml",
+       "note": "EPA combined; 89-mile range"
       }
+     },
+     {
+      "name": "Fuel Cell",
+      "detail": "2017–2021; leased in California",
+      "specsFor": "2017 Honda Clarity Fuel Cell, US market (Car and Driver test)",
+      "power": {
+       "hp": 174,
+       "note": "130-kW electric motor, 221 lb-ft",
+       "src": "https://hondanews.com/en-US/releases/release-fdf2b7a7fd6542489b0d45ede2248a55-2017-honda-clarity-fuel-cell-specifications"
+      },
+      "weight": {
+       "kg": 1882,
+       "lb": 4148,
+       "note": "Curb weight, 2017, as tested",
+       "src": "https://www.yahoo.com/news/2017-honda-clarity-fuel-cell-203700284.html"
+      },
+      "zero60": {
+       "sec": 8.1,
+       "kind": "tested",
+       "note": "Car and Driver test, 2017",
+       "src": "https://www.yahoo.com/news/2017-honda-clarity-fuel-cell-203700284.html"
+      },
+      "top": {
+       "mph": 105,
+       "kind": "tested",
+       "note": "Car and Driver test, governor-limited",
+       "src": "https://www.yahoo.com/news/2017-honda-clarity-fuel-cell-203700284.html"
+      },
+      "mpg": {
+       "combined": 68,
+       "city": 69,
+       "hwy": 67,
+       "unit": "MPGe",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/47526.shtml",
+       "note": "EPA combined, 2017–2018; 366-mile range (360 from 2019)"
+      }
+     }
     ],
     "predecessor": {
       "name": "Honda FCX Clarity",
@@ -23183,7 +23183,7 @@ const CARS = [
       "src": "https://wardsauto.com/honda/honda-brings-clarity-to-green-effort"
     },
     "zero60": {
-      "na": "No test on record"
+     "na": "No instrumented run on record: the FCX Clarity was leased, not sold, in small numbers"
     },
     "top": {
       "mph": 100,
@@ -24782,7 +24782,7 @@ const CARS = [
       "src": "https://www.edmunds.com/honda/passport/1996/features-specs"
     },
     "zero60": {
-      "na": "No test on record"
+     "na": "No instrumented run on record for the first-generation Passport"
     },
     "top": {
       "na": "No US figure from Honda"
@@ -24803,38 +24803,38 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Honda_Passport"
     },
     "versions": [
-      {
-        "name": "3.2-liter V6",
-        "detail": "LX and EX; 175 hp for 1994–1995, 190 hp from 1996"
+     {
+      "name": "3.2-liter V6",
+      "detail": "LX and EX; 175 hp for 1994–1995, 190 hp from 1996"
+     },
+     {
+      "name": "2.6-liter 4-cylinder, 5-speed manual",
+      "detail": "DX and LX, rear-wheel drive, 1994–1996",
+      "specsFor": "1996 Honda Passport DX, 2.6-liter 4-cylinder, rear-wheel drive, manual, US market",
+      "power": {
+       "hp": 120,
+       "note": "2.6-liter 4-cylinder, 150 lb-ft",
+       "src": "https://www.edmunds.com/honda/passport/1996/features-specs"
       },
-      {
-        "name": "2.6-liter 4-cylinder, 5-speed manual",
-        "detail": "DX and LX, rear-wheel drive, 1994–1996",
-        "specsFor": "1996 Honda Passport DX, 2.6-liter 4-cylinder, rear-wheel drive, manual, US market",
-        "power": {
-          "hp": 120,
-          "note": "2.6-liter 4-cylinder, 150 lb-ft",
-          "src": "https://www.edmunds.com/honda/passport/1996/features-specs"
-        },
-        "weight": {
-          "na": "No figure on record"
-        },
-        "zero60": {
-          "na": "No test on record"
-        },
-        "top": {
-          "na": "No US figure from Honda"
-        },
-        "mpg": {
-          "combined": 18,
-          "city": 17,
-          "hwy": 20,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/13171.shtml",
-          "note": "EPA combined, 1996, 2.6-liter, rear-wheel drive, manual"
-        }
+      "weight": {
+       "na": "Isuzu built it and published no separate figure for the 4-cylinder; the V6 is the card figure"
+      },
+      "zero60": {
+       "na": "No instrumented run on record for the 2.6-liter Passport"
+      },
+      "top": {
+       "na": "No US figure from Honda"
+      },
+      "mpg": {
+       "combined": 18,
+       "city": 17,
+       "hwy": 20,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/13171.shtml",
+       "note": "EPA combined, 1996, 2.6-liter, rear-wheel drive, manual"
       }
+     }
     ],
     "predecessor": null,
     "successor": {
@@ -24913,38 +24913,38 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Honda_Passport"
     },
     "versions": [
-      {
-        "name": "3.2-liter V6, 4-speed automatic",
-        "detail": "Rear- or 4-wheel drive"
+     {
+      "name": "3.2-liter V6, 4-speed automatic",
+      "detail": "Rear- or 4-wheel drive"
+     },
+     {
+      "name": "3.2-liter V6, 5-speed manual",
+      "detail": "Rear- or 4-wheel drive",
+      "specsFor": "1998 Honda Passport, 4-wheel drive, manual, US market (EPA figure)",
+      "power": {
+       "hp": 205,
+       "note": "3.2-liter V6, 214 lb-ft",
+       "src": "https://www.0-60specs.com/honda/passport-0-60-times"
       },
-      {
-        "name": "3.2-liter V6, 5-speed manual",
-        "detail": "Rear- or 4-wheel drive",
-        "specsFor": "1998 Honda Passport, 4-wheel drive, manual, US market (EPA figure)",
-        "power": {
-          "hp": 205,
-          "note": "3.2-liter V6, 214 lb-ft",
-          "src": "https://www.0-60specs.com/honda/passport-0-60-times"
-        },
-        "weight": {
-          "na": "No figure on record"
-        },
-        "zero60": {
-          "na": "No test on record"
-        },
-        "top": {
-          "na": "No US figure from Honda"
-        },
-        "mpg": {
-          "combined": 17,
-          "city": 16,
-          "hwy": 19,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/14733.shtml",
-          "note": "EPA combined, 1998, 4-wheel drive, manual"
-        }
+      "weight": {
+       "na": "No separate curb weight on record for the manual; the automatic is the card figure"
+      },
+      "zero60": {
+       "na": "No instrumented run on record for the manual Passport"
+      },
+      "top": {
+       "na": "No US figure from Honda"
+      },
+      "mpg": {
+       "combined": 17,
+       "city": 16,
+       "hwy": 19,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/14733.shtml",
+       "note": "EPA combined, 1998, 4-wheel drive, manual"
       }
+     }
     ],
     "predecessor": {
       "name": "Honda Passport (first generation)",
@@ -26102,41 +26102,41 @@ const CARS = [
       "src": "https://www.goodcarbadcar.net/honda-prologue-sales-figures/"
     },
     "versions": [
-      {
-        "name": "All-wheel drive, 2 motors",
-        "detail": "288 hp for 2024, 300 hp for 2025–2026; standard on the Elite"
+     {
+      "name": "All-wheel drive, 2 motors",
+      "detail": "288 hp for 2024, 300 hp for 2025–2026; standard on the Elite"
+     },
+     {
+      "name": "Front-wheel drive, 1 motor",
+      "detail": "EX and Touring; 212 hp for 2024, 220 hp for 2025–2026",
+      "specsFor": "2025 Honda Prologue EX, front-wheel drive, US market (Honda and EPA figures)",
+      "power": {
+       "hp": 220,
+       "note": "2025–2026, 243 lb-ft (212 hp for 2024)",
+       "src": "https://www.greencarreports.com/news/1145873_2025-honda-prologue-now-tops-300-miles-of-range"
       },
-      {
-        "name": "Front-wheel drive, 1 motor",
-        "detail": "EX and Touring; 212 hp for 2024, 220 hp for 2025–2026",
-        "specsFor": "2025 Honda Prologue EX, front-wheel drive, US market (Honda and EPA figures)",
-        "power": {
-          "hp": 220,
-          "note": "2025–2026, 243 lb-ft (212 hp for 2024)",
-          "src": "https://www.greencarreports.com/news/1145873_2025-honda-prologue-now-tops-300-miles-of-range"
-        },
-        "weight": {
-          "kg": 2237,
-          "lb": 4932,
-          "note": "Curb weight, 2024 EX, front-wheel drive",
-          "src": "https://hondanews.com/en-US/releases/release-666c3c7cdec3ddc036feddcbc201801e-2024-honda-prologue-specifications-features"
-        },
-        "zero60": {
-          "na": "No test on record"
-        },
-        "top": {
-          "na": "No US figure from Honda"
-        },
-        "mpg": {
-          "combined": 104,
-          "city": 113,
-          "hwy": 94,
-          "unit": "MPGe",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/49091.shtml",
-          "note": "EPA combined, 2025 EX and Touring, front-wheel drive; 308-mile range"
-        }
+      "weight": {
+       "kg": 2237,
+       "lb": 4932,
+       "note": "Curb weight, 2024 EX, front-wheel drive",
+       "src": "https://hondanews.com/en-US/releases/release-666c3c7cdec3ddc036feddcbc201801e-2024-honda-prologue-specifications-features"
+      },
+      "zero60": {
+       "na": "No instrumented run on record for the single-motor Prologue"
+      },
+      "top": {
+       "na": "No US figure from Honda"
+      },
+      "mpg": {
+       "combined": 104,
+       "city": 113,
+       "hwy": 94,
+       "unit": "MPGe",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/49091.shtml",
+       "note": "EPA combined, 2025 EX and Touring, front-wheel drive; 308-mile range"
       }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -26431,10 +26431,10 @@ const CARS = [
       "src": "https://www.0-60specs.com/ford/bronco-0-60-times"
     },
     "weight": {
-      "na": "No figure on record"
+     "na": "Ford quoted GVWR rather than curb weight for this truck, and no curb figure is on record; the half-cab and wagon differed by several hundred pounds"
     },
     "zero60": {
-      "na": "No test on record"
+     "na": "Ford did not quote 0-60 times for its trucks, and no instrumented run is on record for this version"
     },
     "top": {
       "na": "No figure published by Ford"
@@ -26600,62 +26600,62 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Ford_Bronco"
     },
     "versions": [
-      {
-        "name": "5.8-liter V8",
-        "detail": "Optional; the most powerful engine"
+     {
+      "name": "5.8-liter V8",
+      "detail": "Optional; the most powerful engine"
+     },
+     {
+      "name": "4.9-liter 6-cylinder, manual",
+      "detail": "Standard engine",
+      "specsFor": "1986 Ford Bronco, 4.9-liter 6-cylinder, 4-speed manual, US market (EPA figure)",
+      "power": {
+       "na": "Ford published no net rating we can source for this Bronco engine"
       },
-      {
-        "name": "4.9-liter 6-cylinder, manual",
-        "detail": "Standard engine",
-        "specsFor": "1986 Ford Bronco, 4.9-liter 6-cylinder, 4-speed manual, US market (EPA figure)",
-        "power": {
-          "na": "No figure on record"
-        },
-        "weight": {
-          "na": "No figure on record"
-        },
-        "zero60": {
-          "na": "No test on record"
-        },
-        "top": {
-          "na": "No figure published by Ford"
-        },
-        "mpg": {
-          "combined": 17,
-          "city": 15,
-          "hwy": 20,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/2815.shtml",
-          "note": "EPA combined, 1986, 4.9-liter, 4-speed manual"
-        }
+      "weight": {
+       "na": "Ford quoted GVWR rather than curb weight for this truck, and no curb figure is on record"
       },
-      {
-        "name": "5.0-liter V8, automatic",
-        "detail": "4-speed automatic from the mid-1980s",
-        "specsFor": "1986 Ford Bronco, 5.0-liter V8, 4-speed automatic, US market (EPA figure)",
-        "power": {
-          "na": "No figure on record"
-        },
-        "weight": {
-          "na": "No figure on record"
-        },
-        "zero60": {
-          "na": "No test on record"
-        },
-        "top": {
-          "na": "No figure published by Ford"
-        },
-        "mpg": {
-          "combined": 13,
-          "city": 12,
-          "hwy": 16,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/2817.shtml",
-          "note": "EPA combined, 1986, 5.0-liter V8, 4-speed automatic"
-        }
+      "zero60": {
+       "na": "Ford did not quote 0-60 times for its trucks, and no instrumented run is on record for this version"
+      },
+      "top": {
+       "na": "No figure published by Ford"
+      },
+      "mpg": {
+       "combined": 17,
+       "city": 15,
+       "hwy": 20,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/2815.shtml",
+       "note": "EPA combined, 1986, 4.9-liter, 4-speed manual"
       }
+     },
+     {
+      "name": "5.0-liter V8, automatic",
+      "detail": "4-speed automatic from the mid-1980s",
+      "specsFor": "1986 Ford Bronco, 5.0-liter V8, 4-speed automatic, US market (EPA figure)",
+      "power": {
+       "na": "Ford published no net rating we can source for this Bronco engine"
+      },
+      "weight": {
+       "na": "Ford quoted GVWR rather than curb weight for this truck, and no curb figure is on record"
+      },
+      "zero60": {
+       "na": "Ford did not quote 0-60 times for its trucks, and no instrumented run is on record for this version"
+      },
+      "top": {
+       "na": "No figure published by Ford"
+      },
+      "mpg": {
+       "combined": 13,
+       "city": 12,
+       "hwy": 16,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/2817.shtml",
+       "note": "EPA combined, 1986, 5.0-liter V8, 4-speed automatic"
+      }
+     }
     ],
     "predecessor": {
       "name": "Ford Bronco (second generation)",
@@ -26737,62 +26737,62 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Ford_Bronco"
     },
     "versions": [
-      {
-        "name": "5.0-liter V8, automatic",
-        "detail": "The most common combination"
+     {
+      "name": "5.0-liter V8, automatic",
+      "detail": "The most common combination"
+     },
+     {
+      "name": "4.9-liter 6-cylinder, 5-speed manual",
+      "detail": "Standard engine",
+      "specsFor": "1988 Ford Bronco, 4.9-liter 6-cylinder, 5-speed manual, US market (EPA figure)",
+      "power": {
+       "na": "Ford published no net rating we can source for this Bronco engine"
       },
-      {
-        "name": "4.9-liter 6-cylinder, 5-speed manual",
-        "detail": "Standard engine",
-        "specsFor": "1988 Ford Bronco, 4.9-liter 6-cylinder, 5-speed manual, US market (EPA figure)",
-        "power": {
-          "na": "No figure on record"
-        },
-        "weight": {
-          "na": "No figure on record"
-        },
-        "zero60": {
-          "na": "No test on record"
-        },
-        "top": {
-          "na": "No figure published by Ford"
-        },
-        "mpg": {
-          "combined": 15,
-          "city": 14,
-          "hwy": 17,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/5182.shtml",
-          "note": "EPA combined, 1988, 4.9-liter, 5-speed manual"
-        }
+      "weight": {
+       "na": "Ford quoted GVWR rather than curb weight for this truck, and no curb figure is on record"
       },
-      {
-        "name": "5.8-liter V8, automatic",
-        "detail": "The largest engine",
-        "specsFor": "1991 Ford Bronco, 5.8-liter V8, 4-speed automatic, US market (EPA figure)",
-        "power": {
-          "na": "No figure on record"
-        },
-        "weight": {
-          "na": "No figure on record"
-        },
-        "zero60": {
-          "na": "No test on record"
-        },
-        "top": {
-          "na": "No figure published by Ford"
-        },
-        "mpg": {
-          "combined": 12,
-          "city": 10,
-          "hwy": 15,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/8497.shtml",
-          "note": "EPA combined, 1991, 5.8-liter V8, 4-speed automatic"
-        }
+      "zero60": {
+       "na": "Ford did not quote 0-60 times for its trucks, and no instrumented run is on record for this version"
+      },
+      "top": {
+       "na": "No figure published by Ford"
+      },
+      "mpg": {
+       "combined": 15,
+       "city": 14,
+       "hwy": 17,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/5182.shtml",
+       "note": "EPA combined, 1988, 4.9-liter, 5-speed manual"
       }
+     },
+     {
+      "name": "5.8-liter V8, automatic",
+      "detail": "The largest engine",
+      "specsFor": "1991 Ford Bronco, 5.8-liter V8, 4-speed automatic, US market (EPA figure)",
+      "power": {
+       "na": "Ford published no net rating we can source for this Bronco engine"
+      },
+      "weight": {
+       "na": "Ford quoted GVWR rather than curb weight for this truck, and no curb figure is on record"
+      },
+      "zero60": {
+       "na": "Ford did not quote 0-60 times for its trucks, and no instrumented run is on record for this version"
+      },
+      "top": {
+       "na": "No figure published by Ford"
+      },
+      "mpg": {
+       "combined": 12,
+       "city": 10,
+       "hwy": 15,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/8497.shtml",
+       "note": "EPA combined, 1991, 5.8-liter V8, 4-speed automatic"
+      }
+     }
     ],
     "predecessor": {
       "name": "Ford Bronco (third generation)",
@@ -26840,13 +26840,13 @@ const CARS = [
     "gearbox": "5-speed manual or 4-speed automatic",
     "specsFor": "1996 Ford Bronco, 5.0-liter V8, automatic, US market (EPA figure)",
     "power": {
-      "na": "No figure on record"
+     "na": "Ford published no net rating we can source for the 1992-96 Bronco engines"
     },
     "weight": {
-      "na": "No figure on record"
+     "na": "Ford quoted GVWR rather than curb weight for this truck, and no curb figure is on record"
     },
     "zero60": {
-      "na": "No test on record"
+     "na": "Ford did not quote 0-60 times for its trucks, and no instrumented run is on record for this version"
     },
     "top": {
       "na": "No figure published by Ford"
@@ -26867,36 +26867,45 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Ford_Bronco"
     },
     "versions": [
-      {
-        "name": "5.0-liter V8, automatic",
-        "detail": "The most common combination"
+     {
+      "name": "5.0-liter V8, automatic",
+      "detail": "The most common combination",
+      "power": {
+       "na": "Ford published no net rating for the 1992-96 Bronco 5.0 that we can source"
       },
-      {
-        "name": "5.8-liter V8, automatic",
-        "detail": "The largest engine",
-        "specsFor": "1996 Ford Bronco, 5.8-liter V8, 4-speed automatic, US market (EPA figure)",
-        "power": {
-          "na": "No figure on record"
-        },
-        "weight": {
-          "na": "No figure on record"
-        },
-        "zero60": {
-          "na": "No test on record"
-        },
-        "top": {
-          "na": "No figure published by Ford"
-        },
-        "mpg": {
-          "combined": 12,
-          "city": 11,
-          "hwy": 15,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/13209.shtml",
-          "note": "EPA combined, 1996, 5.8-liter V8, 4-speed automatic"
-        }
+      "weight": {
+       "na": "No curb weight on record for the 5.0 Bronco; Ford quoted GVWR rather than curb weight for these trucks"
+      },
+      "zero60": {
+       "na": "No instrumented run on record for the 5.0 Bronco"
       }
+     },
+     {
+      "name": "5.8-liter V8, automatic",
+      "detail": "The largest engine",
+      "specsFor": "1996 Ford Bronco, 5.8-liter V8, 4-speed automatic, US market (EPA figure)",
+      "power": {
+       "na": "Ford published no net rating we can source for this Bronco engine"
+      },
+      "weight": {
+       "na": "Ford quoted GVWR rather than curb weight for this truck, and no curb figure is on record"
+      },
+      "zero60": {
+       "na": "Ford did not quote 0-60 times for its trucks, and no instrumented run is on record for this version"
+      },
+      "top": {
+       "na": "No figure published by Ford"
+      },
+      "mpg": {
+       "combined": 12,
+       "city": 11,
+       "hwy": 15,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/13209.shtml",
+       "note": "EPA combined, 1996, 5.8-liter V8, 4-speed automatic"
+      }
+     }
     ],
     "predecessor": {
       "name": "Ford Bronco (fourth generation)",
@@ -27245,7 +27254,7 @@ const CARS = [
     "gearbox": "Manual or automatic",
     "specsFor": "1970 Ford Maverick 2-door, US market",
     "power": {
-      "na": "No figure on record"
+     "na": "The Maverick was offered with sixes and V8s rerated almost yearly, with no single figure across the run"
     },
     "weight": {
       "kg": 1320,
@@ -27254,7 +27263,7 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Ford_Maverick_(Americas)"
     },
     "zero60": {
-      "na": "No test on record"
+     "na": "No instrumented period test on record for the Maverick"
     },
     "top": {
       "na": "No figure published by Ford"
@@ -27349,75 +27358,75 @@ const CARS = [
       "src": "https://www.fromtheroad.ford.com/us/en/articles/2026/ford-2025-full-year-us-sales-results"
     },
     "versions": [
-      {
-        "name": "Hybrid, front-wheel drive",
-        "detail": "191 hp combined; standard 2022–2023 and from 2025"
+     {
+      "name": "Hybrid, front-wheel drive",
+      "detail": "191 hp combined; standard 2022–2023 and from 2025"
+     },
+     {
+      "name": "2.0-liter EcoBoost, all-wheel drive",
+      "detail": "250 hp, 277 lb-ft, 8-speed automatic",
+      "specsFor": "2022 Ford Maverick XLT FX4, 2.0-liter EcoBoost, all-wheel drive, US market (Car and Driver test)",
+      "power": {
+       "hp": 250,
+       "note": "2.0-liter turbo 4-cylinder, 277 lb-ft",
+       "src": "https://en.wikipedia.org/wiki/Ford_Maverick_(2022)"
       },
-      {
-        "name": "2.0-liter EcoBoost, all-wheel drive",
-        "detail": "250 hp, 277 lb-ft, 8-speed automatic",
-        "specsFor": "2022 Ford Maverick XLT FX4, 2.0-liter EcoBoost, all-wheel drive, US market (Car and Driver test)",
-        "power": {
-          "hp": 250,
-          "note": "2.0-liter turbo 4-cylinder, 277 lb-ft",
-          "src": "https://en.wikipedia.org/wiki/Ford_Maverick_(2022)"
-        },
-        "weight": {
-          "na": "No figure on record"
-        },
-        "zero60": {
-          "sec": 5.9,
-          "kind": "tested",
-          "note": "Car and Driver test, 2022 XLT FX4",
-          "src": "https://www.0-60specs.com/ford/maverick-0-60-times"
-        },
-        "top": {
-          "na": "No figure published by Ford"
-        },
-        "mpg": {
-          "combined": 25,
-          "city": 22,
-          "hwy": 29,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/44476.shtml",
-          "note": "EPA combined, 2022, EcoBoost, all-wheel drive"
-        }
+      "weight": {
+       "na": "No separate curb weight on record for the all-wheel-drive EcoBoost; the hybrid is the card figure"
       },
-      {
-        "name": "Hybrid, all-wheel drive",
-        "detail": "2025 on; 4K Tow Package available",
-        "specsFor": "2025 Ford Maverick Hybrid XLT, all-wheel drive, US market (Car and Driver test)",
-        "power": {
-          "hp": 191,
-          "note": "2.5-liter hybrid, combined output",
-          "src": "https://en.wikipedia.org/wiki/Ford_Maverick_(2022)"
-        },
-        "weight": {
-          "kg": 1775,
-          "lb": 3913,
-          "note": "Test weight, 2025 Hybrid XLT AWD",
-          "src": "https://www.0-60specs.com/ford/maverick-0-60-times"
-        },
-        "zero60": {
-          "sec": 6.7,
-          "kind": "tested",
-          "note": "Car and Driver test, 2025 Hybrid XLT AWD",
-          "src": "https://www.0-60specs.com/ford/maverick-0-60-times"
-        },
-        "top": {
-          "na": "No figure published by Ford"
-        },
-        "mpg": {
-          "combined": 37,
-          "city": 40,
-          "hwy": 34,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/48873.shtml",
-          "note": "EPA combined, 2025 hybrid, all-wheel drive"
-        }
+      "zero60": {
+       "sec": 5.9,
+       "kind": "tested",
+       "note": "Car and Driver test, 2022 XLT FX4",
+       "src": "https://www.0-60specs.com/ford/maverick-0-60-times"
+      },
+      "top": {
+       "na": "No figure published by Ford"
+      },
+      "mpg": {
+       "combined": 25,
+       "city": 22,
+       "hwy": 29,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/44476.shtml",
+       "note": "EPA combined, 2022, EcoBoost, all-wheel drive"
       }
+     },
+     {
+      "name": "Hybrid, all-wheel drive",
+      "detail": "2025 on; 4K Tow Package available",
+      "specsFor": "2025 Ford Maverick Hybrid XLT, all-wheel drive, US market (Car and Driver test)",
+      "power": {
+       "hp": 191,
+       "note": "2.5-liter hybrid, combined output",
+       "src": "https://en.wikipedia.org/wiki/Ford_Maverick_(2022)"
+      },
+      "weight": {
+       "kg": 1775,
+       "lb": 3913,
+       "note": "Test weight, 2025 Hybrid XLT AWD",
+       "src": "https://www.0-60specs.com/ford/maverick-0-60-times"
+      },
+      "zero60": {
+       "sec": 6.7,
+       "kind": "tested",
+       "note": "Car and Driver test, 2025 Hybrid XLT AWD",
+       "src": "https://www.0-60specs.com/ford/maverick-0-60-times"
+      },
+      "top": {
+       "na": "No figure published by Ford"
+      },
+      "mpg": {
+       "combined": 37,
+       "city": 40,
+       "hwy": 34,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/48873.shtml",
+       "note": "EPA combined, 2025 hybrid, all-wheel drive"
+      }
+     }
     ],
     "predecessor": {
       "name": "Ford Maverick (1970–1977)",
@@ -27653,66 +27662,72 @@ const CARS = [
     "mpg": {"combined": 21, "city": 19, "hwy": 24, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/feg/noframes/4786.shtml", "note": "EPA combined, 1988, 2.0-liter, 5-speed manual (fueleconomy.gov starts with 1984 models)"},
     "built": {"count": 2066421, "approx": true, "note": "Sold in the US, 1985–1992 calendar years; the 1983 and 1984 totals aren't listed, so the real figure is higher", "src": "https://en.wikipedia.org/wiki/Ford_Ranger_(Americas)"},
     "versions": [
-      {
-        "name": "2.0-liter 4-cylinder, manual",
-        "detail": "73 hp; 1983–1988"
+     {
+      "name": "2.0-liter 4-cylinder, manual",
+      "detail": "73 hp; 1983–1988"
+     },
+     {
+      "name": "2.3-liter 4-cylinder, 5-speed manual",
+      "detail": "80 to 100 hp",
+      "specsFor": "1988 Ford Ranger, 2.3-liter, 5-speed manual, rear-wheel drive, US market (EPA figure)",
+      "power": {
+       "hp": 90,
+       "note": "2.3-liter 4-cylinder, 1984–1988 (100 hp from 1989)",
+       "src": "https://en.wikipedia.org/wiki/Ford_Ranger_(Americas)"
       },
-      {
-        "name": "2.3-liter 4-cylinder, 5-speed manual",
-        "detail": "80 to 100 hp",
-        "specsFor": "1988 Ford Ranger, 2.3-liter, 5-speed manual, rear-wheel drive, US market (EPA figure)",
-        "power": {
-          "hp": 90,
-          "note": "2.3-liter 4-cylinder, 1984–1988 (100 hp from 1989)",
-          "src": "https://en.wikipedia.org/wiki/Ford_Ranger_(Americas)"
-        },
-        "weight": {
-          "na": "No figure on record"
-        },
-        "zero60": {
-          "na": "No test on record"
-        },
-        "top": {
-          "na": "No figure published by Ford"
-        },
-        "mpg": {
-          "combined": 23,
-          "city": 21,
-          "hwy": 26,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/4788.shtml",
-          "note": "EPA combined, 1988, 2.3-liter, 5-speed manual, rear-wheel drive"
-        }
+      "weight": {
+       "kg": 1146,
+       "lb": 2526,
+       "note": "1989-92 regular cab, the lightest Ranger",
+       "src": "https://www.therangerstation.com/tech/ford-ranger-dimensions/"
       },
-      {
-        "name": "2.9-liter V6, automatic, 4x4",
-        "detail": "140 hp; 1986–1992",
-        "specsFor": "1988 Ford Ranger, 2.9-liter V6, 4-speed automatic, 4-wheel drive, US market (EPA figure)",
-        "power": {
-          "hp": 140,
-          "note": "2.9-liter V6, 1986–1990 (145 hp for 1991–1992)",
-          "src": "https://en.wikipedia.org/wiki/Ford_Ranger_(Americas)"
-        },
-        "weight": {
-          "na": "No figure on record"
-        },
-        "zero60": {
-          "na": "No test on record"
-        },
-        "top": {
-          "na": "No figure published by Ford"
-        },
-        "mpg": {
-          "combined": 17,
-          "city": 15,
-          "hwy": 20,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/4818.shtml",
-          "note": "EPA combined, 1988, 2.9-liter V6, automatic, 4-wheel drive"
-        }
+      "zero60": {
+       "na": "Ford did not quote 0-60 times for its trucks, and no instrumented run is on record for this version"
+      },
+      "top": {
+       "na": "No figure published by Ford"
+      },
+      "mpg": {
+       "combined": 23,
+       "city": 21,
+       "hwy": 26,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/4788.shtml",
+       "note": "EPA combined, 1988, 2.3-liter, 5-speed manual, rear-wheel drive"
       }
+     },
+     {
+      "name": "2.9-liter V6, automatic, 4x4",
+      "detail": "140 hp; 1986–1992",
+      "specsFor": "1988 Ford Ranger, 2.9-liter V6, 4-speed automatic, 4-wheel drive, US market (EPA figure)",
+      "power": {
+       "hp": 140,
+       "note": "2.9-liter V6, 1986–1990 (145 hp for 1991–1992)",
+       "src": "https://en.wikipedia.org/wiki/Ford_Ranger_(Americas)"
+      },
+      "weight": {
+       "kg": 1437,
+       "lb": 3168,
+       "note": "1990 four-wheel drive; the 2-wheel-drive long bed is 2,857 lb",
+       "src": "https://www.edmunds.com/ford/ranger/1990/features-specs/"
+      },
+      "zero60": {
+       "na": "Ford did not quote 0-60 times for its trucks, and no instrumented run is on record for this version"
+      },
+      "top": {
+       "na": "No figure published by Ford"
+      },
+      "mpg": {
+       "combined": 17,
+       "city": 15,
+       "hwy": 20,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/4818.shtml",
+       "note": "EPA combined, 1988, 2.9-liter V6, automatic, 4-wheel drive"
+      }
+     }
     ],
     "predecessor": null,
     "successor": {"name": "Ford Ranger (second generation)", "id": "ford-ranger-2nd-gen"},
@@ -27757,66 +27772,72 @@ const CARS = [
     "mpg": {"combined": 17, "city": 15, "hwy": 20, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/feg/noframes/12205.shtml", "note": "EPA combined, 1995, 4.0-liter V6, 4-speed automatic, rear-wheel drive"},
     "built": {"count": 1581202, "approx": true, "note": "Sold in the US, 1993–1997 calendar years", "src": "https://en.wikipedia.org/wiki/Ford_Ranger_(Americas)"},
     "versions": [
-      {
-        "name": "4.0-liter V6",
-        "detail": "160 hp"
+     {
+      "name": "4.0-liter V6",
+      "detail": "160 hp"
+     },
+     {
+      "name": "2.3-liter 4-cylinder, 5-speed manual",
+      "detail": "98 hp, 112 hp from 1995",
+      "specsFor": "1995 Ford Ranger, 2.3-liter, 5-speed manual, rear-wheel drive, US market (EPA figure)",
+      "power": {
+       "hp": 112,
+       "note": "2.3-liter 4-cylinder, 1995–1997 (98 hp for 1993–1994)",
+       "src": "https://en.wikipedia.org/wiki/Ford_Ranger_(Americas)"
       },
-      {
-        "name": "2.3-liter 4-cylinder, 5-speed manual",
-        "detail": "98 hp, 112 hp from 1995",
-        "specsFor": "1995 Ford Ranger, 2.3-liter, 5-speed manual, rear-wheel drive, US market (EPA figure)",
-        "power": {
-          "hp": 112,
-          "note": "2.3-liter 4-cylinder, 1995–1997 (98 hp for 1993–1994)",
-          "src": "https://en.wikipedia.org/wiki/Ford_Ranger_(Americas)"
-        },
-        "weight": {
-          "na": "No figure on record"
-        },
-        "zero60": {
-          "na": "No test on record"
-        },
-        "top": {
-          "na": "No figure published by Ford"
-        },
-        "mpg": {
-          "combined": 22,
-          "city": 20,
-          "hwy": 26,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/12202.shtml",
-          "note": "EPA combined, 1995, 2.3-liter, 5-speed manual, rear-wheel drive"
-        }
+      "weight": {
+       "kg": 1328,
+       "lb": 2927,
+       "note": "1993-97 regular cab",
+       "src": "https://www.therangerstation.com/tech/ford-ranger-dimensions/"
       },
-      {
-        "name": "3.0-liter V6",
-        "detail": "140 to 145 hp",
-        "specsFor": "1995 Ford Ranger, 3.0-liter V6, 5-speed manual, rear-wheel drive, US market (EPA figure)",
-        "power": {
-          "hp": 145,
-          "note": "3.0-liter V6, 1995–1997 (140 hp for 1993–1994)",
-          "src": "https://en.wikipedia.org/wiki/Ford_Ranger_(Americas)"
-        },
-        "weight": {
-          "na": "No figure on record"
-        },
-        "zero60": {
-          "na": "No test on record"
-        },
-        "top": {
-          "na": "No figure published by Ford"
-        },
-        "mpg": {
-          "combined": 19,
-          "city": 17,
-          "hwy": 23,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/12204.shtml",
-          "note": "EPA combined, 1995, 3.0-liter V6, 5-speed manual, rear-wheel drive"
-        }
+      "zero60": {
+       "na": "Ford did not quote 0-60 times for its trucks, and no instrumented run is on record for this version"
+      },
+      "top": {
+       "na": "No figure published by Ford"
+      },
+      "mpg": {
+       "combined": 22,
+       "city": 20,
+       "hwy": 26,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/12202.shtml",
+       "note": "EPA combined, 1995, 2.3-liter, 5-speed manual, rear-wheel drive"
       }
+     },
+     {
+      "name": "3.0-liter V6",
+      "detail": "140 to 145 hp",
+      "specsFor": "1995 Ford Ranger, 3.0-liter V6, 5-speed manual, rear-wheel drive, US market (EPA figure)",
+      "power": {
+       "hp": 145,
+       "note": "3.0-liter V6, 1995–1997 (140 hp for 1993–1994)",
+       "src": "https://en.wikipedia.org/wiki/Ford_Ranger_(Americas)"
+      },
+      "weight": {
+       "kg": 1450,
+       "lb": 3197,
+       "note": "1993-97 extended cab 4x4",
+       "src": "https://www.therangerstation.com/tech/ford-ranger-dimensions/"
+      },
+      "zero60": {
+       "na": "Ford did not quote 0-60 times for its trucks, and no instrumented run is on record for this version"
+      },
+      "top": {
+       "na": "No figure published by Ford"
+      },
+      "mpg": {
+       "combined": 19,
+       "city": 17,
+       "hwy": 23,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/12204.shtml",
+       "note": "EPA combined, 1995, 3.0-liter V6, 5-speed manual, rear-wheel drive"
+      }
+     }
     ],
     "predecessor": {"name": "Ford Ranger (first generation)", "id": "ford-ranger-1st-gen"},
     "successor": {"name": "Ford Ranger (third generation)", "id": "ford-ranger-3rd-gen"},
@@ -27863,38 +27884,41 @@ const CARS = [
     "mpg": {"combined": 16, "city": 15, "hwy": 18, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/feg/noframes/30712.shtml", "note": "EPA combined, 2011, 4.0-liter V6, automatic, 4-wheel drive"},
     "built": {"count": 2423735, "approx": true, "note": "Sold in the US, 1998–2012 calendar years; the last were fleet-only 2012 models", "src": "https://en.wikipedia.org/wiki/Ford_Ranger_(Americas)"},
     "versions": [
-      {
-        "name": "4.0-liter V6, automatic, 4x4",
-        "detail": "207 hp from 2001"
+     {
+      "name": "4.0-liter V6, automatic, 4x4",
+      "detail": "207 hp from 2001"
+     },
+     {
+      "name": "2.3-liter 4-cylinder, 5-speed manual",
+      "detail": "135 hp, 143 hp from 2004",
+      "specsFor": "2011 Ford Ranger, 2.3-liter, 5-speed manual, rear-wheel drive, US market (EPA figure)",
+      "power": {
+       "hp": 143,
+       "note": "2.3-liter 4-cylinder, 154 lb-ft, 2004–2011",
+       "src": "https://en.wikipedia.org/wiki/Ford_Ranger_(Americas)"
       },
-      {
-        "name": "2.3-liter 4-cylinder, 5-speed manual",
-        "detail": "135 hp, 143 hp from 2004",
-        "specsFor": "2011 Ford Ranger, 2.3-liter, 5-speed manual, rear-wheel drive, US market (EPA figure)",
-        "power": {
-          "hp": 143,
-          "note": "2.3-liter 4-cylinder, 154 lb-ft, 2004–2011",
-          "src": "https://en.wikipedia.org/wiki/Ford_Ranger_(Americas)"
-        },
-        "weight": {
-          "na": "No figure on record"
-        },
-        "zero60": {
-          "na": "No test on record"
-        },
-        "top": {
-          "na": "No figure published by Ford"
-        },
-        "mpg": {
-          "combined": 24,
-          "city": 22,
-          "hwy": 27,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/30706.shtml",
-          "note": "EPA combined, 2011, 2.3-liter, 5-speed manual, rear-wheel drive"
-        }
+      "weight": {
+       "kg": 1366,
+       "lb": 3010,
+       "note": "1998-2011 regular cab",
+       "src": "https://www.therangerstation.com/tech/ford-ranger-dimensions/"
+      },
+      "zero60": {
+       "na": "Ford did not quote 0-60 times for its trucks, and no instrumented run is on record for this version"
+      },
+      "top": {
+       "na": "No figure published by Ford"
+      },
+      "mpg": {
+       "combined": 24,
+       "city": 22,
+       "hwy": 27,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/30706.shtml",
+       "note": "EPA combined, 2011, 2.3-liter, 5-speed manual, rear-wheel drive"
       }
+     }
     ],
     "predecessor": {"name": "Ford Ranger (second generation)", "id": "ford-ranger-2nd-gen"},
     "successor": {"name": "Ford Ranger (fourth generation)", "id": "ford-ranger-4th-gen"},
@@ -27943,72 +27967,75 @@ const CARS = [
     "mpg": {"combined": 23, "city": 21, "hwy": 26, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/feg/noframes/41168.shtml", "note": "EPA combined, 2019, rear-wheel drive (4-wheel drive: 22)"},
     "built": {"count": 375151, "approx": true, "note": "Sold in the US, 2019–2023 calendar years; the last months include early 2024 models", "src": "https://en.wikipedia.org/wiki/Ford_Ranger_(Americas)"},
     "versions": [
-      {
-        "name": "SuperCab, rear-wheel drive",
-        "detail": "6-foot bed"
+     {
+      "name": "SuperCab, rear-wheel drive",
+      "detail": "6-foot bed"
+     },
+     {
+      "name": "SuperCrew, 4x4",
+      "detail": "5-foot bed",
+      "specsFor": "2019 Ford Ranger XLT FX4 SuperCrew, 4-wheel drive, US market (Car and Driver test)",
+      "power": {
+       "hp": 270,
+       "note": "2.3-liter turbo 4-cylinder, 310 lb-ft",
+       "src": "https://en.wikipedia.org/wiki/Ford_Ranger_(Americas)"
       },
-      {
-        "name": "SuperCrew, 4x4",
-        "detail": "5-foot bed",
-        "specsFor": "2019 Ford Ranger XLT FX4 SuperCrew, 4-wheel drive, US market (Car and Driver test)",
-        "power": {
-          "hp": 270,
-          "note": "2.3-liter turbo 4-cylinder, 310 lb-ft",
-          "src": "https://en.wikipedia.org/wiki/Ford_Ranger_(Americas)"
-        },
-        "weight": {
-          "kg": 2014,
-          "lb": 4441,
-          "note": "Test weight, 2019 XLT FX4 SuperCrew",
-          "src": "https://www.0-60specs.com/ford/ranger-0-60-times"
-        },
-        "zero60": {
-          "sec": 6.5,
-          "kind": "tested",
-          "note": "Car and Driver test, 2019 XLT FX4 SuperCrew",
-          "src": "https://www.0-60specs.com/ford/ranger-0-60-times"
-        },
-        "top": {
-          "na": "No figure published by Ford"
-        },
-        "mpg": {
-          "combined": 22,
-          "city": 20,
-          "hwy": 24,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/41169.shtml",
-          "note": "EPA combined, 2019, 4-wheel drive"
-        }
+      "weight": {
+       "kg": 2014,
+       "lb": 4441,
+       "note": "Test weight, 2019 XLT FX4 SuperCrew",
+       "src": "https://www.0-60specs.com/ford/ranger-0-60-times"
       },
-      {
-        "name": "Tremor",
-        "detail": "2021–2023 off-road package",
-        "specsFor": "2021 Ford Ranger Tremor, 4-wheel drive, US market (EPA figure)",
-        "power": {
-          "hp": 270,
-          "note": "2.3-liter turbo 4-cylinder, 310 lb-ft",
-          "src": "https://en.wikipedia.org/wiki/Ford_Ranger_(Americas)"
-        },
-        "weight": {
-          "na": "No figure on record"
-        },
-        "zero60": {
-          "na": "No test on record"
-        },
-        "top": {
-          "na": "No figure published by Ford"
-        },
-        "mpg": {
-          "combined": 19,
-          "city": 19,
-          "hwy": 19,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/43617.shtml",
-          "note": "EPA combined, 2021 Tremor"
-        }
+      "zero60": {
+       "sec": 6.5,
+       "kind": "tested",
+       "note": "Car and Driver test, 2019 XLT FX4 SuperCrew",
+       "src": "https://www.0-60specs.com/ford/ranger-0-60-times"
+      },
+      "top": {
+       "na": "No figure published by Ford"
+      },
+      "mpg": {
+       "combined": 22,
+       "city": 20,
+       "hwy": 24,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/41169.shtml",
+       "note": "EPA combined, 2019, 4-wheel drive"
       }
+     },
+     {
+      "name": "Tremor",
+      "detail": "2021–2023 off-road package",
+      "specsFor": "2021 Ford Ranger Tremor, 4-wheel drive, US market (EPA figure)",
+      "power": {
+       "hp": 270,
+       "note": "2.3-liter turbo 4-cylinder, 310 lb-ft",
+       "src": "https://en.wikipedia.org/wiki/Ford_Ranger_(Americas)"
+      },
+      "weight": {
+       "kg": 2014,
+       "lb": 4441,
+       "note": "Crew cab four-wheel drive; the rear-drive crew cab is 4,232 lb",
+       "src": "https://www.autopadre.com/vehicle-weight/ford-ranger"
+      },
+      "zero60": {
+       "na": "Ford did not quote 0-60 times for its trucks, and no instrumented run is on record for this version"
+      },
+      "top": {
+       "na": "No figure published by Ford"
+      },
+      "mpg": {
+       "combined": 19,
+       "city": 19,
+       "hwy": 19,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/43617.shtml",
+       "note": "EPA combined, 2021 Tremor"
+      }
+     }
     ],
     "predecessor": {"name": "Ford Ranger (third generation)", "id": "ford-ranger-3rd-gen"},
     "successor": {"name": "Ford Ranger (fifth generation)", "id": "ford-ranger-5th-gen"},
@@ -28512,98 +28539,101 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Ford_Mustang_(third_generation)"
     },
     "versions": [
-      {
-        "name": "5.0-liter V8, 5-speed manual",
-        "detail": "225 hp from 1987"
+     {
+      "name": "5.0-liter V8, 5-speed manual",
+      "detail": "225 hp from 1987"
+     },
+     {
+      "name": "2.3-liter 4-cylinder, 5-speed manual",
+      "detail": "The base engine",
+      "specsFor": "1987 Ford Mustang LX, 2.3-liter 4-cylinder, 5-speed manual, US market (EPA figure)",
+      "power": {
+       "na": "The Lima four was rerated almost yearly through the Fox run, from 88 to 105 hp, with no single figure"
       },
-      {
-        "name": "2.3-liter 4-cylinder, 5-speed manual",
-        "detail": "The base engine",
-        "specsFor": "1987 Ford Mustang LX, 2.3-liter 4-cylinder, 5-speed manual, US market (EPA figure)",
-        "power": {
-          "na": "No figure on record"
-        },
-        "weight": {
-          "na": "No figure on record"
-        },
-        "zero60": {
-          "na": "No test on record"
-        },
-        "top": {
-          "na": "No figure published by Ford"
-        },
-        "mpg": {
-          "combined": 24,
-          "city": 22,
-          "hwy": 28,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/3030.shtml",
-          "note": "EPA combined, 1987, 2.3-liter, 5-speed manual"
-        }
+      "weight": {
+       "kg": 1236,
+       "lb": 2724,
+       "note": "1987 coupe; the hatchback is 2,782 lb",
+       "src": "https://en.wikipedia.org/wiki/Ford_Mustang_(third_generation)"
       },
-      {
-        "name": "1982 GT",
-        "detail": "The high-output 5.0 returns; 157 hp",
-        "specsFor": "1982 Ford Mustang GT hatchback, 5.0-liter V8, 4-speed manual, US market (Car and Driver test)",
-        "power": {
-          "hp": 157,
-          "note": "5.0-liter V8, 1982",
-          "src": "https://www.0-60specs.com/ford/mustang-0-60-times"
-        },
-        "weight": {
-          "kg": 1361,
-          "lb": 3000,
-          "note": "Test weight, 1982 GT",
-          "src": "https://www.0-60specs.com/ford/mustang-0-60-times"
-        },
-        "zero60": {
-          "sec": 8.1,
-          "kind": "tested",
-          "note": "Car and Driver test, 1982 GT",
-          "src": "https://www.0-60specs.com/ford/mustang-0-60-times"
-        },
-        "top": {
-          "na": "No figure published by Ford"
-        },
-        "mpg": {
-          "na": "fueleconomy.gov starts with 1984 models"
-        }
+      "zero60": {
+       "na": "No instrumented run on record for the 4-cylinder Fox Mustang"
       },
-      {
-        "name": "1993 SVT Cobra",
-        "detail": "235 hp; the first SVT Mustang",
-        "specsFor": "1993 Ford Mustang SVT Cobra, 5-speed manual, US market (Car and Driver test)",
-        "power": {
-          "hp": 235,
-          "note": "5.0-liter V8",
-          "src": "https://www.0-60specs.com/ford/mustang-0-60-times"
-        },
-        "weight": {
-          "kg": 1519,
-          "lb": 3348,
-          "note": "Test weight, 1993 SVT Cobra",
-          "src": "https://www.0-60specs.com/ford/mustang-0-60-times"
-        },
-        "zero60": {
-          "sec": 5.6,
-          "kind": "tested",
-          "note": "Car and Driver test, 1993 SVT Cobra",
-          "src": "https://www.0-60specs.com/ford/mustang-0-60-times"
-        },
-        "top": {
-          "na": "No figure published by Ford"
-        },
-        "mpg": {
-          "combined": 17,
-          "city": 15,
-          "hwy": 22,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/9755.shtml",
-          "note": "EPA combined, 1993 Mustang, 5.0-liter V8, 5-speed manual"
-        }
+      "top": {
+       "na": "No figure published by Ford"
+      },
+      "mpg": {
+       "combined": 24,
+       "city": 22,
+       "hwy": 28,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/3030.shtml",
+       "note": "EPA combined, 1987, 2.3-liter, 5-speed manual"
       }
+     },
+     {
+      "name": "1982 GT",
+      "detail": "The high-output 5.0 returns; 157 hp",
+      "specsFor": "1982 Ford Mustang GT hatchback, 5.0-liter V8, 4-speed manual, US market (Car and Driver test)",
+      "power": {
+       "hp": 157,
+       "note": "5.0-liter V8, 1982",
+       "src": "https://www.0-60specs.com/ford/mustang-0-60-times"
+      },
+      "weight": {
+       "kg": 1361,
+       "lb": 3000,
+       "note": "Test weight, 1982 GT",
+       "src": "https://www.0-60specs.com/ford/mustang-0-60-times"
+      },
+      "zero60": {
+       "sec": 8.1,
+       "kind": "tested",
+       "note": "Car and Driver test, 1982 GT",
+       "src": "https://www.0-60specs.com/ford/mustang-0-60-times"
+      },
+      "top": {
+       "na": "No figure published by Ford"
+      },
+      "mpg": {
+       "na": "fueleconomy.gov starts with 1984 models"
+      }
+     },
+     {
+      "name": "1993 SVT Cobra",
+      "detail": "235 hp; the first SVT Mustang",
+      "specsFor": "1993 Ford Mustang SVT Cobra, 5-speed manual, US market (Car and Driver test)",
+      "power": {
+       "hp": 235,
+       "note": "5.0-liter V8",
+       "src": "https://www.0-60specs.com/ford/mustang-0-60-times"
+      },
+      "weight": {
+       "kg": 1519,
+       "lb": 3348,
+       "note": "Test weight, 1993 SVT Cobra",
+       "src": "https://www.0-60specs.com/ford/mustang-0-60-times"
+      },
+      "zero60": {
+       "sec": 5.6,
+       "kind": "tested",
+       "note": "Car and Driver test, 1993 SVT Cobra",
+       "src": "https://www.0-60specs.com/ford/mustang-0-60-times"
+      },
+      "top": {
+       "na": "No figure published by Ford"
+      },
+      "mpg": {
+       "combined": 17,
+       "city": 15,
+       "hwy": 22,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/9755.shtml",
+       "note": "EPA combined, 1993 Mustang, 5.0-liter V8, 5-speed manual"
+      }
+     }
     ],
     "predecessor": {
       "name": "Ford Mustang (second generation)",
@@ -30389,38 +30419,38 @@ const CARS = [
       "na": "Ford hasn't published a total"
     },
     "versions": [
-      {
-        "name": "Tremec 6-speed manual",
-        "detail": "From the GT350"
+     {
+      "name": "Tremec 6-speed manual",
+      "detail": "From the GT350"
+     },
+     {
+      "name": "10-speed automatic",
+      "detail": "480 hp",
+      "specsFor": "2021 Ford Mustang Mach 1, 10-speed automatic, US market (EPA figure)",
+      "power": {
+       "hp": 480,
+       "note": "5.0-liter V8, 420 lb-ft",
+       "src": "https://www.0-60specs.com/ford/mustang-0-60-times"
       },
-      {
-        "name": "10-speed automatic",
-        "detail": "480 hp",
-        "specsFor": "2021 Ford Mustang Mach 1, 10-speed automatic, US market (EPA figure)",
-        "power": {
-          "hp": 480,
-          "note": "5.0-liter V8, 420 lb-ft",
-          "src": "https://www.0-60specs.com/ford/mustang-0-60-times"
-        },
-        "weight": {
-          "na": "No figure on record"
-        },
-        "zero60": {
-          "na": "No test on record"
-        },
-        "top": {
-          "na": "No figure published by Ford"
-        },
-        "mpg": {
-          "combined": 18,
-          "city": 15,
-          "hwy": 23,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/43610.shtml",
-          "note": "EPA combined, 2021, 10-speed automatic"
-        }
+      "weight": {
+       "na": "Ford published no separate figure for the automatic; the manual car is the card figure"
+      },
+      "zero60": {
+       "na": "No instrumented run on record for the automatic Mach 1"
+      },
+      "top": {
+       "na": "No figure published by Ford"
+      },
+      "mpg": {
+       "combined": 18,
+       "city": 15,
+       "hwy": 23,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/43610.shtml",
+       "note": "EPA combined, 2021, 10-speed automatic"
       }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -30739,104 +30769,104 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Ford_Mustang_Mach-E"
     },
     "versions": [
-      {
-        "name": "Extended range, all-wheel drive",
-        "detail": "346 hp for 2021; 300-mile EPA range for 2024–2026"
+     {
+      "name": "Extended range, all-wheel drive",
+      "detail": "346 hp for 2021; 300-mile EPA range for 2024–2026"
+     },
+     {
+      "name": "Standard range, rear-wheel drive",
+      "detail": "2026 Select: 264 hp, 260-mile range",
+      "specsFor": "2026 Ford Mustang Mach-E Select, standard range, rear-wheel drive, US market (Car and Driver test)",
+      "power": {
+       "hp": 264,
+       "note": "Standard range, rear-wheel drive, 387 lb-ft, 2026",
+       "src": "https://www.ford.com/suvs/mach-e/"
       },
-      {
-        "name": "Standard range, rear-wheel drive",
-        "detail": "2026 Select: 264 hp, 260-mile range",
-        "specsFor": "2026 Ford Mustang Mach-E Select, standard range, rear-wheel drive, US market (Car and Driver test)",
-        "power": {
-          "hp": 264,
-          "note": "Standard range, rear-wheel drive, 387 lb-ft, 2026",
-          "src": "https://www.ford.com/suvs/mach-e/"
-        },
-        "weight": {
-          "kg": 2096,
-          "lb": 4620,
-          "note": "Test weight, 2026 Select",
-          "src": "https://www.0-60specs.com/ford/mustang-mach-e-0-60-times"
-        },
-        "zero60": {
-          "sec": 5.6,
-          "kind": "tested",
-          "note": "Car and Driver test, 2026 Select",
-          "src": "https://www.0-60specs.com/ford/mustang-mach-e-0-60-times"
-        },
-        "top": {
-          "na": "No figure published by Ford"
-        },
-        "mpg": {
-          "combined": 107,
-          "city": 111,
-          "hwy": 103,
-          "unit": "MPGe",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/50204.shtml",
-          "note": "EPA combined, 2026, standard range, rear-wheel drive; 260-mile range"
-        }
+      "weight": {
+       "kg": 2096,
+       "lb": 4620,
+       "note": "Test weight, 2026 Select",
+       "src": "https://www.0-60specs.com/ford/mustang-mach-e-0-60-times"
       },
-      {
-        "name": "Extended range, rear-wheel drive",
-        "detail": "The longest range: 320 miles for 2024–2026",
-        "specsFor": "2026 Ford Mustang Mach-E Premium, extended range, rear-wheel drive, US market (EPA figure)",
-        "power": {
-          "na": "No figure on record"
-        },
-        "weight": {
-          "na": "No figure on record"
-        },
-        "zero60": {
-          "na": "No test on record"
-        },
-        "top": {
-          "na": "No figure published by Ford"
-        },
-        "mpg": {
-          "combined": 110,
-          "city": 115,
-          "hwy": 104,
-          "unit": "MPGe",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/50205.shtml",
-          "note": "EPA combined, 2026, extended range, rear-wheel drive; 320-mile range"
-        }
+      "zero60": {
+       "sec": 5.6,
+       "kind": "tested",
+       "note": "Car and Driver test, 2026 Select",
+       "src": "https://www.0-60specs.com/ford/mustang-mach-e-0-60-times"
       },
-      {
-        "name": "California Route 1",
-        "detail": "Extended range, built for efficiency",
-        "specsFor": "2021 Ford Mustang Mach-E California Route 1, extended range, rear-wheel drive, US market (Motor Trend test)",
-        "power": {
-          "hp": 290,
-          "note": "Extended range, rear-wheel drive, 2021",
-          "src": "https://en.wikipedia.org/wiki/Ford_Mustang_Mach-E"
-        },
-        "weight": {
-          "kg": 1987,
-          "lb": 4380,
-          "note": "Test weight, 2021 California Route 1",
-          "src": "https://www.0-60specs.com/ford/mustang-mach-e-0-60-times"
-        },
-        "zero60": {
-          "sec": 6.3,
-          "kind": "tested",
-          "note": "Motor Trend test, 2021 California Route 1 (no Car and Driver test on record)",
-          "src": "https://www.0-60specs.com/ford/mustang-mach-e-0-60-times"
-        },
-        "top": {
-          "na": "No figure published by Ford"
-        },
-        "mpg": {
-          "combined": 101,
-          "city": 108,
-          "hwy": 94,
-          "unit": "MPGe",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/43683.shtml",
-          "note": "EPA combined, 2021 California Route 1; 305-mile range"
-        }
+      "top": {
+       "na": "No figure published by Ford"
+      },
+      "mpg": {
+       "combined": 107,
+       "city": 111,
+       "hwy": 103,
+       "unit": "MPGe",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/50204.shtml",
+       "note": "EPA combined, 2026, standard range, rear-wheel drive; 260-mile range"
       }
+     },
+     {
+      "name": "Extended range, rear-wheel drive",
+      "detail": "The longest range: 320 miles for 2024–2026",
+      "specsFor": "2026 Ford Mustang Mach-E Premium, extended range, rear-wheel drive, US market (EPA figure)",
+      "power": {
+       "na": "Ford rerated the extended-range rear-drive car across model years and published no single figure"
+      },
+      "weight": {
+       "na": "No separate curb weight on record for this battery and drive combination"
+      },
+      "zero60": {
+       "na": "No instrumented run on record for the extended-range rear-drive car"
+      },
+      "top": {
+       "na": "No figure published by Ford"
+      },
+      "mpg": {
+       "combined": 110,
+       "city": 115,
+       "hwy": 104,
+       "unit": "MPGe",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/50205.shtml",
+       "note": "EPA combined, 2026, extended range, rear-wheel drive; 320-mile range"
+      }
+     },
+     {
+      "name": "California Route 1",
+      "detail": "Extended range, built for efficiency",
+      "specsFor": "2021 Ford Mustang Mach-E California Route 1, extended range, rear-wheel drive, US market (Motor Trend test)",
+      "power": {
+       "hp": 290,
+       "note": "Extended range, rear-wheel drive, 2021",
+       "src": "https://en.wikipedia.org/wiki/Ford_Mustang_Mach-E"
+      },
+      "weight": {
+       "kg": 1987,
+       "lb": 4380,
+       "note": "Test weight, 2021 California Route 1",
+       "src": "https://www.0-60specs.com/ford/mustang-mach-e-0-60-times"
+      },
+      "zero60": {
+       "sec": 6.3,
+       "kind": "tested",
+       "note": "Motor Trend test, 2021 California Route 1 (no Car and Driver test on record)",
+       "src": "https://www.0-60specs.com/ford/mustang-mach-e-0-60-times"
+      },
+      "top": {
+       "na": "No figure published by Ford"
+      },
+      "mpg": {
+       "combined": 101,
+       "city": 108,
+       "hwy": 94,
+       "unit": "MPGe",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/43683.shtml",
+       "note": "EPA combined, 2021 California Route 1; 305-mile range"
+      }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -33054,7 +33084,7 @@ const CARS = [
       "src": "https://www.stuttcars.com/porsche-cayenne-s-transsyberia-2009-2011/"
     },
     "weight": {
-      "na": "No figure on record"
+     "na": "A 285-car homologation special stripped for rally use: Porsche published no curb weight"
     },
     "zero60": {
       "sec": 6.1,
@@ -34510,22 +34540,33 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Delahaye_135"
     },
     "versions": [
-      {
-        "name": "135",
-        "detail": "1935 on; 3.2-liter"
-      },
-      {
-        "name": "135 M",
-        "detail": "3.6-liter"
-      },
-      {
-        "name": "135 MS",
-        "detail": "The sporting twin-carburetor cars, up to about 145 hp"
-      },
-      {
-        "name": "135 CS",
-        "detail": "Competition; won Le Mans in 1938"
+     {
+      "name": "135",
+      "detail": "1935 on; 3.2-liter"
+     },
+     {
+      "name": "135 M",
+      "detail": "3.6-liter",
+      "power": {
+       "na": "Delahaye rated the 3.6-liter 135 M by carburetion rather than as one figure, from about 90 to 115 hp"
       }
+     },
+     {
+      "name": "135 MS",
+      "detail": "The sporting twin-carburetor cars, up to about 145 hp",
+      "power": {
+       "hp": 145,
+       "note": "The twin-carburetor sporting cars, up to about 145 hp",
+       "src": "https://en.wikipedia.org/wiki/Delahaye_135"
+      }
+     },
+     {
+      "name": "135 CS",
+      "detail": "Competition; won Le Mans in 1938",
+      "power": {
+       "na": "A works racing car rather than a catalogued model: output was retuned race by race; the 1938 Le Mans winner was built to no catalogue specification"
+      }
+     }
     ],
     "predecessor": null,
     "successor": {
@@ -34964,10 +35005,19 @@ const CARS = [
        "hp": 370,
        "note": "375 PS DIN"
       },
-      "weight": null,
-      "zero60": null,
+      "weight": {
+       "kg": 1300,
+       "lb": 2867,
+       "note": "Kerb weight, the lightest Countach; the card figure of 3,263 lb is the LP500 S",
+       "src": "https://en.wikipedia.org/wiki/Lamborghini_Countach"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for the LP400; the LP400 S ran 6.0 sec"
+      },
       "top": null,
-      "mpg": null,
+      "mpg": {
+       "na": "No EPA rating: fueleconomy.gov begins with the 1984 model year"
+      },
       "detail": "1974–1978; 157 built; the purest shape, with the periscope mirror tunnel"
      },
      {
@@ -35242,17 +35292,38 @@ const CARS = [
       "src": "https://newsroom.bugatti.com/press-releases/bugatti-eb-110-legend-the-first-modern-super-sports-car"
     },
     "versions": [
-      {
-        "name": "EB110 GT",
-        "built": {"count": 96, "note": "Bugatti's retrospective"},
-        "detail": "1991–1995; 96 built; 553 hp"
+     {
+      "name": "EB110 GT",
+      "built": {
+       "count": 96,
+       "note": "Bugatti's retrospective"
       },
-      {
-        "name": "EB110 Super Sport",
-        "built": {"count": 32, "note": "Bugatti's retrospective"},
-        "power": {"hp": 603, "note": "Bugatti's retrospective figure"},
-        "detail": "1992–1995; 32 built; about 603 hp and 150 kg lighter"
+      "detail": "1991–1995; 96 built; 553 hp"
+     },
+     {
+      "name": "EB110 Super Sport",
+      "built": {
+       "count": 32,
+       "note": "Bugatti's retrospective"
+      },
+      "power": {
+       "hp": 603,
+       "note": "Bugatti's retrospective figure"
+      },
+      "detail": "1992–1995; 32 built; about 603 hp and 150 kg lighter",
+      "weight": {
+       "kg": 1570,
+       "lb": 3461,
+       "note": "About 150 kg under the standard car",
+       "src": "https://en.wikipedia.org/wiki/Bugatti_EB110"
+      },
+      "zero60": {
+       "sec": 3.2,
+       "kind": "claimed",
+       "note": "About 603 hp against the standard car’s 553",
+       "src": "https://en.wikipedia.org/wiki/Bugatti_EB110"
       }
+     }
     ],
     "predecessor": null,
     "successor": {
@@ -35558,7 +35629,9 @@ const CARS = [
        "kg": 1540,
        "lb": 3395
       },
-      "zero60": null,
+      "zero60": {
+       "na": "No instrumented run sourced for the base GT-R; Nissan held to the gentlemen’s 276-hp figure and published no time"
+      },
       "top": {
        "mph": 155,
        "kind": "claimed",
@@ -35795,17 +35868,36 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/GMA_T.50"
     },
     "versions": [
-      {
-        "name": "T.50",
-        "built": {"count": 100},
-        "detail": "2022 on; 100 road cars; 6-speed H-pattern manual"
+     {
+      "name": "T.50",
+      "built": {
+       "count": 100
       },
-      {
-        "name": "T.50s Niki Lauda",
-        "built": {"count": 25},
-        "power": {"hp": 761, "note": "772 PS at 11,500 rpm"},
-        "detail": "25 track-only cars; 761 hp (772 PS), under 900 kg wet, paddle-shift sequential; no 0-60 published, since buyers choose their own gearing"
+      "detail": "2022 on; 100 road cars; 6-speed H-pattern manual"
+     },
+     {
+      "name": "T.50s Niki Lauda",
+      "built": {
+       "count": 25
+      },
+      "power": {
+       "hp": 761,
+       "note": "772 PS at 11,500 rpm"
+      },
+      "detail": "25 track-only cars; 761 hp (772 PS), under 900 kg wet, paddle-shift sequential; no 0-60 published, since buyers choose their own gearing",
+      "weight": {
+       "kg": 900,
+       "lb": 1984,
+       "note": "Under 900 kg wet, against 986 kg for the road car",
+       "src": "https://en.wikipedia.org/wiki/Gordon_Murray_Automotive_T.50"
+      },
+      "zero60": {
+       "na": "GMA published no 0-60 figure, since buyers choose their own gearing"
+      },
+      "mpg": {
+       "na": "Track-only and never certified, so no fuel-economy rating exists"
       }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -36455,7 +36547,9 @@ const CARS = [
        "hp": 102,
        "note": "4A-FE"
       },
-      "zero60": null,
+      "zero60": {
+       "na": "No instrumented run sourced for the base Prizm; the 130-hp GSi ran about 9.4 sec"
+      },
       "top": null,
       "detail": "102 hp 4A-FE; sedan or 5-door hatch"
      },
@@ -36653,27 +36747,61 @@ const CARS = [
       "src": "https://capricarclub.org.au/capriconv-i.php"
     },
     "versions": [
-      {
-        "name": "Capri",
-        "power": {"hp": 100, "note": "1.6 twin-cam, no turbo"},
-        "zero60": null,
-        "top": null,
-        "mpg": null,
-        "detail": "100 hp 1.6 twin-cam; the sensible one"
+     {
+      "name": "Capri",
+      "power": {
+       "hp": 100,
+       "note": "1.6 twin-cam, no turbo"
       },
-      {
-        "name": "XR2",
-        "power": {"hp": 132, "note": "Turbocharged B6T"},
-        "zero60": {"sec": 8.1, "kind": "tested", "note": "Period road test"},
-        "top": {"mph": 125, "kind": "claimed", "note": "Published figure"},
-        "mpg": {"combined": 23, "city": 21, "hwy": 26, "unit": "mpg", "kind": "epa", "note": "EPA, 1991 turbo 5-speed"},
-        "detail": "132 hp turbo, 5-speed only; 8.1 s to 60 and about 125 mph"
+      "zero60": {
+       "na": "No instrumented run sourced for the naturally aspirated car; the 132-hp turbo ran 8.1 sec"
       },
-      {
-        "name": "Barchetta and Clubsprint",
-        "power": {"hp": 132, "note": "The XR2 drivetrain renamed"},
-        "detail": "The 1993–1994 facelift's trim names"
+      "top": null,
+      "mpg": {
+       "na": "No separate EPA rating sourced for the naturally aspirated car; the turbo is rated 23 combined"
+      },
+      "detail": "100 hp 1.6 twin-cam; the sensible one"
+     },
+     {
+      "name": "XR2",
+      "power": {
+       "hp": 132,
+       "note": "Turbocharged B6T"
+      },
+      "zero60": {
+       "sec": 8.1,
+       "kind": "tested",
+       "note": "Period road test"
+      },
+      "top": {
+       "mph": 125,
+       "kind": "claimed",
+       "note": "Published figure"
+      },
+      "mpg": {
+       "combined": 23,
+       "city": 21,
+       "hwy": 26,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "EPA, 1991 turbo 5-speed"
+      },
+      "detail": "132 hp turbo, 5-speed only; 8.1 s to 60 and about 125 mph"
+     },
+     {
+      "name": "Barchetta and Clubsprint",
+      "power": {
+       "hp": 132,
+       "note": "The XR2 drivetrain renamed"
+      },
+      "detail": "The 1993–1994 facelift's trim names",
+      "zero60": {
+       "na": "Trim packages rather than engines: the 132-hp car runs 8.1 sec"
+      },
+      "mpg": {
+       "na": "No separate EPA rating: these were appearance and equipment packages"
       }
+     }
     ],
     "predecessor": {
       "name": "Mercury Capri (1979–1986)",
@@ -36746,20 +36874,32 @@ const CARS = [
       "src": "https://healeyclub.org/content.aspx?club_id=215328&module_id=241633"
     },
     "versions": [
-      {
-        "name": "1951 roadster",
-        "detail": "Panelcraft aluminum body, 125 hp 3.8"
+     {
+      "name": "1951 roadster",
+      "detail": "Panelcraft aluminum body, 125 hp 3.8"
+     },
+     {
+      "name": "1952–1954 Pinin Farina",
+      "power": {
+       "hp": 140,
+       "note": "4.1-liter from 1953; 125 before"
       },
-      {
-        "name": "1952–1954 Pinin Farina",
-        "power": {"hp": 140, "note": "4.1-liter from 1953; 125 before"},
-        "detail": "Steel body from Turin; 140 hp 4.1 from 1953"
-      },
-      {
-        "name": "Le Mans coupe",
-        "power": {"hp": 140, "note": "4.1-liter six"},
-        "detail": "1953–1954 closed car, named for the result"
+      "detail": "Steel body from Turin; 140 hp 4.1 from 1953",
+      "zero60": {
+       "na": "No instrumented period test sourced for the Pinin Farina cars"
       }
+     },
+     {
+      "name": "Le Mans coupe",
+      "power": {
+       "hp": 140,
+       "note": "4.1-liter six"
+      },
+      "detail": "1953–1954 closed car, named for the result",
+      "zero60": {
+       "na": "No instrumented period test sourced for the Le Mans coupe"
+      }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -36826,18 +36966,33 @@ const CARS = [
       "na": "Ford broke out no LTS totals"
     },
     "versions": [
-      {
-        "name": "Tracer",
-        "power": {"hp": 88, "note": "1.9-liter"},
-        "mpg": null,
-        "detail": "88 hp 1.9; basic transportation"
+     {
+      "name": "Tracer",
+      "power": {
+       "hp": 88,
+       "note": "1.9-liter"
       },
-      {
-        "name": "Tracer LTS",
-        "power": {"hp": 127, "note": "Mazda BP 1.8 twin-cam"},
-        "mpg": {"combined": 25, "city": 23, "hwy": 29, "unit": "mpg", "kind": "epa", "note": "EPA, 1993 5-speed"},
-        "detail": "127 hp Mazda 1.8 twin-cam, 4-wheel discs, 5-speed; the one to find"
-      }
+      "mpg": {
+       "na": "No separate EPA rating sourced for the base Tracer; the LTS is the car the card figure describes"
+      },
+      "detail": "88 hp 1.9; basic transportation"
+     },
+     {
+      "name": "Tracer LTS",
+      "power": {
+       "hp": 127,
+       "note": "Mazda BP 1.8 twin-cam"
+      },
+      "mpg": {
+       "combined": 25,
+       "city": 23,
+       "hwy": 29,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "EPA, 1993 5-speed"
+      },
+      "detail": "127 hp Mazda 1.8 twin-cam, 4-wheel discs, 5-speed; the one to find"
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -36920,9 +37075,13 @@ const CARS = [
        "hp": 275,
        "note": "Northstar, base tune"
       },
-      "zero60": null,
+      "zero60": {
+       "na": "No instrumented run sourced for the base Northstar; the 300-hp ETC ran 6.4 sec"
+      },
       "top": null,
-      "weight": null,
+      "weight": {
+       "na": "Cadillac published no separate figure for the 275-hp base car; the Touring Coupe is 3,814 lb"
+      },
       "detail": "275 hp Northstar from 1994; the softer car"
      },
      {
@@ -37458,21 +37617,49 @@ const CARS = [
       "na": "Saturn published no SC2-only totals"
     },
     "versions": [
-      {
-        "name": "SC2",
-        "detail": "124 hp DOHC; 8.0 s to 60 in Car and Driver's 1995 test"
+     {
+      "name": "SC2",
+      "detail": "124 hp DOHC; 8.0 s to 60 in Car and Driver's 1995 test"
+     },
+     {
+      "name": "SC1",
+      "power": {
+       "hp": 100,
+       "note": "SOHC"
       },
-      {
-        "name": "SC1",
-        "power": {"hp": 100, "note": "SOHC"},
-        "mpg": {"combined": 28, "city": 24, "hwy": 36, "unit": "mpg", "kind": "epa", "note": "EPA, 1995 SOHC 5-speed"},
-        "detail": "100 hp SOHC, from 1993; same body, softer tune"
+      "mpg": {
+       "combined": 28,
+       "city": 24,
+       "hwy": 36,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "EPA, 1995 SOHC 5-speed"
       },
-      {
-        "name": "3-door",
-        "power": {"hp": 124, "note": "DOHC"},
-        "detail": "From 1999, a hidden rear-hinged third door"
+      "detail": "100 hp SOHC, from 1993; same body, softer tune",
+      "weight": {
+       "na": "Saturn published no separate figure for the SC1; the SC2 is 2,586 lb"
+      },
+      "zero60": {
+       "na": "No instrumented run sourced for the 100-hp SOHC car"
       }
+     },
+     {
+      "name": "3-door",
+      "power": {
+       "hp": 124,
+       "note": "DOHC"
+      },
+      "detail": "From 1999, a hidden rear-hinged third door",
+      "weight": {
+       "na": "The third door added little: Saturn published no separate curb weight"
+      },
+      "zero60": {
+       "na": "No instrumented run sourced for the 3-door"
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for the 3-door"
+      }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -37670,34 +37857,72 @@ const CARS = [
       "src": "https://www.mustangattitude.com/mustang/1995saleen.shtml"
     },
     "versions": [
-      {
-        "name": "S351, 1994",
-        "built": {"count": 44},
-        "power": {"hp": 371, "note": "Naturally aspirated"},
-        "zero60": null,
-        "top": null,
-        "detail": "44 built; 371 hp naturally aspirated"
+     {
+      "name": "S351, 1994",
+      "built": {
+       "count": 44
       },
-      {
-        "name": "S351 R-code",
-        "built": {"count": 53, "note": "The 1995 R-codes"},
-        "power": {"hp": 480, "note": "Supercharged, 1995 rating"},
-        "detail": "Supercharged; 53 of the 126 1995 cars"
+      "power": {
+       "hp": 371,
+       "note": "Naturally aspirated"
       },
-      {
-        "name": "S351, 1997–1999",
-        "built": {"count": 128, "note": "40, 22 and 46 by year"},
-        "power": {"hp": 495, "note": "Supercharged; 490 lb-ft"},
-        "zero60": {"sec": 4.6, "kind": "estimated", "note": "Period estimates"},
-        "top": {"mph": 170, "kind": "claimed", "note": "Period claims"},
-        "detail": "All supercharged; 495 hp by 1999"
+      "zero60": {
+       "na": "No instrumented run sourced for the 1994 cars; Saleen built them in small numbers to order"
       },
-      {
-        "name": "SR",
-        "built": {"na": "A handful of race cars; registries differ"},
-        "power": {"hp": 480, "note": "Supercharged, race-prepared"},
-        "detail": "The race-prepared handful"
+      "top": null,
+      "detail": "44 built; 371 hp naturally aspirated"
+     },
+     {
+      "name": "S351 R-code",
+      "built": {
+       "count": 53,
+       "note": "The 1995 R-codes"
+      },
+      "power": {
+       "hp": 480,
+       "note": "Supercharged, 1995 rating"
+      },
+      "detail": "Supercharged; 53 of the 126 1995 cars",
+      "zero60": {
+       "na": "No instrumented run sourced for the supercharged R-code cars"
       }
+     },
+     {
+      "name": "S351, 1997–1999",
+      "built": {
+       "count": 128,
+       "note": "40, 22 and 46 by year"
+      },
+      "power": {
+       "hp": 495,
+       "note": "Supercharged; 490 lb-ft"
+      },
+      "zero60": {
+       "sec": 4.6,
+       "kind": "estimated",
+       "note": "Period estimates"
+      },
+      "top": {
+       "mph": 170,
+       "kind": "claimed",
+       "note": "Period claims"
+      },
+      "detail": "All supercharged; 495 hp by 1999"
+     },
+     {
+      "name": "SR",
+      "built": {
+       "na": "A handful of race cars; registries differ"
+      },
+      "power": {
+       "hp": 480,
+       "note": "Supercharged, race-prepared"
+      },
+      "detail": "The race-prepared handful",
+      "zero60": {
+       "na": "A race car built in single figures, with no published road test"
+      }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -37773,22 +37998,43 @@ const CARS = [
       "src": "https://www.classicandsportscar.com/en-nz/features/de-lorean-dmc-12-vs-bricklin-sv-1-fibreglass-heroes"
     },
     "versions": [
-      {
-        "name": "1974, AMC 360",
-        "power": {"hp": 220, "note": "AMC 360"},
-        "zero60": null,
-        "top": null,
-        "weight": null,
-        "detail": "220 hp, 4-speed available"
+     {
+      "name": "1974, AMC 360",
+      "power": {
+       "hp": 220,
+       "note": "AMC 360"
       },
-      {
-        "name": "1975, Ford 351",
-        "power": {"hp": 175, "note": "Ford 351 Windsor, net"},
-        "weight": {"kg": 1615, "lb": 3560},
-        "zero60": {"sec": 8.3, "kind": "tested", "note": "Period test"},
-        "top": {"mph": 118, "kind": "tested", "note": "Period test"},
-        "detail": "175 hp net, automatic only; the majority of cars"
-      }
+      "zero60": {
+       "na": "No instrumented run sourced for the 220-hp AMC 360 car"
+      },
+      "top": null,
+      "weight": {
+       "na": "Bricklin published no separate figure for the AMC-engined 1974 car; the 1975 Ford car is 3,560 lb"
+      },
+      "detail": "220 hp, 4-speed available"
+     },
+     {
+      "name": "1975, Ford 351",
+      "power": {
+       "hp": 175,
+       "note": "Ford 351 Windsor, net"
+      },
+      "weight": {
+       "kg": 1615,
+       "lb": 3560
+      },
+      "zero60": {
+       "sec": 8.3,
+       "kind": "tested",
+       "note": "Period test"
+      },
+      "top": {
+       "mph": 118,
+       "kind": "tested",
+       "note": "Period test"
+      },
+      "detail": "175 hp net, automatic only; the majority of cars"
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -38504,38 +38750,61 @@ const CARS = [
       "na": "Toyota published no US breakout"
     },
     "versions": [
-      {
-        "name": "SC400",
-        "detail": "4.0 V8; 250 hp, then 260, then 290",
-        "specsFor": "1992 SC400"
+     {
+      "name": "SC400",
+      "detail": "4.0 V8; 250 hp, then 260, then 290",
+      "specsFor": "1992 SC400"
+     },
+     {
+      "name": "SC300",
+      "detail": "3.0 Supra straight-6; a 5-speed manual until 1997",
+      "power": {
+       "hp": 225,
+       "note": "2JZ-GE"
       },
-      {
-        "name": "SC300",
-        "detail": "3.0 Supra straight-6; a 5-speed manual until 1997",
-        "power": {
-          "hp": 225,
-          "note": "2JZ-GE"
-        },
-        "mpg": {
-          "combined": 18,
-          "city": 16,
-          "hwy": 20,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/ws/rest/vehicle/8737",
-          "note": "EPA combined, 1992 automatic"
-        },
-        "zero60": null,
-        "top": null
+      "mpg": {
+       "combined": 18,
+       "city": 16,
+       "hwy": 20,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/ws/rest/vehicle/8737",
+       "note": "EPA combined, 1992 automatic"
       },
-      {
-        "name": "SC400, VVT-i",
-        "detail": "1998–2000; the final tune",
-        "power": {
-          "hp": 290,
-          "note": "VVT-i 1UZ-FE"
-        }
+      "zero60": {
+       "sec": 6.8,
+       "kind": "tested",
+       "note": "Published times for the 5-speed run from 6.6 to 7.4 sec; top speed 146 mph",
+       "src": "https://us.lexusownersclub.com/forums/topic/84-performance-specs/"
+      },
+      "top": null,
+      "weight": {
+       "kg": 1590,
+       "lb": 3506,
+       "note": "The manual car is listed at 3,495 lb",
+       "src": "https://www.edmunds.com/lexus/sc-300/1994/st-2883/features-specs/"
       }
+     },
+     {
+      "name": "SC400, VVT-i",
+      "detail": "1998–2000; the final tune",
+      "power": {
+       "hp": 290,
+       "note": "VVT-i 1UZ-FE"
+      },
+      "weight": {
+       "na": "Lexus published no separate figure for the VVT-i car; the SC400 is 3,694 lb"
+      },
+      "zero60": {
+       "sec": 6.8,
+       "kind": "tested",
+       "note": "260 hp and 270 lb-ft, quarter mile 15.3 sec, 149 mph",
+       "src": "https://us.lexusownersclub.com/forums/topic/84-performance-specs/"
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for the 1998-2000 VVT-i car; the SC400 is rated 18 combined"
+      }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -38698,33 +38967,58 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Mazda_MX-5_(NA)"
     },
     "versions": [
-      {
-        "name": "1.6",
-        "detail": "1989–1993; 116 hp",
-        "specsFor": "1990 Miata 1.6, 5-speed"
+     {
+      "name": "1.6",
+      "detail": "1989–1993; 116 hp",
+      "specsFor": "1990 Miata 1.6, 5-speed"
+     },
+     {
+      "name": "1.8",
+      "built": {
+       "na": "Within the 431,506 NA total; Mazda published no split by engine"
       },
-      {
-        "name": "1.8",
-        "built": {"na": "Within the 431,506 NA total; Mazda published no split by engine"},
-        "detail": "1994–1997; 128 hp, 133 from 1996",
-        "power": {
-          "hp": 128,
-          "note": "BP 1.8; 133 hp from 1996"
-        }
+      "detail": "1994–1997; 128 hp, 133 from 1996",
+      "power": {
+       "hp": 128,
+       "note": "BP 1.8; 133 hp from 1996"
       },
-      {
-        "name": "Monster Miata",
-        "built": {"na": "An aftermarket conversion; Monster Motorsports published no count"},
-        "detail": "Monster Motorsports' Ford 5.0 V8 conversion, San Diego, from the early 1990s; kit or turnkey",
-        "power": {
-          "hp": 225,
-          "note": "Stock Ford 5.0 HO; supercharged Mega Monsters ran to about 400"
-        },
-        "zero60": null,
-        "top": null,
-        "weight": null,
-        "mpg": null
+      "weight": {
+       "kg": 1040,
+       "lb": 2293,
+       "note": "1994 US car; the lighter European 1.8 is 2,183 lb",
+       "src": "https://forcar.org/car-specs/mazda/mx-5/"
+      },
+      "zero60": {
+       "sec": 7.9,
+       "kind": "estimated",
+       "note": "Quarter mile 16.3 sec",
+       "src": "https://www.automobile-catalog.com/car/1994/1641020/mazda_mx-5_1_8.html"
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for the 1.8; the 1.6 is rated 24 combined"
       }
+     },
+     {
+      "name": "Monster Miata",
+      "built": {
+       "na": "An aftermarket conversion; Monster Motorsports published no count"
+      },
+      "detail": "Monster Motorsports' Ford 5.0 V8 conversion, San Diego, from the early 1990s; kit or turnkey",
+      "power": {
+       "hp": 225,
+       "note": "Stock Ford 5.0 HO; supercharged Mega Monsters ran to about 400"
+      },
+      "zero60": {
+       "na": "Monster Motorsports published no instrumented figure, and results varied by build"
+      },
+      "top": null,
+      "weight": {
+       "na": "An aftermarket conversion, not a Mazda model: weight depended on which donor car and which kit"
+      },
+      "mpg": {
+       "na": "Never EPA-rated: the V8 conversion was sold as a kit or a turnkey car, not a certified model"
+      }
+     }
     ],
     "predecessor": null,
     "successor": {
@@ -38919,29 +39213,34 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Packard_Twin_Six"
     },
     "versions": [
-      {
-        "name": "First Series Twin Six",
-        "power": {"hp": 88, "note": "424 cu in, 1916"},
-        "zero60": null,
-        "top": null,
-        "detail": "1916–1923; 88 hp, about 35,000 built",
-        "specsFor": "1932 Twin Six"
+     {
+      "name": "First Series Twin Six",
+      "power": {
+       "hp": 88,
+       "note": "424 cu in, 1916"
       },
-      {
-        "name": "1932 Twin Six",
-        "detail": "The Depression-era revival; 160 hp, 445 cu in",
-        "power": {
-          "hp": 160
-        }
+      "zero60": {
+       "na": "Predates instrumented road testing: Packard quoted taxable horsepower and hill-climbing ability instead"
       },
-      {
-        "name": "Twelve",
-        "detail": "1933–1939; the same car renamed",
-        "power": {
-          "hp": 180,
-          "note": "By the late cars"
-        }
+      "top": null,
+      "detail": "1916–1923; 88 hp, about 35,000 built",
+      "specsFor": "1932 Twin Six"
+     },
+     {
+      "name": "1932 Twin Six",
+      "detail": "The Depression-era revival; 160 hp, 445 cu in",
+      "power": {
+       "hp": 160
       }
+     },
+     {
+      "name": "Twelve",
+      "detail": "1933–1939; the same car renamed",
+      "power": {
+       "hp": 180,
+       "note": "By the late cars"
+      }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -39536,31 +39835,35 @@ const CARS = [
       "na": "GM published no Silhouette-only total"
     },
     "versions": [
-      {
-        "name": "3.8",
-        "detail": "1992 on; 170 hp",
-        "specsFor": "1995 Silhouette 3.8"
+     {
+      "name": "3.8",
+      "detail": "1992 on; 170 hp",
+      "specsFor": "1995 Silhouette 3.8"
+     },
+     {
+      "name": "3.1",
+      "detail": "1990–1995; 120 hp and patience",
+      "power": {
+       "hp": 120,
+       "note": "3.1 V6"
       },
-      {
-        "name": "3.1",
-        "detail": "1990–1995; 120 hp and patience",
-        "power": {
-          "hp": 120,
-          "note": "3.1 V6"
-        },
-        "mpg": {
-          "combined": 18,
-          "city": 17,
-          "hwy": 21,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/ws/rest/vehicle/12442",
-          "note": "EPA combined, 1995 3.1"
-        },
-        "zero60": null,
-        "top": null,
-        "weight": null
+      "mpg": {
+       "combined": 18,
+       "city": 17,
+       "hwy": 21,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/ws/rest/vehicle/12442",
+       "note": "EPA combined, 1995 3.1"
+      },
+      "zero60": {
+       "na": "No instrumented run sourced for the 120-hp 3.1"
+      },
+      "top": null,
+      "weight": {
+       "na": "Oldsmobile published no separate figure for the 3.1; the 3.8 van is 3,739 lb"
       }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -39781,198 +40084,213 @@ const CARS = [
       "src": "https://supercarnostalgia.com/blog/iso-grifo"
     },
     "versions": [
-      {
-        "name": "GL 300",
-        "detail": "327 Corvette V8, 296 hp",
-        "specsFor": "GL 300",
-        "power": {
-          "hp": 296
-        },
-        "weight": {
-          "kg": 1380,
-          "lb": 3042
-        },
-        "zero60": {
-          "sec": 7.5,
-          "kind": "tested",
-          "note": "Published figure"
-        },
-        "top": {
-          "mph": 146,
-          "kind": "tested",
-          "note": "Published figure"
-        },
-        "mpg": {
-          "combined": 13.1,
-          "unit": "mpg",
-          "kind": "estimated",
-          "note": "Historical estimate",
-          "src": "https://supercarnostalgia.com/blog/iso-grifo"
-        }
+     {
+      "name": "GL 300",
+      "detail": "327 Corvette V8, 296 hp",
+      "specsFor": "GL 300",
+      "power": {
+       "hp": 296
       },
-      {
-        "name": "GL 350",
-        "detail": "350 hp 327",
-        "specsFor": "GL 350",
-        "power": {
-          "hp": 350
-        },
-        "weight": {
-          "kg": 1450,
-          "lb": 3197
-        },
-        "zero60": {
-          "sec": 6.2,
-          "kind": "tested",
-          "note": "Published figure"
-        },
-        "top": {
-          "mph": 160,
-          "kind": "tested",
-          "note": "Published figure"
-        },
-        "mpg": {
-          "combined": 11.5,
-          "unit": "mpg",
-          "kind": "estimated",
-          "note": "Historical estimate, 10–13",
-          "src": "https://supercarnostalgia.com/blog/iso-grifo"
-        }
+      "weight": {
+       "kg": 1380,
+       "lb": 3042
       },
-      {
-        "name": "GL 365",
-        "detail": "365 PS, about 360 hp; with the GL 300 and 350, 265 small-block cars in all",
-        "specsFor": "GL 365",
-        "power": {
-          "hp": 360,
-          "note": "365 PS"
-        },
-        "weight": {
-          "kg": 1450,
-          "lb": 3197
-        },
-        "zero60": {
-          "sec": 6.2,
-          "kind": "tested",
-          "note": "Published figure"
-        },
-        "top": {
-          "mph": 161,
-          "kind": "tested",
-          "note": "Published figure"
-        },
-        "mpg": {
-          "combined": 12.4,
-          "unit": "mpg",
-          "kind": "estimated",
-          "note": "Historical estimate",
-          "src": "https://supercarnostalgia.com/blog/iso-grifo"
-        },
-        "built": {
-          "count": 265,
-          "note": "GL 300, 350 and 365 combined"
-        }
+      "zero60": {
+       "sec": 7.5,
+       "kind": "tested",
+       "note": "Published figure"
       },
-      {
-        "name": "7 Litri",
-        "detail": "1968 on; the 427 under the penthouse hood scoop",
-        "specsFor": "7 Litri",
-        "power": {
-          "hp": 435,
-          "note": "Chevrolet's rating; Iso quoted 400 PS"
-        },
-        "weight": {
-          "kg": 1510,
-          "lb": 3329
-        },
-        "zero60": {
-          "sec": 6.1,
-          "kind": "estimated",
-          "note": "Published figure"
-        },
-        "top": {
-          "mph": 186,
-          "kind": "claimed",
-          "note": "Factory claim, never independently timed"
-        },
-        "mpg": {
-          "combined": 10.5,
-          "unit": "mpg",
-          "kind": "estimated",
-          "note": "Historical estimate",
-          "src": "https://supercarnostalgia.com/blog/iso-grifo"
-        },
-        "built": {
-          "count": 90,
-          "approx": true,
-          "note": "65–90, depending on source"
-        }
+      "top": {
+       "mph": 146,
+       "kind": "tested",
+       "note": "Published figure"
       },
-      {
-        "name": "IR-9 Can-Am",
-        "detail": "The 454 big-block cars",
-        "specsFor": "IR-9 Can-Am",
-        "power": {
-          "hp": 395
-        },
-        "weight": {
-          "kg": 1610,
-          "lb": 3549
-        },
-        "zero60": {
-          "sec": 5.7,
-          "kind": "estimated",
-          "note": "Published figure"
-        },
-        "top": {
-          "mph": 173,
-          "kind": "tested",
-          "note": "Published figure"
-        },
-        "built": {
-          "na": "No confidently established separate total"
-        }
-      },
-      {
-        "name": "IR-8",
-        "detail": "1972 on; Ford 351 Cleveland power",
-        "specsFor": "IR-8",
-        "power": {
-          "hp": 321
-        },
-        "weight": {
-          "kg": 1700,
-          "lb": 3748
-        },
-        "zero60": {
-          "sec": 7.0,
-          "kind": "estimated",
-          "note": "Published figure"
-        },
-        "top": {
-          "mph": 162,
-          "kind": "tested",
-          "note": "Published figure"
-        },
-        "built": {
-          "count": 34,
-          "approx": true,
-          "note": "Supported by auction records"
-        }
-      },
-      {
-        "name": "A3/C",
-        "detail": "1964–1965; the competition-derived original, before the Iso–Bizzarrini split; became the Bizzarrini 5300 GT",
-        "power": {
-          "hp": 400,
-          "note": "Competition tune"
-        },
-        "built": {
-          "count": 22,
-          "approx": true,
-          "note": "Before the split"
-        }
+      "mpg": {
+       "combined": 13.1,
+       "unit": "mpg",
+       "kind": "estimated",
+       "note": "Historical estimate",
+       "src": "https://supercarnostalgia.com/blog/iso-grifo"
       }
+     },
+     {
+      "name": "GL 350",
+      "detail": "350 hp 327",
+      "specsFor": "GL 350",
+      "power": {
+       "hp": 350
+      },
+      "weight": {
+       "kg": 1450,
+       "lb": 3197
+      },
+      "zero60": {
+       "sec": 6.2,
+       "kind": "tested",
+       "note": "Published figure"
+      },
+      "top": {
+       "mph": 160,
+       "kind": "tested",
+       "note": "Published figure"
+      },
+      "mpg": {
+       "combined": 11.5,
+       "unit": "mpg",
+       "kind": "estimated",
+       "note": "Historical estimate, 10–13",
+       "src": "https://supercarnostalgia.com/blog/iso-grifo"
+      }
+     },
+     {
+      "name": "GL 365",
+      "detail": "365 PS, about 360 hp; with the GL 300 and 350, 265 small-block cars in all",
+      "specsFor": "GL 365",
+      "power": {
+       "hp": 360,
+       "note": "365 PS"
+      },
+      "weight": {
+       "kg": 1450,
+       "lb": 3197
+      },
+      "zero60": {
+       "sec": 6.2,
+       "kind": "tested",
+       "note": "Published figure"
+      },
+      "top": {
+       "mph": 161,
+       "kind": "tested",
+       "note": "Published figure"
+      },
+      "mpg": {
+       "combined": 12.4,
+       "unit": "mpg",
+       "kind": "estimated",
+       "note": "Historical estimate",
+       "src": "https://supercarnostalgia.com/blog/iso-grifo"
+      },
+      "built": {
+       "count": 265,
+       "note": "GL 300, 350 and 365 combined"
+      }
+     },
+     {
+      "name": "7 Litri",
+      "detail": "1968 on; the 427 under the penthouse hood scoop",
+      "specsFor": "7 Litri",
+      "power": {
+       "hp": 435,
+       "note": "Chevrolet's rating; Iso quoted 400 PS"
+      },
+      "weight": {
+       "kg": 1510,
+       "lb": 3329
+      },
+      "zero60": {
+       "sec": 6.1,
+       "kind": "estimated",
+       "note": "Published figure"
+      },
+      "top": {
+       "mph": 186,
+       "kind": "claimed",
+       "note": "Factory claim, never independently timed"
+      },
+      "mpg": {
+       "combined": 10.5,
+       "unit": "mpg",
+       "kind": "estimated",
+       "note": "Historical estimate",
+       "src": "https://supercarnostalgia.com/blog/iso-grifo"
+      },
+      "built": {
+       "count": 90,
+       "approx": true,
+       "note": "65–90, depending on source"
+      }
+     },
+     {
+      "name": "IR-9 Can-Am",
+      "detail": "The 454 big-block cars",
+      "specsFor": "IR-9 Can-Am",
+      "power": {
+       "hp": 395
+      },
+      "weight": {
+       "kg": 1610,
+       "lb": 3549
+      },
+      "zero60": {
+       "sec": 5.7,
+       "kind": "estimated",
+       "note": "Published figure"
+      },
+      "top": {
+       "mph": 173,
+       "kind": "tested",
+       "note": "Published figure"
+      },
+      "built": {
+       "na": "No confidently established separate total"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"
+      }
+     },
+     {
+      "name": "IR-8",
+      "detail": "1972 on; Ford 351 Cleveland power",
+      "specsFor": "IR-8",
+      "power": {
+       "hp": 321
+      },
+      "weight": {
+       "kg": 1700,
+       "lb": 3748
+      },
+      "zero60": {
+       "sec": 7.0,
+       "kind": "estimated",
+       "note": "Published figure"
+      },
+      "top": {
+       "mph": 162,
+       "kind": "tested",
+       "note": "Published figure"
+      },
+      "built": {
+       "count": 34,
+       "approx": true,
+       "note": "Supported by auction records"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"
+      }
+     },
+     {
+      "name": "A3/C",
+      "detail": "1964–1965; the competition-derived original, before the Iso–Bizzarrini split; became the Bizzarrini 5300 GT",
+      "power": {
+       "hp": 400,
+       "note": "Competition tune"
+      },
+      "built": {
+       "count": 22,
+       "approx": true,
+       "note": "Before the split"
+      },
+      "weight": {
+       "na": "A competition car that became the Bizzarrini 5300 GT, which is 2,756 lb; Iso published no figure of its own"
+      },
+      "zero60": {
+       "na": "No instrumented period test sourced for the A3/C"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"
+      }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -40252,31 +40570,50 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Sunbeam_Alpine"
     },
     "versions": [
-      {
-        "name": "Series I–II",
-        "power": {"hp": 80, "note": "78–80 hp by series"},
-        "weight": null,
-        "zero60": null,
-        "top": null,
-        "detail": "1959–1963; 78–80 hp, the full fins",
-        "specsFor": "1966 Series V"
+     {
+      "name": "Series I–II",
+      "power": {
+       "hp": 80,
+       "note": "78–80 hp by series"
       },
-      {
-        "name": "Series III–IV",
-        "detail": "1963–1965; trimmed fins, hardtop options",
-        "power": {
-          "hp": 82,
-          "note": "1,592 cc"
-        }
+      "weight": {
+       "na": "Rootes published no curb weight by series; the Alpine runs about 2,200 lb across its life"
       },
-      {
-        "name": "Series V",
-        "detail": "1965–1968; 1,725 cc, 93 hp",
-        "power": {
-          "hp": 93,
-          "note": "1,725 cc, 5 main bearings"
-        }
+      "zero60": {
+       "na": "No instrumented period test sourced for the Series I or II"
+      },
+      "top": null,
+      "detail": "1959–1963; 78–80 hp, the full fins",
+      "specsFor": "1966 Series V"
+     },
+     {
+      "name": "Series III–IV",
+      "detail": "1963–1965; trimmed fins, hardtop options",
+      "power": {
+       "hp": 82,
+       "note": "1,592 cc"
+      },
+      "zero60": {
+       "na": "No instrumented period test sourced for the Series III or IV"
+      },
+      "weight": {
+       "na": "Rootes published no curb weight by series; the Alpine runs about 2,200 lb across its life"
       }
+     },
+     {
+      "name": "Series V",
+      "detail": "1965–1968; 1,725 cc, 93 hp",
+      "power": {
+       "hp": 93,
+       "note": "1,725 cc, 5 main bearings"
+      },
+      "zero60": {
+       "na": "No instrumented period test sourced for the 1,725 cc Series V"
+      },
+      "weight": {
+       "na": "Rootes published no curb weight by series; the Alpine runs about 2,200 lb across its life"
+      }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -40746,28 +41083,33 @@ const CARS = [
       "na": "Volkswagen published no US total"
     },
     "versions": [
-      {
-        "name": "1.6 diesel",
-        "detail": "52 hp and the mileage legend",
-        "specsFor": "1981 LX diesel"
+     {
+      "name": "1.6 diesel",
+      "detail": "52 hp and the mileage legend",
+      "specsFor": "1981 LX diesel"
+     },
+     {
+      "name": "1.7 gas",
+      "detail": "78 hp; the quicker seller",
+      "power": {
+       "hp": 78,
+       "note": "1.7 gas"
       },
-      {
-        "name": "1.7 gas",
-        "detail": "78 hp; the quicker seller",
-        "power": {
-          "hp": 78,
-          "note": "1.7 gas"
-        },
-        "zero60": null
-      },
-      {
-        "name": "LX and Sportruck",
-        "detail": "Trim and stripe packages",
-        "power": {
-          "hp": 78,
-          "note": "1.7 gas"
-        }
+      "zero60": {
+       "na": "No instrumented period test sourced for the 78-hp gasoline truck"
       }
+     },
+     {
+      "name": "LX and Sportruck",
+      "detail": "Trim and stripe packages",
+      "power": {
+       "hp": 78,
+       "note": "1.7 gas"
+      },
+      "zero60": {
+       "na": "Trim and stripe packages rather than engines: the diesel runs 15.5 sec"
+      }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -40900,35 +41242,46 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Fiat_X1/9"
     },
     "versions": [
-      {
-        "name": "1300",
-        "power": {"hp": 75, "note": "1,290 cc, European; US cars lower"},
-        "zero60": null,
-        "top": null,
-        "detail": "1972–1978; 4-speed, 75 hp European",
-        "specsFor": "1979 European 1500"
+     {
+      "name": "1300",
+      "power": {
+       "hp": 75,
+       "note": "1,290 cc, European; US cars lower"
       },
-      {
-        "name": "1500",
-        "detail": "1979 on; 5-speed; 85 hp in Europe",
-        "power": {
-          "hp": 85,
-          "note": "European; US cars lower"
-        }
+      "zero60": {
+       "na": "No instrumented test sourced for the 1300; the card figure of 10.4 sec is the 1500"
       },
-      {
-        "name": "Bertone X1/9",
-        "detail": "1982–1989; same car, builder's badge",
-        "power": {
-          "hp": 75,
-          "note": "US specification"
-        },
-        "built": {
-          "count": 19500,
-          "approx": true,
-          "note": "Bertone-badged cars"
-        }
+      "top": null,
+      "detail": "1972–1978; 4-speed, 75 hp European",
+      "specsFor": "1979 European 1500"
+     },
+     {
+      "name": "1500",
+      "detail": "1979 on; 5-speed; 85 hp in Europe",
+      "power": {
+       "hp": 85,
+       "note": "European; US cars lower"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for the 5-speed 1500"
       }
+     },
+     {
+      "name": "Bertone X1/9",
+      "detail": "1982–1989; same car, builder's badge",
+      "power": {
+       "hp": 75,
+       "note": "US specification"
+      },
+      "built": {
+       "count": 19500,
+       "approx": true,
+       "note": "Bertone-badged cars"
+      },
+      "zero60": {
+       "na": "The same car under a different badge: no separate test was published"
+      }
+     }
     ],
     "predecessor": {
       "name": "Fiat 850 Spider",
@@ -54148,22 +54501,31 @@ const CARS = [
       "na": "Nissan has not published 520/521 totals"
     },
     "versions": [
-      {
-        "name": "521 1600",
-        "detail": "Export version with the overhead-cam L16"
-      },
-      {
-        "name": "520",
-        "detail": "1965–1968; 1.3-liter J engine, Bluebird-style front, quad headlights from 1967"
-      },
-      {
-        "name": "521",
-        "detail": "1968–1972 facelift with flatter hood and fenders, 510-style grille, hood-top emblem"
-      },
-      {
-        "name": "Double cab and van",
-        "detail": "U520/U521 and V520/V521 body styles"
+     {
+      "name": "521 1600",
+      "detail": "Export version with the overhead-cam L16"
+     },
+     {
+      "name": "520",
+      "detail": "1965–1968; 1.3-liter J engine, Bluebird-style front, quad headlights from 1967",
+      "power": {
+       "na": "Datsun rated the 1.3-liter J engine differently by market and year, and published no single US figure"
       }
+     },
+     {
+      "name": "521",
+      "detail": "1968–1972 facelift with flatter hood and fenders, 510-style grille, hood-top emblem",
+      "power": {
+       "na": "The 521 took the 1.6 that the card figure describes; Datsun published no separate rating for the facelift"
+      }
+     },
+     {
+      "name": "Double cab and van",
+      "detail": "U520/U521 and V520/V521 body styles",
+      "power": {
+       "na": "Body styles rather than engines: the U and V series took the same fours as the pickup"
+      }
+     }
     ],
     "predecessor": {
       "name": "Datsun 320 truck",
@@ -54569,26 +54931,40 @@ const CARS = [
       "src": "https://www.ultimatecarpage.com/car/4298/Daimler-Double-Six-50-Landaulet.html"
     },
     "versions": [
-      {
-        "name": "Double-Six 50",
-        "detail": "1926–1930; 7,136 cc, 150 bhp, the original"
-      },
-      {
-        "name": "Double-Six 30",
-        "detail": "1927–1932; 3,744 cc, about 100 bhp"
-      },
-      {
-        "name": "Double-Six 30/40",
-        "detail": "From 1930; 5,296 cc, fluid flywheel and preselector gearbox"
-      },
-      {
-        "name": "Double-Six 40/50",
-        "detail": "From 1930; 6,511 cc; the last 9 engines, 1935–1938, had poppet valves"
-      },
-      {
-        "name": "Railton sports chassis",
-        "detail": "A few very low cars designed by Reid Railton and built by Thomson & Taylor"
+     {
+      "name": "Double-Six 50",
+      "detail": "1926–1930; 7,136 cc, 150 bhp, the original"
+     },
+     {
+      "name": "Double-Six 30",
+      "detail": "1927–1932; 3,744 cc, about 100 bhp",
+      "power": {
+       "hp": 100,
+       "note": "3,744 cc sleeve-valve V12, about 100 bhp",
+       "src": "https://en.wikipedia.org/wiki/Daimler_Double-Six"
       }
+     },
+     {
+      "name": "Double-Six 30/40",
+      "detail": "From 1930; 5,296 cc, fluid flywheel and preselector gearbox",
+      "power": {
+       "na": "Daimler published no output for the 5,296 cc car, quoting taxable horsepower instead, as makers did then"
+      }
+     },
+     {
+      "name": "Double-Six 40/50",
+      "detail": "From 1930; 6,511 cc; the last 9 engines, 1935–1938, had poppet valves",
+      "power": {
+       "na": "Daimler published no output for the 6,511 cc car, quoting taxable horsepower instead; the last 9 engines had poppet valves"
+      }
+     },
+     {
+      "name": "Railton sports chassis",
+      "detail": "A few very low cars designed by Reid Railton and built by Thomson & Taylor",
+      "power": {
+       "na": "A handful of one-off chassis built outside Daimler by Thomson & Taylor, with no published rating"
+      }
+     }
     ],
     "predecessor": {
       "name": "Daimler 57 hp six",
@@ -54661,18 +55037,26 @@ const CARS = [
       "src": "https://www.zwischengas.com/en/articles/cars/Talbot-Lago-Grand-Sport-Grand-Prix-Technik-fuer-die-Strasse.html"
     },
     "versions": [
-      {
-        "name": "Short chassis",
-        "detail": "About 104 inches between the axles; most Grand Sports"
-      },
-      {
-        "name": "Long chassis",
-        "detail": "About 110 inches, for roomier bodies"
-      },
-      {
-        "name": "T26 GS Biplace",
-        "detail": "Cycle-fendered competition car; won Le Mans in 1950"
+     {
+      "name": "Short chassis",
+      "detail": "About 104 inches between the axles; most Grand Sports"
+     },
+     {
+      "name": "Long chassis",
+      "detail": "About 110 inches, for roomier bodies",
+      "power": {
+       "hp": 190,
+       "note": "The same 4.5-liter six; the chassis was about 110 inches",
+       "src": "https://en.wikipedia.org/wiki/Talbot-Lago"
       }
+     },
+     {
+      "name": "T26 GS Biplace",
+      "detail": "Cycle-fendered competition car; won Le Mans in 1950",
+      "power": {
+       "na": "A works racing car rather than a catalogued model: output was retuned race by race; the 1950 Le Mans winner ran well above the catalogue 190 hp"
+      }
+     }
     ],
     "predecessor": {
       "name": "Talbot-Lago T150-C SS",
@@ -54900,18 +55284,34 @@ const CARS = [
       "na": "Auto Union published no Type C total"
     },
     "versions": [
-      {
-        "name": "Type C",
-        "detail": "1936–1937 open-wheel Grand Prix car"
+     {
+      "name": "Type C",
+      "detail": "1936–1937 open-wheel Grand Prix car"
+     },
+     {
+      "name": "Type C Stromlinie",
+      "detail": "Enclosed streamlined bodies for fast circuits and autobahn record runs",
+      "power": {
+       "hp": 520,
+       "note": "The same 16-cylinder engine; the change was the streamlined body",
+       "src": "https://en.wikipedia.org/wiki/Auto_Union_racing_car"
       },
-      {
-        "name": "Type C Stromlinie",
-        "detail": "Enclosed streamlined bodies for fast circuits and autobahn record runs"
-      },
-      {
-        "name": "Type C/D hill-climb car",
-        "detail": "Later chassis kept the 16-cylinder engine for hill climbs"
+      "weight": {
+       "na": "Built for record runs with no published weight; the open Type C is 1,618 lb"
       }
+     },
+     {
+      "name": "Type C/D hill-climb car",
+      "detail": "Later chassis kept the 16-cylinder engine for hill climbs",
+      "power": {
+       "hp": 520,
+       "note": "Kept the 16-cylinder engine after the Type D moved to 12",
+       "src": "https://en.wikipedia.org/wiki/Auto_Union_racing_car"
+      },
+      "weight": {
+       "na": "Hill-climb cars were built to the event rather than to a specification, and no weight was published"
+      }
+     }
     ],
     "predecessor": {
       "name": "Auto Union Type B",
@@ -55585,14 +55985,34 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Cizeta-Moroder_V16T"
     },
     "versions": [
-      {
-        "name": "V16T",
-        "detail": "Coupe; about 8 built in Modena from 1991 to 1995, 2 more in California"
+     {
+      "name": "V16T",
+      "detail": "Coupe; about 8 built in Modena from 1991 to 1995, 2 more in California"
+     },
+     {
+      "name": "Fenice TTJ Spyder",
+      "detail": "Open car built in California in 2003 for a Japanese customer",
+      "power": {
+       "hp": 540,
+       "note": "A one-off open car on the same V16 chassis",
+       "src": "https://www.hagerty.com/media/?p=4300"
       },
-      {
-        "name": "Fenice TTJ Spyder",
-        "detail": "Open car built in California in 2003 for a Japanese customer"
+      "weight": {
+       "kg": 1701,
+       "lb": 3750,
+       "note": "A one-off open car on the same V16 chassis",
+       "src": "https://carmagazine.co.uk/car-reviews/magazine-reviews/the-next-great-italian-supercar-is-this-machine-the-cizeta-v16t-car-1989"
+      },
+      "zero60": {
+       "sec": 4.5,
+       "kind": "claimed",
+       "note": "A one-off open car on the same V16 chassis",
+       "src": "https://www.hagerty.com/media/?p=4300"
+      },
+      "mpg": {
+       "na": "Never certified for US sale; never rated by the EPA"
       }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -55680,18 +56100,68 @@ const CARS = [
       "src": "https://lotusespritturbo.com/Lotus_Esprit_Models.htm"
     },
     "versions": [
-      {
-        "name": "Turbo SE (1989)",
-        "detail": "The original chargecooled 2.2, small rear spoiler"
+     {
+      "name": "Turbo SE (1989)",
+      "detail": "The original chargecooled 2.2, small rear spoiler"
+     },
+     {
+      "name": "1991 update",
+      "detail": "Roomier cabin; larger free-standing rear wing replaced the small spoiler",
+      "power": {
+       "hp": 264,
+       "note": "A cabin and wing revision, not a drivetrain change",
+       "src": "https://lotusespritturbo.com/Lotus_Esprit_SE.htm"
       },
-      {
-        "name": "1991 update",
-        "detail": "Roomier cabin; larger free-standing rear wing replaced the small spoiler"
+      "weight": {
+       "kg": 1305,
+       "note": "A cabin and wing revision, not a drivetrain change",
+       "src": "https://lotusespritworld.com/EModels/SE.html"
       },
-      {
-        "name": "1992 high-wing SE",
-        "detail": "Rear wing raised on struts above the tail"
+      "zero60": {
+       "sec": 4.8,
+       "kind": "tested",
+       "note": "A cabin and wing revision, not a drivetrain change",
+       "src": "https://www.0-60specs.com/lotus/esprit-0-60-times"
+      },
+      "mpg": {
+       "combined": 19,
+       "city": 15,
+       "hwy": 25,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "A cabin and wing revision, not a drivetrain change",
+       "src": "https://www.fueleconomy.gov/feg/noframes/6415.shtml"
       }
+     },
+     {
+      "name": "1992 high-wing SE",
+      "detail": "Rear wing raised on struts above the tail",
+      "power": {
+       "hp": 264,
+       "note": "The wing moved onto struts; the drivetrain did not change",
+       "src": "https://lotusespritturbo.com/Lotus_Esprit_SE.htm"
+      },
+      "weight": {
+       "kg": 1305,
+       "note": "The wing moved onto struts; the drivetrain did not change",
+       "src": "https://lotusespritworld.com/EModels/SE.html"
+      },
+      "zero60": {
+       "sec": 4.8,
+       "kind": "tested",
+       "note": "The wing moved onto struts; the drivetrain did not change",
+       "src": "https://www.0-60specs.com/lotus/esprit-0-60-times"
+      },
+      "mpg": {
+       "combined": 19,
+       "city": 15,
+       "hwy": 25,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "The wing moved onto struts; the drivetrain did not change",
+       "src": "https://www.fueleconomy.gov/feg/noframes/6415.shtml"
+      }
+     }
     ],
     "predecessor": {
       "name": "Lotus Esprit Turbo (1987, Stevens restyle)",
@@ -56486,18 +56956,70 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Infiniti_Q45"
     },
     "versions": [
-      {
-        "name": "Q45",
-        "detail": "The base car"
+     {
+      "name": "Q45",
+      "detail": "The base car"
+     },
+     {
+      "name": "Q45t",
+      "detail": "Touring model with Super HICAS 4-wheel steering",
+      "power": {
+       "hp": 278,
+       "note": "A chassis package on the same drivetrain: Super HICAS 4-wheel steering",
+       "src": "https://en.wikipedia.org/wiki/Infiniti_Q45"
       },
-      {
-        "name": "Q45t",
-        "detail": "Touring model with Super HICAS 4-wheel steering"
+      "weight": {
+       "kg": 1792,
+       "lb": 3950,
+       "note": "A chassis package on the same drivetrain: Super HICAS 4-wheel steering",
+       "src": "https://www.edmunds.com/infiniti/q45/1990/st-3813/features-specs"
       },
-      {
-        "name": "Q45a",
-        "detail": "Full-Active Suspension, offered in the US from 1991"
+      "zero60": {
+       "sec": 6.9,
+       "kind": "tested",
+       "note": "A chassis package on the same drivetrain: Super HICAS 4-wheel steering",
+       "src": "https://www.0-60specs.com/index.php/infiniti/q45-0-60-times"
+      },
+      "mpg": {
+       "combined": 17,
+       "city": 15,
+       "hwy": 20,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "A chassis package on the same drivetrain: Super HICAS 4-wheel steering",
+       "src": "https://www.fueleconomy.gov/feg/noframes/6831.shtml"
       }
+     },
+     {
+      "name": "Q45a",
+      "detail": "Full-Active Suspension, offered in the US from 1991",
+      "power": {
+       "hp": 278,
+       "note": "A suspension option on the same drivetrain: Full-Active Suspension",
+       "src": "https://en.wikipedia.org/wiki/Infiniti_Q45"
+      },
+      "weight": {
+       "kg": 1792,
+       "lb": 3950,
+       "note": "A suspension option on the same drivetrain: Full-Active Suspension",
+       "src": "https://www.edmunds.com/infiniti/q45/1990/st-3813/features-specs"
+      },
+      "zero60": {
+       "sec": 6.9,
+       "kind": "tested",
+       "note": "A suspension option on the same drivetrain: Full-Active Suspension",
+       "src": "https://www.0-60specs.com/index.php/infiniti/q45-0-60-times"
+      },
+      "mpg": {
+       "combined": 17,
+       "city": 15,
+       "hwy": 20,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "A suspension option on the same drivetrain: Full-Active Suspension",
+       "src": "https://www.fueleconomy.gov/feg/noframes/6831.shtml"
+      }
+     }
     ],
     "predecessor": null,
     "successor": {
@@ -57418,18 +57940,24 @@ const CARS = [
       "na": "Isuzu published no first-generation Amigo total"
     },
     "versions": [
-      {
-        "name": "XS",
-        "detail": "120-hp 2.6, 2WD or part-time 4WD with manual locking hubs"
+     {
+      "name": "XS",
+      "detail": "120-hp 2.6, 2WD or part-time 4WD with manual locking hubs"
+     },
+     {
+      "name": "S",
+      "detail": "Base 2WD with the 96-hp 2.3; dropped for 1994",
+      "power": {
+       "hp": 96,
+       "note": "2.3 I4"
       },
-      {
-        "name": "S",
-        "detail": "Base 2WD with the 96-hp 2.3; dropped for 1994",
-        "power": {
-          "hp": 96,
-          "note": "2.3 I4"
-        }
+      "weight": {
+       "na": "Isuzu published no separate figure for the 2-wheel-drive S; the 4-wheel-drive Amigo is 3,265 lb"
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for the 96-hp 2.3"
       }
+     }
     ],
     "predecessor": null,
     "successor": {
@@ -57631,18 +58159,27 @@ const CARS = [
       "na": "Mazda published no MX-3 total"
     },
     "versions": [
-      {
-        "name": "GS",
-        "detail": "130-hp 1.8 V6; sold in the US for 1992–1994"
+     {
+      "name": "GS",
+      "detail": "130-hp 1.8 V6; sold in the US for 1992–1994"
+     },
+     {
+      "name": "RS",
+      "detail": "1.6 4-cylinder: 88-hp SOHC, then a 106-hp twin-cam from 1994",
+      "power": {
+       "hp": 88,
+       "note": "1.6 SOHC"
       },
-      {
-        "name": "RS",
-        "detail": "1.6 4-cylinder: 88-hp SOHC, then a 106-hp twin-cam from 1994",
-        "power": {
-          "hp": 88,
-          "note": "1.6 SOHC"
-        }
+      "weight": {
+       "na": "Mazda published no separate figure for the 4-cylinder RS; the V6 car is 2,541 lb"
+      },
+      "zero60": {
+       "na": "No instrumented run sourced for the RS"
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for the RS"
       }
+     }
     ],
     "predecessor": {
       "name": "Mazda Étude",
@@ -58312,18 +58849,58 @@ const CARS = [
       "na": "Suzuki published no GT total"
     },
     "versions": [
-      {
-        "name": "Swift GTi (1989, US)",
-        "detail": "The original name, dropped after Volkswagen objected"
+     {
+      "name": "Swift GTi (1989, US)",
+      "detail": "The original name, dropped after Volkswagen objected"
+     },
+     {
+      "name": "Swift GT (1990–1994, US)",
+      "detail": "Same 100-hp twin-cam and 5-speed manual",
+      "power": {
+       "hp": 100,
+       "note": "The same 100-hp twin-cam and 5-speed",
+       "src": "https://curbsideclassic.com/blog/junkyard/junkyard-classic-1989-suzuki-swift-gt"
       },
-      {
-        "name": "Swift GT (1990–1994, US)",
-        "detail": "Same 100-hp twin-cam and 5-speed manual"
+      "weight": {
+       "kg": 771,
+       "lb": 1700,
+       "note": "The same 100-hp twin-cam and 5-speed",
+       "src": "https://www.cars.com/reviews/chicagotribune-coms-view-1420689076697"
       },
-      {
-        "name": "Cultus GT-i (Japan)",
-        "detail": "Higher 11.5:1 compression and 115 PS (113 hp); all-wheel drive offered on some cars"
+      "zero60": {
+       "sec": 8.2,
+       "kind": "claimed",
+       "note": "The same 100-hp twin-cam and 5-speed",
+       "src": "https://www.cars.com/reviews/chicagotribune-coms-view-1420689076697"
+      },
+      "mpg": {
+       "combined": 28,
+       "city": 25,
+       "hwy": 33,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "The same 100-hp twin-cam and 5-speed",
+       "src": "https://www.fueleconomy.gov/feg/noframes/5476.shtml"
       }
+     },
+     {
+      "name": "Cultus GT-i (Japan)",
+      "detail": "Higher 11.5:1 compression and 115 PS (113 hp); all-wheel drive offered on some cars",
+      "power": {
+       "hp": 113,
+       "note": "115 PS on 11.5:1 compression, against 100 hp for the US Swift GT",
+       "src": "https://en.wikipedia.org/wiki/Suzuki_Cultus"
+      },
+      "weight": {
+       "na": "Suzuki published no US-comparable curb weight for the Japanese car; the Swift GT is 1,700 lb"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for the Cultus GT-i"
+      },
+      "mpg": {
+       "na": "Never sold new in the US and so never EPA-rated"
+      }
+     }
     ],
     "predecessor": {
       "name": "Suzuki Swift GTi (first generation)",
@@ -64332,7 +64909,16 @@ const CARS = [
        "hp": 215,
        "note": "5.0 Windsor V8; the only engine for 1997"
       },
-      "detail": "Launched V8-only with all-wheel drive; the 205-hp 4.0 SOHC V6 arrived for 1998"
+      "detail": "Launched V8-only with all-wheel drive; the 205-hp 4.0 SOHC V6 arrived for 1998",
+      "weight": {
+       "na": "Mercury published no separate figure for the first generation; the later truck is 4,751 lb"
+      },
+      "zero60": {
+       "na": "No instrumented run sourced for the first-generation V8"
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for the 1997-2001 truck"
+      }
      },
      {
       "name": "Third generation, 2006–10",
@@ -64340,7 +64926,24 @@ const CARS = [
        "hp": 292,
        "note": "4.6 3-valve V8 with the 6-speed automatic"
       },
-      "detail": "New frame under familiar clothes; the last one was built October 1, 2010"
+      "detail": "New frame under familiar clothes; the last one was built October 1, 2010",
+      "weight": {
+       "kg": 2155,
+       "lb": 4751,
+       "note": "A new frame under the same V8 drivetrain"
+      },
+      "zero60": {
+       "sec": 7.8,
+       "kind": "estimated",
+       "note": "A new frame under the same V8 drivetrain"
+      },
+      "mpg": {
+       "combined": 15,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "A new frame under the same V8 drivetrain"
+      }
      }
     ],
     "predecessor": null,
@@ -66123,14 +66726,22 @@ const CARS = [
       "src": "https://p15-d24.com/p15d24/reference/p15_reference.html"
     },
     "versions": [
-      {
-        "name": "Special Deluxe",
-        "detail": "The better-trimmed line, with the convertible and wagon"
+     {
+      "name": "Special Deluxe",
+      "detail": "The better-trimmed line, with the convertible and wagon"
+     },
+     {
+      "name": "Deluxe",
+      "detail": "The plainer line",
+      "power": {
+       "hp": 95,
+       "note": "The same 217.8-cu-in flathead six as the Special Deluxe",
+       "src": "https://en.wikipedia.org/wiki/Plymouth_Deluxe"
       },
-      {
-        "name": "Deluxe",
-        "detail": "The plainer line"
+      "weight": {
+       "na": "Plymouth published no separate figure for the plainer Deluxe line; the Special Deluxe is 3,107 lb"
       }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -69603,14 +70214,37 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Chrysler_Pacifica_(RU)"
     },
     "versions": [
-      {
-        "name": "3.6 V6",
-        "detail": "Front- or all-wheel drive, with Stow 'n Go seats"
+     {
+      "name": "3.6 V6",
+      "detail": "Front- or all-wheel drive, with Stow 'n Go seats"
+     },
+     {
+      "name": "Plug-in hybrid",
+      "detail": "The first of its kind among US minivans; no Stow 'n Go",
+      "power": {
+       "hp": 260,
+       "note": "Total system output from the 3.6 Pentastar and its motors",
+       "src": "https://www.edmunds.com/chrysler/pacifica/2024/plug-in-hybrid/st-402010970/features-specs/"
       },
-      {
-        "name": "Plug-in hybrid",
-        "detail": "The first of its kind among US minivans; no Stow 'n Go"
+      "weight": {
+       "kg": 2273,
+       "lb": 5010,
+       "note": "EPA curb weight; the gasoline van is 4,521 lb",
+       "src": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2024_CH_Pacifica_Plug-in_Hybrid_SP.pdf"
+      },
+      "zero60": {
+       "na": "No instrumented run sourced for the plug-in hybrid; the gasoline van runs 7.6 sec"
+      },
+      "mpg": {
+       "combined": 82,
+       "city": 87,
+       "hwy": 77,
+       "unit": "MPGe",
+       "kind": "epa",
+       "note": "82 MPGe on electricity and gas together, 30 mpg on gasoline alone, with 32 miles of electric range",
+       "src": "https://s3.amazonaws.com/chryslermedia.iconicweb.com/mediasite/specs/2024_CH_Pacifica_Plug-in_Hybrid_SP.pdf"
       }
+     }
     ],
     "predecessor": {
       "name": "Chrysler Town & Country",
@@ -75166,14 +75800,40 @@ const CARS = [
       "na": "Buick doesn't split Enclave sales by generation"
     },
     "versions": [
-      {
-        "name": "Preferred",
-        "detail": "From $46,400"
+     {
+      "name": "Preferred",
+      "detail": "From $46,400"
+     },
+     {
+      "name": "Avenir",
+      "detail": "The top version; $60,000",
+      "power": {
+       "hp": 328,
+       "note": "The top trim on the same drivetrain",
+       "src": "https://www.edmunds.com/buick/enclave/2026/features-specs/"
       },
-      {
-        "name": "Avenir",
-        "detail": "The top version; $60,000"
+      "weight": {
+       "kg": 2058,
+       "lb": 4537,
+       "note": "The top trim on the same drivetrain",
+       "src": "https://www.edmunds.com/buick/enclave/2026/features-specs/"
+      },
+      "zero60": {
+       "sec": 7.7,
+       "kind": "tested",
+       "note": "The top trim on the same drivetrain",
+       "src": "https://carbuzz.com/ranked-quickest-cars-tested-in-2025-from-0-60/"
+      },
+      "mpg": {
+       "combined": 22,
+       "city": 20,
+       "hwy": 25,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "The top trim on the same drivetrain",
+       "src": "https://www.edmunds.com/buick/enclave/2026/features-specs/"
       }
+     }
     ],
     "predecessor": {
       "name": "Buick Enclave (second generation)",
@@ -75901,22 +76561,34 @@ const CARS = [
     "mpg": {"na": "Predates EPA ratings"},
     "built": {"count": 998, "kind": "approximate", "note": "About 655 small-block and 343 big-block cars in period", "src": "https://en.wikipedia.org/wiki/AC_Cobra"},
     "versions": [
-      {
-        "name": "260 / 289 Cobra, 1962–65",
-        "power": {
-          "hp": 271,
-          "note": "289 K-code"
-        },
-        "detail": "AC's Ace body, Carroll Shelby's Ford V8, leaf springs and legend"
+     {
+      "name": "260 / 289 Cobra, 1962–65",
+      "power": {
+       "hp": 271,
+       "note": "289 K-code"
       },
-      {
-        "name": "427 Cobra, 1965–67",
-        "power": {
-          "hp": 425,
-          "note": "427 side-oiler"
-        },
-        "detail": "Coil springs, wide hips, and the power-to-weight of a fighter jet"
+      "detail": "AC's Ace body, Carroll Shelby's Ford V8, leaf springs and legend"
+     },
+     {
+      "name": "427 Cobra, 1965–67",
+      "power": {
+       "hp": 425,
+       "note": "427 side-oiler"
+      },
+      "detail": "Coil springs, wide hips, and the power-to-weight of a fighter jet",
+      "weight": {
+       "kg": 1147,
+       "lb": 2529,
+       "note": "Published figures for the 427 cars run from 2,150 to 2,659 lb",
+       "src": "https://fastestlaps.com/models/shelby-cobra-427-s-c"
+      },
+      "zero60": {
+       "sec": 4.2,
+       "kind": "tested",
+       "note": "1965 roadster, quarter mile 12.4 sec; the S/C has run 3.8 and 12.2 at 118 mph",
+       "src": "https://www.supercars.net/blog/1965-shelby-cobra-427-roadster/"
       }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -75967,22 +76639,28 @@ const CARS = [
     "mpg": {"na": "Predates EPA ratings"},
     "built": {"count": 133, "kind": "approximate", "note": "Strada and Corsa together; counts vary by source", "src": "https://en.wikipedia.org/wiki/Bizzarrini_5300_GT"},
     "versions": [
-      {
-        "name": "5300 GT Strada",
-        "power": {
-          "hp": 365,
-          "note": "Chevrolet 327"
-        },
-        "detail": "The road car — barely; the driver sits almost on the rear axle"
+     {
+      "name": "5300 GT Strada",
+      "power": {
+       "hp": 365,
+       "note": "Chevrolet 327"
       },
-      {
-        "name": "5300 GT Corsa / A3C",
-        "power": {
-          "hp": 400,
-          "note": "Race tune"
-        },
-        "detail": "Won its class at Le Mans in 1965"
+      "detail": "The road car — barely; the driver sits almost on the rear axle"
+     },
+     {
+      "name": "5300 GT Corsa / A3C",
+      "power": {
+       "hp": 400,
+       "note": "Race tune"
+      },
+      "detail": "Won its class at Le Mans in 1965",
+      "weight": {
+       "na": "Built to race rather than to a catalogue: the road 5300 GT is 2,756 lb"
+      },
+      "zero60": {
+       "na": "No instrumented period test sourced for the Corsa"
       }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -76027,30 +76705,64 @@ const CARS = [
     "mpg": {"combined": 11, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/"},
     "built": {"count": 500, "kind": "official", "note": "The 500th and last, 'L'Ultime,' was delivered in 2024", "src": "https://en.wikipedia.org/wiki/Bugatti_Chiron"},
     "versions": [
-      {
-        "name": "Chiron / Chiron Sport",
-        "power": {
-          "hp": 1479,
-          "note": "8.0 W16"
-        },
-        "detail": "From about $3 million; 261-mph limiter"
+     {
+      "name": "Chiron / Chiron Sport",
+      "power": {
+       "hp": 1479,
+       "note": "8.0 W16"
       },
-      {
-        "name": "Super Sport 300+",
-        "power": {
-          "hp": 1578,
-          "note": "Long-tail body"
-        },
-        "detail": "Celebrates the 304.77-mph run — the first production-based car past 300"
+      "detail": "From about $3 million; 261-mph limiter"
+     },
+     {
+      "name": "Super Sport 300+",
+      "power": {
+       "hp": 1578,
+       "note": "Long-tail body"
       },
-      {
-        "name": "Pur Sport",
-        "power": {
-          "hp": 1479,
-          "note": "Shorter gearing"
-        },
-        "detail": "The corner-hunting Chiron, 110 lb lighter with a giant fixed wing"
+      "detail": "Celebrates the 304.77-mph run — the first production-based car past 300",
+      "weight": {
+       "kg": 1978,
+       "lb": 4361,
+       "note": "1,578 hp against the standard car’s 1,479",
+       "src": "https://fastestlaps.com/models/bugatti-chiron-super-sport-300"
+      },
+      "zero60": {
+       "sec": 2.4,
+       "kind": "claimed",
+       "note": "Top speed limited to 273 mph in customer trim; the record run reached 304.77",
+       "src": "https://automotospecs.com/cars/bugatti/chiron-super-sport-300/"
+      },
+      "mpg": {
+       "na": "Never EPA-rated: Bugatti sold the 300+ as a 30-car run outside the standard certification"
       }
+     },
+     {
+      "name": "Pur Sport",
+      "power": {
+       "hp": 1479,
+       "note": "Shorter gearing"
+      },
+      "detail": "The corner-hunting Chiron, 110 lb lighter with a giant fixed wing",
+      "weight": {
+       "kg": 2020,
+       "lb": 4453,
+       "note": "Lighter than standard in Bugatti’s own accounting, heavier in encyCARpedia’s measurement",
+       "src": "https://www.encycarpedia.com/us/bugatti/20-chiron-pur-sport-coupe"
+      },
+      "zero60": {
+       "sec": 2.3,
+       "kind": "tested",
+       "note": "0-62 in 2.4 sec; top speed cut to 218 mph by the fixed wing and shorter gearing",
+       "src": "https://www.encycarpedia.com/us/bugatti/20-chiron-pur-sport-coupe"
+      },
+      "mpg": {
+       "combined": 9,
+       "unit": "mpg",
+       "kind": "estimated",
+       "note": "Not an EPA rating",
+       "src": "https://www.encycarpedia.com/us/bugatti/20-chiron-pur-sport-coupe"
+      }
+     }
     ],
     "predecessor": {"name": "Bugatti Veyron", "id": null},
     "successor": {"name": "Bugatti Tourbillon", "id": null},
@@ -76344,14 +77056,13 @@ const CARS = [
     "mpg": {"na": "Not EPA-rated; the company targets over 300 miles of range"},
     "built": {"na": "Not in series production as of late 2026; the plan of 9,531 cars was cut to about 4,000 in 2023", "src": "https://en.wikipedia.org/wiki/DeLorean_Alpha5"},
     "versions": [
-      {
-        "name": "Alpha5 concept, 2022",
-        "power": {
-          "hp": null,
-          "note": "Targets only"
-        },
-        "detail": "Revealed at Monterey; gullwing doors and a louvered rear window in knowing tribute"
-      }
+     {
+      "name": "Alpha5 concept, 2022",
+      "power": {
+       "na": "A show car: DeLorean quoted range and 0-60 for it but never a power figure"
+      },
+      "detail": "Revealed at Monterey; gullwing doors and a louvered rear window in knowing tribute"
+     }
     ],
     "predecessor": {"name": "DMC DeLorean", "id": null},
     "successor": null,
@@ -76471,30 +77182,48 @@ const CARS = [
     "mpg": {"combined": 21, "unit": "mpg", "kind": "estimated", "note": "Roughly, on the revised EPA scale"},
     "built": {"na": "US sales ran 4 generations; Toyota folded the line into Lexus rather than publish a farewell count"},
     "versions": [
-      {
-        "name": "X30 / X60, 1977–84",
-        "power": {
-          "hp": 116,
-          "note": "4M and 5M sixes"
-        },
-        "detail": "Velour, power everything, and Toyota's first US flagship"
+     {
+      "name": "X30 / X60, 1977–84",
+      "power": {
+       "hp": 116,
+       "note": "4M and 5M sixes"
       },
-      {
-        "name": "X70, 1985–88",
-        "power": {
-          "hp": 156,
-          "note": "5M-GE"
-        },
-        "detail": "The last Cressida wagon — the body photographed here"
+      "detail": "Velour, power everything, and Toyota's first US flagship"
+     },
+     {
+      "name": "X70, 1985–88",
+      "power": {
+       "hp": 156,
+       "note": "5M-GE"
       },
-      {
-        "name": "X80, 1989–92",
-        "power": {
-          "hp": 190,
-          "note": "7M-GE"
-        },
-        "detail": "Supra engine, chauffeur manners; retired to make room for Lexus"
+      "detail": "The last Cressida wagon — the body photographed here",
+      "weight": {
+       "na": "Toyota published no separate figure for the X70; the X90 the card describes is 3,307 lb"
+      },
+      "zero60": {
+       "na": "No instrumented run sourced for the X70"
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for the X70"
       }
+     },
+     {
+      "name": "X80, 1989–92",
+      "power": {
+       "hp": 190,
+       "note": "7M-GE"
+      },
+      "detail": "Supra engine, chauffeur manners; retired to make room for Lexus",
+      "weight": {
+       "na": "Toyota published no separate figure for the X80; the card figure of 3,307 lb is the final car"
+      },
+      "zero60": {
+       "na": "No instrumented run sourced for the X80 on its own"
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for the X80"
+      }
+     }
     ],
     "predecessor": null,
     "successor": {"name": "Lexus ES / GS", "id": null},
@@ -76538,30 +77267,64 @@ const CARS = [
     "mpg": {"combined": 18, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/"},
     "built": {"na": "Jaguar reported the XF as its best seller through the era without a generation total"},
     "versions": [
-      {
-        "name": "XF 4.2 / 5.0",
-        "power": {
-          "hp": 385,
-          "note": "Naturally aspirated V8s"
-        },
-        "detail": "Rotary shifter rising from the console — 2008's favorite party trick"
+     {
+      "name": "XF 4.2 / 5.0",
+      "power": {
+       "hp": 385,
+       "note": "Naturally aspirated V8s"
       },
-      {
-        "name": "XF Supercharged / XFR",
-        "power": {
-          "hp": 510,
-          "note": "5.0 supercharged"
-        },
-        "detail": "The M5 fighter with better manners"
+      "detail": "Rotary shifter rising from the console — 2008's favorite party trick"
+     },
+     {
+      "name": "XF Supercharged / XFR",
+      "power": {
+       "hp": 510,
+       "note": "5.0 supercharged"
       },
-      {
-        "name": "2012 facelift",
-        "power": {
-          "hp": 340,
-          "note": "3.0 supercharged V6 arrives"
-        },
-        "detail": "Slimmer lamps — the face on the car photographed here"
+      "detail": "The M5 fighter with better manners",
+      "weight": {
+       "kg": 1820,
+       "lb": 4012,
+       "note": "The card figures are the supercharged car"
+      },
+      "zero60": {
+       "sec": 4.9,
+       "kind": "estimated",
+       "note": "The card figures are the supercharged car"
+      },
+      "mpg": {
+       "combined": 18,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "The card figures are the supercharged car"
       }
+     },
+     {
+      "name": "2012 facelift",
+      "power": {
+       "hp": 340,
+       "note": "3.0 supercharged V6 arrives"
+      },
+      "detail": "Slimmer lamps — the face on the car photographed here",
+      "weight": {
+       "kg": 1820,
+       "lb": 4012,
+       "note": "The published figure is for this car; the change here was to the body, not the drivetrain"
+      },
+      "zero60": {
+       "sec": 4.9,
+       "kind": "estimated",
+       "note": "The published figure is for this car; the change here was to the body, not the drivetrain"
+      },
+      "mpg": {
+       "combined": 18,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "The published figure is for this car; the change here was to the body, not the drivetrain"
+      }
+     }
     ],
     "predecessor": {"name": "Jaguar S-Type", "id": null},
     "successor": null,
@@ -76697,22 +77460,35 @@ const CARS = [
     "mpg": {"na": "Never EPA-rated — not sold in the US"},
     "built": {"na": "A steady European seller; over a million C3-family cars, not broken out by body"},
     "versions": [
-      {
-        "name": "First generation, 2017–24",
-        "power": {
-          "hp": 110,
-          "note": "PureTech 110"
-        },
-        "detail": "Airbump-era styling; the 2021 facelift face photographed here"
+     {
+      "name": "First generation, 2017–24",
+      "power": {
+       "hp": 110,
+       "note": "PureTech 110"
       },
-      {
-        "name": "Second generation, 2024–",
-        "power": {
-          "hp": 113,
-          "note": "Hybrid and electric ë-C3 versions"
-        },
-        "detail": "Squared off and cheapened upward, Citroën's modern specialty"
+      "detail": "Airbump-era styling; the 2021 facelift face photographed here"
+     },
+     {
+      "name": "Second generation, 2024–",
+      "power": {
+       "hp": 113,
+       "note": "Hybrid and electric ë-C3 versions"
+      },
+      "detail": "Squared off and cheapened upward, Citroën's modern specialty",
+      "weight": {
+       "kg": 1203,
+       "lb": 2652,
+       "note": "Same 110-hp drivetrain under the new body"
+      },
+      "zero60": {
+       "sec": 10.5,
+       "kind": "claimed",
+       "note": "Same 110-hp drivetrain under the new body"
+      },
+      "mpg": {
+       "na": "Never EPA-rated — not sold in the US"
       }
+     }
     ],
     "predecessor": {"name": "Citroën C3 Picasso", "id": null},
     "successor": null,
@@ -76761,30 +77537,56 @@ const CARS = [
     "mpg": {"na": "Never EPA-rated — never sold in the US"},
     "built": {"count": 2000000, "kind": "approximate", "note": "Past 2 million across 3 generations by the early 2020s", "src": "https://en.wikipedia.org/wiki/Dacia_Duster"},
     "versions": [
-      {
-        "name": "First generation, 2010–17",
-        "power": {
-          "hp": 110,
-          "note": "dCi diesel the pick"
-        },
-        "detail": "From about £8,995 in the UK at launch — roughly $14,200 then, $20,400 in 2026 dollars"
+     {
+      "name": "First generation, 2010–17",
+      "power": {
+       "hp": 110,
+       "note": "dCi diesel the pick"
       },
-      {
-        "name": "Second generation, 2017–24",
-        "power": {
-          "hp": 115,
-          "note": "Gas 3-cylinders arrive"
-        },
-        "detail": "Same price promise, nicer plastics"
+      "detail": "From about £8,995 in the UK at launch — roughly $14,200 then, $20,400 in 2026 dollars"
+     },
+     {
+      "name": "Second generation, 2017–24",
+      "power": {
+       "hp": 115,
+       "note": "Gas 3-cylinders arrive"
       },
-      {
-        "name": "Third generation, 2024–",
-        "power": {
-          "hp": 140,
-          "note": "Hybrid available"
-        },
-        "detail": "Still the cheapest real SUV in most of Europe"
+      "detail": "Same price promise, nicer plastics",
+      "weight": {
+       "kg": 1294,
+       "lb": 2853,
+       "note": "Mechanically the same car as the card figure; no separate figure was published"
+      },
+      "zero60": {
+       "sec": 12.5,
+       "kind": "claimed",
+       "note": "Mechanically the same car as the card figure; no separate figure was published"
+      },
+      "mpg": {
+       "na": "Never EPA-rated — never sold in the US"
       }
+     },
+     {
+      "name": "Third generation, 2024–",
+      "power": {
+       "hp": 140,
+       "note": "Hybrid available"
+      },
+      "detail": "Still the cheapest real SUV in most of Europe",
+      "weight": {
+       "kg": 1294,
+       "lb": 2853,
+       "note": "Mechanically the same car as the card figure; no separate figure was published"
+      },
+      "zero60": {
+       "sec": 12.5,
+       "kind": "claimed",
+       "note": "Mechanically the same car as the card figure; no separate figure was published"
+      },
+      "mpg": {
+       "na": "Never EPA-rated — never sold in the US"
+      }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -76921,14 +77723,13 @@ const CARS = [
     "mpg": {"na": "Not applicable"},
     "built": {"na": "A handful of drivable Warthogs exist for the franchise — this is the one the Petersen showed"},
     "versions": [
-      {
-        "name": "Petersen display replica",
-        "power": {
-          "hp": null,
-          "note": "Prop"
-        },
-        "detail": "Centerpiece of Hollywood Dream Machines, 2019–20, with a HoloLens mixed-reality exhibit alongside"
-      }
+     {
+      "name": "Petersen display replica",
+      "power": {
+       "na": "A display replica built on a truck chassis, not a vehicle with a published rating"
+      },
+      "detail": "Centerpiece of Hollywood Dream Machines, 2019–20, with a HoloLens mixed-reality exhibit alongside"
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -84362,14 +85163,28 @@ const CARS = [
      "na": "No published production total found"
     },
     "versions": [
-      {
-        "name": "XKSS",
-        "detail": "A D-Type with a passenger door, a full-width windshield, a folding top, side screens and a luggage rack. The fin behind the driver was removed"
+     {
+      "name": "XKSS",
+      "detail": "A D-Type with a passenger door, a full-width windshield, a folding top, side screens and a luggage rack. The fin behind the driver was removed"
+     },
+     {
+      "name": "Continuation cars",
+      "detail": "Jaguar Classic built 9 more from 2016, using the period chassis numbers of the cars lost in the fire, to complete the original run of 25 — continuations built to period specification rather than replicas",
+      "power": {
+       "hp": 250,
+       "note": "Built to period specification, so the same 3.4-liter straight-6",
+       "src": "https://en.wikipedia.org/wiki/Jaguar_XKSS"
       },
-      {
-        "name": "Continuation cars",
-        "detail": "Jaguar Classic built 9 more from 2016, using the period chassis numbers of the cars lost in the fire, to complete the original run of 25 — continuations built to period specification rather than replicas"
+      "weight": {
+       "na": "Jaguar Classic built the 9 continuation cars to period specification; the original is 2,030 lb"
+      },
+      "zero60": {
+       "na": "No instrumented run published for the continuation cars"
+      },
+      "mpg": {
+       "na": "Predates EPA fuel-economy ratings, and the continuation cars are not road-certified in the US"
       }
+     }
     ],
     "story": [
       "Jaguar had won Le Mans with the D-Type in 1955, 1956 and 1957, and had unsold chassis sitting at Browns Lane. The solution was commercial rather than romantic: cut a door into the passenger side, add a full-width windshield, a folding roof, side screens and a luggage rack, remove the headrest fin, and sell the result as a road car at $6,900 — about $79,000 in 2026 money — almost entirely into North America.",

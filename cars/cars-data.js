@@ -49560,6 +49560,72 @@ const CARS_INDEX = [
   }
  },
  {
+  "id": "chevrolet-impala-10th-gen",
+  "name": "Chevrolet Impala (2014–2020)",
+  "aka": [
+   "Impala LS",
+   "Impala LT",
+   "Impala Premier",
+   "Impala LTZ",
+   "Tenth-generation Impala"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Detroit-Hamtramck, and Oshawa, Ontario)",
+  "years": "2014–2020",
+  "start": 2014,
+  "body": "4-door full-size sedan",
+  "engine": "2.5-liter four; 3.6-liter LFX V6; 2.4-liter eAssist four to 2015",
+  "country": "United States",
+  "quick": "The last Chevrolet Impala, and a genuinely large one — moved onto the extended Epsilon II platform alongside the Cadillac XTS and Buick LaCrosse, and classified full-size where the car before it was mid-size. The final one was built on February 27, 2020.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "6-speed automatic",
+  "specsFor": "2018 Impala Premier, 3.6 V6",
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-impala/",
+   "title": "The Chevrolet Impala Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 305,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 22,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "3.6 V6: 19 city / 28 highway. The 2.5 four returns 21 / 31 / 24"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Buick LaCrosse"
+   },
+   {
+    "id": null,
+    "name": "Cadillac XTS"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Impala (2006–2013)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-impala-10th-gen.jpg?v=a37961f3",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
   "id": "chevrolet-impala",
   "name": "Chevrolet Impala",
   "aka": [
@@ -49582,7 +49648,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive, later front-wheel drive",
   "gearbox": "Manual or automatic by era",
   "specsFor": "1996 Impala SS, 5.7-liter LT1 V8",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-impala/",
+   "title": "The Chevrolet Impala Buyer's Guide"
+  },
   "shop": null,
   "hp": 260,
   "kg": 1930,

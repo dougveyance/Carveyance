@@ -1,0 +1,184 @@
+{
+ "id": "chevrolet-impala",
+ "make": "Chevrolet",
+ "model": "Impala",
+ "years": "2016–2020",
+ "byline": "Douglas James",
+ "published": "2026-12-10",
+ "updated": "2026-12-10",
+ "cars": [
+  "chevrolet-impala-10th-gen",
+  "chevrolet-impala"
+ ],
+ "chapters": [
+  "two-impalas",
+  "four-or-six",
+  "comfort-as-a-feature",
+  "the-fleet-life",
+  "the-recalls",
+  "used-checklist",
+  "the-rivals"
+ ],
+ "series": {
+  "ea": {
+   "name": "2.4 eAssist, gone before this window",
+   "color": "#9aa5b1"
+  },
+  "f4": {
+   "name": "2.5-liter four",
+   "color": "#2E6E96"
+  },
+  "v6": {
+   "name": "3.6-liter V6",
+   "color": "#e05c2a"
+  }
+ },
+ "charts": {
+  "power": {
+   "n": 1,
+   "title": "The engine gap, and what it costs",
+   "sub": "Horsepower across the tenth generation. The V6 adds 108 hp over the four and gives up about 2 mpg combined — 24 against 22 — which is an unusually lopsided trade in a car this large and heavy. The 2.4 eAssist was dropped in 2015, before this guide’s window.",
+   "source": "Chevrolet and EPA figures via Wikipedia",
+   "bars": [
+    [
+     "ea",
+     182,
+     "2.4 eAssist - 182 hp (197 combined)"
+    ],
+    [
+     "f4",
+     197,
+     "2.5 four - 197 hp"
+    ],
+    [
+     "v6",
+     305,
+     "3.6 V6 - 305 hp"
+    ]
+   ]
+  }
+ },
+ "photos": {
+  "hub-hero": {
+   "credit": "Chevrolet",
+   "alt": "A dark Chevrolet Impala sedan with a city skyline behind it"
+  },
+  "ch0-hero": {
+   "credit": "Chevrolet",
+   "alt": "A ninth-generation Chevrolet Impala, the body sold as the Impala Limited"
+  },
+  "ch1-hero": {
+   "credit": "Chevrolet",
+   "alt": "A red Chevrolet Impala sedan"
+  },
+  "ch2-hero": {
+   "credit": "Chevrolet",
+   "alt": "The Chevrolet Impala interior and front seats"
+  },
+  "ch3-hero": {
+   "credit": "Chevrolet",
+   "alt": "A blue Chevrolet Impala sedan"
+  },
+  "ch4-hero": {
+   "credit": "Chevrolet",
+   "alt": "A silver Chevrolet Impala sedan"
+  },
+  "ch5-hero": {
+   "credit": "Chevrolet",
+   "alt": "The Chevrolet Impala dashboard and center console"
+  },
+  "ch6-hero": {
+   "credit": "Chevrolet",
+   "alt": "A red Chevrolet Impala in motion"
+  }
+ },
+ "find": {
+  "picker": [
+   {
+    "model": "Impala 2.5",
+    "years": "2016–2019",
+    "ch": "four-or-six"
+   },
+   {
+    "model": "Impala 3.6 V6",
+    "years": "2016–2020",
+    "ch": "four-or-six"
+   },
+   {
+    "model": "Impala Limited",
+    "years": "2016",
+    "ch": "two-impalas"
+   }
+  ],
+  "terms": {
+   "": [
+    "Impala",
+    "full-size sedan",
+    "Impala Limited",
+    "2.5",
+    "3.6 V6",
+    "Premier",
+    "LT"
+   ],
+   "two-impalas": [
+    "Impala Limited",
+    "W-body",
+    "ninth generation",
+    "Epsilon II",
+    "fleet",
+    "Oshawa",
+    "2016"
+   ],
+   "four-or-six": [
+    "197 hp",
+    "305 hp",
+    "2.5",
+    "3.6",
+    "LFX",
+    "V6",
+    "6-speed",
+    "spark plugs"
+   ],
+   "comfort-as-a-feature": [
+    "comfort",
+    "trunk",
+    "rear seat",
+    "road noise",
+    "highway",
+    "Epsilon II",
+    "full-size"
+   ],
+   "the-fleet-life": [
+    "rental",
+    "fleet",
+    "police",
+    "9C1",
+    "hour meter",
+    "service records"
+   ],
+   "the-recalls": [
+    "recall",
+    "brake",
+    "2018",
+    "VIN",
+    "special coverage",
+    "NHTSA"
+   ],
+   "used-checklist": [
+    "cold start",
+    "scan",
+    "cooling system",
+    "transmission",
+    "walk away",
+    "test drive"
+   ],
+   "the-rivals": [
+    "Avalon",
+    "LaCrosse",
+    "Chrysler 300",
+    "crossover",
+    "depreciation"
+   ]
+  }
+ }
+}

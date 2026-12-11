@@ -1,0 +1,236 @@
+{
+ "id": "chevrolet-bolt",
+ "make": "Chevrolet",
+ "model": "Bolt EV and Bolt EUV",
+ "years": "2017–2023",
+ "byline": "Douglas James",
+ "published": "2026-12-10",
+ "updated": "2026-12-10",
+ "cars": [
+  "chevrolet-bolt-ev",
+  "chevrolet-bolt-euv"
+ ],
+ "chapters": [
+  "the-recall",
+  "bolt-ev",
+  "bolt-euv",
+  "ev-or-euv",
+  "charging",
+  "battery-health",
+  "used-checklist",
+  "the-rivals"
+ ],
+ "series": {
+  "r238": {
+   "name": "Bolt EV, 2017–2019",
+   "color": "#9aa5b1"
+  },
+  "r247": {
+   "name": "Bolt EUV, 2022–2023",
+   "color": "#4a9b8c"
+  },
+  "r259": {
+   "name": "Bolt EV, 2020–2023",
+   "color": "#2E6E96"
+  },
+  "r262": {
+   "name": "Bolt, 2027",
+   "color": "#e05c2a"
+  },
+  "cleaf": {
+   "name": "Nissan Leaf",
+   "color": "#9aa5b1"
+  },
+  "cbolt": {
+   "name": "Bolt EV and EUV",
+   "color": "#2E6E96"
+  },
+  "ckona": {
+   "name": "Hyundai Kona Electric",
+   "color": "#4a9b8c"
+  },
+  "c2027": {
+   "name": "Bolt, 2027",
+   "color": "#e05c2a"
+  }
+ },
+ "charts": {
+  "range": {
+   "n": 1,
+   "title": "The 2020 chemistry change is the one that matters",
+   "sub": "EPA combined range. The 21 miles the Bolt EV gained for 2020 came from a battery update with no visible change to the car — which is why a 2020 is the quiet value year. The 2027 car is shown for scale and is a different vehicle.",
+   "source": "Chevrolet EPA ratings; 2027 figure from Chevrolet, December 2026",
+   "bars": [
+    [
+     "r238",
+     238,
+     "Bolt EV 2017–19 - 238 mi"
+    ],
+    [
+     "r247",
+     247,
+     "Bolt EUV - 247 mi"
+    ],
+    [
+     "r259",
+     259,
+     "Bolt EV 2020–23 - 259 mi"
+    ],
+    [
+     "r262",
+     262,
+     "2027 Bolt - 262 mi"
+    ]
+   ]
+  },
+  "charging": {
+   "n": 2,
+   "title": "Where the Bolt actually falls behind",
+   "sub": "Peak DC fast-charging rate. Range is competitive across this group; charging speed is not, and no amount of range shortens a stop. The Leaf figure is over CHAdeMO, a connector disappearing from new sites.",
+   "source": "Manufacturer specifications and independent charging analyses, December 2026",
+   "bars": [
+    [
+     "cleaf",
+     50,
+     "Nissan Leaf - about 50 kW"
+    ],
+    [
+     "cbolt",
+     55,
+     "Bolt EV and EUV - about 55 kW"
+    ],
+    [
+     "ckona",
+     100,
+     "Kona Electric - 100 kW"
+    ],
+    [
+     "c2027",
+     150,
+     "2027 Bolt - 150 kW"
+    ]
+   ]
+  }
+ },
+ "photos": {
+  "hub-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Bolt EV"
+  },
+  "ch1-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Bolt EV"
+  },
+  "ch2-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Bolt EV"
+  },
+  "ch3-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Bolt EUV"
+  },
+  "ch4-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Bolt EUV"
+  },
+  "ch5-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Bolt EV"
+  },
+  "ch6-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Bolt EV"
+  },
+  "ch7-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Bolt EV"
+  },
+  "ch8-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Bolt EUV"
+  }
+ },
+ "find": {
+  "picker": [
+   {
+    "model": "Bolt EV",
+    "years": "2017–2023",
+    "ch": "bolt-ev"
+   },
+   {
+    "model": "Bolt EUV",
+    "years": "2022–2023",
+    "ch": "bolt-euv"
+   }
+  ],
+  "terms": {
+   "": [
+    "Bolt",
+    "Bolt EV",
+    "Bolt EUV",
+    "Chevy Bolt",
+    "electric hatchback",
+    "cheap EV"
+   ],
+   "the-recall": [
+    "battery recall",
+    "21V560",
+    "21V650",
+    "20V701",
+    "battery fire",
+    "module replacement",
+    "battery warranty"
+   ],
+   "bolt-ev": [
+    "2017 Bolt",
+    "2020 Bolt",
+    "2022 Bolt",
+    "238 miles",
+    "259 miles",
+    "facelift"
+   ],
+   "bolt-euv": [
+    "Bolt EUV",
+    "Super Cruise",
+    "247 miles",
+    "Premier",
+    "rear legroom"
+   ],
+   "ev-or-euv": [
+    "Bolt EV vs EUV",
+    "which Bolt",
+    "compare"
+   ],
+   "charging": [
+    "DC fast charging",
+    "55 kW",
+    "Level 2",
+    "home charging",
+    "NACS",
+    "2027 Bolt"
+   ],
+   "battery-health": [
+    "battery health",
+    "degradation",
+    "capacity test",
+    "state of health",
+    "range estimate"
+   ],
+   "used-checklist": [
+    "inspection",
+    "brakes",
+    "heater",
+    "tires",
+    "charge port"
+   ],
+   "the-rivals": [
+    "Nissan Leaf",
+    "Kona Electric",
+    "Niro EV",
+    "Equinox EV",
+    "rivals",
+    "compare"
+   ]
+  }
+ }
+}

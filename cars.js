@@ -62698,6 +62698,206 @@ const CARS = [
     "match": []
   },
   {
+   "id": "chevrolet-bolt-ev",
+   "family": {
+    "id": "chevrolet-bolt",
+    "name": "Chevrolet Bolt"
+   },
+   "name": "Chevrolet Bolt EV",
+   "aka": [
+    "Bolt",
+    "Bolt EV 1LT",
+    "Bolt EV 2LT"
+   ],
+   "make": "Chevrolet",
+   "maker": "General Motors (Orion Township, Michigan)",
+   "country": "United States",
+   "years": "2017–2023",
+   "start": 2017,
+   "end": 2023,
+   "shop": null,
+   "guide": {
+    "url": "/fitdrive/guides/chevrolet-bolt/",
+    "title": "The Chevrolet Bolt EV and Bolt EUV Buyer's Guide",
+    "blurb": "Every 2017–2022 Bolt was recalled and GM issued 2 different fixes. Only one of them is a new battery — and that single line decides the price, in 8 chapters."
+   },
+   "body": "5-door hatchback",
+   "engine": "Single front electric motor, 150 kW",
+   "drive": "Front-wheel drive",
+   "gearbox": "Single-speed",
+   "specsFor": "2022 Bolt EV 2LT",
+   "power": {
+    "hp": 200,
+    "note": "With 266 lb-ft, from a 150-kW front motor",
+    "src": "https://cleanfleetreport.com/road-test-2022-chevrolet-bolt-ev-2lt/"
+   },
+   "weight": {
+    "kg": 1644,
+    "lb": 3624,
+    "note": "Curb",
+    "src": "https://cleanfleetreport.com/road-test-2022-chevrolet-bolt-ev-2lt/"
+   },
+   "zero60": {
+    "sec": 6.4,
+    "kind": "tested",
+    "note": "Clean Fleet Report; the 2017–2023 car averages 6.45 sec across 8 recorded tests",
+    "src": "https://www.0-60specs.com/chevrolet/bolt-ev-0-60-times"
+   },
+   "top": {
+    "na": "No manufacturer limiter figure published"
+   },
+   "mpg": {
+    "combined": 120,
+    "unit": "MPGe",
+    "kind": "epa",
+    "note": "EPA, 2022: 131 city / 109 highway; 259-mile range",
+    "src": "https://cleanfleetreport.com/road-test-2022-chevrolet-bolt-ev-2lt/"
+   },
+   "built": {
+    "na": "No sourced production total"
+   },
+   "versions": [
+    {
+     "name": "2017–2019",
+     "detail": "The original car, EPA-rated 238 miles; first into the battery recall",
+     "power": {
+      "hp": 200,
+      "note": "With 266 lb-ft",
+      "src": "https://cleanfleetreport.com/road-test-2022-chevrolet-bolt-ev-2lt/"
+     }
+    },
+    {
+     "name": "2020–2021",
+     "detail": "Battery chemistry update lifted the EPA rating to 259 miles with no visible change",
+     "mpg": {
+      "combined": 120,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "EPA; 259-mile range",
+      "src": "https://cleanfleetreport.com/road-test-2022-chevrolet-bolt-ev-2lt/"
+     }
+    },
+    {
+     "name": "2022–2023",
+     "detail": "The facelift: new interior and exterior, same 200 hp and 259 miles",
+     "zero60": {
+      "sec": 6.4,
+      "kind": "tested",
+      "note": "Clean Fleet Report",
+      "src": "https://cleanfleetreport.com/road-test-2022-chevrolet-bolt-ev-2lt/"
+     }
+    }
+   ],
+   "predecessor": null,
+   "successor": null,
+   "quick": "Chevrolet's small electric hatchback made long-range electric driving affordable years before anyone else managed it. A battery recall covering every 2017–2022 car now defines how to buy one used.",
+   "story": [
+    "The Bolt EV arrived for 2017 with an EPA-rated 238 miles, a single 200-hp front motor and the shape of an ordinary tall hatchback. That ordinariness was the point: it offered long electric range without a luxury price or an experimental interior. A battery chemistry update for 2020 raised the rating to 259 miles with nothing changed on the outside, and a 2022 facelift finally gave the cabin materials to match the idea.",
+    "Then the recalls. Roughly 142,000 Bolts were covered for a battery fire risk traced to two simultaneous manufacturing defects in the same LG-made cell, making it the largest single-model electric-vehicle safety campaign in North American history. GM issued two different final remedies — replacement battery modules, which restart an 8-year/100,000-mile warranty, or monitoring software that initially caps the charge at 80%. Which one a given car received now matters more to its value than its model year does. Production ended after 2023; the Bolt name returned for 2027 on a different architecture."
+   ],
+   "articles": [],
+   "photo": {
+    "credit": "Chevrolet",
+    "caption": "A Chevrolet Bolt EV"
+   },
+   "match": []
+  },
+  {
+   "id": "chevrolet-bolt-euv",
+   "family": {
+    "id": "chevrolet-bolt",
+    "name": "Chevrolet Bolt"
+   },
+   "name": "Chevrolet Bolt EUV",
+   "aka": [
+    "Bolt EUV Premier",
+    "Bolt EUV LT"
+   ],
+   "make": "Chevrolet",
+   "maker": "General Motors (Orion Township, Michigan)",
+   "country": "United States",
+   "years": "2022–2023",
+   "start": 2022,
+   "end": 2023,
+   "shop": null,
+   "guide": {
+    "url": "/fitdrive/guides/chevrolet-bolt/",
+    "title": "The Chevrolet Bolt EV and Bolt EUV Buyer's Guide",
+    "blurb": "Every 2017–2022 Bolt was recalled and GM issued 2 different fixes. Only one of them is a new battery — and that single line decides the price, in 8 chapters."
+   },
+   "body": "5-door crossover hatchback",
+   "engine": "Single front electric motor, 150 kW",
+   "drive": "Front-wheel drive",
+   "gearbox": "Single-speed",
+   "specsFor": "2022 Bolt EUV Premier",
+   "power": {
+    "hp": 200,
+    "note": "With 266 lb-ft, from a 150-kW front motor",
+    "src": "https://cleanfleetreport.com/road-test-2022-chevrolet-bolt-ev-2lt/"
+   },
+   "weight": {
+    "kg": 1669,
+    "lb": 3679,
+    "note": "Curb",
+    "src": "https://en.wikipedia.org/wiki/Chevrolet_Bolt_EUV"
+   },
+   "zero60": {
+    "sec": 6.7,
+    "kind": "tested",
+    "note": "MotorTrend; recorded tests of the same car range from 6.7 to 7.2 sec",
+    "src": "https://www.0-60specs.com/chevrolet/bolt-euv-0-60-times"
+   },
+   "top": {
+    "na": "No manufacturer limiter figure published"
+   },
+   "mpg": {
+    "combined": 115,
+    "unit": "MPGe",
+    "kind": "epa",
+    "note": "EPA, 2022: 125 city / 104 highway; 247-mile range",
+    "src": "https://www.edmunds.com/chevrolet/bolt-euv/2022/st-401844467/features-specs/"
+   },
+   "built": {
+    "na": "No sourced production total"
+   },
+   "versions": [
+    {
+     "name": "LT",
+     "detail": "The volume car; 247 miles, 16.3 cu ft behind the rear seats",
+     "mpg": {
+      "combined": 115,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "EPA, 2022; 247-mile range",
+      "src": "https://www.edmunds.com/chevrolet/bolt-euv/2022/st-401844467/features-specs/"
+     }
+    },
+    {
+     "name": "Premier",
+     "detail": "Where Super Cruise was available — the cheapest route into GM's hands-free driver assistance",
+     "zero60": {
+      "sec": 6.7,
+      "kind": "tested",
+      "note": "MotorTrend; quarter mile 15.2 sec at 92.5 mph",
+      "src": "https://www.0-60specs.com/chevrolet/bolt-euv-0-60-times"
+     }
+    }
+   ],
+   "predecessor": null,
+   "successor": null,
+   "quick": "The Bolt with about 3 inches more wheelbase and a back seat adults can use. Built for two model years only, and the only Bolt ever offered with Super Cruise.",
+   "story": [
+    "The Bolt EUV answered the one complaint the Bolt EV could not argue with: the back seat was tight. It shares the BEV2 platform and the 200-hp powertrain exactly, and adds about 3 inches of rear legroom in a slightly taller, crossover-flavored body. Despite the letters, no version was ever all-wheel drive. EPA range falls to 247 miles from the Bolt EV's 259 — the cost of the extra size, and a trade most buyers would make again.",
+    "Its unusual feature is Super Cruise, GM's hands-free highway driver assistance, available on equipped cars and never offered on the Bolt EV. On the used market that makes a Premier the least expensive way into the system by a wide margin. Unlike early Bolt EVs, the EUV's battery was built in the United States, at LG plants in Michigan. 2022 cars fell inside the battery recall population and 2023 cars did not. Production ended on December 20, 2023."
+   ],
+   "articles": [],
+   "photo": {
+    "credit": "Chevrolet",
+    "caption": "A Chevrolet Bolt EUV"
+   },
+   "match": []
+  },
+  {
     "id": "chevrolet-blazer-ev",
     "family": {"id": "chevrolet-blazer", "name": "Chevrolet Blazer"},
     "name": "Chevrolet Blazer EV",

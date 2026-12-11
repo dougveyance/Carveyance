@@ -40547,6 +40547,117 @@ const CARS_INDEX = [
   }
  },
  {
+  "id": "chevrolet-bolt-ev",
+  "name": "Chevrolet Bolt EV",
+  "aka": [
+   "Bolt",
+   "Bolt EV 1LT",
+   "Bolt EV 2LT"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Orion Township, Michigan)",
+  "years": "2017–2023",
+  "start": 2017,
+  "body": "5-door hatchback",
+  "engine": "Single front electric motor, 150 kW",
+  "country": "United States",
+  "quick": "Chevrolet's small electric hatchback made long-range electric driving affordable years before anyone else managed it. A battery recall covering every 2017–2022 car now defines how to buy one used.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "Single-speed",
+  "specsFor": "2022 Bolt EV 2LT",
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-bolt/",
+   "title": "The Chevrolet Bolt EV and Bolt EUV Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 200,
+  "kg": 1644,
+  "kgNote": "Curb",
+  "lbs": 3624,
+  "z60": {
+   "sec": 6.4,
+   "kind": "tested",
+   "note": "Clean Fleet Report; the 2017–2023 car averages 6.45 sec across 8 recorded tests"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 120,
+   "city": null,
+   "hwy": null,
+   "unit": "MPGe",
+   "kind": "epa",
+   "note": "EPA, 2022: 131 city / 109 highway; 259-mile range"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-bolt-ev.jpg?v=7d0ec940",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-bolt-euv",
+  "name": "Chevrolet Bolt EUV",
+  "aka": [
+   "Bolt EUV Premier",
+   "Bolt EUV LT"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Orion Township, Michigan)",
+  "years": "2022–2023",
+  "start": 2022,
+  "body": "5-door crossover hatchback",
+  "engine": "Single front electric motor, 150 kW",
+  "country": "United States",
+  "quick": "The Bolt with about 3 inches more wheelbase and a back seat adults can use. Built for two model years only, and the only Bolt ever offered with Super Cruise.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "Single-speed",
+  "specsFor": "2022 Bolt EUV Premier",
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-bolt/",
+   "title": "The Chevrolet Bolt EV and Bolt EUV Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 200,
+  "kg": 1669,
+  "kgNote": "Curb",
+  "lbs": 3679,
+  "z60": {
+   "sec": 6.7,
+   "kind": "tested",
+   "note": "MotorTrend; recorded tests of the same car range from 6.7 to 7.2 sec"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 115,
+   "city": null,
+   "hwy": null,
+   "unit": "MPGe",
+   "kind": "epa",
+   "note": "EPA, 2022: 125 city / 104 highway; 247-mile range"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-bolt-euv.jpg?v=c4fb046f",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
   "id": "chevrolet-blazer-ev",
   "name": "Chevrolet Blazer EV",
   "aka": [

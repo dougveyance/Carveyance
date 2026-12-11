@@ -1,0 +1,176 @@
+{
+ "id": "chevrolet-sonic",
+ "make": "Chevrolet",
+ "model": "Sonic",
+ "years": "2016–2020",
+ "byline": "Douglas James",
+ "published": "2026-12-11",
+ "updated": "2026-12-11",
+ "cars": [
+  "chevrolet-sonic"
+ ],
+ "chapters": [
+  "the-two-138s",
+  "the-transmissions",
+  "sedan-hatch-and-rs",
+  "the-2017-facelift",
+  "the-cheap-car-life",
+  "used-checklist",
+  "the-rivals"
+ ],
+ "series": {
+  "na": {
+   "name": "1.8-liter naturally aspirated",
+   "color": "#2E6E96"
+  },
+  "tb": {
+   "name": "1.4-liter turbo",
+   "color": "#e05c2a"
+  }
+ },
+ "charts": {
+  "torque": {
+   "n": 1,
+   "title": "Identical horsepower, and the number that actually differs",
+   "sub": "Peak torque, lb-ft. Both engines make 138 hp, which is why a one-line horsepower comparison is the least useful thing you can know about them. The 1.8 reaches its peak at 3,800 rpm; the turbo holds its 148 lb-ft from about 1,850 to 4,900 — which is everywhere you actually drive.",
+   "source": "Chevrolet specifications via Edmunds and GM Authority",
+   "bars": [
+    [
+     "na",
+     125,
+     "1.8 naturally aspirated - 125 lb-ft"
+    ],
+    [
+     "tb",
+     148,
+     "1.4 turbo - 148 lb-ft"
+    ]
+   ]
+  }
+ },
+ "photos": {
+  "hub-hero": {
+   "credit": "Chevrolet",
+   "alt": "A red Chevrolet Sonic hatchback, front three-quarter"
+  },
+  "ch0-hero": {
+   "credit": "Chevrolet",
+   "alt": "A silver Chevrolet Sonic sedan in motion"
+  },
+  "ch1-hero": {
+   "credit": "Chevrolet",
+   "alt": "The Chevrolet Sonic interior, dashboard and center console"
+  },
+  "ch2-hero": {
+   "credit": "Chevrolet",
+   "alt": "Chevrolet Sonic sedans and hatchbacks together"
+  },
+  "ch3-hero": {
+   "credit": "Chevrolet",
+   "alt": "The pre-facelift Chevrolet Sonic instrument pod"
+  },
+  "ch4-hero": {
+   "credit": "Chevrolet",
+   "alt": "An orange Chevrolet Sonic hatchback on a winding road"
+  },
+  "ch5-hero": {
+   "credit": "Chevrolet",
+   "alt": "The pre-facelift Chevrolet Sonic dashboard"
+  },
+  "ch6-hero": {
+   "credit": "Chevrolet",
+   "alt": "Chevrolet Sonics parked in a city at night"
+  }
+ },
+ "find": {
+  "picker": [
+   {
+    "model": "Sonic 1.8",
+    "years": "2016–2018",
+    "ch": "the-two-138s"
+   },
+   {
+    "model": "Sonic 1.4 Turbo",
+    "years": "2016–2020",
+    "ch": "the-two-138s"
+   },
+   {
+    "model": "Sonic Hatchback",
+    "years": "2016–2020",
+    "ch": "sedan-hatch-and-rs"
+   }
+  ],
+  "terms": {
+   "": [
+    "Sonic",
+    "subcompact",
+    "1.8",
+    "1.4 turbo",
+    "hatchback",
+    "RS",
+    "Premier"
+   ],
+   "the-two-138s": [
+    "138 hp",
+    "125 lb-ft",
+    "148 lb-ft",
+    "turbo",
+    "naturally aspirated",
+    "LUV",
+    "2019"
+   ],
+   "the-transmissions": [
+    "manual",
+    "automatic",
+    "6-speed",
+    "kickdown",
+    "PowerShift",
+    "clutch",
+    "slipping"
+   ],
+   "sedan-hatch-and-rs": [
+    "sedan",
+    "hatchback",
+    "RS",
+    "LS",
+    "LT",
+    "Premier",
+    "modified",
+    "lowered"
+   ],
+   "the-2017-facelift": [
+    "2017",
+    "facelift",
+    "dashboard",
+    "instrument pod",
+    "grille",
+    "year by year"
+   ],
+   "the-cheap-car-life": [
+    "curb strikes",
+    "potholes",
+    "rideshare",
+    "wheel bearings",
+    "water ingress",
+    "headliner"
+   ],
+   "used-checklist": [
+    "records",
+    "scan",
+    "VIN",
+    "recall",
+    "pre-purchase inspection",
+    "walk away"
+   ],
+   "the-rivals": [
+    "Fit",
+    "Yaris",
+    "Fiesta",
+    "Accent",
+    "Rio",
+    "crossover",
+    "Orion"
+   ]
+  }
+ }
+}

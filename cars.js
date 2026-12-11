@@ -1089,44 +1089,44 @@ const CARS = [
       "src": "https://www.fueleconomy.gov/feg/noframes/22.shtml"
     },
     "versions": [
-      {
-        "name": "12A",
-        "detail": "1.1-liter twin-rotor"
+     {
+      "name": "12A",
+      "detail": "1.1-liter twin-rotor"
+     },
+     {
+      "name": "13B, GSL-SE",
+      "detail": "1.3-liter fuel-injected twin-rotor, 1984–1985",
+      "specsFor": "1984 Mazda RX-7 GSL-SE, US market (Car and Driver test)",
+      "power": {
+       "hp": 135,
+       "note": "13B rotary",
+       "src": "https://www.0-60specs.com/mazda/rx-7-0-60-times"
       },
-      {
-        "name": "13B, GSL-SE",
-        "detail": "1.3-liter fuel-injected twin-rotor, 1984–1985",
-        "specsFor": "1984 Mazda RX-7 GSL-SE, US market (Car and Driver test)",
-        "power": {
-          "hp": 135,
-          "note": "13B rotary",
-          "src": "https://www.0-60specs.com/mazda/rx-7-0-60-times"
-        },
-        "weight": {
-          "kg": 1179,
-          "note": "Curb weight, 1984 GSL-SE",
-          "src": "https://www.0-60specs.com/mazda/rx-7-0-60-times",
-          "lb": 2600
-        },
-        "zero60": {
-          "sec": 7.8,
-          "kind": "tested",
-          "note": "Car and Driver test, 1984 GSL-SE",
-          "src": "https://www.0-60specs.com/mazda/rx-7-0-60-times"
-        },
-        "top": {
-          "na": "No figure on record"
-        },
-        "mpg": {
-          "combined": 17,
-          "city": 15,
-          "hwy": 22,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/23.shtml",
-          "note": "EPA combined, 1985 GSL-SE 13B, 5-speed manual"
-        }
+      "weight": {
+       "kg": 1179,
+       "note": "Curb weight, 1984 GSL-SE",
+       "src": "https://www.0-60specs.com/mazda/rx-7-0-60-times",
+       "lb": 2600
+      },
+      "zero60": {
+       "sec": 7.8,
+       "kind": "tested",
+       "note": "Car and Driver test, 1984 GSL-SE",
+       "src": "https://www.0-60specs.com/mazda/rx-7-0-60-times"
+      },
+      "top": {
+       "na": "No figure on record"
+      },
+      "mpg": {
+       "combined": 17,
+       "city": 15,
+       "hwy": 22,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/23.shtml",
+       "note": "EPA combined, 1985 GSL-SE 13B, 5-speed manual"
       }
+     }
     ],
     "built": {
       "count": 471018,
@@ -1139,7 +1139,9 @@ const CARS = [
       "note": "about",
       "src": "article:the-middle-child"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "zero60": {
       "sec": 9.2,
       "kind": "tested",
@@ -1215,7 +1217,9 @@ const CARS = [
       "note": "Motor Trend test",
       "src": "https://twinturbo.net/nissan/300zx/FAQ/stats/mtapr92.html"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 18,
       "city": 15,
@@ -1293,7 +1297,9 @@ const CARS = [
       "note": "Estimate",
       "src": "article:the-middle-child"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 17,
       "city": 15,
@@ -1776,7 +1782,9 @@ const CARS = [
       "note": "Car and Driver test",
       "src": "article:sliding-doors"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 24,
       "city": 21,
@@ -1926,7 +1934,9 @@ const CARS = [
       "note": "Car and Driver test",
       "src": "article:cheapest-car-in-the-fight"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 24,
       "city": 22,
@@ -2000,7 +2010,9 @@ const CARS = [
       "note": "Car and Driver test",
       "src": "https://www.0-60specs.com/mazda/mazdaspeed-protege-0-60-times"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 23,
       "city": 21,
@@ -2239,7 +2251,9 @@ const CARS = [
       "note": "Ford brochure",
       "src": "article:a-golden-relic"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 20,
       "city": 18,
@@ -2388,7 +2402,9 @@ const CARS = [
       "note": "Car and Driver test",
       "src": "article:ahead-of-the-applause"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 15,
       "city": 13,
@@ -2458,7 +2474,9 @@ const CARS = [
       "note": "",
       "src": "article:vehicross"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 15,
       "city": 13,
@@ -2528,7 +2546,9 @@ const CARS = [
       "note": "Car and Driver test",
       "src": "article:three-dials-and-a-swing-gate"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 15,
       "city": 14,
@@ -2612,7 +2632,9 @@ const CARS = [
       "note": "Car and Driver test",
       "src": "article:three-dials-and-a-swing-gate"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 15,
       "city": 14,
@@ -2691,7 +2713,9 @@ const CARS = [
       "note": "Car and Driver test, 1982 BRAT GL",
       "src": "https://www.0-60specs.com/subaru/brat-0-60-times"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 23,
       "city": 21,
@@ -4958,7 +4982,9 @@ const CARS = [
       "note": "Car and Driver test",
       "src": "article:daily-double"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 17,
       "city": 15,
@@ -5105,7 +5131,9 @@ const CARS = [
       "note": "Car and Driver test",
       "src": "https://motorweek.org/road_tests/2000_dodge_viper_acrprogram_1925/"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 14,
       "city": 11,
@@ -5178,7 +5206,9 @@ const CARS = [
       "note": "Car and Driver test",
       "src": "https://www.0-60specs.com/ford/mustang-0-60-times"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 14,
       "city": 12,
@@ -5253,7 +5283,9 @@ const CARS = [
       "note": "MotorWeek test",
       "src": "https://motorweek.org/road_tests/2002_chevrolet_corvette_z06_program_2115/"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 20,
       "city": 17,
@@ -5322,7 +5354,9 @@ const CARS = [
       "note": "Motor Trend test, 2002 Evolution VII",
       "src": "https://www.0-60specs.com/mitsubishi/lancer-evolution-0-60-times"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 22.6,
       "unit": "mpg",
@@ -5394,7 +5428,9 @@ const CARS = [
       "note": "Car Life test, 1964 Monza convertible with the same 110 hp 164 cu in engine and 4-speed",
       "src": "https://www.curbsideclassic.com/vintage-reviews/vintage-review-1964-corvair-monza-110-hp-4-speed-the-poor-mans-porsche-is-now-even-more-of-one-and-finally-an-explanation-for-its-exoneration-by-nhtsa"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 20.7,
       "unit": "mpg",
@@ -5534,7 +5570,9 @@ const CARS = [
       "note": "Car and Driver test",
       "src": "article:last-light"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 22,
       "city": 19,
@@ -5613,7 +5651,9 @@ const CARS = [
       "note": "MotorWeek test",
       "src": "article:last-light"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 22,
       "city": 19,
@@ -6114,7 +6154,9 @@ const CARS = [
       "note": "around",
       "src": "article:the-little-red-elephant"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "zero60": {
       "sec": 9.4,
       "kind": "tested",
@@ -6393,78 +6435,78 @@ const CARS = [
     "country": "Germany",
     "drive": "Front-wheel drive",
     "versions": [
-      {
-        "name": "2.0 16-valve",
-        "detail": "Europe"
+     {
+      "name": "2.0 16-valve",
+      "detail": "Europe"
+     },
+     {
+      "name": "2.0 8-valve, US",
+      "detail": "4-cylinder",
+      "specsFor": "1996 Volkswagen GTI, US market (Motor Trend test)",
+      "power": {
+       "hp": 115,
+       "note": "2.0-liter 8-valve",
+       "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times"
       },
-      {
-        "name": "2.0 8-valve, US",
-        "detail": "4-cylinder",
-        "specsFor": "1996 Volkswagen GTI, US market (Motor Trend test)",
-        "power": {
-          "hp": 115,
-          "note": "2.0-liter 8-valve",
-          "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times"
-        },
-        "weight": {
-          "kg": 1247,
-          "note": "Curb weight, 1996 GTI",
-          "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times",
-          "lb": 2750
-        },
-        "zero60": {
-          "sec": 9.8,
-          "kind": "tested",
-          "note": "Motor Trend test, 1996 GTI",
-          "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times"
-        },
-        "top": {
-          "na": "No figure on record"
-        },
-        "mpg": {
-          "combined": 23,
-          "city": 20,
-          "hwy": 28,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/12793.shtml",
-          "note": "EPA combined, 1996 Golf and GTI 2.0, 5-speed manual"
-        }
+      "weight": {
+       "kg": 1247,
+       "note": "Curb weight, 1996 GTI",
+       "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times",
+       "lb": 2750
       },
-      {
-        "name": "VR6",
-        "detail": "2.8-liter V6",
-        "specsFor": "1995 Volkswagen GTI VR6, US market (Car and Driver test)",
-        "power": {
-          "hp": 172,
-          "note": "2.8-liter VR6",
-          "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times"
-        },
-        "weight": {
-          "kg": 1315,
-          "note": "Curb weight, 1995 GTI VR6",
-          "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times",
-          "lb": 2900
-        },
-        "zero60": {
-          "sec": 6.7,
-          "kind": "tested",
-          "note": "Car and Driver test, 1995 GTI VR6",
-          "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times"
-        },
-        "top": {
-          "na": "No figure on record"
-        },
-        "mpg": {
-          "combined": 19,
-          "city": 17,
-          "hwy": 23,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/11929.shtml",
-          "note": "EPA combined, 1995 GTI VR6, 5-speed manual"
-        }
+      "zero60": {
+       "sec": 9.8,
+       "kind": "tested",
+       "note": "Motor Trend test, 1996 GTI",
+       "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times"
+      },
+      "top": {
+       "na": "No figure on record"
+      },
+      "mpg": {
+       "combined": 23,
+       "city": 20,
+       "hwy": 28,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/12793.shtml",
+       "note": "EPA combined, 1996 Golf and GTI 2.0, 5-speed manual"
       }
+     },
+     {
+      "name": "VR6",
+      "detail": "2.8-liter V6",
+      "specsFor": "1995 Volkswagen GTI VR6, US market (Car and Driver test)",
+      "power": {
+       "hp": 172,
+       "note": "2.8-liter VR6",
+       "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times"
+      },
+      "weight": {
+       "kg": 1315,
+       "note": "Curb weight, 1995 GTI VR6",
+       "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times",
+       "lb": 2900
+      },
+      "zero60": {
+       "sec": 6.7,
+       "kind": "tested",
+       "note": "Car and Driver test, 1995 GTI VR6",
+       "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times"
+      },
+      "top": {
+       "na": "No figure on record"
+      },
+      "mpg": {
+       "combined": 19,
+       "city": 17,
+       "hwy": 23,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/11929.shtml",
+       "note": "EPA combined, 1995 GTI VR6, 5-speed manual"
+      }
+     }
     ],
     "mpg": {
       "combined": 23,
@@ -6487,7 +6529,9 @@ const CARS = [
       "note": "Curb weight, 1996 US GTI 2.0, Motor Trend test car",
       "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "zero60": {
       "sec": 8.8,
       "kind": "claimed",
@@ -6548,44 +6592,44 @@ const CARS = [
       "src": "https://www.fueleconomy.gov/feg/noframes/17641.shtml"
     },
     "versions": [
-      {
-        "name": "1.8-liter turbo",
-        "detail": "4-cylinder"
+     {
+      "name": "1.8-liter turbo",
+      "detail": "4-cylinder"
+     },
+     {
+      "name": "2.8-liter VR6",
+      "detail": "V6 (12-valve to 2001, 24-valve and 200 hp from 2002)",
+      "specsFor": "2000 Volkswagen GTI GLX VR6, US market (Car and Driver test)",
+      "power": {
+       "hp": 174,
+       "note": "2.8-liter VR6, 12-valve",
+       "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times"
       },
-      {
-        "name": "2.8-liter VR6",
-        "detail": "V6 (12-valve to 2001, 24-valve and 200 hp from 2002)",
-        "specsFor": "2000 Volkswagen GTI GLX VR6, US market (Car and Driver test)",
-        "power": {
-          "hp": 174,
-          "note": "2.8-liter VR6, 12-valve",
-          "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times"
-        },
-        "weight": {
-          "kg": 1397,
-          "note": "Curb weight, 2000 GTI GLX VR6",
-          "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times",
-          "lb": 3080
-        },
-        "zero60": {
-          "sec": 7.6,
-          "kind": "tested",
-          "note": "Car and Driver test, 2000 GTI GLX VR6",
-          "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times"
-        },
-        "top": {
-          "na": "No figure on record"
-        },
-        "mpg": {
-          "combined": 21,
-          "city": 18,
-          "hwy": 26,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/feg/noframes/15858.shtml",
-          "note": "EPA combined, 2000 GTI VR6, 5-speed manual"
-        }
+      "weight": {
+       "kg": 1397,
+       "note": "Curb weight, 2000 GTI GLX VR6",
+       "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times",
+       "lb": 3080
+      },
+      "zero60": {
+       "sec": 7.6,
+       "kind": "tested",
+       "note": "Car and Driver test, 2000 GTI GLX VR6",
+       "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times"
+      },
+      "top": {
+       "na": "No figure on record"
+      },
+      "mpg": {
+       "combined": 21,
+       "city": 18,
+       "hwy": 26,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/feg/noframes/15858.shtml",
+       "note": "EPA combined, 2000 GTI VR6, 5-speed manual"
       }
+     }
     ],
     "built": {
       "count": 60995,
@@ -6599,7 +6643,9 @@ const CARS = [
       "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times",
       "lb": 2900
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "zero60": {
       "sec": 7.3,
       "kind": "tested",
@@ -6753,7 +6799,9 @@ const CARS = [
       "note": "Curb weight, 2010 US GTI 3-door, Car and Driver test car",
       "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "zero60": {
       "sec": 6.1,
       "kind": "tested",
@@ -6822,7 +6870,9 @@ const CARS = [
       "note": "Curb weight, 2015 US GTI S 5-door with Performance Pack, Car and Driver test car",
       "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "zero60": {
       "sec": 6.4,
       "kind": "claimed",
@@ -6893,7 +6943,9 @@ const CARS = [
       "note": "Curb weight, 2022 European-spec GTI, Car and Driver test car",
       "src": "https://www.0-60specs.com/volkswagen/gti-0-60-times"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "zero60": {
       "sec": 5.1,
       "kind": "tested",
@@ -6974,7 +7026,9 @@ const CARS = [
       "note": "Maker's figure, 0-100 km/h (62 mph), 240 GL with the same B230F engine, manual",
       "src": "https://www.encycarpedia.com/volvo/86-240-gl-saloon"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 20,
       "city": 18,
@@ -7197,7 +7251,9 @@ const CARS = [
       "note": "Estimated. CarsGuide figure for the 3.0 V6, 0-100 km/h (62 mph); Ford publishes no claim",
       "src": "https://www.carsguide.com.au/ford/everest/speed"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "combined": 27.7,
       "unit": "mpg",
@@ -7410,7 +7466,9 @@ const CARS = [
     "zero60": {
       "na": "One-off show car; no acceleration figure was ever published"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "na": "One-off show car; no fuel figure was ever published"
     },
@@ -7586,7 +7644,9 @@ const CARS = [
     "zero60": {
       "na": "One-off built for a private client; no acceleration figure was ever published"
     },
-    "top": null,
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {
       "na": "One-off built for a private client; no fuel figure was ever published"
     },
@@ -35583,38 +35643,72 @@ const CARS = [
       "src": "https://curbsideclassic.com/curbside-classics-european/curbside-classic-1974-bmw-3-0-cs-the-ultimate-driving-legacy"
     },
     "versions": [
-      {
-        "name": "2800 CS",
-        "built": {"count": 9399},
-        "detail": "1968–1971; 9,399 built; the original 2.8-liter car"
+     {
+      "name": "3.0 CS",
+      "built": {
+       "count": 11063
       },
-      {
-        "name": "3.0 CS",
-        "built": {"count": 11063},
-        "power": {"hp": 180, "note": "DIN; US cars 170 SAE"},
-        "weight": {"kg": 1400},
-        "zero60": {"sec": 10.0, "kind": "tested", "note": "Road & Track, US 1973 car"},
-        "top": {"mph": 130, "kind": "tested", "note": "Motor Sport, 1971"},
-        "detail": "1971–1975; 11,063 built; twin carburetors, 180 PS"
+      "power": {
+       "hp": 180,
+       "note": "DIN; US cars 170 SAE"
       },
-      {
-        "name": "3.0 CSi",
-        "built": {"count": 8199},
-        "power": {"hp": 197, "note": "200 PS, Bosch injection"},
-        "detail": "1971–1975; 8,199 built; Bosch injection, 200 PS"
+      "weight": {
+       "kg": 1400
       },
-      {
-        "name": "3.0 CSL",
-        "built": {"count": 1265, "approx": true, "note": "Counts run 1,100–1,265"},
-        "power": {"hp": 206, "note": "Final 3.2-liter spec"},
-        "detail": "1971–1975; the lightweight homologation car, winged 'Batmobile' at the end; roughly 1,100–1,265 built, counts vary"
+      "zero60": {
+       "sec": 10.0,
+       "kind": "tested",
+       "note": "Road & Track, US 1973 car"
       },
-      {
-        "name": "2.5 CS",
-        "built": {"count": 844},
-        "power": {"hp": 150, "note": "DIN"},
-        "detail": "1974–1976; 844 built; the energy-crisis economy run-out"
-      }
+      "top": {
+       "mph": 130,
+       "kind": "tested",
+       "note": "Motor Sport, 1971"
+      },
+      "detail": "1971–1975; 11,063 built; twin carburetors, 180 PS"
+     },
+     {
+      "name": "2800 CS",
+      "built": {
+       "count": 9399
+      },
+      "detail": "1968–1971; 9,399 built; the original 2.8-liter car"
+     },
+     {
+      "name": "3.0 CSi",
+      "built": {
+       "count": 8199
+      },
+      "power": {
+       "hp": 197,
+       "note": "200 PS, Bosch injection"
+      },
+      "detail": "1971–1975; 8,199 built; Bosch injection, 200 PS"
+     },
+     {
+      "name": "3.0 CSL",
+      "built": {
+       "count": 1265,
+       "approx": true,
+       "note": "Counts run 1,100–1,265"
+      },
+      "power": {
+       "hp": 206,
+       "note": "Final 3.2-liter spec"
+      },
+      "detail": "1971–1975; the lightweight homologation car, winged 'Batmobile' at the end; roughly 1,100–1,265 built, counts vary"
+     },
+     {
+      "name": "2.5 CS",
+      "built": {
+       "count": 844
+      },
+      "power": {
+       "hp": 150,
+       "note": "DIN"
+      },
+      "detail": "1974–1976; 844 built; the energy-crisis economy run-out"
+     }
     ],
     "predecessor": {
       "name": "BMW 2000 CS",
@@ -39894,13 +39988,13 @@ const CARS = [
       "na": "Not published"
     },
     "zero60": {
-      "na": "A show car"
+     "na": "A one-off Bertone show car, never road-tested"
     },
     "top": {
-      "na": "A show car"
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
     },
     "mpg": {
-      "na": "A show car"
+     "na": "A one-off Bertone show car, never EPA-rated"
     },
     "built": {
       "count": 1,
@@ -40866,62 +40960,108 @@ const CARS = [
       "na": "Ford reported F-Series output only by year; no seventh-generation total is published"
     },
     "versions": [
-      {
-        "name": "4.9 (300) six",
-        "detail": "The old faithful, now called 4.9",
-        "power": {
-          "hp": 120,
-          "note": "300-cubic-inch six, early-1980s rating",
-          "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
-        },
-        "mpg": {
-          "combined": 13,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/",
-          "note": "EPA combined, 1985, automatic, 4x4"
-        }
+     {
+      "name": "5.0 V8, fuel injection",
+      "power": {
+       "hp": 190,
+       "note": "Fuel-injected 5.0, 1985 on",
+       "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
       },
-      {
-        "name": "5.0 V8, carbureted",
-        "weight": {"kg": 1895, "lb": 4178, "note": "Approximate curb weight for this engine"},
-        "zero60": {"sec": 13.0, "kind": "estimated", "note": "Estimated from period figures for this engine"},
-        "top": {"mph": 88, "kind": "estimated", "note": "Estimated from period reports"},
-        "detail": "130–150 hp depending on year",
-        "power": {
-          "hp": 150,
-          "note": "5.0 (302) V8, carbureted",
-          "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
-        }
+      "weight": {
+       "kg": 1905,
+       "lb": 4200,
+       "note": "Curb weight, V8 regular cab, approximate"
       },
-      {
-        "name": "5.0 V8, fuel injection",
-        "power": {"hp": 190, "note": "Fuel-injected 5.0, 1985 on", "src": "https://en.wikipedia.org/wiki/Ford_F-Series"},
-        "weight": {"kg": 1905, "lb": 4200, "note": "Curb weight, V8 regular cab, approximate"},
-        "zero60": {"sec": 12.0, "kind": "estimated", "note": "Period tests of early-1980s V8 F-150s"},
-        "top": {"mph": 90, "kind": "estimated", "note": "Period reports"},
-        "mpg": {"combined": 14, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/", "note": "EPA combined, 1985, 4-speed automatic, 4x4"},
-        "detail": "1985 on; the pickup enters the injection age"
+      "zero60": {
+       "sec": 12.0,
+       "kind": "estimated",
+       "note": "Period tests of early-1980s V8 F-150s"
       },
-      {
-        "name": "5.8 V8 High Output",
-        "weight": {"kg": 1927, "lb": 4249, "note": "Approximate curb weight for this engine"},
-        "zero60": {"sec": 11.0, "kind": "estimated", "note": "Estimated from period figures for this engine"},
-        "top": {"mph": 95, "kind": "estimated", "note": "Estimated from period reports"},
-        "detail": "From 1984",
-        "power": {
-          "hp": 210,
-          "note": "5.8 (351) High Output, 1984 on",
-          "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
-        },
-        "mpg": {
-          "combined": 11,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/",
-          "note": "EPA combined, 1985, automatic, 4x4"
-        }
+      "top": {
+       "mph": 90,
+       "kind": "estimated",
+       "note": "Period reports"
+      },
+      "mpg": {
+       "combined": 14,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "EPA combined, 1985, 4-speed automatic, 4x4"
+      },
+      "detail": "1985 on; the pickup enters the injection age"
+     },
+     {
+      "name": "4.9 (300) six",
+      "detail": "The old faithful, now called 4.9",
+      "power": {
+       "hp": 120,
+       "note": "300-cubic-inch six, early-1980s rating",
+       "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
+      },
+      "mpg": {
+       "combined": 13,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "EPA combined, 1985, automatic, 4x4"
       }
+     },
+     {
+      "name": "5.0 V8, carbureted",
+      "weight": {
+       "kg": 1895,
+       "lb": 4178,
+       "note": "Approximate curb weight for this engine"
+      },
+      "zero60": {
+       "sec": 13.0,
+       "kind": "estimated",
+       "note": "Estimated from period figures for this engine"
+      },
+      "top": {
+       "mph": 88,
+       "kind": "estimated",
+       "note": "Estimated from period reports"
+      },
+      "detail": "130–150 hp depending on year",
+      "power": {
+       "hp": 150,
+       "note": "5.0 (302) V8, carbureted",
+       "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
+      }
+     },
+     {
+      "name": "5.8 V8 High Output",
+      "weight": {
+       "kg": 1927,
+       "lb": 4249,
+       "note": "Approximate curb weight for this engine"
+      },
+      "zero60": {
+       "sec": 11.0,
+       "kind": "estimated",
+       "note": "Estimated from period figures for this engine"
+      },
+      "top": {
+       "mph": 95,
+       "kind": "estimated",
+       "note": "Estimated from period reports"
+      },
+      "detail": "From 1984",
+      "power": {
+       "hp": 210,
+       "note": "5.8 (351) High Output, 1984 on",
+       "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
+      },
+      "mpg": {
+       "combined": 11,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "EPA combined, 1985, automatic, 4x4"
+      }
+     }
     ],
     "predecessor": {
       "name": "Ford F-100 / F-150 (sixth generation)",
@@ -41008,43 +41148,77 @@ const CARS = [
       "na": "Ford reported F-Series output only by year; no eighth-generation total is published"
     },
     "versions": [
-      {
-        "name": "4.9 six",
-        "detail": "Now injected, 145 hp",
-        "power": {
-          "hp": 145,
-          "note": "4.9-liter six, fuel-injected",
-          "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
-        },
-        "mpg": {
-          "combined": 14,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/",
-          "note": "EPA combined, 1990, 4-speed automatic, 4x4"
-        }
+     {
+      "name": "5.0 V8",
+      "power": {
+       "hp": 185,
+       "note": "5.0 V8, fuel-injected",
+       "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
       },
-      {
-        "name": "5.0 V8",
-        "power": {"hp": 185, "note": "5.0 V8, fuel-injected", "src": "https://en.wikipedia.org/wiki/Ford_F-Series"},
-        "weight": {"kg": 1928, "lb": 4250, "note": "Curb weight, V8 regular cab, approximate"},
-        "zero60": {"sec": 10.5, "kind": "estimated", "note": "Period tests of 5.0 and 5.8 trucks"},
-        "top": {"mph": 95, "kind": "estimated", "note": "Period reports"},
-        "mpg": {"combined": 14, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/", "note": "EPA combined, 1990, 4-speed automatic, 4x4"},
-        "detail": "The volume engine"
+      "weight": {
+       "kg": 1928,
+       "lb": 4250,
+       "note": "Curb weight, V8 regular cab, approximate"
       },
-      {
-        "name": "5.8 V8",
-        "weight": {"kg": 1950, "lb": 4299, "note": "Approximate curb weight for this engine"},
-        "zero60": {"sec": 10.0, "kind": "estimated", "note": "Estimated from period figures for this engine"},
-        "top": {"mph": 95, "kind": "estimated", "note": "Estimated from period reports"},
-        "detail": "210 hp, the tow engine",
-        "power": {
-          "hp": 210,
-          "note": "5.8 V8, fuel-injected",
-          "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
-        }
+      "zero60": {
+       "sec": 10.5,
+       "kind": "estimated",
+       "note": "Period tests of 5.0 and 5.8 trucks"
+      },
+      "top": {
+       "mph": 95,
+       "kind": "estimated",
+       "note": "Period reports"
+      },
+      "mpg": {
+       "combined": 14,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "EPA combined, 1990, 4-speed automatic, 4x4"
+      },
+      "detail": "The volume engine"
+     },
+     {
+      "name": "4.9 six",
+      "detail": "Now injected, 145 hp",
+      "power": {
+       "hp": 145,
+       "note": "4.9-liter six, fuel-injected",
+       "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
+      },
+      "mpg": {
+       "combined": 14,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "EPA combined, 1990, 4-speed automatic, 4x4"
       }
+     },
+     {
+      "name": "5.8 V8",
+      "weight": {
+       "kg": 1950,
+       "lb": 4299,
+       "note": "Approximate curb weight for this engine"
+      },
+      "zero60": {
+       "sec": 10.0,
+       "kind": "estimated",
+       "note": "Estimated from period figures for this engine"
+      },
+      "top": {
+       "mph": 95,
+       "kind": "estimated",
+       "note": "Estimated from period reports"
+      },
+      "detail": "210 hp, the tow engine",
+      "power": {
+       "hp": 210,
+       "note": "5.8 V8, fuel-injected",
+       "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
+      }
+     }
     ],
     "predecessor": {
       "name": "Ford F-150 (seventh generation)",
@@ -41132,50 +41306,84 @@ const CARS = [
       "na": "Ford reported F-Series output only by year; no ninth-generation total is published"
     },
     "versions": [
-      {
-        "name": "4.9 six",
-        "detail": "Final years of the 300",
-        "power": {
-          "hp": 145,
-          "note": "4.9-liter six, retired after 1996",
-          "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
-        },
-        "mpg": {
-          "combined": 14,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/",
-          "note": "EPA combined, 1993, automatic, 4x4"
-        }
+     {
+      "name": "5.0 V8",
+      "power": {
+       "hp": 205,
+       "note": "5.0 V8, 1994 on; 185 hp before",
+       "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
       },
-      {
-        "name": "5.0 V8",
-        "power": {"hp": 205, "note": "5.0 V8, 1994 on; 185 hp before", "src": "https://en.wikipedia.org/wiki/Ford_F-Series"},
-        "weight": {"kg": 1950, "lb": 4299, "note": "Curb weight, 5.0 regular cab, approximate"},
-        "zero60": {"sec": 10.0, "kind": "estimated", "note": "Period tests of 5.0 trucks"},
-        "top": {"mph": 96, "kind": "estimated", "note": "Speed-limited; period reports"},
-        "mpg": {"combined": 14, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/", "note": "EPA combined, 1993, automatic, 4x4"},
-        "detail": "The volume engine, 185 then 205 hp"
+      "weight": {
+       "kg": 1950,
+       "lb": 4299,
+       "note": "Curb weight, 5.0 regular cab, approximate"
       },
-      {
-        "name": "5.8 V8",
-        "weight": {"kg": 1975, "lb": 4354, "note": "Approximate curb weight for this engine"},
-        "zero60": {"sec": 9.8, "kind": "estimated", "note": "Estimated from period figures for this engine"},
-        "top": {"mph": 96, "kind": "estimated", "note": "Speed-limited; period reports"},
-        "detail": "210 hp",
-        "power": {
-          "hp": 210,
-          "note": "5.8 V8",
-          "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
-        },
-        "mpg": {
-          "combined": 12,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/",
-          "note": "EPA combined, 1993, automatic, 4x4"
-        }
+      "zero60": {
+       "sec": 10.0,
+       "kind": "estimated",
+       "note": "Period tests of 5.0 trucks"
+      },
+      "top": {
+       "mph": 96,
+       "kind": "estimated",
+       "note": "Speed-limited; period reports"
+      },
+      "mpg": {
+       "combined": 14,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "EPA combined, 1993, automatic, 4x4"
+      },
+      "detail": "The volume engine, 185 then 205 hp"
+     },
+     {
+      "name": "4.9 six",
+      "detail": "Final years of the 300",
+      "power": {
+       "hp": 145,
+       "note": "4.9-liter six, retired after 1996",
+       "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
+      },
+      "mpg": {
+       "combined": 14,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "EPA combined, 1993, automatic, 4x4"
       }
+     },
+     {
+      "name": "5.8 V8",
+      "weight": {
+       "kg": 1975,
+       "lb": 4354,
+       "note": "Approximate curb weight for this engine"
+      },
+      "zero60": {
+       "sec": 9.8,
+       "kind": "estimated",
+       "note": "Estimated from period figures for this engine"
+      },
+      "top": {
+       "mph": 96,
+       "kind": "estimated",
+       "note": "Speed-limited; period reports"
+      },
+      "detail": "210 hp",
+      "power": {
+       "hp": 210,
+       "note": "5.8 V8",
+       "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
+      },
+      "mpg": {
+       "combined": 12,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "EPA combined, 1993, automatic, 4x4"
+      }
+     }
     ],
     "predecessor": {
       "name": "Ford F-150 (eighth generation)",
@@ -41271,50 +41479,84 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
     },
     "versions": [
-      {
-        "name": "4.2 V6",
-        "detail": "The base engine",
-        "power": {
-          "hp": 205,
-          "note": "4.2-liter V6",
-          "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
-        },
-        "mpg": {
-          "combined": 15,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/",
-          "note": "EPA combined, 2000, automatic, 4x4"
-        }
+     {
+      "name": "5.4 Triton V8",
+      "power": {
+       "hp": 260,
+       "note": "5.4 Triton, 2001 on; 235 hp at launch",
+       "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
       },
-      {
-        "name": "4.6 Triton V8",
-        "weight": {"kg": 2060, "lb": 4542, "note": "Approximate curb weight for this engine"},
-        "zero60": {"sec": 9.3, "kind": "estimated", "note": "Period instrumented tests of the 4.6"},
-        "top": {"mph": 98, "kind": "estimated", "note": "Electronically limited; period reports"},
-        "detail": "The first overhead-cam V8 in a full-size pickup",
-        "power": {
-          "hp": 231,
-          "note": "4.6 Triton, later rating; 220 at launch",
-          "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
-        },
-        "mpg": {
-          "combined": 14,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/",
-          "note": "EPA combined, 2000, automatic, 4x4"
-        }
+      "weight": {
+       "kg": 2109,
+       "lb": 4650,
+       "note": "Curb weight, 5.4 SuperCab 4x4, approximate"
       },
-      {
-        "name": "5.4 Triton V8",
-        "power": {"hp": 260, "note": "5.4 Triton, 2001 on; 235 hp at launch", "src": "https://en.wikipedia.org/wiki/Ford_F-Series"},
-        "weight": {"kg": 2109, "lb": 4650, "note": "Curb weight, 5.4 SuperCab 4x4, approximate"},
-        "zero60": {"sec": 8.5, "kind": "estimated", "note": "Period instrumented tests of 5.4 trucks"},
-        "top": {"mph": 98, "kind": "estimated", "note": "Electronically limited; period reports"},
-        "mpg": {"combined": 14, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/", "note": "EPA combined, 2000, automatic, 4x4"},
-        "detail": "The big Modular; 235 hp at launch, 260 by 2001"
+      "zero60": {
+       "sec": 8.5,
+       "kind": "estimated",
+       "note": "Period instrumented tests of 5.4 trucks"
+      },
+      "top": {
+       "mph": 98,
+       "kind": "estimated",
+       "note": "Electronically limited; period reports"
+      },
+      "mpg": {
+       "combined": 14,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "EPA combined, 2000, automatic, 4x4"
+      },
+      "detail": "The big Modular; 235 hp at launch, 260 by 2001"
+     },
+     {
+      "name": "4.2 V6",
+      "detail": "The base engine",
+      "power": {
+       "hp": 205,
+       "note": "4.2-liter V6",
+       "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
+      },
+      "mpg": {
+       "combined": 15,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "EPA combined, 2000, automatic, 4x4"
       }
+     },
+     {
+      "name": "4.6 Triton V8",
+      "weight": {
+       "kg": 2060,
+       "lb": 4542,
+       "note": "Approximate curb weight for this engine"
+      },
+      "zero60": {
+       "sec": 9.3,
+       "kind": "estimated",
+       "note": "Period instrumented tests of the 4.6"
+      },
+      "top": {
+       "mph": 98,
+       "kind": "estimated",
+       "note": "Electronically limited; period reports"
+      },
+      "detail": "The first overhead-cam V8 in a full-size pickup",
+      "power": {
+       "hp": 231,
+       "note": "4.6 Triton, later rating; 220 at launch",
+       "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
+      },
+      "mpg": {
+       "combined": 14,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "EPA combined, 2000, automatic, 4x4"
+      }
+     }
     ],
     "predecessor": {
       "name": "Ford F-150 (ninth generation)",
@@ -41406,43 +41648,77 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
     },
     "versions": [
-      {
-        "name": "4.2 V6",
-        "detail": "Base engine, dropped during the run",
-        "power": {
-          "hp": 202,
-          "note": "4.2-liter V6",
-          "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
-        }
+     {
+      "name": "5.4 Triton 3V",
+      "power": {
+       "hp": 300,
+       "note": "5.4 Triton, 3 valves per cylinder",
+       "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
       },
-      {
-        "name": "4.6 Triton V8",
-        "weight": {"kg": 2270, "lb": 5005, "note": "Approximate curb weight for this engine"},
-        "zero60": {"sec": 9.5, "kind": "estimated", "note": "Period instrumented tests of the 4.6"},
-        "top": {"mph": 98, "kind": "estimated", "note": "Electronically limited; period reports"},
-        "detail": "The volume V8",
-        "power": {
-          "hp": 231,
-          "note": "4.6 Triton, 2 valves",
-          "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
-        },
-        "mpg": {
-          "combined": 14,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/",
-          "note": "EPA combined, 2005, automatic, 4x4"
-        }
+      "weight": {
+       "kg": 2313,
+       "lb": 5100,
+       "note": "Curb weight, 5.4 SuperCrew 4x4, approximate"
       },
-      {
-        "name": "5.4 Triton 3V",
-        "power": {"hp": 300, "note": "5.4 Triton, 3 valves per cylinder", "src": "https://en.wikipedia.org/wiki/Ford_F-Series"},
-        "weight": {"kg": 2313, "lb": 5100, "note": "Curb weight, 5.4 SuperCrew 4x4, approximate"},
-        "zero60": {"sec": 8.2, "kind": "estimated", "note": "Instrumented tests ran roughly 8.0–8.6 seconds"},
-        "top": {"mph": 98, "kind": "estimated", "note": "Electronically limited; period reports"},
-        "mpg": {"combined": 14, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/", "note": "EPA combined, 2005, automatic, 4x4"},
-        "detail": "300 hp and a fully boxed frame to put it through"
+      "zero60": {
+       "sec": 8.2,
+       "kind": "estimated",
+       "note": "Instrumented tests ran roughly 8.0–8.6 seconds"
+      },
+      "top": {
+       "mph": 98,
+       "kind": "estimated",
+       "note": "Electronically limited; period reports"
+      },
+      "mpg": {
+       "combined": 14,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "EPA combined, 2005, automatic, 4x4"
+      },
+      "detail": "300 hp and a fully boxed frame to put it through"
+     },
+     {
+      "name": "4.2 V6",
+      "detail": "Base engine, dropped during the run",
+      "power": {
+       "hp": 202,
+       "note": "4.2-liter V6",
+       "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
       }
+     },
+     {
+      "name": "4.6 Triton V8",
+      "weight": {
+       "kg": 2270,
+       "lb": 5005,
+       "note": "Approximate curb weight for this engine"
+      },
+      "zero60": {
+       "sec": 9.5,
+       "kind": "estimated",
+       "note": "Period instrumented tests of the 4.6"
+      },
+      "top": {
+       "mph": 98,
+       "kind": "estimated",
+       "note": "Electronically limited; period reports"
+      },
+      "detail": "The volume V8",
+      "power": {
+       "hp": 231,
+       "note": "4.6 Triton, 2 valves",
+       "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
+      },
+      "mpg": {
+       "combined": 14,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "EPA combined, 2005, automatic, 4x4"
+      }
+     }
     ],
     "predecessor": {
       "name": "Ford F-150 (tenth generation)",
@@ -41533,86 +41809,140 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
     },
     "versions": [
-      {
-        "name": "5.4 Triton",
-        "detail": "Carried over for 2009–10",
-        "power": {
-          "hp": 320,
-          "note": "5.4 Triton, 3 valves",
-          "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
-        }
+     {
+      "name": "3.5 EcoBoost",
+      "power": {
+       "hp": 365,
+       "note": "3.5 EcoBoost twin-turbo V6, 420 lb-ft",
+       "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
       },
-      {
-        "name": "3.7 V6",
-        "weight": {"kg": 2290, "lb": 5049, "note": "Approximate curb weight for this engine"},
-        "zero60": {"sec": 7.5, "kind": "estimated", "note": "Instrumented tests of the 3.7"},
-        "top": {"mph": 96, "kind": "estimated", "note": "Electronically limited; commonly reported"},
-        "detail": "The 2011 base engine",
-        "power": {
-          "hp": 302,
-          "note": "3.7-liter V6",
-          "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
-        },
-        "mpg": {
-          "combined": 18,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/",
-          "note": "EPA combined, 2012, automatic, 4x4"
-        }
+      "weight": {
+       "kg": 2404,
+       "lb": 5300,
+       "note": "Typical as-tested weight, EcoBoost SuperCrew 4x4"
       },
-      {
-        "name": "5.0 Coyote V8",
-        "weight": {"kg": 2360, "lb": 5203, "note": "Approximate curb weight for this engine"},
-        "top": {"mph": 96, "kind": "estimated", "note": "Electronically limited; commonly reported"},
-        "detail": "The Mustang's engine, retuned for truck duty",
-        "power": {
-          "hp": 360,
-          "note": "5.0 Coyote",
-          "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
-        },
-        "zero60": {
-          "sec": 7.4,
-          "kind": "tested",
-          "note": "Cars.com test, 2011 SuperCrew",
-          "src": "https://www.cars.com/articles/first-drive-review-2011-ford-f-150-3-5-ecoboost-v-6-and-5-0-v-8-part-2-454212"
-        },
-        "mpg": {
-          "combined": 16,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/",
-          "note": "EPA combined, 2012, automatic, 4x4"
-        }
+      "zero60": {
+       "sec": 6.2,
+       "kind": "estimated",
+       "note": "Published instrumented tests cluster at 6.1–6.6 seconds"
       },
-      {
-        "name": "3.5 EcoBoost",
-        "power": {"hp": 365, "note": "3.5 EcoBoost twin-turbo V6, 420 lb-ft", "src": "https://en.wikipedia.org/wiki/Ford_F-Series"},
-        "weight": {"kg": 2404, "lb": 5300, "note": "Typical as-tested weight, EcoBoost SuperCrew 4x4"},
-        "zero60": {"sec": 6.2, "kind": "estimated", "note": "Published instrumented tests cluster at 6.1–6.6 seconds"},
-        "top": {"mph": 96, "kind": "estimated", "note": "Electronically limited; commonly reported"},
-        "mpg": {"combined": 17, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/", "note": "EPA combined, 2012, 4x4"},
-        "detail": "The gamble that paid: twin turbos in America's best-seller"
+      "top": {
+       "mph": 96,
+       "kind": "estimated",
+       "note": "Electronically limited; commonly reported"
       },
-      {
-        "name": "6.2 V8",
-        "weight": {"kg": 2450, "lb": 5401, "note": "Approximate curb weight for this engine"},
-        "zero60": {"sec": 6.8, "kind": "estimated", "note": "Instrumented tests of the 6.2 ran roughly 6.5–7.0"},
-        "top": {"mph": 96, "kind": "estimated", "note": "Electronically limited; commonly reported"},
-        "detail": "The big gas V8, shared with the Raptor",
-        "power": {
-          "hp": 411,
-          "note": "6.2-liter V8",
-          "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
-        },
-        "mpg": {
-          "combined": 13,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/",
-          "note": "EPA combined, 2012, automatic, 4x4"
-        }
+      "mpg": {
+       "combined": 17,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "EPA combined, 2012, 4x4"
+      },
+      "detail": "The gamble that paid: twin turbos in America's best-seller"
+     },
+     {
+      "name": "5.4 Triton",
+      "detail": "Carried over for 2009–10",
+      "power": {
+       "hp": 320,
+       "note": "5.4 Triton, 3 valves",
+       "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
       }
+     },
+     {
+      "name": "3.7 V6",
+      "weight": {
+       "kg": 2290,
+       "lb": 5049,
+       "note": "Approximate curb weight for this engine"
+      },
+      "zero60": {
+       "sec": 7.5,
+       "kind": "estimated",
+       "note": "Instrumented tests of the 3.7"
+      },
+      "top": {
+       "mph": 96,
+       "kind": "estimated",
+       "note": "Electronically limited; commonly reported"
+      },
+      "detail": "The 2011 base engine",
+      "power": {
+       "hp": 302,
+       "note": "3.7-liter V6",
+       "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
+      },
+      "mpg": {
+       "combined": 18,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "EPA combined, 2012, automatic, 4x4"
+      }
+     },
+     {
+      "name": "5.0 Coyote V8",
+      "weight": {
+       "kg": 2360,
+       "lb": 5203,
+       "note": "Approximate curb weight for this engine"
+      },
+      "top": {
+       "mph": 96,
+       "kind": "estimated",
+       "note": "Electronically limited; commonly reported"
+      },
+      "detail": "The Mustang's engine, retuned for truck duty",
+      "power": {
+       "hp": 360,
+       "note": "5.0 Coyote",
+       "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
+      },
+      "zero60": {
+       "sec": 7.4,
+       "kind": "tested",
+       "note": "Cars.com test, 2011 SuperCrew",
+       "src": "https://www.cars.com/articles/first-drive-review-2011-ford-f-150-3-5-ecoboost-v-6-and-5-0-v-8-part-2-454212"
+      },
+      "mpg": {
+       "combined": 16,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "EPA combined, 2012, automatic, 4x4"
+      }
+     },
+     {
+      "name": "6.2 V8",
+      "weight": {
+       "kg": 2450,
+       "lb": 5401,
+       "note": "Approximate curb weight for this engine"
+      },
+      "zero60": {
+       "sec": 6.8,
+       "kind": "estimated",
+       "note": "Instrumented tests of the 6.2 ran roughly 6.5–7.0"
+      },
+      "top": {
+       "mph": 96,
+       "kind": "estimated",
+       "note": "Electronically limited; commonly reported"
+      },
+      "detail": "The big gas V8, shared with the Raptor",
+      "power": {
+       "hp": 411,
+       "note": "6.2-liter V8",
+       "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
+      },
+      "mpg": {
+       "combined": 13,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "EPA combined, 2012, automatic, 4x4"
+      }
+     }
     ],
     "predecessor": {
       "name": "Ford F-150 (eleventh generation)",
@@ -42189,135 +42519,135 @@ const CARS = [
       "na": "Ford does not publish Raptor production figures"
     },
     "versions": [
-      {
-        "name": "SVT Raptor 6.2",
-        "detail": "2010–14: the original factory desert truck",
-        "power": {
-          "hp": 411,
-          "note": "6.2-liter V8; a 5.4 was offered for 2010 only",
-          "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
-        },
-        "weight": {
-          "kg": 2722,
-          "lb": 6001,
-          "note": "Curb weight, SuperCrew, approximate"
-        },
-        "zero60": {
-          "sec": 6.7,
-          "kind": "estimated",
-          "note": "Period instrumented tests of the 6.2 ran 6.4–7.0 seconds"
-        },
-        "top": {
-          "mph": 100,
-          "kind": "claimed",
-          "note": "Electronically limited, reported"
-        },
-        "mpg": {
-          "combined": 13,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/",
-          "note": "EPA combined, 2012"
-        }
+     {
+      "name": "Raptor R",
+      "power": {
+       "hp": 720,
+       "note": "Supercharged 5.2 V8, 2024 on; 700 hp at launch in 2023",
+       "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
       },
-      {
-        "name": "Raptor, 2nd generation",
-        "detail": "2017–20: twin-turbo V6, 10-speed, aluminum body",
-        "power": {
-          "hp": 450,
-          "note": "3.5 EcoBoost High Output, 510 lb-ft",
-          "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
-        },
-        "weight": {
-          "kg": 2555,
-          "lb": 5632,
-          "note": "Curb weight, SuperCrew, approximate"
-        },
-        "zero60": {
-          "sec": 5.2,
-          "kind": "tested",
-          "note": "MotorTrend, SuperCab",
-          "src": "https://www.motortrend.com/cars/ford/f-150/2017/2017-ford-f-150-raptor-first-test-review/"
-        },
-        "top": {
-          "mph": 107,
-          "kind": "claimed",
-          "note": "Electronically limited, reported"
-        },
-        "mpg": {
-          "combined": 16,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/",
-          "note": "EPA combined, 2017"
-        }
+      "weight": {
+       "kg": 2756,
+       "lb": 6077,
+       "note": "Curb weight",
+       "src": "https://www.caranddriver.com/reviews/a42512328/2023-ford-f-150-raptor-r-by-the-numbers/"
       },
-      {
-        "name": "Raptor, 3rd generation",
-        "detail": "2021 on: coil-sprung rear axle, 35- or 37-inch tires",
-        "power": {
-          "hp": 450,
-          "note": "3.5 EcoBoost High Output, 510 lb-ft",
-          "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
-        },
-        "weight": {
-          "kg": 2669,
-          "lb": 5884,
-          "note": "Curb weight, 37-inch tires, approximate"
-        },
-        "zero60": {
-          "sec": 5.6,
-          "kind": "tested",
-          "note": "MotorTrend, on the 37-inch tires; Edmunds ran 5.8",
-          "src": "https://www.motortrend.com/cars/ford/f-150/2021/2021-ford-f-150-raptor-first-test/"
-        },
-        "top": {
-          "mph": 120,
-          "kind": "claimed",
-          "note": "Limiter raised from 107 to 120 with the coil-sprung rear end",
-          "src": "https://motorweek.org/reviews/road_tests/2022-ford-f-150-raptor"
-        },
-        "mpg": {
-          "combined": 16,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/",
-          "note": "EPA combined, 2021, with stop-start; 15 without"
-        }
+      "zero60": {
+       "sec": 3.6,
+       "kind": "tested",
+       "note": "Car and Driver, 2023, 12.0-second quarter mile",
+       "src": "https://www.caranddriver.com/reviews/a42512328/2023-ford-f-150-raptor-r-by-the-numbers/"
       },
-      {
-        "name": "Raptor R",
-        "power": {
-          "hp": 720,
-          "note": "Supercharged 5.2 V8, 2024 on; 700 hp at launch in 2023",
-          "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
-        },
-        "weight": {
-          "kg": 2756,
-          "lb": 6077,
-          "note": "Curb weight",
-          "src": "https://www.caranddriver.com/reviews/a42512328/2023-ford-f-150-raptor-r-by-the-numbers/"
-        },
-        "zero60": {
-          "sec": 3.6,
-          "kind": "tested",
-          "note": "Car and Driver, 2023, 12.0-second quarter mile",
-          "src": "https://www.caranddriver.com/reviews/a42512328/2023-ford-f-150-raptor-r-by-the-numbers/"
-        },
-        "top": {
-          "mph": 114,
-          "kind": "claimed",
-          "note": "Reported limiter figures range from 112 to 125; MotorWeek trapped 113 mph in the quarter"
-        },
-        "mpg": {
-          "combined": 12,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/",
-          "note": "EPA combined, 2024"
-        },
-        "detail": "2023 on: the supercharged 5.2 answer to the Ram TRX"
+      "top": {
+       "mph": 114,
+       "kind": "claimed",
+       "note": "Reported limiter figures range from 112 to 125; MotorWeek trapped 113 mph in the quarter"
+      },
+      "mpg": {
+       "combined": 12,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "EPA combined, 2024"
+      },
+      "detail": "2023 on: the supercharged 5.2 answer to the Ram TRX"
+     },
+     {
+      "name": "SVT Raptor 6.2",
+      "detail": "2010–14: the original factory desert truck",
+      "power": {
+       "hp": 411,
+       "note": "6.2-liter V8; a 5.4 was offered for 2010 only",
+       "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
+      },
+      "weight": {
+       "kg": 2722,
+       "lb": 6001,
+       "note": "Curb weight, SuperCrew, approximate"
+      },
+      "zero60": {
+       "sec": 6.7,
+       "kind": "estimated",
+       "note": "Period instrumented tests of the 6.2 ran 6.4–7.0 seconds"
+      },
+      "top": {
+       "mph": 100,
+       "kind": "claimed",
+       "note": "Electronically limited, reported"
+      },
+      "mpg": {
+       "combined": 13,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "EPA combined, 2012"
       }
+     },
+     {
+      "name": "Raptor, 2nd generation",
+      "detail": "2017–20: twin-turbo V6, 10-speed, aluminum body",
+      "power": {
+       "hp": 450,
+       "note": "3.5 EcoBoost High Output, 510 lb-ft",
+       "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
+      },
+      "weight": {
+       "kg": 2555,
+       "lb": 5632,
+       "note": "Curb weight, SuperCrew, approximate"
+      },
+      "zero60": {
+       "sec": 5.2,
+       "kind": "tested",
+       "note": "MotorTrend, SuperCab",
+       "src": "https://www.motortrend.com/cars/ford/f-150/2017/2017-ford-f-150-raptor-first-test-review/"
+      },
+      "top": {
+       "mph": 107,
+       "kind": "claimed",
+       "note": "Electronically limited, reported"
+      },
+      "mpg": {
+       "combined": 16,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "EPA combined, 2017"
+      }
+     },
+     {
+      "name": "Raptor, 3rd generation",
+      "detail": "2021 on: coil-sprung rear axle, 35- or 37-inch tires",
+      "power": {
+       "hp": 450,
+       "note": "3.5 EcoBoost High Output, 510 lb-ft",
+       "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
+      },
+      "weight": {
+       "kg": 2669,
+       "lb": 5884,
+       "note": "Curb weight, 37-inch tires, approximate"
+      },
+      "zero60": {
+       "sec": 5.6,
+       "kind": "tested",
+       "note": "MotorTrend, on the 37-inch tires; Edmunds ran 5.8",
+       "src": "https://www.motortrend.com/cars/ford/f-150/2021/2021-ford-f-150-raptor-first-test/"
+      },
+      "top": {
+       "mph": 120,
+       "kind": "claimed",
+       "note": "Limiter raised from 107 to 120 with the coil-sprung rear end",
+       "src": "https://motorweek.org/reviews/road_tests/2022-ford-f-150-raptor"
+      },
+      "mpg": {
+       "combined": 16,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "EPA combined, 2021, with stop-start; 15 without"
+      }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -42412,86 +42742,113 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
     },
     "versions": [
-      {
-        "name": "Lightning, 1993–95",
-        "detail": "SVT's first product, with the 240-hp 5.8",
-        "power": {
-          "hp": 240,
-          "note": "5.8 V8",
-          "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
-        },
-        "weight": {
-          "kg": 2064,
-          "lb": 4550,
-          "note": "Curb weight, approximate"
-        },
-        "zero60": {
-          "sec": 7.2,
-          "kind": "tested",
-          "note": "Car and Driver, 1993",
-          "src": "https://www.caranddriver.com/features/a15142533/1993-ford-svt-f-150-lightning-archived-test/"
-        },
-        "top": {
-          "mph": 110,
-          "kind": "estimated",
-          "note": "Governed; period reports"
-        },
-        "mpg": {
-          "combined": 12,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/",
-          "note": "EPA combined, 1995"
-        },
-        "built": {
-          "count": 11563,
-          "approx": false,
-          "note": "1993–95 production",
-          "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
-        }
+     {
+      "name": "Lightning, 2001–04",
+      "power": {
+       "hp": 380,
+       "note": "Supercharged 5.4, 450 lb-ft",
+       "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
       },
-      {
-        "name": "Lightning, 1999–2000",
-        "weight": {"kg": 2118, "lb": 4670, "note": "Curb weight, approximate"},
-        "detail": "The supercharged return: 360 hp",
-        "power": {
-          "hp": 360,
-          "note": "Supercharged 5.4, 440 lb-ft",
-          "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
-        },
-        "zero60": {
-          "sec": 5.8,
-          "kind": "estimated",
-          "note": "Instrumented tests of the 360-hp truck ran in the mid-to-high 5s"
-        },
-        "top": {
-          "mph": 140,
-          "kind": "estimated",
-          "note": "Reported limiter"
-        },
-        "mpg": {
-          "combined": 13,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/",
-          "note": "EPA combined, 2000"
-        }
+      "weight": {
+       "kg": 2118,
+       "lb": 4670,
+       "note": "Curb weight, approximate"
       },
-      {
-        "name": "Lightning, 2001–04",
-        "power": {"hp": 380, "note": "Supercharged 5.4, 450 lb-ft", "src": "https://en.wikipedia.org/wiki/Ford_F-Series"},
-        "weight": {"kg": 2118, "lb": 4670, "note": "Curb weight, approximate"},
-        "zero60": {"sec": 5.2, "kind": "tested", "note": "Car and Driver, 2001", "src": "https://www.caranddriver.com/reviews/a15139764/ford-svt-f-150-lightning-road-test/"},
-        "top": {"mph": 147, "kind": "claimed", "note": "Ford-verified run, 2003; recognized as the world's fastest production pickup"},
-        "mpg": {"combined": 13, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/", "note": "EPA combined, 2000"},
-        "detail": "380 hp and 450 lb-ft; the fastest production pickup of its day",
-        "built": {
-          "count": 28124,
-          "approx": true,
-          "note": "All 1999–2004 second-generation trucks",
-          "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
-        }
+      "zero60": {
+       "sec": 5.2,
+       "kind": "tested",
+       "note": "Car and Driver, 2001",
+       "src": "https://www.caranddriver.com/reviews/a15139764/ford-svt-f-150-lightning-road-test/"
+      },
+      "top": {
+       "mph": 147,
+       "kind": "claimed",
+       "note": "Ford-verified run, 2003; recognized as the world's fastest production pickup"
+      },
+      "mpg": {
+       "combined": 13,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "EPA combined, 2000"
+      },
+      "detail": "380 hp and 450 lb-ft; the fastest production pickup of its day",
+      "built": {
+       "count": 28124,
+       "approx": true,
+       "note": "All 1999–2004 second-generation trucks",
+       "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
       }
+     },
+     {
+      "name": "Lightning, 1993–95",
+      "detail": "SVT's first product, with the 240-hp 5.8",
+      "power": {
+       "hp": 240,
+       "note": "5.8 V8",
+       "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
+      },
+      "weight": {
+       "kg": 2064,
+       "lb": 4550,
+       "note": "Curb weight, approximate"
+      },
+      "zero60": {
+       "sec": 7.2,
+       "kind": "tested",
+       "note": "Car and Driver, 1993",
+       "src": "https://www.caranddriver.com/features/a15142533/1993-ford-svt-f-150-lightning-archived-test/"
+      },
+      "top": {
+       "mph": 110,
+       "kind": "estimated",
+       "note": "Governed; period reports"
+      },
+      "mpg": {
+       "combined": 12,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "EPA combined, 1995"
+      },
+      "built": {
+       "count": 11563,
+       "approx": false,
+       "note": "1993–95 production",
+       "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
+      }
+     },
+     {
+      "name": "Lightning, 1999–2000",
+      "weight": {
+       "kg": 2118,
+       "lb": 4670,
+       "note": "Curb weight, approximate"
+      },
+      "detail": "The supercharged return: 360 hp",
+      "power": {
+       "hp": 360,
+       "note": "Supercharged 5.4, 440 lb-ft",
+       "src": "https://en.wikipedia.org/wiki/Ford_F-Series"
+      },
+      "zero60": {
+       "sec": 5.8,
+       "kind": "estimated",
+       "note": "Instrumented tests of the 360-hp truck ran in the mid-to-high 5s"
+      },
+      "top": {
+       "mph": 140,
+       "kind": "estimated",
+       "note": "Reported limiter"
+      },
+      "mpg": {
+       "combined": 13,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "EPA combined, 2000"
+      }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -42756,114 +43113,114 @@ const CARS = [
     "mpg": {"na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"},
     "built": {"na": "Ford reports Super Duty sales only inside the F-Series total; it marked 1 million Super Duty trucks built by 2001"},
     "versions": [
-      {
-        "name": "5.4 Triton",
-        "detail": "The base gas V8; 300 hp from 2005",
-        "power": {
-          "hp": 260,
-          "note": "350 lb-ft; 300 hp and 365 lb-ft from 2005",
-          "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
-        },
-        "weight": {
-          "kg": 2860,
-          "lb": 6305,
-          "note": "Curb weight, gas regular cab, approximate"
-        },
-        "zero60": {
-          "sec": 11.5,
-          "kind": "estimated",
-          "note": "Period figures"
-        },
-        "top": {
-          "mph": 95,
-          "kind": "estimated",
-          "note": "Electronically limited; period reports"
-        },
-        "mpg": {
-          "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
-        }
+     {
+      "name": "7.3 Power Stroke",
+      "power": {
+       "hp": 275,
+       "note": "525 lb-ft; 250 hp with the automatic, 235 before 2001",
+       "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
       },
-      {
-        "name": "6.8 Triton V10",
-        "detail": "The gas puller; 362 hp from 2005",
-        "power": {
-          "hp": 310,
-          "note": "425 lb-ft; 362 hp and 457 lb-ft from 2005",
-          "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
-        },
-        "weight": {
-          "kg": 2990,
-          "lb": 6592,
-          "note": "Curb weight, approximate"
-        },
-        "zero60": {
-          "sec": 9.5,
-          "kind": "estimated",
-          "note": "Period figures for the V10"
-        },
-        "top": {
-          "mph": 95,
-          "kind": "estimated",
-          "note": "Electronically limited; period reports"
-        },
-        "mpg": {
-          "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
-        }
+      "weight": {
+       "kg": 3175,
+       "lb": 7000,
+       "note": "Curb weight, crew cab 4x4, approximate"
       },
-      {
-        "name": "7.3 Power Stroke",
-        "power": {
-          "hp": 275,
-          "note": "525 lb-ft; 250 hp with the automatic, 235 before 2001",
-          "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
-        },
-        "weight": {
-          "kg": 3175,
-          "lb": 7000,
-          "note": "Curb weight, crew cab 4x4, approximate"
-        },
-        "zero60": {
-          "sec": 10.5,
-          "kind": "estimated",
-          "note": "Period tests ran roughly 10–12 seconds"
-        },
-        "top": {
-          "mph": 95,
-          "kind": "estimated",
-          "note": "Electronically limited; period reports"
-        },
-        "mpg": {
-          "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
-        },
-        "detail": "1999–2003: the legend the generation is remembered for"
+      "zero60": {
+       "sec": 10.5,
+       "kind": "estimated",
+       "note": "Period tests ran roughly 10–12 seconds"
       },
-      {
-        "name": "6.0 Power Stroke",
-        "detail": "2003–07: 325 hp, 570 lb-ft, and a repair bill waiting to happen",
-        "power": {
-          "hp": 325,
-          "note": "560 lb-ft, 570 from 2005",
-          "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
-        },
-        "weight": {
-          "kg": 3200,
-          "lb": 7055,
-          "note": "Curb weight, diesel crew cab 4x4, approximate"
-        },
-        "zero60": {
-          "sec": 8.9,
-          "kind": "estimated",
-          "note": "Period tests of the 6.0 ran roughly 8.5–9.5 seconds"
-        },
-        "top": {
-          "mph": 95,
-          "kind": "estimated",
-          "note": "Electronically limited; period reports"
-        },
-        "mpg": {
-          "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
-        }
+      "top": {
+       "mph": 95,
+       "kind": "estimated",
+       "note": "Electronically limited; period reports"
+      },
+      "mpg": {
+       "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
+      },
+      "detail": "1999–2003: the legend the generation is remembered for"
+     },
+     {
+      "name": "5.4 Triton",
+      "detail": "The base gas V8; 300 hp from 2005",
+      "power": {
+       "hp": 260,
+       "note": "350 lb-ft; 300 hp and 365 lb-ft from 2005",
+       "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
+      },
+      "weight": {
+       "kg": 2860,
+       "lb": 6305,
+       "note": "Curb weight, gas regular cab, approximate"
+      },
+      "zero60": {
+       "sec": 11.5,
+       "kind": "estimated",
+       "note": "Period figures"
+      },
+      "top": {
+       "mph": 95,
+       "kind": "estimated",
+       "note": "Electronically limited; period reports"
+      },
+      "mpg": {
+       "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
       }
+     },
+     {
+      "name": "6.8 Triton V10",
+      "detail": "The gas puller; 362 hp from 2005",
+      "power": {
+       "hp": 310,
+       "note": "425 lb-ft; 362 hp and 457 lb-ft from 2005",
+       "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
+      },
+      "weight": {
+       "kg": 2990,
+       "lb": 6592,
+       "note": "Curb weight, approximate"
+      },
+      "zero60": {
+       "sec": 9.5,
+       "kind": "estimated",
+       "note": "Period figures for the V10"
+      },
+      "top": {
+       "mph": 95,
+       "kind": "estimated",
+       "note": "Electronically limited; period reports"
+      },
+      "mpg": {
+       "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
+      }
+     },
+     {
+      "name": "6.0 Power Stroke",
+      "detail": "2003–07: 325 hp, 570 lb-ft, and a repair bill waiting to happen",
+      "power": {
+       "hp": 325,
+       "note": "560 lb-ft, 570 from 2005",
+       "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
+      },
+      "weight": {
+       "kg": 3200,
+       "lb": 7055,
+       "note": "Curb weight, diesel crew cab 4x4, approximate"
+      },
+      "zero60": {
+       "sec": 8.9,
+       "kind": "estimated",
+       "note": "Period tests of the 6.0 ran roughly 8.5–9.5 seconds"
+      },
+      "top": {
+       "mph": 95,
+       "kind": "estimated",
+       "note": "Electronically limited; period reports"
+      },
+      "mpg": {
+       "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
+      }
+     }
     ],
     "predecessor": null,
     "successor": {"name": "Ford Super Duty (second generation)", "id": "ford-super-duty-2nd-gen"},
@@ -42916,87 +43273,87 @@ const CARS = [
     "mpg": {"na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"},
     "built": {"na": "Ford reports Super Duty sales only inside the F-Series total"},
     "versions": [
-      {
-        "name": "5.4 Triton",
-        "detail": "Base gas V8",
-        "power": {
-          "hp": 300,
-          "note": "365 lb-ft",
-          "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
-        },
-        "weight": {
-          "kg": 3050,
-          "lb": 6724,
-          "note": "Curb weight, approximate"
-        },
-        "zero60": {
-          "sec": 11.0,
-          "kind": "estimated",
-          "note": "Period figures"
-        },
-        "top": {
-          "mph": 98,
-          "kind": "estimated",
-          "note": "Electronically limited; commonly reported"
-        },
-        "mpg": {
-          "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
-        }
+     {
+      "name": "6.4 Power Stroke",
+      "power": {
+       "hp": 350,
+       "note": "650 lb-ft, twin sequential turbos",
+       "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
       },
-      {
-        "name": "6.8 Triton V10",
-        "detail": "The gas alternative for heavy work",
-        "power": {
-          "hp": 362,
-          "note": "457 lb-ft",
-          "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
-        },
-        "weight": {
-          "kg": 3130,
-          "lb": 6900,
-          "note": "Curb weight, approximate"
-        },
-        "zero60": {
-          "sec": 9.0,
-          "kind": "estimated",
-          "note": "Period figures"
-        },
-        "top": {
-          "mph": 98,
-          "kind": "estimated",
-          "note": "Electronically limited; commonly reported"
-        },
-        "mpg": {
-          "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
-        }
+      "weight": {
+       "kg": 3400,
+       "lb": 7496,
+       "note": "Curb weight, crew cab 4x4, approximate"
       },
-      {
-        "name": "6.4 Power Stroke",
-        "power": {
-          "hp": 350,
-          "note": "650 lb-ft, twin sequential turbos",
-          "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
-        },
-        "weight": {
-          "kg": 3400,
-          "lb": 7496,
-          "note": "Curb weight, crew cab 4x4, approximate"
-        },
-        "zero60": {
-          "sec": 8.5,
-          "kind": "estimated",
-          "note": "Period tests ran roughly 8–9 seconds"
-        },
-        "top": {
-          "mph": 98,
-          "kind": "estimated",
-          "note": "Electronically limited; commonly reported"
-        },
-        "mpg": {
-          "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
-        },
-        "detail": "350 hp, 650 lb-ft; the first Super Duty with a factory exhaust brake"
+      "zero60": {
+       "sec": 8.5,
+       "kind": "estimated",
+       "note": "Period tests ran roughly 8–9 seconds"
+      },
+      "top": {
+       "mph": 98,
+       "kind": "estimated",
+       "note": "Electronically limited; commonly reported"
+      },
+      "mpg": {
+       "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
+      },
+      "detail": "350 hp, 650 lb-ft; the first Super Duty with a factory exhaust brake"
+     },
+     {
+      "name": "5.4 Triton",
+      "detail": "Base gas V8",
+      "power": {
+       "hp": 300,
+       "note": "365 lb-ft",
+       "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
+      },
+      "weight": {
+       "kg": 3050,
+       "lb": 6724,
+       "note": "Curb weight, approximate"
+      },
+      "zero60": {
+       "sec": 11.0,
+       "kind": "estimated",
+       "note": "Period figures"
+      },
+      "top": {
+       "mph": 98,
+       "kind": "estimated",
+       "note": "Electronically limited; commonly reported"
+      },
+      "mpg": {
+       "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
       }
+     },
+     {
+      "name": "6.8 Triton V10",
+      "detail": "The gas alternative for heavy work",
+      "power": {
+       "hp": 362,
+       "note": "457 lb-ft",
+       "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
+      },
+      "weight": {
+       "kg": 3130,
+       "lb": 6900,
+       "note": "Curb weight, approximate"
+      },
+      "zero60": {
+       "sec": 9.0,
+       "kind": "estimated",
+       "note": "Period figures"
+      },
+      "top": {
+       "mph": 98,
+       "kind": "estimated",
+       "note": "Electronically limited; commonly reported"
+      },
+      "mpg": {
+       "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
+      }
+     }
     ],
     "predecessor": {"name": "Ford Super Duty (first generation)", "id": "ford-super-duty-1st-gen"},
     "successor": {"name": "Ford Super Duty (third generation)", "id": "ford-super-duty-3rd-gen"},
@@ -43044,87 +43401,87 @@ const CARS = [
     "mpg": {"na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"},
     "built": {"na": "Ford reports Super Duty sales only inside the F-Series total"},
     "versions": [
-      {
-        "name": "6.2 gas V8",
-        "detail": "The Boss V8, standard",
-        "power": {
-          "hp": 385,
-          "note": "405 lb-ft",
-          "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
-        },
-        "weight": {
-          "kg": 3220,
-          "lb": 7099,
-          "note": "Curb weight, approximate"
-        },
-        "zero60": {
-          "sec": 8.8,
-          "kind": "estimated",
-          "note": "Instrumented tests of the 6.2"
-        },
-        "top": {
-          "mph": 98,
-          "kind": "estimated",
-          "note": "Electronically limited; commonly reported"
-        },
-        "mpg": {
-          "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
-        }
+     {
+      "name": "6.7 Power Stroke, 2015–16",
+      "power": {
+       "hp": 440,
+       "note": "860 lb-ft",
+       "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
       },
-      {
-        "name": "6.7 Power Stroke, 2011–14",
-        "detail": "Ford's first in-house diesel: 400 hp, 800 lb-ft",
-        "power": {
-          "hp": 400,
-          "note": "800 lb-ft",
-          "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
-        },
-        "weight": {
-          "kg": 3580,
-          "lb": 7893,
-          "note": "Curb weight, approximate"
-        },
-        "zero60": {
-          "sec": 8.0,
-          "kind": "estimated",
-          "note": "Instrumented tests"
-        },
-        "top": {
-          "mph": 98,
-          "kind": "estimated",
-          "note": "Electronically limited; commonly reported"
-        },
-        "mpg": {
-          "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
-        }
+      "weight": {
+       "kg": 3580,
+       "lb": 7893,
+       "note": "Curb weight, approximate"
       },
-      {
-        "name": "6.7 Power Stroke, 2015–16",
-        "power": {
-          "hp": 440,
-          "note": "860 lb-ft",
-          "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
-        },
-        "weight": {
-          "kg": 3580,
-          "lb": 7893,
-          "note": "Curb weight, approximate"
-        },
-        "zero60": {
-          "sec": 7.8,
-          "kind": "estimated",
-          "note": "Instrumented tests ran roughly 7.5–8.2 seconds"
-        },
-        "top": {
-          "mph": 98,
-          "kind": "estimated",
-          "note": "Electronically limited; commonly reported"
-        },
-        "mpg": {
-          "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
-        },
-        "detail": "440 hp and 860 lb-ft after the mid-cycle turbo upgrade"
+      "zero60": {
+       "sec": 7.8,
+       "kind": "estimated",
+       "note": "Instrumented tests ran roughly 7.5–8.2 seconds"
+      },
+      "top": {
+       "mph": 98,
+       "kind": "estimated",
+       "note": "Electronically limited; commonly reported"
+      },
+      "mpg": {
+       "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
+      },
+      "detail": "440 hp and 860 lb-ft after the mid-cycle turbo upgrade"
+     },
+     {
+      "name": "6.2 gas V8",
+      "detail": "The Boss V8, standard",
+      "power": {
+       "hp": 385,
+       "note": "405 lb-ft",
+       "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
+      },
+      "weight": {
+       "kg": 3220,
+       "lb": 7099,
+       "note": "Curb weight, approximate"
+      },
+      "zero60": {
+       "sec": 8.8,
+       "kind": "estimated",
+       "note": "Instrumented tests of the 6.2"
+      },
+      "top": {
+       "mph": 98,
+       "kind": "estimated",
+       "note": "Electronically limited; commonly reported"
+      },
+      "mpg": {
+       "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
       }
+     },
+     {
+      "name": "6.7 Power Stroke, 2011–14",
+      "detail": "Ford's first in-house diesel: 400 hp, 800 lb-ft",
+      "power": {
+       "hp": 400,
+       "note": "800 lb-ft",
+       "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
+      },
+      "weight": {
+       "kg": 3580,
+       "lb": 7893,
+       "note": "Curb weight, approximate"
+      },
+      "zero60": {
+       "sec": 8.0,
+       "kind": "estimated",
+       "note": "Instrumented tests"
+      },
+      "top": {
+       "mph": 98,
+       "kind": "estimated",
+       "note": "Electronically limited; commonly reported"
+      },
+      "mpg": {
+       "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
+      }
+     }
     ],
     "predecessor": {"name": "Ford Super Duty (second generation)", "id": "ford-super-duty-2nd-gen"},
     "successor": {"name": "Ford Super Duty (fourth generation)", "id": "ford-super-duty-4th-gen"},
@@ -43169,117 +43526,119 @@ const CARS = [
     "weight": {"kg": 3630, "lb": 8003, "note": "Curb weight, diesel crew cab 4x4, approximate"},
     "zero60": {"sec": 7.0, "kind": "estimated", "note": "Instrumented tests of the 2020-on 475-hp diesel ran roughly 6.8–7.4 seconds"},
     "top": {"mph": 98, "kind": "estimated", "note": "Electronically limited; commonly reported"},
-    "mpg": {"na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"},
+    "mpg": {
+     "na": "Above 8,500 lb GVWR, heavy-duty trucks are exempt from EPA fuel-economy ratings"
+    },
     "built": {"na": "Ford reports Super Duty sales only inside the F-Series total"},
     "versions": [
-      {
-        "name": "6.2 gas V8",
-        "detail": "The carryover base engine",
-        "power": {
-          "hp": 385,
-          "note": "430 lb-ft",
-          "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
-        },
-        "weight": {
-          "kg": 3270,
-          "lb": 7209,
-          "note": "Curb weight, approximate"
-        },
-        "zero60": {
-          "sec": 8.5,
-          "kind": "estimated",
-          "note": "Instrumented tests"
-        },
-        "top": {
-          "mph": 98,
-          "kind": "estimated",
-          "note": "Electronically limited; commonly reported"
-        },
-        "mpg": {
-          "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
-        }
+     {
+      "name": "6.7 Power Stroke, 2020–22",
+      "power": {
+       "hp": 475,
+       "note": "1,050 lb-ft",
+       "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
       },
-      {
-        "name": "7.3 “Godzilla” V8",
-        "detail": "2020 on: 430 hp of pushrod gas",
-        "power": {
-          "hp": 430,
-          "note": "475 lb-ft; the biggest gas V8 in any modern pickup",
-          "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
-        },
-        "weight": {
-          "kg": 3330,
-          "lb": 7341,
-          "note": "Curb weight, approximate"
-        },
-        "zero60": {
-          "sec": 7.5,
-          "kind": "estimated",
-          "note": "Instrumented tests of the 7.3"
-        },
-        "top": {
-          "mph": 98,
-          "kind": "estimated",
-          "note": "Electronically limited; commonly reported"
-        },
-        "mpg": {
-          "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
-        }
+      "weight": {
+       "kg": 3630,
+       "lb": 8003,
+       "note": "Curb weight, approximate"
       },
-      {
-        "name": "6.7 Power Stroke, 2017–19",
-        "detail": "440, then 450 hp, up to 935 lb-ft",
-        "power": {
-          "hp": 450,
-          "note": "935 lb-ft, 2018–19",
-          "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
-        },
-        "weight": {
-          "kg": 3630,
-          "lb": 8003,
-          "note": "Curb weight, approximate"
-        },
-        "zero60": {
-          "sec": 7.3,
-          "kind": "estimated",
-          "note": "Instrumented tests"
-        },
-        "top": {
-          "mph": 98,
-          "kind": "estimated",
-          "note": "Electronically limited; commonly reported"
-        },
-        "mpg": {
-          "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
-        }
+      "zero60": {
+       "sec": 7.0,
+       "kind": "estimated",
+       "note": "Instrumented tests ran roughly 6.8–7.4 seconds"
       },
-      {
-        "name": "6.7 Power Stroke, 2020–22",
-        "power": {
-          "hp": 475,
-          "note": "1,050 lb-ft",
-          "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
-        },
-        "weight": {
-          "kg": 3630,
-          "lb": 8003,
-          "note": "Curb weight, approximate"
-        },
-        "zero60": {
-          "sec": 7.0,
-          "kind": "estimated",
-          "note": "Instrumented tests ran roughly 6.8–7.4 seconds"
-        },
-        "top": {
-          "mph": 98,
-          "kind": "estimated",
-          "note": "Electronically limited; commonly reported"
-        },
-        "mpg": {
-          "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
-        },
-        "detail": "475 hp, 1,050 lb-ft and the 10-speed: the 4-digit-torque era begins"
+      "top": {
+       "mph": 98,
+       "kind": "estimated",
+       "note": "Electronically limited; commonly reported"
+      },
+      "mpg": {
+       "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
+      },
+      "detail": "475 hp, 1,050 lb-ft and the 10-speed: the 4-digit-torque era begins"
+     },
+     {
+      "name": "6.2 gas V8",
+      "detail": "The carryover base engine",
+      "power": {
+       "hp": 385,
+       "note": "430 lb-ft",
+       "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
+      },
+      "weight": {
+       "kg": 3270,
+       "lb": 7209,
+       "note": "Curb weight, approximate"
+      },
+      "zero60": {
+       "sec": 8.5,
+       "kind": "estimated",
+       "note": "Instrumented tests"
+      },
+      "top": {
+       "mph": 98,
+       "kind": "estimated",
+       "note": "Electronically limited; commonly reported"
+      },
+      "mpg": {
+       "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
       }
+     },
+     {
+      "name": "7.3 “Godzilla” V8",
+      "detail": "2020 on: 430 hp of pushrod gas",
+      "power": {
+       "hp": 430,
+       "note": "475 lb-ft; the biggest gas V8 in any modern pickup",
+       "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
+      },
+      "weight": {
+       "kg": 3330,
+       "lb": 7341,
+       "note": "Curb weight, approximate"
+      },
+      "zero60": {
+       "sec": 7.5,
+       "kind": "estimated",
+       "note": "Instrumented tests of the 7.3"
+      },
+      "top": {
+       "mph": 98,
+       "kind": "estimated",
+       "note": "Electronically limited; commonly reported"
+      },
+      "mpg": {
+       "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
+      }
+     },
+     {
+      "name": "6.7 Power Stroke, 2017–19",
+      "detail": "440, then 450 hp, up to 935 lb-ft",
+      "power": {
+       "hp": 450,
+       "note": "935 lb-ft, 2018–19",
+       "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
+      },
+      "weight": {
+       "kg": 3630,
+       "lb": 8003,
+       "note": "Curb weight, approximate"
+      },
+      "zero60": {
+       "sec": 7.3,
+       "kind": "estimated",
+       "note": "Instrumented tests"
+      },
+      "top": {
+       "mph": 98,
+       "kind": "estimated",
+       "note": "Electronically limited; commonly reported"
+      },
+      "mpg": {
+       "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
+      }
+     }
     ],
     "predecessor": {"name": "Ford Super Duty (third generation)", "id": "ford-super-duty-3rd-gen"},
     "successor": {"name": "Ford Super Duty (fifth generation)", "id": "ford-super-duty-5th-gen"},
@@ -43324,117 +43683,119 @@ const CARS = [
     "weight": {"kg": 3900, "lb": 8598, "note": "Curb weight, High Output crew cab 4x4, approximate"},
     "zero60": {"sec": 6.4, "kind": "estimated", "note": "Instrumented tests of the 500-hp High Output ran in the low-to-mid 6s"},
     "top": {"mph": 98, "kind": "estimated", "note": "Electronically limited; commonly reported"},
-    "mpg": {"na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"},
+    "mpg": {
+     "na": "Above 8,500 lb GVWR, heavy-duty trucks are exempt from EPA fuel-economy ratings"
+    },
     "built": {"na": "Ford reports Super Duty sales only inside the F-Series total"},
     "versions": [
-      {
-        "name": "6.8 gas V8",
-        "detail": "The new base engine, a destroked Godzilla",
-        "power": {
-          "hp": 405,
-          "note": "445 lb-ft",
-          "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
-        },
-        "weight": {
-          "kg": 3340,
-          "lb": 7363,
-          "note": "Curb weight, approximate"
-        },
-        "zero60": {
-          "sec": 7.8,
-          "kind": "estimated",
-          "note": "Instrumented tests"
-        },
-        "top": {
-          "mph": 98,
-          "kind": "estimated",
-          "note": "Electronically limited; commonly reported"
-        },
-        "mpg": {
-          "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
-        }
+     {
+      "name": "6.7 High Output",
+      "power": {
+       "hp": 500,
+       "note": "1,200 lb-ft — the strongest engine Ford has put in a pickup",
+       "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
       },
-      {
-        "name": "7.3 “Godzilla” V8",
-        "detail": "430 hp of gas simplicity",
-        "power": {
-          "hp": 430,
-          "note": "485 lb-ft",
-          "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
-        },
-        "weight": {
-          "kg": 3360,
-          "lb": 7407,
-          "note": "Curb weight, approximate"
-        },
-        "zero60": {
-          "sec": 7.4,
-          "kind": "estimated",
-          "note": "Instrumented tests of the 7.3"
-        },
-        "top": {
-          "mph": 98,
-          "kind": "estimated",
-          "note": "Electronically limited; commonly reported"
-        },
-        "mpg": {
-          "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
-        }
+      "weight": {
+       "kg": 3900,
+       "lb": 8598,
+       "note": "Curb weight, crew cab 4x4, approximate"
       },
-      {
-        "name": "6.7 Power Stroke",
-        "detail": "The standard diesel: 475 hp, 1,050 lb-ft",
-        "power": {
-          "hp": 475,
-          "note": "1,050 lb-ft",
-          "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
-        },
-        "weight": {
-          "kg": 3860,
-          "lb": 8510,
-          "note": "Curb weight, approximate"
-        },
-        "zero60": {
-          "sec": 6.9,
-          "kind": "estimated",
-          "note": "Instrumented tests"
-        },
-        "top": {
-          "mph": 98,
-          "kind": "estimated",
-          "note": "Electronically limited; commonly reported"
-        },
-        "mpg": {
-          "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
-        }
+      "zero60": {
+       "sec": 6.4,
+       "kind": "estimated",
+       "note": "Instrumented tests ran in the low-to-mid 6s"
       },
-      {
-        "name": "6.7 High Output",
-        "power": {
-          "hp": 500,
-          "note": "1,200 lb-ft — the strongest engine Ford has put in a pickup",
-          "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
-        },
-        "weight": {
-          "kg": 3900,
-          "lb": 8598,
-          "note": "Curb weight, crew cab 4x4, approximate"
-        },
-        "zero60": {
-          "sec": 6.4,
-          "kind": "estimated",
-          "note": "Instrumented tests ran in the low-to-mid 6s"
-        },
-        "top": {
-          "mph": 98,
-          "kind": "estimated",
-          "note": "Electronically limited; commonly reported"
-        },
-        "mpg": {
-          "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
-        },
-        "detail": "500 hp and 1,200 lb-ft — the strongest pickup engine Ford has ever sold"
+      "top": {
+       "mph": 98,
+       "kind": "estimated",
+       "note": "Electronically limited; commonly reported"
+      },
+      "mpg": {
+       "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
+      },
+      "detail": "500 hp and 1,200 lb-ft — the strongest pickup engine Ford has ever sold"
+     },
+     {
+      "name": "6.8 gas V8",
+      "detail": "The new base engine, a destroked Godzilla",
+      "power": {
+       "hp": 405,
+       "note": "445 lb-ft",
+       "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
+      },
+      "weight": {
+       "kg": 3340,
+       "lb": 7363,
+       "note": "Curb weight, approximate"
+      },
+      "zero60": {
+       "sec": 7.8,
+       "kind": "estimated",
+       "note": "Instrumented tests"
+      },
+      "top": {
+       "mph": 98,
+       "kind": "estimated",
+       "note": "Electronically limited; commonly reported"
+      },
+      "mpg": {
+       "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
       }
+     },
+     {
+      "name": "7.3 “Godzilla” V8",
+      "detail": "430 hp of gas simplicity",
+      "power": {
+       "hp": 430,
+       "note": "485 lb-ft",
+       "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
+      },
+      "weight": {
+       "kg": 3360,
+       "lb": 7407,
+       "note": "Curb weight, approximate"
+      },
+      "zero60": {
+       "sec": 7.4,
+       "kind": "estimated",
+       "note": "Instrumented tests of the 7.3"
+      },
+      "top": {
+       "mph": 98,
+       "kind": "estimated",
+       "note": "Electronically limited; commonly reported"
+      },
+      "mpg": {
+       "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
+      }
+     },
+     {
+      "name": "6.7 Power Stroke",
+      "detail": "The standard diesel: 475 hp, 1,050 lb-ft",
+      "power": {
+       "hp": 475,
+       "note": "1,050 lb-ft",
+       "src": "https://en.wikipedia.org/wiki/Ford_Super_Duty"
+      },
+      "weight": {
+       "kg": 3860,
+       "lb": 8510,
+       "note": "Curb weight, approximate"
+      },
+      "zero60": {
+       "sec": 6.9,
+       "kind": "estimated",
+       "note": "Instrumented tests"
+      },
+      "top": {
+       "mph": 98,
+       "kind": "estimated",
+       "note": "Electronically limited; commonly reported"
+      },
+      "mpg": {
+       "na": "Heavy-duty pickups are exempt from EPA fuel-economy ratings"
+      }
+     }
     ],
     "predecessor": {"name": "Ford Super Duty (fourth generation)", "id": "ford-super-duty-4th-gen"},
     "successor": null,
@@ -43508,165 +43869,181 @@ const CARS = [
       "na": "Ford reports medium-duty sales only inside the F-Series total"
     },
     "versions": [
-      {
-        "name": "7.3 Power Stroke",
-        "detail": "2000–03 diesel",
-        "power": {
-          "hp": 275,
-          "note": "Ratings of 210–275 hp",
-          "src": "https://en.wikipedia.org/wiki/Ford_F-650"
-        },
-        "weight": {
-          "kg": 4990,
-          "lb": 11001,
-          "note": "Bare chassis-cab curb weight, approximate; varies widely with the body fitted"
-        },
-        "zero60": {
-          "na": "No instrumented figures published for medium-duty chassis cabs"
-        },
-        "top": {
-          "mph": 75,
-          "kind": "estimated",
-          "note": "Speed-limited for commercial duty; commonly reported"
-        },
-        "mpg": {
-          "na": "Heavy-duty and medium-duty trucks are exempt from EPA fuel-economy ratings"
-        }
+     {
+      "name": "6.7 Power Stroke",
+      "power": {
+       "hp": 330,
+       "note": "Ford's top medium-duty rating; 270 and 300-hp ratings below it",
+       "src": "https://www.ford.com/commercial-trucks/f650-f750/"
       },
-      {
-        "name": "6.0 Power Stroke",
-        "detail": "2004–08 diesel",
-        "power": {
-          "hp": 230,
-          "note": "Ratings of 200–230 hp",
-          "src": "https://en.wikipedia.org/wiki/Ford_F-650"
-        },
-        "weight": {
-          "kg": 4990,
-          "lb": 11001,
-          "note": "Bare chassis-cab curb weight, approximate; varies widely with the body fitted"
-        },
-        "zero60": {
-          "na": "No instrumented figures published for medium-duty chassis cabs"
-        },
-        "top": {
-          "mph": 75,
-          "kind": "estimated",
-          "note": "Speed-limited for commercial duty; commonly reported"
-        },
-        "mpg": {
-          "na": "Heavy-duty and medium-duty trucks are exempt from EPA fuel-economy ratings"
-        }
+      "weight": {
+       "kg": 4990,
+       "lb": 11001,
+       "note": "Bare chassis-cab curb weight, approximate; varies widely with the body fitted"
       },
-      {
-        "name": "Caterpillar 3126 / C7",
-        "detail": "2000–09: the Cat option, until Caterpillar left the on-highway market",
-        "power": {
-          "hp": 362,
-          "note": "Ratings of 323–362 hp across the 3126 and C7",
-          "src": "https://en.wikipedia.org/wiki/Ford_F-650"
-        },
-        "weight": {
-          "kg": 4990,
-          "lb": 11001,
-          "note": "Bare chassis-cab curb weight, approximate; varies widely with the body fitted"
-        },
-        "zero60": {
-          "na": "No instrumented figures published for medium-duty chassis cabs"
-        },
-        "top": {
-          "mph": 75,
-          "kind": "estimated",
-          "note": "Speed-limited for commercial duty; commonly reported"
-        },
-        "mpg": {
-          "na": "Heavy-duty and medium-duty trucks are exempt from EPA fuel-economy ratings"
-        }
+      "zero60": {
+       "na": "No instrumented figures published for medium-duty chassis cabs"
       },
-      {
-        "name": "Cummins ISB",
-        "detail": "5.9 through 2006, then 6.7 through 2015",
-        "power": {
-          "hp": 360,
-          "note": "6.7 ISB ratings of 220–360 hp; the 5.9 made 185–275",
-          "src": "https://en.wikipedia.org/wiki/Ford_F-650"
-        },
-        "weight": {
-          "kg": 4990,
-          "lb": 11001,
-          "note": "Bare chassis-cab curb weight, approximate; varies widely with the body fitted"
-        },
-        "zero60": {
-          "na": "No instrumented figures published for medium-duty chassis cabs"
-        },
-        "top": {
-          "mph": 75,
-          "kind": "estimated",
-          "note": "Speed-limited for commercial duty; commonly reported"
-        },
-        "mpg": {
-          "na": "Heavy-duty and medium-duty trucks are exempt from EPA fuel-economy ratings"
-        }
+      "top": {
+       "mph": 75,
+       "kind": "estimated",
+       "note": "Speed-limited for commercial duty; commonly reported"
       },
-      {
-        "name": "6.8 V10 gas",
-        "detail": "2012–20, with propane and CNG conversion options",
-        "power": {
-          "hp": 362,
-          "note": "6.8-liter Modular V10",
-          "src": "https://en.wikipedia.org/wiki/Ford_F-650"
-        },
-        "weight": {
-          "kg": 4990,
-          "lb": 11001,
-          "note": "Bare chassis-cab curb weight, approximate; varies widely with the body fitted"
-        },
-        "zero60": {
-          "na": "No instrumented figures published for medium-duty chassis cabs"
-        },
-        "top": {
-          "mph": 75,
-          "kind": "estimated",
-          "note": "Speed-limited for commercial duty; commonly reported"
-        },
-        "mpg": {
-          "na": "Heavy-duty and medium-duty trucks are exempt from EPA fuel-economy ratings"
-        }
+      "mpg": {
+       "na": "Heavy-duty and medium-duty trucks are exempt from EPA fuel-economy ratings"
       },
-      {
-        "name": "6.7 Power Stroke",
-        "power": {"hp": 330, "note": "Ford's top medium-duty rating; 270 and 300-hp ratings below it", "src": "https://www.ford.com/commercial-trucks/f650-f750/"},
-        "weight": {"kg": 4990, "lb": 11001, "note": "Bare chassis-cab curb weight, approximate; varies widely with the body fitted"},
-        "zero60": {"na": "No instrumented figures published for medium-duty chassis cabs"},
-        "top": {"mph": 75, "kind": "estimated", "note": "Speed-limited for commercial duty; commonly reported"},
-        "mpg": {"na": "Heavy-duty and medium-duty trucks are exempt from EPA fuel-economy ratings"},
-        "detail": "2016 on: Ford's own diesel replaces Cummins"
+      "detail": "2016 on: Ford's own diesel replaces Cummins"
+     },
+     {
+      "name": "7.3 Power Stroke",
+      "detail": "2000–03 diesel",
+      "power": {
+       "hp": 275,
+       "note": "Ratings of 210–275 hp",
+       "src": "https://en.wikipedia.org/wiki/Ford_F-650"
       },
-      {
-        "name": "7.3 gas V8",
-        "detail": "2021 on: the Godzilla replaces the V10",
-        "power": {
-          "hp": 350,
-          "note": "7.3-liter V8, medium-duty rating",
-          "src": "https://www.ford.com/commercial-trucks/f650-f750/"
-        },
-        "weight": {
-          "kg": 4990,
-          "lb": 11001,
-          "note": "Bare chassis-cab curb weight, approximate; varies widely with the body fitted"
-        },
-        "zero60": {
-          "na": "No instrumented figures published for medium-duty chassis cabs"
-        },
-        "top": {
-          "mph": 75,
-          "kind": "estimated",
-          "note": "Speed-limited for commercial duty; commonly reported"
-        },
-        "mpg": {
-          "na": "Heavy-duty and medium-duty trucks are exempt from EPA fuel-economy ratings"
-        }
+      "weight": {
+       "kg": 4990,
+       "lb": 11001,
+       "note": "Bare chassis-cab curb weight, approximate; varies widely with the body fitted"
+      },
+      "zero60": {
+       "na": "No instrumented figures published for medium-duty chassis cabs"
+      },
+      "top": {
+       "mph": 75,
+       "kind": "estimated",
+       "note": "Speed-limited for commercial duty; commonly reported"
+      },
+      "mpg": {
+       "na": "Heavy-duty and medium-duty trucks are exempt from EPA fuel-economy ratings"
       }
+     },
+     {
+      "name": "6.0 Power Stroke",
+      "detail": "2004–08 diesel",
+      "power": {
+       "hp": 230,
+       "note": "Ratings of 200–230 hp",
+       "src": "https://en.wikipedia.org/wiki/Ford_F-650"
+      },
+      "weight": {
+       "kg": 4990,
+       "lb": 11001,
+       "note": "Bare chassis-cab curb weight, approximate; varies widely with the body fitted"
+      },
+      "zero60": {
+       "na": "No instrumented figures published for medium-duty chassis cabs"
+      },
+      "top": {
+       "mph": 75,
+       "kind": "estimated",
+       "note": "Speed-limited for commercial duty; commonly reported"
+      },
+      "mpg": {
+       "na": "Heavy-duty and medium-duty trucks are exempt from EPA fuel-economy ratings"
+      }
+     },
+     {
+      "name": "Caterpillar 3126 / C7",
+      "detail": "2000–09: the Cat option, until Caterpillar left the on-highway market",
+      "power": {
+       "hp": 362,
+       "note": "Ratings of 323–362 hp across the 3126 and C7",
+       "src": "https://en.wikipedia.org/wiki/Ford_F-650"
+      },
+      "weight": {
+       "kg": 4990,
+       "lb": 11001,
+       "note": "Bare chassis-cab curb weight, approximate; varies widely with the body fitted"
+      },
+      "zero60": {
+       "na": "No instrumented figures published for medium-duty chassis cabs"
+      },
+      "top": {
+       "mph": 75,
+       "kind": "estimated",
+       "note": "Speed-limited for commercial duty; commonly reported"
+      },
+      "mpg": {
+       "na": "Heavy-duty and medium-duty trucks are exempt from EPA fuel-economy ratings"
+      }
+     },
+     {
+      "name": "Cummins ISB",
+      "detail": "5.9 through 2006, then 6.7 through 2015",
+      "power": {
+       "hp": 360,
+       "note": "6.7 ISB ratings of 220–360 hp; the 5.9 made 185–275",
+       "src": "https://en.wikipedia.org/wiki/Ford_F-650"
+      },
+      "weight": {
+       "kg": 4990,
+       "lb": 11001,
+       "note": "Bare chassis-cab curb weight, approximate; varies widely with the body fitted"
+      },
+      "zero60": {
+       "na": "No instrumented figures published for medium-duty chassis cabs"
+      },
+      "top": {
+       "mph": 75,
+       "kind": "estimated",
+       "note": "Speed-limited for commercial duty; commonly reported"
+      },
+      "mpg": {
+       "na": "Heavy-duty and medium-duty trucks are exempt from EPA fuel-economy ratings"
+      }
+     },
+     {
+      "name": "6.8 V10 gas",
+      "detail": "2012–20, with propane and CNG conversion options",
+      "power": {
+       "hp": 362,
+       "note": "6.8-liter Modular V10",
+       "src": "https://en.wikipedia.org/wiki/Ford_F-650"
+      },
+      "weight": {
+       "kg": 4990,
+       "lb": 11001,
+       "note": "Bare chassis-cab curb weight, approximate; varies widely with the body fitted"
+      },
+      "zero60": {
+       "na": "No instrumented figures published for medium-duty chassis cabs"
+      },
+      "top": {
+       "mph": 75,
+       "kind": "estimated",
+       "note": "Speed-limited for commercial duty; commonly reported"
+      },
+      "mpg": {
+       "na": "Heavy-duty and medium-duty trucks are exempt from EPA fuel-economy ratings"
+      }
+     },
+     {
+      "name": "7.3 gas V8",
+      "detail": "2021 on: the Godzilla replaces the V10",
+      "power": {
+       "hp": 350,
+       "note": "7.3-liter V8, medium-duty rating",
+       "src": "https://www.ford.com/commercial-trucks/f650-f750/"
+      },
+      "weight": {
+       "kg": 4990,
+       "lb": 11001,
+       "note": "Bare chassis-cab curb weight, approximate; varies widely with the body fitted"
+      },
+      "zero60": {
+       "na": "No instrumented figures published for medium-duty chassis cabs"
+      },
+      "top": {
+       "mph": 75,
+       "kind": "estimated",
+       "note": "Speed-limited for commercial duty; commonly reported"
+      },
+      "mpg": {
+       "na": "Heavy-duty and medium-duty trucks are exempt from EPA fuel-economy ratings"
+      }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -43935,108 +44312,130 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Ford_Explorer"
     },
     "versions": [
-      {
-        "name": "4.0 OHV V6",
-        "detail": "The 160-hp carryover base engine, through 2000",
-        "power": {
-          "hp": 160,
-          "note": "4.0 overhead-valve V6",
-          "src": "https://en.wikipedia.org/wiki/Ford_Explorer"
-        },
-        "weight": {
-          "kg": 1865,
-          "lb": 4112,
-          "note": "Curb weight, approximate"
-        },
-        "zero60": {
-          "sec": 10.5,
-          "kind": "estimated",
-          "note": "Period tests"
-        },
-        "top": {
-          "mph": 100,
-          "kind": "estimated",
-          "note": "Period reports"
-        },
-        "mpg": {
-          "combined": 15,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/",
-          "note": "EPA combined, 1996, automatic, 4WD"
-        }
+     {
+      "name": "5.0 V8",
+      "power": {
+       "hp": 215,
+       "note": "5.0 V8, 1997 on; 210 at its 1996 launch",
+       "src": "https://en.wikipedia.org/wiki/Ford_Explorer"
       },
-      {
-        "name": "4.0 SOHC V6",
-        "detail": "210 hp from 1997; the modern six",
-        "power": {
-          "hp": 210,
-          "note": "4.0 single-overhead-cam V6",
-          "src": "https://en.wikipedia.org/wiki/Ford_Explorer"
-        },
-        "weight": {
-          "kg": 1905,
-          "lb": 4200,
-          "note": "Curb weight, approximate"
-        },
-        "zero60": {
-          "sec": 9.0,
-          "kind": "estimated",
-          "note": "Period tests"
-        },
-        "top": {
-          "mph": 105,
-          "kind": "estimated",
-          "note": "Speed-limited; period reports"
-        },
-        "mpg": {
-          "combined": 15,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/",
-          "note": "EPA combined, 2000, automatic, 4WD"
-        }
+      "weight": {
+       "kg": 1950,
+       "lb": 4299,
+       "note": "Curb weight, V8 AWD, approximate"
       },
-      {
-        "name": "5.0 V8",
-        "power": {"hp": 215, "note": "5.0 V8, 1997 on; 210 at its 1996 launch", "src": "https://en.wikipedia.org/wiki/Ford_Explorer"},
-        "weight": {"kg": 1950, "lb": 4299, "note": "Curb weight, V8 AWD, approximate"},
-        "zero60": {"sec": 8.8, "kind": "estimated", "note": "Period tests ran roughly 8.5–9.2 seconds"},
-        "top": {"mph": 105, "kind": "estimated", "note": "Speed-limited; period reports"},
-        "mpg": {"combined": 14, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/", "note": "EPA combined, 1996, 4WD"},
-        "detail": "1996–2001: the last overhead-valve V8 in a North American Ford for nearly 2 decades"
+      "zero60": {
+       "sec": 8.8,
+       "kind": "estimated",
+       "note": "Period tests ran roughly 8.5–9.2 seconds"
       },
-      {
-        "name": "Explorer Sport 3-door",
-        "detail": "Continued through 2003 on this platform",
-        "power": {
-          "hp": 210,
-          "note": "4.0 SOHC in later years; OHV before",
-          "src": "https://en.wikipedia.org/wiki/Ford_Explorer"
-        },
-        "weight": {
-          "kg": 1810,
-          "lb": 3990,
-          "note": "Curb weight, approximate"
-        },
-        "zero60": {
-          "sec": 9.0,
-          "kind": "estimated",
-          "note": "Period tests, SOHC"
-        },
-        "top": {
-          "mph": 105,
-          "kind": "estimated",
-          "note": "Speed-limited; period reports"
-        },
-        "mpg": {
-          "combined": 15,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/",
-          "note": "EPA combined, 2000-era, automatic"
-        }
+      "top": {
+       "mph": 105,
+       "kind": "estimated",
+       "note": "Speed-limited; period reports"
+      },
+      "mpg": {
+       "combined": 14,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "EPA combined, 1996, 4WD"
+      },
+      "detail": "1996–2001: the last overhead-valve V8 in a North American Ford for nearly 2 decades"
+     },
+     {
+      "name": "4.0 OHV V6",
+      "detail": "The 160-hp carryover base engine, through 2000",
+      "power": {
+       "hp": 160,
+       "note": "4.0 overhead-valve V6",
+       "src": "https://en.wikipedia.org/wiki/Ford_Explorer"
+      },
+      "weight": {
+       "kg": 1865,
+       "lb": 4112,
+       "note": "Curb weight, approximate"
+      },
+      "zero60": {
+       "sec": 10.5,
+       "kind": "estimated",
+       "note": "Period tests"
+      },
+      "top": {
+       "mph": 100,
+       "kind": "estimated",
+       "note": "Period reports"
+      },
+      "mpg": {
+       "combined": 15,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "EPA combined, 1996, automatic, 4WD"
       }
+     },
+     {
+      "name": "4.0 SOHC V6",
+      "detail": "210 hp from 1997; the modern six",
+      "power": {
+       "hp": 210,
+       "note": "4.0 single-overhead-cam V6",
+       "src": "https://en.wikipedia.org/wiki/Ford_Explorer"
+      },
+      "weight": {
+       "kg": 1905,
+       "lb": 4200,
+       "note": "Curb weight, approximate"
+      },
+      "zero60": {
+       "sec": 9.0,
+       "kind": "estimated",
+       "note": "Period tests"
+      },
+      "top": {
+       "mph": 105,
+       "kind": "estimated",
+       "note": "Speed-limited; period reports"
+      },
+      "mpg": {
+       "combined": 15,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "EPA combined, 2000, automatic, 4WD"
+      }
+     },
+     {
+      "name": "Explorer Sport 3-door",
+      "detail": "Continued through 2003 on this platform",
+      "power": {
+       "hp": 210,
+       "note": "4.0 SOHC in later years; OHV before",
+       "src": "https://en.wikipedia.org/wiki/Ford_Explorer"
+      },
+      "weight": {
+       "kg": 1810,
+       "lb": 3990,
+       "note": "Curb weight, approximate"
+      },
+      "zero60": {
+       "sec": 9.0,
+       "kind": "estimated",
+       "note": "Period tests, SOHC"
+      },
+      "top": {
+       "mph": 105,
+       "kind": "estimated",
+       "note": "Speed-limited; period reports"
+      },
+      "mpg": {
+       "combined": 15,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "EPA combined, 2000-era, automatic"
+      }
+     }
     ],
     "predecessor": {
       "name": "Ford Explorer (first generation)",
@@ -44131,46 +44530,68 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Ford_Explorer"
     },
     "versions": [
-      {
-        "name": "4.0 SOHC V6",
-        "detail": "The volume engine",
-        "power": {
-          "hp": 210,
-          "note": "4.0 single-overhead-cam V6",
-          "src": "https://en.wikipedia.org/wiki/Ford_Explorer"
-        },
-        "weight": {
-          "kg": 2020,
-          "lb": 4453,
-          "note": "Curb weight, approximate"
-        },
-        "zero60": {
-          "sec": 9.2,
-          "kind": "estimated",
-          "note": "Period tests"
-        },
-        "top": {
-          "mph": 105,
-          "kind": "estimated",
-          "note": "Speed-limited; period reports"
-        },
-        "mpg": {
-          "combined": 16,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/",
-          "note": "EPA combined, 2003, 4WD, flex-fuel listing"
-        }
+     {
+      "name": "4.6 Modular V8",
+      "power": {
+       "hp": 239,
+       "note": "4.6 Modular V8",
+       "src": "https://en.wikipedia.org/wiki/Ford_Explorer"
       },
-      {
-        "name": "4.6 Modular V8",
-        "power": {"hp": 239, "note": "4.6 Modular V8", "src": "https://en.wikipedia.org/wiki/Ford_Explorer"},
-        "weight": {"kg": 2070, "lb": 4563, "note": "Curb weight, V8 4WD, approximate"},
-        "zero60": {"sec": 8.4, "kind": "estimated", "note": "Period tests of the 4.6"},
-        "top": {"mph": 105, "kind": "estimated", "note": "Speed-limited; period reports"},
-        "mpg": {"combined": 15, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/", "note": "EPA combined, 2003, 4WD"},
-        "detail": "239 hp, overhead cams at last"
+      "weight": {
+       "kg": 2070,
+       "lb": 4563,
+       "note": "Curb weight, V8 4WD, approximate"
+      },
+      "zero60": {
+       "sec": 8.4,
+       "kind": "estimated",
+       "note": "Period tests of the 4.6"
+      },
+      "top": {
+       "mph": 105,
+       "kind": "estimated",
+       "note": "Speed-limited; period reports"
+      },
+      "mpg": {
+       "combined": 15,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "EPA combined, 2003, 4WD"
+      },
+      "detail": "239 hp, overhead cams at last"
+     },
+     {
+      "name": "4.0 SOHC V6",
+      "detail": "The volume engine",
+      "power": {
+       "hp": 210,
+       "note": "4.0 single-overhead-cam V6",
+       "src": "https://en.wikipedia.org/wiki/Ford_Explorer"
+      },
+      "weight": {
+       "kg": 2020,
+       "lb": 4453,
+       "note": "Curb weight, approximate"
+      },
+      "zero60": {
+       "sec": 9.2,
+       "kind": "estimated",
+       "note": "Period tests"
+      },
+      "top": {
+       "mph": 105,
+       "kind": "estimated",
+       "note": "Speed-limited; period reports"
+      },
+      "mpg": {
+       "combined": 16,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "EPA combined, 2003, 4WD, flex-fuel listing"
       }
+     }
     ],
     "predecessor": {
       "name": "Ford Explorer (second generation)",
@@ -44265,46 +44686,68 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Ford_Explorer"
     },
     "versions": [
-      {
-        "name": "4.0 SOHC V6",
-        "detail": "The carryover base engine",
-        "power": {
-          "hp": 210,
-          "note": "4.0 single-overhead-cam V6",
-          "src": "https://en.wikipedia.org/wiki/Ford_Explorer"
-        },
-        "weight": {
-          "kg": 2085,
-          "lb": 4597,
-          "note": "Curb weight, approximate"
-        },
-        "zero60": {
-          "sec": 9.0,
-          "kind": "estimated",
-          "note": "Period tests"
-        },
-        "top": {
-          "mph": 105,
-          "kind": "estimated",
-          "note": "Speed-limited; period reports"
-        },
-        "mpg": {
-          "combined": 15,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/",
-          "note": "EPA combined, 2007, 4WD"
-        }
+     {
+      "name": "4.6 Modular V8, 3-valve",
+      "power": {
+       "hp": 292,
+       "note": "4.6 Modular V8, 3 valves per cylinder",
+       "src": "https://en.wikipedia.org/wiki/Ford_Explorer"
       },
-      {
-        "name": "4.6 Modular V8, 3-valve",
-        "power": {"hp": 292, "note": "4.6 Modular V8, 3 valves per cylinder", "src": "https://en.wikipedia.org/wiki/Ford_Explorer"},
-        "weight": {"kg": 2155, "lb": 4751, "note": "Curb weight, V8 4WD, approximate"},
-        "zero60": {"sec": 7.8, "kind": "estimated", "note": "Period tests ran roughly 7.5–8.2 seconds"},
-        "top": {"mph": 110, "kind": "estimated", "note": "Speed-limited; period reports"},
-        "mpg": {"combined": 15, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/", "note": "EPA combined, 2007, 4WD"},
-        "detail": "292 hp and a 6-speed automatic"
+      "weight": {
+       "kg": 2155,
+       "lb": 4751,
+       "note": "Curb weight, V8 4WD, approximate"
+      },
+      "zero60": {
+       "sec": 7.8,
+       "kind": "estimated",
+       "note": "Period tests ran roughly 7.5–8.2 seconds"
+      },
+      "top": {
+       "mph": 110,
+       "kind": "estimated",
+       "note": "Speed-limited; period reports"
+      },
+      "mpg": {
+       "combined": 15,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "EPA combined, 2007, 4WD"
+      },
+      "detail": "292 hp and a 6-speed automatic"
+     },
+     {
+      "name": "4.0 SOHC V6",
+      "detail": "The carryover base engine",
+      "power": {
+       "hp": 210,
+       "note": "4.0 single-overhead-cam V6",
+       "src": "https://en.wikipedia.org/wiki/Ford_Explorer"
+      },
+      "weight": {
+       "kg": 2085,
+       "lb": 4597,
+       "note": "Curb weight, approximate"
+      },
+      "zero60": {
+       "sec": 9.0,
+       "kind": "estimated",
+       "note": "Period tests"
+      },
+      "top": {
+       "mph": 105,
+       "kind": "estimated",
+       "note": "Speed-limited; period reports"
+      },
+      "mpg": {
+       "combined": 15,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "EPA combined, 2007, 4WD"
       }
+     }
     ],
     "predecessor": {
       "name": "Ford Explorer (third generation)",
@@ -44396,46 +44839,68 @@ const CARS = [
       "na": "No cumulative Sport Trac total is published; Ford reported its sales separately from the Explorer"
     },
     "versions": [
-      {
-        "name": "Sport Trac, 2001–05",
-        "detail": "Ranger-derived, the last of that line; 4.0 V6 only",
-        "power": {
-          "hp": 210,
-          "note": "4.0 SOHC V6",
-          "src": "https://en.wikipedia.org/wiki/Ford_Explorer"
-        },
-        "weight": {
-          "kg": 1990,
-          "lb": 4387,
-          "note": "Curb weight, 4WD, approximate"
-        },
-        "zero60": {
-          "sec": 9.3,
-          "kind": "estimated",
-          "note": "Period tests"
-        },
-        "top": {
-          "mph": 105,
-          "kind": "estimated",
-          "note": "Speed-limited; period reports"
-        },
-        "mpg": {
-          "combined": 15,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/",
-          "note": "EPA combined, 2003, automatic, 4WD"
-        }
+     {
+      "name": "Sport Trac, 2007–10",
+      "power": {
+       "hp": 292,
+       "note": "4.6 V8 optional; the 4.0 V6 made 210",
+       "src": "https://en.wikipedia.org/wiki/Ford_Explorer"
       },
-      {
-        "name": "Sport Trac, 2007–10",
-        "power": {"hp": 292, "note": "4.6 V8 optional; the 4.0 V6 made 210", "src": "https://en.wikipedia.org/wiki/Ford_Explorer"},
-        "weight": {"kg": 2135, "lb": 4707, "note": "Curb weight, V8 4WD, approximate"},
-        "zero60": {"sec": 7.9, "kind": "estimated", "note": "Period tests of the 4.6"},
-        "top": {"mph": 108, "kind": "estimated", "note": "Speed-limited; period reports"},
-        "mpg": {"combined": 15, "unit": "mpg", "kind": "epa", "src": "https://www.fueleconomy.gov/", "note": "EPA combined, 2007, 4.6 V8, 4WD"},
-        "detail": "Explorer-based, with the 292-hp 4.6 optional; the Adrenalin package topped it"
+      "weight": {
+       "kg": 2135,
+       "lb": 4707,
+       "note": "Curb weight, V8 4WD, approximate"
+      },
+      "zero60": {
+       "sec": 7.9,
+       "kind": "estimated",
+       "note": "Period tests of the 4.6"
+      },
+      "top": {
+       "mph": 108,
+       "kind": "estimated",
+       "note": "Speed-limited; period reports"
+      },
+      "mpg": {
+       "combined": 15,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "EPA combined, 2007, 4.6 V8, 4WD"
+      },
+      "detail": "Explorer-based, with the 292-hp 4.6 optional; the Adrenalin package topped it"
+     },
+     {
+      "name": "Sport Trac, 2001–05",
+      "detail": "Ranger-derived, the last of that line; 4.0 V6 only",
+      "power": {
+       "hp": 210,
+       "note": "4.0 SOHC V6",
+       "src": "https://en.wikipedia.org/wiki/Ford_Explorer"
+      },
+      "weight": {
+       "kg": 1990,
+       "lb": 4387,
+       "note": "Curb weight, 4WD, approximate"
+      },
+      "zero60": {
+       "sec": 9.3,
+       "kind": "estimated",
+       "note": "Period tests"
+      },
+      "top": {
+       "mph": 105,
+       "kind": "estimated",
+       "note": "Speed-limited; period reports"
+      },
+      "mpg": {
+       "combined": 15,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "EPA combined, 2003, automatic, 4WD"
       }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -44754,133 +45219,133 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Ford_Explorer"
     },
     "versions": [
-      {
-        "name": "2.3 EcoBoost",
-        "detail": "300 hp, the volume engine",
-        "power": {
-          "hp": 300,
-          "note": "2.3-liter turbo 4",
-          "src": "https://en.wikipedia.org/wiki/Ford_Explorer"
-        },
-        "weight": {
-          "kg": 2005,
-          "lb": 4420,
-          "note": "Curb weight, RWD, approximate"
-        },
-        "zero60": {
-          "sec": 6.5,
-          "kind": "estimated",
-          "note": "Instrumented tests ran roughly 6.3–6.7 seconds"
-        },
-        "top": {
-          "mph": 124,
-          "kind": "estimated",
-          "note": "Speed-limited; commonly reported"
-        },
-        "mpg": {
-          "combined": 23,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/",
-          "note": "EPA combined, 2021, AWD; 24 with rear drive"
-        }
+     {
+      "name": "3.0 EcoBoost, Platinum",
+      "detail": "365 hp, 2020–21",
+      "power": {
+       "hp": 365,
+       "note": "3.0 EcoBoost V6, Platinum tune",
+       "src": "https://en.wikipedia.org/wiki/Ford_Explorer"
       },
-      {
-        "name": "3.3 Hybrid",
-        "detail": "318 hp combined; retail through 2024",
-        "power": {
-          "hp": 318,
-          "note": "3.3 V6 plus electric motor",
-          "src": "https://en.wikipedia.org/wiki/Ford_Explorer"
-        },
-        "weight": {
-          "kg": 2220,
-          "lb": 4894,
-          "note": "Curb weight, AWD, approximate"
-        },
-        "zero60": {
-          "sec": 7.4,
-          "kind": "estimated",
-          "note": "Instrumented tests"
-        },
-        "top": {
-          "mph": 124,
-          "kind": "estimated",
-          "note": "Speed-limited; commonly reported"
-        },
-        "mpg": {
-          "combined": 25,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/",
-          "note": "EPA combined, 2021, AWD; higher with rear drive"
-        }
+      "weight": {
+       "kg": 2110,
+       "lb": 4652,
+       "note": "Curb weight, approximate"
       },
-      {
-        "name": "3.0 EcoBoost, Platinum",
-        "detail": "365 hp, 2020–21",
-        "power": {
-          "hp": 365,
-          "note": "3.0 EcoBoost V6, Platinum tune",
-          "src": "https://en.wikipedia.org/wiki/Ford_Explorer"
-        },
-        "weight": {
-          "kg": 2110,
-          "lb": 4652,
-          "note": "Curb weight, approximate"
-        },
-        "zero60": {
-          "sec": 5.9,
-          "kind": "estimated",
-          "note": "Instrumented tests"
-        },
-        "top": {
-          "mph": 130,
-          "kind": "estimated",
-          "note": "Speed-limited; commonly reported"
-        },
-        "mpg": {
-          "combined": 20,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/",
-          "note": "EPA combined, 2021, AWD"
-        }
+      "zero60": {
+       "sec": 5.9,
+       "kind": "estimated",
+       "note": "Instrumented tests"
       },
-      {
-        "name": "Explorer ST",
-        "power": {
-          "hp": 400,
-          "note": "3.0 EcoBoost V6, 415 lb-ft",
-          "src": "https://en.wikipedia.org/wiki/Ford_Explorer"
-        },
-        "weight": {
-          "kg": 2132,
-          "lb": 4701,
-          "note": "Curb weight",
-          "src": "https://www.autoblog.com/2020/02/12/2020-ford-explorer-st-drivers-notes/"
-        },
-        "zero60": {
-          "sec": 5.5,
-          "kind": "claimed",
-          "note": "Ford's figure; some instrumented tests have run quicker",
-          "src": "https://www.autoblog.com/2020/02/12/2020-ford-explorer-st-drivers-notes/"
-        },
-        "top": {
-          "mph": 143,
-          "kind": "claimed",
-          "note": "Ford's figure for the ST",
-          "src": "https://www.autoblog.com/2020/02/12/2020-ford-explorer-st-drivers-notes/"
-        },
-        "mpg": {
-          "combined": 20,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.fueleconomy.gov/",
-          "note": "EPA combined, 2021, AWD"
-        },
-        "detail": "400 hp; the quickest Explorer ever sold"
+      "top": {
+       "mph": 130,
+       "kind": "estimated",
+       "note": "Speed-limited; commonly reported"
+      },
+      "mpg": {
+       "combined": 20,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "EPA combined, 2021, AWD"
       }
+     },
+     {
+      "name": "2.3 EcoBoost",
+      "detail": "300 hp, the volume engine",
+      "power": {
+       "hp": 300,
+       "note": "2.3-liter turbo 4",
+       "src": "https://en.wikipedia.org/wiki/Ford_Explorer"
+      },
+      "weight": {
+       "kg": 2005,
+       "lb": 4420,
+       "note": "Curb weight, RWD, approximate"
+      },
+      "zero60": {
+       "sec": 6.5,
+       "kind": "estimated",
+       "note": "Instrumented tests ran roughly 6.3–6.7 seconds"
+      },
+      "top": {
+       "mph": 124,
+       "kind": "estimated",
+       "note": "Speed-limited; commonly reported"
+      },
+      "mpg": {
+       "combined": 23,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "EPA combined, 2021, AWD; 24 with rear drive"
+      }
+     },
+     {
+      "name": "3.3 Hybrid",
+      "detail": "318 hp combined; retail through 2024",
+      "power": {
+       "hp": 318,
+       "note": "3.3 V6 plus electric motor",
+       "src": "https://en.wikipedia.org/wiki/Ford_Explorer"
+      },
+      "weight": {
+       "kg": 2220,
+       "lb": 4894,
+       "note": "Curb weight, AWD, approximate"
+      },
+      "zero60": {
+       "sec": 7.4,
+       "kind": "estimated",
+       "note": "Instrumented tests"
+      },
+      "top": {
+       "mph": 124,
+       "kind": "estimated",
+       "note": "Speed-limited; commonly reported"
+      },
+      "mpg": {
+       "combined": 25,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "EPA combined, 2021, AWD; higher with rear drive"
+      }
+     },
+     {
+      "name": "Explorer ST",
+      "power": {
+       "hp": 400,
+       "note": "3.0 EcoBoost V6, 415 lb-ft",
+       "src": "https://en.wikipedia.org/wiki/Ford_Explorer"
+      },
+      "weight": {
+       "kg": 2132,
+       "lb": 4701,
+       "note": "Curb weight",
+       "src": "https://www.autoblog.com/2020/02/12/2020-ford-explorer-st-drivers-notes/"
+      },
+      "zero60": {
+       "sec": 5.5,
+       "kind": "claimed",
+       "note": "Ford's figure; some instrumented tests have run quicker",
+       "src": "https://www.autoblog.com/2020/02/12/2020-ford-explorer-st-drivers-notes/"
+      },
+      "top": {
+       "mph": 143,
+       "kind": "claimed",
+       "note": "Ford's figure for the ST",
+       "src": "https://www.autoblog.com/2020/02/12/2020-ford-explorer-st-drivers-notes/"
+      },
+      "mpg": {
+       "combined": 20,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.fueleconomy.gov/",
+       "note": "EPA combined, 2021, AWD"
+      },
+      "detail": "400 hp; the quickest Explorer ever sold"
+     }
     ],
     "predecessor": {
       "name": "Ford Explorer (fifth generation)",
@@ -55637,42 +56102,42 @@ const CARS = [
       "src": "https://fordauthority.com/fmc/ford-motor-company-sales-numbers/ford-sales-numbers/ford-ecosport-sales-numbers/"
     },
     "versions": [
-      {
-        "name": "1.0 EcoBoost FWD (2018–21)",
-        "detail": "The 3-cylinder base car — 123 hp, front-drive only, and the better EPA number",
-        "power": {
-          "hp": 123,
-          "note": "1.0 turbo 3-cylinder, 125 lb-ft",
-          "src": "https://www.cargurus.com/research/2018-Ford-EcoSport-c26605"
-        },
-        "weight": {
-          "kg": 1370,
-          "lb": 3020,
-          "note": "Curb weight, front-drive",
-          "src": "https://carbuzz.com/cars/ford/ecosport/2018/"
-        },
-        "zero60": {
-          "sec": 11.0,
-          "kind": "estimated",
-          "note": "Period road tests clustered around 11 seconds"
-        },
-        "top": {
-          "mph": 112,
-          "kind": "claimed",
-          "note": "European-market rating"
-        },
-        "mpg": {
-          "combined": 28,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://driveclean.ca.gov/taxonomy/term/36134?page=47",
-          "note": "EPA combined, 27 city / 29 highway"
-        }
+     {
+      "name": "2.0 Ti-VCT AWD",
+      "detail": "The 4-cylinder with all-wheel drive — 166 hp, and the only EcoSport you could buy for 2022"
+     },
+     {
+      "name": "1.0 EcoBoost FWD (2018–21)",
+      "detail": "The 3-cylinder base car — 123 hp, front-drive only, and the better EPA number",
+      "power": {
+       "hp": 123,
+       "note": "1.0 turbo 3-cylinder, 125 lb-ft",
+       "src": "https://www.cargurus.com/research/2018-Ford-EcoSport-c26605"
       },
-      {
-        "name": "2.0 Ti-VCT AWD",
-        "detail": "The 4-cylinder with all-wheel drive — 166 hp, and the only EcoSport you could buy for 2022"
+      "weight": {
+       "kg": 1370,
+       "lb": 3020,
+       "note": "Curb weight, front-drive",
+       "src": "https://carbuzz.com/cars/ford/ecosport/2018/"
+      },
+      "zero60": {
+       "sec": 11.0,
+       "kind": "estimated",
+       "note": "Period road tests clustered around 11 seconds"
+      },
+      "top": {
+       "mph": 112,
+       "kind": "claimed",
+       "note": "European-market rating"
+      },
+      "mpg": {
+       "combined": 28,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://driveclean.ca.gov/taxonomy/term/36134?page=47",
+       "note": "EPA combined, 27 city / 29 highway"
       }
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -56195,90 +56660,90 @@ const CARS = [
       "na": "GM reported Sierra sales but not GMT900-only production; the 2009 crash cut volumes nearly in half mid-generation"
     },
     "versions": [
-      {
-        "name": "5.3 Vortec",
-        "detail": "The volume engine — 315 hp with cylinder deactivation",
-        "power": {
-          "hp": 315,
-          "note": "5.3 V8, 338 lb-ft",
-          "src": "https://www.kbb.com/gmc/sierra-1500-crew-cab/2007/"
-        },
-        "weight": {
-          "kg": 2359,
-          "lb": 5200,
-          "note": "Approximate; crew cab 4WD"
-        },
-        "zero60": {
-          "sec": 8.0,
-          "kind": "estimated",
-          "note": "Period tests"
-        },
-        "top": {
-          "mph": 105,
-          "kind": "estimated",
-          "note": "Governed"
-        },
-        "mpg": {
-          "combined": 17,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.cargurus.com/Cars/l-Used-2007-GMC-Sierra-1500-Detroit-c7772_L16090",
-          "note": "16 city / 21 highway averages"
-        }
+     {
+      "name": "Denali 6.2",
+      "detail": "The 403-hp flagship — quickest half-ton of its launch year",
+      "power": {
+       "hp": 403,
+       "note": "6.2L, AWD available",
+       "src": "https://www.carvana.com/buy/2011-gmc-sierra-1500/"
       },
-      {
-        "name": "Denali 6.2",
-        "detail": "The 403-hp flagship — quickest half-ton of its launch year",
-        "power": {
-          "hp": 403,
-          "note": "6.2L, AWD available",
-          "src": "https://www.carvana.com/buy/2011-gmc-sierra-1500/"
-        },
-        "weight": {
-          "kg": 2352,
-          "lb": 5185,
-          "note": "Denali crew cab 2WD",
-          "src": "https://www.edmunds.com/gmc/sierra-1500/2011/st-101344067/features-specs"
-        },
-        "mpg": {
-          "combined": 14,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "EPA, 13 city/18 highway",
-          "src": "https://www.edmunds.com/gmc/sierra-1500/2011/crew-cab/st-101344067/features-specs"
-        }
+      "weight": {
+       "kg": 2352,
+       "lb": 5185,
+       "note": "Denali crew cab 2WD",
+       "src": "https://www.edmunds.com/gmc/sierra-1500/2011/st-101344067/features-specs"
       },
-      {
-        "name": "Sierra Hybrid (2009–13)",
-        "detail": "The forgotten two-mode hybrid — a 6.0 V8 plus 2 electric motors, 332 hp and city economy no gas full-size matched",
-        "power": {
-          "hp": 332,
-          "note": "6.0 V8 two-mode hybrid system",
-          "src": "https://en.wikipedia.org/wiki/GMC_Sierra"
-        },
-        "weight": {
-          "kg": 2585,
-          "lb": 5700,
-          "note": "Approximate; the battery and 4WD added mass"
-        },
-        "zero60": {
-          "sec": 8.5,
-          "kind": "estimated",
-          "note": "Period tests"
-        },
-        "top": {
-          "mph": 100,
-          "kind": "estimated",
-          "note": "Governed"
-        },
-        "mpg": {
-          "combined": 21,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://en.wikipedia.org/wiki/GMC_Sierra",
-          "note": "20 city / 23 highway — city economy a decade ahead of its class"
-        }
+      "mpg": {
+       "combined": 14,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "EPA, 13 city/18 highway",
+       "src": "https://www.edmunds.com/gmc/sierra-1500/2011/crew-cab/st-101344067/features-specs"
       }
+     },
+     {
+      "name": "5.3 Vortec",
+      "detail": "The volume engine — 315 hp with cylinder deactivation",
+      "power": {
+       "hp": 315,
+       "note": "5.3 V8, 338 lb-ft",
+       "src": "https://www.kbb.com/gmc/sierra-1500-crew-cab/2007/"
+      },
+      "weight": {
+       "kg": 2359,
+       "lb": 5200,
+       "note": "Approximate; crew cab 4WD"
+      },
+      "zero60": {
+       "sec": 8.0,
+       "kind": "estimated",
+       "note": "Period tests"
+      },
+      "top": {
+       "mph": 105,
+       "kind": "estimated",
+       "note": "Governed"
+      },
+      "mpg": {
+       "combined": 17,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.cargurus.com/Cars/l-Used-2007-GMC-Sierra-1500-Detroit-c7772_L16090",
+       "note": "16 city / 21 highway averages"
+      }
+     },
+     {
+      "name": "Sierra Hybrid (2009–13)",
+      "detail": "The forgotten two-mode hybrid — a 6.0 V8 plus 2 electric motors, 332 hp and city economy no gas full-size matched",
+      "power": {
+       "hp": 332,
+       "note": "6.0 V8 two-mode hybrid system",
+       "src": "https://en.wikipedia.org/wiki/GMC_Sierra"
+      },
+      "weight": {
+       "kg": 2585,
+       "lb": 5700,
+       "note": "Approximate; the battery and 4WD added mass"
+      },
+      "zero60": {
+       "sec": 8.5,
+       "kind": "estimated",
+       "note": "Period tests"
+      },
+      "top": {
+       "mph": 100,
+       "kind": "estimated",
+       "note": "Governed"
+      },
+      "mpg": {
+       "combined": 21,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://en.wikipedia.org/wiki/GMC_Sierra",
+       "note": "20 city / 23 highway — city economy a decade ahead of its class"
+      }
+     }
     ],
     "predecessor": {
       "name": "GMC Sierra (GMT800)",
@@ -56531,96 +56996,96 @@ const CARS = [
       "src": "https://www.goodcarbadcar.net/gmc-sierra-sales-figures/"
     },
     "versions": [
-      {
-        "name": "2.7 Turbo",
-        "detail": "The 4-cylinder nobody expected in a full-size — 310 hp and real torque",
-        "power": {
-          "hp": 310,
-          "note": "2.7 turbo 4, 348 lb-ft (430 from 2022)",
-          "src": "https://vincheck.info/report/gmc/sierra-1500/2019"
-        },
-        "weight": {
-          "kg": 2223,
-          "lb": 4900,
-          "note": "Approximate; double cab 2WD"
-        },
-        "zero60": {
-          "sec": 7.0,
-          "kind": "estimated",
-          "note": "Period tests ran high 6s to low 7s"
-        },
-        "top": {
-          "mph": 110,
-          "kind": "estimated",
-          "note": "Governed"
-        },
-        "mpg": {
-          "combined": 21,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://vincheck.info/report/gmc/sierra-1500/2019",
-          "note": "20 city / 23 highway, 2WD"
-        }
+     {
+      "name": "6.2 V8 (AT4/Denali)",
+      "detail": "The 420-hp headliner, later with Super Cruise hands-free towing",
+      "power": {
+       "hp": 420,
+       "note": "460 lb-ft, 10-speed automatic",
+       "src": "https://www.thedrive.com/new-cars/26055/2019-gmc-sierra-denali-1500-review-a-nice-pickup-truck-sure-but-not-68000-nice"
       },
-      {
-        "name": "3.0 Duramax diesel",
-        "detail": "The smooth inline-6 — 277 hp at launch, 305 from 2023, and the economy champion",
-        "power": {
-          "hp": 277,
-          "note": "460 lb-ft; updated to 305 hp and 495 lb-ft for 2023",
-          "src": "https://pickuptrucktalk.com/2019/05/2020-gmc-sierra-updated-what-to-expect-carbon-box-pricing/"
-        },
-        "weight": {
-          "kg": 2449,
-          "lb": 5400,
-          "note": "Approximate; crew 4WD"
-        },
-        "zero60": {
-          "sec": 7.1,
-          "kind": "estimated",
-          "note": "Period tests"
-        },
-        "top": {
-          "mph": 110,
-          "kind": "estimated",
-          "note": "Governed"
-        },
-        "mpg": {
-          "combined": 26,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://vincheck.info/report/gmc/sierra-1500/2019",
-          "note": "23 city / 30 highway, 2WD — hybrid-sedan numbers from a full-size truck"
-        }
+      "weight": {
+       "kg": 2541,
+       "lb": 5602,
+       "note": "As tested by Car and Driver, 2019 Denali 6.2 crew 4WD",
+       "src": "https://liftkits4less.com/blog/2019-gmc-sierra-4x4-crew-cab-6-2l-by-the-numbers"
       },
-      {
-        "name": "6.2 V8 (AT4/Denali)",
-        "detail": "The 420-hp headliner, later with Super Cruise hands-free towing",
-        "power": {
-          "hp": 420,
-          "note": "460 lb-ft, 10-speed automatic",
-          "src": "https://www.thedrive.com/new-cars/26055/2019-gmc-sierra-denali-1500-review-a-nice-pickup-truck-sure-but-not-68000-nice"
-        },
-        "weight": {
-          "kg": 2541,
-          "lb": 5602,
-          "note": "As tested by Car and Driver, 2019 Denali 6.2 crew 4WD",
-          "src": "https://liftkits4less.com/blog/2019-gmc-sierra-4x4-crew-cab-6-2l-by-the-numbers"
-        },
-        "zero60": {
-          "sec": 5.5,
-          "kind": "tested",
-          "note": "Car and Driver, 2019 Denali 6.2 crew 4WD",
-          "src": "https://liftkits4less.com/blog/2019-gmc-sierra-4x4-crew-cab-6-2l-by-the-numbers"
-        },
-        "mpg": {
-          "combined": 16,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "EPA, 6.2 4WD — 15 city/20 highway",
-          "src": "https://www.thedrive.com/new-cars/26055/2019-gmc-sierra-denali-1500-review-a-nice-pickup-truck-sure-but-not-68000-nice"
-        }
+      "zero60": {
+       "sec": 5.5,
+       "kind": "tested",
+       "note": "Car and Driver, 2019 Denali 6.2 crew 4WD",
+       "src": "https://liftkits4less.com/blog/2019-gmc-sierra-4x4-crew-cab-6-2l-by-the-numbers"
+      },
+      "mpg": {
+       "combined": 16,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "EPA, 6.2 4WD — 15 city/20 highway",
+       "src": "https://www.thedrive.com/new-cars/26055/2019-gmc-sierra-denali-1500-review-a-nice-pickup-truck-sure-but-not-68000-nice"
       }
+     },
+     {
+      "name": "2.7 Turbo",
+      "detail": "The 4-cylinder nobody expected in a full-size — 310 hp and real torque",
+      "power": {
+       "hp": 310,
+       "note": "2.7 turbo 4, 348 lb-ft (430 from 2022)",
+       "src": "https://vincheck.info/report/gmc/sierra-1500/2019"
+      },
+      "weight": {
+       "kg": 2223,
+       "lb": 4900,
+       "note": "Approximate; double cab 2WD"
+      },
+      "zero60": {
+       "sec": 7.0,
+       "kind": "estimated",
+       "note": "Period tests ran high 6s to low 7s"
+      },
+      "top": {
+       "mph": 110,
+       "kind": "estimated",
+       "note": "Governed"
+      },
+      "mpg": {
+       "combined": 21,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://vincheck.info/report/gmc/sierra-1500/2019",
+       "note": "20 city / 23 highway, 2WD"
+      }
+     },
+     {
+      "name": "3.0 Duramax diesel",
+      "detail": "The smooth inline-6 — 277 hp at launch, 305 from 2023, and the economy champion",
+      "power": {
+       "hp": 277,
+       "note": "460 lb-ft; updated to 305 hp and 495 lb-ft for 2023",
+       "src": "https://pickuptrucktalk.com/2019/05/2020-gmc-sierra-updated-what-to-expect-carbon-box-pricing/"
+      },
+      "weight": {
+       "kg": 2449,
+       "lb": 5400,
+       "note": "Approximate; crew 4WD"
+      },
+      "zero60": {
+       "sec": 7.1,
+       "kind": "estimated",
+       "note": "Period tests"
+      },
+      "top": {
+       "mph": 110,
+       "kind": "estimated",
+       "note": "Governed"
+      },
+      "mpg": {
+       "combined": 26,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://vincheck.info/report/gmc/sierra-1500/2019",
+       "note": "23 city / 30 highway, 2WD — hybrid-sedan numbers from a full-size truck"
+      }
+     }
     ],
     "predecessor": {
       "name": "GMC Sierra (K2XX)",
@@ -56977,7 +57442,7 @@ const CARS = [
       "note": "Governed"
     },
     "mpg": {
-      "na": "Above 8,500 lb GVWR, heavy-duty pickups are exempt from EPA ratings"
+     "na": "Above 8,500 lb GVWR, heavy-duty trucks are exempt from EPA fuel-economy ratings"
     },
     "built": {
       "na": "GM folds HD volumes into total Sierra sales; 2024's split put HDs at 108,127 of 324,734"
@@ -57134,51 +57599,51 @@ const CARS = [
       "na": "GM published no Yukon-only production; US sales of Yukon and Yukon XL together ran about 127,000 in 2005 alone"
     },
     "versions": [
-      {
-        "name": "5.3 V8",
-        "power": {
-          "hp": 285,
-          "note": "The Vortec 5300"
-        },
-        "detail": "The volume Yukon — SLE and SLT trims, from $32,450 in 2001 ($61,600 in 2026 dollars)"
+     {
+      "name": "Yukon XL",
+      "detail": "The Suburban-length twin in 1500 and 2500 series; the 2500 carried the 6.0, or the 8.1-liter big-block for serious towing",
+      "power": {
+       "hp": 320,
+       "note": "XL Denali 6.0; 285-hp 5.3 on SLE and SLT",
+       "src": "https://www.kbb.com/gmc/yukon-xl-1500/2003/specs"
       },
-      {
-        "name": "4.8 V8",
-        "power": {
-          "hp": 275,
-          "note": "The Vortec 4800"
-        },
-        "detail": "The base engine, mostly rear-drive fleet trucks",
-        "mpg": {
-          "combined": 14,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "EPA, 13 city/17 highway",
-          "src": "https://www.kbb.com/gmc/yukon/2003/specs"
-        }
+      "weight": {
+       "kg": 2525,
+       "lb": 5567,
+       "note": "XL 1500 4WD",
+       "src": "https://www.iseecars.com/car/2003-gmc-yukon_xl-specs"
       },
-      {
-        "name": "Yukon XL",
-        "detail": "The Suburban-length twin in 1500 and 2500 series; the 2500 carried the 6.0, or the 8.1-liter big-block for serious towing",
-        "power": {
-          "hp": 320,
-          "note": "XL Denali 6.0; 285-hp 5.3 on SLE and SLT",
-          "src": "https://www.kbb.com/gmc/yukon-xl-1500/2003/specs"
-        },
-        "weight": {
-          "kg": 2525,
-          "lb": 5567,
-          "note": "XL 1500 4WD",
-          "src": "https://www.iseecars.com/car/2003-gmc-yukon_xl-specs"
-        },
-        "mpg": {
-          "combined": 13,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "EPA, XL Denali 6.0 AWD",
-          "src": "https://www.edmunds.com/gmc/yukon-xl/2003/st-100104501/features-specs"
-        }
+      "mpg": {
+       "combined": 13,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "EPA, XL Denali 6.0 AWD",
+       "src": "https://www.edmunds.com/gmc/yukon-xl/2003/st-100104501/features-specs"
       }
+     },
+     {
+      "name": "5.3 V8",
+      "power": {
+       "hp": 285,
+       "note": "The Vortec 5300"
+      },
+      "detail": "The volume Yukon — SLE and SLT trims, from $32,450 in 2001 ($61,600 in 2026 dollars)"
+     },
+     {
+      "name": "4.8 V8",
+      "power": {
+       "hp": 275,
+       "note": "The Vortec 4800"
+      },
+      "detail": "The base engine, mostly rear-drive fleet trucks",
+      "mpg": {
+       "combined": 14,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "EPA, 13 city/17 highway",
+       "src": "https://www.kbb.com/gmc/yukon/2003/specs"
+      }
+     }
     ],
     "predecessor": {
       "name": "GMC Yukon (first generation)",
@@ -57275,51 +57740,60 @@ const CARS = [
       "src": "https://goodcarbadcar.net/gmc-yukon-sales-figures"
     },
     "versions": [
-      {
-        "name": "5.3 V8",
-        "power": {
-          "hp": 320,
-          "note": "The volume engine"
-        },
-        "detail": "SLE and SLT; most of the trucks on the used market"
-      },
-      {
-        "name": "Yukon Hybrid",
-        "power": {
-          "hp": 332,
-          "note": "6.0 V8 two-mode hybrid"
-        },
-        "detail": "2008–2013; the first full-size hybrid SUV, 20 mpg city when the regular truck managed 12",
-        "weight": {
-          "kg": 2539,
-          "lb": 5598,
-          "note": "Two-mode hybrid, 2WD",
-          "src": "https://www.edmunds.com/gmc/yukon-hybrid/2012/st-101404956/features-specs"
-        },
-        "mpg": {
-          "combined": 21,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "EPA, 20 city/23 highway — city economy a regular Yukon couldn't touch",
-          "src": "https://www.edmunds.com/gmc/yukon-hybrid/2012/st-101404956/features-specs"
-        }
-      },
-      {
-        "name": "Yukon XL",
-        "detail": "Suburban-length; 1500 and 2500 series, the long-load family default",
-        "power": {
-          "hp": 403,
-          "note": "XL Denali 6.2; 5.3 and 6.0 on lesser trims",
-          "src": "https://consumerguide.com/used/2007-14-gmc-yukondenali"
-        },
-        "mpg": {
-          "combined": 15,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "EPA, Denali — 13 city/18 highway",
-          "src": "https://www.kbb.com/gmc/yukon/2012/specs"
-        }
+     {
+      "name": "Denali 6.2",
+      "detail": "380 hp from the L92, raised to 403 hp for 2009. The Denali was AWD only",
+      "power": {
+       "hp": 380,
+       "note": "The 6.2 L92; raised to 403 hp from 2009",
+       "src": "https://consumerguide.com/used/2007-14-gmc-yukondenali"
       }
+     },
+     {
+      "name": "5.3 V8",
+      "power": {
+       "hp": 320,
+       "note": "The volume engine"
+      },
+      "detail": "SLE and SLT; most of the trucks on the used market"
+     },
+     {
+      "name": "Yukon Hybrid",
+      "power": {
+       "hp": 332,
+       "note": "6.0 V8 two-mode hybrid"
+      },
+      "detail": "2008–2013; the first full-size hybrid SUV, 20 mpg city when the regular truck managed 12",
+      "weight": {
+       "kg": 2539,
+       "lb": 5598,
+       "note": "Two-mode hybrid, 2WD",
+       "src": "https://www.edmunds.com/gmc/yukon-hybrid/2012/st-101404956/features-specs"
+      },
+      "mpg": {
+       "combined": 21,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "EPA, 20 city/23 highway — city economy a regular Yukon couldn't touch",
+       "src": "https://www.edmunds.com/gmc/yukon-hybrid/2012/st-101404956/features-specs"
+      }
+     },
+     {
+      "name": "Yukon XL",
+      "detail": "Suburban-length; 1500 and 2500 series, the long-load family default",
+      "power": {
+       "hp": 403,
+       "note": "XL Denali 6.2; 5.3 and 6.0 on lesser trims",
+       "src": "https://consumerguide.com/used/2007-14-gmc-yukondenali"
+      },
+      "mpg": {
+       "combined": 15,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "EPA, Denali — 13 city/18 highway",
+       "src": "https://www.kbb.com/gmc/yukon/2012/specs"
+      }
+     }
     ],
     "predecessor": {
       "name": "GMC Yukon (GMT800)",
@@ -57418,39 +57892,39 @@ const CARS = [
       "src": "https://goodcarbadcar.net/gmc-yukon-sales-figures"
     },
     "versions": [
-      {
-        "name": "5.3 V8",
-        "power": {
-          "hp": 355,
-          "note": "The volume engine"
-        },
-        "detail": "SLE and SLT; 7.1 seconds to 60 in Car and Driver's Tahoe test of the same drivetrain"
-      },
-      {
-        "name": "Yukon XL Denali",
-        "detail": "The 224-inch flagship; Car and Driver ran 0–60 in 5.8 seconds at 6,025 lb (2,733 kg)",
-        "power": {
-          "hp": 420,
-          "note": "6.2 V8, like the regular Denali",
-          "src": "https://www.edmunds.com/gmc/yukon/2015/st-200677155/features-specs"
-        },
-        "mpg": {
-          "combined": 16,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "EPA, Denali 6.2",
-          "src": "https://edmunds.com/gmc/yukon/2015/features-specs"
-        }
-      },
-      {
-        "name": "10-speed",
-        "detail": "Denali 6.2 models adopted the 10-speed automatic for 2018, retiring the shudder-prone 8-speed",
-        "power": {
-          "hp": 420,
-          "note": "Denali 6.2, 2018 on",
-          "src": "https://www.edmunds.com/gmc/yukon/2015/st-200677155/features-specs"
-        }
+     {
+      "name": "10-speed",
+      "detail": "Denali 6.2 models adopted the 10-speed automatic for 2018, retiring the shudder-prone 8-speed",
+      "power": {
+       "hp": 420,
+       "note": "Denali 6.2, 2018 on",
+       "src": "https://www.edmunds.com/gmc/yukon/2015/st-200677155/features-specs"
       }
+     },
+     {
+      "name": "5.3 V8",
+      "power": {
+       "hp": 355,
+       "note": "The volume engine"
+      },
+      "detail": "SLE and SLT; 7.1 seconds to 60 in Car and Driver's Tahoe test of the same drivetrain"
+     },
+     {
+      "name": "Yukon XL Denali",
+      "detail": "The 224-inch flagship; Car and Driver ran 0–60 in 5.8 seconds at 6,025 lb (2,733 kg)",
+      "power": {
+       "hp": 420,
+       "note": "6.2 V8, like the regular Denali",
+       "src": "https://www.edmunds.com/gmc/yukon/2015/st-200677155/features-specs"
+      },
+      "mpg": {
+       "combined": 16,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "EPA, Denali 6.2",
+       "src": "https://edmunds.com/gmc/yukon/2015/features-specs"
+      }
+     }
     ],
     "predecessor": {
       "name": "GMC Yukon (GMT900)",
@@ -57555,73 +58029,73 @@ const CARS = [
       "src": "https://goodcarbadcar.net/gmc-yukon-sales-figures"
     },
     "versions": [
-      {
-        "name": "5.3 V8",
-        "power": {
-          "hp": 355,
-          "note": "The volume engine"
-        },
-        "detail": "18 mpg combined with 4WD; the sensible default"
+     {
+      "name": "3.0 Duramax",
+      "power": {
+       "hp": 277,
+       "note": "305 hp and 495 lb-ft from the 2025 refresh"
       },
-      {
-        "name": "3.0 Duramax",
-        "power": {
-          "hp": 277,
-          "note": "305 hp and 495 lb-ft from the 2025 refresh"
-        },
-        "detail": "The quiet overachiever — 22 mpg combined with 4WD, 6 better than the 6.2",
-        "mpg": {
-          "combined": 23,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "EPA, diesel 2WD — 21 city/27 highway",
-          "src": "https://carmax.com/research/gmc/yukon/2024"
-        }
-      },
-      {
-        "name": "AT4",
-        "detail": "The off-road trim; 4WD, 2-speed transfer case and all-terrain rubber, joined by a luxury AT4 Ultimate for 2025",
-        "power": {
-          "hp": 355,
-          "note": "5.3 standard; the 6.2 optional from 2024",
-          "src": "https://www.truecar.com/overview/gmc/yukon/2024/"
-        },
-        "weight": {
-          "kg": 2570,
-          "lb": 5666,
-          "note": "As-spec'd curb, 2024 AT4",
-          "src": "https://www.cars.com/research/gmc-yukon-2024/specs/447284/"
-        },
-        "mpg": {
-          "combined": 17,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "EPA, 5.3 4WD — 15 city/20 highway",
-          "src": "https://carmax.com/research/gmc/yukon/2024"
-        }
-      },
-      {
-        "name": "Denali Ultimate",
-        "detail": "From 2023; massaging seats, 16.8-inch screen from 2025, and a sticker north of $100,000",
-        "power": {
-          "hp": 420,
-          "note": "6.2 standard",
-          "src": "https://www.truecar.com/overview/gmc/yukon/2024/"
-        },
-        "weight": {
-          "kg": 2590,
-          "lb": 5709,
-          "note": "As-spec'd curb, 2024",
-          "src": "https://www.cars.com/research/gmc-yukon-2024/specs/447286"
-        },
-        "mpg": {
-          "combined": 16,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "EPA — 14 city/18 highway",
-          "src": "https://carmax.com/research/gmc/yukon/2024"
-        }
+      "detail": "The quiet overachiever — 22 mpg combined with 4WD, 6 better than the 6.2",
+      "mpg": {
+       "combined": 23,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "EPA, diesel 2WD — 21 city/27 highway",
+       "src": "https://carmax.com/research/gmc/yukon/2024"
       }
+     },
+     {
+      "name": "5.3 V8",
+      "power": {
+       "hp": 355,
+       "note": "The volume engine"
+      },
+      "detail": "18 mpg combined with 4WD; the sensible default"
+     },
+     {
+      "name": "AT4",
+      "detail": "The off-road trim; 4WD, 2-speed transfer case and all-terrain rubber, joined by a luxury AT4 Ultimate for 2025",
+      "power": {
+       "hp": 355,
+       "note": "5.3 standard; the 6.2 optional from 2024",
+       "src": "https://www.truecar.com/overview/gmc/yukon/2024/"
+      },
+      "weight": {
+       "kg": 2570,
+       "lb": 5666,
+       "note": "As-spec'd curb, 2024 AT4",
+       "src": "https://www.cars.com/research/gmc-yukon-2024/specs/447284/"
+      },
+      "mpg": {
+       "combined": 17,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "EPA, 5.3 4WD — 15 city/20 highway",
+       "src": "https://carmax.com/research/gmc/yukon/2024"
+      }
+     },
+     {
+      "name": "Denali Ultimate",
+      "detail": "From 2023; massaging seats, 16.8-inch screen from 2025, and a sticker north of $100,000",
+      "power": {
+       "hp": 420,
+       "note": "6.2 standard",
+       "src": "https://www.truecar.com/overview/gmc/yukon/2024/"
+      },
+      "weight": {
+       "kg": 2590,
+       "lb": 5709,
+       "note": "As-spec'd curb, 2024",
+       "src": "https://www.cars.com/research/gmc-yukon-2024/specs/447286"
+      },
+      "mpg": {
+       "combined": 16,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "EPA — 14 city/18 highway",
+       "src": "https://carmax.com/research/gmc/yukon/2024"
+      }
+     }
     ],
     "predecessor": {
       "name": "GMC Yukon (K2XX)",
@@ -58193,69 +58667,78 @@ const CARS = [
       "na": "GM published no Terrain-only production; US sales peaked at 112,030 in 2015"
     },
     "versions": [
-      {
-        "name": "3.0 V6",
-        "power": {
-          "hp": 264,
-          "note": "2010–2012"
-        },
-        "detail": "The original 6-cylinder option, thirsty for what it gave"
-      },
-      {
-        "name": "3.6 V6",
-        "power": {
-          "hp": 301,
-          "note": "From 2013"
-        },
-        "detail": "The real engine — nearly 40 hp more at the same EPA numbers",
-        "weight": {
-          "kg": 1836,
-          "lb": 4049,
-          "note": "V6 AWD",
-          "src": "https://www.edmunds.com/gmc/terrain/2013/st-200429728/features-specs"
-        },
-        "zero60": {
-          "sec": 6.7,
-          "kind": "claimed",
-          "note": "GM's figure, 3.6 AWD",
-          "src": "https://www.autoblog.com/2012/06/14/2013-gmc-terrain-denali-first-drive-review/"
-        },
-        "mpg": {
-          "combined": 19,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "EPA, AWD — 16 city/23 highway",
-          "src": "https://www.jdpower.com/cars/2013/gmc/terrain"
-        }
-      },
-      {
-        "name": "Denali",
-        "detail": "From 2013; satin chrome and the 3.6, the junior-Yukon act",
-        "power": {
-          "hp": 301,
-          "note": "With the 3.6; the 2.4 was the base",
-          "src": "https://www.kbb.com/gmc/terrain/2013/specs/"
-        },
-        "weight": {
-          "kg": 1836,
-          "lb": 4049,
-          "note": "Denali V6 AWD",
-          "src": "https://www.edmunds.com/gmc/terrain/2013/st-200429728/features-specs"
-        },
-        "zero60": {
-          "sec": 6.7,
-          "kind": "claimed",
-          "note": "GM's figure, 3.6 AWD",
-          "src": "https://www.autoblog.com/2012/06/14/2013-gmc-terrain-denali-first-drive-review/"
-        },
-        "mpg": {
-          "combined": 19,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "EPA, V6 AWD",
-          "src": "https://www.jdpower.com/cars/2013/gmc/terrain"
-        }
+     {
+      "name": "2.4 I4",
+      "detail": "The direct-injected base four, and most of the volume",
+      "power": {
+       "hp": 182,
+       "note": "The direct-injected 2.4; the V6 grew from 264 hp (3.0) to 301 hp (3.6) in 2013",
+       "src": "https://www.cars.com/research/gmc-terrain-2010/specs"
       }
+     },
+     {
+      "name": "3.0 V6",
+      "power": {
+       "hp": 264,
+       "note": "2010–2012"
+      },
+      "detail": "The original 6-cylinder option, thirsty for what it gave"
+     },
+     {
+      "name": "3.6 V6",
+      "power": {
+       "hp": 301,
+       "note": "From 2013"
+      },
+      "detail": "The real engine — nearly 40 hp more at the same EPA numbers",
+      "weight": {
+       "kg": 1836,
+       "lb": 4049,
+       "note": "V6 AWD",
+       "src": "https://www.edmunds.com/gmc/terrain/2013/st-200429728/features-specs"
+      },
+      "zero60": {
+       "sec": 6.7,
+       "kind": "claimed",
+       "note": "GM's figure, 3.6 AWD",
+       "src": "https://www.autoblog.com/2012/06/14/2013-gmc-terrain-denali-first-drive-review/"
+      },
+      "mpg": {
+       "combined": 19,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "EPA, AWD — 16 city/23 highway",
+       "src": "https://www.jdpower.com/cars/2013/gmc/terrain"
+      }
+     },
+     {
+      "name": "Denali",
+      "detail": "From 2013; satin chrome and the 3.6, the junior-Yukon act",
+      "power": {
+       "hp": 301,
+       "note": "With the 3.6; the 2.4 was the base",
+       "src": "https://www.kbb.com/gmc/terrain/2013/specs/"
+      },
+      "weight": {
+       "kg": 1836,
+       "lb": 4049,
+       "note": "Denali V6 AWD",
+       "src": "https://www.edmunds.com/gmc/terrain/2013/st-200429728/features-specs"
+      },
+      "zero60": {
+       "sec": 6.7,
+       "kind": "claimed",
+       "note": "GM's figure, 3.6 AWD",
+       "src": "https://www.autoblog.com/2012/06/14/2013-gmc-terrain-denali-first-drive-review/"
+      },
+      "mpg": {
+       "combined": 19,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "EPA, V6 AWD",
+       "src": "https://www.jdpower.com/cars/2013/gmc/terrain"
+      }
+     }
     ],
     "predecessor": {
       "name": "Pontiac Torrent",
@@ -58351,57 +58834,66 @@ const CARS = [
       "na": "GM published no Terrain-only production; US sales peaked at 114,311 in 2018"
     },
     "versions": [
-      {
-        "name": "1.5 Turbo",
-        "power": {
-          "hp": 170,
-          "note": "The volume engine; the only one from 2020"
-        },
-        "detail": "About 60% of early sales, 100% of late ones"
-      },
-      {
-        "name": "1.6 Diesel",
-        "power": {
-          "hp": 137,
-          "note": "2018–2019 only"
-        },
-        "detail": "Car and Driver averaged 34 mpg over 1,200 miles — and tested 0–60 in 9.7 seconds",
-        "zero60": {
-          "sec": 9.7,
-          "kind": "tested",
-          "note": "Car and Driver",
-          "src": "https://uk.news.yahoo.com/2018-gmc-terrain-211500362.html"
-        },
-        "mpg": {
-          "combined": 32,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "EPA, FWD — 28 city/39 highway",
-          "src": "https://www.fueleconomy.gov/"
-        }
-      },
-      {
-        "name": "AT4",
-        "detail": "From 2022; all-terrain tires and black trim on the facelifted body",
-        "power": {
-          "hp": 170,
-          "note": "1.5T; re-rated 175 hp from 2023",
-          "src": "https://www.kbb.com/gmc/terrain/2022/specs"
-        },
-        "weight": {
-          "kg": 1660,
-          "lb": 3659,
-          "note": "AT4 AWD",
-          "src": "https://www.edmunds.com/gmc/terrain/2022/st-401895279/features-specs"
-        },
-        "mpg": {
-          "combined": 26,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "EPA, AWD",
-          "src": "https://www.edmunds.com/gmc/terrain/2022/st-401895279/features-specs"
-        }
+     {
+      "name": "2.0 Turbo",
+      "detail": "252 hp, offered through 2019 and then dropped",
+      "power": {
+       "hp": 252,
+       "note": "The 2.0 turbo; dropped after 2019, leaving the 170-hp 1.5",
+       "src": "https://uk.news.yahoo.com/2018-gmc-terrain-211500362.html"
       }
+     },
+     {
+      "name": "1.5 Turbo",
+      "power": {
+       "hp": 170,
+       "note": "The volume engine; the only one from 2020"
+      },
+      "detail": "About 60% of early sales, 100% of late ones"
+     },
+     {
+      "name": "1.6 Diesel",
+      "power": {
+       "hp": 137,
+       "note": "2018–2019 only"
+      },
+      "detail": "Car and Driver averaged 34 mpg over 1,200 miles — and tested 0–60 in 9.7 seconds",
+      "zero60": {
+       "sec": 9.7,
+       "kind": "tested",
+       "note": "Car and Driver",
+       "src": "https://uk.news.yahoo.com/2018-gmc-terrain-211500362.html"
+      },
+      "mpg": {
+       "combined": 32,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "EPA, FWD — 28 city/39 highway",
+       "src": "https://www.fueleconomy.gov/"
+      }
+     },
+     {
+      "name": "AT4",
+      "detail": "From 2022; all-terrain tires and black trim on the facelifted body",
+      "power": {
+       "hp": 170,
+       "note": "1.5T; re-rated 175 hp from 2023",
+       "src": "https://www.kbb.com/gmc/terrain/2022/specs"
+      },
+      "weight": {
+       "kg": 1660,
+       "lb": 3659,
+       "note": "AT4 AWD",
+       "src": "https://www.edmunds.com/gmc/terrain/2022/st-401895279/features-specs"
+      },
+      "mpg": {
+       "combined": 26,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "EPA, AWD",
+       "src": "https://www.edmunds.com/gmc/terrain/2022/st-401895279/features-specs"
+      }
+     }
     ],
     "predecessor": {
       "name": "GMC Terrain (first generation)",
@@ -58650,62 +59142,71 @@ const CARS = [
       "na": "GM published no Canyon-only production split from the Chevrolet Colorado"
     },
     "versions": [
-      {
-        "name": "2.8 I4",
-        "power": {
-          "hp": 175,
-          "note": "185-hp 2.9 from 2007"
-        },
-        "detail": "The work-truck base engine"
-      },
-      {
-        "name": "3.7 I5",
-        "power": {
-          "hp": 242,
-          "note": "From 2007"
-        },
-        "detail": "The odd-cylinder-count middle child, a Trailblazer 4.2 minus a pot",
-        "weight": {
-          "kg": 1685,
-          "lb": 3714,
-          "note": "Extended cab 2WD",
-          "src": "https://www.edmunds.com/gmc/canyon/2009/features-specs"
-        },
-        "mpg": {
-          "combined": 18,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "EPA, 2WD",
-          "src": "https://www.truecar.com/gmc/canyon/2009/"
-        }
-      },
-      {
-        "name": "5.3 V8",
-        "power": {
-          "hp": 300,
-          "note": "2009–2012"
-        },
-        "detail": "The quiet hot rod — a small-block in a compact truck, rare and increasingly collected",
-        "weight": {
-          "kg": 1851,
-          "lb": 4081,
-          "note": "Crew cab 4WD",
-          "src": "https://www.kbb.com/gmc/canyon/2009/specs/"
-        },
-        "zero60": {
-          "sec": 7.0,
-          "kind": "claimed",
-          "note": "GM: 'less than 7 seconds'",
-          "src": "https://www.conceptcarz.com/vehicle/z15958/GMC-Canyon.aspx"
-        },
-        "mpg": {
-          "combined": 17,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "EPA, 2WD",
-          "src": "https://www.truecar.com/gmc/canyon/2009/"
-        }
+     {
+      "name": "3.5 I5",
+      "detail": "The 2004–06 inline-5, replaced by the 3.7 for 2007",
+      "power": {
+       "hp": 220,
+       "note": "The 3.5 inline-5; a 300-hp 5.3 V8 arrived for 2009",
+       "src": "https://www.kbb.com/gmc/canyon-extended-cab/2004"
       }
+     },
+     {
+      "name": "2.8 I4",
+      "power": {
+       "hp": 175,
+       "note": "185-hp 2.9 from 2007"
+      },
+      "detail": "The work-truck base engine"
+     },
+     {
+      "name": "3.7 I5",
+      "power": {
+       "hp": 242,
+       "note": "From 2007"
+      },
+      "detail": "The odd-cylinder-count middle child, a Trailblazer 4.2 minus a pot",
+      "weight": {
+       "kg": 1685,
+       "lb": 3714,
+       "note": "Extended cab 2WD",
+       "src": "https://www.edmunds.com/gmc/canyon/2009/features-specs"
+      },
+      "mpg": {
+       "combined": 18,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "EPA, 2WD",
+       "src": "https://www.truecar.com/gmc/canyon/2009/"
+      }
+     },
+     {
+      "name": "5.3 V8",
+      "power": {
+       "hp": 300,
+       "note": "2009–2012"
+      },
+      "detail": "The quiet hot rod — a small-block in a compact truck, rare and increasingly collected",
+      "weight": {
+       "kg": 1851,
+       "lb": 4081,
+       "note": "Crew cab 4WD",
+       "src": "https://www.kbb.com/gmc/canyon/2009/specs/"
+      },
+      "zero60": {
+       "sec": 7.0,
+       "kind": "claimed",
+       "note": "GM: 'less than 7 seconds'",
+       "src": "https://www.conceptcarz.com/vehicle/z15958/GMC-Canyon.aspx"
+      },
+      "mpg": {
+       "combined": 17,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "EPA, 2WD",
+       "src": "https://www.truecar.com/gmc/canyon/2009/"
+      }
+     }
     ],
     "predecessor": {
       "name": "GMC Sonoma",
@@ -58800,85 +59301,94 @@ const CARS = [
       "na": "GM published no Canyon-only production split from the Chevrolet Colorado"
     },
     "versions": [
-      {
-        "name": "2.5 I4",
-        "power": {
-          "hp": 200,
-          "note": "The base engine"
-        },
-        "detail": "Adequate for the fleet lots, rare at retail"
-      },
-      {
-        "name": "2.8 Duramax",
-        "power": {
-          "hp": 181,
-          "note": "369 lb-ft"
-        },
-        "detail": "The class's first diesel — 3,493-kg (7,700-lb) towing, 29 mpg highway, 9.4 seconds to 60 in Car and Driver's test, and a $3,730 option",
-        "weight": {
-          "kg": 2109,
-          "lb": 4650,
-          "note": "Crew cab 4WD diesel",
-          "src": "https://www.kbb.com/gmc/canyon/2021/specs/"
-        },
-        "zero60": {
-          "sec": 9.4,
-          "kind": "tested",
-          "note": "Car and Driver",
-          "src": "https://autos.yahoo.com/2017-gmc-canyon-v-6-223400704.html"
-        },
-        "mpg": {
-          "combined": 23,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "EPA, 2WD — 30 highway",
-          "src": "https://www.kbb.com/gmc/canyon/2021/"
-        }
-      },
-      {
-        "name": "Denali",
-        "detail": "From 2017; chrome, leather and the V6 — the first luxury mid-size pickup play",
-        "power": {
-          "hp": 308,
-          "note": "3.6 V6 standard; diesel optional",
-          "src": "https://www.truecar.com/gmc/canyon/2021/denali-crew-cab-short-box-2wd/specs/"
-        },
-        "weight": {
-          "kg": 1912,
-          "lb": 4216,
-          "note": "Denali crew cab 2WD",
-          "src": "https://www.edmunds.com/gmc/canyon/2021/st-401859098/features-specs"
-        },
-        "mpg": {
-          "combined": 19,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "EPA, V6 4WD",
-          "src": "https://www.jdpower.com/cars/2021/gmc/canyon/crew-cab-at4-4wd-v6/specs"
-        }
-      },
-      {
-        "name": "AT4",
-        "detail": "From 2021; the off-road trim dress rehearsal for the next generation",
-        "power": {
-          "hp": 308,
-          "note": "3.6 V6; diesel optional",
-          "src": "https://www.edmunds.com/gmc/canyon/2021/st-401859091/features-specs"
-        },
-        "weight": {
-          "kg": 2007,
-          "lb": 4425,
-          "note": "AT4 crew cab 4WD",
-          "src": "https://www.edmunds.com/gmc/canyon/2021/st-401859091/features-specs"
-        },
-        "mpg": {
-          "combined": 19,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "EPA, 4WD",
-          "src": "https://www.edmunds.com/gmc/canyon/2021/st-401859091/features-specs"
-        }
+     {
+      "name": "3.6 V6",
+      "detail": "305 hp, paired with an 8-speed automatic from 2017",
+      "power": {
+       "hp": 305,
+       "note": "The 3.6 V6; paired with an 8-speed automatic from 2017",
+       "src": "https://www.kbb.com/gmc/canyon-crew-cab/2016"
       }
+     },
+     {
+      "name": "2.5 I4",
+      "power": {
+       "hp": 200,
+       "note": "The base engine"
+      },
+      "detail": "Adequate for the fleet lots, rare at retail"
+     },
+     {
+      "name": "2.8 Duramax",
+      "power": {
+       "hp": 181,
+       "note": "369 lb-ft"
+      },
+      "detail": "The class's first diesel — 3,493-kg (7,700-lb) towing, 29 mpg highway, 9.4 seconds to 60 in Car and Driver's test, and a $3,730 option",
+      "weight": {
+       "kg": 2109,
+       "lb": 4650,
+       "note": "Crew cab 4WD diesel",
+       "src": "https://www.kbb.com/gmc/canyon/2021/specs/"
+      },
+      "zero60": {
+       "sec": 9.4,
+       "kind": "tested",
+       "note": "Car and Driver",
+       "src": "https://autos.yahoo.com/2017-gmc-canyon-v-6-223400704.html"
+      },
+      "mpg": {
+       "combined": 23,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "EPA, 2WD — 30 highway",
+       "src": "https://www.kbb.com/gmc/canyon/2021/"
+      }
+     },
+     {
+      "name": "Denali",
+      "detail": "From 2017; chrome, leather and the V6 — the first luxury mid-size pickup play",
+      "power": {
+       "hp": 308,
+       "note": "3.6 V6 standard; diesel optional",
+       "src": "https://www.truecar.com/gmc/canyon/2021/denali-crew-cab-short-box-2wd/specs/"
+      },
+      "weight": {
+       "kg": 1912,
+       "lb": 4216,
+       "note": "Denali crew cab 2WD",
+       "src": "https://www.edmunds.com/gmc/canyon/2021/st-401859098/features-specs"
+      },
+      "mpg": {
+       "combined": 19,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "EPA, V6 4WD",
+       "src": "https://www.jdpower.com/cars/2021/gmc/canyon/crew-cab-at4-4wd-v6/specs"
+      }
+     },
+     {
+      "name": "AT4",
+      "detail": "From 2021; the off-road trim dress rehearsal for the next generation",
+      "power": {
+       "hp": 308,
+       "note": "3.6 V6; diesel optional",
+       "src": "https://www.edmunds.com/gmc/canyon/2021/st-401859091/features-specs"
+      },
+      "weight": {
+       "kg": 2007,
+       "lb": 4425,
+       "note": "AT4 crew cab 4WD",
+       "src": "https://www.edmunds.com/gmc/canyon/2021/st-401859091/features-specs"
+      },
+      "mpg": {
+       "combined": 19,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "EPA, 4WD",
+       "src": "https://www.edmunds.com/gmc/canyon/2021/st-401859091/features-specs"
+      }
+     }
     ],
     "predecessor": {
       "name": "GMC Canyon (first generation)",
@@ -58947,20 +59457,24 @@ const CARS = [
     "src": "https://www.edmunds.com/chevrolet/city-express/2018/features-specs/"
    },
    "weight": {
-    "na": "No sourced curb weight; maximum payload is about 1,500 lb"
+    "kg": 1479,
+    "lb": 3260,
+    "note": "2017 LS. The LT is 3,263 lb",
+    "src": "https://www.edmunds.com/chevrolet/city-express/2017/features-specs/"
    },
    "zero60": {
-    "na": "No sourced test"
+    "na": "No instrumented test published. Compact commercial vans are not routinely tested by the major outlets"
    },
    "top": {
     "na": "No manufacturer limiter figure published"
    },
    "mpg": {
     "combined": 25,
+    "city": 24,
+    "hwy": 26,
     "unit": "mpg",
     "kind": "epa",
-    "note": "EPA: 24 city / 26 highway",
-    "src": "https://www.edmunds.com/chevrolet/city-express/2018/features-specs/"
+    "src": "https://www.kbb.com/chevrolet/city-express/2017/specs/"
    },
    "built": {
     "na": "No sourced production total"
@@ -59686,30 +60200,30 @@ const CARS = [
       "na": "Pooled with the Chevrolet S-10 Blazer; the pair owned the compact-SUV class it invented"
     },
     "versions": [
-      {
-        "name": "2.8 V6",
-        "power": {
-          "hp": 110,
-          "note": "net"
-        },
-        "detail": "The launch engine — charming, slow"
+     {
+      "name": "4.3 V6",
+      "power": {
+       "hp": 195,
+       "note": "High Output, by the end"
       },
-      {
-        "name": "4.3 V6",
-        "power": {
-          "hp": 195,
-          "note": "High Output, by the end"
-        },
-        "detail": "The engine that fixed the truck, from 1988"
+      "detail": "The engine that fixed the truck, from 1988"
+     },
+     {
+      "name": "2.8 V6",
+      "power": {
+       "hp": 110,
+       "note": "net"
       },
-      {
-        "name": "4-door (1991-on)",
-        "power": {
-          "hp": 160,
-          "note": "4.3 TBI"
-        },
-        "detail": "The family body that previewed the SUV decade"
-      }
+      "detail": "The launch engine — charming, slow"
+     },
+     {
+      "name": "4-door (1991-on)",
+      "power": {
+       "hp": 160,
+       "note": "4.3 TBI"
+      },
+      "detail": "The family body that previewed the SUV decade"
+     }
     ],
     "predecessor": {
       "name": null,
@@ -59886,38 +60400,38 @@ const CARS = [
       "na": "Pooled with the Chevrolet S-10; together, one of the 1980s' best sellers"
     },
     "versions": [
-      {
-        "name": "2.5 I4",
-        "power": {
-          "hp": 92,
-          "note": "Iron Duke"
-        },
-        "detail": "The fleet special"
+     {
+      "name": "4.3 V6",
+      "power": {
+       "hp": 160,
+       "note": "TBI"
       },
-      {
-        "name": "2.8 V6",
-        "power": {
-          "hp": 110,
-          "note": "net"
-        },
-        "detail": "The optional six of the early years"
+      "detail": "From 1988 — the engine the truck deserved"
+     },
+     {
+      "name": "2.5 I4",
+      "power": {
+       "hp": 92,
+       "note": "Iron Duke"
       },
-      {
-        "name": "4.3 V6",
-        "power": {
-          "hp": 160,
-          "note": "TBI"
-        },
-        "detail": "From 1988 — the engine the truck deserved"
+      "detail": "The fleet special"
+     },
+     {
+      "name": "2.8 V6",
+      "power": {
+       "hp": 110,
+       "note": "net"
       },
-      {
-        "name": "Syclone (1991)",
-        "power": {
-          "hp": 280,
-          "note": "turbocharged 4.3"
-        },
-        "detail": "The missile built on this body — its own page"
-      }
+      "detail": "The optional six of the early years"
+     },
+     {
+      "name": "Syclone (1991)",
+      "power": {
+       "hp": 280,
+       "note": "turbocharged 4.3"
+      },
+      "detail": "The missile built on this body — its own page"
+     }
     ],
     "predecessor": {
       "name": null,
@@ -60003,30 +60517,30 @@ const CARS = [
       "na": "Pooled with the Chevrolet S-10 through 2004, when the Canyon replaced both"
     },
     "versions": [
-      {
-        "name": "2.2 I4",
-        "power": {
-          "hp": 120,
-          "note": "net"
-        },
-        "detail": "The commuter-truck engine"
+     {
+      "name": "4.3 V6",
+      "power": {
+       "hp": 190,
+       "note": "Vortec 4300"
       },
-      {
-        "name": "4.3 V6",
-        "power": {
-          "hp": 190,
-          "note": "Vortec 4300"
-        },
-        "detail": "The default — strong, simple, everywhere"
+      "detail": "The default — strong, simple, everywhere"
+     },
+     {
+      "name": "2.2 I4",
+      "power": {
+       "hp": 120,
+       "note": "net"
       },
-      {
-        "name": "ZR2 (1996-on)",
-        "power": {
-          "hp": 190,
-          "note": "4.3, wide-track 4x4 package"
-        },
-        "detail": "Flared, lifted and the collectible one"
-      }
+      "detail": "The commuter-truck engine"
+     },
+     {
+      "name": "ZR2 (1996-on)",
+      "power": {
+       "hp": 190,
+       "note": "4.3, wide-track 4x4 package"
+      },
+      "detail": "Flared, lifted and the collectible one"
+     }
     ],
     "predecessor": {
       "name": "GMC S-15 / Sonoma",
@@ -60787,30 +61301,30 @@ const CARS = [
       "na": "Ford reported yearly sales rather than a cumulative total; the Mountaineer ran above 30,000 a year in its prime and under 6,000 by the end"
     },
     "versions": [
-      {
-        "name": "First generation, 1997–2001",
-        "power": {
-          "hp": 215,
-          "note": "5.0 Windsor V8; the only engine for 1997"
-        },
-        "detail": "Launched V8-only with all-wheel drive; the 205-hp 4.0 SOHC V6 arrived for 1998"
+     {
+      "name": "Second generation, 2002–05",
+      "power": {
+       "hp": 239,
+       "note": "4.6 2-valve V8; the V6 made 210"
       },
-      {
-        "name": "Second generation, 2002–05",
-        "power": {
-          "hp": 239,
-          "note": "4.6 2-valve V8; the V6 made 210"
-        },
-        "detail": "Independent rear suspension and a third row; the 4.6 replaced the 5.0"
+      "detail": "Independent rear suspension and a third row; the 4.6 replaced the 5.0"
+     },
+     {
+      "name": "First generation, 1997–2001",
+      "power": {
+       "hp": 215,
+       "note": "5.0 Windsor V8; the only engine for 1997"
       },
-      {
-        "name": "Third generation, 2006–10",
-        "power": {
-          "hp": 292,
-          "note": "4.6 3-valve V8 with the 6-speed automatic"
-        },
-        "detail": "New frame under familiar clothes; the last one was built October 1, 2010"
-      }
+      "detail": "Launched V8-only with all-wheel drive; the 205-hp 4.0 SOHC V6 arrived for 1998"
+     },
+     {
+      "name": "Third generation, 2006–10",
+      "power": {
+       "hp": 292,
+       "note": "4.6 3-valve V8 with the 6-speed automatic"
+      },
+      "detail": "New frame under familiar clothes; the last one was built October 1, 2010"
+     }
     ],
     "predecessor": null,
     "successor": null,
@@ -62498,7 +63012,7 @@ const CARS = [
       "na": "A concept car, never rated"
     },
     "built": {
-      "na": "A show car"
+     "na": "A concept car, never put into production"
     },
     "predecessor": null,
     "successor": null,
@@ -63013,7 +63527,10 @@ const CARS = [
       "src": "https://www.edmunds.com/chevrolet/blazer-ev/2026/features-specs/"
     },
     "zero60": {
-      "na": "No test of this version"
+     "sec": 5.7,
+     "kind": "tested",
+     "note": "Blazer EV RS rear-drive, the tested trim. Quarter mile 14.2 sec; the 557-hp SS has run 3.3 and the LT is slower than both",
+     "src": "https://www.zeroto60times.com/vehicle-make/chevrolet-0-60-mph-times/"
     },
     "top": {
       "na": "No sourced figure"
@@ -63154,7 +63671,7 @@ const CARS = [
     "na": "A chassis cab has no curb weight until a body is installed; 2026 GVWR runs 14,001–23,500 lb across the 3 models"
    },
    "zero60": {
-    "na": "No sourced test"
+    "na": "No instrumented test published. Medium-duty chassis cabs are not tested by the major outlets, and the figure would depend on the body fitted"
    },
    "top": {
     "na": "No manufacturer limiter figure published"
@@ -63244,18 +63761,30 @@ const CARS = [
     "note": "Approximate; diesel Crew Cab 4WD"
    },
    "zero60": {
-    "na": "No sourced test"
+    "sec": 6.2,
+    "kind": "tested",
+    "note": "Car and Driver, 2017 2500HD LT Duramax Double Cab. Quarter mile 14.8 sec at 93 mph",
+    "src": "https://www.0-60specs.com/chevrolet/silverado-2500hd-0-60-times"
    },
    "top": {
     "na": "No sourced figure"
    },
    "mpg": {
-    "na": "Above 8,500 lb GVWR, heavy-duty pickups are exempt from EPA ratings"
+    "na": "Above 8,500 lb GVWR, heavy-duty pickups are exempt from EPA ratings. Consumer Reports measured 14 mpg overall on a 2016 2500HD diesel"
    },
    "built": {
     "na": "Chevrolet folds HD sales into the Silverado total"
    },
    "versions": [
+    {
+     "name": "Duramax L5P (2017–19)",
+     "detail": "445 hp and 910 lb-ft, on a Denso pump rather than the Bosch CP4",
+     "power": {
+      "hp": 445,
+      "note": "910 lb-ft",
+      "src": "https://en.wikipedia.org/wiki/GMT_K2XX"
+     }
+    },
     {
      "name": "6.0 Vortec gas",
      "detail": "The fleet engine, and the simpler one to keep",
@@ -63271,15 +63800,6 @@ const CARS = [
      "power": {
       "hp": 397,
       "note": "765 lb-ft",
-      "src": "https://en.wikipedia.org/wiki/GMT_K2XX"
-     }
-    },
-    {
-     "name": "Duramax L5P (2017–19)",
-     "detail": "445 hp and 910 lb-ft, on a Denso pump rather than the Bosch CP4",
-     "power": {
-      "hp": 445,
-      "note": "910 lb-ft",
       "src": "https://en.wikipedia.org/wiki/GMT_K2XX"
      }
     }
@@ -63352,13 +63872,16 @@ const CARS = [
       "src": "https://www.edmunds.com/chevrolet/silverado-2500hd/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 6.5,
+     "kind": "tested",
+     "note": "Motor Trend, 2500HD with the 445-hp Duramax and the 10-speed",
+     "src": "https://www.motorbiscuit.com/how-the-new-chevrolet-silverado-2500-hd-performed-in-motortrends-testing/"
     },
     "top": {
       "na": "No sourced figure"
     },
     "mpg": {
-      "na": "Above 8,500 lb GVWR, heavy-duty pickups are exempt from EPA ratings"
+     "na": "Above 8,500 lb GVWR, heavy-duty trucks are exempt from EPA fuel-economy ratings"
     },
     "built": {
       "na": "Chevrolet folds HD sales into the Silverado total"
@@ -63528,7 +64051,10 @@ const CARS = [
       "src": "https://www.edmunds.com/chevrolet/equinox/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 8.9,
+     "kind": "tested",
+     "note": "MotorWeek, 1.5 turbo. Quarter mile 16.7 sec at 84 mph; the RS has run 8.6",
+     "src": "https://motorweek.org/road-tests/2025-chevrolet-equinox/"
     },
     "top": {
       "na": "No sourced figure"
@@ -63726,6 +64252,162 @@ const CARS = [
       "caption": "A silver Trax at the 2026 Los Angeles Auto Show"
     },
     "match": []
+  },
+  {
+   "id": "chevrolet-sonic",
+   "family": null,
+   "name": "Chevrolet Sonic (2012–2020)",
+   "aka": [
+    "Sonic LS",
+    "Sonic LT",
+    "Sonic Premier",
+    "Sonic RS",
+    "Chevrolet Aveo"
+   ],
+   "make": "Chevrolet",
+   "maker": "General Motors (Orion Assembly, Orion Township, Michigan)",
+   "country": "United States",
+   "years": "2012–2020",
+   "start": 2012,
+   "end": 2020,
+   "shop": null,
+   "body": "4-door subcompact sedan; 5-door hatchback",
+   "engine": "1.8-liter four; 1.4-liter turbo four",
+   "drive": "Front-wheel drive",
+   "gearbox": "6-speed manual or 6-speed automatic",
+   "specsFor": "2017 Sonic LT, 1.4 turbo, 6-speed manual",
+   "power": {
+    "hp": 138,
+    "note": "Both engines make 138 hp; the turbo adds 148 lb-ft against the 1.8's 125",
+    "src": "https://www.edmunds.com/chevrolet/sonic/2017/trims/"
+   },
+   "weight": {
+    "kg": 1267,
+    "lb": 2793,
+    "note": "2017 Sonic LT sedan, 1.4 turbo",
+    "src": "https://www.automobile-catalog.com/car/2017/2513570/chevrolet_sonic_lt_sedan_1_4l_turbo.html"
+   },
+   "zero60": {
+    "sec": 8.1,
+    "kind": "tested",
+    "note": "Motor Trend and Car and Driver both observed 8.1–8.2 sec with the 1.4 turbo. Motor Trend recorded 8.7 sec for a 2014 Sonic RS Turbo sedan",
+    "src": "https://blog.consumerguide.com/chris-pooles-test-drive-2012-chevrolet-sonic-ltz-hatchback/"
+   },
+   "top": {
+    "na": "No manufacturer limiter figure published"
+   },
+   "mpg": {
+    "combined": 31,
+    "city": 27,
+    "hwy": 38,
+    "unit": "mpg",
+    "kind": "epa",
+    "note": "2017 LT 1.4 turbo with the manual. The 2020 automatic is rated 26/34/29",
+    "src": "https://www.automobile-catalog.com/car/2017/2513570/chevrolet_sonic_lt_sedan_1_4l_turbo.html"
+   },
+   "built": {
+    "na": "Chevrolet never published a Sonic production total. Sales fell steadily from 2014, and dealers delivered 16 leftover units as late as calendar 2022"
+   },
+   "versions": [
+    {
+     "name": "1.4-liter turbo (LUV)",
+     "detail": "138 hp and 148 lb-ft from about 1,850 to 4,900 rpm. The only engine from 2019",
+     "power": {
+      "hp": 138,
+      "note": "148 lb-ft, 1,850–4,900 rpm",
+      "src": "https://www.edmunds.com/chevrolet/sonic/2017/trims/"
+     }
+    },
+    {
+     "name": "1.8-liter",
+     "detail": "138 hp and 125 lb-ft at 3,800 rpm. Mechanically simple, and gone after 2018",
+     "power": {
+      "hp": 138,
+      "note": "125 lb-ft at 3,800 rpm",
+      "src": "https://www.edmunds.com/chevrolet/sonic/2017/trims/"
+     },
+     "weight": {
+      "kg": 1287,
+      "lb": 2837,
+      "note": "2017 Sonic sedan with the automatic. The LT hatchback is 2,894 lb",
+      "src": "https://www.carspecs.us/cars/2017/chevrolet/sonic/74307"
+     },
+     "zero60": {
+      "sec": 9.4,
+      "kind": "estimated",
+      "note": "Sedan with the 6-speed automatic. No instrumented magazine test sourced",
+      "src": "https://www.carspecs.us/cars/2017/chevrolet/sonic/74307"
+     },
+     "mpg": {
+      "combined": 28,
+      "city": 24,
+      "hwy": 34,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "1.8 with the automatic. The 5-speed manual is rated 30 combined (26 city, 35 highway)",
+      "src": "https://www.fueleconomy.gov/feg/noframes/37903.shtml"
+     }
+    },
+    {
+     "name": "Hatchback",
+     "detail": "The more useful body. LT and Premier at the end",
+     "weight": {
+      "kg": 1313,
+      "lb": 2894,
+      "note": "LT hatchback with the 1.8. The 1.4 turbo Premier hatchback is 2,915 lb",
+      "src": "https://www.kbb.com/chevrolet/sonic/2017/specs"
+     },
+     "mpg": {
+      "combined": 28,
+      "city": 24,
+      "hwy": 34,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "LT hatchback with the 1.8. The 1.4 turbo Premier hatchback is rated 30 combined",
+      "src": "https://www.kbb.com/chevrolet/sonic/2017/specs"
+     }
+    },
+    {
+     "name": "RS",
+     "detail": "Trim and attitude, not a Focus RS. The same mechanical car underneath"
+    },
+    {
+     "name": "2017 facelift",
+     "detail": "A new face and a conventional dashboard, replacing the motorcycle-style instrument pod"
+    }
+   ],
+   "predecessor": {
+    "name": "Chevrolet Aveo",
+    "id": null
+   },
+   "successor": null,
+   "alongside": [
+    {
+     "name": "Chevrolet Spark",
+     "id": null
+    }
+   ],
+   "quick": "The last little Chevrolet with some fight left — and, when GM chose to build it at Orion Assembly in Michigan, the only subcompact car assembled in the United States at the time. Two engines made identical horsepower and completely different cars.",
+   "story": [
+    "The Sonic replaced the Chevrolet Aveo for 2012 and was built at Orion Assembly in Michigan, making it the only subcompact car assembled in the United States at the time. Two engines were offered, and the horsepower figures hide the story: a 1.8-liter naturally aspirated four making 138 hp and 125 lb-ft at 3,800 rpm, and a 1.4-liter turbo making the same 138 hp with 148 lb-ft spread from about 1,850 to 4,900 rpm. The turbo is the one that makes a highway merge less frantic. Both came as a 4-door sedan or a 5-door hatchback, with a 6-speed manual or a 6-speed automatic, and the 2017 facelift brought a sharper face and a conventional dashboard in place of the motorcycle-style instrument pod.",
+    "By 2019 the turbo was the sole US engine, and every 2020 car used it with the 6-speed automatic — sedan in LS, LT and Premier, hatchback in LT and Premier. Sales had declined steadily since 2014, and GM ended the Sonic so Orion could be retooled for electric vehicles. The last one, a sedan in LT trim, rolled off the line on October 19, 2020, a day ahead of schedule. Leftovers trickled out for years afterward: dealers delivered 16 new Sonics in calendar 2022."
+   ],
+   "articles": [],
+   "photo": {
+    "credit": "Chevrolet"
+   },
+   "guide": {
+    "url": "/fitdrive/guides/chevrolet-sonic/",
+    "title": "The Chevrolet Sonic Buyer's Guide",
+    "blurb": "The 2 engines that both make 138 hp, the transmissions, the 2017 facelift, the cheap-car life and the used checklist, in 7 chapters."
+   },
+   "match": [
+    "Sonic",
+    "Sonic RS",
+    "Sonic hatchback",
+    "1.4 turbo",
+    "subcompact"
+   ]
   },
   {
     "id": "chevrolet-tahoe-t1xx",
@@ -63966,7 +64648,10 @@ const CARS = [
       "src": "https://www.edmunds.com/chevrolet/traverse/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 7.4,
+     "kind": "tested",
+     "note": "CarBuzz, Traverse RS with the 2.5 turbo. The third generation averages 7.35 sec across its tests",
+     "src": "https://carbuzz.com/quickest-cars-we-tested-2024-from-0-60/"
     },
     "top": {
       "na": "No sourced figure"
@@ -64227,7 +64912,10 @@ const CARS = [
       "src": "https://www.edmunds.com/jeep/grand-cherokee/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 6.5,
+     "kind": "tested",
+     "note": "Grand Cherokee 4xe, the 2.0 turbo plug-in. Quarter mile 15.0 sec",
+     "src": "https://www.zeroto60times.com/vehicle-make/jeep-0-60-mph-times/"
     },
     "top": {
       "na": "No sourced figure"
@@ -64387,7 +65075,10 @@ const CARS = [
       "src": "https://www.edmunds.com/jeep/wrangler/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 7.3,
+     "kind": "tested",
+     "note": "Wrangler Unlimited, the 4-door 3.6. Quarter mile 15.5 sec; the lighter 2-door Sport manual ran 6.1",
+     "src": "https://www.zeroto60times.com/vehicle-make/jeep-0-60-mph-times/"
     },
     "top": {
       "na": "No sourced figure"
@@ -64484,7 +65175,10 @@ const CARS = [
       "src": "https://www.edmunds.com/jeep/gladiator/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 7.9,
+     "kind": "tested",
+     "note": "Gladiator Sport Crew Cab 4x4 with the manual. Quarter mile 16.3 sec; the EcoDiesel ran 7.6",
+     "src": "https://www.zeroto60times.com/vehicle-make/jeep-0-60-mph-times/"
     },
     "top": {
       "na": "No sourced figure"
@@ -64567,7 +65261,12 @@ const CARS = [
     "specsFor": "2026 Ram 1500 Big Horn Crew Cab 4WD, 3.6 V6",
     "power": {"hp": 305, "note": "3.6 V6 mild hybrid, with 269 lb-ft", "src": "https://www.edmunds.com/ram/1500/2026/features-specs/"},
     "weight": {"kg": 2260, "lb": 4982, "note": "Curb, Big Horn Crew Cab 4WD", "src": "https://www.edmunds.com/ram/1500/2026/features-specs/"},
-    "zero60": {"na": "No sourced test"},
+    "zero60": {
+     "sec": 8.1,
+     "kind": "tested",
+     "note": "Ram 1500 Big Horn Crew Cab 4x4 with the 3.6 V6. Quarter mile 16.3 sec; the Hemi version ran 4.8",
+     "src": "https://www.zeroto60times.com/vehicle-make/ram-0-60-mph-times/"
+    },
     "top": {"na": "No sourced figure"},
     "mpg": {"combined": 21, "city": 19, "hwy": 24, "unit": "mpg", "kind": "epa", "note": "EPA, 2026 Big Horn 4WD, 3.6 V6 (via Edmunds)", "src": "https://www.edmunds.com/ram/1500/2026/features-specs/"},
     "built": {"na": "Ram reports 1500 and heavy-duty sales together"},
@@ -64648,13 +65347,16 @@ const CARS = [
       "src": "https://www.edmunds.com/ram/2500/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 7.5,
+     "kind": "tested",
+     "note": "Ram 2500 HD Rebel Crew Cab 4x4 with the 6.4 Hemi. Quarter mile 15.8 sec",
+     "src": "https://www.zeroto60times.com/vehicle-make/ram-0-60-mph-times/"
     },
     "top": {
       "na": "No sourced figure"
     },
     "mpg": {
-      "na": "Above 8,500 lb GVWR, heavy-duty pickups are exempt from EPA ratings"
+     "na": "Above 8,500 lb GVWR, heavy-duty trucks are exempt from EPA fuel-economy ratings"
     },
     "built": {
       "na": "Ram reports 1500 and heavy-duty sales together"
@@ -64833,7 +65535,10 @@ const CARS = [
       "src": "https://www.edmunds.com/chrysler/pacifica/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 7.6,
+     "kind": "tested",
+     "note": "Pacifica eHybrid Pinnacle, the tested version. Quarter mile 15.8 sec; the plain 3.6 V6 is close behind",
+     "src": "https://www.zeroto60times.com/body-style/green/"
     },
     "top": {
       "na": "No sourced figure"
@@ -64974,7 +65679,10 @@ const CARS = [
       "src": "https://www.edmunds.com/alfa-romeo/giulia/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test of this version"
+     "sec": 5.2,
+     "kind": "tested",
+     "note": "Giulia Ti Sport Q4, the 2.0 turbo with all-wheel drive. Quarter mile 13.8 sec; the Quadrifoglio has run 3.4",
+     "src": "https://www.zeroto60times.com/vehicle-make/alfa-romeo-0-60-mph-times/"
     },
     "top": {
       "na": "No sourced figure"
@@ -65058,10 +65766,16 @@ const CARS = [
       "src": "https://www.edmunds.com/alfa-romeo/stelvio/2026/features-specs/"
     },
     "weight": {
-      "na": "Edmunds lists only gross weight"
+     "kg": 1660,
+     "lb": 3660,
+     "note": "Kerb weight with fluids, 2.0 turbo. Alfa's figure, 145 kg lighter than an equivalent BMW X3",
+     "src": "https://en.wikipedia.org/wiki/Alfa_Romeo_Stelvio"
     },
     "zero60": {
-      "na": "No sourced test of this version"
+     "sec": 5.4,
+     "kind": "tested",
+     "note": "Stelvio Ti Sport Q4, the 2.0 turbo. Quarter mile 14.0 sec; the Quadrifoglio has run 3.3",
+     "src": "https://www.0-60specs.com/alfa-romeo/stelvio-0-60-times"
     },
     "top": {
       "na": "No sourced figure"
@@ -65145,7 +65859,10 @@ const CARS = [
       "src": "https://www.edmunds.com/alfa-romeo/tonale/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 6.0,
+     "kind": "tested",
+     "note": "Motor Trend, Tonale Veloce with the 2.0 turbo. Quarter mile 14.7 sec at 93.8 mph; the European plug-in hybrid ran 5.5 for Car and Driver",
+     "src": "https://www.0-60specs.com/alfa-romeo/tonale-0-60-times"
     },
     "top": {
       "na": "No sourced figure"
@@ -65411,7 +66128,10 @@ const CARS = [
       "src": "https://www.edmunds.com/hyundai/ioniq-5/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced figure for this version"
+     "sec": 7.4,
+     "kind": "tested",
+     "note": "Rear-drive with the 84-kWh pack. The SE Standard Range takes 8.5 sec and the dual-motor Limited 4.6",
+     "src": "https://cars.usnews.com/cars-trucks/hyundai/ioniq-5/performance"
     },
     "top": {
       "na": "No sourced figure for this version"
@@ -65513,7 +66233,10 @@ const CARS = [
       "src": "https://www.edmunds.com/hyundai/ioniq-6/2025/features-specs/"
     },
     "zero60": {
-      "na": "No sourced figure for this version"
+     "sec": 6.1,
+     "kind": "tested",
+     "note": "Ioniq 6 SE Long Range, the tested trim. Quarter mile 14.7 sec; the 53-kWh Standard Range is slower",
+     "src": "https://www.zeroto60times.com/electric-cars-0-60-mph-times/"
     },
     "top": {
       "na": "No sourced figure for this version"
@@ -65690,7 +66413,10 @@ const CARS = [
       "src": "https://www.edmunds.com/genesis/gv80/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 6.0,
+     "kind": "tested",
+     "note": "GV80 3.5T Prestige AWD. Quarter mile 14.4 sec; Motor Trend recorded 6.0 for the 3.5T and 6.4 for the 2.5T",
+     "src": "https://www.zeroto60times.com/vehicle-make/genesis-motors-0-60-mph-times/"
     },
     "top": {
       "na": "Genesis hasn't published one"
@@ -65779,7 +66505,10 @@ const CARS = [
       "src": "https://www.edmunds.com/genesis/gv70/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 5.7,
+     "kind": "tested",
+     "note": "GV70 2.5T Advanced AWD. Quarter mile 14.3 sec; the 3.5T Sport Prestige has run as quick as 4.6",
+     "src": "https://www.zeroto60times.com/vehicle-make/genesis-motors-0-60-mph-times/"
     },
     "top": {
       "na": "Genesis hasn't published one"
@@ -65868,7 +66597,10 @@ const CARS = [
       "src": "https://www.edmunds.com/genesis/g70/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 4.4,
+     "kind": "tested",
+     "note": "Car and Driver, G70 3.3T Sport. Quarter mile 13.0 sec at 109 mph; the 23-test average across all G70s is 5.4",
+     "src": "https://www.0-60specs.com/genesis/g70-0-60-times"
     },
     "top": {
       "na": "Genesis hasn't published one"
@@ -65957,7 +66689,10 @@ const CARS = [
       "src": "https://www.edmunds.com/genesis/g80/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 4.7,
+     "kind": "tested",
+     "note": "G80 3.5T Sport Prestige AWD. Quarter mile 13.2 sec; the non-Sport 3.5T Prestige AWD ran 5.2",
+     "src": "https://www.zeroto60times.com/vehicle-make/genesis-motors-0-60-mph-times/"
     },
     "top": {
       "na": "Genesis hasn't published one"
@@ -66117,7 +66852,10 @@ const CARS = [
       "src": "https://www.edmunds.com/genesis/gv60/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 5.1,
+     "kind": "tested",
+     "note": "Consumer Reports road test. The GV60 Magma claims 3.4 sec",
+     "src": "https://pressroom.consumerreports.org/cars/genesis/gv60/2026/road-test-report"
     },
     "top": {
       "na": "Genesis hasn't published one"
@@ -66305,7 +67043,10 @@ const CARS = [
       "src": "https://www.edmunds.com/kia/ev9/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 4.5,
+     "kind": "tested",
+     "note": "EV9 GT-Line AWD. Quarter mile 13.3 sec",
+     "src": "https://www.zeroto60times.com/electric-cars-0-60-mph-times/"
     },
     "top": {
       "na": "Kia hasn't published one"
@@ -66390,7 +67131,10 @@ const CARS = [
       "src": "https://www.edmunds.com/kia/ev6/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced figure for this version"
+     "sec": 7.3,
+     "kind": "claimed",
+     "note": "Kia's figure for the Light Long Range rear-drive. Clean Fleet Report road-tested the same 225-hp powertrain at 7.2 sec; the dual-motor AWD claims 5.0 and the GT has tested at 3.2",
+     "src": "https://www.michigancitykia.com/kia-ev6-0-60.htm"
     },
     "top": {
       "na": "No sourced figure for this version"
@@ -66581,7 +67325,10 @@ const CARS = [
       "src": "https://www.edmunds.com/kia/k4/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 9.6,
+     "kind": "tested",
+     "note": "CarBuzz, K4 GT-Line with the 147-hp 2.0. The turbo is quicker",
+     "src": "https://carbuzz.com/ranked-quickest-cars-tested-in-2025-from-0-60/"
     },
     "top": {
       "na": "Kia hasn't published one"
@@ -66669,7 +67416,10 @@ const CARS = [
       "src": "https://www.edmunds.com/kia/carnival/2027/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 7.7,
+     "kind": "tested",
+     "note": "Carnival EX, 3.5 V6. Quarter mile 15.8 sec; the SX ran 7.0",
+     "src": "https://www.zeroto60times.com/vehicle-make/kia-0-60-mph-times/"
     },
     "top": {
       "na": "Kia hasn't published one"
@@ -66840,7 +67590,10 @@ const CARS = [
       "src": "https://www.edmunds.com/subaru/forester/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 8.5,
+     "kind": "tested",
+     "note": "Forester 2.5. Quarter mile 16.6 sec; the Sport Hybrid runs 8.6",
+     "src": "https://www.zeroto60times.com/vehicle-make/subaru-0-60-mph-times/a-z/"
     },
     "top": {
       "na": "Subaru hasn't published one"
@@ -66923,7 +67676,10 @@ const CARS = [
       "src": "https://www.edmunds.com/subaru/crosstrek/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 7.8,
+     "kind": "tested",
+     "note": "Crosstrek Premium with the 2.5. The earlier 2.0 Premium took 9.5 sec",
+     "src": "https://www.zeroto60times.com/vehicle-make/subaru-0-60-mph-times/a-z/"
     },
     "top": {
       "na": "Subaru hasn't published one"
@@ -67250,7 +68006,10 @@ const CARS = [
       "src": "https://www.edmunds.com/subaru/solterra/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 6.1,
+     "kind": "tested",
+     "note": "2025 Solterra AWD. The 2026 revision raised output and is quicker again",
+     "src": "https://www.sportsubarusouth.com/blog/what-is-the-fastest-subaru-0-60-times-ranked/"
     },
     "top": {
       "na": "Subaru hasn't published one"
@@ -67333,7 +68092,10 @@ const CARS = [
       "src": "https://www.edmunds.com/subaru/brz/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 5.4,
+     "kind": "tested",
+     "note": "BRZ tS, 2.4 flat-four, 6-speed manual. Quarter mile 13.9 sec",
+     "src": "https://www.zeroto60times.com/vehicle-make/subaru-0-60-mph-times/a-z/"
     },
     "top": {
       "na": "Subaru hasn't published one"
@@ -67417,7 +68179,10 @@ const CARS = [
       "src": "https://www.edmunds.com/subaru/wrx/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 5.4,
+     "kind": "tested",
+     "note": "WRX with the 2.4 turbo. The TR runs 5.6 and the old STI managed 4.6",
+     "src": "https://www.sportsubarusouth.com/blog/what-is-the-fastest-subaru-0-60-times-ranked/"
     },
     "top": {
       "na": "Subaru hasn't published one"
@@ -67496,7 +68261,10 @@ const CARS = [
       "src": "https://www.edmunds.com/nissan/frontier/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 7.3,
+     "kind": "tested",
+     "note": "Frontier PRO-4X Crew Cab. Quarter mile 15.7 sec at 89 mph; a second run recorded 7.6",
+     "src": "https://www.0-60specs.com/nissan/frontier-0-60-times"
     },
     "top": {
       "na": "Nissan hasn't published one"
@@ -67577,7 +68345,10 @@ const CARS = [
       "src": "https://www.edmunds.com/nissan/armada/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 5.9,
+     "kind": "tested",
+     "note": "Armada Platinum Reserve 4x4. Quarter mile 14.4 sec",
+     "src": "https://www.zeroto60times.com/vehicle-make/nissan-0-60-mph-times/fast-slow-0-60/"
     },
     "top": {
       "na": "Nissan hasn't published one"
@@ -67661,7 +68432,10 @@ const CARS = [
       "src": "https://www.edmunds.com/nissan/sentra/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 9.3,
+     "kind": "estimated",
+     "note": "Sentra SV with the CVT. No instrumented magazine test sourced",
+     "src": "https://www.automobile-catalog.com/performance/2025/3275435/nissan_sentra_sv.html"
     },
     "top": {
       "na": "Nissan hasn't published one"
@@ -67736,7 +68510,10 @@ const CARS = [
       "src": "https://www.edmunds.com/nissan/pathfinder/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 6.8,
+     "kind": "tested",
+     "note": "Car and Driver, Pathfinder Platinum. Quarter mile 15.3 sec at 92 mph; the 2022 Platinum ran 6.6",
+     "src": "https://www.0-60specs.com/nissan/pathfinder-0-60-times"
     },
     "top": {
       "na": "Nissan hasn't published one"
@@ -67814,7 +68591,10 @@ const CARS = [
       "src": "https://www.edmunds.com/nissan/kicks/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 8.7,
+     "kind": "tested",
+     "note": "Kicks SR front-drive, the closest tested trim. The AWD version took 9.7 sec",
+     "src": "https://www.zeroto60times.com/vehicle-make/nissan-0-60-mph-times/fast-slow-0-60/"
     },
     "top": {
       "na": "Nissan hasn't published one"
@@ -67969,7 +68749,10 @@ const CARS = [
       "src": "https://www.edmunds.com/nissan/z/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 4.9,
+     "kind": "tested",
+     "note": "Z with the 6-speed manual, tested by CarBuzz. Car and Driver recorded 3.9 sec for the 420-hp NISMO automatic",
+     "src": "https://carbuzz.com/ranked-quickest-cars-tested-in-2025-from-0-60/"
     },
     "top": {
       "na": "Nissan hasn't published one"
@@ -68130,7 +68913,10 @@ const CARS = [
       "src": "https://www.edmunds.com/volkswagen/id-buzz/2025/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 5.5,
+     "kind": "tested",
+     "note": "ID. Buzz Pro S Plus 4MOTION, the dual-motor van. Quarter mile 14.2 sec",
+     "src": "https://www.zeroto60times.com/vehicle-make/volkswagen-0-60-mph-times/"
     },
     "top": {
       "na": "No sourced figure"
@@ -68205,7 +68991,10 @@ const CARS = [
       "src": "https://www.edmunds.com/volkswagen/tiguan/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 6.6,
+     "kind": "tested",
+     "note": "Car and Driver, Tiguan SEL R-Line Turbo 4MOTION. Runs have ranged 6.6 to 7.0 sec",
+     "src": "https://www.0-60specs.com/volkswagen/tiguan-0-60-times"
     },
     "top": {
       "na": "No sourced figure"
@@ -68351,7 +69140,10 @@ const CARS = [
       "src": "https://www.edmunds.com/volkswagen/golf-r/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced 0-60 mph figure"
+     "sec": 4.1,
+     "kind": "tested",
+     "note": "Golf R, 328 hp. Quarter mile 12.6 sec; Edmunds recorded 4.5 sec and Car and Driver 3.9 for a 2022 car",
+     "src": "https://www.zeroto60times.com/vehicle-make/volkswagen-0-60-mph-times/"
     },
     "top": {
       "mph": 155,
@@ -68441,7 +69233,10 @@ const CARS = [
       "src": "https://www.edmunds.com/acura/integra/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 7.3,
+     "kind": "tested",
+     "note": "Integra A-Spec with the CVT. Quarter mile 15.7 sec; the Type S runs 5.1",
+     "src": "https://www.zeroto60times.com/2020s-car-0-60-specs/"
     },
     "top": {
       "na": "Acura hasn't published one"
@@ -68528,7 +69323,10 @@ const CARS = [
       "src": "https://www.edmunds.com/acura/mdx/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 6.0,
+     "kind": "tested",
+     "note": "MDX A-Spec SH-AWD, 3.5 V6 and the 10-speed. Quarter mile 14.7 sec; a 2025 test recorded 7.6 and the Type S runs 5.4",
+     "src": "https://www.zeroto60times.com/2020s-car-0-60-specs/"
     },
     "top": {
       "na": "Acura hasn't published one"
@@ -68606,7 +69404,10 @@ const CARS = [
       "src": "https://www.edmunds.com/acura/adx/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 8.2,
+     "kind": "tested",
+     "note": "Motor Trend, ADX AWD with the CVT. Quarter mile 16.4 sec at 87.8 mph; a second run recorded 8.4",
+     "src": "https://www.0-60specs.com/0-60-times"
     },
     "top": {
       "na": "Acura hasn't published one"
@@ -68901,7 +69702,10 @@ const CARS = [
       "src": "https://www.edmunds.com/porsche/taycan/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced figure for this version"
+     "sec": 4.1,
+     "kind": "tested",
+     "note": "Base rear-drive Taycan, 402 hp. Quarter mile 12.5 sec at 113 mph; the Turbo GT Weissach has run 1.89",
+     "src": "https://www.0-60specs.com/porsche/taycan-0-60-times"
     },
     "top": {
       "na": "No sourced figure for this version"
@@ -68981,7 +69785,10 @@ const CARS = [
       "src": "https://www.edmunds.com/cadillac/optiq/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 5.9,
+     "kind": "tested",
+     "note": "Edmunds track test, dual-motor AWD. Road & Track estimated 6.3 sec",
+     "src": "https://www.edmunds.com/cadillac/optiq/2025/"
     },
     "top": {
       "na": "Cadillac hasn't published one"
@@ -69057,7 +69864,10 @@ const CARS = [
       "src": "https://www.edmunds.com/cadillac/escalade/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced figure for this version"
+     "sec": 6.0,
+     "kind": "tested",
+     "note": "Escalade 6.2 V8. Quarter mile 14.5 sec at 97 mph; the supercharged Escalade-V has run 4.3",
+     "src": "https://www.0-60specs.com/cadillac/escalade-0-60-times"
     },
     "top": {
       "na": "Cadillac hasn't published one"
@@ -69154,7 +69964,10 @@ const CARS = [
       "src": "https://www.edmunds.com/buick/enclave/2026/features-specs/"
     },
     "zero60": {
-      "na": "No sourced test"
+     "sec": 7.7,
+     "kind": "tested",
+     "note": "CarBuzz measured 7.65 sec on a 2026 car and 7.79 on a 2025",
+     "src": "https://carbuzz.com/ranked-quickest-cars-tested-in-2025-from-0-60/"
     },
     "top": {
       "na": "Buick hasn't published one"
@@ -69333,7 +70146,11 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Ferrari_Purosangue"
     },
     "mpg": {
-      "na": "No sourced EPA figure"
+     "combined": 12,
+     "unit": "mpg",
+     "kind": "epa",
+     "note": "The least efficient car in its EPA size class for 2026",
+     "src": "https://www.fueleconomy.gov/feg/best/bestworstNF.shtml"
     },
     "built": {
       "na": "Ferrari doesn't publish model totals"
@@ -71019,19 +71836,19 @@ const CARS = [
     "src": "https://en.wikipedia.org/wiki/Chevrolet_BrightDrop"
    },
    "zero60": {
-    "na": "No sourced test"
+    "na": "No instrumented test published. Commercial delivery vans are not tested by the major outlets"
    },
    "top": {
     "mph": 65,
     "kind": "limited",
-    "note": "Factory speed governor",
+    "note": "Factory speed governor per GM build data. One specification database lists 75 mph instead",
     "src": "https://www.galpinmazda.com/models/2025/BrightDrop/Zevo_600/eAWD_600/"
    },
    "mpg": {
-    "na": "No published MPGe. GM estimates about 177–179 miles combined on Standard Range and 272 miles on AWD Max Range"
+    "na": "Class 2b and 3 vehicles carry no EPA fuel-economy requirement, so there is no MPGe rating. GM's own figure for the AWD Max Range is about 1.6 miles per kWh"
    },
    "built": {
-    "na": "No cumulative total published; about 497 shipped in 2023, under 2,000 in 2024 and roughly 4,000 in 2025"
+    "na": "GM never published a cumulative total. About 497 shipped in 2023, under 2,000 across the US and Canada in 2024 and roughly 4,000 in 2025"
    },
    "versions": [
     {
@@ -72935,16 +73752,19 @@ const CARS = [
     "src": "https://www.chevrolet.com/commercial/vans/express-cargo-van"
    },
    "weight": {
-    "na": "Varies by body and upfit; 2026 maximum GVWR is 8,600 lb for the 2500, 9,900 lb for the 3500 van and 12,300 lb for the 3500 cutaway"
+    "kg": 2770,
+    "lb": 6108,
+    "note": "2017 Express 2500, 4.8 V8. Varies widely by body and upfit",
+    "src": "https://www.edmunds.com/chevrolet/express/2017/van/st-401706465/features-specs/"
    },
    "zero60": {
-    "na": "No sourced test"
+    "na": "No instrumented test published for the gasoline vans. Motor Matchup records 11.3 sec for a 2017 2500 passenger van with the 2.8 Duramax"
    },
    "top": {
     "na": "No manufacturer limiter figure published"
    },
    "mpg": {
-    "na": "Above 8,500 lb GVWR, the 2500 and 3500 are exempt from EPA ratings"
+    "na": "Cargo vans above 8,500 lb GVWR are exempt from EPA ratings. The 2500 passenger van is rated 11 city / 16 highway / 13 combined"
    },
    "built": {
     "na": "Chevrolet does not publish a cumulative Express total"
@@ -73037,33 +73857,38 @@ const CARS = [
    "engine": "1.4-liter turbo four; 1.6-liter turbodiesel four",
    "drive": "Front-wheel drive",
    "gearbox": "6-speed manual or automatic; 9-speed automatic on the diesel",
-   "specsFor": "2017 Cruze Premier, 1.4 turbo",
+   "specsFor": "2017 Cruze LT hatchback, 1.4 turbo",
    "power": {
     "hp": 153,
     "note": "1.4 turbo, with 177 lb-ft; the 1.6 diesel makes 137 hp and 240 lb-ft",
     "src": "https://en.wikipedia.org/wiki/Chevrolet_Cruze"
    },
    "weight": {
-    "na": "No sourced curb weight; the redesign shed over 250 lb against the first generation"
+    "kg": 1353,
+    "lb": 2982,
+    "note": "2017 LT hatchback. The LS sedan with the manual is 2,835 lb",
+    "src": "https://www.thecarconnection.com/specifications/chevrolet_cruze_2017"
    },
    "zero60": {
-    "sec": 8.0,
-    "kind": "estimated",
-    "note": "Down from about 9 seconds for the first generation",
-    "src": "https://gmauthority.com/blog/gm/chevrolet/cruze/"
+    "sec": 8.5,
+    "kind": "tested",
+    "note": "Consumer Reports instrumented test. The 1.6 diesel took 9.1 sec",
+    "src": "https://www.consumerreports.org/cars/chevrolet/cruze/2017/road-test-report"
    },
    "top": {
     "na": "No manufacturer limiter figure published"
    },
    "mpg": {
-    "combined": 35,
+    "combined": 31,
+    "city": 28,
+    "hwy": 37,
     "unit": "mpg",
-    "kind": "tested",
-    "note": "CarGurus averaged 35 mpg in a 2016 test; highway ratings approach 40",
-    "src": "https://jobs.cargurus.com/research/articles/chevrolet-cruze-buying-guide"
+    "kind": "epa",
+    "note": "2017 LT hatchback. The diesel sedan is rated up to 52 mpg highway, the best of any non-hybrid, non-EV sold in America at the time",
+    "src": "https://www.thecarconnection.com/specifications/chevrolet_cruze_2017"
    },
    "built": {
-    "na": "No sourced second-generation production total"
+    "na": "Chevrolet never published a second-generation Cruze production total"
    },
    "versions": [
     {
@@ -73167,7 +73992,10 @@ const CARS = [
     "na": "No sourced curb figure for this configuration"
    },
    "zero60": {
-    "na": "No test of this version"
+    "sec": 7.4,
+    "kind": "tested",
+    "note": "Equinox EV LT front-drive, 220 hp. Quarter mile 15.9 sec at 88 mph; the dual-motor 2LT ran 5.8",
+    "src": "https://www.0-60specs.com/chevrolet/equinox-ev-0-60-times"
    },
    "top": {
     "na": "No manufacturer limiter figure published"
@@ -73555,7 +74383,12 @@ const CARS = [
     "zero60": {"sec": 5.3, "note": "Period testing of the 1967 427 L71"},
     "top": {"mph": 140, "note": "1967 427 L71"},
     "mpg": {"na": "Predates EPA fuel economy testing"},
-    "built": {"n": 117964, "note": "Total C2 production, 1963–1967"},
+    "built": {
+     "count": 117964,
+     "approx": false,
+     "note": "1963–67: 45,546 coupes and 72,420 convertibles",
+     "src": "https://www.corvsport.com/corvette-research/corvette-production-numbers/"
+    },
     "versions": [
       {
         "name": "427 L71",
@@ -73624,7 +74457,12 @@ const CARS = [
     "zero60": {"sec": 7.0, "note": "Period testing of the 1984 L83; a 1990 ZR-1 managed about 4.2"},
     "top": {"mph": 180, "note": "ZR-1. A standard car was far slower"},
     "mpg": {"na": "EPA methodology changed repeatedly across this generation"},
-    "built": {"n": 358180, "note": "Total C4 production, 1984–1996"},
+    "built": {
+     "count": 358180,
+     "approx": false,
+     "note": "1984–96: 283,529 coupes and 74,651 convertibles",
+     "src": "https://www.corvsport.com/corvette-research/corvette-production-numbers/"
+    },
     "versions": [
       {
         "name": "L98",
@@ -73698,7 +74536,12 @@ const CARS = [
     "zero60": {"sec": 4.7, "note": "Period testing of a 1997 LS1 car; a 2002–04 Z06 managed about 3.9"},
     "top": {"mph": 171, "note": "Z06"},
     "mpg": {"na": "EPA figures from this era are not comparable with current methodology"},
-    "built": {"n": 248715, "note": "Total C5 production, 1997–2004"},
+    "built": {
+     "count": 248715,
+     "approx": false,
+     "note": "1997–2004, including the fixed-roof hardtop and Z06",
+     "src": "https://www.corvsport.com/corvette-research/corvette-production-numbers/"
+    },
     "versions": [
       {
         "name": "LS1",
@@ -73768,7 +74611,12 @@ const CARS = [
     "zero60": {"sec": 4.2, "note": "Period testing of a 2005 LS2 car; a ZR1 managed about 3.4"},
     "top": {"mph": 205, "note": "ZR1"},
     "mpg": {"na": "EPA methodology changed during this generation"},
-    "built": {"n": 215123, "note": "Total C6 production, 2005–2013"},
+    "built": {
+     "count": 215123,
+     "approx": false,
+     "note": "2005–13",
+     "src": "https://www.corvsport.com/corvette-research/corvette-production-numbers/"
+    },
     "versions": [
       {
         "name": "LS3",
@@ -73900,7 +74748,9 @@ const CARS = [
     "zero60": {"sec": 4.2, "note": "Published figures for the manual coupe"},
     "top": {"mph": 190, "note": "Published figure"},
     "mpg": {"na": "EPA methodology changed during this generation"},
-    "built": {"n": 6042, "note": "2010 model year alone — roughly half of all C6s built that year"},
+    "built": {
+     "na": "No published production total found"
+    },
     "versions": [
       {
         "name": "LS3",
@@ -73961,7 +74811,9 @@ const CARS = [
     "zero60": {"sec": 3.4, "note": "Period instrumented testing"},
     "top": {"mph": 205, "note": "Chevrolet's figure"},
     "mpg": {"na": "EPA methodology changed during this generation"},
-    "built": {"n": 1415, "note": "2009 model year; 1,577 followed in 2010 and 806 in 2011"},
+    "built": {
+     "na": "No published production total found"
+    },
     "versions": [
       {
         "name": "LS9",
@@ -74355,7 +75207,9 @@ const CARS = [
     "zero60": {"na": "Period figures vary by model year and specification"},
     "top": {"mph": 178, "note": "The 1987 car. Later versions went faster"},
     "mpg": {"na": "Predates comparable EPA methodology"},
-    "built": {"n": 497, "note": "Total B2K Callaway Twin Turbo Corvettes ordered, 1987–1991"},
+    "built": {
+     "na": "No published production total found"
+    },
     "versions": [
       {
         "name": "1987 specification",
@@ -74610,10 +75464,16 @@ const CARS = [
     "src": "https://en.wikipedia.org/wiki/Chevrolet_Impala"
    },
    "weight": {
-    "na": "No sourced curb weight"
+    "kg": 1734,
+    "lb": 3823,
+    "note": "As tested by Car and Driver, 3.6 V6",
+    "src": "https://www.caranddriver.com/"
    },
    "zero60": {
-    "na": "No sourced test"
+    "sec": 6.0,
+    "kind": "tested",
+    "note": "Car and Driver, 3.6 V6. Quarter mile 14.8 sec at 97 mph",
+    "src": "https://www.caranddriver.com/"
    },
    "top": {
     "na": "No manufacturer limiter figure published"
@@ -74630,20 +75490,20 @@ const CARS = [
    },
    "versions": [
     {
-     "name": "2.5-liter four",
-     "detail": "196–197 hp and 186–191 lb-ft, 24 mpg combined. Dropped for 2020",
-     "power": {
-      "hp": 197,
-      "note": "At 6,300 rpm",
-      "src": "https://en.wikipedia.org/wiki/Chevrolet_Impala"
-     }
-    },
-    {
      "name": "3.6-liter V6",
      "detail": "305 hp and 264 lb-ft, flex-fuel capable. The only engine for 2020",
      "power": {
       "hp": 305,
       "note": "264 lb-ft at 5,200 rpm",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Impala"
+     }
+    },
+    {
+     "name": "2.5-liter four",
+     "detail": "196–197 hp and 186–191 lb-ft, 24 mpg combined. Dropped for 2020",
+     "power": {
+      "hp": 197,
+      "note": "At 6,300 rpm",
       "src": "https://en.wikipedia.org/wiki/Chevrolet_Impala"
      }
     },
@@ -74913,7 +75773,9 @@ const CARS = [
     "zero60": {"sec": 6.1, "note": "Period testing; the quarter mile in 14.0 seconds at 109 mph"},
     "top": {"na": "No consistently published figure"},
     "mpg": {"na": "Predates EPA testing"},
-    "built": {"n": 4475, "note": "LS6 engines built at Tonawanda in 1970, against 8,773 SS 454 Chevelles in total"},
+    "built": {
+     "na": "No published production total found"
+    },
     "versions": [
       {
         "name": "LS6",
@@ -75214,27 +76076,35 @@ const CARS = [
    "engine": "1.5-liter turbo four; 2.0-liter turbo four; 1.8-liter hybrid",
    "drive": "Front-wheel drive",
    "gearbox": "6-speed, CVT, 8-speed or 9-speed automatic by engine and year",
-   "specsFor": "2017 Malibu Premier, 2.0-liter turbo",
+   "specsFor": "2017 Malibu LT, 1.5-liter turbo",
    "power": {
-    "hp": 250,
-    "note": "2.0 turbo, with 260 lb-ft; the 1.5 turbo makes 163 hp and the Hybrid 182 hp combined",
-    "src": "https://en.wikipedia.org/wiki/Chevrolet_Malibu"
+    "hp": 163,
+    "note": "163 hp with 184 lb-ft on the 2016–2018 cars, per Chevrolet's own brochure. GM re-rated the same LFV engine to 160 hp for 2019 and after. The 2.0 turbo makes 250 hp and the Hybrid 182 hp combined",
+    "src": "https://cdn.dealereprocess.org/cdn/brochures/chevrolet/2017-malibu.pdf"
    },
    "weight": {
-    "na": "No sourced curb weight; the ninth generation shed close to 300 lb against the eighth"
+    "kg": 1418,
+    "lb": 3126,
+    "note": "2017 Malibu, 1.5 turbo",
+    "src": "https://www.edmunds.com/chevrolet/malibu/2017/features-specs/"
    },
    "zero60": {
-    "na": "No sourced test"
+    "sec": 9.1,
+    "kind": "estimated",
+    "note": "1.5 turbo. No instrumented magazine test sourced for this engine",
+    "src": "https://www.carspecs.us/cars/2017/chevrolet/malibu/74235"
    },
    "top": {
     "na": "No manufacturer limiter figure published"
    },
    "mpg": {
-    "combined": 46,
+    "combined": 30,
+    "city": 27,
+    "hwy": 36,
     "unit": "mpg",
     "kind": "epa",
-    "note": "Hybrid, combined. The gasoline cars are lower",
-    "src": "https://en.wikipedia.org/wiki/Chevrolet_Malibu"
+    "note": "1.5 turbo, per Chevrolet's 2017 brochure. The 2.0 turbo is rated 22/33 and the Hybrid 49/43",
+    "src": "https://cdn.dealereprocess.org/cdn/brochures/chevrolet/2017-malibu.pdf"
    },
    "built": {
     "count": 227881,
@@ -75245,11 +76115,11 @@ const CARS = [
    "versions": [
     {
      "name": "1.5 turbo",
-     "detail": "163 hp. Every year of the generation, and the only engine from 2023",
+     "detail": "163 hp and 184 lb-ft through 2018, re-rated to 160 hp from 2019. Every year of the generation, and the only engine from 2023",
      "power": {
       "hp": 163,
-      "note": "The 2017 brochure figure",
-      "src": "https://en.wikipedia.org/wiki/Chevrolet_Malibu"
+      "note": "184 lb-ft at 2,500–3,000 rpm. 160 hp from 2019",
+      "src": "https://cdn.dealereprocess.org/cdn/brochures/chevrolet/2017-malibu.pdf"
      }
     },
     {
@@ -75536,7 +76406,9 @@ const CARS = [
     "zero60": {"na": "Not a measurement anyone took in 1929"},
     "top": {"na": "No consistently published figure"},
     "mpg": {"na": "Predates EPA testing"},
-    "built": {"n": 1328605, "note": "Across ten body styles, 73,918 of them from Oshawa"},
+    "built": {
+     "na": "No published production total found"
+    },
     "versions": [
       {
         "name": "Phaeton",
@@ -75777,7 +76649,9 @@ const CARS = [
     "zero60": {"na": "No consistently published figure"},
     "top": {"na": "No published figure"},
     "mpg": {"na": "Predates EPA testing"},
-    "built": {"n": 76662, "note": "1950, the Bel Air's first year, at a base price of $1,741"},
+    "built": {
+     "na": "No published production total found"
+    },
     "versions": [
       {
         "name": "Styleline Deluxe Bel Air",
@@ -75839,7 +76713,9 @@ const CARS = [
     "zero60": {"na": "No consistently published figure"},
     "top": {"na": "No published figure"},
     "mpg": {"na": "EPA methodology from this era is not comparable with current figures"},
-    "built": {"n": 326607, "note": "All 1962 Chevy II models"},
+    "built": {
+     "na": "No published production total found"
+    },
     "versions": [
       {
         "name": "Nova 400",
@@ -75910,7 +76786,12 @@ const CARS = [
     "zero60": {"sec": 3.2, "note": "Period testing"},
     "top": {"mph": 240, "note": "231 mph with the rev limiter in place; 240.1 mph at Ehra-Lessien on 31 March 1998 with it removed"},
     "mpg": {"na": "Predates the EPA figures that would apply to a modern car of this kind"},
-    "built": {"n": 106, "note": "All variants together, of which 64 were road cars"},
+    "built": {
+     "count": 106,
+     "approx": false,
+     "note": "All variants 1992–98: 64 road cars, 28 GTR, 5 LM, 3 GT and the prototypes",
+     "src": "https://www.supercars.net/blog/all-brands/mclaren/mclaren-f1-guide/"
+    },
     "versions": [
       {
         "name": "F1 road car",
@@ -75981,7 +76862,12 @@ const CARS = [
     "zero60": {"sec": 2.7, "note": "Manufacturer figure"},
     "top": {"mph": 208, "note": "Limited by aerodynamic drag rather than power"},
     "mpg": {"na": "Not a meaningful measure for this car"},
-    "built": {"n": 500, "note": "All 500 were sold before the car was shown publicly"},
+    "built": {
+     "count": 500,
+     "approx": false,
+     "note": "Plus 75 Senna GTR, 35 Senna LM and 5 Senna GTR LM",
+     "src": "https://en.wikipedia.org/wiki/McLaren_Senna"
+    },
     "versions": [
       {
         "name": "Senna coupe",
@@ -76045,7 +76931,9 @@ const CARS = [
     "zero60": {"sec": 5.2, "note": "Period testing, which made it one of the quickest road cars in the world in 1957"},
     "top": {"mph": 149, "note": "Period figure"},
     "mpg": {"na": "Predates fuel economy testing"},
-    "built": {"n": 16, "note": "Completed in period, from a planned run cut short by the Browns Lane fire of February 1957"},
+    "built": {
+     "na": "No published production total found"
+    },
     "versions": [
       {
         "name": "XKSS",
@@ -76097,7 +76985,13 @@ const CARS = [
     "weight": {"kg": 2360, "lb": 5203, "note": "Approximate, Grand Touring"},
     "zero60": {"sec": 3.0, "note": "Grand Touring; the Sapphire is quoted under 2 seconds"},
     "top": {"na": "Varies by trim and tire fitment"},
-    "mpg": {"na": "An EV — rated in miles of range and kWh per 100 miles rather than mpg"},
+    "mpg": {
+     "combined": 123,
+     "unit": "MPGe",
+     "kind": "epa",
+     "note": "Air Touring AWD on 20-inch wheels: 126 city, 121 highway, 27 kWh per 100 miles",
+     "src": "https://www.fueleconomy.gov/feg/PowerSearch.do"
+    },
     "built": {"na": "Produced in comparatively small numbers against established rivals"},
     "versions": [
       {
@@ -76162,7 +77056,15 @@ const CARS = [
     "weight": {"kg": 1785, "lb": 3935, "note": "Approximate, 540i sedan"},
     "zero60": {"sec": 4.7, "note": "Manufacturer figure for the 540i xDrive"},
     "top": {"mph": 155, "note": "Electronically limited"},
-    "mpg": {"na": "Varies widely across the engine range"},
+    "mpg": {
+     "combined": 25,
+     "city": 22,
+     "hwy": 29,
+     "unit": "mpg",
+     "kind": "epa",
+     "note": "540i xDrive. The rear-drive 540i is rated 27 combined",
+     "src": "https://afdc.energy.gov/vehicles/search/results"
+    },
     "versions": [{"name": "540i", "detail": "The B58 turbocharged inline-six, and the sweet spot of the range — smooth, quick and far less expensive to run than the V8"}, {"name": "530i", "detail": "The 2.0-liter four, which is the volume car and better than its specification suggests"}, {"name": "M550i xDrive", "detail": "The 4.4-liter V8, quick enough to make the M5 a question rather than an obvious answer"}, {"name": "M550d xDrive", "detail": "A quad-turbocharged 3.0-liter diesel six sold in Europe and not in the United States — one of the most unusual engines BMW has put in a 5 Series"}, {"name": "530e", "detail": "The plug-in hybrid"}, {"name": "G31 Touring", "detail": "The wagon, which was not sold in the United States — the reason enthusiasts there talk about it the way they do"}],
     "built": {"na": "BMW published no generation total"},
     "story": [
@@ -76329,6 +77231,15 @@ const CARS = [
     "specsFor": "2025 Blazer RS, 3.6 V6, all-wheel drive",
     "power": {"hp": 308, "note": "With 270 lb-ft at 5,000 rpm. The 2.0 turbo made 228 hp and 258 lb-ft; the 2.5 four, dropped after 2021, made 193 hp", "src": "https://www.chevrolet.com/suvs/previous-year/blazer"},
     "zero60": {"sec": 6.6, "kind": "tested", "note": "Car and Driver, 2023 RS all-wheel drive. 2019 RS cars ran 6.1 to 6.3 across three tests, and a 2019 Premier ran 6.2. The 2.5 four took 8.1", "src": "https://www.0-60specs.com/chevrolet/blazer-0-60-times"},
+    "weight": {
+     "na": "No sourced curb weight; it varies widely by body and drivetrain"
+    },
+    "built": {
+     "na": "No published production total found"
+    },
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {"combined": 21, "city": 18, "hwy": 26, "unit": "mpg", "kind": "epa", "note": "V6 with all-wheel drive. The V6 front-drive car rates 22 combined; the 2.0 turbo rates 25 front-drive and 24 with all-wheel drive", "src": "https://www.fueleconomy.gov/feg/bymodel/2024_Chevrolet_Blazer.shtml"},
     "versions": [
       {
@@ -76413,6 +77324,15 @@ const CARS = [
     "specsFor": "1969 K5 Blazer, 350 four-barrel V8",
     "power": {"hp": 255, "note": "With 355 lb-ft — 50 hp up on the 302 V8 in Ford's 1969 Bronco", "src": "https://www.caranddriver.com/features/a15079063/chevrolets-k5-blazer-changed-the-world/"},
     "zero60": {"na": "No instrumented period test of a first-generation K5 has been published"},
+    "weight": {
+     "na": "No sourced curb weight; it varies widely by body and drivetrain"
+    },
+    "built": {
+     "na": "No published production total found"
+    },
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {"na": "Predates EPA fuel-economy ratings, which begin with the 1975 model year"},
     "versions": [
       {
@@ -76459,6 +77379,12 @@ const CARS = [
     "power": {"hp": 200, "note": "The high-output 4.3, with 260 lb-ft. Earlier cars made 160 hp and the engine began the decade at that figure", "src": "https://www.kbb.com/chevrolet/blazer/1995/"},
     "weight": {"lb": 3776, "kg": 1713, "note": "4-door four-wheel-drive curb weight", "src": "https://www.kbb.com/chevrolet/s10-blazer/1994/specs"},
     "zero60": {"sec": 9.1, "kind": "tested", "note": "Two tests span 9.1 to 9.4 seconds. The tested car is listed at 190 hp", "src": "https://www.0-60specs.com/chevrolet/blazer-0-60-times"},
+    "built": {
+     "na": "No published production total found"
+    },
+    "top": {
+     "na": "No manufacturer limiter figure published, and no instrumented top-speed run sourced"
+    },
     "mpg": {"combined": 17, "city": 15, "hwy": 19, "unit": "mpg", "kind": "epa", "note": "1995 four-wheel drive, on the EPA methodology of its day", "src": "https://www.kbb.com/chevrolet/blazer/1995/"},
     "versions": [
       {

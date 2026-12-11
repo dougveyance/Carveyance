@@ -41242,6 +41242,61 @@ const CARS_INDEX = [
   }
  },
  {
+  "id": "chevrolet-sonic",
+  "name": "Chevrolet Sonic (2012–2020)",
+  "aka": [
+   "Sonic LS",
+   "Sonic LT",
+   "Sonic Premier",
+   "Sonic RS",
+   "Chevrolet Aveo"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Orion Assembly, Orion Township, Michigan)",
+  "years": "2012–2020",
+  "start": 2012,
+  "body": "4-door subcompact sedan; 5-door hatchback",
+  "engine": "1.8-liter four; 1.4-liter turbo four",
+  "country": "United States",
+  "quick": "The last little Chevrolet with some fight left — and, when GM chose to build it at Orion Assembly in Michigan, the only subcompact car assembled in the United States at the time. Two engines made identical horsepower and completely different cars.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "6-speed manual or 6-speed automatic",
+  "specsFor": "2017 Sonic LT, 1.4 turbo",
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-sonic/",
+   "title": "The Chevrolet Sonic Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 138,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "Chevrolet Spark"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Aveo"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-sonic.jpg?v=a3b548f2",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
   "id": "chevrolet-tahoe-t1xx",
   "name": "Chevrolet Tahoe (T1XX)",
   "aka": [

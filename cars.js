@@ -63728,6 +63728,114 @@ const CARS = [
     "match": []
   },
   {
+   "id": "chevrolet-sonic",
+   "family": null,
+   "name": "Chevrolet Sonic (2012–2020)",
+   "aka": [
+    "Sonic LS",
+    "Sonic LT",
+    "Sonic Premier",
+    "Sonic RS",
+    "Chevrolet Aveo"
+   ],
+   "make": "Chevrolet",
+   "maker": "General Motors (Orion Assembly, Orion Township, Michigan)",
+   "country": "United States",
+   "years": "2012–2020",
+   "start": 2012,
+   "end": 2020,
+   "shop": null,
+   "body": "4-door subcompact sedan; 5-door hatchback",
+   "engine": "1.8-liter four; 1.4-liter turbo four",
+   "drive": "Front-wheel drive",
+   "gearbox": "6-speed manual or 6-speed automatic",
+   "specsFor": "2017 Sonic LT, 1.4 turbo",
+   "power": {
+    "hp": 138,
+    "note": "Both engines make 138 hp; the turbo adds 148 lb-ft against the 1.8's 125",
+    "src": "https://www.edmunds.com/chevrolet/sonic/2017/trims/"
+   },
+   "weight": {
+    "na": "No sourced curb weight"
+   },
+   "zero60": {
+    "na": "No sourced test"
+   },
+   "top": {
+    "na": "No manufacturer limiter figure published"
+   },
+   "mpg": {
+    "na": "No sourced combined figure; the turbo is generally the more efficient of the 2 in ordinary use"
+   },
+   "built": {
+    "na": "No sourced production total; GM dealers delivered 16 leftover units as late as calendar 2022"
+   },
+   "versions": [
+    {
+     "name": "1.8-liter",
+     "detail": "138 hp and 125 lb-ft at 3,800 rpm. Mechanically simple, and gone after 2018",
+     "power": {
+      "hp": 138,
+      "note": "125 lb-ft at 3,800 rpm",
+      "src": "https://www.edmunds.com/chevrolet/sonic/2017/trims/"
+     }
+    },
+    {
+     "name": "1.4-liter turbo (LUV)",
+     "detail": "138 hp and 148 lb-ft from about 1,850 to 4,900 rpm. The only engine from 2019",
+     "power": {
+      "hp": 138,
+      "note": "148 lb-ft, 1,850–4,900 rpm",
+      "src": "https://www.edmunds.com/chevrolet/sonic/2017/trims/"
+     }
+    },
+    {
+     "name": "Hatchback",
+     "detail": "The more useful body. LT and Premier at the end"
+    },
+    {
+     "name": "RS",
+     "detail": "Trim and attitude, not a Focus RS. The same mechanical car underneath"
+    },
+    {
+     "name": "2017 facelift",
+     "detail": "A new face and a conventional dashboard, replacing the motorcycle-style instrument pod"
+    }
+   ],
+   "predecessor": {
+    "name": "Chevrolet Aveo",
+    "id": null
+   },
+   "successor": null,
+   "alongside": [
+    {
+     "name": "Chevrolet Spark",
+     "id": null
+    }
+   ],
+   "quick": "The last little Chevrolet with some fight left — and, when GM chose to build it at Orion Assembly in Michigan, the only subcompact car assembled in the United States at the time. Two engines made identical horsepower and completely different cars.",
+   "story": [
+    "The Sonic replaced the Chevrolet Aveo for 2012 and was built at Orion Assembly in Michigan, making it the only subcompact car assembled in the United States at the time. Two engines were offered, and the horsepower figures hide the story: a 1.8-liter naturally aspirated four making 138 hp and 125 lb-ft at 3,800 rpm, and a 1.4-liter turbo making the same 138 hp with 148 lb-ft spread from about 1,850 to 4,900 rpm. The turbo is the one that makes a highway merge less frantic. Both came as a 4-door sedan or a 5-door hatchback, with a 6-speed manual or a 6-speed automatic, and the 2017 facelift brought a sharper face and a conventional dashboard in place of the motorcycle-style instrument pod.",
+    "By 2019 the turbo was the sole US engine, and every 2020 car used it with the 6-speed automatic — sedan in LS, LT and Premier, hatchback in LT and Premier. Sales had declined steadily since 2014, and GM ended the Sonic so Orion could be retooled for electric vehicles. The last one, a sedan in LT trim, rolled off the line on October 19, 2020, a day ahead of schedule. Leftovers trickled out for years afterward: dealers delivered 16 new Sonics in calendar 2022."
+   ],
+   "articles": [],
+   "photo": {
+    "credit": "Chevrolet"
+   },
+   "guide": {
+    "url": "/fitdrive/guides/chevrolet-sonic/",
+    "title": "The Chevrolet Sonic Buyer's Guide",
+    "blurb": "The 2 engines that both make 138 hp, the transmissions, the 2017 facelift, the cheap-car life and the used checklist, in 7 chapters."
+   },
+   "match": [
+    "Sonic",
+    "Sonic RS",
+    "Sonic hatchback",
+    "1.4 turbo",
+    "subcompact"
+   ]
+  },
+  {
     "id": "chevrolet-tahoe-t1xx",
     "family": {"id": "chevrolet-tahoe", "name": "Chevrolet Tahoe"},
     "name": "Chevrolet Tahoe (T1XX)",

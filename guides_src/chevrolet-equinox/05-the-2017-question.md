@@ -5,6 +5,7 @@ title: The Cheapest Equinox Tows the Most
 seo: 2017 Chevrolet Equinox Buyer's Guide: 2.4 vs 3.6 V6, Towing, Is It Worth It
 kicker: 2017 · Second generation · 2.4 four or 3.6 V6
 dek: The last year of the old Equinox is a different car from the 2018 in every way that matters — older, heavier, thirstier, and capable of pulling more than anything Chevrolet sells under the name today.
+photo: ch5-hero
 stats: 301 hp = the V6, the most powerful Equinox ever | 3,500 lb = what that V6 tows | 800 lb = what a 2026 front-drive Equinox tows | 10 = model years old
 ---
 The 2017 Equinox sits at the bottom of every search result, and shoppers routinely treat it as simply an older version of the 2018. It is not. It belongs to the previous generation, on a different platform, with different engines, a different interior and a different set of assumptions about what a crossover was for. The 2018 that replaced it is smaller, lighter and more modern. The 2017 is bigger, heavier and, in one specific respect, considerably more capable.

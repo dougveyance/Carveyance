@@ -35785,39 +35785,42 @@ const CARS = [
       "na": "GM published no Yukon-only totals for the GMT400 years"
     },
     "versions": [
-      {
-        "name": "2-door",
-        "detail": "1992–1997; the original, now the collectible"
+     {
+      "name": "2-door",
+      "detail": "1992–1997; the original, now the collectible"
+     },
+     {
+      "name": "4-door",
+      "power": {
+       "hp": 200,
+       "note": "Same 5.7 TBI V8"
       },
-      {
-        "name": "4-door",
-        "power": {
-          "hp": 200,
-          "note": "Same 5.7 TBI V8"
-        },
-        "detail": "1995–1999; the shape that took over the world",
-        "weight": {
-          "kg": 2329,
-          "lb": 5134,
-          "note": "Curb, 1995 4-door",
-          "src": "https://www.kbb.com/gmc/yukon/1995/sport-utility-4d"
-        },
-        "mpg": {
-          "combined": 12,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "EPA, 11 city/14 highway",
-          "src": "https://www.kbb.com/gmc/yukon/1995/"
-        }
+      "detail": "1995–1999; the shape that took over the world",
+      "weight": {
+       "kg": 2329,
+       "lb": 5134,
+       "note": "Curb, 1995 4-door",
+       "src": "https://www.kbb.com/gmc/yukon/1995/sport-utility-4d"
       },
-      {
-        "name": "6.5 turbodiesel",
-        "power": {
-          "hp": 190,
-          "note": "6.5-liter turbodiesel"
-        },
-        "detail": "The rare oil-burner option"
+      "mpg": {
+       "combined": 12,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "EPA, 11 city/14 highway",
+       "src": "https://www.kbb.com/gmc/yukon/1995/"
       }
+     },
+     {
+      "name": "6.5 turbodiesel",
+      "power": {
+       "hp": 190,
+       "note": "6.5-liter turbodiesel"
+      },
+      "detail": "The rare oil-burner option",
+      "mpg": {
+       "na": "No EPA rating sourced for the rare 6.5 diesel option"
+      }
+     }
     ],
     "predecessor": null,
     "successor": {
@@ -56655,30 +56658,36 @@ const CARS = [
       "na": "GM reported C/K and Sierra output together across plants; no clean Sierra-only total exists"
     },
     "versions": [
-      {
-        "name": "5.7 V8 (1988–95)",
-        "detail": "The 350 small-block with throttle-body injection — 210 hp and anvil service life"
+     {
+      "name": "5.7 V8 (1988–95)",
+      "detail": "The 350 small-block with throttle-body injection — 210 hp and anvil service life"
+     },
+     {
+      "name": "5.7 Vortec (1996–98)",
+      "detail": "The L31 Vortec update — 255 hp, 330 lb-ft, and the pick of the generation",
+      "power": {
+       "hp": 255,
+       "note": "Vortec 5700, 330 lb-ft",
+       "src": "https://en.wikipedia.org/wiki/GMT400"
       },
-      {
-        "name": "5.7 Vortec (1996–98)",
-        "detail": "The L31 Vortec update — 255 hp, 330 lb-ft, and the pick of the generation",
-        "power": {
-          "hp": 255,
-          "note": "Vortec 5700, 330 lb-ft",
-          "src": "https://en.wikipedia.org/wiki/GMT400"
-        },
-        "zero60": {
-          "sec": 8.5,
-          "kind": "estimated",
-          "note": "Period tests of Vortec trucks"
-        },
-        "mpg": {
-          "combined": 14,
-          "unit": "mpg",
-          "kind": "estimated",
-          "note": "Little changed at the pump"
-        }
+      "zero60": {
+       "sec": 8.5,
+       "kind": "estimated",
+       "note": "Period tests of Vortec trucks"
+      },
+      "mpg": {
+       "combined": 14,
+       "unit": "mpg",
+       "kind": "estimated",
+       "note": "Little changed at the pump"
+      },
+      "weight": {
+       "kg": 2069,
+       "lb": 4562,
+       "note": "The published figure is for the body; GM did not break curb weight out by engine",
+       "src": "https://vincheck.info/report/chevrolet/gmt400/1988"
       }
+     }
     ],
     "predecessor": {
       "name": "GMC C/K (Rounded Line)",
@@ -57125,50 +57134,59 @@ const CARS = [
       "src": "https://www.goodcarbadcar.net/gmc-sierra-sales-figures/"
     },
     "versions": [
-      {
-        "name": "5.3 EcoTec3",
-        "detail": "The default — 355 hp and the first direct-injection small-block"
+     {
+      "name": "5.3 EcoTec3",
+      "detail": "The default — 355 hp and the first direct-injection small-block"
+     },
+     {
+      "name": "6.2 EcoTec3 (SLT/Denali)",
+      "detail": "420 hp, 460 lb-ft and the 8-speed — the strongest half-ton engine of its day",
+      "power": {
+       "hp": 420,
+       "note": "6.2 V8, 460 lb-ft",
+       "src": "https://www.kbb.com/gmc/sierra-1500-regular-cab/2014/"
       },
-      {
-        "name": "6.2 EcoTec3 (SLT/Denali)",
-        "detail": "420 hp, 460 lb-ft and the 8-speed — the strongest half-ton engine of its day",
-        "power": {
-          "hp": 420,
-          "note": "6.2 V8, 460 lb-ft",
-          "src": "https://www.kbb.com/gmc/sierra-1500-regular-cab/2014/"
-        },
-        "weight": {
-          "kg": 2449,
-          "lb": 5400,
-          "note": "Approximate; Denali crew 4WD"
-        },
-        "zero60": {
-          "sec": 5.8,
-          "kind": "estimated",
-          "note": "Period tests of 6.2 trucks ran high 5s"
-        },
-        "top": {
-          "mph": 110,
-          "kind": "estimated",
-          "note": "Governed"
-        },
-        "mpg": {
-          "combined": 17,
-          "unit": "mpg",
-          "kind": "epa",
-          "src": "https://www.kbb.com/gmc/sierra-1500-regular-cab/2014/",
-          "note": "15 city / 21 highway, 2WD"
-        }
+      "weight": {
+       "kg": 2449,
+       "lb": 5400,
+       "note": "Approximate; Denali crew 4WD"
       },
-      {
-        "name": "eAssist (2016–18)",
-        "detail": "A rare mild-hybrid 5.3 sold in 2 states at a time — the quiet dry run for today's hybrid trucks",
-        "power": {
-          "hp": 355,
-          "note": "The 5.3 V8 with a mild-hybrid e-boost",
-          "src": "https://www.kbb.com/gmc/sierra-1500-regular-cab/2014/"
-        }
+      "zero60": {
+       "sec": 5.8,
+       "kind": "estimated",
+       "note": "Period tests of 6.2 trucks ran high 5s"
+      },
+      "top": {
+       "mph": 110,
+       "kind": "estimated",
+       "note": "Governed"
+      },
+      "mpg": {
+       "combined": 17,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.kbb.com/gmc/sierra-1500-regular-cab/2014/",
+       "note": "15 city / 21 highway, 2WD"
       }
+     },
+     {
+      "name": "eAssist (2016–18)",
+      "detail": "A rare mild-hybrid 5.3 sold in 2 states at a time — the quiet dry run for today's hybrid trucks",
+      "power": {
+       "hp": 355,
+       "note": "The 5.3 V8 with a mild-hybrid e-boost",
+       "src": "https://www.kbb.com/gmc/sierra-1500-regular-cab/2014/"
+      },
+      "weight": {
+       "na": "No separate curb weight published for the mild-hybrid 5.3"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this engine"
+      },
+      "mpg": {
+       "na": "Sold in only two states at a time and never separately rated in the sources checked"
+      }
+     }
     ],
     "predecessor": {
       "name": "GMC Sierra (GMT900)",
@@ -57728,69 +57746,79 @@ const CARS = [
       "na": "GM folds HD volumes into total Sierra sales; 2024's split put HDs at 108,127 of 324,734"
     },
     "versions": [
-      {
-        "name": "6.6 gas V8",
-        "detail": "The new direct-injection gas engine — 401 hp, 464 lb-ft, 11% up on the old 6.0",
-        "power": {
-          "hp": 401,
-          "note": "464 lb-ft",
-          "src": "https://www.gmc.com/content/dam/gmc/na/us/english/index/about/download-brochures/2020-models/updated-2020-pdfs/2020-gmc-sierra-hd-catalog.pdf"
-        },
-        "weight": {
-          "kg": 3266,
-          "lb": 7200,
-          "note": "Approximate; gas crew 4WD"
-        },
-        "zero60": {
-          "sec": 7.5,
-          "kind": "estimated",
-          "note": "Unloaded"
-        },
-        "top": {
-          "mph": 98,
-          "kind": "estimated",
-          "note": "Governed"
-        },
-        "mpg": {
-          "na": "GVWR-exempt from EPA ratings"
-        }
+     {
+      "name": "6.6 gas V8",
+      "detail": "The new direct-injection gas engine — 401 hp, 464 lb-ft, 11% up on the old 6.0",
+      "power": {
+       "hp": 401,
+       "note": "464 lb-ft",
+       "src": "https://www.gmc.com/content/dam/gmc/na/us/english/index/about/download-brochures/2020-models/updated-2020-pdfs/2020-gmc-sierra-hd-catalog.pdf"
       },
-      {
-        "name": "Duramax 445 (2020–23)",
-        "detail": "445 hp, 910 lb-ft and the new Allison 10-speed — towing past 30,000 lb arrived here",
-        "power": {
-          "hp": 445,
-          "note": "910 lb-ft",
-          "src": "https://www.gmc.com/content/dam/gmc/na/us/english/index/about/download-brochures/2020-models/updated-2020-pdfs/2020-gmc-sierra-hd-catalog.pdf"
-        },
-        "weight": {
-          "kg": 3629,
-          "lb": 8000,
-          "note": "Approximate; diesel crew 4WD"
-        },
-        "zero60": {
-          "sec": 7.2,
-          "kind": "estimated",
-          "note": "Unloaded"
-        },
-        "top": {
-          "mph": 98,
-          "kind": "estimated",
-          "note": "Governed"
-        },
-        "mpg": {
-          "na": "GVWR-exempt from EPA ratings"
-        }
+      "weight": {
+       "kg": 3266,
+       "lb": 7200,
+       "note": "Approximate; gas crew 4WD"
       },
-      {
-        "name": "Duramax 470 (2024–)",
-        "detail": "The current 470-hp, 975-lb-ft unit behind the 36,000-lb tow rating",
-        "power": {
-          "hp": 470,
-          "note": "975 lb-ft — the 2024 diesel update",
-          "src": "https://www.gmc.com/trucks/previous-year/sierra/2500hd-3500hd"
-        }
+      "zero60": {
+       "sec": 7.5,
+       "kind": "estimated",
+       "note": "Unloaded"
+      },
+      "top": {
+       "mph": 98,
+       "kind": "estimated",
+       "note": "Governed"
+      },
+      "mpg": {
+       "na": "GVWR-exempt from EPA ratings"
       }
+     },
+     {
+      "name": "Duramax 445 (2020–23)",
+      "detail": "445 hp, 910 lb-ft and the new Allison 10-speed — towing past 30,000 lb arrived here",
+      "power": {
+       "hp": 445,
+       "note": "910 lb-ft",
+       "src": "https://www.gmc.com/content/dam/gmc/na/us/english/index/about/download-brochures/2020-models/updated-2020-pdfs/2020-gmc-sierra-hd-catalog.pdf"
+      },
+      "weight": {
+       "kg": 3629,
+       "lb": 8000,
+       "note": "Approximate; diesel crew 4WD"
+      },
+      "zero60": {
+       "sec": 7.2,
+       "kind": "estimated",
+       "note": "Unloaded"
+      },
+      "top": {
+       "mph": 98,
+       "kind": "estimated",
+       "note": "Governed"
+      },
+      "mpg": {
+       "na": "GVWR-exempt from EPA ratings"
+      }
+     },
+     {
+      "name": "Duramax 470 (2024–)",
+      "detail": "The current 470-hp, 975-lb-ft unit behind the 36,000-lb tow rating",
+      "power": {
+       "hp": 470,
+       "note": "975 lb-ft — the 2024 diesel update",
+       "src": "https://www.gmc.com/trucks/previous-year/sierra/2500hd-3500hd"
+      },
+      "weight": {
+       "kg": 3629,
+       "lb": 8000,
+       "note": "The engine the card is specified to"
+      },
+      "zero60": {
+       "sec": 6.9,
+       "kind": "estimated",
+       "note": "The engine the card is specified to"
+      }
+     }
     ],
     "predecessor": {
       "name": "GMC Sierra HD (2015–2019)",
@@ -57907,7 +57935,16 @@ const CARS = [
        "hp": 285,
        "note": "The Vortec 5300"
       },
-      "detail": "The volume Yukon — SLE and SLT trims, from $32,450 in 2001 ($61,600 in 2026 dollars)"
+      "detail": "The volume Yukon — SLE and SLT trims, from $32,450 in 2001 ($61,600 in 2026 dollars)",
+      "weight": {
+       "na": "No separate curb weight published for this engine in the standard-wheelbase body"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this engine"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for the 5.3 of this generation"
+      }
      },
      {
       "name": "4.8 V8",
@@ -57922,6 +57959,12 @@ const CARS = [
        "kind": "epa",
        "note": "EPA, 13 city/17 highway",
        "src": "https://www.kbb.com/gmc/yukon/2003/specs"
+      },
+      "weight": {
+       "na": "No separate curb weight published for this engine in the standard-wheelbase body"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this engine"
       }
      }
     ],
@@ -58035,7 +58078,25 @@ const CARS = [
        "hp": 320,
        "note": "The volume engine"
       },
-      "detail": "SLE and SLT; most of the trucks on the used market"
+      "detail": "SLE and SLT; most of the trucks on the used market",
+      "weight": {
+       "kg": 2330,
+       "lb": 5137,
+       "note": "Standard-wheelbase Yukon",
+       "src": "https://www.autopadre.com/vehicle-weight/gmc-yukon"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for the 5.3 of this generation"
+      },
+      "mpg": {
+       "combined": 16,
+       "city": 14,
+       "hwy": 19,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "5.3 with four-wheel drive; the rear-drive version is rated 14/20",
+       "src": "https://vincheck.info/report/gmc/yukon-xl/2008"
+      }
      },
      {
       "name": "Yukon Hybrid",
@@ -58056,6 +58117,9 @@ const CARS = [
        "kind": "epa",
        "note": "EPA, 20 city/23 highway — city economy a regular Yukon couldn't touch",
        "src": "https://www.edmunds.com/gmc/yukon-hybrid/2012/st-101404956/features-specs"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for the two-mode hybrid"
       }
      },
      {
@@ -58072,6 +58136,15 @@ const CARS = [
        "kind": "epa",
        "note": "EPA, Denali — 13 city/18 highway",
        "src": "https://www.kbb.com/gmc/yukon/2012/specs"
+      },
+      "weight": {
+       "kg": 2648,
+       "lb": 5838,
+       "note": "Yukon XL 1500",
+       "src": "https://vincheck.info/report/gmc/yukon-xl/2008"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for the long-wheelbase body"
       }
      }
     ],
@@ -58187,7 +58260,28 @@ const CARS = [
        "hp": 355,
        "note": "The volume engine"
       },
-      "detail": "SLE and SLT; 7.1 seconds to 60 in Car and Driver's Tahoe test of the same drivetrain"
+      "detail": "SLE and SLT; 7.1 seconds to 60 in Car and Driver's Tahoe test of the same drivetrain",
+      "zero60": {
+       "sec": 7.1,
+       "kind": "tested",
+       "note": "Car and Driver's test of the Tahoe with the same drivetrain",
+       "src": "https://www.caranddriver.com/"
+      },
+      "weight": {
+       "kg": 2585,
+       "lb": 5700,
+       "note": "Yukon XL with the 5.3",
+       "src": "https://vincheck.info/report/gmc/yukon-xl/2015"
+      },
+      "mpg": {
+       "combined": 18,
+       "city": 16,
+       "hwy": 22,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "5.3 with four-wheel drive; rear-drive is rated 16/23",
+       "src": "https://vincheck.info/report/gmc/yukon-xl/2015"
+      }
      },
      {
       "name": "Yukon XL Denali",
@@ -58203,6 +58297,18 @@ const CARS = [
        "kind": "epa",
        "note": "EPA, Denali 6.2",
        "src": "https://edmunds.com/gmc/yukon/2015/features-specs"
+      },
+      "zero60": {
+       "sec": 5.8,
+       "kind": "tested",
+       "note": "Car and Driver, the 224-inch 6.2 flagship",
+       "src": "https://www.caranddriver.com/"
+      },
+      "weight": {
+       "kg": 2733,
+       "lb": 6025,
+       "note": "As tested by Car and Driver",
+       "src": "https://www.caranddriver.com/"
       }
      }
     ],
@@ -58330,7 +58436,26 @@ const CARS = [
        "hp": 355,
        "note": "The volume engine"
       },
-      "detail": "18 mpg combined with 4WD; the sensible default"
+      "detail": "18 mpg combined with 4WD; the sensible default",
+      "mpg": {
+       "combined": 18,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "5.3 with four-wheel drive",
+       "src": "https://www.fueleconomy.gov/"
+      },
+      "weight": {
+       "kg": 2490,
+       "lb": 5490,
+       "note": "Standard-wheelbase Yukon. The XL runs 5,475 to 5,544 lb",
+       "src": "https://autotk.com/gmc/yukon/2021/"
+      },
+      "zero60": {
+       "sec": 7.1,
+       "kind": "estimated",
+       "note": "5.3 V8. No instrumented magazine test sourced",
+       "src": "https://autotk.com/gmc/yukon/2021/"
+      }
      },
      {
       "name": "AT4",
@@ -58352,6 +58477,12 @@ const CARS = [
        "kind": "epa",
        "note": "EPA, 5.3 4WD — 15 city/20 highway",
        "src": "https://carmax.com/research/gmc/yukon/2024"
+      },
+      "zero60": {
+       "sec": 6.0,
+       "kind": "tested",
+       "note": "The same 6.2 V8 as the Denali",
+       "src": "https://news.yahoo.com/tested-2021-gmc-yukon-denali-120000306.html"
       }
      },
      {
@@ -58374,6 +58505,12 @@ const CARS = [
        "kind": "epa",
        "note": "EPA — 14 city/18 highway",
        "src": "https://carmax.com/research/gmc/yukon/2024"
+      },
+      "zero60": {
+       "sec": 6.0,
+       "kind": "tested",
+       "note": "The same 6.2 V8 drivetrain as the Denali",
+       "src": "https://news.yahoo.com/tested-2021-gmc-yukon-denali-120000306.html"
       }
      }
     ],
@@ -58468,54 +58605,66 @@ const CARS = [
       "na": "GM published no Acadia-only production; US sales hit 72,765 in the first full year"
     },
     "versions": [
-      {
-        "name": "SLT",
-        "detail": "The leather-and-options middle; AWD SLT-2 stickered at $37,370 in 2007 ($60,600 in 2026 dollars)"
+     {
+      "name": "SLT",
+      "detail": "The leather-and-options middle; AWD SLT-2 stickered at $37,370 in 2007 ($60,600 in 2026 dollars)"
+     },
+     {
+      "name": "Denali",
+      "detail": "From 2011; the chrome-grille flagship that soon drove a third of sales",
+      "power": {
+       "hp": 288,
+       "note": "The 3.6 V6, standard across the line",
+       "src": "https://www.kbb.com/gmc/acadia/2011/specs"
       },
-      {
-        "name": "Denali",
-        "detail": "From 2011; the chrome-grille flagship that soon drove a third of sales",
-        "power": {
-          "hp": 288,
-          "note": "The 3.6 V6, standard across the line",
-          "src": "https://www.kbb.com/gmc/acadia/2011/specs"
-        },
-        "weight": {
-          "kg": 2203,
-          "lb": 4857,
-          "note": "Denali AWD",
-          "src": "https://www.edmunds.com/gmc/acadia/2012/suv/st-101391138/features-specs"
-        },
-        "mpg": {
-          "combined": 19,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "EPA, AWD — 16 city/23 highway",
-          "src": "https://www.kbb.com/gmc/acadia/2011/specs"
-        }
+      "weight": {
+       "kg": 2203,
+       "lb": 4857,
+       "note": "Denali AWD",
+       "src": "https://www.edmunds.com/gmc/acadia/2012/suv/st-101391138/features-specs"
       },
-      {
-        "name": "Acadia Limited",
-        "detail": "The 2013-facelift body sold on through 2017 alongside the new, smaller Acadia",
-        "power": {
-          "hp": 288,
-          "note": "The carryover 3.6",
-          "src": "https://www.kbb.com/gmc/acadia/2011/specs"
-        },
-        "weight": {
-          "kg": 2203,
-          "lb": 4857,
-          "note": "AWD",
-          "src": "https://www.edmunds.com/gmc/acadia/2012/suv/st-101391138/features-specs"
-        },
-        "mpg": {
-          "combined": 19,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "EPA, AWD",
-          "src": "https://www.kbb.com/gmc/acadia/2011/specs"
-        }
+      "mpg": {
+       "combined": 19,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "EPA, AWD — 16 city/23 highway",
+       "src": "https://www.kbb.com/gmc/acadia/2011/specs"
+      },
+      "zero60": {
+       "sec": 7.2,
+       "kind": "estimated",
+       "note": "Acadia Denali AWD, 288 hp. Quarter mile 15.5 sec at 86.6 mph",
+       "src": "https://www.motormatchup.com/catalog/GMC/Acadia/2011/Denali-AWD"
       }
+     },
+     {
+      "name": "Acadia Limited",
+      "detail": "The 2013-facelift body sold on through 2017 alongside the new, smaller Acadia",
+      "power": {
+       "hp": 288,
+       "note": "The carryover 3.6",
+       "src": "https://www.kbb.com/gmc/acadia/2011/specs"
+      },
+      "weight": {
+       "kg": 2203,
+       "lb": 4857,
+       "note": "AWD",
+       "src": "https://www.edmunds.com/gmc/acadia/2012/suv/st-101391138/features-specs"
+      },
+      "mpg": {
+       "combined": 19,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "EPA, AWD",
+       "src": "https://www.kbb.com/gmc/acadia/2011/specs"
+      },
+      "zero60": {
+       "sec": 7.2,
+       "kind": "estimated",
+       "note": "Mechanically the Denali car, with the same 3.6 V6",
+       "src": "https://www.motormatchup.com/catalog/GMC/Acadia/2011/Denali-AWD"
+      }
+     }
     ],
     "predecessor": {
       "name": "GMC Envoy",
@@ -58611,74 +58760,86 @@ const CARS = [
       "na": "GM published no Acadia-only production; US sales ran about 50,000 a year late in the run"
     },
     "versions": [
-      {
-        "name": "3.6 V6",
-        "detail": "The volume engine — the figures shown are Car and Driver's Denali AWD test"
+     {
+      "name": "3.6 V6",
+      "detail": "The volume engine — the figures shown are Car and Driver's Denali AWD test"
+     },
+     {
+      "name": "2.5 I4",
+      "power": {
+       "hp": 194,
+       "note": "The base engine"
       },
-      {
-        "name": "2.5 I4",
-        "power": {
-          "hp": 194,
-          "note": "The base engine"
-        },
-        "detail": "Adequate and rare; most buyers paid the $1,095 for the V6",
-        "weight": {
-          "kg": 1780,
-          "lb": 3923,
-          "note": "SLE FWD",
-          "src": "https://www.cars.com/research/gmc-acadia-2020/specs/407935"
-        },
-        "mpg": {
-          "combined": 23,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "EPA, FWD",
-          "src": "https://www.kbb.com/gmc/acadia/2020/specs/"
-        }
+      "detail": "Adequate and rare; most buyers paid the $1,095 for the V6",
+      "weight": {
+       "kg": 1780,
+       "lb": 3923,
+       "note": "SLE FWD",
+       "src": "https://www.cars.com/research/gmc-acadia-2020/specs/407935"
       },
-      {
-        "name": "2.0 Turbo",
-        "power": {
-          "hp": 228,
-          "note": "From the 2020 refresh"
-        },
-        "detail": "Replaced the 2.5 alongside a new 9-speed automatic",
-        "weight": {
-          "kg": 1829,
-          "lb": 4031,
-          "note": "SLT FWD",
-          "src": "https://www.carspecs.us/cars/2020/gmc/acadia/82567"
-        },
-        "mpg": {
-          "combined": 24,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "EPA, AWD — 21 city/27 highway",
-          "src": "https://www.jdpower.com/cars/2020/gmc/acadia/utility-4d-slt-awd-i4/specs"
-        }
+      "mpg": {
+       "combined": 23,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "EPA, FWD",
+       "src": "https://www.kbb.com/gmc/acadia/2020/specs/"
       },
-      {
-        "name": "All Terrain",
-        "detail": "Twin-clutch AWD and no third row — the oddball enthusiast pick",
-        "power": {
-          "hp": 310,
-          "note": "3.6 V6 only",
-          "src": "https://www.truecar.com/gmc/acadia/denali-awd/specs/"
-        },
-        "weight": {
-          "kg": 1953,
-          "lb": 4306,
-          "note": "V6 AWD, AT4-spec",
-          "src": "https://www.cars.com/research/gmc-acadia-2020/specs/407940"
-        },
-        "mpg": {
-          "combined": 21,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "EPA, V6 AWD — 18 city/25 highway",
-          "src": "https://www.truecar.com/gmc/acadia/2020/"
-        }
+      "zero60": {
+       "na": "No instrumented test sourced for this engine"
       }
+     },
+     {
+      "name": "2.0 Turbo",
+      "power": {
+       "hp": 228,
+       "note": "From the 2020 refresh"
+      },
+      "detail": "Replaced the 2.5 alongside a new 9-speed automatic",
+      "weight": {
+       "kg": 1829,
+       "lb": 4031,
+       "note": "SLT FWD",
+       "src": "https://www.carspecs.us/cars/2020/gmc/acadia/82567"
+      },
+      "mpg": {
+       "combined": 24,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "EPA, AWD — 21 city/27 highway",
+       "src": "https://www.jdpower.com/cars/2020/gmc/acadia/utility-4d-slt-awd-i4/specs"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this engine"
+      }
+     },
+     {
+      "name": "All Terrain",
+      "detail": "Twin-clutch AWD and no third row — the oddball enthusiast pick",
+      "power": {
+       "hp": 310,
+       "note": "3.6 V6 only",
+       "src": "https://www.truecar.com/gmc/acadia/denali-awd/specs/"
+      },
+      "weight": {
+       "kg": 1953,
+       "lb": 4306,
+       "note": "V6 AWD, AT4-spec",
+       "src": "https://www.cars.com/research/gmc-acadia-2020/specs/407940"
+      },
+      "mpg": {
+       "combined": 21,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "EPA, V6 AWD — 18 city/25 highway",
+       "src": "https://www.truecar.com/gmc/acadia/2020/"
+      },
+      "zero60": {
+       "sec": 6.1,
+       "kind": "tested",
+       "note": "The same 3.6 V6 as the Denali",
+       "src": "https://autos.yahoo.com/2017-gmc-acadia-denali-awd-213100769.html"
+      }
+     }
     ],
     "predecessor": {
       "name": "GMC Acadia (first generation)",
@@ -58780,82 +58941,94 @@ const CARS = [
       "na": "GM published no Acadia-only production; US sales were 49,177 in 2024"
     },
     "versions": [
-      {
-        "name": "Elevation",
-        "detail": "The volume trim; $42,600 to start in 2024 ($45,700 in 2026 dollars)"
+     {
+      "name": "Elevation",
+      "detail": "The volume trim; $42,600 to start in 2024 ($45,700 in 2026 dollars)"
+     },
+     {
+      "name": "AT4",
+      "detail": "Standard AWD, all-terrain tires and a drive-mode for dirt; $50,000 in 2024 ($53,600 in 2026 dollars)",
+      "power": {
+       "hp": 328,
+       "note": "The same 2.5T as every trim",
+       "src": "https://www.kbb.com/gmc/acadia/2024/cost-to-own"
       },
-      {
-        "name": "AT4",
-        "detail": "Standard AWD, all-terrain tires and a drive-mode for dirt; $50,000 in 2024 ($53,600 in 2026 dollars)",
-        "power": {
-          "hp": 328,
-          "note": "The same 2.5T as every trim",
-          "src": "https://www.kbb.com/gmc/acadia/2024/cost-to-own"
-        },
-        "weight": {
-          "kg": 2130,
-          "lb": 4696,
-          "note": "AWD",
-          "src": "https://www.iseecars.com/car/2024-gmc-acadia-specs"
-        },
-        "zero60": {
-          "sec": 7.6,
-          "kind": "estimated",
-          "note": "Same powertrain; Consumer Reports' Elevation AWD figure",
-          "src": "https://www.consumerreports.org/cars/gmc/acadia/2024/road-test-report/"
-        },
-        "mpg": {
-          "combined": 21,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "EPA, AWD",
-          "src": "https://www.kbb.com/gmc/acadia/2024/cost-to-own"
-        }
+      "weight": {
+       "kg": 2130,
+       "lb": 4696,
+       "note": "AWD",
+       "src": "https://www.iseecars.com/car/2024-gmc-acadia-specs"
       },
-      {
-        "name": "Denali",
-        "detail": "The 15-inch portrait screen and the chrome; from $54,300 in 2024",
-        "power": {
-          "hp": 328,
-          "note": "The same 2.5T as every trim",
-          "src": "https://www.kbb.com/gmc/acadia/2024/cost-to-own"
-        },
-        "weight": {
-          "kg": 2130,
-          "lb": 4696,
-          "note": "Denali AWD",
-          "src": "https://www.auto123.com/en/specs/gmc/acadia/gmc-acadia-2025-denali-awd-4dr-462747/"
-        },
-        "zero60": {
-          "sec": 7.6,
-          "kind": "estimated",
-          "note": "Same powertrain; Consumer Reports' Elevation AWD figure",
-          "src": "https://www.consumerreports.org/cars/gmc/acadia/2024/road-test-report/"
-        },
-        "mpg": {
-          "combined": 21,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "EPA, AWD",
-          "src": "https://www.kbb.com/gmc/acadia/2024/cost-to-own"
-        }
+      "zero60": {
+       "sec": 7.6,
+       "kind": "estimated",
+       "note": "Same powertrain; Consumer Reports' Elevation AWD figure",
+       "src": "https://www.consumerreports.org/cars/gmc/acadia/2024/road-test-report/"
       },
-      {
-        "name": "Denali Ultimate",
-        "detail": "New for 2026 at $64,795 — Vader Chrome grille, massaging seats and standard Super Cruise, the first Acadia Ultimate",
-        "power": {
-          "hp": 328,
-          "note": "The same 2.5T as every trim",
-          "src": "https://www.kbb.com/gmc/acadia/2024/cost-to-own"
-        },
-        "mpg": {
-          "combined": 21,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "EPA, AWD",
-          "src": "https://www.kbb.com/gmc/acadia/2024/cost-to-own"
-        }
+      "mpg": {
+       "combined": 21,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "EPA, AWD",
+       "src": "https://www.kbb.com/gmc/acadia/2024/cost-to-own"
       }
+     },
+     {
+      "name": "Denali",
+      "detail": "The 15-inch portrait screen and the chrome; from $54,300 in 2024",
+      "power": {
+       "hp": 328,
+       "note": "The same 2.5T as every trim",
+       "src": "https://www.kbb.com/gmc/acadia/2024/cost-to-own"
+      },
+      "weight": {
+       "kg": 2130,
+       "lb": 4696,
+       "note": "Denali AWD",
+       "src": "https://www.auto123.com/en/specs/gmc/acadia/gmc-acadia-2025-denali-awd-4dr-462747/"
+      },
+      "zero60": {
+       "sec": 7.6,
+       "kind": "estimated",
+       "note": "Same powertrain; Consumer Reports' Elevation AWD figure",
+       "src": "https://www.consumerreports.org/cars/gmc/acadia/2024/road-test-report/"
+      },
+      "mpg": {
+       "combined": 21,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "EPA, AWD",
+       "src": "https://www.kbb.com/gmc/acadia/2024/cost-to-own"
+      }
+     },
+     {
+      "name": "Denali Ultimate",
+      "detail": "New for 2026 at $64,795 — Vader Chrome grille, massaging seats and standard Super Cruise, the first Acadia Ultimate",
+      "power": {
+       "hp": 328,
+       "note": "The same 2.5T as every trim",
+       "src": "https://www.kbb.com/gmc/acadia/2024/cost-to-own"
+      },
+      "mpg": {
+       "combined": 21,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "EPA, AWD",
+       "src": "https://www.kbb.com/gmc/acadia/2024/cost-to-own"
+      },
+      "weight": {
+       "kg": 2109,
+       "lb": 4650,
+       "note": "2026 Acadia, 2.5 turbo",
+       "src": "https://autorooster.com/specs/16974/2026-gmc-acadia-full-specs"
+      },
+      "zero60": {
+       "sec": 6.5,
+       "kind": "estimated",
+       "note": "328-hp 2.5 turbo. The front-drive version is quoted at 6.8 sec",
+       "src": "https://autorooster.com/specs/16974/2026-gmc-acadia-full-specs"
+      }
+     }
     ],
     "predecessor": {
       "name": "GMC Acadia (second generation)",
@@ -58962,7 +59135,16 @@ const CARS = [
        "hp": 264,
        "note": "2010–2012"
       },
-      "detail": "The original 6-cylinder option, thirsty for what it gave"
+      "detail": "The original 6-cylinder option, thirsty for what it gave",
+      "weight": {
+       "na": "No separate curb weight published for the 3.0 V6"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this engine"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for the 3.0; it was replaced by the 3.6 after two years"
+      }
      },
      {
       "name": "3.6 V6",
@@ -59129,7 +59311,28 @@ const CARS = [
        "hp": 170,
        "note": "The volume engine; the only one from 2020"
       },
-      "detail": "About 60% of early sales, 100% of late ones"
+      "detail": "About 60% of early sales, 100% of late ones",
+      "weight": {
+       "kg": 1637,
+       "lb": 3609,
+       "note": "1.5 turbo with all-wheel drive",
+       "src": "https://www.motormatchup.com/catalog/GMC/Terrain/2021/Denali-AWD"
+      },
+      "zero60": {
+       "sec": 8.2,
+       "kind": "estimated",
+       "note": "1.5 turbo AWD. Quarter mile 16.2 sec at 81.5 mph",
+       "src": "https://www.motormatchup.com/catalog/GMC/Terrain/2021/Denali-AWD"
+      },
+      "mpg": {
+       "combined": 26,
+       "city": 25,
+       "hwy": 28,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "1.5 turbo",
+       "src": "https://www.motormatchup.com/catalog/GMC/Terrain/2021/Denali-AWD"
+      }
      },
      {
       "name": "1.6 Diesel",
@@ -59150,6 +59353,9 @@ const CARS = [
        "kind": "epa",
        "note": "EPA, FWD — 28 city/39 highway",
        "src": "https://www.fueleconomy.gov/"
+      },
+      "weight": {
+       "na": "No separate curb weight published for the diesel"
       }
      },
      {
@@ -59172,6 +59378,12 @@ const CARS = [
        "kind": "epa",
        "note": "EPA, AWD",
        "src": "https://www.edmunds.com/gmc/terrain/2022/st-401895279/features-specs"
+      },
+      "zero60": {
+       "sec": 8.2,
+       "kind": "estimated",
+       "note": "The same 1.5 turbo as the rest of the range",
+       "src": "https://www.motormatchup.com/catalog/GMC/Terrain/2021/Denali-AWD"
       }
      }
     ],
@@ -59437,7 +59649,13 @@ const CARS = [
        "hp": 175,
        "note": "185-hp 2.9 from 2007"
       },
-      "detail": "The work-truck base engine"
+      "detail": "The work-truck base engine",
+      "weight": {
+       "na": "No separate curb weight published for the base four"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for the 2.8; the card notes the four managed about 21 mpg"
+      }
      },
      {
       "name": "3.7 I5",
@@ -59596,7 +59814,16 @@ const CARS = [
        "hp": 200,
        "note": "The base engine"
       },
-      "detail": "Adequate for the fleet lots, rare at retail"
+      "detail": "Adequate for the fleet lots, rare at retail",
+      "weight": {
+       "na": "No separate curb weight published for the base four"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this engine"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for the 2.5, which was rare at retail"
+      }
      },
      {
       "name": "2.8 Duramax",
@@ -59645,6 +59872,12 @@ const CARS = [
        "kind": "epa",
        "note": "EPA, V6 4WD",
        "src": "https://www.jdpower.com/cars/2021/gmc/canyon/crew-cab-at4-4wd-v6/specs"
+      },
+      "zero60": {
+       "sec": 6.3,
+       "kind": "tested",
+       "note": "The same 3.6 V6 as the card",
+       "src": "https://autos.yahoo.com/2017-gmc-canyon-v-6-223400704.html"
       }
      },
      {
@@ -59667,6 +59900,12 @@ const CARS = [
        "kind": "epa",
        "note": "EPA, 4WD",
        "src": "https://www.edmunds.com/gmc/canyon/2021/st-401859091/features-specs"
+      },
+      "zero60": {
+       "sec": 6.3,
+       "kind": "tested",
+       "note": "The same 3.6 V6; the off-road hardware costs little pace",
+       "src": "https://autos.yahoo.com/2017-gmc-canyon-v-6-223400704.html"
       }
      }
     ],
@@ -59854,73 +60093,88 @@ const CARS = [
       "na": "GM publishes no Canyon-only production split from the Chevrolet Colorado"
     },
     "versions": [
-      {
-        "name": "Elevation",
-        "detail": "The base trim at $38,890 in 2023 ($42,900 in 2026 dollars) — no more work-truck Canyon",
-        "specsFor": "2024 Canyon Elevation, 2.7 TurboMax, crew cab 4WD",
-        "power": {
-          "hp": 310,
-          "note": "The TurboMax 2.7, like every trim",
-          "src": "https://www.kbb.com/gmc/canyon/2024/specs"
-        },
-        "weight": {
-          "kg": 2100,
-          "lb": 4630,
-          "note": "Crew cab 4WD",
-          "src": "https://www.kbb.com/gmc/canyon/2024/specs"
-        },
-        "mpg": {
-          "combined": 20,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "EPA, 2WD — 19 city/23 highway",
-          "src": "https://autoblog.com/buy/2024-GMC-Canyon/review/"
-        }
+     {
+      "name": "Elevation",
+      "detail": "The base trim at $38,890 in 2023 ($42,900 in 2026 dollars) — no more work-truck Canyon",
+      "specsFor": "2024 Canyon Elevation, 2.7 TurboMax, crew cab 4WD",
+      "power": {
+       "hp": 310,
+       "note": "The TurboMax 2.7, like every trim",
+       "src": "https://www.kbb.com/gmc/canyon/2024/specs"
       },
-      {
-        "name": "Denali",
-        "detail": "Wood, leather and the big screens — the luxury play, continued",
-        "power": {
-          "hp": 310,
-          "note": "The TurboMax 2.7, like every trim",
-          "src": "https://www.kbb.com/gmc/canyon/2024/specs"
-        },
-        "weight": {
-          "kg": 2204,
-          "lb": 4860,
-          "note": "Crew cab 4WD",
-          "src": "https://www.kbb.com/gmc/canyon/2024/specs"
-        },
-        "mpg": {
-          "combined": 19,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "EPA, 4WD — 18 city/22 highway",
-          "src": "https://www.carmax.com/research/gmc/canyon/2024"
-        }
+      "weight": {
+       "kg": 2100,
+       "lb": 4630,
+       "note": "Crew cab 4WD",
+       "src": "https://www.kbb.com/gmc/canyon/2024/specs"
       },
-      {
-        "name": "AT4X",
-        "detail": "Multimatic DSSV dampers, front and rear lockers and a Baja mode; the Edition 1 launched at $64,845 ($71,600)",
-        "power": {
-          "hp": 310,
-          "note": "430 lb-ft",
-          "src": "https://www.kbb.com/gmc/canyon/2024/specs"
-        },
-        "weight": {
-          "kg": 2254,
-          "lb": 4970,
-          "note": "The heaviest Canyon",
-          "src": "https://www.kbb.com/gmc/canyon/2024/specs"
-        },
-        "mpg": {
-          "combined": 16,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "EPA — 16 city/16 highway",
-          "src": "https://autoblog.com/buy/2024-GMC-Canyon/review/"
-        }
+      "mpg": {
+       "combined": 20,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "EPA, 2WD — 19 city/23 highway",
+       "src": "https://autoblog.com/buy/2024-GMC-Canyon/review/"
       }
+     },
+     {
+      "name": "Denali",
+      "detail": "Wood, leather and the big screens — the luxury play, continued",
+      "power": {
+       "hp": 310,
+       "note": "The TurboMax 2.7, like every trim",
+       "src": "https://www.kbb.com/gmc/canyon/2024/specs"
+      },
+      "weight": {
+       "kg": 2109,
+       "lb": 4650,
+       "note": "Crew cab 4WD",
+       "src": "https://060specs.com/gmc/canyon/2026"
+      },
+      "mpg": {
+       "combined": 19,
+       "city": 17,
+       "hwy": 22,
+       "unit": "mpg",
+       "kind": "epa",
+       "src": "https://www.kbb.com/gmc/canyon/2026/specs/"
+      },
+      "zero60": {
+       "sec": 6.5,
+       "kind": "estimated",
+       "note": "2.7 TurboMax, 310 hp, four-wheel drive",
+       "src": "https://060specs.com/gmc/canyon/2026"
+      }
+     },
+     {
+      "name": "AT4X",
+      "detail": "Multimatic DSSV dampers, front and rear lockers and a Baja mode; the Edition 1 launched at $64,845 ($71,600)",
+      "power": {
+       "hp": 310,
+       "note": "430 lb-ft",
+       "src": "https://www.kbb.com/gmc/canyon/2024/specs"
+      },
+      "weight": {
+       "kg": 2207,
+       "lb": 4865,
+       "note": "Crew cab AT4X",
+       "src": "https://www.autopadre.com/vehicle-weight/gmc-canyon"
+      },
+      "mpg": {
+       "combined": 17,
+       "city": 17,
+       "hwy": 17,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "The mud-terrain tires and lift cost 2 mpg against the Denali",
+       "src": "https://www.kbb.com/gmc/canyon/2026/specs/"
+      },
+      "zero60": {
+       "sec": 6.5,
+       "kind": "estimated",
+       "note": "The same 310-hp TurboMax; the off-road hardware costs fuel, not much pace",
+       "src": "https://060specs.com/gmc/canyon/2026"
+      }
+     }
     ],
     "predecessor": {
       "name": "GMC Canyon (second generation)",
@@ -60014,51 +60268,72 @@ const CARS = [
       "na": "GM never split Savana production from the Chevrolet Express; the pair has passed 2.5 million combined"
     },
     "versions": [
-      {
-        "name": "5.7 V8",
-        "power": {
-          "hp": 245,
-          "note": "Vortec 5700"
-        },
-        "detail": "The volume engine across all 3 weight ratings"
+     {
+      "name": "5.7 V8",
+      "power": {
+       "hp": 245,
+       "note": "Vortec 5700"
       },
-      {
-        "name": "4.3 V6",
-        "power": {
-          "hp": 200,
-          "note": "Vortec 4300"
-        },
-        "detail": "The base engine, 1500 series only",
-        "weight": {
-          "kg": 2105,
-          "lb": 4641,
-          "note": "1500 Cargo",
-          "src": "https://www.kbb.com/gmc/savana-1500-cargo/1996/specs"
-        },
-        "mpg": {
-          "combined": 14,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "EPA, 1500 Cargo — 12 city/16 highway",
-          "src": "https://www.kbb.com/gmc/savana-1500-cargo/1996/specs"
-        }
+      "detail": "The volume engine across all 3 weight ratings"
+     },
+     {
+      "name": "4.3 V6",
+      "power": {
+       "hp": 200,
+       "note": "Vortec 4300"
       },
-      {
-        "name": "6.5 turbodiesel",
-        "power": {
-          "hp": 180,
-          "note": "Detroit-built V8"
-        },
-        "detail": "The fleet-mileage option on 2500 and 3500"
+      "detail": "The base engine, 1500 series only",
+      "weight": {
+       "kg": 2105,
+       "lb": 4641,
+       "note": "1500 Cargo",
+       "src": "https://www.kbb.com/gmc/savana-1500-cargo/1996/specs"
       },
-      {
-        "name": "7.4 V8",
-        "power": {
-          "hp": 290,
-          "note": "Vortec 7400 big-block"
-        },
-        "detail": "Maximum tow — 15-passenger and trailer duty"
+      "mpg": {
+       "combined": 14,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "EPA, 1500 Cargo — 12 city/16 highway",
+       "src": "https://www.kbb.com/gmc/savana-1500-cargo/1996/specs"
+      },
+      "zero60": {
+       "na": "No instrumented test published; full-size vans are not road-tested by the major outlets"
       }
+     },
+     {
+      "name": "6.5 turbodiesel",
+      "power": {
+       "hp": 180,
+       "note": "Detroit-built V8"
+      },
+      "detail": "The fleet-mileage option on 2500 and 3500",
+      "weight": {
+       "na": "Curb weight varies widely across the 1500, 2500 and 3500 series and by body; no single published figure"
+      },
+      "zero60": {
+       "na": "No instrumented test published; full-size vans are not road-tested by the major outlets"
+      },
+      "mpg": {
+       "na": "Above 8,500 lb GVWR these vans are exempt from EPA fuel-economy ratings"
+      }
+     },
+     {
+      "name": "7.4 V8",
+      "power": {
+       "hp": 290,
+       "note": "Vortec 7400 big-block"
+      },
+      "detail": "Maximum tow — 15-passenger and trailer duty",
+      "weight": {
+       "na": "Curb weight varies widely across the 1500, 2500 and 3500 series and by body; no single published figure"
+      },
+      "zero60": {
+       "na": "No instrumented test published; full-size vans are not road-tested by the major outlets"
+      },
+      "mpg": {
+       "na": "Above 8,500 lb GVWR these vans are exempt from EPA fuel-economy ratings"
+      }
+     }
     ],
     "predecessor": {
       "name": "GMC Vandura / Rally",
@@ -60152,55 +60427,100 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Chevrolet_Express"
     },
     "versions": [
-      {
-        "name": "4.3 V6 LV1",
-        "power": {
-          "hp": 276,
-          "note": "298 lb-ft — today's standard engine",
-          "src": "https://www.gmc.com/vans/savana/cargo"
-        },
-        "detail": "Today's standard engine; the figures shown are for the 2026 2500 Cargo"
+     {
+      "name": "4.3 V6 LV1",
+      "power": {
+       "hp": 276,
+       "note": "298 lb-ft — today's standard engine",
+       "src": "https://www.gmc.com/vans/savana/cargo"
       },
-      {
-        "name": "6.6 V8 L8T",
-        "power": {
-          "hp": 401,
-          "note": "From 2021"
-        },
-        "detail": "464 lb-ft and 4,536-kg (10,000-lb) towing — the strongest engine ever in this van (heavy-duty, so no EPA rating)"
+      "detail": "Today's standard engine; the figures shown are for the 2026 2500 Cargo"
+     },
+     {
+      "name": "6.6 V8 L8T",
+      "power": {
+       "hp": 401,
+       "note": "From 2021"
       },
-      {
-        "name": "4.8/5.3/6.0 V8",
-        "power": {
-          "hp": 300,
-          "note": "The 6.0, later 323 hp"
-        },
-        "detail": "The 2003–2020 gas workhorses (heavy-duty, so no EPA rating)"
+      "detail": "464 lb-ft and 4,536-kg (10,000-lb) towing — the strongest engine ever in this van (heavy-duty, so no EPA rating)",
+      "mpg": {
+       "na": "Above 8,500 lb GVWR these vans are exempt from EPA fuel-economy ratings"
       },
-      {
-        "name": "8.1 V8",
-        "power": {
-          "hp": 340,
-          "note": "2003–2005"
-        },
-        "detail": "The short-lived big-block option (heavy-duty, so no EPA rating)"
+      "weight": {
+       "na": "Curb weight varies widely across the 1500, 2500 and 3500 series and by body; no single published figure"
       },
-      {
-        "name": "6.6 Duramax V8 diesel",
-        "power": {
-          "hp": 250,
-          "note": "2006–2016"
-        },
-        "detail": "The heavy-duty diesel era (heavy-duty, so no EPA rating)"
-      },
-      {
-        "name": "2.8 Duramax I4 diesel",
-        "power": {
-          "hp": 181,
-          "note": "2017–2022"
-        },
-        "detail": "The small-diesel experiment, dropped for 2023 (heavy-duty, so no EPA rating)"
+      "zero60": {
+       "na": "No instrumented test published; full-size vans are not road-tested by the major outlets"
       }
+     },
+     {
+      "name": "4.8/5.3/6.0 V8",
+      "power": {
+       "hp": 300,
+       "note": "The 6.0, later 323 hp"
+      },
+      "detail": "The 2003–2020 gas workhorses (heavy-duty, so no EPA rating)",
+      "mpg": {
+       "na": "Above 8,500 lb GVWR these vans are exempt from EPA fuel-economy ratings"
+      },
+      "weight": {
+       "na": "Curb weight varies widely across the 1500, 2500 and 3500 series and by body; no single published figure"
+      },
+      "zero60": {
+       "na": "No instrumented test published; full-size vans are not road-tested by the major outlets"
+      }
+     },
+     {
+      "name": "8.1 V8",
+      "power": {
+       "hp": 340,
+       "note": "2003–2005"
+      },
+      "detail": "The short-lived big-block option (heavy-duty, so no EPA rating)",
+      "mpg": {
+       "na": "Above 8,500 lb GVWR these vans are exempt from EPA fuel-economy ratings"
+      },
+      "weight": {
+       "na": "Curb weight varies widely across the 1500, 2500 and 3500 series and by body; no single published figure"
+      },
+      "zero60": {
+       "na": "No instrumented test published; full-size vans are not road-tested by the major outlets"
+      }
+     },
+     {
+      "name": "6.6 Duramax V8 diesel",
+      "power": {
+       "hp": 250,
+       "note": "2006–2016"
+      },
+      "detail": "The heavy-duty diesel era (heavy-duty, so no EPA rating)",
+      "mpg": {
+       "na": "Above 8,500 lb GVWR these vans are exempt from EPA fuel-economy ratings"
+      },
+      "weight": {
+       "na": "Curb weight varies widely across the 1500, 2500 and 3500 series and by body; no single published figure"
+      },
+      "zero60": {
+       "na": "No instrumented test published; full-size vans are not road-tested by the major outlets"
+      }
+     },
+     {
+      "name": "2.8 Duramax I4 diesel",
+      "power": {
+       "hp": 181,
+       "note": "2017–2022"
+      },
+      "detail": "The small-diesel experiment, dropped for 2023 (heavy-duty, so no EPA rating)",
+      "mpg": {
+       "na": "Above 8,500 lb GVWR these vans are exempt from EPA fuel-economy ratings"
+      },
+      "weight": {
+       "na": "Curb weight varies widely across the 1500, 2500 and 3500 series and by body; no single published figure"
+      },
+      "zero60": {
+       "na": "No instrumented test published; full-size vans are not road-tested by the major outlets"
+      }
+     }
     ],
     "predecessor": {
       "name": "GMC Savana (GMT600)",
@@ -60273,30 +60593,40 @@ const CARS = [
       "na": "GM folded Jimmy output into C/K truck totals; the 2-year run makes it the rare one"
     },
     "versions": [
-      {
-        "name": "250 I6",
-        "power": {
-          "hp": 155,
-          "note": "SAE gross"
-        },
-        "detail": "The base six, mostly 2WD work trucks"
+     {
+      "name": "250 I6",
+      "power": {
+       "hp": 155,
+       "note": "SAE gross"
       },
-      {
-        "name": "307 V8",
-        "power": {
-          "hp": 200,
-          "note": "SAE gross"
-        },
-        "detail": "The volume V8"
+      "detail": "The base six, mostly 2WD work trucks"
+     },
+     {
+      "name": "307 V8",
+      "power": {
+       "hp": 200,
+       "note": "SAE gross"
       },
-      {
-        "name": "350 V8",
-        "power": {
-          "hp": 175,
-          "note": "SAE gross in 1972 trim"
-        },
-        "detail": "The one to have — and the one most survivors carry"
+      "detail": "The volume V8",
+      "weight": {
+       "kg": 1950,
+       "lb": 4299,
+       "note": "The published figure is for the body; GM did not break curb weight out by engine"
       }
+     },
+     {
+      "name": "350 V8",
+      "power": {
+       "hp": 175,
+       "note": "SAE gross in 1972 trim"
+      },
+      "detail": "The one to have — and the one most survivors carry",
+      "weight": {
+       "kg": 1950,
+       "lb": 4299,
+       "note": "The published figure is for the body; GM did not break curb weight out by engine"
+      }
+     }
     ],
     "predecessor": {
       "name": null,
@@ -60377,30 +60707,40 @@ const CARS = [
       "na": "Folded into C/K production totals across 19 years — the longest-lived Jimmy by far"
     },
     "versions": [
-      {
-        "name": "350 V8",
-        "power": {
-          "hp": 210,
-          "note": "5.7 TBI, 1987-on"
-        },
-        "detail": "The definitive engine; carbureted and far weaker mid-run"
+     {
+      "name": "350 V8",
+      "power": {
+       "hp": 210,
+       "note": "5.7 TBI, 1987-on"
       },
-      {
-        "name": "305 V8",
-        "power": {
-          "hp": 160,
-          "note": "net"
-        },
-        "detail": "The economy V8 of the smog years"
+      "detail": "The definitive engine; carbureted and far weaker mid-run"
+     },
+     {
+      "name": "305 V8",
+      "power": {
+       "hp": 160,
+       "note": "net"
       },
-      {
-        "name": "6.2 diesel V8",
-        "power": {
-          "hp": 130,
-          "note": "net"
-        },
-        "detail": "Slow, durable, and the mileage champion of the family"
+      "detail": "The economy V8 of the smog years",
+      "weight": {
+       "kg": 2223,
+       "lb": 4901,
+       "note": "The published figure is for the body; GM did not break curb weight out by engine"
       }
+     },
+     {
+      "name": "6.2 diesel V8",
+      "power": {
+       "hp": 130,
+       "note": "net"
+      },
+      "detail": "Slow, durable, and the mileage champion of the family",
+      "weight": {
+       "kg": 2223,
+       "lb": 4901,
+       "note": "The published figure is for the body; GM did not break curb weight out by engine"
+      }
+     }
     ],
     "predecessor": {
       "name": "GMC Jimmy (1970)",
@@ -60494,7 +60834,12 @@ const CARS = [
        "hp": 110,
        "note": "net"
       },
-      "detail": "The launch engine — charming, slow"
+      "detail": "The launch engine — charming, slow",
+      "weight": {
+       "kg": 1769,
+       "lb": 3900,
+       "note": "The published figure is for the body; GM did not break curb weight out by engine"
+      }
      },
      {
       "name": "4-door (1991-on)",
@@ -60502,7 +60847,12 @@ const CARS = [
        "hp": 160,
        "note": "4.3 TBI"
       },
-      "detail": "The family body that previewed the SUV decade"
+      "detail": "The family body that previewed the SUV decade",
+      "weight": {
+       "kg": 1769,
+       "lb": 3900,
+       "note": "The published figure is for the body; GM did not break curb weight out by engine"
+      }
      }
     ],
     "predecessor": {
@@ -60694,7 +61044,12 @@ const CARS = [
        "hp": 92,
        "note": "Iron Duke"
       },
-      "detail": "The fleet special"
+      "detail": "The fleet special",
+      "weight": {
+       "kg": 1406,
+       "lb": 3100,
+       "note": "The published figure is for the body; GM did not break curb weight out by engine"
+      }
      },
      {
       "name": "2.8 V6",
@@ -60702,7 +61057,12 @@ const CARS = [
        "hp": 110,
        "note": "net"
       },
-      "detail": "The optional six of the early years"
+      "detail": "The optional six of the early years",
+      "weight": {
+       "kg": 1406,
+       "lb": 3100,
+       "note": "The published figure is for the body; GM did not break curb weight out by engine"
+      }
      },
      {
       "name": "Syclone (1991)",
@@ -60710,7 +61070,12 @@ const CARS = [
        "hp": 280,
        "note": "turbocharged 4.3"
       },
-      "detail": "The missile built on this body — its own page"
+      "detail": "The missile built on this body — its own page",
+      "weight": {
+       "kg": 1406,
+       "lb": 3100,
+       "note": "The published figure is for the body; GM did not break curb weight out by engine"
+      }
      }
     ],
     "predecessor": {
@@ -60811,7 +61176,16 @@ const CARS = [
        "hp": 120,
        "note": "net"
       },
-      "detail": "The commuter-truck engine"
+      "detail": "The commuter-truck engine",
+      "weight": {
+       "na": "No separate curb weight published for this version"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this engine"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
      },
      {
       "name": "ZR2 (1996-on)",
@@ -60819,7 +61193,16 @@ const CARS = [
        "hp": 190,
        "note": "4.3, wide-track 4x4 package"
       },
-      "detail": "Flared, lifted and the collectible one"
+      "detail": "Flared, lifted and the collectible one",
+      "weight": {
+       "na": "No separate curb weight published for this version"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for this engine"
+      },
+      "mpg": {
+       "na": "No EPA rating sourced for this version"
+      }
      }
     ],
     "predecessor": {
@@ -60908,22 +61291,33 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/GMC_Syclone"
     },
     "versions": [
-      {
-        "name": "Syclone",
-        "power": {
-          "hp": 280,
-          "note": "turbo 4.3, AWD"
-        },
-        "detail": "One spec, one color, one year"
+     {
+      "name": "Syclone",
+      "power": {
+       "hp": 280,
+       "note": "turbo 4.3, AWD"
       },
-      {
-        "name": "Marlboro Syclone",
-        "power": {
-          "hp": 280,
-          "note": "promotional run"
-        },
-        "detail": "The 10 sweepstakes trucks — red, targa-style, unicorns"
+      "detail": "One spec, one color, one year"
+     },
+     {
+      "name": "Marlboro Syclone",
+      "power": {
+       "hp": 280,
+       "note": "promotional run"
+      },
+      "detail": "The 10 sweepstakes trucks — red, targa-style, unicorns",
+      "weight": {
+       "kg": 1633,
+       "lb": 3599,
+       "note": "Mechanically a standard Syclone; the 10 sweepstakes trucks differed only in trim"
+      },
+      "zero60": {
+       "sec": 4.3,
+       "kind": "tested",
+       "note": "Mechanically a standard Syclone; the 10 sweepstakes trucks differed only in trim",
+       "src": "https://en.wikipedia.org/wiki/GMC_Syclone"
       }
+     }
     ],
     "predecessor": {
       "name": null,
@@ -61011,22 +61405,33 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/GMC_Typhoon"
     },
     "versions": [
-      {
-        "name": "Typhoon (1992)",
-        "power": {
-          "hp": 280,
-          "note": "turbo 4.3, AWD"
-        },
-        "detail": "$29,530 new — about $70,800 in 2026 dollars"
+     {
+      "name": "Typhoon (1992)",
+      "power": {
+       "hp": 280,
+       "note": "turbo 4.3, AWD"
       },
-      {
-        "name": "Typhoon (1993)",
-        "power": {
-          "hp": 280,
-          "note": "unchanged"
-        },
-        "detail": "The final year, and the end of GM's turbo-truck experiment"
+      "detail": "$29,530 new — about $70,800 in 2026 dollars"
+     },
+     {
+      "name": "Typhoon (1993)",
+      "power": {
+       "hp": 280,
+       "note": "unchanged"
+      },
+      "detail": "The final year, and the end of GM's turbo-truck experiment",
+      "weight": {
+       "kg": 1734,
+       "lb": 3822,
+       "note": "Mechanically unchanged for the final year"
+      },
+      "zero60": {
+       "sec": 5.3,
+       "kind": "tested",
+       "note": "Mechanically unchanged for the final year",
+       "src": "https://en.wikipedia.org/wiki/GMC_Typhoon"
       }
+     }
     ],
     "predecessor": {
       "name": "GMC Syclone",
@@ -61116,38 +61521,81 @@ const CARS = [
       "na": "Moraine built Envoys alongside the TrailBlazer until the plant closed with the 2009 model year"
     },
     "versions": [
-      {
-        "name": "4.2 I6",
-        "power": {
-          "hp": 270,
-          "note": "Vortec 4200, DOHC, 275 lb-ft"
-        },
-        "detail": "The star of the truck — an aluminum straight-6 in a V8 class"
+     {
+      "name": "4.2 I6",
+      "power": {
+       "hp": 270,
+       "note": "Vortec 4200, DOHC, 275 lb-ft"
       },
-      {
-        "name": "5.3 V8 (Denali)",
-        "power": {
-          "hp": 300,
-          "note": "from 2005"
-        },
-        "detail": "The chrome-grille flagship years"
+      "detail": "The star of the truck — an aluminum straight-6 in a V8 class"
+     },
+     {
+      "name": "5.3 V8 (Denali)",
+      "power": {
+       "hp": 300,
+       "note": "from 2005"
       },
-      {
-        "name": "Envoy XL",
-        "power": {
-          "hp": 270,
-          "note": "4.2"
-        },
-        "detail": "The stretched 3-row, on a 129-inch wheelbase"
+      "detail": "The chrome-grille flagship years",
+      "weight": {
+       "kg": 2046,
+       "lb": 4510,
+       "note": "2005 Envoy Denali 4x4: 2,450 lb front and 2,060 lb rear",
+       "src": "https://www.carspecs.us/cars/2005/gmc/envoy/15988"
       },
-      {
-        "name": "Envoy XUV (2004–05)",
-        "power": {
-          "hp": 270,
-          "note": "4.2"
-        },
-        "detail": "The retractable-roof SUV-truck — a famous flop, now a curiosity"
+      "zero60": {
+       "na": "No instrumented test sourced for the 5.3 Denali"
+      },
+      "mpg": {
+       "combined": 16,
+       "city": 15,
+       "hwy": 19,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "Denali 4x4; the rear-drive version is rated 16 city and 20 highway",
+       "src": "https://www.carspecs.us/cars/2005/gmc/envoy/15988"
       }
+     },
+     {
+      "name": "Envoy XL",
+      "power": {
+       "hp": 270,
+       "note": "4.2"
+      },
+      "detail": "The stretched 3-row, on a 129-inch wheelbase",
+      "weight": {
+       "kg": 2247,
+       "lb": 4954,
+       "note": "Envoy XL Denali 4WD",
+       "src": "https://www.edmunds.com/gmc/envoy-xl/2005/st-100495483/features-specs/"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for the long-wheelbase body"
+      },
+      "mpg": {
+       "combined": 15,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "Envoy XL Denali 4WD",
+       "src": "https://www.edmunds.com/gmc/envoy-xl/2005/st-100495483/features-specs/"
+      }
+     },
+     {
+      "name": "Envoy XUV (2004–05)",
+      "power": {
+       "hp": 270,
+       "note": "4.2"
+      },
+      "detail": "The retractable-roof SUV-truck — a famous flop, now a curiosity",
+      "weight": {
+       "na": "No published curb weight sourced for the retractable-roof body"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced for the XUV"
+      },
+      "mpg": {
+       "na": "No separate EPA rating sourced for the XUV; the Envoy XL it was based on is rated 15 combined"
+      }
+     }
     ],
     "predecessor": {
       "name": "GMC Jimmy (1995–2001)",
@@ -61240,38 +61688,101 @@ const CARS = [
       "na": "Factory Zero builds pickup and SUV together in deliberately low volumes"
     },
     "versions": [
-      {
-        "name": "Edition 1 (2022)",
-        "power": {
-          "hp": 1000,
-          "note": "tri-motor, 329-mile EPA rating"
-        },
-        "detail": "The launch truck — past $110,000 new, about $129,000 in 2026 dollars"
+     {
+      "name": "Edition 1 (2022)",
+      "power": {
+       "hp": 1000,
+       "note": "tri-motor, 329-mile EPA rating"
       },
-      {
-        "name": "3X",
-        "power": {
-          "hp": 1000,
-          "note": "tri-motor, 24-module pack"
-        },
-        "detail": "GM estimates 350-plus miles; $107,195 in 2026"
+      "detail": "The launch truck — past $110,000 new, about $129,000 in 2026 dollars"
+     },
+     {
+      "name": "3X",
+      "power": {
+       "hp": 1000,
+       "note": "tri-motor, 24-module pack"
       },
-      {
-        "name": "2X",
-        "power": {
-          "hp": 570,
-          "note": "dual-motor"
-        },
-        "detail": "316 miles and $99,095 — the rational Hummer, as far as that goes"
+      "detail": "GM estimates 350-plus miles; $107,195 in 2026",
+      "weight": {
+       "kg": 4111,
+       "lb": 9063,
+       "note": "Tri-motor pickup",
+       "src": "https://www.edmunds.com/gmc/hummer-ev/2026/features-specs/"
       },
-      {
-        "name": "Carbon Fiber Edition (2026)",
-        "power": {
-          "hp": 1000,
-          "note": "3X hardware"
-        },
-        "detail": "The new flagship dress for both bodies"
+      "zero60": {
+       "sec": 3.0,
+       "kind": "tested",
+       "note": "Tri-motor, 1,000 hp. Quarter mile 11.2 sec",
+       "src": "https://060specs.com/gmc/hummer-ev-pickup/2026"
+      },
+      "mpg": {
+       "combined": 52,
+       "city": 58,
+       "hwy": 46,
+       "unit": "MPGe",
+       "kind": "epa",
+       "note": "312 miles of EPA range",
+       "src": "https://driveclean.ca.gov/"
       }
+     },
+     {
+      "name": "2X",
+      "power": {
+       "hp": 570,
+       "note": "dual-motor"
+      },
+      "detail": "316 miles and $99,095 — the rational Hummer, as far as that goes",
+      "weight": {
+       "kg": 3856,
+       "lb": 8500,
+       "note": "Dual-motor pickup",
+       "src": "https://060specs.com/gmc/hummer-ev-pickup/2026"
+      },
+      "zero60": {
+       "sec": 3.9,
+       "kind": "tested",
+       "note": "Dual-motor, 570 hp. Quarter mile 12.1 sec",
+       "src": "https://060specs.com/gmc/hummer-ev-pickup/2026"
+      },
+      "mpg": {
+       "combined": 53,
+       "city": 59,
+       "hwy": 47,
+       "unit": "MPGe",
+       "kind": "epa",
+       "note": "318 miles of EPA range",
+       "src": "https://driveclean.ca.gov/"
+      }
+     },
+     {
+      "name": "Carbon Fiber Edition (2026)",
+      "power": {
+       "hp": 1000,
+       "note": "3X hardware"
+      },
+      "detail": "The new flagship dress for both bodies",
+      "weight": {
+       "kg": 4111,
+       "lb": 9063,
+       "note": "A trim dress on the tri-motor truck; no separate weight published",
+       "src": "https://www.edmunds.com/gmc/hummer-ev/2026/features-specs/"
+      },
+      "zero60": {
+       "sec": 3.0,
+       "kind": "tested",
+       "note": "The tri-motor drivetrain, unchanged by the trim",
+       "src": "https://060specs.com/gmc/hummer-ev-pickup/2026"
+      },
+      "mpg": {
+       "combined": 52,
+       "city": 58,
+       "hwy": 46,
+       "unit": "MPGe",
+       "kind": "epa",
+       "note": "The tri-motor rating",
+       "src": "https://driveclean.ca.gov/"
+      }
+     }
     ],
     "predecessor": {
       "name": "Hummer H2 and H3 (the brand's gas era)",
@@ -61363,38 +61874,74 @@ const CARS = [
       "na": "Factory Zero builds SUV and pickup together in deliberately low volumes"
     },
     "versions": [
-      {
-        "name": "3X",
-        "power": {
-          "hp": 830,
-          "note": "tri-motor"
-        },
-        "detail": "312 miles; $107,995 in 2026"
+     {
+      "name": "3X",
+      "power": {
+       "hp": 830,
+       "note": "tri-motor"
       },
-      {
-        "name": "2X",
-        "power": {
-          "hp": 570,
-          "note": "dual-motor"
-        },
-        "detail": "315 miles; $99,895 in 2026"
+      "detail": "312 miles; $107,995 in 2026"
+     },
+     {
+      "name": "2X",
+      "power": {
+       "hp": 570,
+       "note": "dual-motor"
       },
-      {
-        "name": "Extreme Off-Road Package",
-        "power": {
-          "hp": 830,
-          "note": "on 2X or 3X"
-        },
-        "detail": "35-inch mud-terrains and underbody cameras — range drops to 282–289 miles"
+      "detail": "315 miles; $99,895 in 2026",
+      "weight": {
+       "kg": 3856,
+       "lb": 8500,
+       "note": "Dual-motor SUV; no separate published figure, so the pickup 2X weight is quoted",
+       "src": "https://060specs.com/gmc/hummer-ev-pickup/2026"
       },
-      {
-        "name": "Carbon Fiber Edition (2026)",
-        "power": {
-          "hp": 830,
-          "note": "3X hardware"
-        },
-        "detail": "The flagship dress, shared with the pickup"
+      "zero60": {
+       "sec": 4.5,
+       "kind": "estimated",
+       "note": "Dual-motor, 570 hp",
+       "src": "https://autoedgeview.com/ev-reviews/gmc-hummer-ev-specs-range-charging-review"
       }
+     },
+     {
+      "name": "Extreme Off-Road Package",
+      "power": {
+       "hp": 830,
+       "note": "on 2X or 3X"
+      },
+      "detail": "35-inch mud-terrains and underbody cameras — range drops to 282–289 miles",
+      "weight": {
+       "na": "No separate curb weight published for the mud-terrain package"
+      },
+      "zero60": {
+       "na": "No instrumented test sourced on the 35-inch mud-terrains"
+      },
+      "mpg": {
+       "combined": 48,
+       "city": 53,
+       "hwy": 43,
+       "unit": "MPGe",
+       "kind": "epa",
+       "note": "SUV 3X on mud-terrain tires: 289 miles of range against 315 on the standard tires",
+       "src": "https://driveclean.ca.gov/"
+      }
+     },
+     {
+      "name": "Carbon Fiber Edition (2026)",
+      "power": {
+       "hp": 830,
+       "note": "3X hardware"
+      },
+      "detail": "The flagship dress, shared with the pickup",
+      "weight": {
+       "na": "No separate curb weight published for the trim"
+      },
+      "zero60": {
+       "sec": 3.5,
+       "kind": "estimated",
+       "note": "The tri-motor drivetrain, unchanged by the trim",
+       "src": "https://autoedgeview.com/ev-reviews/gmc-hummer-ev-specs-range-charging-review"
+      }
+     }
     ],
     "predecessor": {
       "name": "Hummer H2 and H3 (the brand's gas era)",

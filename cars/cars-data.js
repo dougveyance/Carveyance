@@ -38059,6 +38059,63 @@ const CARS_INDEX = [
   }
  },
  {
+  "id": "chevrolet-city-express",
+  "name": "Chevrolet City Express (2015–2018)",
+  "aka": [
+   "City Express LS",
+   "City Express LT",
+   "NV200 rebadge"
+  ],
+  "make": "Chevrolet",
+  "maker": "Nissan for General Motors",
+  "years": "2015–2018",
+  "start": 2015,
+  "body": "Compact cargo van",
+  "engine": "2.0-liter naturally aspirated inline-4",
+  "country": "United States",
+  "quick": "A Nissan NV200 wearing a bow tie. Chevrolet needed a compact work van, Nissan had one, and the result ran 4 model years before being retired after 2018 — 131 hp, a CVT and 122.7 cu ft behind the front seats.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "Continuously variable automatic",
+  "specsFor": "2018 Chevrolet City Express LT",
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-city-express/",
+   "title": "The Chevrolet City Express Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 131,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 25,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA: 24 city / 26 highway"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "chevrolet-express",
+    "name": "Chevrolet Express"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-city-express.jpg?v=4ace3d8f",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
   "id": "gmc-canyon-3rd-gen",
   "name": "GMC Canyon (third generation)",
   "aka": [
@@ -46271,7 +46328,7 @@ const CARS_INDEX = [
   "built": null,
   "alongside": [
    {
-    "id": null,
+    "id": "chevrolet-express",
     "name": "Chevrolet Express"
    }
   ],
@@ -48068,6 +48125,62 @@ const CARS_INDEX = [
   },
   "photo": {
    "card": "/assets/images/cars/chevrolet-traverse-2nd-gen.jpg?v=b473b582",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-express",
+  "name": "Chevrolet Express (1996–present)",
+  "aka": [
+   "Express 2500",
+   "Express 3500",
+   "Express Cargo",
+   "Express Passenger",
+   "Express Cutaway",
+   "Savana"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Wentzville, Missouri)",
+  "years": "1996–present",
+  "start": 1996,
+  "body": "Full-size van — cargo, passenger and cutaway chassis",
+  "engine": "4.3-liter V6; 6.6-liter V8; earlier 4.8 and 6.0 V8s and a 2.8 Duramax diesel",
+  "country": "United States",
+  "quick": "The full-size Chevrolet van that refused to be redesigned. Still rear-drive and body-on-frame three decades on, still carrying plumbers, shuttles and box bodies, and still the only one in its class whose low roof fits a parking structure.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "8-speed automatic (6-speed on the V8 before 2024)",
+  "specsFor": "2026 Express 2500 Cargo, 4.3 V6",
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-express/",
+   "title": "The Chevrolet Express Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 276,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": null,
+    "name": "GMC Savana"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Chevrolet Van / G-series"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-express.jpg?v=f9632388",
    "pos": "",
    "fit": ""
   }

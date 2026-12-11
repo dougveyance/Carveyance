@@ -1,0 +1,186 @@
+{
+ "id": "chevrolet-cruze",
+ "make": "Chevrolet",
+ "model": "Cruze",
+ "years": "2016–2019",
+ "byline": "Douglas James",
+ "published": "2026-12-10",
+ "updated": "2026-12-10",
+ "cars": [
+  "chevrolet-cruze-2nd-gen"
+ ],
+ "chapters": [
+  "the-split-year",
+  "gas-or-diesel",
+  "sedan-or-hatch",
+  "the-transmissions",
+  "the-cooling-system",
+  "used-checklist",
+  "the-rivals"
+ ],
+ "series": {
+  "ltd": {
+   "name": "1.4 turbo, Cruze Limited",
+   "color": "#9aa5b1"
+  },
+  "gas": {
+   "name": "1.4 turbo, second generation",
+   "color": "#2E6E96"
+  },
+  "dsl": {
+   "name": "1.6 turbodiesel",
+   "color": "#e05c2a"
+  }
+ },
+ "charts": {
+  "power": {
+   "n": 1,
+   "title": "The quickest way to tell which 2016 Cruze you are looking at",
+   "sub": "Horsepower. The second generation’s 1.4 turbo makes 153 against the carryover Cruze Limited’s 138, so a listing that quotes either figure has answered the question. The diesel gives up 16 hp to the second-gen gasoline car and returns 240 lb-ft against its 177 — that torque is the whole reason to want it.",
+   "source": "Chevrolet specifications; Consumer Guide for the Cruze Limited",
+   "bars": [
+    [
+     "ltd",
+     138,
+     "Cruze Limited 1.4 - 138 hp"
+    ],
+    [
+     "dsl",
+     137,
+     "1.6 turbodiesel - 137 hp"
+    ],
+    [
+     "gas",
+     153,
+     "Second-gen 1.4 turbo - 153 hp"
+    ]
+   ]
+  }
+ },
+ "photos": {
+  "hub-hero": {
+   "credit": "Chevrolet",
+   "alt": "A red Chevrolet Cruze sedan on a city street"
+  },
+  "ch0-hero": {
+   "credit": "Chevrolet",
+   "alt": "A blue second-generation Chevrolet Cruze sedan in profile"
+  },
+  "ch1-hero": {
+   "credit": "Chevrolet",
+   "alt": "A blue Chevrolet Cruze sedan, front three-quarter"
+  },
+  "ch2-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Cruze sedan and Cruze hatchback together"
+  },
+  "ch3-hero": {
+   "credit": "Chevrolet",
+   "alt": "The Chevrolet Cruze interior, dashboard and console"
+  },
+  "ch4-hero": {
+   "credit": "Chevrolet",
+   "alt": "A blue Chevrolet Cruze sedan, rear three-quarter"
+  },
+  "ch5-hero": {
+   "credit": "Chevrolet",
+   "alt": "The Chevrolet Cruze dashboard and steering wheel"
+  },
+  "ch6-hero": {
+   "credit": "Chevrolet",
+   "alt": "A blue Chevrolet Cruze sedan outdoors"
+  }
+ },
+ "find": {
+  "picker": [
+   {
+    "model": "Cruze 1.4 turbo",
+    "years": "2016–2019",
+    "ch": "gas-or-diesel"
+   },
+   {
+    "model": "Cruze Diesel",
+    "years": "2017–2019",
+    "ch": "gas-or-diesel"
+   },
+   {
+    "model": "Cruze Hatchback",
+    "years": "2017–2019",
+    "ch": "sedan-or-hatch"
+   }
+  ],
+  "terms": {
+   "": [
+    "Cruze",
+    "compact",
+    "1.4 turbo",
+    "1.6 diesel",
+    "hatchback",
+    "Premier",
+    "RS"
+   ],
+   "the-split-year": [
+    "Cruze Limited",
+    "2016",
+    "D2XX",
+    "Delta",
+    "138 hp",
+    "153 hp",
+    "split year",
+    "Verano"
+   ],
+   "gas-or-diesel": [
+    "1.4 turbo",
+    "1.6 diesel",
+    "240 lb-ft",
+    "DPF",
+    "SCR",
+    "emissions",
+    "delete"
+   ],
+   "sedan-or-hatch": [
+    "hatchback",
+    "sedan",
+    "cargo",
+    "Lordstown",
+    "Ramos Arizpe",
+    "RS"
+   ],
+   "the-transmissions": [
+    "6-speed",
+    "9-speed",
+    "9T50",
+    "6T35",
+    "6T40",
+    "manual",
+    "flare",
+    "2019 facelift"
+   ],
+   "the-cooling-system": [
+    "coolant",
+    "leak",
+    "reservoir",
+    "water outlet",
+    "turbo",
+    "boost",
+    "scan"
+   ],
+   "used-checklist": [
+    "cold start",
+    "scan",
+    "road test",
+    "recalls",
+    "lift",
+    "walk away"
+   ],
+   "the-rivals": [
+    "Civic",
+    "Corolla",
+    "Elantra",
+    "Mazda3",
+    "Trax",
+    "depreciation"
+   ]
+  }
+ }
+}

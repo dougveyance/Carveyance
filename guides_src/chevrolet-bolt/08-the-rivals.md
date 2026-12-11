@@ -42,7 +42,7 @@ The same reasoning applies as with the Kona. It charges faster than a Bolt, it c
 
 The move up rather than the cross-shop, and worth naming because a lot of Bolt shoppers end up here.
 
-It is newer, substantially larger, charges faster, and is rated at up to **319 miles**. It also starts around **$44,200** new, which puts it in a different conversation entirely — roughly 3 times a clean used Bolt. Used examples have begun arriving and the gap narrows, but it has not closed.
+It is newer, substantially larger, charges faster, and is rated at up to **319 miles**. It also starts around **$36,800** new with destination, which puts it in a different conversation entirely — more than twice a clean used Bolt. Used examples have begun arriving and the gap narrows, but it has not closed.
 
 If your budget has grown past the Bolt's territory and you want a Chevrolet EV, this is the one. If it has not, the Equinox EV's existence should not make the Bolt look inadequate. They are solving different problems at different prices.
 

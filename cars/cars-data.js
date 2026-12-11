@@ -41068,7 +41068,7 @@ const CARS_INDEX = [
   },
   "next": null,
   "photo": {
-   "card": "/assets/images/cars/chevrolet-trax-2nd-gen.jpg?v=4ed61431",
+   "card": "/assets/images/cars/chevrolet-trax-2nd-gen.jpg?v=00c4af9b",
    "pos": "",
    "fit": ""
   }
@@ -47900,6 +47900,57 @@ const CARS_INDEX = [
   },
   "photo": {
    "card": "/assets/images/cars/chevrolet-traverse-2nd-gen.jpg?v=b473b582",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "chevrolet-equinox-ev",
+  "name": "Chevrolet Equinox EV",
+  "aka": [
+   "Equinox EV LT",
+   "Equinox EV RS"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Ramos Arizpe, Mexico)",
+  "years": "2024–present",
+  "start": 2024,
+  "body": "4-door crossover SUV",
+  "engine": "1 or 2 electric motors",
+  "country": "United States / Mexico",
+  "quick": "Chevrolet's electric compact crossover undercuts almost everything with comparable range — 319 miles from under $35,000. It shares a name with the gasoline Equinox and nothing else, including the phone projection.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front- or all-wheel drive",
+  "gearbox": "Single-speed",
+  "specsFor": "2026 Equinox EV LT, front-wheel drive",
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-equinox-ev/",
+   "title": "The Chevrolet Equinox EV Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 213,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 99,
+   "city": null,
+   "hwy": null,
+   "unit": "MPGe",
+   "kind": "epa",
+   "note": "EPA, 2026 LT FWD; 319-mile range"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/chevrolet-equinox-ev.jpg?v=151fc1c7",
    "pos": "",
    "fit": ""
   }

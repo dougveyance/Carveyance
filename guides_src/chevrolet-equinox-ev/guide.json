@@ -1,0 +1,159 @@
+{
+ "id": "chevrolet-equinox-ev",
+ "make": "Chevrolet",
+ "model": "Equinox EV",
+ "years": "2024–2026",
+ "byline": "Douglas James",
+ "published": "2026-12-10",
+ "updated": "2026-12-10",
+ "cars": [
+  "chevrolet-equinox-ev"
+ ],
+ "chapters": [
+  "the-years",
+  "no-carplay",
+  "range-and-charging",
+  "fwd-or-awd",
+  "used-checklist",
+  "the-rivals"
+ ],
+ "series": {
+  "r285": {
+   "name": "All-wheel drive, 2024",
+   "color": "#9aa5b1"
+  },
+  "r307": {
+   "name": "All-wheel drive, 2025 on",
+   "color": "#2E6E96"
+  },
+  "r319": {
+   "name": "Front-wheel drive",
+   "color": "#e05c2a"
+  }
+ },
+ "charts": {
+  "range": {
+   "n": 1,
+   "title": "The 22 miles the 2025 all-wheel-drive car got back",
+   "sub": "EPA combined range. Front-wheel-drive cars have been rated at 319 miles since launch. The all-wheel-drive rating moved from 285 miles in 2024 to 307 for 2025, with nothing visible changed — which is why the model year matters on an AWD car and barely matters on a front-drive one.",
+   "source": "EPA ratings via Chevrolet, Consumer Reports and U.S. News, December 2026",
+   "bars": [
+    [
+     "r285",
+     285,
+     "2024 AWD - 285 mi"
+    ],
+    [
+     "r307",
+     307,
+     "2025 on AWD - 307 mi"
+    ],
+    [
+     "r319",
+     319,
+     "Front-wheel drive - 319 mi"
+    ]
+   ]
+  }
+ },
+ "photos": {
+  "hub-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Equinox EV"
+  },
+  "ch1-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Equinox EV"
+  },
+  "ch2-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Equinox EV"
+  },
+  "ch3-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Equinox EV"
+  },
+  "ch4-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Equinox EV"
+  },
+  "ch5-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Equinox EV"
+  },
+  "ch6-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Equinox EV"
+  }
+ },
+ "find": {
+  "picker": [
+   {
+    "model": "Equinox EV",
+    "years": "2024–2026",
+    "ch": "the-years"
+   }
+  ],
+  "terms": {
+   "": [
+    "Equinox EV",
+    "Chevy Equinox EV",
+    "electric SUV",
+    "Ultium",
+    "electric crossover"
+   ],
+   "the-years": [
+    "2024 Equinox EV",
+    "2025 Equinox EV",
+    "2026 Equinox EV",
+    "LT 1",
+    "LT 2",
+    "RS",
+    "285 miles",
+    "307 miles"
+   ],
+   "no-carplay": [
+    "CarPlay",
+    "Android Auto",
+    "Google built-in",
+    "17.7-inch screen",
+    "infotainment",
+    "phone projection"
+   ],
+   "range-and-charging": [
+    "319 miles",
+    "85 kWh",
+    "150 kW",
+    "DC fast charging",
+    "Level 2",
+    "NACS",
+    "range"
+   ],
+   "fwd-or-awd": [
+    "all-wheel drive",
+    "FWD",
+    "AWD",
+    "300 hp",
+    "one-pedal",
+    "winter tires"
+   ],
+   "used-checklist": [
+    "inspection",
+    "recalls",
+    "VIN",
+    "software",
+    "battery warranty",
+    "cargo space"
+   ],
+   "the-rivals": [
+    "Ioniq 5",
+    "EV6",
+    "ID.4",
+    "Model Y",
+    "Honda Prologue",
+    "gas Equinox",
+    "rivals"
+   ]
+  }
+ }
+}

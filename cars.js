@@ -74950,6 +74950,127 @@ const CARS = [
     "alongside": []
   },
   {
+   "id": "chevrolet-malibu-9th-gen",
+   "family": {
+    "id": "chevrolet-malibu",
+    "name": "Chevrolet Malibu"
+   },
+   "name": "Chevrolet Malibu (2016–2025)",
+   "aka": [
+    "Malibu 1.5T",
+    "Malibu 2.0T",
+    "Malibu Hybrid",
+    "Malibu Premier",
+    "Malibu RS",
+    "Malibu XL"
+   ],
+   "make": "Chevrolet",
+   "maker": "General Motors (Fairfax Assembly, Kansas City, Kansas)",
+   "country": "United States",
+   "years": "2016–2025",
+   "start": 2016,
+   "end": 2025,
+   "shop": null,
+   "body": "4-door mid-size sedan",
+   "engine": "1.5-liter turbo four; 2.0-liter turbo four; 1.8-liter hybrid",
+   "drive": "Front-wheel drive",
+   "gearbox": "6-speed, CVT, 8-speed or 9-speed automatic by engine and year",
+   "specsFor": "2017 Malibu Premier, 2.0-liter turbo",
+   "power": {
+    "hp": 250,
+    "note": "2.0 turbo, with 260 lb-ft; the 1.5 turbo makes 163 hp and the Hybrid 182 hp combined",
+    "src": "https://en.wikipedia.org/wiki/Chevrolet_Malibu"
+   },
+   "weight": {
+    "na": "No sourced curb weight; the ninth generation shed close to 300 lb against the eighth"
+   },
+   "zero60": {
+    "na": "No sourced test"
+   },
+   "top": {
+    "na": "No manufacturer limiter figure published"
+   },
+   "mpg": {
+    "combined": 46,
+    "unit": "mpg",
+    "kind": "epa",
+    "note": "Hybrid, combined. The gasoline cars are lower",
+    "src": "https://en.wikipedia.org/wiki/Chevrolet_Malibu"
+   },
+   "built": {
+    "count": 227881,
+    "approx": false,
+    "note": "US sales in 2016, the best year; 117,319 in 2024, the last full one",
+    "src": "https://gmauthority.com/blog/gm/chevrolet/malibu/chevrolet-malibu-sales-numbers/"
+   },
+   "versions": [
+    {
+     "name": "1.5 turbo",
+     "detail": "163 hp. Every year of the generation, and the only engine from 2023",
+     "power": {
+      "hp": 163,
+      "note": "The 2017 brochure figure",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Malibu"
+     }
+    },
+    {
+     "name": "2.0 turbo",
+     "detail": "250 hp and 260 lb-ft. 2LT for 2016, Premier from 2017, dropped after 2022",
+     "power": {
+      "hp": 250,
+      "note": "260 lb-ft",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Malibu"
+     }
+    },
+    {
+     "name": "Hybrid",
+     "detail": "1.8-liter four and 2 motors on a 1.5 kWh pack; 182 hp system, about 46 mpg. 2016–2019 only",
+     "power": {
+      "hp": 182,
+      "note": "System output",
+      "src": "https://en.wikipedia.org/wiki/Chevrolet_Malibu"
+     }
+    },
+    {
+     "name": "Redline Edition",
+     "detail": "The blacked-out appearance package, offered on the gasoline cars"
+    }
+   ],
+   "predecessor": {
+    "name": "Chevrolet Malibu (2013–2015)",
+    "id": null
+   },
+   "successor": null,
+   "alongside": [
+    {
+     "name": "Chevrolet Impala",
+     "id": null
+    }
+   ],
+   "quick": "The ninth and last Malibu: lighter, longer-wheelbase and genuinely better than the car it replaced, launched into a market already walking away from sedans. US sales peaked at 227,881 in its first year and never came close again.",
+   "story": [
+    "Chevrolet unveiled the ninth-generation Malibu at the New York show on April 1, 2015, and it reached dealers late that year as a 2016 model on GM's E2 platform — close to 300 lb lighter than the eighth-generation car, on a longer wheelbase, with more rear legroom and styling widely compared to the contemporary Impala. Three engines were offered: a 1.5-liter turbo at 163 hp, a 2.0-liter turbo at 250 hp and 260 lb-ft, and the first full hybrid Malibu, a 1.8-liter four with 2 motors and a 1.5 kWh battery making 182 hp and about 46 mpg combined.",
+    "Then it was simplified, year by year. The 2.0T moved to Premier trim and a 9-speed for 2017. The 2019 refresh brought a new face and moved the base 1.5 to a CVT. The Hybrid went after 2019, the L trim after 2021, and Premier and the 2.0T after 2022, leaving one engine and one gearbox for the last 3 years. US sales fell from 227,881 in 2016 to 117,319 in 2024 — with a 39,376 trough in 2021, when the semiconductor shortage idled Fairfax for long stretches. Production ended there in November 2024 so the plant could be retooled for the second-generation Bolt, making the 2025 cars the last Chevrolet sedan sold in America."
+   ],
+   "articles": [],
+   "photo": {
+    "credit": "Chevrolet"
+   },
+   "guide": {
+    "url": "/fitdrive/guides/chevrolet-malibu/",
+    "title": "The Chevrolet Malibu Buyer's Guide",
+    "blurb": "The 3 powertrains, the 4 gearboxes, the 2019 refresh, the Hybrid, the recall file and the used checklist, in 7 chapters."
+   },
+   "guide": {"url": "/fitdrive/guides/chevrolet-malibu/", "title": "The Chevrolet Malibu Buyer's Guide", "blurb": "The ninth generation, 2016–2025: the 3 powertrains, the 2019 refresh, the Hybrid and the used checklist."},
+   "match": [
+    "Malibu",
+    "Malibu Premier",
+    "Malibu Hybrid",
+    "1.5T",
+    "2.0T"
+   ]
+  },
+  {
     "id": "chevrolet-malibu",
     "family": null,
     "name": "Chevrolet Malibu",
@@ -74961,9 +75082,9 @@ const CARS = [
     "make": "Chevrolet",
     "maker": "General Motors",
     "country": "United States",
-    "years": "1964–1983, 1997–2026",
+    "years": "1964–1983, 1997–2025",
     "start": 1964,
-    "end": 2026,
+    "end": 2025,
     "shop": null,
     "quick": "It began as a trim level on a Chevelle, replaced the Chevelle entirely, disappeared, came back as a rental-counter sedan, and has only just stopped.",
     "body": "Coupe, sedan, convertible and station wagon",
@@ -75001,6 +75122,7 @@ const CARS = [
       "The 1997 revival was a different animal entirely: front-wheel drive, mid-size, and built to take sales from the Camry and the Accord rather than to excite anyone. It did that competently for nearly 30 years, and when production ended in 2026 it was the last Chevrolet sedan in a lineup otherwise composed of crossovers and trucks. From 375-hp big-blocks to the end of the sedan — one badge, the whole arc."
     ],
     "photo": {"credit": "Chevrolet", "caption": "A 1964 Chevrolet Chevelle Malibu SS convertible"},
+    "guide": {"url": "/fitdrive/guides/chevrolet-malibu/", "title": "The Chevrolet Malibu Buyer's Guide", "blurb": "The ninth generation, 2016–2025: the 3 powertrains, the 2019 refresh, the Hybrid and the used checklist."},
     "match": [
       "Chevrolet Malibu",
       "Malibu"

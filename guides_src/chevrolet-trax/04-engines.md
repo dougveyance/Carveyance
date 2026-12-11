@@ -35,3 +35,21 @@ The useful response is practical rather than anxious: on a second-generation car
 It is tempting to declare the redesigned Trax the reliability winner because it is so clearly the better car. That is not how it works. The second generation has a shorter service history, and whether a road tester enjoyed driving something is a separate question from how it behaves at 90,000 miles.
 
 What can be said is that the mechanical recipe is conservative — a small turbo engine and a conventional automatic, both of which the industry understands well — and that the ordinary evidence of care matters more here than the badge on the tailgate.
+## The three engines, by model year
+
+| Years | Engine | Output | Transmission | Drive |
+|---|---|---|---|---|
+| 2017–2021 | 1.4 turbo four | about 138 hp | 6-speed auto | FWD or AWD |
+| 2022 | revised 1.4 turbo four | 155 hp / 177 lb-ft | 6-speed auto | FWD or AWD |
+| 2024–2026 | 1.2 turbo three | 137 hp / 162 lb-ft | 6-speed auto | FWD only |
+
+Read down the horsepower column and the redesign looks like a step backwards: 155 hp in 2022, 137 in 2024.
+
+**It is not, and this is the thing the number hides.** The newer Trax is roomier, quieter, better finished and far more agreeable in the ways a commuter actually notices. The power went down and the car got better. Those are not in tension — they are what happens when a manufacturer spends its money on the package rather than the spec sheet.
+
+What the redesigned car is not is a passing-lane specialist. What it offers is comfortable daily momentum, a conventional automatic rather than an unfamiliar gearbox, and useful passenger space for the money.
+
+**One caveat, and it is specific:** if you regularly carry a full load over mountain passes, test the engine under exactly those conditions before committing. Not around the block, and not empty. A 137-hp three-cylinder with four people and luggage on a long grade is a different proposition from the same car on a test loop, and that is the one circumstance where the old 155-hp car has a real argument.
+
+Verify the exact engine and equipment against the individual VIN and model year rather than the badge. On a car sold across a redesign with a skipped model year in the middle, that matters more than usual.
+

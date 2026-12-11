@@ -1,311 +1,321 @@
 {
-  "id": "chevrolet-trax",
-  "make": "Chevrolet",
-  "model": "Trax",
-  "years": "2017–2027",
-  "byline": "Douglas James",
-  "published": "2026-12-10",
-  "updated": "2026-12-10",
-  "cars": [
-    "chevrolet-trax-1st-gen",
-    "chevrolet-trax-2nd-gen"
-  ],
-  "chapters": [
-    "2024-2026",
-    "the-awd-that-vanished",
-    "2017-2022",
-    "engines",
-    "space-and-seats",
-    "2027-refresh",
-    "used-checklist"
-  ],
-  "series": {
-    "g1a": {
-      "name": "2017–2021, 1.4 turbo",
-      "color": "#9aa5b1"
-    },
-    "g1b": {
-      "name": "2022, revised 1.4 turbo",
-      "color": "#4a9b8c"
-    },
-    "g2": {
-      "name": "2024–2026, 1.2 turbo three",
-      "color": "#2E6E96"
-    },
-    "g3": {
-      "name": "2027, revised 1.2",
-      "color": "#e05c2a"
-    },
-    "p26": {
-      "name": "2026 LS",
-      "color": "#2E6E96"
-    },
-    "p27lt": {
-      "name": "2027 LT",
-      "color": "#e05c2a"
-    },
-    "p27rs": {
-      "name": "2027 RS / ACTIV",
-      "color": "#e05c2a"
-    },
-    "u17": {
-      "name": "2017",
-      "color": "#9aa5b1"
-    },
-    "u19": {
-      "name": "2019",
-      "color": "#9aa5b1"
-    },
-    "u21": {
-      "name": "2021",
-      "color": "#9aa5b1"
-    },
-    "u22": {
-      "name": "2022",
-      "color": "#4a9b8c"
-    },
-    "u24": {
-      "name": "2024",
-      "color": "#2E6E96"
-    },
-    "u25": {
-      "name": "2025",
-      "color": "#2E6E96"
-    },
-    "u26": {
-      "name": "2026",
-      "color": "#2E6E96"
-    }
+ "id": "chevrolet-trax",
+ "make": "Chevrolet",
+ "model": "Trax",
+ "years": "2017–2027",
+ "byline": "Douglas James",
+ "published": "2026-12-10",
+ "updated": "2026-12-10",
+ "cars": [
+  "chevrolet-trax-1st-gen",
+  "chevrolet-trax-2nd-gen"
+ ],
+ "chapters": [
+  "2024-2026",
+  "the-awd-that-vanished",
+  "2017-2022",
+  "engines",
+  "space-and-seats",
+  "2027-refresh",
+  "used-checklist",
+  "evidence-not-folklore",
+  "trax-or-trailblazer"
+ ],
+ "series": {
+  "g1a": {
+   "name": "2017–2021, 1.4 turbo",
+   "color": "#9aa5b1"
   },
-  "charts": {
-    "power": {
-      "n": 2,
-      "title": "The redesign that lost horsepower",
-      "sub": "Peak output by engine. The 2024 car gives up 18 hp against the final first-generation Trax, drops two cylinders, and is still the better car to own.",
-      "source": "Chevrolet specifications; 2027 figure per GM Authority, October 2026",
-      "bars": [
-        [
-          "g1a",
-          138,
-          "2017–2021 1.4 turbo - 138 hp"
-        ],
-        [
-          "g1b",
-          155,
-          "2022 1.4 turbo - 155 hp"
-        ],
-        [
-          "g2",
-          137,
-          "2024–2026 1.2 turbo three - 137 hp"
-        ],
-        [
-          "g3",
-          140,
-          "2027 1.2 turbo three - 140 hp"
-        ]
-      ]
-    },
-    "torque": {
-      "n": 3,
-      "title": "Torque tells the same story",
-      "sub": "The 2022 car's 177 lb-ft is the high-water mark for the nameplate. What the second generation gives back in pulling power it returns in space and finish.",
-      "source": "Chevrolet specifications",
-      "bars": [
-        [
-          "g1b",
-          177,
-          "2022 1.4 turbo - 177 lb-ft"
-        ],
-        [
-          "g2",
-          162,
-          "2024–2026 1.2 turbo - 162 lb-ft"
-        ],
-        [
-          "g3",
-          162,
-          "2027 1.2 turbo - 162 lb-ft"
-        ]
-      ]
-    },
-    "price": {
-      "n": 4,
-      "title": "The cheap one stopped being the cheapest",
-      "sub": "Base price including destination. Dropping the LS trim for 2027 raised the entry point by $2,000 and cost the Trax its position near the bottom of the new-car market.",
-      "source": "Kelley Blue Book, 2026 and 2027 pricing",
-      "bars": [
-        [
-          "p26",
-          23495,
-          "2026 LS - $23,495"
-        ],
-        [
-          "p27lt",
-          25495,
-          "2027 LT - $25,495"
-        ],
-        [
-          "p27rs",
-          28295,
-          "2027 RS and ACTIV - $28,295"
-        ]
-      ]
-    },
-    "usedprice": {
-      "n": 1,
-      "title": "What they actually ask",
-      "sub": "Average advertised price by model year, national listings. There is no 2023 bar because there is no 2023 Trax — the jump from 2022 to 2024 spans a model year Chevrolet skipped, and about $4,900.",
-      "source": "CarGurus national listings, December 10, 2026. Figures exclude additional dealer fees.",
-      "bars": [
-        [
-          "u17",
-          8803,
-          "2017 - $8,803"
-        ],
-        [
-          "u19",
-          10420,
-          "2019 - $10,420"
-        ],
-        [
-          "u21",
-          12661,
-          "2021 - $12,661"
-        ],
-        [
-          "u22",
-          15000,
-          "2022 - $15,000"
-        ],
-        [
-          "u24",
-          19937,
-          "2024 - $19,937"
-        ],
-        [
-          "u25",
-          20607,
-          "2025 - $20,607"
-        ],
-        [
-          "u26",
-          22704,
-          "2026 - $22,704"
-        ]
-      ]
-    }
+  "g1b": {
+   "name": "2022, revised 1.4 turbo",
+   "color": "#4a9b8c"
   },
-  "photos": {
-    "hub-hero": {
-      "want": "A 2024-on Trax, any trim",
-      "credit": "Chevrolet",
-      "alt": "A Chevrolet Trax"
-    },
-    "ch1-hero": {
-      "want": "A 2024–2026 Trax",
-      "credit": "Chevrolet",
-      "alt": "A 2026 Chevrolet Trax ACTIV"
-    },
-    "ch2-hero": {
-      "want": "A second-generation Trax, three-quarter view",
-      "credit": "Chevrolet",
-      "alt": "A 2026 Chevrolet Trax"
-    },
-    "ch5-hero": {
-      "want": "A Trax cargo area, hatch open",
-      "credit": "Chevrolet",
-      "alt": "A Chevrolet Trax cargo area"
-    },
-    "ch6-hero": {
-      "want": "A 2027 Trax, RS or ACTIV",
-      "credit": "Chevrolet",
-      "alt": "A 2027 Chevrolet Trax"
-    },
-    "ch7-hero": {
-      "want": "An older Trax for the used checklist",
-      "credit": "Chevrolet",
-      "alt": "A first-generation Chevrolet Trax"
-    },
-    "ch3-hero": {
-      "want": "A first-generation Trax",
-      "credit": "Chevrolet",
-      "alt": "A 2021 Chevrolet Trax"
-    },
-    "ch4-hero": {
-      "want": "A current Trax on the road",
-      "credit": "Chevrolet",
-      "alt": "A 2024 Chevrolet Trax ACTIV"
-    }
+  "g2": {
+   "name": "2024–2026, 1.2 turbo three",
+   "color": "#2E6E96"
   },
-  "find": {
-    "picker": [
-      {
-        "model": "Trax",
-        "years": "2024–2027",
-        "ch": "2024-2026"
-      },
-      {
-        "model": "Trax",
-        "years": "2017–2022",
-        "ch": "2017-2022"
-      }
-    ],
-    "terms": {
-      "": [
-        "Trax",
-        "Chevy Trax",
-        "subcompact SUV",
-        "cheapest Chevrolet"
-      ],
-      "2024-2026": [
-        "2024 Trax",
-        "second generation",
-        "1.2 turbo",
-        "ACTIV",
-        "2RS",
-        "137 hp"
-      ],
-      "the-awd-that-vanished": [
-        "Trax AWD",
-        "all-wheel drive Trax",
-        "front-wheel drive",
-        "Trailblazer AWD"
-      ],
-      "2017-2022": [
-        "first generation Trax",
-        "1.4 turbo",
-        "155 hp",
-        "2022 Trax",
-        "Trax AWD"
-      ],
-      "engines": [
-        "1.2 three-cylinder",
-        "1.4 turbo",
-        "six-speed automatic",
-        "oil consumption"
-      ],
-      "used-checklist": [
-        "used Trax",
-        "Trax problems",
-        "23V744000",
-        "26V539000",
-        "Trax recall"
-      ],
-      "2027-refresh": [
-        "2027 Trax",
-        "LT",
-        "RS",
-        "ACTIV",
-        "Google Gemini",
-        "power liftgate"
-      ],
-      "space-and-seats": [
-        "Trax cargo space",
-        "25.6 cubic feet",
-        "Trax rear legroom",
-        "Trax towing"
-      ]
-    }
+  "g3": {
+   "name": "2027, revised 1.2",
+   "color": "#e05c2a"
+  },
+  "p26": {
+   "name": "2026 LS",
+   "color": "#2E6E96"
+  },
+  "p27lt": {
+   "name": "2027 LT",
+   "color": "#e05c2a"
+  },
+  "p27rs": {
+   "name": "2027 RS / ACTIV",
+   "color": "#e05c2a"
+  },
+  "u17": {
+   "name": "2017",
+   "color": "#9aa5b1"
+  },
+  "u19": {
+   "name": "2019",
+   "color": "#9aa5b1"
+  },
+  "u21": {
+   "name": "2021",
+   "color": "#9aa5b1"
+  },
+  "u22": {
+   "name": "2022",
+   "color": "#4a9b8c"
+  },
+  "u24": {
+   "name": "2024",
+   "color": "#2E6E96"
+  },
+  "u25": {
+   "name": "2025",
+   "color": "#2E6E96"
+  },
+  "u26": {
+   "name": "2026",
+   "color": "#2E6E96"
   }
+ },
+ "charts": {
+  "power": {
+   "n": 2,
+   "title": "The redesign that lost horsepower",
+   "sub": "Peak output by engine. The 2024 car gives up 18 hp against the final first-generation Trax, drops two cylinders, and is still the better car to own.",
+   "source": "Chevrolet specifications; 2027 figure per GM Authority, October 2026",
+   "bars": [
+    [
+     "g1a",
+     138,
+     "2017–2021 1.4 turbo - 138 hp"
+    ],
+    [
+     "g1b",
+     155,
+     "2022 1.4 turbo - 155 hp"
+    ],
+    [
+     "g2",
+     137,
+     "2024–2026 1.2 turbo three - 137 hp"
+    ],
+    [
+     "g3",
+     140,
+     "2027 1.2 turbo three - 140 hp"
+    ]
+   ]
+  },
+  "torque": {
+   "n": 3,
+   "title": "Torque tells the same story",
+   "sub": "The 2022 car's 177 lb-ft is the high-water mark for the nameplate. What the second generation gives back in pulling power it returns in space and finish.",
+   "source": "Chevrolet specifications",
+   "bars": [
+    [
+     "g1b",
+     177,
+     "2022 1.4 turbo - 177 lb-ft"
+    ],
+    [
+     "g2",
+     162,
+     "2024–2026 1.2 turbo - 162 lb-ft"
+    ],
+    [
+     "g3",
+     162,
+     "2027 1.2 turbo - 162 lb-ft"
+    ]
+   ]
+  },
+  "price": {
+   "n": 4,
+   "title": "The cheap one stopped being the cheapest",
+   "sub": "Base price including destination. Dropping the LS trim for 2027 raised the entry point by $2,000 and cost the Trax its position near the bottom of the new-car market.",
+   "source": "Kelley Blue Book, 2026 and 2027 pricing",
+   "bars": [
+    [
+     "p26",
+     23495,
+     "2026 LS - $23,495"
+    ],
+    [
+     "p27lt",
+     25495,
+     "2027 LT - $25,495"
+    ],
+    [
+     "p27rs",
+     28295,
+     "2027 RS and ACTIV - $28,295"
+    ]
+   ]
+  },
+  "usedprice": {
+   "n": 1,
+   "title": "What they actually ask",
+   "sub": "Average advertised price by model year, national listings. There is no 2023 bar because there is no 2023 Trax — the jump from 2022 to 2024 spans a model year Chevrolet skipped, and about $4,900.",
+   "source": "CarGurus national listings, December 10, 2026. Figures exclude additional dealer fees.",
+   "bars": [
+    [
+     "u17",
+     8803,
+     "2017 - $8,803"
+    ],
+    [
+     "u19",
+     10420,
+     "2019 - $10,420"
+    ],
+    [
+     "u21",
+     12661,
+     "2021 - $12,661"
+    ],
+    [
+     "u22",
+     15000,
+     "2022 - $15,000"
+    ],
+    [
+     "u24",
+     19937,
+     "2024 - $19,937"
+    ],
+    [
+     "u25",
+     20607,
+     "2025 - $20,607"
+    ],
+    [
+     "u26",
+     22704,
+     "2026 - $22,704"
+    ]
+   ]
+  }
+ },
+ "photos": {
+  "hub-hero": {
+   "want": "A 2024-on Trax, any trim",
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Trax"
+  },
+  "ch1-hero": {
+   "want": "A 2024–2026 Trax",
+   "credit": "Chevrolet",
+   "alt": "A 2026 Chevrolet Trax ACTIV"
+  },
+  "ch2-hero": {
+   "want": "A second-generation Trax, three-quarter view",
+   "credit": "Chevrolet",
+   "alt": "A 2026 Chevrolet Trax"
+  },
+  "ch5-hero": {
+   "want": "A Trax cargo area, hatch open",
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Trax cargo area"
+  },
+  "ch6-hero": {
+   "want": "A 2027 Trax, RS or ACTIV",
+   "credit": "Chevrolet",
+   "alt": "A 2027 Chevrolet Trax"
+  },
+  "ch7-hero": {
+   "want": "An older Trax for the used checklist",
+   "credit": "Chevrolet",
+   "alt": "A first-generation Chevrolet Trax"
+  },
+  "ch3-hero": {
+   "want": "A first-generation Trax",
+   "credit": "Chevrolet",
+   "alt": "A 2021 Chevrolet Trax"
+  },
+  "ch4-hero": {
+   "want": "A current Trax on the road",
+   "credit": "Chevrolet",
+   "alt": "A 2024 Chevrolet Trax ACTIV"
+  },
+  "ch8-hero": {
+   "credit": "Chevrolet",
+   "alt": "A 2024 Chevrolet Trax ACTIV"
+  },
+  "ch9-hero": {
+   "credit": "Chevrolet",
+   "alt": "A Chevrolet Trax ACTIV"
+  }
+ },
+ "find": {
+  "picker": [
+   {
+    "model": "Trax",
+    "years": "2024–2027",
+    "ch": "2024-2026"
+   },
+   {
+    "model": "Trax",
+    "years": "2017–2022",
+    "ch": "2017-2022"
+   }
+  ],
+  "terms": {
+   "": [
+    "Trax",
+    "Chevy Trax",
+    "subcompact SUV",
+    "cheapest Chevrolet"
+   ],
+   "2024-2026": [
+    "2024 Trax",
+    "second generation",
+    "1.2 turbo",
+    "ACTIV",
+    "2RS",
+    "137 hp"
+   ],
+   "the-awd-that-vanished": [
+    "Trax AWD",
+    "all-wheel drive Trax",
+    "front-wheel drive",
+    "Trailblazer AWD"
+   ],
+   "2017-2022": [
+    "first generation Trax",
+    "1.4 turbo",
+    "155 hp",
+    "2022 Trax",
+    "Trax AWD"
+   ],
+   "engines": [
+    "1.2 three-cylinder",
+    "1.4 turbo",
+    "six-speed automatic",
+    "oil consumption"
+   ],
+   "used-checklist": [
+    "used Trax",
+    "Trax problems",
+    "23V744000",
+    "26V539000",
+    "Trax recall"
+   ],
+   "2027-refresh": [
+    "2027 Trax",
+    "LT",
+    "RS",
+    "ACTIV",
+    "Google Gemini",
+    "power liftgate"
+   ],
+   "space-and-seats": [
+    "Trax cargo space",
+    "25.6 cubic feet",
+    "Trax rear legroom",
+    "Trax towing"
+   ]
+  }
+ }
 }

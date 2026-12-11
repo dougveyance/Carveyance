@@ -51,3 +51,25 @@ An apparently immaculate low-mileage car is not necessarily a healthy one if tho
 None of these cars makes its driver better. The SS 1LE offers composure, the ZL1 adds theater, the ZL1 1LE adds endurance and focus.
 
 Pick the one whose capabilities you will actually use, whose maintenance you can fund, and whose compromises you will still enjoy once the novelty has gone.
+## Not every black-wheeled Camaro is a 1LE
+
+Worth stating plainly, because this is where money gets lost.
+
+**The 1LE is not an appearance package.** On an SS it brought track-oriented chassis, tire, braking and cooling equipment that genuinely changes what the car is. The ZL1 1LE went further again with race-derived Multimatic DSSV dampers, aggressive aerodynamics and exceptionally serious tires.
+
+Which means two things for a buyer.
+
+**First: do not assume.** A Camaro with black wheels, a splitter and a matte hood stripe is a Camaro with black wheels, a splitter and a matte hood stripe. Factory 1LE equipment is verifiable from the build sheet and the window sticker, and it should be verified rather than inferred from the look.
+
+**Second: the 1LE changes the buying calculation beyond the price.** Tire costs are substantially higher and the tires wear faster. Alignment is more particular. Ride quality on a rough commute goes from firm to genuinely tiring. And a 1LE is far more likely than an ordinary SS to have seen track use.
+
+**A ZL1 1LE is formidable on a smooth circuit and exhausting on a broken road.** That is not a criticism — it is what the car was built to be — but it is the thing to be certain about before buying one as anything other than a track car.
+
+## SS or LT1, if you want the V8 without all that
+
+The LT1 trim was the less expensive route into the 6.2 V8, positioned below the fully equipped SS.
+
+Both have the same engine. **The SS adds equipment that matters if you intend to drive hard — more serious braking and cooling provisions, depending on configuration.**
+
+So the decision is honest and simple. If you want the engine's character for road use, the LT1 trim is a compelling way to get it and the saving is real. **If you expect frequent track use, compare build sheets and brake hardware rather than shopping on horsepower**, because the two cars make identical power and are not equally suited to a hot lap.
+

@@ -60,6 +60,162 @@ const MOST_READ = [];
 
 const ARTICLES = [
   {
+    "slug": "industry-brief-2026-12-14",
+    "seoTitle": "Car News: House Votes to Ban Chinese Cars, Nissan Revives the Xterra, Car Payments Hit $840",
+    "title": "The Industry Brief: A Ban Until 2042, the Xterra's Return and the $840 Car Payment",
+    "subtitle": "8 stories that mattered from December 7 to 13, ranked and weighed",
+    "category": "News",
+    "date": "2026-12-14",
+    "readTime": "24 min",
+    "blurb": "The House votes to keep cars from Chinese-controlled automakers out of the US until at least 2042, and Nissan puts $1.4 billion into its US plants and brings back the Xterra. The average new-car payment hits $840 as the Fed raises rates, Honda names a new chief and leans on hybrids, Tesla's Cybercab starts carrying riders in Miami, AMG gives its electric C 53 simulated gearshifts, Volkswagen cuts its outlook and Volvo's chief calls its situation \"critical.\" Every story carries a status line.",
+    "image": "/assets/images/industry-brief-2026-12-14.jpg",
+    "vehicles": [
+      "BYD Han",
+      "Nissan Xterra",
+      "Nissan Rogue",
+      "Nissan Frontier",
+      "Nissan Pathfinder",
+      "Honda CR-V Hybrid",
+      "Honda Legend",
+      "Tesla Cybercab",
+      "Tesla Model Y",
+      "Jaguar I-Pace",
+      "Mercedes-AMG C 53",
+      "Mercedes-AMG C 63",
+      "Volkswagen ID. Polo",
+      "Audi Q7",
+      "Audi Q8",
+      "Audi Q9",
+      "Volvo EX60",
+      "Maserati Grecale",
+      "Maserati Levante",
+      "Dodge Charger",
+      "Ford Transit",
+      "Ford Explorer",
+      "Lucid Air",
+      "Lamborghini Temerario",
+      "Lincoln Nautilus"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "what-the-ban-would-do",
+    "seoTitle": "Chinese Car Ban Explained: What the Connected Vehicle Security Act Would Do",
+    "title": "What the House's Chinese-Car Ban Would Actually Do",
+    "subtitle": "The Connected Vehicle Security Act passed the House on December 9 without opposition. It reaches further than Chinese brands: into the software and hardware inside other companies' cars, and into who owns the companies that build them. Here's what it covers, what it carves out and where it stands.",
+    "category": "How It Works",
+    "date": "2026-12-14",
+    "readTime": "6 min",
+    "blurb": "The Connected Vehicle Security Act passed the House on December 9 without opposition. It reaches beyond Chinese brands, into the software and hardware inside other companies' cars and into who owns the companies that build them. What it covers, what it carves out, which brands sit closest to the line and where it stands in the Senate.",
+    "image": "/assets/images/what-the-ban-would-do.jpg",
+    "vehicles": [
+      "BYD Han",
+      "Polestar 3",
+      "Lincoln Nautilus",
+      "Buick Envision",
+      "Waymo Ojai"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "buying-a-car-in-december",
+    "seoTitle": "The $840 Car Payment: How to Buy a Car in December 2026",
+    "title": "Buying a Car in December: The Payment, the Rate and the Real Discounts",
+    "subtitle": "The average new-car payment hit a forecast $840 in November, and the Fed raised rates again on December 9. But dealers have the most cars on their lots in nearly 2 years, and the biggest discounts top 16%. Where the $840 comes from, and how to pay less of it.",
+    "category": "Advice & Tips",
+    "date": "2026-12-14",
+    "readTime": "5 min",
+    "blurb": "J.D. Power forecasts an average new-car payment of $840 for November, and the Fed raised rates again on December 9. But dealers have the most cars in nearly 2 years, and December's biggest discounts top 16%. Where the $840 comes from, what a longer loan really costs and how to pay less.",
+    "image": "/assets/images/buying-a-car-in-december.jpg",
+    "vehicles": [
+      "Nissan Pathfinder",
+      "Mercedes-Benz GLB",
+      "Kia EV9",
+      "Kia EV6",
+      "Mercedes-Benz GLA",
+      "Nissan Murano",
+      "Mazda CX-90",
+      "Mazda CX-70",
+      "Nissan Rogue",
+      "Mercedes-Benz C-Class"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "two-hybrid-bets",
+    "seoTitle": "Honda vs. Nissan Hybrid Plans: e:HEV, e-Power and the New Xterra",
+    "title": "Honda and Nissan Are Both Betting on Hybrids. Only One Has a Head Start.",
+    "subtitle": "In the same week, Honda named a new chief who puts hybrids first and Nissan put $1.4 billion into American plants for hybrids and trucks. The 2 plans sound alike. They aren't, and Nissan's best bet may not be its hybrid at all.",
+    "category": "Opinions",
+    "date": "2026-12-14",
+    "readTime": "6 min",
+    "blurb": "In the same week, Honda named a new chief who puts hybrids first and Nissan put $1.4 billion into American plants for hybrids and trucks. The 2 plans sound alike, but they aren't, and Nissan's best bet may not be its hybrid at all.",
+    "image": "/assets/images/two-hybrid-bets.jpg",
+    "vehicles": [
+      "Honda CR-V Hybrid",
+      "Nissan Rogue Hybrid",
+      "Nissan Rogue",
+      "Toyota RAV4 Hybrid",
+      "Nissan Xterra"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "the-xterra-comes-back",
+    "seoTitle": "The Nissan Xterra Is Coming Back in 2029: What the Original Was",
+    "title": "The Xterra Comes Back",
+    "subtitle": "Nissan's plain, tough, slightly goofy SUV left the US after 2015. On December 11, Nissan said a new one will be built in Mississippi from summer 2029. What the original was, why it went away and what the next one has to be.",
+    "category": "Car Culture",
+    "date": "2026-12-14",
+    "readTime": "4 min",
+    "blurb": "Nissan sold the Xterra in the US from the 2000 through 2015 model years. On December 11, it said a new one will be built in Canton, Mississippi, from summer 2029. What the original was, why it went away and what the next one has to be.",
+    "image": "/assets/images/the-xterra-comes-back.jpg",
+    "vehicles": [
+      "Nissan Xterra",
+      "Nissan Frontier",
+      "Toyota 4Runner",
+      "Ford Bronco"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "cybercab-vs-waymo",
+    "seoTitle": "Tesla Cybercab vs. Waymo in Miami: Cars, Fares and Service Areas",
+    "title": "Cybercab vs. Waymo: 2 Ways to Take a Ride With No Driver in Miami",
+    "subtitle": "Since December 10, Miami has had 2 driverless services side by side: Tesla's 2-seat Cybercab, with no steering wheel at all, and Waymo's, which has been carrying the public there since January. How the cars, the zones, the fleets and the fares compare, and which one fits which trip.",
+    "category": "Comparisons",
+    "date": "2026-12-14",
+    "readTime": "5 min",
+    "blurb": "Since December 10, Miami has had 2 driverless ride services side by side: Tesla's 2-seat Cybercab, with no steering wheel or pedals, and Waymo, which opened to the public there in January. How the cars, the service areas, the fleets and the fares compare, and which one fits which trip.",
+    "image": "/assets/images/cybercab-vs-waymo.jpg",
+    "vehicles": [
+      "Tesla Cybercab",
+      "Tesla Model Y",
+      "Jaguar I-Pace"
+    ],
+    "featured": false
+  },
+  {
+    "slug": "fake-gearshifts",
+    "seoTitle": "Why Electric Cars Fake Gearshifts: Ioniq 5 N, AMG C 53 and More",
+    "title": "Electric Cars Don't Need Gears. Why Are They Faking Them?",
+    "subtitle": "Mercedes-AMG's new electric C 53 has a real 2-speed transmission and, on top of it, simulated gearshifts and a recorded 6-cylinder. It's the latest fast EV to fake the feel of an engine. How a simulated shift works, which cars do it and why drivers might actually want it.",
+    "category": "How It Works",
+    "date": "2026-12-14",
+    "readTime": "5 min",
+    "blurb": "Mercedes-AMG's electric C 53 has a real 2-speed transmission and, in Sport+ mode, simulated gearshifts and a recorded 6-cylinder. How a simulated shift works, which fast EVs do it, including Hyundai's Ioniq 5 N, and why drivers might actually want it.",
+    "image": "/assets/images/fake-gearshifts.jpg",
+    "vehicles": [
+      "Mercedes-AMG C 53",
+      "Hyundai Ioniq 5 N",
+      "Hyundai Ioniq 6 N",
+      "Kia EV9 GT",
+      "Mercedes-AMG GT 63",
+      "Dodge Charger Daytona"
+    ],
+    "featured": false
+  },
+  {
     "slug": "the-brick-that-learned-to-fly",
     "seoTitle": "Volvo 242 Turbo: The Flying Brick That Won Europe in 1985",
     "title": "Volvo 242 Turbo: The Brick That Learned to Fly",

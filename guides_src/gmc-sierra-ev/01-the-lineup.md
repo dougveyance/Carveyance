@@ -30,6 +30,8 @@ The MultiPro MidGate is more than showroom theater. It lets the rear cabin and b
 
 A folding partition does introduce details worth checking: seals, latches, removable glass storage, trim scuffs, and whether the previous owner used it as intended. Water intrusion is not something to diagnose casually from a single stain — look for evidence, water-test when appropriate, and inspect the load-floor mechanism in person. Some 2026 configurations offer the MidGate as an option rather than standard equipment, so read the window sticker and the physical truck rather than assuming.
 
+[[photo:ch1-etrunk]]
+
 The front eTrunk is the other practical dividend of the architecture, along with the ability to power tools and external devices — GMC quoted up to 10.2 kW on certain models with Energy Transfer Pro. Anyone planning home backup should separate outlet capacity from a fully installed bidirectional system. Interconnection equipment, a suitable home installation and compatibility are separate expenses.
 
 ## What the used market looks like now

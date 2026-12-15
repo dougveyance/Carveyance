@@ -137,27 +137,27 @@
   "photos": {
     "hub-hero": {
       "credit": "GMC",
-      "alt": "The GMC Sierra EV lineup — Denali, AT4 and Elevation — parked in a row"
+      "alt": "Three GMC Sierra EV trucks — Elevation, AT4 and Denali — parked side by side on gravel"
     },
     "ch1-hero": {
       "credit": "GMC",
-      "alt": "A 2024 GMC Sierra EV Denali Edition 1 charging at a public DC fast charger"
+      "alt": "A silver GMC Sierra EV Denali photographed from overhead on a concrete driveway"
     },
     "ch2-hero": {
       "credit": "GMC",
-      "alt": "The charge port of a GMC Sierra EV with a CCS1 connector attached"
+      "alt": "The driver display of a GMC Sierra EV Denali showing 80 percent charge and 338 miles of range"
     },
     "ch3-hero": {
       "credit": "GMC",
-      "alt": "A GMC Sierra EV towing an enclosed trailer on a highway"
+      "alt": "A GMC Sierra EV towing an Airstream trailer along a coastal highway"
     },
     "ch4-hero": {
       "credit": "GMC",
-      "alt": "A GMC Sierra EV AT4 on 35-inch all-terrain tires on a dirt trail"
+      "alt": "A GMC Sierra EV towing an enclosed cargo trailer up a dirt road, raising dust"
     },
     "ch5-hero": {
       "credit": "GMC",
-      "alt": "The MultiPro Midgate of a GMC Sierra EV folded open with long lumber loaded through the cab"
+      "alt": "A GMC Sierra EV on a beach with its MultiPro MidGate folded open and a kayak loaded through the cab"
     },
     "score-1": {
       "alt": "Carveyance scorecard: Sierra EV 2024 Denali Edition 1 scores 7.4 out of 10, rated good"
@@ -188,6 +188,14 @@
     },
     "score-10": {
       "alt": "Carveyance scorecard: Sierra EV 2026 Denali Max Range scores 7.5 out of 10, rated good"
+    },
+    "ch1-etrunk": {
+      "credit": "GMC",
+      "alt": "The front eTrunk of a black GMC Sierra EV open, holding a duffel bag and a cooler"
+    },
+    "hub-wide": {
+      "credit": "GMC",
+      "alt": "A GMC Sierra EV Denali parked on gravel outside a modern house"
     }
   },
   "find": {

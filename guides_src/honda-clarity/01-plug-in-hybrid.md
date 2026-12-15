@@ -10,6 +10,8 @@ stats: 47 mi = EPA range on electricity | 340 mi = EPA range, electricity and ga
 ---
 The Clarity Plug-in Hybrid went on sale on December 1, 2017, at $33,400 ($44,700 in 2026 dollars), or $36,600 ($49,000) for the Touring. It was the only Clarity sold across the whole country. When new, buyers could claim a federal tax credit of up to $7,500 ($10,000 in 2026 dollars).
 
+[[photo:score-1]]
+
 ## How it works
 
 [[chart:range]]

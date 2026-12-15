@@ -10,6 +10,8 @@ stats: 270 miles = Total range, EPA | 29 miles = Range on the battery alone | 17
 ---
 Somewhere in California, there's a CR-V that charges in your garage overnight and fills up with hydrogen when the battery runs low. The CR-V e:FCEV is Honda's attempt to fix the biggest problem with fuel cell cars: needing a hydrogen station for every mile. It's the first production plug-in fuel cell vehicle sold in America, and the first car to use the fuel cell module Honda developed with General Motors.
 
+[[photo:score-8]]
+
 ## How it works
 
 The e:FCEV is an electric car with 2 energy sources. A 17.7 kWh battery, charged from a plug, gives it 29 miles of EPA-rated range on its own. A 92.2 kW fuel cell turns hydrogen, stored at 10,000 psi, into electricity for longer trips, for 270 miles in all. Either way, a 174-hp electric motor drives the front wheels, with 229 lb-ft of torque. It's heavier than other CR-Vs, at 4,460 pounds, and Honda retuned the suspension for it, but it drives like a calm, quiet electric CR-V. A plug-in power adapter turns its charging port into a 110-volt outlet that can run tools, lights or camping gear at up to 1,500 watts.

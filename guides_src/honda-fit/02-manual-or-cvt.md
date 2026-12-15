@@ -10,6 +10,9 @@ stats: 6-speed = Manual on the LX, Sport and EX (LX and Sport only for 2020) | 3
 ---
 Every Fit from 2017 to 2020 came with a choice of gearbox on its cheaper trims: a 6-speed manual or a CVT, a continuously variable automatic. The engine is the same 1.5-liter 4-cylinder either way, but the 2 cars feel different, use different amounts of fuel, and wear out in different ways.
 
+[[photo:score-2]]
+[[photo:score-3]]
+
 ## Who got which
 
 - **2017:** the manual on the LX and EX; the CVT on all 3 trims, and the only choice on the EX-L.

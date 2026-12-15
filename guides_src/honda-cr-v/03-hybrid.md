@@ -10,6 +10,10 @@ stats: 212 hp = 2020–2022 Hybrid | 204 hp = 2023–2026 Hybrid, 247 lb-ft | 40
 ---
 The CR-V Hybrid's best trick isn't its fuel economy. It's the way it moves a family SUV away from a stop on electric power, smoothly and quietly, before the engine joins in. Honda has sold it in the US since 2020, across 2 generations, and it uses the same 2-motor system as the Accord Hybrid: most of the time the engine runs a generator and an electric motor drives the wheels.
 
+[[photo:score-5]]
+[[photo:score-6]]
+[[photo:score-7]]
+
 ## 2020–2022
 
 The first CR-V Hybrid arrived in the 2020 refresh, with a 2.0-liter engine, 2 motors and 212 hp. All-wheel drive was standard, and the EPA rated it at 38 mpg combined. It was priced from $27,750 for the LX ($36,000 in 2026 dollars). The battery sits under the cargo floor, so the hybrid has 33.2 cubic feet behind the rear seat and 68.7 with it folded, against 39.2 and 75.8 in the gas CR-V, and it has no spare tire.

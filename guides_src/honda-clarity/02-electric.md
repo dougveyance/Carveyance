@@ -10,6 +10,8 @@ stats: 89 mi = EPA range when new | 25.5 kWh = Battery capacity | 161 hp = Elect
 ---
 The Clarity Electric arrived on August 1, 2017, at select dealers in California and Oregon. It was never sold outright when new: Honda offered it on a 36-month lease at $269 a month ($370 in 2026 dollars), with $1,730 ($2,370) due at signing plus the first payment, and an allowance of 20,000 miles a year. It was a closed-end lease with no option to buy the car at the end.
 
+[[photo:score-2]]
+
 ## What it can do
 
 [[chart:mpge]]

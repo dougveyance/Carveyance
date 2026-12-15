@@ -60299,9 +60299,9 @@ const CARS = [
       "GMC electric truck"
     ],
     "guide": {
-      "url": "/fitdrive/guides/gmc-sierra/",
-      "title": "The GMC Sierra Buyer's Guide",
-      "blurb": "Both 1500 generations, beds and payload, trims and towing, the HD and EV extremes, old against new, and the used checklist with the full recall file, in 7 chapters."
+      "url": "/fitdrive/guides/gmc-sierra-ev/",
+      "title": "The GMC Sierra EV Buyer's Guide",
+      "blurb": "The lineup from Edition 1 to the seven-way 2026 range, range and charging, the towing chart where the biggest battery tows least, and the campaign file, in 5 chapters."
     }
   },
   {
@@ -60438,7 +60438,12 @@ const CARS = [
       "Sierra 2500HD",
       "Sierra HD Duramax",
       "L5P"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/gmc-sierra-hd/",
+      "title": "The GMC Sierra HD Buyer's Guide",
+      "blurb": "The 2500HD, the 3500HD in single- and dual-rear-wheel form, and the chassis cab, with gas against Duramax, the weight arithmetic and the full recall file, in 6 chapters."
+    }
   },
   {
     "id": "gmc-sierra-hd-t1",
@@ -60594,9 +60599,9 @@ const CARS = [
       "36000"
     ],
     "guide": {
-      "url": "/fitdrive/guides/gmc-sierra/",
-      "title": "The GMC Sierra Buyer's Guide",
-      "blurb": "Both 1500 generations, beds and payload, trims and towing, the HD and EV extremes, old against new, and the used checklist with the full recall file, in 7 chapters."
+      "url": "/fitdrive/guides/gmc-sierra-hd/",
+      "title": "The GMC Sierra HD Buyer's Guide",
+      "blurb": "The 2500HD, the 3500HD in single- and dual-rear-wheel form, and the chassis cab, with gas against Duramax, the weight arithmetic and the full recall file, in 6 chapters."
     }
   },
   {

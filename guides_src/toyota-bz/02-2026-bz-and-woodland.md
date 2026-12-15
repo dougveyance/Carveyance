@@ -10,6 +10,10 @@ stats: 314 mi = Best EPA range (bZ XLE FWD Plus) | 338 hp = bZ with AWD | 375 hp
 ---
 For 2026, Toyota gave its electric SUV a new name and changes that go well beyond the badge. The bZ answers most of the complaints about the bZ4X: it goes farther, charges more easily and, with all-wheel drive, is genuinely quick. Alongside it came the bZ Woodland, a longer, more rugged version with more space and even more power. Both are new enough that there's little long-term ownership history yet.
 
+[[photo:score-3]]
+[[photo:score-4]]
+[[photo:score-5]]
+
 ## What changed
 
 The batteries grew. The base XLE FWD has a 57.7 kWh pack, and every other version has 74.7 kWh. Front-drive power rose to as much as 221 hp, up from 201, and all-wheel-drive output jumped to 338 hp, up from 214. Toyota claims 0 to 60 mph in 4.9 seconds for the AWD bZ, and MotorWeek ran a front-drive XLE FWD Plus to 60 in 6.3.

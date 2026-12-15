@@ -10,6 +10,10 @@ stats: 169 hp = 2.0-liter, standard from 2023 | 35 mpg = EPA combined (2023–20
 ---
 Nobody buys a Corolla sedan to be noticed. People buy it because it starts, stops, sips fuel and asks for very little in return. In this decade, though, the Corolla also got better in ways you can feel, and the year you choose makes a real difference.
 
+[[photo:score-1]]
+[[photo:score-2]]
+[[photo:score-3]]
+
 ## 2017–2019: the old guard
 
 The 2017 Corolla was a refresh of the 11th generation, timed for the car's 50th anniversary. The big news wasn't the new grille. It was safety: every 2017 Corolla came with Toyota Safety Sense P, which bundled automatic emergency braking with pedestrian detection, lane departure alert with steering assist, automatic high beams and radar cruise control. A backup camera became standard too. At the time, that was unusual equipment for a cheap compact car.

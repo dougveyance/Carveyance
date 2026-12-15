@@ -10,6 +10,9 @@ stats: 300 hp = 1.6-liter turbo 3-cylinder | 4.99 sec = 0–60 mph, Toyota's cla
 ---
 The GR Corolla shouldn't exist. A turbocharged 3-cylinder, an all-wheel-drive system with a rally pedigree and a 6-speed manual, in a Corolla, from Toyota, in the 2020s. It does exist, though, and it's one of the most entertaining cars you can buy for the money.
 
+[[photo:score-9]]
+[[photo:score-10]]
+
 ## What it is
 
 Under the GR Corolla's widened, vented bodywork is a 1.6-liter turbocharged 3-cylinder making 300 hp. Torque was 273 lb-ft at first, and 295 lb-ft from 2025. Power goes to all 4 wheels through Toyota's GR-FOUR system, which lets the driver shift the torque split between a front-biased 60:40 and a rear-biased 30:70. The body is based on the regular Corolla's platform, with extra reinforcement, and the car is built at a dedicated GR Factory inside Toyota's Motomachi plant in Japan.

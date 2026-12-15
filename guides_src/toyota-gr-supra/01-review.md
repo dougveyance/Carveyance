@@ -12,6 +12,12 @@ Few cars came back carrying more expectations than the Supra. By the time Toyota
 
 The fifth-generation Supra is small, quick, responsive and far more serious than its curvy styling suggests. It's also a peculiar daily driver. Visibility is limited, cargo space is modest, the cabin fits snugly, and wind buffeting with the windows down became one of its better-known irritations. Some cars invite you in. The Supra asks whether you remembered to stretch first.
 
+[[photo:score-1]]
+[[photo:score-2]]
+[[photo:score-3]]
+[[photo:score-4]]
+[[photo:score-5]]
+
 ## What changed under the long hood
 
 The first 2020 cars made 335 hp. For 2021, Toyota raised the 3.0-liter engine to 382 hp and 368 lb-ft, a big change that's easy to miss in used listings because the cars look the same. The same year brought a lighter, cheaper 2.0-liter turbo 4-cylinder with 255 hp. It was sold from 2021 through 2024, with an automatic only, and it gets its own chapter in this guide.

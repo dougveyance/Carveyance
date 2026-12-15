@@ -10,6 +10,8 @@ stats: 36 mpg = EPA combined (XLE FWD) | 245 hp = Combined system output | 3,500
 ---
 The Grand Highlander Hybrid is the efficiency pick of the range, and in its class it's a remarkable one. A vehicle this size, with room for 7 or 8 and their luggage, usually returns low-20s mpg. The Hybrid is rated at up to 36. For a family that drives a lot and doesn't tow anything heavy, it's the Grand Highlander to buy.
 
+[[photo:score-2]]
+
 ## What you get
 
 The Hybrid pairs a 2.5-liter 4-cylinder, which makes 187 hp and 177 lb-ft on its own, with electric motors for 245 hp in total. It uses an electronically controlled CVT, and you can have front-wheel drive or all-wheel drive, which adds a third electric motor to drive the rear wheels. Toyota quoted 0 to 60 mph in 7.8 seconds for an all-wheel-drive model.

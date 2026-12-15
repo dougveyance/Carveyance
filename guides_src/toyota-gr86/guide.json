@@ -122,6 +122,18 @@
       "want": "A 2017–2020 Toyota 86, outside",
       "credit": "Toyota",
       "alt": "A red 2017 Toyota 86 parked below a mountain"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard: 2017–2020 Toyota 86 automatic scores 7.4 out of 10, rated good"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard: 2017–2020 Toyota 86 manual scores 7.6 out of 10, rated good"
+    },
+    "score-3": {
+      "alt": "Carveyance scorecard: 2022–2026 GR86 automatic scores 7.6 out of 10, rated good"
+    },
+    "score-4": {
+      "alt": "Carveyance scorecard: 2022–2026 GR86 manual scores 8.0 out of 10, rated excellent"
     }
   },
   "find": {

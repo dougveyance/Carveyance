@@ -103,6 +103,12 @@
       "want": "A Mirai at a hydrogen pump",
       "credit": "Toyota",
       "alt": "A blue 2021 Toyota Mirai Limited at a hydrogen fueling station"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard: 2017–2020 Mirai fuel cell scores 5.6 out of 10, rated weak in this class"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard: 2021–2026 Mirai fuel cell scores 6.2 out of 10, rated competent, with compromises"
     }
   },
   "find": {

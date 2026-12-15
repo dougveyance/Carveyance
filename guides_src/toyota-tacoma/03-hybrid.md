@@ -10,6 +10,8 @@ stats: 326 hp = Combined output | 465 lb-ft = Torque | 23 mpg = EPA combined, mo
 ---
 If you hear "hybrid" and think of a Prius, the i-FORCE MAX will surprise you. Toyota built it to add muscle, not to stretch a tank of gas. It takes the same 2.4-liter turbo as the gas Tacoma and adds a 48-hp electric motor inside the 8-speed automatic, fed by a 1.87-kWh nickel-metal hydride battery. Together they make 326 hp and 465 lb-ft, 148 lb-ft more than the gas turbo and 200 more than the old V6.
 
+[[photo:score-5]]
+
 ## Where you'll find it
 
 The hybrid comes only as a 4x4 Double Cab with the automatic. It's optional on the TRD Sport, TRD Off-Road and Limited, and standard on the 2 top off-road grades. The TRD Pro adds Fox QS3 shocks with 3-way adjustment, 33-inch tires and Toyota's IsoDynamic Performance Seats, which use their own small shock absorbers to keep the front occupants steadier on rough ground. The Trailhunter, developed with Australian off-road brand ARB, gets Old Man Emu shocks, 33-inch Goodyear tires, rock rails, a steel rear bumper, an onboard air compressor and a 2,400-watt power inverter.

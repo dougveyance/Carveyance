@@ -19,14 +19,38 @@
     "used-checklist"
   ],
   "series": {
-    "gas": {"name": "2018–2022 C-HR, gas", "color": "#9aa5b1"},
-    "ev": {"name": "2026 C-HR, electric", "color": "#e05c2a"},
-    "evse": {"name": "2026 C-HR SE, 18-inch wheels", "color": "#e05c2a"},
-    "evx": {"name": "2026 C-HR XSE, 20-inch wheels", "color": "#2E6E96"},
-    "p18": {"name": "2018 C-HR XLE", "color": "#9aa5b1"},
-    "p19": {"name": "2019 C-HR LE", "color": "#9aa5b1"},
-    "p26se": {"name": "2026 C-HR SE", "color": "#e05c2a"},
-    "p26x": {"name": "2026 C-HR XSE", "color": "#2E6E96"}
+    "gas": {
+      "name": "2018–2022 C-HR, gas",
+      "color": "#9aa5b1"
+    },
+    "ev": {
+      "name": "2026 C-HR, electric",
+      "color": "#e05c2a"
+    },
+    "evse": {
+      "name": "2026 C-HR SE, 18-inch wheels",
+      "color": "#e05c2a"
+    },
+    "evx": {
+      "name": "2026 C-HR XSE, 20-inch wheels",
+      "color": "#2E6E96"
+    },
+    "p18": {
+      "name": "2018 C-HR XLE",
+      "color": "#9aa5b1"
+    },
+    "p19": {
+      "name": "2019 C-HR LE",
+      "color": "#9aa5b1"
+    },
+    "p26se": {
+      "name": "2026 C-HR SE",
+      "color": "#e05c2a"
+    },
+    "p26x": {
+      "name": "2026 C-HR XSE",
+      "color": "#2E6E96"
+    }
   },
   "charts": {
     "power": {
@@ -35,8 +59,16 @@
       "sub": "Toyota's figures. The electric figure is combined output from 2 motors.",
       "source": "Toyota and Car and Driver",
       "bars": [
-        ["gas", 144, "144 hp"],
-        ["ev", 338, "338 hp"]
+        [
+          "gas",
+          144,
+          "144 hp"
+        ],
+        [
+          "ev",
+          338,
+          "338 hp"
+        ]
       ]
     },
     "zero60": {
@@ -45,8 +77,16 @@
       "sub": "Seconds; shorter is quicker. The gas C-HR tested by Car and Driver, the electric C-HR by Edmunds.",
       "source": "Car and Driver and Edmunds",
       "bars": [
-        ["gas", 11.0, "11.0 sec"],
-        ["ev", 4.9, "4.9 sec"]
+        [
+          "gas",
+          11.0,
+          "11.0 sec"
+        ],
+        [
+          "ev",
+          4.9,
+          "4.9 sec"
+        ]
       ]
     },
     "range": {
@@ -55,8 +95,16 @@
       "sub": "Miles. The bigger wheels on the XSE cost some range.",
       "source": "Toyota and the EPA",
       "bars": [
-        ["evse", 287, "287 miles"],
-        ["evx", 273, "273 miles"]
+        [
+          "evse",
+          287,
+          "287 miles"
+        ],
+        [
+          "evx",
+          273,
+          "273 miles"
+        ]
       ]
     },
     "price": {
@@ -65,10 +113,26 @@
       "sub": "Starting prices before delivery, adjusted with the US consumer price index. The original price is in each label.",
       "source": "Toyota, Automotive Fleet and Carscoops prices; Carveyance CPI arithmetic",
       "bars": [
-        ["p18", 30100, "$30,100 · $22,500 then"],
-        ["p19", 27600, "$27,600 · $20,995 then"],
-        ["p26se", 37000, "$37,000"],
-        ["p26x", 39000, "$39,000"]
+        [
+          "p18",
+          30100,
+          "$30,100 · $22,500 then"
+        ],
+        [
+          "p19",
+          27600,
+          "$27,600 · $20,995 then"
+        ],
+        [
+          "p26se",
+          37000,
+          "$37,000"
+        ],
+        [
+          "p26x",
+          39000,
+          "$39,000"
+        ]
       ]
     }
   },
@@ -92,18 +156,76 @@
       "want": "The C-HR's cabin, gas or electric",
       "credit": "Toyota",
       "alt": "The cabin of a 2018 Toyota C-HR seen through the open driver's door: black cloth seats and a touchscreen set high on the dash"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard: 2018–2019 Gasoline FWD scores 6.5 out of 10, rated competent, with compromises"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard: 2020–2022 Gasoline FWD scores 6.9 out of 10, rated competent, with compromises"
+    },
+    "score-3": {
+      "alt": "Carveyance scorecard: 2026 Electric AWD scores 7.4 out of 10, rated good"
     }
   },
   "find": {
     "picker": [
-      {"model": "C-HR (gas)", "years": "2018–2022", "ch": "2018-2022"},
-      {"model": "C-HR (electric)", "years": "2026", "ch": "2026-electric"}
+      {
+        "model": "C-HR (gas)",
+        "years": "2018–2022",
+        "ch": "2018-2022"
+      },
+      {
+        "model": "C-HR (electric)",
+        "years": "2026",
+        "ch": "2026-electric"
+      }
     ],
     "terms": {
-      "": ["C-HR", "CHR", "Toyota C-HR", "crossover", "small SUV"],
-      "2018-2022": ["gas C-HR", "first generation", "AX10", "2.0-liter", "144 hp", "CVT", "XLE Premium", "LE", "Limited", "Nightshade", "Scion"],
-      "2026-electric": ["electric", "EV", "BEV", "C-HR EV", "338 hp", "AWD", "NACS", "Supercharger", "range", "charging", "SE", "XSE"],
-      "used-checklist": ["used", "checklist", "inspection", "recalls", "parking brake recall", "hub bolt recall", "seat belt recall", "battery recall", "battery warranty"]
+      "": [
+        "C-HR",
+        "CHR",
+        "Toyota C-HR",
+        "crossover",
+        "small SUV"
+      ],
+      "2018-2022": [
+        "gas C-HR",
+        "first generation",
+        "AX10",
+        "2.0-liter",
+        "144 hp",
+        "CVT",
+        "XLE Premium",
+        "LE",
+        "Limited",
+        "Nightshade",
+        "Scion"
+      ],
+      "2026-electric": [
+        "electric",
+        "EV",
+        "BEV",
+        "C-HR EV",
+        "338 hp",
+        "AWD",
+        "NACS",
+        "Supercharger",
+        "range",
+        "charging",
+        "SE",
+        "XSE"
+      ],
+      "used-checklist": [
+        "used",
+        "checklist",
+        "inspection",
+        "recalls",
+        "parking brake recall",
+        "hub bolt recall",
+        "seat belt recall",
+        "battery recall",
+        "battery warranty"
+      ]
     }
   }
 }

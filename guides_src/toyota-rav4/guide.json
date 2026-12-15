@@ -286,6 +286,27 @@
       "want": "Two or three RAV4s together, or a RAV4 Limited",
       "credit": "Toyota",
       "alt": "A blue, a red and a gray 2026 Toyota RAV4 parked on desert sand below mountains"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard: 2017–2018 Gasoline scores 7.7 out of 10, rated good"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard: 2017–2018 Hybrid scores 7.9 out of 10, rated good"
+    },
+    "score-3": {
+      "alt": "Carveyance scorecard: 2019–2025 Gasoline scores 7.9 out of 10, rated good"
+    },
+    "score-4": {
+      "alt": "Carveyance scorecard: 2019–2025 Hybrid scores 8.2 out of 10, rated excellent"
+    },
+    "score-5": {
+      "alt": "Carveyance scorecard: 2021–2025 Prime / PHEV scores 8.1 out of 10, rated excellent"
+    },
+    "score-6": {
+      "alt": "Carveyance scorecard: 2026 Hybrid scores 7.9 out of 10, rated good"
+    },
+    "score-7": {
+      "alt": "Carveyance scorecard: 2026 Plug-in Hybrid scores 7.9 out of 10, rated good"
     }
   },
   "find": {

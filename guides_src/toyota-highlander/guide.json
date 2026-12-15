@@ -250,6 +250,24 @@
       "want": "A Highlander towing, or two Highlanders together",
       "credit": "Toyota",
       "alt": "A gray 2026 Toyota Highlander on a mountain road, with a red one following"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard: 2017–2019 2.7L four-cylinder scores 6.9 out of 10, rated competent, with compromises"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard: 2017–2019 3.5L V6 scores 7.7 out of 10, rated good"
+    },
+    "score-3": {
+      "alt": "Carveyance scorecard: 2020–2022 3.5L V6 scores 7.9 out of 10, rated good"
+    },
+    "score-4": {
+      "alt": "Carveyance scorecard: 2023–2026 2.4L turbo scores 7.7 out of 10, rated good"
+    },
+    "score-5": {
+      "alt": "Carveyance scorecard: 2017–2019 V6 Hybrid scores 7.7 out of 10, rated good"
+    },
+    "score-6": {
+      "alt": "Carveyance scorecard: 2020–2026 2.5L Hybrid scores 8.1 out of 10, rated excellent"
     }
   },
   "find": {

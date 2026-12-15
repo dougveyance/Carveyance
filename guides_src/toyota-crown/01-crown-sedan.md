@@ -10,6 +10,9 @@ stats: 236 hp = XLE and Limited, combined output | 340 hp = Platinum Hybrid MAX 
 ---
 When the Avalon ended in 2022, Toyota didn't replace it with another long, low sedan. It brought back the Crown name and gave it a shape nobody else was making: a 4-door sedan with a proper trunk that rides about 4 inches higher than the Avalon did. J.D. Power found that the raised stance gives it some of a crossover's easy entry and exit, with the privacy of a sealed trunk; Capital One's reviewer found it no easier to get into than an ordinary sedan. Either way, it looks like nothing else in a parking lot, and every one is a hybrid with all-wheel drive.
 
+[[photo:score-1]]
+[[photo:score-2]]
+
 ## How it drives
 
 There are 2 powertrains, and they make 2 very different cars. The XLE and Limited use a 2.5-liter 4-cylinder with an electric motor at each axle, for 236 hp through a CVT. Toyota claims 0 to 60 mph in 7.6 seconds, and the EPA rates it at 41 mpg combined (42 city, 41 highway), remarkable for a car this size. It's calm, quiet and comfort-tuned, and it runs on regular fuel.

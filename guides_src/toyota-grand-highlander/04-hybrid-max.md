@@ -10,6 +10,8 @@ stats: 362 hp = Combined system output | 5.6 sec = 0–60 mph (Car and Driver) |
 ---
 The Hybrid MAX turns the Grand Highlander into a 3-row family crossover that's genuinely fast. It uses hybrid power for performance first and economy second, and the result is the quickest Grand Highlander by a wide margin, and the most expensive.
 
+[[photo:score-3]]
+
 ## What you get
 
 The Hybrid MAX combines the 2.4-liter turbo 4-cylinder from the gas model with an electric motor at the front and a powerful electric rear axle. Together they make 362 hp and 400 lb-ft of torque. Unlike the regular Hybrid, it doesn't use a CVT. Power reaches the front wheels through a 6-speed automatic, and the rear motor drives the back wheels, so every Hybrid MAX has full-time all-wheel drive.

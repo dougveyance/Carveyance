@@ -10,6 +10,8 @@ stats: 338 hp = Combined output, 2 motors | 287 miles = EPA range, SE on 18-inch
 ---
 The gas C-HR left the US after 2022, and for 2026 Toyota brought the name back on an electric crossover. The 2026 C-HR shares its platform and its 74.7 kWh battery with the bZ and bZ Woodland, but it's Toyota's smallest electric car, and every one has 2 motors and all-wheel drive. It went on sale in March 2026.
 
+[[photo:score-3]]
+
 ## How it drives
 
 The front and rear motors make 338 hp combined. Toyota claims 0 to 60 mph in 4.9 seconds, and Edmunds' test car matched that exactly, while Car and Driver reported an even quicker run. That's far quicker than the 11-second gas C-HR. Paddles on the steering wheel let you choose from 4 levels of regenerative braking, but there's no one-pedal driving mode: you still use the brake pedal to stop.

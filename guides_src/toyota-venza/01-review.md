@@ -10,6 +10,8 @@ stats: 219 hp = Combined power | 39 mpg = EPA combined | 28.8 cu ft = Cargo, beh
 ---
 The Venza is what happens when Toyota takes a sensible formula and dresses it for dinner. It shares its platform, its wheelbase and its hybrid system with the RAV4 Hybrid, then hides them under a long, sloping body and a cabin with softer surfaces and fewer hard edges. Toyota sold it only as a hybrid, every one has all-wheel drive, and it lasted just 4 model years. The Crown Signia took its place for 2025.
 
+[[photo:score-1]]
+
 ## How it drives
 
 Every Venza uses a 2.5-liter 4-cylinder and 3 electric motors, one of which drives the rear wheels, for 219 hp combined. That's the same output as the RAV4 Hybrid. It's adequately quick rather than fast: Edmunds measured 0 to 60 mph in 7.6 seconds. Push hard and the engine drones the way Toyota hybrids do. Drive it gently and it's hushed and smooth, slipping between electric and gas power without fuss.

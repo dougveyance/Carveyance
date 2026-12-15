@@ -10,6 +10,9 @@ stats: 169 hp = Gas (hybrid 196) | 42 mpg = EPA combined, hybrid | 1,500 lb = To
 ---
 The Corolla Cross is what happens when Toyota takes its most sensible car and gives it more ground clearance, a taller seat and a hatch. The result isn't exciting, but it is useful, efficient and easy to own, which is exactly why people buy it.
 
+[[photo:score-1]]
+[[photo:score-2]]
+
 ## What it is
 
 The Corolla Cross shares its platform with the Corolla and sits between the smaller C-HR and the bigger RAV4. Corolla Crosses for the US are built by Mazda Toyota Manufacturing, a joint venture plant in Huntsville, Alabama, that opened with the capacity to build up to 150,000 Corolla Crosses a year.

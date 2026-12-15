@@ -175,14 +175,24 @@ def slugify(s):
     return re.sub(r"[^a-z0-9]+", "-", s.lower()).strip("-")
 
 
+def photo_file(g, slot):
+    """The slot's filename on disk: .png if it exists, else .jpg.
+    Scorecards and other flat graphics are PNG; photographs stay JPEG."""
+    base = os.path.join(OUT, g["id"], "img", slot)
+    for ext in (".png", ".jpg"):
+        if os.path.exists(base + ext):
+            return slot + ext
+    return slot + ".jpg"
+
+
 def photo_path(g, slot):
-    return os.path.join(OUT, g["id"], "img", slot + ".jpg")
+    return os.path.join(OUT, g["id"], "img", photo_file(g, slot))
 
 
 def photo_html(g, slot, hero=False):
     p = (g.get("photos") or {}).get(slot, {})
     if os.path.exists(photo_path(g, slot)):
-        src = f"/fitdrive/guides/{g['id']}/img/{slot}.jpg"
+        src = f"/fitdrive/guides/{g['id']}/img/{photo_file(g, slot)}"
         bits = [esc(p["caption"]) + "." if p.get("caption") else "", "Photo: " + esc(p["credit"]) if p.get("credit") else ""]
         if p.get("page"):
             # a Wikimedia Commons photo: credit the photographer, link the file page and the license

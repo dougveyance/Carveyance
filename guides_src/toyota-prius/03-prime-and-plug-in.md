@@ -10,6 +10,9 @@ stats: 44 miles = Electric range, 2023 and later SE (EPA) | 220 hp = 2023 and la
 ---
 The plug-in Prius gives you 2 cars in one. On a full charge it drives on electricity alone, and when the battery runs down it carries on as a regular Prius, with no range anxiety and no need to plan your trip around chargers. Toyota called it the Prius Prime from 2017 to 2024 and renamed it the Prius Plug-in Hybrid for 2025. There are 2 very different generations, and the newer one is much better.
 
+[[photo:score-5]]
+[[photo:score-6]]
+
 ## 2017–2022: the first Prime
 
 The first Prime used the regular Prius's 121-hp powertrain with an 8.8 kWh lithium-ion battery, good for an EPA-rated 25 miles on electricity and 133 MPGe. Once the battery is depleted, it's rated at 54 mpg combined, a little better than the regular car. It looked different from the regular Prius, with its own nose and tail, and the Premium and Advanced grades had a tablet-like 11.6-inch touchscreen. It wasn't quick: Car and Driver tested all 3 grades in hybrid mode and none reached 60 mph in less than 10 seconds.

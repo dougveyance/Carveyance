@@ -5,6 +5,7 @@ title: The First Question, and the Biggest
 seo: Chevrolet Spark Manual vs CVT: Which to Buy Used, Transmission Service, What to Test
 kicker: 7.3 against 6.9 — the largest gap any single option makes to a Spark
 dek: Do not assume an ordinary drain-and-fill procedure suits every unit. Consult the model-specific GM guidance.
+photo: ch2-hero
 stats: 7.3 = the manual's Carveyance score | 6.9 = the CVT's | 0.4 = the gap | 33 mpg = both, combined
 ---
 [[chart:gearbox]]

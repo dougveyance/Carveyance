@@ -5,6 +5,7 @@ title: Understand What Is Covered
 seo: Chevrolet Volt BECM Special Coverage N232432680, Charging Test, Shift to Park, 7.2 kW Charger
 kicker: Special coverage N232432680 · the mandatory charging test · Shift to Park
 dek: A generic claim of a "15-year battery warranty" is too broad and can mislead a buyer.
+photo: ch2-hero
 stats: N232432680 = the BECM special coverage number | 2016–2018 = the model years it generally covers | 15 yr / 150,000 mi = its usual limit | 2019 = not automatically included
 ---
 GM issued special coverage **N232432680** for the battery energy control module on certain 2016–2018 Volts, generally extending coverage for the described condition to 15 years or 150,000 miles from the original in-service date.

@@ -5,6 +5,7 @@ title: A Parking Space as a Design Brief
 seo: Chevrolet Spark Review: 98 hp, 143 Inches Long, LS vs LT vs ACTIV, What It Is Actually For
 kicker: 2016–2022 · 143.1 inches · 98 horsepower · four seats
 dek: The engine is not secretly quick, and the Spark is more honest for not pretending otherwise.
+photo: ch1-hero
 stats: 98 hp = at 6,200 rpm | 94 lb-ft = at 4,400 rpm | 143.1 in = overall length | 2 configurations = scored in this chapter
 ---
 There is serious discipline in extracting useful cabin space from a 93.9-inch wheelbase. The Spark looks playful rather than serious, and that is a disguise for a fairly rigorous piece of packaging.

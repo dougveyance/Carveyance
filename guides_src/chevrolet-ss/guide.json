@@ -76,6 +76,30 @@
     },
     "score-2": {
       "alt": "Carveyance scorecard: Chevrolet SS 2017 LS3 6-speed automatic scores 7.9 out of 10, rated good"
+    },
+    "hub-hero": {
+      "credit": "Chevrolet",
+      "alt": "A blue Chevrolet SS photographed front three-quarter on a tree-lined road"
+    },
+    "ch1-hero": {
+      "credit": "Chevrolet",
+      "alt": "A blue Chevrolet SS head-on on a tree-lined road, showing the restrained grille that hides the LS3"
+    },
+    "ch1-exhaust": {
+      "credit": "Chevrolet",
+      "alt": "The quad exhaust outlets under the rear bumper of a blue Chevrolet SS"
+    },
+    "ch2-hero": {
+      "credit": "Chevrolet",
+      "alt": "The drilled aluminum pedals in the footwell of a Chevrolet SS"
+    },
+    "ch3-hero": {
+      "credit": "Chevrolet",
+      "alt": "The 6.2-liter LS3 V8 in the engine bay of a Chevrolet SS"
+    },
+    "ch1-parked": {
+      "credit": "Chevrolet",
+      "alt": "A red Chevrolet SS parked rear three-quarter outside a mid-century building, palms behind it"
     }
   },
   "find": {

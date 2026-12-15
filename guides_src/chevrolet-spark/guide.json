@@ -94,6 +94,22 @@
     },
     "score-2": {
       "alt": "Carveyance scorecard: Chevrolet Spark 2017–22 1.4 CVT scores 6.9 out of 10, rated competent, with compromises"
+    },
+    "hub-hero": {
+      "credit": "Chevrolet",
+      "alt": "A teal Chevrolet Spark travelling along a city street past brick buildings"
+    },
+    "ch1-hero": {
+      "credit": "Chevrolet",
+      "alt": "A red Chevrolet Spark parked in a narrow courtyard under strung lights at dusk"
+    },
+    "ch2-hero": {
+      "credit": "Chevrolet",
+      "alt": "A silver Chevrolet Spark ACTIV parked outside a cafe with diners at tables behind it"
+    },
+    "ch3-hero": {
+      "credit": "Chevrolet",
+      "alt": "A silver Chevrolet Spark ACTIV at the curb outside a brick storefront"
     }
   },
   "find": {

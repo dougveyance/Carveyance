@@ -102,6 +102,26 @@
     },
     "score-2": {
       "alt": "Carveyance scorecard: Chevrolet Volt 2019 1.5 PHEV scores 7.8 out of 10, rated good"
+    },
+    "hub-hero": {
+      "credit": "Chevrolet",
+      "alt": "A red Chevrolet Volt photographed front three-quarter under a broken sky"
+    },
+    "hub-wide": {
+      "credit": "Chevrolet",
+      "alt": "A red Chevrolet Volt in profile travelling along a park road"
+    },
+    "ch1-hero": {
+      "credit": "Chevrolet",
+      "alt": "A silver Chevrolet Volt on a curving road with the Golden Gate Bridge behind it"
+    },
+    "ch2-hero": {
+      "credit": "Chevrolet",
+      "alt": "A silver Chevrolet Volt parked at an overlook with the San Francisco skyline beyond"
+    },
+    "ch3-hero": {
+      "credit": "Chevrolet",
+      "alt": "A red Chevrolet Volt parked front three-quarter with hills behind it"
     }
   },
   "find": {

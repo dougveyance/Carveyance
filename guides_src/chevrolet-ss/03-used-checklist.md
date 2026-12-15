@@ -5,6 +5,7 @@ title: Start With the Paperwork
 seo: Used Chevrolet SS Checklist: VIN Recalls, Magnetic Ride Control, LS3 Inspection, What to Pay
 kicker: Every example is now at least a 2017 car · Australian parts · a specialist inspection
 dek: The car's Australian origins make incomplete collision repairs and missing trim more consequential than they might appear.
+photo: ch3-hero
 stats: 2017 = the last model year, so every car is at least that old | 17 = digits in the VIN you must check | 4 = systems that cost real money if neglected
 ---
 The last model-year SS is a 2017 car, so every example deserves a full history rather than a casual glance at the odometer.
@@ -18,6 +19,8 @@ Verify VIN, title, collision and theft history, service records, and whether the
 **On an automatic,** insist on smooth engagements and shifts when hot, and ask for transmission fluid history.
 
 Neither gearbox should be assumed healthy because a brief test drive feels fine. Look for leaks around the engine and differential, inspect cooling components, and listen for unusual belt, bearing or valve-train noise. A stock LS3 is robust in concept, but maintenance and modifications determine the actual car in front of you.
+
+[[photo:ch1-exhaust]]
 
 ## Suspension, tires and brakes
 

@@ -5,6 +5,7 @@ title: The Cleverness Was Never Just the Battery
 seo: Chevrolet Volt Review: 53 Miles Electric, 42 MPG, Voltec Drivetrain, Hatchback Practicality
 kicker: 2016–2019 · 53 EPA miles · then 42 mpg · 420 miles in total
 dek: It made electrified transportation remarkably easy to live with, and asked nobody to change their plans.
+photo: ch1-hero
 stats: 53 mi = EPA electric range | 42 mpg = EPA combined on gasoline | 420 mi = total range | 2 configurations = scored in this chapter
 ---
 In the 2017–2019 window the Volt offered an EPA-rated 53 miles of electric travel — enough to cover many owners' routine days without starting the engine.

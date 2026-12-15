@@ -5,6 +5,7 @@ title: The Manual Matters, But So Does Condition
 seo: Chevrolet SS Manual vs Automatic: Tremec TR6060, Hydra-Matic, Which to Buy Used
 kicker: Tremec TR6060 against the Hydra-Matic — and why rarity should not settle it
 dek: A careful automatic with documented maintenance can provide a better ownership experience than a manual car that has endured years of clutch abuse, unrecorded modifications and track sessions.
+photo: ch2-hero
 stats: 8.0 = the manual's Carveyance score | 7.9 = the automatic's | 0.1 = the gap | 4.5 vs 4.7 sec = 0–60, tested against claimed
 ---
 The six-speed manual is the enthusiast's obvious trophy. Rarity alone should not settle a purchase.

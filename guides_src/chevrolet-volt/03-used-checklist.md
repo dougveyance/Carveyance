@@ -5,6 +5,7 @@ title: The Fewest Unanswered Questions
 seo: Used Chevrolet Volt Checklist: Pre-Purchase Inspection, Regenerative Brake Corrosion, VIN Recalls
 kicker: Evaluate the car, not the model year · the Volt rewards detail and punishes guesswork
 dek: For most buyers a well-maintained 2017–2018 with documented BECM status, or a well-documented 2019 with the desired charging equipment, can be sensible.
+photo: ch3-hero
 stats: 0 = automatic "best years" | 2 = configurations scored in this guide | 1 = qualified high-voltage technician you need
 ---
 Evaluate the specific vehicle rather than awarding an automatic "best year." Both configurations in this guide score within 0.2 of each other, and the difference between two individual cars will be far larger than that.

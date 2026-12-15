@@ -5,6 +5,7 @@ title: A Car Hiding in Plain Sight
 seo: Chevrolet SS Review: 415-hp LS3 Sedan, Magnetic Ride Control, Brembo Brakes, Holden Origins
 kicker: 2014–2017 · 6.2-liter LS3 · rear drive · four real doors
 dek: Where so many performance cars announce themselves from three blocks away, the SS made its introduction at full throttle.
+photo: ch1-hero
 stats: 415 hp = at 5,900 rpm | 415 lb-ft = at 4,600 rpm | 4.5 sec = 0–60 mph, tested | 2 configurations = scored in this chapter
 ---
 The Chevrolet SS might be the most accomplished case of automotive camouflage sold in America during 2017. A four-door Chevrolet with a restrained grille, a sensible cabin, and enough visual modesty to disappear into an office parking garage concealed a 415-horsepower, 6.2-liter LS3 V8. It was an Australian Holden Commodore in American clothing, and its short US life ended with the closure of Holden's local manufacturing operations.
@@ -17,6 +18,8 @@ Unlike a coupe with two nominal rear seats, this was a real sedan with genuine s
 
 [[photo:score-1]]
 [[photo:score-2]]
+
+[[photo:ch1-parked]]
 
 ## Australian origins and real ownership
 

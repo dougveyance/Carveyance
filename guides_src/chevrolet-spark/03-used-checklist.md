@@ -5,6 +5,7 @@ title: What City Life Does to a Car
 seo: Used Chevrolet Spark Checklist: Curb Damage, CVT Test, Trim Sheet, VIN Recalls
 kicker: Curb impacts · cold starts · trim sheets that do not match the car
 dek: A car that spent all its life in short urban trips may have low mileage but plenty of cold starts and stop-and-go wear.
+photo: ch3-hero
 stats: 4 = areas curb damage shows up first | 1 = VIN you must check, not a model-year claim | 2 = configurations scored in this guide
 ---
 Inspect tires, wheels, front suspension, wheel bearings and steering for evidence of repeated curb impacts. On a car this small, used this way, that is where the money hides.

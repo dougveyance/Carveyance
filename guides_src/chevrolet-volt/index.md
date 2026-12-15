@@ -35,6 +35,8 @@ That second number is the whole argument. The Volt is not simply an EV with emer
 
 - **Think twice if** you cannot charge at home. The concept depends on plugging in most nights, and without that the Volt is a heavy 42-mpg hybrid.
 
+[[photo:hub-wide]]
+
 ## A strong idea with a complicated afterlife
 
 GM ended Volt production in 2019, leaving the existing fleet dependent on increasingly specialized knowledge of high-voltage electronics. That is the essential used-car tension. The driving concept remains brilliant for owners who can charge at home, and the low fuel consumption is still an advantage. Yet a failed battery-control component or a difficult-to-diagnose electrical fault can eclipse several years of fuel savings. Service access and credible diagnostic history must be part of the buying decision.

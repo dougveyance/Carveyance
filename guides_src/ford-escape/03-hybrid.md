@@ -10,6 +10,9 @@ stats: 2005 = first hybrid SUV on the US market | 122,850 = hybrids sold through
 ---
 The most important Escape ever built had no V6 and no badge drama. The 2005 Escape Hybrid was Ford's first hybrid-electric vehicle of any kind, and the first hybrid SUV offered in the US by any manufacturer — a 2.3 Atkinson-cycle engine, an electric motor, a CVT, 155 hp combined and 27 mpg combined in a body whose V6 version returned 18. Ford's 2004 patent-sharing accord with Toyota kept the lawyers calm, and the engineering spoke for itself.
 
+[[photo:score-7]]
+[[photo:score-8]]
+
 ## The taxi proof
 
 The durability question hanging over every early hybrid — what happens when the battery ages? — was answered by taxi fleets. New York and San Francisco put Escape Hybrids into the hardest service passenger cars see, and they routinely cleared 300,000 miles on original packs. Ford sold 122,850 hybrids through 2012, the second generation lifting combined output to 177 hp and 32 mpg. Then the 2013 redesign dropped the hybrid entirely — an 8-year gap that in hindsight looks like Ford handing the segment to the RAV4 Hybrid.

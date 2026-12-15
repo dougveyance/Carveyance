@@ -12,6 +12,8 @@ In 1989 Ford shipped a family sedan whose intake manifold belonged in a museum. 
 
 [[chart:accel]]
 
+[[photo:score-1]]
+
 ## Buying the classics
 
 **1989–91:** the one history remembers — manual only, lightest, purest. Hunt for stock cars with service records; the Yamaha engine is robust but cam-sprocket welds are the famous check on neglected examples, and interior plastics are unobtainium. Values have left beater territory for good. **1992–95:** same thrills, friendlier prices, automatic available. **1996–99 V8:** a genuine rarity — about 9,000 sold in its best year — whose camshaft-sprocket failure reputation makes documented preventive welding the single question that decides any purchase.

@@ -10,6 +10,9 @@ stats: 480 hp = GT and Rally | 3.3 sec = 0–60 mph, 2024 Rally, Car and Driver 
 ---
 The GT is the Mach-E that earns the Mustang badge in a straight line. Every one has all-wheel drive, the extended-range battery and 480 hp. The GT Performance Edition, sold for 2021–2023, raised torque from 600 to 634 lb-ft. From 2024 the Rally joined the range: a GT tuned for gravel and rough roads, with 700 lb-ft. On the 2026 GT, the GT Performance Upgrade brings it to 700 lb-ft as well.
 
+[[photo:score-4]]
+[[photo:score-5]]
+
 ## How quick they are
 
 [[chart:accel-gt]]

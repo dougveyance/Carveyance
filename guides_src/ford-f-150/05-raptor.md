@@ -10,6 +10,10 @@ stats: 720 hp = Raptor R, 2024 on | 3.6 sec = 0–60, Raptor R, as tested | 120 
 ---
 In 2010, Ford's Special Vehicle Team sold a warranty on a truck built to cross deserts at highway speed, and invented a segment. The SVT Raptor was 7 inches wider than a standard F-150, rode on Fox internal-bypass shocks and 35-inch tires, and from 2011 carried a 411-hp 6.2 V8. Nothing else like it existed; everything like it since, from the Ram TRX to the TRD Pros and ZR2s, exists because of it.
 
+[[photo:score-13]]
+[[photo:score-14]]
+[[photo:score-15]]
+
 ## 3 generations, 3 characters
 
 The 2010–2014 original is the analog one: leaf springs out back, the big V8 up front, period tests in the mid-6s to 60. It is also the cheapest entry into the badge, and clean ones are already appreciating. The 2017–2020 second generation went aluminum and turbocharged, a 450-hp 3.5 EcoBoost High Output and the 10-speed; MotorTrend ran a SuperCab to 60 in 5.2 seconds, and purists who mourned the V8 sound went quiet somewhere around the second whoop section. The 2021-on third generation re-engineered the rear end with coil springs and a 5-link axle, 13 inches of rear travel, available 37-inch tires, and a speed limiter raised from 107 to 120 mph. It lands jumps the way the marketing photos promise.

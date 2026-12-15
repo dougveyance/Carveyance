@@ -389,6 +389,24 @@
     "ch7-hero": {
       "credit": "Ford",
       "alt": "2025 Ford Expedition interior with the 24-inch panoramic display"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard: Ford Expedition 2025–2026 3.5L EcoBoost scores 7.6 out of 10, rated good"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard: Ford Expedition 2025–2026 Tremor / high-output scores 7.6 out of 10, rated good"
+    },
+    "score-3": {
+      "alt": "Carveyance scorecard: Ford Expedition 2018–2020 3.5L EcoBoost scores 7.2 out of 10, rated good"
+    },
+    "score-4": {
+      "alt": "Carveyance scorecard: Ford Expedition 2021–2024 3.5L EcoBoost scores 7.6 out of 10, rated good"
+    },
+    "score-5": {
+      "alt": "Carveyance scorecard: Ford Expedition 2022–2024 Timberline / high-output scores 7.5 out of 10, rated good"
+    },
+    "score-6": {
+      "alt": "Carveyance scorecard: Ford Expedition 2017 3.5L EcoBoost scores 7.1 out of 10, rated good"
     }
   },
   "find": {

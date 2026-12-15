@@ -298,6 +298,21 @@
     "ch5-sv300t": {
       "credit": "Ford",
       "alt": "Two Maverick SV300T trucks on a racetrack, blue leading gray"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard: Ford Maverick 2022–2024 hybrid FWD scores 7.8 out of 10, rated good"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard: Ford Maverick 2022–2024 EcoBoost scores 7.7 out of 10, rated good"
+    },
+    "score-3": {
+      "alt": "Carveyance scorecard: Ford Maverick 2025–2026 hybrid FWD/AWD scores 8.1 out of 10, rated excellent"
+    },
+    "score-4": {
+      "alt": "Carveyance scorecard: Ford Maverick 2025–2026 EcoBoost AWD / Tremor scores 7.8 out of 10, rated good"
+    },
+    "score-5": {
+      "alt": "Carveyance scorecard: Ford Maverick 2025–2026 Lobo scores 7.8 out of 10, rated good"
     }
   },
   "find": {

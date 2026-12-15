@@ -344,6 +344,51 @@
       "license": "CC BY-SA 4.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
       "alt": "A 2018 Ford F-150 XLT crew cab, the thirteenth generation"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard: Ford F-150 2021–2023 3.3L naturally aspirated V6 scores 7.2 out of 10, rated good"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard: Ford F-150 2021–2026 2.7L EcoBoost scores 7.8 out of 10, rated good"
+    },
+    "score-3": {
+      "alt": "Carveyance scorecard: Ford F-150 2021–2026 3.5L EcoBoost scores 7.8 out of 10, rated good"
+    },
+    "score-4": {
+      "alt": "Carveyance scorecard: Ford F-150 2021–2026 5.0L V8 scores 7.7 out of 10, rated good"
+    },
+    "score-5": {
+      "alt": "Carveyance scorecard: Ford F-150 2021–2026 3.5L PowerBoost hybrid scores 7.8 out of 10, rated good"
+    },
+    "score-6": {
+      "alt": "Carveyance scorecard: Ford F-150 2017 3.5L naturally aspirated V6 scores 7.0 out of 10, rated good"
+    },
+    "score-7": {
+      "alt": "Carveyance scorecard: Ford F-150 2018–2020 3.3L naturally aspirated V6 scores 7.2 out of 10, rated good"
+    },
+    "score-8": {
+      "alt": "Carveyance scorecard: Ford F-150 2017–2020 2.7L EcoBoost scores 7.5 out of 10, rated good"
+    },
+    "score-9": {
+      "alt": "Carveyance scorecard: Ford F-150 2017–2020 3.5L EcoBoost scores 7.3 out of 10, rated good"
+    },
+    "score-10": {
+      "alt": "Carveyance scorecard: Ford F-150 2017 5.0L V8 scores 7.4 out of 10, rated good"
+    },
+    "score-11": {
+      "alt": "Carveyance scorecard: Ford F-150 2018–2020 5.0L V8 scores 7.2 out of 10, rated good"
+    },
+    "score-12": {
+      "alt": "Carveyance scorecard: Ford F-150 2018–2021 3.0L Power Stroke diesel scores 7.3 out of 10, rated good"
+    },
+    "score-13": {
+      "alt": "Carveyance scorecard: Ford F-150 2017–2020 Raptor / high-output 3.5L scores 7.4 out of 10, rated good"
+    },
+    "score-14": {
+      "alt": "Carveyance scorecard: Ford F-150 2021–2026 Raptor 3.5L HO scores 7.7 out of 10, rated good"
+    },
+    "score-15": {
+      "alt": "Carveyance scorecard: Ford F-150 2023–2026 Raptor R 5.2L supercharged V8 scores 7.6 out of 10, rated good"
     }
   },
   "find": {

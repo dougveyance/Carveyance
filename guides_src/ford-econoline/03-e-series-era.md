@@ -14,6 +14,9 @@ For today's used buyer the era sorts by engine. The 4.6 is adequate and thrifty-
 
 [[chart:mpg]]
 
+[[photo:score-1]]
+[[photo:score-2]]
+
 ## Buying one now
 
 Fleet provenance is gold: a dealer-serviced E-250 with records beats a cheaper mystery van every time. Check frame and rockers for rust, ball joints and brake lines on anything northern, transmission service on the 4R70W/4R75 and TorqShift, and every recall closed out. Wagons need the seats and belts all present and functional, and 15-passenger examples deserve respect — load them evenly, keep the tires fresh and correctly inflated, and leave the roof rack empty; their rollover history is why the government wrote guidance about them.

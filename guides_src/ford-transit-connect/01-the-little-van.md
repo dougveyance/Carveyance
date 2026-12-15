@@ -14,6 +14,9 @@ The import route made it a legend. The 1963 "chicken tax" puts a 25% tariff on i
 
 [[chart:power]]
 
+[[photo:score-1]]
+[[photo:score-2]]
+
 ## Buying one now
 
 These are now 13-to-17-year-old work tools, and most led hard lives. The 2.0 Duratec and 4F27E automatic are genuinely durable — both served years in the Focus — so the checklist is condition, not catastrophe: rust along the rockers, doors and rear arches in salt states, sliding-door rollers, sagging rear doors, and whatever the previous trade bolted through the floor. Interiors are vinyl and hose-out simple. Parts are cheap, mechanics are unintimidated, and $4,000–$7,000 buys a sound one almost anywhere.

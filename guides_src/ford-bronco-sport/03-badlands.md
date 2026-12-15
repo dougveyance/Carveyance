@@ -10,6 +10,9 @@ stats: 250 hp = Power, 2025–2026 | 5.9 sec = 0–60 mph, 2021, Car and Driver 
 ---
 A used Bronco Sport Big Bend and a Badlands share a silhouette, not a driving experience. If steep or loose surfaces are a regular part of your life, the Badlands is the one to look at. Other Bronco Sports are capable on maintained dirt roads and in snow on the right tires, but that doesn't make them interchangeable with it.
 
+[[photo:score-3]]
+[[photo:score-4]]
+
 ## What's different underneath
 
 The Badlands has the 2.0-liter turbo 4-cylinder, rated at 245 hp for 2021–2024 and 250 hp from 2025, with the 8-speed automatic. It also has Ford's Advanced 4x4 with a twin-clutch rear drive unit, which can lock the rear wheels together like a locking differential and send torque to either side. The other trims use a simpler system shared with the Escape. The Badlands adds more off-road drive modes and, from 2025, could be ordered with a Sasquatch Package for still more hardware.

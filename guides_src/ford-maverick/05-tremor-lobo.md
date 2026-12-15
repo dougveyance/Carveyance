@@ -10,6 +10,8 @@ stats: 6.0 sec = 0–60 mph, 2023 Tremor, Car and Driver | 5.8 sec = 0–60 mph,
 ---
 The Tremor and the Lobo point in opposite directions. The Tremor is for owners who value off-road geometry, traction hardware and underbody protection. The Lobo is a street truck: lower, firmer and quicker on a back road. Both make the Maverick a more specialized choice, and neither should be bought just because the badge sounds adventurous.
 
+[[photo:score-5]]
+
 ## Tremor
 
 Ford announced the Tremor on August 1, 2022, as an off-road package for 2023 EcoBoost Mavericks with all-wheel drive. It borrows the Bronco Sport Badlands' twin-clutch rear drive unit, which can lock the rear wheels together, and adds off-road suspension, more ground clearance, skid plates and all-terrain tires. For 2025 the Tremor became its own model rather than a package. Car and Driver ran a 2023 Tremor to 60 mph in 6.0 seconds. The EPA rated the 2023–2024 Tremor at 21 mpg combined and the 2025–2026 Tremor at 23.

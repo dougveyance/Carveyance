@@ -38256,7 +38256,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive",
   "gearbox": "4-speed automatic",
   "specsFor": "1996 Savana 1500, 5.7 V8",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/gmc-savana/",
+   "title": "The GMC Savana Buyer's Guide"
+  },
   "shop": null,
   "hp": 245,
   "kg": 2105,
@@ -38321,7 +38324,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive; AWD on the 1500 until 2014",
   "gearbox": "4-, 6- and latterly 8-speed automatics",
   "specsFor": "2026 Savana 2500 Cargo, 4.3 V6",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/gmc-savana/",
+   "title": "The GMC Savana Buyer's Guide"
+  },
   "shop": {
    "cargurus": "d114"
   },

@@ -63136,7 +63136,12 @@ const CARS = [
       "GMC Savana 1996",
       "Savana GMT600",
       "Savana 7.4"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/gmc-savana/",
+      "title": "The GMC Savana Buyer's Guide",
+      "blurb": "The 2500, the 3500, and the 3500 and 4500 cutaways, with the weight classes, the engine changes nobody advertises, and the used checklist, in 6 chapters."
+    }
   },
   {
     "id": "gmc-savana-facelift",
@@ -63320,7 +63325,12 @@ const CARS = [
       "Savana 2500",
       "Savana cutaway",
       "Savana L8T"
-    ]
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/gmc-savana/",
+      "title": "The GMC Savana Buyer's Guide",
+      "blurb": "The 2500, the 3500, and the 3500 and 4500 cutaways, with the weight classes, the engine changes nobody advertises, and the used checklist, in 6 chapters."
+    }
   },
   {
     "id": "gmc-jimmy-k5",

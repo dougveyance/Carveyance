@@ -1,0 +1,270 @@
+{
+  "id": "gmc-savana",
+  "make": "GMC",
+  "model": "Savana",
+  "years": "2017–2026",
+  "byline": "Douglas James",
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "cars": [
+    "gmc-savana-facelift",
+    "gmc-savana-gmt600"
+  ],
+  "shop": {
+    "cargurus": "d114"
+  },
+  "chapters": [
+    "savana-2500",
+    "savana-3500",
+    "cutaway-3500",
+    "cutaway-4500",
+    "engines",
+    "used-checklist"
+  ],
+  "series": {
+    "w25": {
+      "name": "2500",
+      "color": "#9aa5b1"
+    },
+    "w35": {
+      "name": "3500",
+      "color": "#2E6E96"
+    },
+    "w3c": {
+      "name": "3500 Cutaway",
+      "color": "#1d7f6e"
+    },
+    "w4c": {
+      "name": "4500 Cutaway",
+      "color": "#e05c2a"
+    },
+    "p25": {
+      "name": "2500, regular wheelbase",
+      "color": "#9aa5b1"
+    },
+    "p25e": {
+      "name": "2500, extended",
+      "color": "#9aa5b1"
+    },
+    "p35": {
+      "name": "3500, regular wheelbase",
+      "color": "#2E6E96"
+    },
+    "p35e": {
+      "name": "3500, extended",
+      "color": "#2E6E96"
+    },
+    "e43": {
+      "name": "4.3L V6",
+      "color": "#9aa5b1"
+    },
+    "e66": {
+      "name": "6.6L V8",
+      "color": "#2E6E96"
+    }
+  },
+  "charts": {
+    "gvwr": {
+      "n": 1,
+      "title": "The weight-class staircase",
+      "sub": "Maximum 2026 GVWR by body. This, not the badge, is what a buyer is actually choosing.",
+      "source": "GMC specifications",
+      "bars": [
+        [
+          "w25",
+          8600,
+          "8,600 lb"
+        ],
+        [
+          "w35",
+          9900,
+          "9,900 lb"
+        ],
+        [
+          "w3c",
+          12300,
+          "12,300 lb"
+        ],
+        [
+          "w4c",
+          14200,
+          "14,200 lb"
+        ]
+      ]
+    },
+    "payload": {
+      "n": 2,
+      "title": "Maximum cargo payload",
+      "sub": "2026 figures. Racks, shelving, passengers, fuel and equipment all come out of these.",
+      "source": "GMC specifications",
+      "bars": [
+        [
+          "p25e",
+          3060,
+          "3,060 lb"
+        ],
+        [
+          "p25",
+          3280,
+          "3,280 lb"
+        ],
+        [
+          "p35e",
+          4090,
+          "4,090 lb"
+        ],
+        [
+          "p35",
+          4280,
+          "4,280 lb"
+        ]
+      ]
+    },
+    "power": {
+      "n": 3,
+      "title": "Two engines, one decision",
+      "sub": "The 2026 pair. The 6.0 V8 gave way to the 6.6 for 2021; the 2.8 Duramax left after 2022.",
+      "source": "GMC specifications",
+      "bars": [
+        [
+          "e43",
+          276,
+          "276 hp"
+        ],
+        [
+          "e66",
+          401,
+          "401 hp"
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hub-hero": {
+      "credit": "GMC",
+      "alt": "A silver GMC Savana Passenger van photographed front three-quarter against a city skyline at dusk"
+    },
+    "hub-rear": {
+      "credit": "GMC",
+      "alt": "A Cardinal Red GMC Savana Passenger van seen from the rear three-quarter"
+    },
+    "ch1-hero": {
+      "credit": "GMC",
+      "alt": "A silver GMC Savana Cargo van parked at a steel-frame construction site beside a welder at work"
+    },
+    "ch1-bay": {
+      "credit": "GMC",
+      "alt": "The rear doors of a white GMC Savana Cargo van open to show the empty load floor, bulkhead and roof-mounted ladder rack"
+    },
+    "ch2-hero": {
+      "credit": "GMC",
+      "alt": "Three passengers boarding a black GMC Savana Passenger van through its side door in an aircraft hangar"
+    },
+    "ch2-seats": {
+      "credit": "GMC",
+      "alt": "The seating layout of a GMC Savana Passenger van, four rows of cloth bench seats behind the front buckets"
+    },
+    "ch5-hero": {
+      "credit": "GMC",
+      "alt": "A silver GMC Savana photographed from overhead travelling along a curving road"
+    },
+    "ch6-hero": {
+      "credit": "GMC",
+      "alt": "A white GMC Savana Cargo van with its side door open showing installed shelving loaded with tools"
+    },
+    "ch6-dash": {
+      "credit": "GMC",
+      "alt": "The dashboard and steering wheel of a GMC Savana, with its simple instrument cluster and center touchscreen"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard: Savana 2500 2017 4.8L V8 (where equipped) scores 6.5 out of 10, rated competent, with compromises"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard: Savana 2500 2017–2022 2.8L Duramax (eligible builds) scores 6.6 out of 10, rated competent, with compromises"
+    },
+    "score-3": {
+      "alt": "Carveyance scorecard: Savana 2500 2018–2023 4.3L V6 scores 6.8 out of 10, rated competent, with compromises"
+    },
+    "score-4": {
+      "alt": "Carveyance scorecard: Savana 2500 2024–2026 4.3L V6 scores 6.8 out of 10, rated competent, with compromises"
+    },
+    "score-5": {
+      "alt": "Carveyance scorecard: Savana 2500 2017–2020 6.0L V8 scores 6.8 out of 10, rated competent, with compromises"
+    },
+    "score-6": {
+      "alt": "Carveyance scorecard: Savana 2500 2021–2023 6.6L V8 scores 7.0 out of 10, rated good"
+    },
+    "score-7": {
+      "alt": "Carveyance scorecard: Savana 2500 2024–2026 6.6L V8 scores 7.0 out of 10, rated good"
+    },
+    "score-8": {
+      "alt": "Carveyance scorecard: Savana 3500 2017 4.8L V8 (where equipped) scores 6.5 out of 10, rated competent, with compromises"
+    },
+    "score-9": {
+      "alt": "Carveyance scorecard: Savana 3500 2017–2022 2.8L Duramax (eligible builds) scores 6.6 out of 10, rated competent, with compromises"
+    },
+    "score-10": {
+      "alt": "Carveyance scorecard: Savana 3500 2018–2023 4.3L V6 scores 6.7 out of 10, rated competent, with compromises"
+    },
+    "score-11": {
+      "alt": "Carveyance scorecard: Savana 3500 2024–2026 4.3L V6 scores 6.8 out of 10, rated competent, with compromises"
+    },
+    "score-12": {
+      "alt": "Carveyance scorecard: Savana 3500 2017–2020 6.0L V8 scores 6.8 out of 10, rated competent, with compromises"
+    },
+    "score-13": {
+      "alt": "Carveyance scorecard: Savana 3500 2021–2023 6.6L V8 scores 7.0 out of 10, rated good"
+    },
+    "score-14": {
+      "alt": "Carveyance scorecard: Savana 3500 2024–2026 6.6L V8 scores 7.0 out of 10, rated good"
+    },
+    "score-15": {
+      "alt": "Carveyance scorecard: Savana 3500 Cutaway 2017–2020 6.0L V8 scores 6.7 out of 10, rated competent, with compromises"
+    },
+    "score-16": {
+      "alt": "Carveyance scorecard: Savana 3500 Cutaway 2018–2023 4.3L V6 (selected applications) scores 6.5 out of 10, rated competent, with compromises"
+    },
+    "score-17": {
+      "alt": "Carveyance scorecard: Savana 3500 Cutaway 2021–2023 6.6L V8 scores 6.9 out of 10, rated competent, with compromises"
+    },
+    "score-18": {
+      "alt": "Carveyance scorecard: Savana 3500 Cutaway 2024–2026 4.3L V6 (selected 139-in) scores 6.6 out of 10, rated competent, with compromises"
+    },
+    "score-19": {
+      "alt": "Carveyance scorecard: Savana 3500 Cutaway 2024–2026 6.6L V8 scores 6.9 out of 10, rated competent, with compromises"
+    },
+    "score-20": {
+      "alt": "Carveyance scorecard: Savana 4500 Cutaway 2017–2020 6.0L V8 scores 6.7 out of 10, rated competent, with compromises"
+    },
+    "score-21": {
+      "alt": "Carveyance scorecard: Savana 4500 Cutaway 2021–2023 6.6L V8 scores 6.9 out of 10, rated competent, with compromises"
+    },
+    "score-22": {
+      "alt": "Carveyance scorecard: Savana 4500 Cutaway 2024–2026 6.6L V8 scores 6.9 out of 10, rated competent, with compromises"
+    }
+  },
+  "find": {
+    "picker": [
+      {
+        "model": "Savana 2500",
+        "years": "2017–2026",
+        "ch": "savana-2500"
+      },
+      {
+        "model": "Savana 3500",
+        "years": "2017–2026",
+        "ch": "savana-3500"
+      },
+      {
+        "model": "Savana 3500 Cutaway",
+        "years": "2017–2026",
+        "ch": "cutaway-3500"
+      },
+      {
+        "model": "Savana 4500 Cutaway",
+        "years": "2017–2026",
+        "ch": "cutaway-4500"
+      }
+    ]
+  }
+}

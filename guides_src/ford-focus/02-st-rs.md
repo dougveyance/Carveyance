@@ -12,6 +12,9 @@ No cheap car ever got a better performance arc. The **SVT Focus** (2002–04) wa
 
 [[chart:power]]
 
+[[photo:score-6]]
+[[photo:score-7]]
+
 ## Shopping each one
 
 **SVT:** rare now, cheap still, and climbing. Most led hard lives; pay up for stock, documented cars and treat ratty ones as parts. The Getrag gearbox and unique suspension bits are the hunt items.

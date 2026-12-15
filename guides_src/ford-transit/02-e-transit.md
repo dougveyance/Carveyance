@@ -14,6 +14,9 @@ It drives better than any work van has a right to. Edmunds clocked 0–60 in 8.4
 
 [[chart:range]]
 
+[[photo:score-6]]
+[[photo:score-7]]
+
 ## Buying one used
 
 The math is the whole story. Off-lease 2022–23 vans with the 126-mile battery have depreciated hard — fleet EVs always do — and if your duty cycle is 60 or 80 miles a day with overnight charging, they are the cheapest cost-per-mile Transits ever sold: no oil changes, no plugs, regenerative braking that makes pads last forever. Check the battery's state of health through a Ford dealer or an OBD report, confirm the 11.3-kW AC onboard charger suits your depot or home circuit (DC fast charging peaks at a modest 115 kW — this is not a road-trip vehicle), and treat a van that spent its life DC-charging to full as worth a harder look at the health report.

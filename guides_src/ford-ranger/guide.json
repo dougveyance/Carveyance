@@ -264,6 +264,18 @@
     "ch6-hero": {
       "credit": "Ford",
       "alt": "A 2026 Ford Ranger Lariat in Desert Sand"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard: Ford Ranger 2019–2023 2.3 EcoBoost scores 7.6 out of 10, rated good"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard: Ford Ranger 2024–2026 2.3 EcoBoost scores 7.9 out of 10, rated good"
+    },
+    "score-3": {
+      "alt": "Carveyance scorecard: Ford Ranger 2024–2026 2.7 EcoBoost scores 7.9 out of 10, rated good"
+    },
+    "score-4": {
+      "alt": "Carveyance scorecard: Ford Ranger 2024–2026 Raptor 3.0 scores 8.0 out of 10, rated excellent"
     }
   },
   "find": {

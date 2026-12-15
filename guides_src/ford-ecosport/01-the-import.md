@@ -14,6 +14,9 @@ It actually sold: 54,348 in year 1, a best of 64,708 in 2019 — Ford's own rele
 
 [[chart:power]]
 
+[[photo:score-1]]
+[[photo:score-2]]
+
 ## Living with one
 
 City-sized is the whole pitch: it parks anywhere, sees over traffic, and the upright glass makes it feel bigger inside than it is. The trade is everything else — a firm ride, real noise at speed, and a 2.0 that needs a downshift and a moment's notice to pass. The chilled glovebox still lands at parties. The side door still bangs walls.

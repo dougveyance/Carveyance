@@ -14,6 +14,10 @@ A short-wheelbase cargo van launched at $22,000, about $31,300 in 2026 dollars, 
 
 [[chart:mpg]]
 
+[[photo:score-3]]
+[[photo:score-4]]
+[[photo:score-5]]
+
 ## Which one
 
 The 2019–2023 2.0 with the 8-speed is the pick for anyone covering highway miles — smoother, quieter, better equipped, and the volume year to shop is 2019's 41,598. The 1.6 EcoBoost is the enthusiast's choice and the one to inspect hardest: turbo vans want documented oil changes, and the 1.6 has a known appetite for coolant attention, so walk from any example with an unexplained low reservoir. The 2.5 is the taxi-grade constant — slower, nearly unkillable, and the engine most ex-fleet bargains carry.

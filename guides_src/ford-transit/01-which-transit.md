@@ -14,6 +14,12 @@ Engines sort cleanly by era. From 2015 to 2019 the base was an honest 275-hp 3.7
 
 [[chart:power]]
 
+[[photo:score-1]]
+[[photo:score-2]]
+[[photo:score-3]]
+[[photo:score-4]]
+[[photo:score-5]]
+
 ## Getting the combination right
 
 Buy the body for the job and the engine for the load. A low-roof 150 drives most like a car and fits most parking garages; a high-roof 250 is the delivery and conversion default; a 350 or 350HD is for heavy upfits, big passenger counts and serious towing. The EcoBoost is the one that never feels burdened — 7,500 lb of tow rating at launch and effortless mountain merges — while the base V6s are slower (figure high-8s to 60 unloaded, against the mid-7s of an EcoBoost) but simpler and cheaper to keep. The 15-seat wagon deserves a special word: it is the rare American 15-passenger van with modern stability control and crash structure, and lightly-used shuttle examples are the used market's quiet bargain.

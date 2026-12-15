@@ -10,6 +10,10 @@ stats: 480 hp = Bullitt and Mach 1 | 500 hp = Dark Horse | 815 hp = GTD | 2.8 se
 ---
 Between the GT and the Shelbys, Ford has kept a run of special Mustangs going since 2019, each with a name from the car's past. Their prices and their purposes vary enormously: a Bullitt is a GT tuned for the road and dressed to recall a film, while a GTD is a hand-finished track car that costs more than most houses. What they share is a V8 and a reason to exist beyond the spec sheet.
 
+[[photo:score-9]]
+[[photo:score-10]]
+[[photo:score-11]]
+
 ## The lineup
 
 | Model | Years | Engine | Power | Transmission | Starting price |

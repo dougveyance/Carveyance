@@ -10,6 +10,8 @@ stats: 418 hp = Power | 5.6 sec = 0–60 mph, Car and Driver | 4,500 lb = Tows u
 ---
 The Bronco Raptor isn't just a Bronco with bigger tires. Ford Performance built it for high-speed desert running as much as slow rock crawling, and almost everything that touches the ground is different. That makes it spectacularly capable. It also makes it wider, thirstier and much harder to justify as a commuter.
 
+[[photo:score-5]]
+
 ## What the Raptor adds
 
 Ford revealed it in January 2022 as a 4-door only. It has a 3.0-liter twin-turbo V6 rated at 418 hp and 440 lb-ft on premium fuel, with the 10-speed automatic, and a Baja drive mode. The frame is stronger, the axles and drive shafts are heavier-duty, the brakes come from the F-150 Raptor and the cooling was upgraded for desert heat. It rides on FOX shocks and 37-inch tires, with 13.1 inches of ground clearance, 1.6 inches more than a Bronco with the Sasquatch Package.

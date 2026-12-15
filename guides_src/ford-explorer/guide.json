@@ -294,6 +294,36 @@
     "ch7-hero": {
       "credit": "Ford",
       "alt": "2025 Ford Explorer Platinum at the water's edge"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard: Ford Explorer 2020–2022 2.3L EcoBoost scores 7.2 out of 10, rated good"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard: Ford Explorer 2023–2024 2.3L EcoBoost scores 7.5 out of 10, rated good"
+    },
+    "score-3": {
+      "alt": "Carveyance scorecard: Ford Explorer 2020–2023 3.3L Hybrid scores 7.2 out of 10, rated good"
+    },
+    "score-4": {
+      "alt": "Carveyance scorecard: Ford Explorer 2025–2026 2.3L EcoBoost scores 7.5 out of 10, rated good"
+    },
+    "score-5": {
+      "alt": "Carveyance scorecard: Ford Explorer 2026 Tremor 2.3L / 3.0L option baseline scores 7.5 out of 10, rated good"
+    },
+    "score-6": {
+      "alt": "Carveyance scorecard: Ford Explorer 2017–2019 3.5L naturally aspirated V6 scores 6.9 out of 10, rated competent, with compromises"
+    },
+    "score-7": {
+      "alt": "Carveyance scorecard: Ford Explorer 2017–2019 2.3L EcoBoost scores 7.0 out of 10, rated good"
+    },
+    "score-8": {
+      "alt": "Carveyance scorecard: Ford Explorer 2017–2019 3.5L EcoBoost Sport / Platinum scores 7.1 out of 10, rated good"
+    },
+    "score-9": {
+      "alt": "Carveyance scorecard: Ford Explorer 2020–2024 3.0L EcoBoost ST / Platinum scores 7.4 out of 10, rated good"
+    },
+    "score-10": {
+      "alt": "Carveyance scorecard: Ford Explorer 2025–2026 3.0L EcoBoost ST / Platinum scores 7.7 out of 10, rated good"
     }
   },
   "find": {

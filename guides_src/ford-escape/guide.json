@@ -326,6 +326,30 @@
     "ch7-hero": {
       "credit": "Ford",
       "alt": "2023 Ford Escape ST-Line Elite in Rapid Red"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard: Ford Escape 2020–2022 1.5L EcoBoost scores 7.0 out of 10, rated good"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard: Ford Escape 2023–2026 1.5L EcoBoost scores 7.2 out of 10, rated good"
+    },
+    "score-3": {
+      "alt": "Carveyance scorecard: Ford Escape 2020–2026 2.0L EcoBoost AWD scores 7.4 out of 10, rated good"
+    },
+    "score-4": {
+      "alt": "Carveyance scorecard: Ford Escape 2017–2019 2.5L FWD scores 7.0 out of 10, rated good"
+    },
+    "score-5": {
+      "alt": "Carveyance scorecard: Ford Escape 2017–2019 1.5L EcoBoost scores 6.5 out of 10, rated competent, with compromises"
+    },
+    "score-6": {
+      "alt": "Carveyance scorecard: Ford Escape 2017–2019 2.0L EcoBoost scores 6.8 out of 10, rated competent, with compromises"
+    },
+    "score-7": {
+      "alt": "Carveyance scorecard: Ford Escape 2020–2026 2.5L Hybrid scores 7.6 out of 10, rated good"
+    },
+    "score-8": {
+      "alt": "Carveyance scorecard: Ford Escape 2020–2026 2.5L PHEV FWD (retail availability varies) scores 7.4 out of 10, rated good"
     }
   },
   "find": {

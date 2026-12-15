@@ -14,6 +14,9 @@ The sales story is the cult story. Year 1's 38,717 proved the ceiling, not the f
 
 [[chart:power]]
 
+[[photo:score-1]]
+[[photo:score-2]]
+
 ## Living with one
 
 Nothing else at the price moves 7 people this civilly. The floor is minivan-flat without the minivan, the glass is enormous, the third row fits adults, and the EcoBoost turns school-run geometry into a 6-second drag strip. It is wide, it is thirsty at 18–20 EPA combined, and it does not pretend to off-road — the Flex's entire personality is refusing to pretend. That's why the fans never left.

@@ -10,6 +10,8 @@ stats: 405 hp = Power | 5.3 sec = 0–60 mph, 2024, Car and Driver | 5,510 lb = 
 ---
 Ford had sold a Ranger Raptor in other countries for years. The 2024 redesign finally brought one to America, built alongside the other Rangers in Wayne, Michigan. It isn't a Ranger with bigger tires. Its suspension, engine, ride height and off-road hardware are designed to absorb rough terrain quickly and with control, and the trade-offs are real.
 
+[[photo:score-4]]
+
 ## What the Raptor adds
 
 The Raptor has a 3.0-liter twin-turbo V6 rated at 405 hp and 430 lb-ft, with the 10-speed automatic and 4-wheel drive. It rides on FOX Live Valve internal-bypass shocks, 2.5 inches in diameter, and Ford reinforced the front frame rails, the front shock towers, the rear shock brackets and the suspension mounting points to take the punishment. It has its own body with a "FORD" grille and flared fenders, and its own interior with sport seats and orange accents. Trail Control, an off-road cruise control, is standard.

@@ -14,6 +14,9 @@ The number was borrowed. An EPA rule let vehicles sharing a powertrain and weigh
 
 [[chart:sales]]
 
+[[photo:score-1]]
+[[photo:score-2]]
+
 ## Living with one
 
 This is the hybrid for people who find hybrids dreary. It steers like the Focus it's built on, rides quietly, hauls a surprising 52.6 cubic feet seats-down, and the big glass makes it the rare eco-car with great sightlines. Real-world economy lands near the final ratings — around 40 — not the fairy-tale 47, and the tall body pays a small highway penalty. The Energi trades cargo floor for its battery; in exchange, short commutes can go weeks between fill-ups.

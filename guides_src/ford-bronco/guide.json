@@ -300,6 +300,21 @@
     "ch2-hero": {
       "credit": "Ford",
       "alt": "A white 2026 Bronco Badlands with its roof panels off leading a blue Bronco down a Sedona trail"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard: Ford Bronco 2021–2026 2.3L manual scores 7.3 out of 10, rated good"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard: Ford Bronco 2021–2026 2.3L automatic scores 7.3 out of 10, rated good"
+    },
+    "score-3": {
+      "alt": "Carveyance scorecard: Ford Bronco 2021–2022 2.7L V6 scores 7.1 out of 10, rated good"
+    },
+    "score-4": {
+      "alt": "Carveyance scorecard: Ford Bronco 2023–2026 2.7L V6 scores 7.4 out of 10, rated good"
+    },
+    "score-5": {
+      "alt": "Carveyance scorecard: Ford Bronco 2022–2026 3.0L Raptor scores 7.4 out of 10, rated good"
     }
   },
   "find": {

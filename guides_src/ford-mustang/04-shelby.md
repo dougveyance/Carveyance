@@ -10,6 +10,9 @@ stats: 526 hp = GT350 | 760 hp = GT500 | 3.6 sec = 0–60 mph, GT500, Car and Dr
 ---
 The sixth-generation Mustang had 2 Shelbys, and they're less alike than their badges suggest. The Shelby GT350, sold from 2015 to 2020, was built around a naturally aspirated 5.2-liter V8 with a flat-plane crankshaft, Ford's Voodoo engine. It makes 526 hp and came only with a 6-speed manual. The Shelby GT500, sold from 2020 to 2022, went the other way: a supercharged 5.2-liter V8 with 760 hp and 625 lb-ft, sent through a 7-speed dual-clutch automatic. There was no manual.
 
+[[photo:score-7]]
+[[photo:score-8]]
+
 ## How they compare
 
 | | Shelby GT350 | Shelby GT350R | Shelby GT500 |

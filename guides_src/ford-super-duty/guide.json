@@ -321,6 +321,36 @@
     "ch7-hero": {
       "credit": "Ford",
       "alt": "A red 2022 Super Duty Lariat Tremor and a blue Limited — the previous generation — parked in a field"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard: Ford Super Duty 2023–2026 F-250/F-350 6.8L gas scores 7.7 out of 10, rated good"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard: Ford Super Duty 2023–2026 F-250/F-350 7.3L gas scores 8.0 out of 10, rated excellent"
+    },
+    "score-3": {
+      "alt": "Carveyance scorecard: Ford Super Duty 2023–2026 F-250/F-350 6.7L diesel scores 8.0 out of 10, rated excellent"
+    },
+    "score-4": {
+      "alt": "Carveyance scorecard: Ford Super Duty 2023–2026 F-250/F-350 6.7L high output scores 7.9 out of 10, rated good"
+    },
+    "score-5": {
+      "alt": "Carveyance scorecard: Ford Super Duty 2023–2026 F-450 pickup diesel scores 7.9 out of 10, rated good"
+    },
+    "score-6": {
+      "alt": "Carveyance scorecard: Ford Super Duty 2017–2022 F-250/F-350 6.2L gas scores 7.6 out of 10, rated good"
+    },
+    "score-7": {
+      "alt": "Carveyance scorecard: Ford Super Duty 2020–2022 F-250/F-350 7.3L gas scores 7.8 out of 10, rated good"
+    },
+    "score-8": {
+      "alt": "Carveyance scorecard: Ford Super Duty 2017–2019 F-250/F-350 6.7L diesel scores 7.6 out of 10, rated good"
+    },
+    "score-9": {
+      "alt": "Carveyance scorecard: Ford Super Duty 2020–2022 F-250/F-350 6.7L diesel scores 7.8 out of 10, rated good"
+    },
+    "score-10": {
+      "alt": "Carveyance scorecard: Ford Super Duty 2017–2022 F-450 pickup diesel scores 7.6 out of 10, rated good"
     }
   },
   "find": {

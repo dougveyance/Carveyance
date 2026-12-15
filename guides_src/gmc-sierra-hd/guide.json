@@ -1,0 +1,237 @@
+{
+  "id": "gmc-sierra-hd",
+  "make": "GMC",
+  "model": "Sierra HD",
+  "years": "2017–2026",
+  "byline": "Douglas James",
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "cars": [
+    "gmc-sierra-hd-k2",
+    "gmc-sierra-hd-t1"
+  ],
+  "chapters": [
+    "2500hd",
+    "3500hd",
+    "chassis-cab",
+    "gas-or-duramax",
+    "weight-and-towing",
+    "used-checklist"
+  ],
+  "series": {
+    "g60": {
+      "name": "6.0 gas V8 (2017–19)",
+      "color": "#9aa5b1"
+    },
+    "g66": {
+      "name": "6.6 gas V8 (2020–)",
+      "color": "#9aa5b1"
+    },
+    "d5p": {
+      "name": "L5P Duramax (2017–23)",
+      "color": "#2E6E96"
+    },
+    "d24": {
+      "name": "Duramax (2024–26)",
+      "color": "#e05c2a"
+    },
+    "t25": {
+      "name": "Sierra 2500HD",
+      "color": "#2E6E96"
+    },
+    "t35": {
+      "name": "Sierra 3500HD",
+      "color": "#e05c2a"
+    },
+    "t15": {
+      "name": "Sierra 1500",
+      "color": "#9aa5b1"
+    },
+    "pcc": {
+      "name": "Chassis cab, GVWR",
+      "color": "#1d7f6e"
+    },
+    "p35": {
+      "name": "3500HD pickup, max payload",
+      "color": "#e05c2a"
+    },
+    "pch": {
+      "name": "Chassis cab, max payload",
+      "color": "#1d7f6e"
+    }
+  },
+  "charts": {
+    "torque": {
+      "n": 1,
+      "title": "Torque is the whole argument",
+      "sub": "Peak lb-ft by engine across the review window — the gap the diesel premium has to justify.",
+      "source": "GM specifications",
+      "bars": [
+        [
+          "g60",
+          380,
+          "380 lb-ft"
+        ],
+        [
+          "g66",
+          464,
+          "464 lb-ft"
+        ],
+        [
+          "d5p",
+          910,
+          "910 lb-ft"
+        ],
+        [
+          "d24",
+          975,
+          "975 lb-ft"
+        ]
+      ]
+    },
+    "towing": {
+      "n": 2,
+      "title": "Maximum towing, by truck",
+      "sub": "Best-case 2026 figures — each belongs to one specific configuration, not to every truck wearing the badge.",
+      "source": "GMC trailering literature",
+      "bars": [
+        [
+          "t15",
+          13200,
+          "13,200 lb"
+        ],
+        [
+          "t25",
+          22390,
+          "22,390 lb"
+        ],
+        [
+          "t35",
+          36000,
+          "36,000 lb"
+        ]
+      ]
+    },
+    "payload": {
+      "n": 3,
+      "title": "What's left for the load",
+      "sub": "Maximum available payload — the number that decides more purchases than horsepower does.",
+      "source": "GMC specifications",
+      "bars": [
+        [
+          "p35",
+          7290,
+          "7,290 lb"
+        ],
+        [
+          "pch",
+          7329,
+          "7,329 lb"
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hub-hero": {
+      "credit": "GMC",
+      "alt": "A GMC Sierra 2500HD Denali towing a fifth-wheel trailer on a mountain highway"
+    },
+    "ch1-hero": {
+      "credit": "GMC",
+      "alt": "A GMC Sierra 2500HD AT4X on a gravel access road"
+    },
+    "ch2-hero": {
+      "credit": "GMC",
+      "alt": "A dual-rear-wheel GMC Sierra 3500HD hitched to a loaded equipment trailer"
+    },
+    "ch3-hero": {
+      "credit": "GMC",
+      "alt": "A GMC Sierra 3500HD chassis cab fitted with a steel service body at a job site"
+    },
+    "ch4-hero": {
+      "credit": "GMC",
+      "alt": "The Duramax badge on the hood of a GMC Sierra HD"
+    },
+    "ch5-hero": {
+      "credit": "GMC",
+      "alt": "The yellow payload label inside a GMC Sierra HD driver's door jamb"
+    },
+    "ch6-hero": {
+      "credit": "GMC",
+      "alt": "The rear frame and hitch receiver of a used GMC Sierra HD seen from below"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard: Sierra 2500HD 2017–2019 6.0 gasoline / 6-speed scores 7.0 out of 10, rated good"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard: Sierra 2500HD 2017–2019 6.6 Duramax / 6-speed scores 7.2 out of 10, rated good"
+    },
+    "score-3": {
+      "alt": "Carveyance scorecard: Sierra 2500HD 2020–2023 6.6 gasoline / 6-speed scores 7.4 out of 10, rated good"
+    },
+    "score-4": {
+      "alt": "Carveyance scorecard: Sierra 2500HD 2020–2023 6.6 Duramax / 10-speed scores 7.2 out of 10, rated good"
+    },
+    "score-5": {
+      "alt": "Carveyance scorecard: Sierra 2500HD 2024–2026 6.6 gasoline / 10-speed scores 7.6 out of 10, rated good"
+    },
+    "score-6": {
+      "alt": "Carveyance scorecard: Sierra 2500HD 2024–2026 6.6 Duramax / 10-speed scores 7.7 out of 10, rated good"
+    },
+    "score-7": {
+      "alt": "Carveyance scorecard: Sierra 3500HD 2017–2019 6.0 gasoline / 6-speed scores 6.9 out of 10, rated competent, with compromises"
+    },
+    "score-8": {
+      "alt": "Carveyance scorecard: Sierra 3500HD 2017–2019 6.6 Duramax / 6-speed scores 7.2 out of 10, rated good"
+    },
+    "score-9": {
+      "alt": "Carveyance scorecard: Sierra 3500HD 2020–2023 6.6 gasoline / 6-speed scores 7.3 out of 10, rated good"
+    },
+    "score-10": {
+      "alt": "Carveyance scorecard: Sierra 3500HD 2020–2023 6.6 Duramax / 10-speed scores 7.2 out of 10, rated good"
+    },
+    "score-11": {
+      "alt": "Carveyance scorecard: Sierra 3500HD 2024–2026 6.6 gasoline / 10-speed scores 7.6 out of 10, rated good"
+    },
+    "score-12": {
+      "alt": "Carveyance scorecard: Sierra 3500HD 2024–2026 6.6 Duramax / 10-speed scores 7.7 out of 10, rated good"
+    },
+    "score-13": {
+      "alt": "Carveyance scorecard: Sierra 3500HD Chassis Cab 2017–2019 6.0 gasoline / 6-speed scores 6.9 out of 10, rated competent, with compromises"
+    },
+    "score-14": {
+      "alt": "Carveyance scorecard: Sierra 3500HD Chassis Cab 2017–2019 6.6 Duramax / 6-speed scores 7.1 out of 10, rated good"
+    },
+    "score-15": {
+      "alt": "Carveyance scorecard: Sierra 3500HD Chassis Cab 2020–2023 6.6 gasoline / 6-speed scores 7.2 out of 10, rated good"
+    },
+    "score-16": {
+      "alt": "Carveyance scorecard: Sierra 3500HD Chassis Cab 2020–2023 6.6 Duramax / 10-speed scores 7.1 out of 10, rated good"
+    },
+    "score-17": {
+      "alt": "Carveyance scorecard: Sierra 3500HD Chassis Cab 2024–2026 6.6 gasoline / 10-speed scores 7.5 out of 10, rated good"
+    },
+    "score-18": {
+      "alt": "Carveyance scorecard: Sierra 3500HD Chassis Cab 2024–2026 6.6 Duramax / 10-speed scores 7.6 out of 10, rated good"
+    }
+  },
+  "find": {
+    "picker": [
+      {
+        "model": "Sierra 2500HD",
+        "years": "2017–2026",
+        "ch": "2500hd"
+      },
+      {
+        "model": "Sierra 3500HD",
+        "years": "2017–2026",
+        "ch": "3500hd"
+      },
+      {
+        "model": "Sierra 3500HD Chassis Cab",
+        "years": "2017–2026",
+        "ch": "chassis-cab"
+      }
+    ]
+  }
+}

@@ -255,6 +255,36 @@
     "ch6-hero": {
       "credit": "GMC",
       "alt": "A black 2025 GMC Terrain in profile in front of a barn"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard: 2025–2026 Elevation AWD 8AT scores 7.2 out of 10, rated good"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard: 2026 Denali AWD scores 7.1 out of 10, rated good"
+    },
+    "score-3": {
+      "alt": "Carveyance scorecard: 2026 Elevation FWD CVT scores 7.1 out of 10, rated good"
+    },
+    "score-4": {
+      "alt": "Carveyance scorecard: 2017 2.4L scores 6.5 out of 10, rated competent, with compromises"
+    },
+    "score-5": {
+      "alt": "Carveyance scorecard: 2017 3.6L V6 scores 6.8 out of 10, rated competent, with compromises"
+    },
+    "score-6": {
+      "alt": "Carveyance scorecard: 2018–2019 1.6L Diesel scores 6.8 out of 10, rated competent, with compromises"
+    },
+    "score-7": {
+      "alt": "Carveyance scorecard: 2018–2020 2.0L Turbo scores 7.2 out of 10, rated good"
+    },
+    "score-8": {
+      "alt": "Carveyance scorecard: 2018–2022 1.5L Turbo scores 6.9 out of 10, rated competent, with compromises"
+    },
+    "score-9": {
+      "alt": "Carveyance scorecard: 2023–2024 1.5L Turbo scores 7.1 out of 10, rated good"
+    },
+    "score-10": {
+      "alt": "Carveyance scorecard: 2026 AT4 AWD scores 7.1 out of 10, rated good"
     }
   },
   "find": {

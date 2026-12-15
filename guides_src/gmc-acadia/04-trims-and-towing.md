@@ -10,6 +10,9 @@ stats: $44,295 = 2025 Elevation with destination | AWD only = the AT4, with all-
 ---
 GMC pared the 2024 lineup to 3 trims that read like a Sierra's, and because every one carries the same 328-hp 2.5 turbo and the same 15-inch screen, the ladder is about equipment and intent, not capability. That makes the choice simpler than most rivals': nobody is buying engine upgrades here, only missions.
 
+[[photo:score-9]]
+[[photo:score-10]]
+
 ## The ladder
 
 **Elevation** is the volume trim and nothing about it feels base: 18-inch wheels (20s optional), keyless entry and start, remote start, a hands-free power liftgate, and the full screen and driver-assist suite. From 2025 it carries a second-row bench as standard — the only 8-seat Acadia — with captain's chairs optional. It opened at $42,600 in 2024 (about $45,700 in 2026 dollars) and $44,295 with destination for 2025.

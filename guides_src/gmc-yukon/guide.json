@@ -246,6 +246,60 @@
     "ch6-hero": {
       "credit": "GMC",
       "alt": "A white 2021 GMC Yukon AT4 parked beside a pond"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard: 2021–2024 3.0L Duramax scores 7.4 out of 10, rated good"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard: 2021–2024 5.3L V8 scores 7.3 out of 10, rated good"
+    },
+    "score-3": {
+      "alt": "Carveyance scorecard: 2021–2024 6.2L V8 scores 7.0 out of 10, rated good"
+    },
+    "score-4": {
+      "alt": "Carveyance scorecard: 2025–2026 3.0L Duramax scores 7.5 out of 10, rated good"
+    },
+    "score-5": {
+      "alt": "Carveyance scorecard: 2025–2026 5.3L V8 scores 7.3 out of 10, rated good"
+    },
+    "score-6": {
+      "alt": "Carveyance scorecard: 2025–2026 6.2L V8 scores 7.3 out of 10, rated good"
+    },
+    "score-7": {
+      "alt": "Carveyance scorecard: 2017 6.2L Denali scores 6.9 out of 10, rated competent, with compromises"
+    },
+    "score-8": {
+      "alt": "Carveyance scorecard: 2017–2020 5.3L V8 scores 6.9 out of 10, rated competent, with compromises"
+    },
+    "score-9": {
+      "alt": "Carveyance scorecard: 2018–2020 6.2L Denali scores 7.1 out of 10, rated good"
+    },
+    "score-10": {
+      "alt": "Carveyance scorecard: Yukon XL 2017 6.2L Denali scores 7.0 out of 10, rated good"
+    },
+    "score-11": {
+      "alt": "Carveyance scorecard: Yukon XL 2017–2020 5.3L V8 scores 7.0 out of 10, rated good"
+    },
+    "score-12": {
+      "alt": "Carveyance scorecard: Yukon XL 2018–2020 6.2L Denali scores 7.2 out of 10, rated good"
+    },
+    "score-13": {
+      "alt": "Carveyance scorecard: Yukon XL 2021–2024 3.0L Duramax scores 7.4 out of 10, rated good"
+    },
+    "score-14": {
+      "alt": "Carveyance scorecard: Yukon XL 2021–2024 5.3L V8 scores 7.3 out of 10, rated good"
+    },
+    "score-15": {
+      "alt": "Carveyance scorecard: Yukon XL 2021–2024 6.2L V8 scores 7.0 out of 10, rated good"
+    },
+    "score-16": {
+      "alt": "Carveyance scorecard: Yukon XL 2025–2026 3.0L Duramax scores 7.6 out of 10, rated good"
+    },
+    "score-17": {
+      "alt": "Carveyance scorecard: Yukon XL 2025–2026 5.3L V8 scores 7.3 out of 10, rated good"
+    },
+    "score-18": {
+      "alt": "Carveyance scorecard: Yukon XL 2025–2026 6.2L V8 scores 7.3 out of 10, rated good"
     }
   },
   "find": {

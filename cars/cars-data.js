@@ -37073,8 +37073,8 @@ const CARS_INDEX = [
   "gearbox": "Single-speed",
   "specsFor": "2024 Sierra EV Denali Edition 1",
   "guide": {
-   "url": "/fitdrive/guides/gmc-sierra/",
-   "title": "The GMC Sierra Buyer's Guide"
+   "url": "/fitdrive/guides/gmc-sierra-ev/",
+   "title": "The GMC Sierra EV Buyer's Guide"
   },
   "shop": null,
   "hp": 754,
@@ -37146,7 +37146,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive; 4-wheel drive",
   "gearbox": "6-speed automatics (Allison with the Duramax)",
   "specsFor": "2017 Sierra 2500HD Denali Duramax",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/gmc-sierra-hd/",
+   "title": "The GMC Sierra HD Buyer's Guide"
+  },
   "shop": null,
   "hp": 445,
   "kg": 3447,
@@ -37210,8 +37213,8 @@ const CARS_INDEX = [
   "gearbox": "6-speed (gas, to 2023) and Allison 10-speed automatics",
   "specsFor": "2024 Sierra 2500HD Denali Duramax",
   "guide": {
-   "url": "/fitdrive/guides/gmc-sierra/",
-   "title": "The GMC Sierra Buyer's Guide"
+   "url": "/fitdrive/guides/gmc-sierra-hd/",
+   "title": "The GMC Sierra HD Buyer's Guide"
   },
   "shop": null,
   "hp": 470,

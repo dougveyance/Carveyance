@@ -1,0 +1,207 @@
+{
+  "id": "gmc-sierra-ev",
+  "make": "GMC",
+  "model": "Sierra EV",
+  "years": "2024–2026",
+  "byline": "Douglas James",
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "cars": [
+    "gmc-sierra-ev"
+  ],
+  "chapters": [
+    "the-lineup",
+    "range-and-charging",
+    "towing",
+    "elevation-at4-denali",
+    "used-checklist"
+  ],
+  "series": {
+    "rstd": {
+      "name": "Standard Range (EPA)",
+      "color": "#9aa5b1"
+    },
+    "rext": {
+      "name": "Extended Range (EPA)",
+      "color": "#2E6E96"
+    },
+    "rmax": {
+      "name": "Max Range (GM estimate)",
+      "color": "#e05c2a"
+    },
+    "rtest": {
+      "name": "Edition 1, 70-mph test",
+      "color": "#1d7f6e"
+    },
+    "tstd": {
+      "name": "Standard Range",
+      "color": "#9aa5b1"
+    },
+    "text": {
+      "name": "Extended Range",
+      "color": "#2E6E96"
+    },
+    "tmax": {
+      "name": "Max Range",
+      "color": "#e05c2a"
+    },
+    "t15": {
+      "name": "Sierra 1500, gasoline",
+      "color": "#9aa5b1"
+    },
+    "tev": {
+      "name": "Sierra EV, Extended Range",
+      "color": "#2E6E96"
+    },
+    "thd": {
+      "name": "Sierra 2500HD",
+      "color": "#e05c2a"
+    }
+  },
+  "charts": {
+    "range": {
+      "n": 1,
+      "title": "Three range tiers, two different authorities",
+      "sub": "Standard and Extended are EPA ratings. Max Range is a GM estimate — the distinction is the point.",
+      "source": "EPA ratings and GMC estimates; MotorTrend 70-mph test",
+      "bars": [
+        [
+          "rstd",
+          283,
+          "283 mi"
+        ],
+        [
+          "rext",
+          410,
+          "410 mi"
+        ],
+        [
+          "rtest",
+          422,
+          "422 mi"
+        ],
+        [
+          "rmax",
+          478,
+          "478 mi"
+        ]
+      ]
+    },
+    "towing": {
+      "n": 2,
+      "title": "The battery that goes furthest tows least",
+      "sub": "Maximum conventional towing by 2026 battery tier — more pack does not buy more rating.",
+      "source": "GMC 2026 towing chart",
+      "bars": [
+        [
+          "tstd",
+          8500,
+          "8,500 lb"
+        ],
+        [
+          "tmax",
+          10200,
+          "10,200 lb"
+        ],
+        [
+          "text",
+          12500,
+          "12,500 lb"
+        ]
+      ]
+    },
+    "family": {
+      "n": 3,
+      "title": "Where it sits in the Sierra family",
+      "sub": "Maximum conventional towing — the EV lands between the half-ton and the heavy duty.",
+      "source": "GMC trailering literature",
+      "bars": [
+        [
+          "tev",
+          12500,
+          "12,500 lb"
+        ],
+        [
+          "t15",
+          13200,
+          "13,200 lb"
+        ],
+        [
+          "thd",
+          22390,
+          "22,390 lb"
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hub-hero": {
+      "credit": "GMC",
+      "alt": "The GMC Sierra EV lineup — Denali, AT4 and Elevation — parked in a row"
+    },
+    "ch1-hero": {
+      "credit": "GMC",
+      "alt": "A 2024 GMC Sierra EV Denali Edition 1 charging at a public DC fast charger"
+    },
+    "ch2-hero": {
+      "credit": "GMC",
+      "alt": "The charge port of a GMC Sierra EV with a CCS1 connector attached"
+    },
+    "ch3-hero": {
+      "credit": "GMC",
+      "alt": "A GMC Sierra EV towing an enclosed trailer on a highway"
+    },
+    "ch4-hero": {
+      "credit": "GMC",
+      "alt": "A GMC Sierra EV AT4 on 35-inch all-terrain tires on a dirt trail"
+    },
+    "ch5-hero": {
+      "credit": "GMC",
+      "alt": "The MultiPro Midgate of a GMC Sierra EV folded open with long lumber loaded through the cab"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard: Sierra EV 2024 Denali Edition 1 scores 7.4 out of 10, rated good"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard: Sierra EV 2025 Denali Extended Range scores 7.6 out of 10, rated good"
+    },
+    "score-3": {
+      "alt": "Carveyance scorecard: Sierra EV 2025 Denali Max Range scores 7.5 out of 10, rated good"
+    },
+    "score-4": {
+      "alt": "Carveyance scorecard: Sierra EV 2026 Elevation Standard Range scores 7.3 out of 10, rated good"
+    },
+    "score-5": {
+      "alt": "Carveyance scorecard: Sierra EV 2026 Elevation Extended Range scores 7.6 out of 10, rated good"
+    },
+    "score-6": {
+      "alt": "Carveyance scorecard: Sierra EV 2026 AT4 Extended Range scores 7.5 out of 10, rated good"
+    },
+    "score-7": {
+      "alt": "Carveyance scorecard: Sierra EV 2026 AT4 Max Range scores 7.4 out of 10, rated good"
+    },
+    "score-8": {
+      "alt": "Carveyance scorecard: Sierra EV 2026 Denali Standard Range scores 7.4 out of 10, rated good"
+    },
+    "score-9": {
+      "alt": "Carveyance scorecard: Sierra EV 2026 Denali Extended Range scores 7.7 out of 10, rated good"
+    },
+    "score-10": {
+      "alt": "Carveyance scorecard: Sierra EV 2026 Denali Max Range scores 7.5 out of 10, rated good"
+    }
+  },
+  "find": {
+    "picker": [
+      {
+        "model": "Sierra EV Denali",
+        "years": "2024–2026",
+        "ch": "the-lineup"
+      },
+      {
+        "model": "Sierra EV Elevation / AT4",
+        "years": "2026",
+        "ch": "elevation-at4-denali"
+      }
+    ]
+  }
+}

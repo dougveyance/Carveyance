@@ -14,6 +14,16 @@ The 2015–2020 Yukon had a dirty secret its exterior never hinted at: behind th
 
 [[chart:cargomax]]
 
+[[photo:score-10]]
+[[photo:score-11]]
+[[photo:score-12]]
+[[photo:score-13]]
+[[photo:score-14]]
+[[photo:score-15]]
+[[photo:score-16]]
+[[photo:score-17]]
+[[photo:score-18]]
+
 ## Yukon or Yukon XL
 
 Length is the first question of every Yukon purchase, and the arithmetic is plain. The XL adds 15 inches of body, nearly all of it behind the second row: 41.5 cubic feet behind the third row against the standard truck's 25.5, 144.7 maximum against 122.9, and third-row legroom of 36.7 inches against 34.9. If the third row is in daily use and the cargo hold matters — the hockey-bag years, the airport years — the XL is the correct truck, and the resale market prices that knowledge in. If the truck mostly carries 5, the standard length drives better in town, fits more garages, and the 2021-on body already solved the legroom complaint the XL used to answer. On the 2015–2020 trucks the same split applies with smaller numbers: 15.3 against 38.9 behind the third row, which is why so many K2XX buyers defaulted to the XL.

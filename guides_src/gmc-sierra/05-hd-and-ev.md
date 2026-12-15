@@ -15,3 +15,10 @@ The Sierra EV is the same brand ambition pointed the other way. The 2024 Denali 
 ## Which extreme
 
 Buy the HD for work that has a hitch in it; the diesel premium pays back only if you tow often and far. Buy the EV if your life has a 240-volt outlet and your miles are regional — it's the better daily driver of the 2, and it will never ask for DEF.
+
+## Both ends have their own guide
+
+This chapter is the overview. Each extreme now has a full buyer's guide of its own, with scorecards for every configuration:
+
+- **[The GMC Sierra HD guide](/fitdrive/guides/gmc-sierra-hd/)** — the 2500HD, the 3500HD in single- and dual-rear-wheel form, and the 3500HD chassis cab, across 2017–2026. Gas against Duramax, the weight arithmetic, and the full recall file. 18 configurations scored.
+- **[The GMC Sierra EV guide](/fitdrive/guides/gmc-sierra-ev/)** — the lineup from Edition 1 to the seven-way 2026 range, the range and charging reality, the towing chart where the biggest battery tows least, and the campaign file. 10 configurations scored.

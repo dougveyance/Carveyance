@@ -114,6 +114,24 @@
     "ch5-hero": {
       "credit": "GMC",
       "alt": "The Hummer EV Pickup's stance and 35-inch tires"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard: Pickup 2022–2023 Edition 1 scores 7.0 out of 10, rated good"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard: Pickup 2023–2026 3X scores 7.3 out of 10, rated good"
+    },
+    "score-3": {
+      "alt": "Carveyance scorecard: Pickup 2024–2026 2X scores 7.3 out of 10, rated good"
+    },
+    "score-4": {
+      "alt": "Carveyance scorecard: SUV 2024 Edition 1 scores 7.1 out of 10, rated good"
+    },
+    "score-5": {
+      "alt": "Carveyance scorecard: SUV 2024–2026 2X scores 7.4 out of 10, rated good"
+    },
+    "score-6": {
+      "alt": "Carveyance scorecard: SUV 2024–2026 3X scores 7.4 out of 10, rated good"
     }
   },
   "find": {

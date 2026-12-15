@@ -8,6 +8,8 @@ dek: The extra row is a practical selling point. It also means more occupied sea
 photo: ch3-hero
 stats: 12 = regular wheelbase seating | 15 = extended, correctly equipped | 2,550 / 3,540 lb = 2500 and 3500 passenger payload | 1 = rear air conditioner to test properly
 ---
+[[photo:score-15]]
+
 ## Twelve becomes fifteen
 
 The conventional Express 3500 has long served hotels, schools, shuttle operators and organizations needing serious seating. Regular-wheelbase passenger vans typically offer **12-passenger** arrangements; the extended configuration carries up to **15 people** when correctly equipped.

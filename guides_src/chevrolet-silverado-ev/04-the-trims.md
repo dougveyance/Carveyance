@@ -8,6 +8,12 @@ dek: The power figure climbs with the battery, not with the trim name. And some 
 photo: ch4-hero
 stats: 510 hp = every Work Truck | 760 hp = Max Range LT | 754 hp = the 2024 RST | 35 in = the Trail Boss's tires
 ---
+[[photo:score-3]]
+[[photo:score-4]]
+[[photo:score-5]]
+[[photo:score-6]]
+[[photo:score-7]]
+
 ## Power, which does not work the way you expect
 
 Chevrolet's published 2026 figures, and the pattern in them is worth seeing laid out:

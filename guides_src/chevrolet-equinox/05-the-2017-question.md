@@ -10,6 +10,9 @@ stats: 301 hp = the V6, the most powerful Equinox ever | 3,500 lb = what that V6
 ---
 The 2017 Equinox sits at the bottom of every search result, and shoppers routinely treat it as simply an older version of the 2018. It is not. It belongs to the previous generation, on a different platform, with different engines, a different interior and a different set of assumptions about what a crossover was for. The 2018 that replaced it is smaller, lighter and more modern. The 2017 is bigger, heavier and, in one specific respect, considerably more capable.
 
+[[photo:score-7]]
+[[photo:score-8]]
+
 ## The thing nobody expects
 
 [[chart:tow]]

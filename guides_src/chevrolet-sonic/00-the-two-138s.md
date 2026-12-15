@@ -8,6 +8,9 @@ dek: A one-line horsepower comparison is the least useful thing you can know abo
 photo: ch0-hero
 stats: 138 hp = both | 125 lb-ft = the 1.8, at 3,800 rpm | 148 lb-ft = the turbo, from 1,850 | 2019 = turbo-only
 ---
+[[photo:score-1]]
+[[photo:score-2]]
+
 ## The numbers that actually differ
 
 **The 1.8-liter naturally aspirated four:** 138 hp, **125 lb-ft at 3,800 rpm.**

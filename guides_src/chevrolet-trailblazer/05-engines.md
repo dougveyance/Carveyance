@@ -14,6 +14,9 @@ The **1.2-liter** makes 137 hp and 162 lb-ft. The **1.3-liter** makes 155 hp and
 
 Neither is quick. Both are adequate for the job the Trailblazer actually does, which is commuting, errands and the occasional weekend load.
 
+[[photo:score-5]]
+[[photo:score-6]]
+
 ## The E85 detail, which is year-specific
 
 From the **2025 model year**, the 1.2-liter engine gained E85 compatibility according to model-year documentation. This is worth stating precisely because it is exactly the kind of fact that gets generalized into something untrue: it applies to those cars, not to the nameplate. A 2022 or 2023 1.2 is not an E85 engine, and fueling it as though it were is a mistake with consequences.

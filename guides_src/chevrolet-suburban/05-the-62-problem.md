@@ -10,6 +10,9 @@ stats: 25V274 = the 2025 recall | 997,743 = vehicles under investigation | 499 =
 ---
 This is the one chapter where looking at the vehicle tells you almost nothing. The 6.2-liter L87 V8 in the 2021-on Suburban has a documented history, and only paperwork resolves it.
 
+[[photo:score-7]]
+[[photo:score-8]]
+
 ## What happened, in order
 
 In 2025 GM issued safety recall **25V274**, covering certain 2021–2024 vehicles with the 6.2-liter L87 after concern about defects in connecting rods or crankshafts that could cause engine damage and a loss of propulsion. The remedy was specific to the vehicle: some engines received an inspection and a prescribed oil and service action, others needed repair or replacement.

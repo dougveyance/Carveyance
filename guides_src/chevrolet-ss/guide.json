@@ -1,0 +1,114 @@
+{
+  "id": "chevrolet-ss",
+  "make": "Chevrolet",
+  "model": "SS",
+  "years": "2014–2017",
+  "byline": "Douglas James",
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "cars": [
+    "chevrolet-ss"
+  ],
+  "chapters": [
+    "the-sleeper",
+    "manual-or-automatic",
+    "used-checklist"
+  ],
+  "series": {
+    "man": {
+      "name": "6-speed manual",
+      "color": "#e05c2a"
+    },
+    "aut": {
+      "name": "6-speed automatic",
+      "color": "#2E6E96"
+    },
+    "hp": {
+      "name": "Horsepower",
+      "color": "#e05c2a"
+    },
+    "tq": {
+      "name": "Torque, lb-ft",
+      "color": "#2E6E96"
+    }
+  },
+  "charts": {
+    "power": {
+      "n": 1,
+      "title": "Four hundred and fifteen of each",
+      "sub": "The LS3 makes 415 hp at 5,900 rpm and 415 lb-ft at 4,600 — the same number twice.",
+      "source": "Chevrolet specifications",
+      "bars": [
+        [
+          "hp",
+          415,
+          "415 hp"
+        ],
+        [
+          "tq",
+          415,
+          "415 lb-ft"
+        ]
+      ]
+    },
+    "gearbox": {
+      "n": 2,
+      "title": "The two gearboxes, scored",
+      "sub": "Carveyance scores. The manual leads, but not by enough to excuse a worse car.",
+      "source": "Carveyance scoring register",
+      "bars": [
+        [
+          "man",
+          80,
+          "8.0 / 10"
+        ],
+        [
+          "aut",
+          79,
+          "7.9 / 10"
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "score-1": {
+      "alt": "Carveyance scorecard: Chevrolet SS 2017 LS3 6-speed manual scores 8.0 out of 10, rated excellent"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard: Chevrolet SS 2017 LS3 6-speed automatic scores 7.9 out of 10, rated good"
+    },
+    "hub-hero": {
+      "credit": "Chevrolet",
+      "alt": "A blue Chevrolet SS photographed front three-quarter on a tree-lined road"
+    },
+    "ch1-hero": {
+      "credit": "Chevrolet",
+      "alt": "A blue Chevrolet SS head-on on a tree-lined road, showing the restrained grille that hides the LS3"
+    },
+    "ch1-exhaust": {
+      "credit": "Chevrolet",
+      "alt": "The quad exhaust outlets under the rear bumper of a blue Chevrolet SS"
+    },
+    "ch2-hero": {
+      "credit": "Chevrolet",
+      "alt": "The drilled aluminum pedals in the footwell of a Chevrolet SS"
+    },
+    "ch3-hero": {
+      "credit": "Chevrolet",
+      "alt": "The 6.2-liter LS3 V8 in the engine bay of a Chevrolet SS"
+    },
+    "ch1-parked": {
+      "credit": "Chevrolet",
+      "alt": "A red Chevrolet SS parked rear three-quarter outside a mid-century building, palms behind it"
+    }
+  },
+  "find": {
+    "picker": [
+      {
+        "model": "Chevrolet SS",
+        "years": "2014–2017",
+        "ch": "the-sleeper"
+      }
+    ]
+  }
+}

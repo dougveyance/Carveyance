@@ -46611,7 +46611,7 @@ const CARS_INDEX = [
   "body": "Electric walk-in delivery van — 400 and 600 cargo bodies",
   "engine": "1 or 2 Ultium Drive units; 121 or 173 kWh battery",
   "country": "Canada",
-  "quick": "GM's purpose-built electric delivery van, made at CAMI in Ontario in a plant tooled for 30,000 a year. It shipped 497 in 2023 and was cancelled in October 2025 — leaving a few hundred nearly new vans on American lots at about half their original price.",
+  "quick": "GM's purpose-built electric delivery van, made at CAMI in Ontario in a plant tooled for 30,000 a year. It shipped 497 in 2023 and was canceled in October 2025 — leaving a few hundred nearly new vans on American lots at about half their original price.",
   "articles": [],
   "latest": "",
   "ownDates": [],
@@ -49654,7 +49654,7 @@ const CARS_INDEX = [
   "body": "2-door coupe or convertible",
   "engine": "3.4 and 3.8 V6; 5.7 LT1 then LS1 V8",
   "country": "United States",
-  "quick": "The Camaro got genuinely fast again, got an LS1, and was then cancelled for 8 years because almost nobody was buying coupes.",
+  "quick": "The Camaro got genuinely fast again, got an LS1, and was then canceled for 8 years because almost nobody was buying coupes.",
   "articles": [
    "it-died-so-you-could-live"
   ],
@@ -51552,5 +51552,168 @@ const CARS_INDEX = [
    "pos": "",
    "fit": ""
   }
+ },
+ {
+  "id": "chevrolet-ss",
+  "name": "Chevrolet SS (2014–2017)",
+  "aka": [
+   "Holden Commodore VF",
+   "Chevy SS sedan",
+   "SS Sedan"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Holden, Elizabeth, South Australia)",
+  "years": "2014–2017",
+  "start": 2014,
+  "body": "4-door full-size sedan",
+  "engine": "6.2-liter LS3 V8",
+  "country": "Australia",
+  "quick": "A 415-hp Holden Commodore in an office-park suit — Brembos, Magnetic Ride Control and four real doors, hiding in plain sight.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "6-speed manual (Tremec TR6060) or 6-speed automatic",
+  "specsFor": "2017 SS, 6-speed manual",
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-ss/",
+   "title": "The Chevrolet SS Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 415,
+  "kg": 1944,
+  "kgNote": "Car and Driver's tested weight for the 2017 manual. GM's published curb weight is 3,997 lb",
+  "lbs": 4285,
+  "z60": {
+   "sec": 4.5,
+   "kind": "tested",
+   "note": "Car and Driver, 2017 manual. The standing quarter took 13.0 sec at 111 mph"
+  },
+  "top": {
+   "mph": 160,
+   "kind": "limited",
+   "note": "Governor-limited; Car and Driver estimate"
+  },
+  "mpg": {
+   "combined": 16,
+   "city": 14,
+   "hwy": 22,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "2017 SS, either gearbox"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": null
+ },
+ {
+  "id": "chevrolet-spark",
+  "name": "Chevrolet Spark (2016–2022)",
+  "aka": [
+   "Spark LS",
+   "Spark LT",
+   "Spark ACTIV",
+   "Chevrolet Beat"
+  ],
+  "make": "Chevrolet",
+  "maker": "GM Korea (Changwon, South Korea)",
+  "years": "2016–2022",
+  "start": 2016,
+  "body": "5-door subcompact hatchback",
+  "engine": "1.4-liter LV7 four",
+  "country": "South Korea",
+  "quick": "Ninety-eight horsepower and a very good argument for knowing what you actually need.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "5-speed manual or continuously variable automatic",
+  "specsFor": "2017 Spark LS, 5-speed manual",
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-spark/",
+   "title": "The Chevrolet Spark Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 98,
+  "kg": 1019,
+  "kgNote": "2017 LS with the manual. The CVT adds about 32 lb",
+  "lbs": 2246,
+  "z60": {
+   "sec": 10.8,
+   "kind": "estimated",
+   "note": "No instrumented magazine test sourced for the 2017 car"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 33,
+   "city": 29,
+   "hwy": 38,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "2017 manual. The CVT is rated 30/38, also 33 combined"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": null
+ },
+ {
+  "id": "chevrolet-volt-2nd-gen",
+  "name": "Chevrolet Volt (second generation, 2016–2019)",
+  "aka": [
+   "Volt",
+   "Volt LT",
+   "Volt Premier",
+   "Buick Velite 5",
+   "Voltec"
+  ],
+  "make": "Chevrolet",
+  "maker": "General Motors (Detroit-Hamtramck, Michigan)",
+  "years": "2016–2019",
+  "start": 2016,
+  "body": "5-door compact liftback",
+  "engine": "Voltec plug-in hybrid: 18.4 kWh battery with a 1.5-liter range-extending four",
+  "country": "United States",
+  "quick": "The electric car that brought its own plan B — 53 miles of battery, then 42 mpg of gasoline.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "Voltec 5ET50 multi-mode electric transaxle",
+  "specsFor": "2017 Volt Premier",
+  "guide": {
+   "url": "/fitdrive/guides/chevrolet-volt/",
+   "title": "The Chevrolet Volt Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 149,
+  "kg": 1607,
+  "kgNote": "2017 Volt. The 2019 LT is 3,519 lb",
+  "lbs": 3543,
+  "z60": {
+   "sec": 8.0,
+   "kind": "estimated",
+   "note": "Autoblog's figure; no instrumented magazine test sourced"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 42,
+   "city": 43,
+   "hwy": 42,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "On gasoline once the battery is depleted. EPA electric range is 53 miles, total range 420"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": null
  }
 ];

@@ -10,6 +10,9 @@ stats: 25V274 = the 2025 recall | 997,743 = vehicles now under investigation | 4
 ---
 Most of this guide deals in trade-offs. This chapter deals in documentation, because the 6.2-liter L87 V8 in the 2021-on Tahoe has a history that cannot be settled by looking at the truck.
 
+[[photo:score-7]]
+[[photo:score-8]]
+
 ## What happened, in order
 
 In 2025, GM issued safety recall **25V274** covering certain 2021–2024 vehicles with the 6.2-liter L87, after concern about defects in connecting rods or crankshafts that could cause engine damage and a loss of propulsion. The remedy was VIN-specific: some engines received an inspection and a prescribed oil and service action, others required repair or replacement.

@@ -8,6 +8,9 @@ dek: A car that feels fine for two blocks may reveal slipping, hesitation or har
 photo: ch1-hero
 stats: 2 = transmissions, 6 speeds each | 20 min = the minimum warm drive | 4 = automatic tests | 0 = PowerShift relevance
 ---
+[[photo:score-3]]
+[[photo:score-4]]
+
 ## What was offered
 
 **Depending on trim and year, manual and automatic transmissions were offered** — a 6-speed manual and a 6-speed automatic.

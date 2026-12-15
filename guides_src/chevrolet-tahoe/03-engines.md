@@ -10,6 +10,9 @@ stats: 355 hp = 5.3 V8, unchanged all window | 420 hp = 6.2 V8 | 277 → 305 hp 
 ---
 Three engines, and the gap between them is not really about speed. It is about what the truck is for, what it costs to run, and in one case how much paperwork you should demand before you hand over money.
 
+[[photo:score-5]]
+[[photo:score-6]]
+
 ## The 5.3 V8 — the conservative default
 
 355 hp and 383 lb-ft, every year in this guide. Before 2021 it drove through a 6-speed automatic; from 2021 a 10-speed. It is strong enough for ordinary family duty, cheaper to buy than the alternatives, runs on regular fuel, and is common enough that any competent shop has seen one. It is the engine most Tahoes have, and for most buyers it is the right one.

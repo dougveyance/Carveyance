@@ -8,6 +8,9 @@ dek: The hatch is not a performance model and it is not a hot hatch. What it is,
 photo: ch2-hero
 stats: 2017 = when the hatch arrived | Lordstown = where sedans were built | Ramos Arizpe = where hatches were | 0 = performance difference
 ---
+[[photo:score-3]]
+[[photo:score-4]]
+
 ## The hatchback
 
 A **5-door hatchback joined the lineup for 2017**, and it is the version this guide would point most buyers at.

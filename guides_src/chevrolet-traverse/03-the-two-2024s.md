@@ -12,6 +12,8 @@ This is the shortest chapter in the guide and the one most likely to save somebo
 
 When the redesigned third-generation Traverse entered production for 2024, Chevrolet kept building the outgoing second-generation car alongside it and sold it as the **2024 Traverse Limited**. Both are 2024 Traverses. They are not the same vehicle, they are not the same engineering, and they should not carry the same price.
 
+[[photo:score-5]]
+
 ## What each one is
 
 | | 2024 Traverse **Limited** | 2024 Traverse (redesigned) |

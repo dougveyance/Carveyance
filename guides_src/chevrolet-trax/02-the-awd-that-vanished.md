@@ -14,6 +14,8 @@ The first-generation Trax offered all-wheel drive. You could order it, plenty of
 
 So when a listing advertises a 2024, 2025 or 2026 Trax with all-wheel drive, one of three things has happened. The seller copied the specification from an older car. The listing software auto-filled the field. Or the vehicle in front of you is not a Trax — most likely a Trailblazer, which looks related, sits in the next showroom slot, and genuinely can be had with all-wheel drive.
 
+[[photo:score-2]]
+
 ## Why this trips people up
 
 The Trax and Trailblazer are easy to confuse and Chevrolet has not gone out of its way to help. They are the two cheapest crossovers in the range, they are similarly sized, they share a showroom corner and their names are both mildly generic. The practical split is this:

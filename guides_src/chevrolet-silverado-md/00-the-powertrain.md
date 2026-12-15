@@ -8,6 +8,10 @@ dek: The medium-duty Duramax makes 350 hp and 750 lb-ft. The pickup's makes 470 
 photo: ch0-hero
 stats: 350 hp / 750 lb-ft = the medium-duty rating | 6-speed = the Allison, not 10 | 40 gal = fuel capacity | 50° = the hood's wheel cut
 ---
+[[photo:score-1]]
+[[photo:score-2]]
+[[photo:score-3]]
+
 ## The specification, correctly
 
 Every 4500HD, 5500HD and 6500HD uses the **6.6-liter Duramax turbo-diesel V8**, rated in Chevrolet's 2026 literature at **350 hp and 750 lb-ft**, through an **Allison 6-speed automatic**.

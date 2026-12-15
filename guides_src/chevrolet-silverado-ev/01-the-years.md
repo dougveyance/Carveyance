@@ -10,6 +10,9 @@ stats: 2024 = WT and RST, nothing between | 2025 = the LT arrives | 2026 = Trail
 ---
 Three model years is a short history, and each one of them needs a different shopping approach.
 
+[[photo:score-1]]
+[[photo:score-2]]
+
 ## 2024: the statement of intent
 
 The launch year sold 2 very different things and nothing in the middle.

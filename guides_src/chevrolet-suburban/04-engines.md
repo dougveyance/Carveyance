@@ -17,6 +17,9 @@ stats: 355 hp = 5.3, every year | 420 hp = 6.2, premium recommended | 277 → 30
 | 2021–2024 | 3.0 Duramax | 277 hp / 460 lb-ft | 10-speed |
 | 2025–2026 | 3.0 Duramax | 305 hp / 495 lb-ft | 10-speed |
 
+[[photo:score-5]]
+[[photo:score-6]]
+
 ## The 5.3 V8 — the sensible center
 
 355 hp and 383 lb-ft, unchanged across the whole window. A 6-speed automatic before 2021, a 10-speed after. It runs on regular fuel, it is adequate for ordinary family duty, and it is familiar enough that any competent shop knows it. It is not a rocket with 8 people aboard, and it does not need to be.

@@ -12,6 +12,12 @@ Every Blazer uses a 9-speed automatic. Every Blazer offers front-wheel drive as 
 
 [[chart:power]]
 
+[[photo:score-1]]
+[[photo:score-2]]
+[[photo:score-3]]
+[[photo:score-4]]
+[[photo:score-5]]
+
 ## The 2.5-liter four (2019–2021)
 
 193 hp and 188 lb-ft, naturally aspirated, front-wheel drive only, fitted to the L and 1LT.

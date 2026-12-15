@@ -12,6 +12,11 @@ The first Bolt EV was almost aggressively normal. Four doors, a useful hatch, an
 
 It arrived with an **EPA-rated 238 miles**, which at the time made the argument nobody else was making: long-range electric driving did not require a luxury budget or a luxury footprint. It did not look like a miniature Tesla. It looked like a practical Chevrolet hatchback whose engine had quietly disappeared.
 
+[[photo:score-1]]
+[[photo:score-2]]
+[[photo:score-3]]
+[[photo:score-4]]
+
 ## What it is underneath
 
 A single front motor making **200 hp and 266 lb-ft**, driving the front wheels. That torque figure is the one that explains the car. A Bolt is genuinely brisk away from a light and in the 30-to-50 mph band where city driving actually happens, and it never needed a second motor to feel adequate.

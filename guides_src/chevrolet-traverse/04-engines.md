@@ -17,6 +17,8 @@ stats: 4 = engines in 10 years | 1.5 = years the 2.0 turbo was sold | 328 hp = t
 
 [[chart:power]]
 
+[[photo:score-6]]
+
 ## The 2017 V6 — the old one
 
 281 hp in most cars, 288 with dual exhaust, through a 6-speed. It is conventional and predictable, and it needs revs when the vehicle is full. There is nothing wrong with that. What matters on a car this old is whether a decade of heat cycles, heavy loads and cooling-system work was handled by someone who cared. A cheap V6 stops being charming in the month the first bill arrives.

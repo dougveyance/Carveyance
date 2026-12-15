@@ -1,0 +1,124 @@
+{
+  "id": "chevrolet-spark",
+  "make": "Chevrolet",
+  "model": "Spark",
+  "years": "2016–2022",
+  "byline": "Douglas James",
+  "published": "2026-12-15",
+  "updated": "2026-12-15",
+  "cars": [
+    "chevrolet-spark"
+  ],
+  "chapters": [
+    "the-parking-space",
+    "manual-or-cvt",
+    "used-checklist"
+  ],
+  "series": {
+    "man": {
+      "name": "5-speed manual",
+      "color": "#2E6E96"
+    },
+    "cvt": {
+      "name": "CVT",
+      "color": "#9aa5b1"
+    },
+    "mc": {
+      "name": "Manual, city",
+      "color": "#9aa5b1"
+    },
+    "mh": {
+      "name": "Manual, highway",
+      "color": "#2E6E96"
+    },
+    "vc": {
+      "name": "CVT, city",
+      "color": "#9aa5b1"
+    },
+    "vh": {
+      "name": "CVT, highway",
+      "color": "#2E6E96"
+    }
+  },
+  "charts": {
+    "gearbox": {
+      "n": 1,
+      "title": "The gearbox is the whole decision",
+      "sub": "Carveyance scores. The 0.4 between them is the largest gap any single option makes to a Spark.",
+      "source": "Carveyance scoring register",
+      "bars": [
+        [
+          "man",
+          73,
+          "7.3 / 10"
+        ],
+        [
+          "cvt",
+          69,
+          "6.9 / 10"
+        ]
+      ]
+    },
+    "mpg": {
+      "n": 2,
+      "title": "Both gearboxes land on 33 combined",
+      "sub": "2017 EPA figures. The manual gives up a little in town and takes it back on the highway.",
+      "source": "US EPA figures",
+      "bars": [
+        [
+          "mc",
+          29,
+          "29 mpg"
+        ],
+        [
+          "vc",
+          30,
+          "30 mpg"
+        ],
+        [
+          "mh",
+          38,
+          "38 mpg"
+        ],
+        [
+          "vh",
+          38,
+          "38 mpg"
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "score-1": {
+      "alt": "Carveyance scorecard: Chevrolet Spark 2017–22 1.4 manual scores 7.3 out of 10, rated good"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard: Chevrolet Spark 2017–22 1.4 CVT scores 6.9 out of 10, rated competent, with compromises"
+    },
+    "hub-hero": {
+      "credit": "Chevrolet",
+      "alt": "A teal Chevrolet Spark travelling along a city street past brick buildings"
+    },
+    "ch1-hero": {
+      "credit": "Chevrolet",
+      "alt": "A red Chevrolet Spark parked in a narrow courtyard under strung lights at dusk"
+    },
+    "ch2-hero": {
+      "credit": "Chevrolet",
+      "alt": "A silver Chevrolet Spark ACTIV parked outside a cafe with diners at tables behind it"
+    },
+    "ch3-hero": {
+      "credit": "Chevrolet",
+      "alt": "A silver Chevrolet Spark ACTIV at the curb outside a brick storefront"
+    }
+  },
+  "find": {
+    "picker": [
+      {
+        "model": "Chevrolet Spark",
+        "years": "2017–2022",
+        "ch": "the-parking-space"
+      }
+    ]
+  }
+}

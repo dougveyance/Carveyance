@@ -8,6 +8,9 @@ dek: The four-cylinder saves about 2 mpg combined and gives up 108 horsepower in
 photo: ch1-hero
 stats: 197 hp = 2.5 four | 305 hp = 3.6 V6 | 24 vs 22 mpg = the combined gap | 2020 = V6 only
 ---
+[[photo:score-1]]
+[[photo:score-2]]
+
 ## The numbers
 
 | | 2.5-liter four | 3.6-liter V6 |

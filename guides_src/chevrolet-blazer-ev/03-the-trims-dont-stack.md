@@ -12,6 +12,10 @@ On most vehicles, moving up the trim ladder gets you more of everything. Not her
 
 The Blazer EV was sold in front-, rear- and all-wheel drive, with two battery sizes and four distinct power outputs, and the combinations do not line up. The version with the most power has the least capability. The version with the most range is the one Chevrolet stopped building.
 
+[[photo:score-3]]
+[[photo:score-4]]
+[[photo:score-5]]
+
 ## The towing number is the sharp one
 
 [[chart:towing]]

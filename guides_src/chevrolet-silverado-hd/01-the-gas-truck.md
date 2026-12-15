@@ -10,6 +10,10 @@ stats: 380 lb-ft = the 2017–2019 6.0 | 464 lb-ft = the 6.6 L8T | 2024 = when t
 ---
 The decal says Duramax, the torque figure has 3 digits too many for polite company, and the resale premium is real. None of that makes diesel the right answer for a buyer who drives 8,000 miles a year, pulls a modest camper 6 weekends, and spends the rest of the time commuting.
 
+[[photo:score-1]]
+[[photo:score-2]]
+[[photo:score-3]]
+
 ## The 6.0-liter Vortec, 2017–2019
 
 **360 hp and 380 lb-ft**, with its own 6-speed automatic, and it is not subtle. It revs when asked to haul, drinks accordingly, and reminds everyone aboard that a big trailer is a big trailer.

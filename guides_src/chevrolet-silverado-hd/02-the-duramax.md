@@ -8,6 +8,10 @@ dek: The L5P is the diesel in every Silverado 2500HD in this window, and it is m
 photo: ch2-hero
 stats: 910 lb-ft = 2017–2023 | 975 lb-ft = 2024 on | L5P ≠ CP4 = the correction that saves money | 0 = acceptable deleted emissions equipment
 ---
+[[photo:score-4]]
+[[photo:score-5]]
+[[photo:score-6]]
+
 ## What it is
 
 The **L5P 6.6-liter Duramax** sits in every Silverado 2500HD diesel across this guide's window. It arrived for 2017 at **445 hp and 910 lb-ft**, replacing the previous diesel family, and the 2024 update raised it to **470 hp and 975 lb-ft**.

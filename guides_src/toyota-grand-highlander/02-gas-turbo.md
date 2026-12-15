@@ -10,6 +10,8 @@ stats: 265 hp = 2.4-liter turbo | 7.0 sec = 0–60 mph, XLE AWD (Car and Driver)
 ---
 Toyota expected the gas model to make up about 70% of Grand Highlander sales, and it's easy to see why. It's the cheapest way into the biggest Toyota crossover, it tows 5,000 lb (2,268 kg), and it's quick enough. It also uses the same engine as the 2023–2026 Highlander, so it's a well-known quantity.
 
+[[photo:score-1]]
+
 ## What you get
 
 The gas Grand Highlander uses a 2.4-liter turbocharged 4-cylinder with 265 hp at 6,000 rpm and 310 lb-ft of torque from 1,700 to 3,600 rpm. It drives through an 8-speed automatic, and you can have front-wheel drive or all-wheel drive. Toyota quoted 0 to 60 mph in 7.5 seconds for a front-drive model. Car and Driver ran an XLE with all-wheel drive to 60 mph in 7.0 seconds and through the quarter mile in 15.3 seconds.

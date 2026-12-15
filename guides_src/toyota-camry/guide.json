@@ -261,6 +261,33 @@
       "want": "Two or three Camrys together, or a Camry XSE",
       "credit": "Toyota",
       "alt": "Two current Toyota Camrys, one blue and one gray with a black roof, on a cobblestone plaza"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard: 2017 Four-cylinder scores 7.5 out of 10, rated good"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard: 2018–2024 Four-cylinder scores 8.0 out of 10, rated excellent"
+    },
+    "score-3": {
+      "alt": "Carveyance scorecard: 2017 V6 scores 7.6 out of 10, rated good"
+    },
+    "score-4": {
+      "alt": "Carveyance scorecard: 2018–2024 V6 scores 8.1 out of 10, rated excellent"
+    },
+    "score-5": {
+      "alt": "Carveyance scorecard: 2020–2024 TRD scores 8.0 out of 10, rated excellent"
+    },
+    "score-6": {
+      "alt": "Carveyance scorecard: 2017 Hybrid scores 7.6 out of 10, rated good"
+    },
+    "score-7": {
+      "alt": "Carveyance scorecard: 2018–2024 Hybrid scores 8.4 out of 10, rated excellent"
+    },
+    "score-8": {
+      "alt": "Carveyance scorecard: 2025–2026 Hybrid AWD scores 8.1 out of 10, rated excellent"
+    },
+    "score-9": {
+      "alt": "Carveyance scorecard: 2025–2026 Hybrid FWD scores 8.3 out of 10, rated excellent"
     }
   },
   "find": {

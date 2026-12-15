@@ -19,16 +19,46 @@
     "used-checklist"
   ],
   "series": {
-    "c25": {"name": "Crown XLE and Limited, 2.5-liter hybrid", "color": "#2E6E96"},
-    "cmax": {"name": "Crown Platinum, Hybrid MAX", "color": "#e05c2a"},
-    "sig": {"name": "Crown Signia", "color": "#2E6E96"},
-    "ct": {"name": "Crown sedan, trunk", "color": "#9aa5b1"},
-    "sr": {"name": "Crown Signia, behind the rear seat", "color": "#2E6E96"},
-    "sf": {"name": "Crown Signia, rear seat folded", "color": "#e05c2a"},
-    "p23x": {"name": "2023 Crown XLE", "color": "#2E6E96"},
-    "p23p": {"name": "2023 Crown Platinum", "color": "#e05c2a"},
-    "p25s": {"name": "2025 Crown Signia XLE", "color": "#2E6E96"},
-    "p25sl": {"name": "2025 Crown Signia Limited", "color": "#2E6E96"}
+    "c25": {
+      "name": "Crown XLE and Limited, 2.5-liter hybrid",
+      "color": "#2E6E96"
+    },
+    "cmax": {
+      "name": "Crown Platinum, Hybrid MAX",
+      "color": "#e05c2a"
+    },
+    "sig": {
+      "name": "Crown Signia",
+      "color": "#2E6E96"
+    },
+    "ct": {
+      "name": "Crown sedan, trunk",
+      "color": "#9aa5b1"
+    },
+    "sr": {
+      "name": "Crown Signia, behind the rear seat",
+      "color": "#2E6E96"
+    },
+    "sf": {
+      "name": "Crown Signia, rear seat folded",
+      "color": "#e05c2a"
+    },
+    "p23x": {
+      "name": "2023 Crown XLE",
+      "color": "#2E6E96"
+    },
+    "p23p": {
+      "name": "2023 Crown Platinum",
+      "color": "#e05c2a"
+    },
+    "p25s": {
+      "name": "2025 Crown Signia XLE",
+      "color": "#2E6E96"
+    },
+    "p25sl": {
+      "name": "2025 Crown Signia Limited",
+      "color": "#2E6E96"
+    }
   },
   "charts": {
     "power": {
@@ -37,9 +67,21 @@
       "sub": "Toyota's figures, combined hybrid system output.",
       "source": "Toyota and Cars.com",
       "bars": [
-        ["c25", 236, "236 hp"],
-        ["cmax", 340, "340 hp"],
-        ["sig", 240, "240 hp"]
+        [
+          "c25",
+          236,
+          "236 hp"
+        ],
+        [
+          "cmax",
+          340,
+          "340 hp"
+        ],
+        [
+          "sig",
+          240,
+          "240 hp"
+        ]
       ]
     },
     "mpg": {
@@ -48,9 +90,21 @@
       "sub": "Miles per gallon. All have all-wheel drive.",
       "source": "EPA ratings, via Toyota, Cars.com and Edmunds",
       "bars": [
-        ["c25", 41, "41 mpg"],
-        ["cmax", 30, "30 mpg"],
-        ["sig", 38, "38 mpg"]
+        [
+          "c25",
+          41,
+          "41 mpg"
+        ],
+        [
+          "cmax",
+          30,
+          "30 mpg"
+        ],
+        [
+          "sig",
+          38,
+          "38 mpg"
+        ]
       ]
     },
     "cargo": {
@@ -59,9 +113,21 @@
       "sub": "Cubic feet. The Crown Signia figures are for the XLE.",
       "source": "Kelley Blue Book, Edmunds and Toyota",
       "bars": [
-        ["ct", 15.2, "15.2 cu ft"],
-        ["sr", 25.8, "25.8 cu ft"],
-        ["sf", 68.8, "68.8 cu ft"]
+        [
+          "ct",
+          15.2,
+          "15.2 cu ft"
+        ],
+        [
+          "sr",
+          25.8,
+          "25.8 cu ft"
+        ],
+        [
+          "sf",
+          68.8,
+          "68.8 cu ft"
+        ]
       ]
     },
     "price": {
@@ -70,10 +136,26 @@
       "sub": "Starting prices before delivery, adjusted with the US consumer price index. The original price is in each label.",
       "source": "Toyota and Edmunds prices; Carveyance CPI arithmetic",
       "bars": [
-        ["p23x", 44100, "$44,100 · $39,950 then"],
-        ["p23p", 57800, "$57,800 · $52,350 then"],
-        ["p25s", 45500, "$45,500 · $43,590 then"],
-        ["p25sl", 50100, "$50,100 · $47,990 then"]
+        [
+          "p23x",
+          44100,
+          "$44,100 · $39,950 then"
+        ],
+        [
+          "p23p",
+          57800,
+          "$57,800 · $52,350 then"
+        ],
+        [
+          "p25s",
+          45500,
+          "$45,500 · $43,590 then"
+        ],
+        [
+          "p25sl",
+          50100,
+          "$50,100 · $47,990 then"
+        ]
       ]
     }
   },
@@ -97,18 +179,73 @@
       "want": "The Crown's cabin with its 12.3-inch screens",
       "credit": "Toyota",
       "alt": "The dashboard of a 2023 Toyota Crown Platinum, with a digital instrument cluster and a map on the center touchscreen"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard: 2023–2026 Crown 2.5L Hybrid scores 7.7 out of 10, rated good"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard: 2023–2026 Crown Hybrid MAX scores 7.5 out of 10, rated good"
+    },
+    "score-3": {
+      "alt": "Carveyance scorecard: 2025–2026 Crown Signia Hybrid scores 8.0 out of 10, rated excellent"
     }
   },
   "find": {
     "picker": [
-      {"model": "Crown", "years": "2023–2026", "ch": "crown-sedan"},
-      {"model": "Crown Signia", "years": "2025–2026", "ch": "crown-signia"}
+      {
+        "model": "Crown",
+        "years": "2023–2026",
+        "ch": "crown-sedan"
+      },
+      {
+        "model": "Crown Signia",
+        "years": "2025–2026",
+        "ch": "crown-signia"
+      }
     ],
     "terms": {
-      "": ["Crown", "Toyota Crown", "Crown Signia", "hybrid", "AWD", "Avalon replacement"],
-      "crown-sedan": ["Crown sedan", "Crown Crossover", "Hybrid MAX", "Platinum", "340 hp", "2.4 turbo", "XLE", "Limited", "Nightshade", "41 mpg", "lifted sedan"],
-      "crown-signia": ["Signia", "Crown Signia", "Crown Estate", "wagon", "SUV", "Venza replacement", "cargo space", "38 mpg", "towing"],
-      "used-checklist": ["used", "checklist", "inspection", "recalls", "instrument panel recall", "rear camera recall", "over-the-air update", "warranty"]
+      "": [
+        "Crown",
+        "Toyota Crown",
+        "Crown Signia",
+        "hybrid",
+        "AWD",
+        "Avalon replacement"
+      ],
+      "crown-sedan": [
+        "Crown sedan",
+        "Crown Crossover",
+        "Hybrid MAX",
+        "Platinum",
+        "340 hp",
+        "2.4 turbo",
+        "XLE",
+        "Limited",
+        "Nightshade",
+        "41 mpg",
+        "lifted sedan"
+      ],
+      "crown-signia": [
+        "Signia",
+        "Crown Signia",
+        "Crown Estate",
+        "wagon",
+        "SUV",
+        "Venza replacement",
+        "cargo space",
+        "38 mpg",
+        "towing"
+      ],
+      "used-checklist": [
+        "used",
+        "checklist",
+        "inspection",
+        "recalls",
+        "instrument panel recall",
+        "rear camera recall",
+        "over-the-air update",
+        "warranty"
+      ]
     }
   }
 }

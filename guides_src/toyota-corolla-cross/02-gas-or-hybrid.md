@@ -10,6 +10,8 @@ stats: 27 hp = Hybrid's power advantage | 1.9 sec = Quicker to 60 mph (Car and D
 ---
 Most Corolla Cross buying guides spend a lot of time on grades and colors. They shouldn't. The choice that changes the car is gas or hybrid, and for most people it isn't close.
 
+[[photo:score-3]]
+
 ## Power and speed
 
 The hybrid makes 196 hp against the gas model's 169, and it uses electric torque to get moving, so the difference feels bigger than 27 hp.

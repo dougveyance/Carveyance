@@ -10,6 +10,9 @@ stats: 168 hp = 2019–2026 hatchback | 36 mpg = EPA combined (2019 SE CVT) | 17
 ---
 For years, the Corolla's sporty side was mostly a matter of badges. The hatchback changed that. It's the Corolla you might buy because you like it, not just because it makes sense.
 
+[[photo:score-7]]
+[[photo:score-8]]
+
 ## 2017–2018: the Corolla iM
 
 The first hatchback in this guide wasn't born a Corolla. It was the Scion iM, a version of the Auris sold in other markets, and it became the Corolla iM when Toyota closed the Scion brand for 2017. It came in one well-equipped grade, with a 137-hp 1.8-liter and a choice of a 6-speed manual or a CVT. Toyota Safety Sense C was standard, with automatic emergency braking, lane departure alert and automatic high beams, though not the radar cruise control of the sedan's TSS-P.

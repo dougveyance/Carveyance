@@ -6729,12 +6729,14 @@ const CARS_INDEX = [
   "country": "Japan",
   "quick": "The first 4Runner, 1984–1989: a Toyota pickup with a rear seat under a removable fiberglass top, Toyota's answer to the Bronco and Blazer.",
   "articles": [
+   "the-xterra-comes-back",
    "the-ford-america-will-not-sell-you",
    "the-segment-america-never-got"
   ],
-  "latest": "2026-08-18",
+  "latest": "2026-12-14",
   "ownDates": [],
   "dates": [
+   "2026-12-14",
    "2026-08-18"
   ],
   "drive": "4-wheel drive",
@@ -6794,12 +6796,14 @@ const CARS_INDEX = [
   "country": "Japan",
   "quick": "The second 4Runner, 1990–1995: a proper all-steel SUV body on Hilux underpinnings, with the old roll-down tailgate glass.",
   "articles": [
+   "the-xterra-comes-back",
    "the-ford-america-will-not-sell-you",
    "the-segment-america-never-got"
   ],
-  "latest": "2026-08-18",
+  "latest": "2026-12-14",
   "ownDates": [],
   "dates": [
+   "2026-12-14",
    "2026-08-18"
   ],
   "drive": "Rear-wheel drive or 4-wheel drive",
@@ -6861,12 +6865,14 @@ const CARS_INDEX = [
   "country": "Japan",
   "quick": "The third 4Runner, 1996–2002: a clean-sheet redesign on the Land Cruiser Prado's chassis, with coil springs all around and a 183-hp V6.",
   "articles": [
+   "the-xterra-comes-back",
    "the-ford-america-will-not-sell-you",
    "the-segment-america-never-got"
   ],
-  "latest": "2026-08-18",
+  "latest": "2026-12-14",
   "ownDates": [],
   "dates": [
+   "2026-12-14",
    "2026-08-18"
   ],
   "drive": "Rear-wheel drive or 4-wheel drive",
@@ -6928,12 +6934,14 @@ const CARS_INDEX = [
   "country": "Japan",
   "quick": "The fourth 4Runner, 2003–2009: built on the Land Cruiser Prado 120, with a 245-hp V6 or, for the first time, a V8.",
   "articles": [
+   "the-xterra-comes-back",
    "the-ford-america-will-not-sell-you",
    "the-segment-america-never-got"
   ],
-  "latest": "2026-08-18",
+  "latest": "2026-12-14",
   "ownDates": [],
   "dates": [
+   "2026-12-14",
    "2026-08-18"
   ],
   "drive": "Rear-wheel drive or 4-wheel drive (full-time with the V8)",
@@ -6990,12 +6998,14 @@ const CARS_INDEX = [
   "country": "Japan",
   "quick": "Toyota's old-school 4Runner: a 4.0-liter V6, a 5-speed automatic and a ladder frame, sold for 15 model years with barely a change. Slow and thirsty by modern standards, and hugely popular anyway, because it goes almost anywhere and keeps going.",
   "articles": [
+   "the-xterra-comes-back",
    "the-ford-america-will-not-sell-you",
    "the-segment-america-never-got"
   ],
-  "latest": "2026-08-18",
+  "latest": "2026-12-14",
   "ownDates": [],
   "dates": [
+   "2026-12-14",
    "2026-08-18"
   ],
   "drive": "Four-wheel drive (rear-wheel drive optional)",
@@ -7063,12 +7073,14 @@ const CARS_INDEX = [
   "country": "Japan",
   "quick": "The 4Runner reinvented for 2025: the same body-on-frame toughness and roll-down rear window, but a turbocharged 4-cylinder or a 465 lb-ft hybrid in place of the old V6, 8 gears and a cabin from this decade.",
   "articles": [
+   "the-xterra-comes-back",
    "the-ford-america-will-not-sell-you",
    "the-segment-america-never-got"
   ],
-  "latest": "2026-08-18",
+  "latest": "2026-12-14",
   "ownDates": [],
   "dates": [
+   "2026-12-14",
    "2026-08-18"
   ],
   "drive": "Four-wheel drive (rear-wheel drive optional)",
@@ -19854,11 +19866,13 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "The original Bronco, 1966–1977: Ford's own small 4x4, built on a chassis of its own as a wagon, a half-cab pickup or an open roadster.",
   "articles": [
+   "the-xterra-comes-back",
    "the-ford-america-will-not-sell-you"
   ],
-  "latest": "2026-08-18",
+  "latest": "2026-12-14",
   "ownDates": [],
   "dates": [
+   "2026-12-14",
    "2026-08-18"
   ],
   "drive": "4-wheel drive",
@@ -19911,11 +19925,13 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "The big Bronco, 1978–1979: a shortened F-100 with V8 power, held back by the fuel crisis and sold for just 2 model years.",
   "articles": [
+   "the-xterra-comes-back",
    "the-ford-america-will-not-sell-you"
   ],
-  "latest": "2026-08-18",
+  "latest": "2026-12-14",
   "ownDates": [],
   "dates": [
+   "2026-12-14",
    "2026-08-18"
   ],
   "drive": "4-wheel drive",
@@ -19973,11 +19989,13 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "The third Bronco, 1980–1986: smaller and lighter, on the new F-Series, with independent front suspension and a 6-cylinder as standard.",
   "articles": [
+   "the-xterra-comes-back",
    "the-ford-america-will-not-sell-you"
   ],
-  "latest": "2026-08-18",
+  "latest": "2026-12-14",
   "ownDates": [],
   "dates": [
+   "2026-12-14",
    "2026-08-18"
   ],
   "drive": "4-wheel drive",
@@ -20042,11 +20060,13 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "The fourth Bronco, 1987–1991: a smoother nose, fuel injection and rear anti-lock brakes on the same proven platform.",
   "articles": [
+   "the-xterra-comes-back",
    "the-ford-america-will-not-sell-you"
   ],
-  "latest": "2026-08-18",
+  "latest": "2026-12-14",
   "ownDates": [],
   "dates": [
+   "2026-12-14",
    "2026-08-18"
   ],
   "drive": "4-wheel drive",
@@ -20112,11 +20132,13 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "The last of the original line, 1992–1996: a rounder Bronco on the 1992 F-150, with a driver's air bag from 1994, replaced by the Expedition.",
   "articles": [
+   "the-xterra-comes-back",
    "the-ford-america-will-not-sell-you"
   ],
-  "latest": "2026-08-18",
+  "latest": "2026-12-14",
   "ownDates": [],
   "dates": [
+   "2026-12-14",
    "2026-08-18"
   ],
   "drive": "4-wheel drive",
@@ -20186,11 +20208,13 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "The Bronco's return, 2021 on: a body-on-frame 4x4 with removable doors and roof, 2 or 4 doors and, for those who row their own, a 7-speed manual.",
   "articles": [
+   "the-xterra-comes-back",
    "the-ford-america-will-not-sell-you"
   ],
-  "latest": "2026-08-18",
+  "latest": "2026-12-14",
   "ownDates": [],
   "dates": [
+   "2026-12-14",
    "2026-08-18"
   ],
   "drive": "4-wheel drive",
@@ -26754,12 +26778,14 @@ const CARS_INDEX = [
   "country": "Japan",
   "quick": "The car that invented the Japanese luxury brand: Acura launched in March 1986 with the Legend, 3 years before Lexus or Infiniti existed, and the formula — Honda bones, V6 smoothness, German prices minus a third — worked immediately.",
   "articles": [
+   "industry-brief-2026-12-14",
    "the-camry-goes-home",
    "last-place-every-time"
   ],
-  "latest": "2026-11-30",
+  "latest": "2026-12-14",
   "ownDates": [],
   "dates": [
+   "2026-12-14",
    "2026-11-30",
    "2026-08-31"
   ],
@@ -30035,12 +30061,14 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "The truck that invented the family SUV, March 1990: Bronco II bones, 4 real doors, an Eddie Bauer badge — and 1.15 million sold in 4 years.",
   "articles": [
+   "industry-brief-2026-12-14",
    "industry-brief-2026-12-07",
    "the-ford-america-will-not-sell-you"
   ],
-  "latest": "2026-12-07",
+  "latest": "2026-12-14",
   "ownDates": [],
   "dates": [
+   "2026-12-14",
    "2026-12-07",
    "2026-08-18"
   ],
@@ -30108,12 +30136,14 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "The best-selling SUV in America every year it existed, peaking at 445,157 in 2000 — and the truck at the center of the Firestone crisis that changed tire law.",
   "articles": [
+   "industry-brief-2026-12-14",
    "industry-brief-2026-12-07",
    "the-ford-america-will-not-sell-you"
   ],
-  "latest": "2026-12-07",
+  "latest": "2026-12-14",
   "ownDates": [],
   "dates": [
+   "2026-12-14",
    "2026-12-07",
    "2026-08-18"
   ],
@@ -30188,12 +30218,14 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "The ground-up answer to the hard years: independent rear suspension, a third row, a modern V8 — still selling 433,847 in its first year.",
   "articles": [
+   "industry-brief-2026-12-14",
    "industry-brief-2026-12-07",
    "the-ford-america-will-not-sell-you"
   ],
-  "latest": "2026-12-07",
+  "latest": "2026-12-14",
   "ownDates": [],
   "dates": [
+   "2026-12-14",
    "2026-12-07",
    "2026-08-18"
   ],
@@ -30268,12 +30300,14 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "The last body-on-frame Explorer, 2006–10: its best engine and its worst timing, with sales falling from 179,229 to 52,190 as gas and the economy broke the truck-SUV era.",
   "articles": [
+   "industry-brief-2026-12-14",
    "industry-brief-2026-12-07",
    "the-ford-america-will-not-sell-you"
   ],
-  "latest": "2026-12-07",
+  "latest": "2026-12-14",
   "ownDates": [],
   "dates": [
+   "2026-12-14",
    "2026-12-07",
    "2026-08-18"
   ],
@@ -30348,12 +30382,14 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "The Explorer with a bed, 2001–10: 4 doors, 4 feet of composite cargo box, and a decade head start on the Honda Ridgeline idea.",
   "articles": [
+   "industry-brief-2026-12-14",
    "industry-brief-2026-12-07",
    "the-ford-america-will-not-sell-you"
   ],
-  "latest": "2026-12-07",
+  "latest": "2026-12-14",
   "ownDates": [],
   "dates": [
+   "2026-12-14",
    "2026-12-07",
    "2026-08-18"
   ],
@@ -30423,12 +30459,14 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "The bet that saved the badge, 2011: unibody, front-drive bones, EcoBoost fours — heresy that put the Explorer back over 200,000 sales a year.",
   "articles": [
+   "industry-brief-2026-12-14",
    "industry-brief-2026-12-07",
    "the-ford-america-will-not-sell-you"
   ],
-  "latest": "2026-12-07",
+  "latest": "2026-12-14",
   "ownDates": [],
   "dates": [
+   "2026-12-14",
    "2026-12-07",
    "2026-08-18"
   ],
@@ -30504,12 +30542,14 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "Back on rear-drive bones, 2020: a 400-hp ST, a hybrid, a 2025 refresh — and still, 35 years in, over 200,000 Americans a year buy an Explorer.",
   "articles": [
+   "industry-brief-2026-12-14",
    "industry-brief-2026-12-07",
    "the-ford-america-will-not-sell-you"
   ],
-  "latest": "2026-12-07",
+  "latest": "2026-12-14",
   "ownDates": [],
   "dates": [
+   "2026-12-14",
    "2026-12-07",
    "2026-08-18"
   ],
@@ -32349,11 +32389,13 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "The E-Series' unibody successor became America's default full-size van almost overnight — 1.47 million sold since 2015, from plumber's low-roof to 15-seat high-roof to camper conversion.",
   "articles": [
+   "industry-brief-2026-12-14",
    "industry-brief-2026-10-12"
   ],
-  "latest": "2026-10-12",
+  "latest": "2026-12-14",
   "ownDates": [],
   "dates": [
+   "2026-12-14",
    "2026-10-12"
   ],
   "drive": "Rear-wheel drive; all-wheel drive from 2020",
@@ -32426,11 +32468,13 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "A Mach-E battery under a cargo floor: the E-Transit launched with 10,000 fleet orders waiting, became America's best-selling electric van, and put the Postal Service in EVs.",
   "articles": [
+   "industry-brief-2026-12-14",
    "industry-brief-2026-10-12"
   ],
-  "latest": "2026-10-12",
+  "latest": "2026-12-14",
   "ownDates": [],
   "dates": [
+   "2026-12-14",
    "2026-10-12"
   ],
   "drive": "Rear-wheel drive",
@@ -51095,10 +51139,14 @@ const CARS_INDEX = [
   "engine": "Dual or tri-motor electric",
   "country": "United States",
   "quick": "The electric sedan that out-engineered the established industry on the one number that matters most to buyers, and then could not sell enough of them.",
-  "articles": [],
-  "latest": "",
+  "articles": [
+   "industry-brief-2026-12-14"
+  ],
+  "latest": "2026-12-14",
   "ownDates": [],
-  "dates": [],
+  "dates": [
+   "2026-12-14"
+  ],
   "drive": "Rear-wheel drive or all-wheel drive",
   "gearbox": "Single-speed",
   "specsFor": "Lucid Air Grand Touring",

@@ -10,6 +10,8 @@ stats: 240 hp = Combined hybrid output | 38 mpg = EPA combined | 68.8 cu ft = Ca
 ---
 The Crown Signia is the Crown family's practical member. Toyota revealed it in late 2023, put it on sale in the summer of 2024 as a 2025 model, and dropped the Venza to make room for it. It's a 2-row, 5-seat SUV, but a long and fairly low one, closer to a tall wagon than a boxy crossover, and like the Crown sedan it comes only as a hybrid with all-wheel drive.
 
+[[photo:score-3]]
+
 ## How it drives
 
 The Signia uses a 2.5-liter 4-cylinder with an electric motor at each axle, for 240 hp, through a CVT. The EPA rates it at 38 mpg combined (39 city, 37 highway), excellent for a vehicle of this size, and it runs on regular fuel. There's no Hybrid MAX version in the US, so the Signia is tuned for smooth, efficient progress rather than speed. It's rated to tow up to 2,700 lb (1,225 kg), enough for a small trailer, but less than many all-wheel-drive rivals.

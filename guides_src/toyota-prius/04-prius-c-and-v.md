@@ -10,6 +10,9 @@ stats: 46 mpg = Prius c, EPA combined | 67.3 cu ft = Prius v, cargo with rear se
 ---
 For a few years, Prius was a family of cars rather than one car. Beside the regular hatchback, Toyota sold the subcompact Prius c and the wagon-shaped Prius v, both launched for 2012. Neither had a successor with the same name. The Prius v ended after 2017 and the Prius c after 2019, so the used cars in this guide are the last of each.
 
+[[photo:score-7]]
+[[photo:score-8]]
+
 ## Prius c: the small one
 
 The Prius c is a subcompact hatchback, about 16 inches shorter than the regular Prius, with a 1.5-liter hybrid system rated at 99 hp. The EPA rates it at 46 mpg combined (48 city, 43 highway), and it has 17.1 cubic feet of cargo space behind the rear seat. At 2,530 lb (1,148 kg), it's light and easy to park, which makes it a good city car. On the freeway it feels its age, and by 2019 Autoblog's reviewers found it outclassed by newer cars, including some of Toyota's own.

@@ -12,6 +12,10 @@ While its rivals were swapping V6s for small turbocharged fours, Toyota kept a n
 
 It was never the default Camry. It's the one you buy because you like engines. And since the 2025 Camry is hybrid-only, the 2018–2024 V6 is the last of its kind.
 
+[[photo:score-3]]
+[[photo:score-4]]
+[[photo:score-5]]
+
 ## The engine
 
 Car and Driver timed a 2018 XSE V6 from 0 to 60 mph in 5.8 seconds, 2.1 seconds quicker than the 4-cylinder SE it tested. That's quick by any family-car standard, and the way it gets there matters as much as the number: instant response, a smooth, rising engine note and effortless passing at highway speed, with none of the waiting a turbo can bring.

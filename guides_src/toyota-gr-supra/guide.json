@@ -163,6 +163,21 @@
       "want": "A GR Supra parked, rear three-quarter",
       "credit": "Toyota",
       "alt": "A blue 2026 Toyota GR Supra 3.0 Premium parked on a rooftop, seen from the rear three-quarter"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard: 2020 Supra 3.0 automatic scores 7.5 out of 10, rated good"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard: 2021–2024 Supra 2.0 automatic scores 7.4 out of 10, rated good"
+    },
+    "score-3": {
+      "alt": "Carveyance scorecard: 2021–2026 Supra 3.0 automatic scores 7.9 out of 10, rated good"
+    },
+    "score-4": {
+      "alt": "Carveyance scorecard: 2023–2026 Supra 3.0 manual scores 7.8 out of 10, rated good"
+    },
+    "score-5": {
+      "alt": "Carveyance scorecard: 2026 Supra MkV Final Edition scores 7.7 out of 10, rated good"
     }
   },
   "find": {

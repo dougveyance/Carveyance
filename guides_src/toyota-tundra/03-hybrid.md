@@ -10,6 +10,8 @@ stats: 437 hp = Combined output | 583 lb-ft = Torque | 20 mpg = EPA combined, 4x
 ---
 In a Prius, the hybrid system exists to save fuel. In the Tundra, it exists to add torque. The i-FORCE MAX puts an electric motor inside the bell housing, between the twin-turbo V6 and the 10-speed automatic, and powers it from a nickel-metal hydride battery under the rear seat. Together they make 437 hp and 583 lb-ft, the most of any Tundra.
 
+[[photo:score-4]]
+
 ## Where you'll find it
 
 The hybrid is standard on the TRD Pro and the Capstone, the luxury flagship Toyota added for 2022, and optional on the Limited, Platinum and 1794 Edition. It isn't offered on the SR or SR5.

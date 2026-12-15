@@ -20,18 +20,54 @@
     "used-checklist"
   ],
   "series": {
-    "v3": {"name": "2017–2020 V6", "color": "#9aa5b1"},
-    "h4": {"name": "2021–2026 hybrid", "color": "#2E6E96"},
-    "v17": {"name": "2017 V6, front-wheel drive", "color": "#9aa5b1"},
-    "v18": {"name": "2018–2020 V6, front-wheel drive", "color": "#9aa5b1"},
-    "va": {"name": "2017–2020 V6, all-wheel drive", "color": "#9aa5b1"},
-    "hf": {"name": "2021–2026 hybrid, front-wheel drive", "color": "#e05c2a"},
-    "ha": {"name": "2021–2026 hybrid, all-wheel drive", "color": "#2E6E96"},
-    "p17l": {"name": "2017 Sienna L", "color": "#9aa5b1"},
-    "p17le": {"name": "2017 Sienna LE", "color": "#9aa5b1"},
-    "p21le": {"name": "2021 Sienna LE", "color": "#2E6E96"},
-    "p21xle": {"name": "2021 Sienna XLE", "color": "#2E6E96"},
-    "p25le": {"name": "2025 Sienna LE", "color": "#e05c2a"}
+    "v3": {
+      "name": "2017–2020 V6",
+      "color": "#9aa5b1"
+    },
+    "h4": {
+      "name": "2021–2026 hybrid",
+      "color": "#2E6E96"
+    },
+    "v17": {
+      "name": "2017 V6, front-wheel drive",
+      "color": "#9aa5b1"
+    },
+    "v18": {
+      "name": "2018–2020 V6, front-wheel drive",
+      "color": "#9aa5b1"
+    },
+    "va": {
+      "name": "2017–2020 V6, all-wheel drive",
+      "color": "#9aa5b1"
+    },
+    "hf": {
+      "name": "2021–2026 hybrid, front-wheel drive",
+      "color": "#e05c2a"
+    },
+    "ha": {
+      "name": "2021–2026 hybrid, all-wheel drive",
+      "color": "#2E6E96"
+    },
+    "p17l": {
+      "name": "2017 Sienna L",
+      "color": "#9aa5b1"
+    },
+    "p17le": {
+      "name": "2017 Sienna LE",
+      "color": "#9aa5b1"
+    },
+    "p21le": {
+      "name": "2021 Sienna LE",
+      "color": "#2E6E96"
+    },
+    "p21xle": {
+      "name": "2021 Sienna XLE",
+      "color": "#2E6E96"
+    },
+    "p25le": {
+      "name": "2025 Sienna LE",
+      "color": "#e05c2a"
+    }
   },
   "charts": {
     "power": {
@@ -40,8 +76,16 @@
       "sub": "Toyota's figures. The hybrid number is combined system output.",
       "source": "Toyota, Car and Driver and WardsAuto",
       "bars": [
-        ["v3", 296, "296 hp"],
-        ["h4", 245, "245 hp"]
+        [
+          "v3",
+          296,
+          "296 hp"
+        ],
+        [
+          "h4",
+          245,
+          "245 hp"
+        ]
       ]
     },
     "price": {
@@ -50,11 +94,31 @@
       "sub": "Starting prices before delivery, adjusted with the US consumer price index. The original price is in each label.",
       "source": "Cars.com, Carscoops and Toyota prices; Carveyance CPI arithmetic",
       "bars": [
-        ["p17l", 40800, "$40,800 · $29,750 then"],
-        ["p17le", 44600, "$44,600 · $32,540 then"],
-        ["p21le", 42800, "$42,800 · $34,460 then"],
-        ["p21xle", 49300, "$49,300 · $39,750 then"],
-        ["p25le", 40900, "$40,900 · $39,185 then"]
+        [
+          "p17l",
+          40800,
+          "$40,800 · $29,750 then"
+        ],
+        [
+          "p17le",
+          44600,
+          "$44,600 · $32,540 then"
+        ],
+        [
+          "p21le",
+          42800,
+          "$42,800 · $34,460 then"
+        ],
+        [
+          "p21xle",
+          49300,
+          "$49,300 · $39,750 then"
+        ],
+        [
+          "p25le",
+          40900,
+          "$40,900 · $39,185 then"
+        ]
       ]
     },
     "mpg": {
@@ -63,11 +127,31 @@
       "sub": "Miles per gallon.",
       "source": "EPA ratings, via Car and Driver and Velocity Journal",
       "bars": [
-        ["v17", 22, "22 mpg"],
-        ["v18", 21, "21 mpg"],
-        ["va", 20, "20 mpg"],
-        ["hf", 36, "36 mpg"],
-        ["ha", 35, "35 mpg"]
+        [
+          "v17",
+          22,
+          "22 mpg"
+        ],
+        [
+          "v18",
+          21,
+          "21 mpg"
+        ],
+        [
+          "va",
+          20,
+          "20 mpg"
+        ],
+        [
+          "hf",
+          36,
+          "36 mpg"
+        ],
+        [
+          "ha",
+          35,
+          "35 mpg"
+        ]
       ]
     },
     "fuelcost": {
@@ -76,10 +160,26 @@
       "sub": "12,000 miles at $4 a gallon, using the EPA combined ratings above. An example, not a forecast.",
       "source": "Carveyance arithmetic",
       "bars": [
-        ["v18", 2286, "$2,286"],
-        ["va", 2400, "$2,400"],
-        ["hf", 1333, "$1,333"],
-        ["ha", 1371, "$1,371"]
+        [
+          "v18",
+          2286,
+          "$2,286"
+        ],
+        [
+          "va",
+          2400,
+          "$2,400"
+        ],
+        [
+          "hf",
+          1333,
+          "$1,333"
+        ],
+        [
+          "ha",
+          1371,
+          "$1,371"
+        ]
       ]
     }
   },
@@ -108,19 +208,84 @@
       "want": "A Sienna with its sliding doors open, or the cabin",
       "credit": "Toyota",
       "alt": "The second row of a 2021 Toyota Sienna Platinum: 2 brown leather captain's chairs, one with its leg rest raised, and the third row behind"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard: 2017–2020 Sienna V6 scores 7.6 out of 10, rated good"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard: 2021–2026 Sienna Hybrid scores 8.3 out of 10, rated excellent"
     }
   },
   "find": {
     "picker": [
-      {"model": "Sienna", "years": "2017–2020", "ch": "2017-2020"},
-      {"model": "Sienna", "years": "2021–2026", "ch": "2021-2026"}
+      {
+        "model": "Sienna",
+        "years": "2017–2020",
+        "ch": "2017-2020"
+      },
+      {
+        "model": "Sienna",
+        "years": "2021–2026",
+        "ch": "2021-2026"
+      }
     ],
     "terms": {
-      "": ["Sienna", "Toyota Sienna", "minivan", "van", "family van", "8 seats", "7 seats"],
-      "2017-2020": ["third generation", "XL30", "V6", "296 hp", "8-speed", "AWD", "all-wheel drive", "SE", "TSS-P", "Apple CarPlay", "Nightshade"],
-      "2021-2026": ["fourth generation", "XL40", "hybrid", "Sienna Hybrid", "245 hp", "XSE", "Platinum", "Woodland", "FridgeBox", "vacuum", "Super Long Slide", "rear seat reminder"],
-      "v6-or-hybrid": ["V6 vs hybrid", "which engine", "fuel cost", "mpg", "fuel economy", "towing", "removable seats"],
-      "used-checklist": ["used", "checklist", "inspection", "recalls", "sliding door", "seat recall", "fuel pump recall", "third-row recall", "second-row recall"]
+      "": [
+        "Sienna",
+        "Toyota Sienna",
+        "minivan",
+        "van",
+        "family van",
+        "8 seats",
+        "7 seats"
+      ],
+      "2017-2020": [
+        "third generation",
+        "XL30",
+        "V6",
+        "296 hp",
+        "8-speed",
+        "AWD",
+        "all-wheel drive",
+        "SE",
+        "TSS-P",
+        "Apple CarPlay",
+        "Nightshade"
+      ],
+      "2021-2026": [
+        "fourth generation",
+        "XL40",
+        "hybrid",
+        "Sienna Hybrid",
+        "245 hp",
+        "XSE",
+        "Platinum",
+        "Woodland",
+        "FridgeBox",
+        "vacuum",
+        "Super Long Slide",
+        "rear seat reminder"
+      ],
+      "v6-or-hybrid": [
+        "V6 vs hybrid",
+        "which engine",
+        "fuel cost",
+        "mpg",
+        "fuel economy",
+        "towing",
+        "removable seats"
+      ],
+      "used-checklist": [
+        "used",
+        "checklist",
+        "inspection",
+        "recalls",
+        "sliding door",
+        "seat recall",
+        "fuel pump recall",
+        "third-row recall",
+        "second-row recall"
+      ]
     }
   }
 }

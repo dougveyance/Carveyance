@@ -10,6 +10,10 @@ stats: 52 mpg = EPA combined (2020–2022) | 138 hp = 2023 on (up from 121) | AW
 ---
 The Corolla Hybrid is the least showy car in this guide and possibly the smartest. It looks like any other Corolla, drives like a slightly calmer one and uses far less fuel. For a lot of commuters, that's the whole brief.
 
+[[photo:score-4]]
+[[photo:score-5]]
+[[photo:score-6]]
+
 ## 2020–2022: the first one
 
 The 2020 Corolla Hybrid was the first Corolla Hybrid sold in the US. It pairs a 1.8-liter engine with 2 motor-generators for 121 hp, and the EPA rated it at 53 mpg in town, 52 on the highway and 52 combined, Prius territory in an ordinary-looking sedan. It came only as an LE, which meant cloth seats and a short equipment list, and it started at $22,950 (about $29,900 in 2026 money).

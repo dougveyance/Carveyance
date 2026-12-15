@@ -12,6 +12,11 @@ The Toyota 86 exists because somebody at Toyota remembered that a sports car doe
 
 The appeal isn't that it can beat everything away from a traffic light. It can't. It's that the steering, the body's movements and the pedals tell you what's happening early enough to do something about it. On a winding road, the driver gets a vote. The engine sometimes sounds as if it's been asked to attend an event without refreshments, but the chassis makes up for a great deal.
 
+[[photo:score-1]]
+[[photo:score-2]]
+[[photo:score-3]]
+[[photo:score-4]]
+
 ## 2 engines and a big redesign
 
 Through 2020, the US Toyota 86 used Subaru's 2.0-liter flat-4. Manual cars made 205 hp and 156 lb-ft, automatics 200 hp and 151 lb-ft. Its weakness was less the peak power than the midrange: maximum torque didn't arrive until 6,400 rpm, so the car felt flat until you wrung it out.

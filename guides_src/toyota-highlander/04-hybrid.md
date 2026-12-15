@@ -10,6 +10,9 @@ stats: 36 mpg = EPA combined, 2020–2026 (FWD) | 306 hp = 2017–2019 V6 hybrid
 ---
 The Highlander Hybrid has been around since 2006, but the version you can buy today is a very different animal from the one sold before 2020. The 2017–2019 hybrid used a V6 and was built for power as much as economy. The 2020–2026 hybrid uses a 4-cylinder, gives up some power and delivers fuel economy few 3-row SUVs can match. Both have the same towing limit, 3,500 lb (1,588 kg), and both are among the most sensible used family SUVs you can buy.
 
+[[photo:score-5]]
+[[photo:score-6]]
+
 ## 2017–2019: the V6 hybrid
 
 The third-generation Highlander Hybrid pairs a 3.5-liter V6 with electric motors for 306 hp. A rear electric motor drives the back wheels, so every one has all-wheel drive, and the transmission is an electronically controlled CVT. For 2017, Toyota added LE and XLE grades below the Limited and Limited Platinum, and Car and Driver worked out that the hybrid premium had shrunk to as little as $1,350 over an equivalent gas model, about $1,860 in 2026 dollars.

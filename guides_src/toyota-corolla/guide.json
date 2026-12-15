@@ -331,6 +331,36 @@
       "want": "Two or more Corollas together (sedan, hatchback, GR)",
       "credit": "Toyota",
       "alt": "A white 2023 Toyota Corolla sedan, a red Corolla Hybrid and a blue Corolla Hatchback parked together"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard: 2017–2019 Sedan scores 7.5 out of 10, rated good"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard: 2020–2022 Sedan 1.8L scores 7.6 out of 10, rated good"
+    },
+    "score-3": {
+      "alt": "Carveyance scorecard: 2020–2026 Sedan 2.0L scores 8.0 out of 10, rated excellent"
+    },
+    "score-4": {
+      "alt": "Carveyance scorecard: 2020–2022 Hybrid FWD scores 7.9 out of 10, rated good"
+    },
+    "score-5": {
+      "alt": "Carveyance scorecard: 2023–2026 Hybrid AWD scores 7.8 out of 10, rated good"
+    },
+    "score-6": {
+      "alt": "Carveyance scorecard: 2023–2026 Hybrid FWD scores 8.0 out of 10, rated excellent"
+    },
+    "score-7": {
+      "alt": "Carveyance scorecard: 2017–2018 Corolla iM scores 7.5 out of 10, rated good"
+    },
+    "score-8": {
+      "alt": "Carveyance scorecard: 2019–2026 Hatchback scores 7.8 out of 10, rated good"
+    },
+    "score-9": {
+      "alt": "Carveyance scorecard: 2023–2026 GR Corolla manual scores 7.9 out of 10, rated good"
+    },
+    "score-10": {
+      "alt": "Carveyance scorecard: 2025–2026 GR Corolla automatic scores 7.7 out of 10, rated good"
     }
   },
   "find": {

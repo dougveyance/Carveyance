@@ -12,6 +12,9 @@ The Mirai solves range anxiety in a way that makes infrastructure anxiety imposs
 
 Behind the technology is a perfectly recognizable car. The second-generation Mirai, introduced for 2021, traded its awkward predecessor's shape for a low, stylish rear-drive sedan. Quiet power, a relaxed chassis and a comfortable cabin make it pleasant in all the ordinary ways. On the highway, the refinement is easier to appreciate than the chemistry under the floor.
 
+[[photo:score-1]]
+[[photo:score-2]]
+
 ## 2 generations, 2 identities
 
 The first generation, sold here through the 2020 model year, looked like a concept car that had been allowed to keep its shipping container. Its styling advertised the technology more loudly than many owners would have liked. It drove the front wheels with 151 hp, seated 4 and was rated at 312 miles.

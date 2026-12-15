@@ -19,6 +19,8 @@ This guide has 5 chapters: the lineup as it actually evolved, the range and char
 - **For long distance, light loads:** a 2026 AT4 or Denali Max Range — 478 GM-estimated miles, with a lower tow rating as the price.
 - **The one we'd resist overpaying for:** any Denali Standard Range dressed up as a longer-range truck. Premium trim, 283-mile class range.
 
+[[photo:hub-wide]]
+
 ## At a glance
 
 | Year | Versions | Power and range | Buying note |

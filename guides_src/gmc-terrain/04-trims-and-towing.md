@@ -10,6 +10,8 @@ stats: $39,995 = the 2026 AT4, AWD standard | $42,395 = the 2026 Denali, back fo
 ---
 Terrain shopping is badge shopping. With one mainstream engine for most of its modern life, the ladder is about equipment, and GMC prices the rungs closer together than the brochures suggest — which is exactly why the used market rewards buyers who know what each badge actually contains.
 
+[[photo:score-10]]
+
 ## The second-generation ladder (2018–2024)
 
 The range ran SL and SLE at the bottom (cloth, the 170-hp 1.5, the essentials), SLT in the middle (leather, heated memory seats, the heated wheel, and in 2018–2019 the optional engines), and Denali on top (the 252-hp 2.0T with its 9-speed in 2018–2019, automated parking, parking sensors, the chrome). The 2022 facelift added the AT4: an appearance-and-AWD package with all-terrain-look cladding rather than new hardware — fine, as long as it is priced as the trim dress-up it is. The used sweet spots follow the engines: a 2018–2019 Denali 2.0T carries the generation's best powertrain and usually prices like a 1.5, and a mid-ladder SLT gets the comfort kit without the Denali premium.

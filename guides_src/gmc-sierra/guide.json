@@ -266,6 +266,51 @@
     "ch7-hero": {
       "credit": "GMC",
       "alt": "The interior of a 2022-on GMC Sierra Denali with the 13.4-inch screen"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard: 2019–2020 6.2 V8 scores 7.3 out of 10, rated good"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard: 2019–2021 / 2022 Limited 2.7 turbo scores 7.0 out of 10, rated good"
+    },
+    "score-3": {
+      "alt": "Carveyance scorecard: 2019–2021 / 2022 Limited 5.3 V8 scores 7.2 out of 10, rated good"
+    },
+    "score-4": {
+      "alt": "Carveyance scorecard: 2020–2022 3.0 Duramax scores 7.2 out of 10, rated good"
+    },
+    "score-5": {
+      "alt": "Carveyance scorecard: 2021–2024 6.2 L87 V8 scores 6.7 out of 10, rated competent, with compromises"
+    },
+    "score-6": {
+      "alt": "Carveyance scorecard: 2022 refreshed–2026 2.7 turbo / TurboMax scores 7.4 out of 10, rated good"
+    },
+    "score-7": {
+      "alt": "Carveyance scorecard: 2022 refreshed–2026 5.3 V8 scores 7.4 out of 10, rated good"
+    },
+    "score-8": {
+      "alt": "Carveyance scorecard: 2023–2026 3.0 Duramax scores 7.7 out of 10, rated good"
+    },
+    "score-9": {
+      "alt": "Carveyance scorecard: 2025–2026 6.2 V8 scores 7.4 out of 10, rated good"
+    },
+    "score-10": {
+      "alt": "Carveyance scorecard: 2017–2018 / 2019 Limited 4.3 V6 (where offered) scores 6.9 out of 10, rated competent, with compromises"
+    },
+    "score-11": {
+      "alt": "Carveyance scorecard: 2017–2018 / 2019 Limited 5.3 V8 scores 7.1 out of 10, rated good"
+    },
+    "score-12": {
+      "alt": "Carveyance scorecard: 2017–2018 6.2 V8 scores 7.1 out of 10, rated good"
+    },
+    "score-13": {
+      "alt": "Carveyance scorecard: 2019–2026 AT4 (5.3 / diesel baseline where offered) scores 7.4 out of 10, rated good"
+    },
+    "score-14": {
+      "alt": "Carveyance scorecard: 2022–2026 AT4X (non-recalled engine baseline) scores 7.5 out of 10, rated good"
+    },
+    "score-15": {
+      "alt": "Carveyance scorecard: 2022–2026 Denali / Denali Ultimate (5.3 or diesel where offered) scores 7.5 out of 10, rated good"
     }
   },
   "find": {

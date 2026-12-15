@@ -10,6 +10,8 @@ stats: 7,000 lb = V6 towing (3,175 kg) | 7,700 lb = diesel and TurboMax towing (
 ---
 Few trucks have climbed a social ladder this fast. In 2015 a Canyon was a work tool with GMC trim; by 2017 it had invented the luxury mid-size pickup; by 2023 its flagship wore Multimatic dampers developed on race cars. The used market now sells every rung at once, which makes the ladder worth reading closely.
 
+[[photo:score-8]]
+
 ## The second-generation ladder (2015–2022)
 
 The range ran base/SL (fleet-spec, vinyl floors, the 200-hp 2.5), SLE (the retail floor — alloys, IntelliLink, cloth), SLT (leather, heated seats, the V6 as the natural pairing), and from 2017 the Denali — chrome, navigation, heated-and-ventilated leather, and the first luxury act in the segment. The 2021 AT4 replaced the All Terrain package: a mild off-road dress with all-terrain tires and transfer-case shortcuts rather than hardware. The smart used rungs are SLT V6 (the comfort-per-dollar peak) and Denali diesel (the full tow-and-economy kit in one truck). Driver aids were sparse and optional for most of the run — forward collision alert and lane departure warning lived in option packages even on Denali, a point [the old-versus-new chapter](../one-engine-or-three/) prices out.

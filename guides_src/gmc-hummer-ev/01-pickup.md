@@ -12,6 +12,10 @@ The pickup launched first, in 2022, as the Edition 1: 1,000 hp from 3 motors, pa
 
 The engineering party tricks matter day to day more than the drag strip does. Standard 4-wheel steering shrinks the turning circle below full-size-truck norms and enables CrabWalk, the diagonal-drive mode that is equal parts trail tool and party piece. The Infinity Roof panels lift out and stack in the frunk, making this the only open-top pickup on sale. The bed carries a version of the MultiPro-style multifunction tailgate, underbody armor is standard, and the Extract Mode air-suspension setting adds about 6 inches of clearance for the moments the marketing videos promised.
 
+[[photo:score-1]]
+[[photo:score-2]]
+[[photo:score-3]]
+
 ## 2X or 3X
 
 The range simplified after launch: the dual-motor 2X (570 hp, 316 miles, $99,095 in 2026) and the tri-motor 3X (1,000 hp, $107,195, with the 24-module pack pushing GM's estimate past 350 miles). The honest advice runs against instinct — the 2X is the better daily Hummer, lighter-feeling and longer-legged, while the 3X exists for the number and delivers it. Both carry the same hardware that matters: the steering, the roof, the armor, the 800V charging covered in [the range chapter](../range-and-charging/).

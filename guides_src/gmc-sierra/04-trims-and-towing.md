@@ -10,6 +10,10 @@ stats: 13,200 lb = max 1500 towing (5,987 kg) | 11,800 lb = the K2XX's best (5,3
 ---
 No truck line climbed the luxury ladder more profitably than the Sierra. The K2XX years ran a simple range — work-spec base, SLE cloth, SLT leather, Denali chrome, with the All Terrain package as the Z71-hardware sleeper. The 2019 truck added the AT4 (factory 2-inch lift, off-road hardware, the franchise's breakout hit at $52,295), and the 2022 refresh completed the staircase: the rock-crawling AT4X with spool-valve dampers and front e-locker, and the Denali Ultimate with 16-way massaging seats, full-grain leather and Super Cruise — the hands-free system that will tow a trailer on mapped highways, which remains the single best gadget argument in the segment.
 
+[[photo:score-13]]
+[[photo:score-14]]
+[[photo:score-15]]
+
 ## Reading the ladder, used
 
 The pattern repeats across generations: SLT is the value rung — most of the Denali's equipment, none of its price premium — and the center of the used bullseye. The Denali depreciates hardest in year 1 and 2, because the market prices it as a truck rather than the luxury product GMC billed, which makes a 2-year-old Denali the smart way in. The AT4 holds value stubbornly (dirt cred always does), the AT4X is for buyers whose weekends involve rocks, and Elevation is the blacked-out appearance play on the double cab. On K2XX trucks, an SLE or SLT with the All Terrain package delivers 90% of the later AT4 experience at a fraction of the sticker.

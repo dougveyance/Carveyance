@@ -1,294 +1,318 @@
 {
- "id": "gmc-canyon",
- "make": "GMC",
- "model": "Canyon",
- "years": "2015–2026",
- "byline": "Douglas James",
- "published": "2026-12-02",
- "updated": "2026-12-02",
- "cars": [
-  "gmc-canyon-2nd-gen",
-  "gmc-canyon-3rd-gen"
- ],
- "shop": {
-  "cargurus": "d103"
- },
- "chapters": [
-  "2023-2026",
-  "2015-2022",
-  "bed-and-payload",
-  "trims-and-towing",
-  "used-checklist",
-  "one-engine-or-three"
- ],
- "series": {
-  "p35": {
-   "name": "3.5 I5 (2004)",
-   "color": "#9aa5b1"
-  },
-  "p53": {
-   "name": "5.3 V8 (2009–12)",
-   "color": "#9aa5b1"
-  },
-  "p36": {
-   "name": "3.6 V6 (2015–22)",
-   "color": "#2E6E96"
-  },
-  "p27": {
-   "name": "2.7 TurboMax (2023–)",
-   "color": "#e05c2a"
-  },
-  "c04": {
-   "name": "2004 Canyon SL",
-   "color": "#9aa5b1"
-  },
-  "c23": {
-   "name": "2023 Elevation",
-   "color": "#2E6E96"
-  },
-  "c23x": {
-   "name": "2023 AT4X Edition 1",
-   "color": "#e05c2a"
-  },
-  "m36": {
-   "name": "3.6 V6, 4WD crew",
-   "color": "#2E6E96"
-  },
-  "mdsl": {
-   "name": "2.8 Duramax",
-   "color": "#1d7f6e"
-  },
-  "m27": {
-   "name": "2.7 TurboMax, AT4X",
-   "color": "#e05c2a"
-  },
-  "g2": {
-   "name": "Second gen (2015-22)",
-   "color": "#2E6E96"
-  },
-  "g3": {
-   "name": "Third gen (2023-)",
-   "color": "#e05c2a"
-  }
- },
- "charts": {
-  "power": {
-   "n": 1,
-   "title": "4 roads to 300 horsepower",
-   "sub": "Peak output by headline engine, 2004 to today.",
-   "source": "GM specifications",
-   "bars": [
-    [
-     "p35",
-     220,
-     "220 hp"
-    ],
-    [
-     "p53",
-     300,
-     "300 hp"
-    ],
-    [
-     "p36",
-     305,
-     "305 hp"
-    ],
-    [
-     "p27",
-     310,
-     "310 hp"
-    ]
-   ]
-  },
-  "price": {
-   "n": 2,
-   "title": "The upmarket march",
-   "sub": "Base and flagship stickers in 2026 dollars — the work truck left the building.",
-   "source": "Original MSRPs, CPI-adjusted",
-   "bars": [
-    [
-     "c04",
-     29700,
-     "$29,700"
-    ],
-    [
-     "c23",
-     42900,
-     "$42,900"
-    ],
-    [
-     "c23x",
-     71600,
-     "$71,600"
-    ]
-   ]
-  },
-  "mpg": {
-   "n": 3,
-   "title": "EPA combined, by engine",
-   "sub": "The departed diesel still owns the economy crown; the AT4X pays a tire tax.",
-   "source": "US EPA figures",
-   "bars": [
-    [
-     "m27",
-     16,
-     "16 mpg"
-    ],
-    [
-     "m36",
-     20,
-     "20 mpg"
-    ],
-    [
-     "mdsl",
-     23,
-     "23 mpg"
-    ]
-   ]
-  },
-  "beds": {
-   "n": 4,
-   "title": "The bed menu, then the bed",
-   "sub": "Bed lengths offered, inches — the redesign kept only the short box.",
-   "source": "GM specifications; Edmunds",
-   "bars": [
-    [
-     "g2",
-     74.0,
-     "74.0 in (long box)"
-    ],
-    [
-     "g2",
-     61.7,
-     "61.7 in (short box)"
-    ],
-    [
-     "g3",
-     61.7,
-     "61.7 in (only box)"
-    ]
-   ]
-  },
-  "payload": {
-   "n": 5,
-   "title": "Payload, trim by trim",
-   "sub": "Maximum payload, pounds — the off-road hardware eats into it.",
-   "source": "Edmunds; Kelley Blue Book, 2024 model year",
-   "bars": [
-    [
-     "g3",
-     1640,
-     "Elevation 2WD - 1,640 lb"
-    ],
-    [
-     "g3",
-     1550,
-     "AT4 - 1,550 lb"
-    ],
-    [
-     "g3",
-     1360,
-     "Denali - 1,360 lb"
-    ],
-    [
-     "g3",
-     1250,
-     "AT4X - 1,250 lb"
-    ],
-    [
-     "g2",
-     1450,
-     "2016 ext cab - 1,450 lb"
-    ]
-   ]
-  }
- },
- "photos": {
-  "hub-hero": {
-   "credit": "GMC",
-   "alt": "The 2023 GMC Canyon AT4, AT4X AEV and Denali parked on a desert overlook"
-  },
-  "ch1-hero": {
-   "credit": "Carveyance",
-   "alt": "A red 2026 GMC Canyon AT4 with its hood raised on the GMC stand at the 2026 LA Auto Show"
-  },
-  "ch2-hero": {
-   "credit": "GMC",
-   "alt": "A red second-generation GMC Canyon crew cab driving through standing water"
-  },
-  "ch5-hero": {
-   "credit": "GMC",
-   "alt": "The GMC Canyon's 3.6-liter V6 engine"
-  },
-  "ch3-hero": {
-   "credit": "GMC",
-   "alt": "A GMC Canyon with its tailgate open, showing the spray-in bedliner"
-  },
-  "ch4-hero": {
-   "credit": "GMC",
-   "alt": "A GMC Canyon SLT crew cab with kayaks on a bed rack at a boat ramp"
-  },
-  "ch6-hero": {
-   "credit": "GMC",
-   "alt": "A 2022 GMC Canyon AT4 at sunset, the last year of the second generation"
-  }
- },
- "find": {
-  "picker": [
-   {
-    "model": "Canyon",
-    "years": "2023–2026",
-    "ch": "2023-2026"
-   },
-   {
-    "model": "Canyon",
-    "years": "2015–2022",
-    "ch": "2015-2022"
-   }
+  "id": "gmc-canyon",
+  "make": "GMC",
+  "model": "Canyon",
+  "years": "2015–2026",
+  "byline": "Douglas James",
+  "published": "2026-12-02",
+  "updated": "2026-12-02",
+  "cars": [
+    "gmc-canyon-2nd-gen",
+    "gmc-canyon-3rd-gen"
   ],
-  "terms": {
-   "": [
-    "Canyon",
-    "GMC Canyon",
-    "mid-size truck",
-    "midsize pickup"
-   ],
-   "2023-2026": [
-    "Canyon AT4X",
-    "TurboMax",
-    "Multimatic DSSV",
-    "Canyon Denali 2023"
-   ],
-   "2015-2022": [
-    "Canyon Duramax",
-    "Canyon diesel",
-    "Canyon Denali",
-    "Canyon V6"
-   ],
-   "used-checklist": [
-    "used Canyon",
-    "Canyon problems",
-    "8-speed shudder",
-    "DEF",
-    "Duramax service"
-   ],
-   "bed-and-payload": [
-    "Canyon bed length",
-    "Canyon payload",
-    "5-foot bed",
-    "long box"
-   ],
-   "trims-and-towing": [
-    "Canyon AT4X vs Denali",
-    "Canyon towing",
-    "7,700 lb",
-    "Duramax towing"
-   ],
-   "one-engine-or-three": [
-    "old vs new Canyon",
-    "2022 vs 2023 Canyon",
-    "Canyon diesel vs TurboMax"
-   ]
+  "shop": {
+    "cargurus": "d103"
+  },
+  "chapters": [
+    "2023-2026",
+    "2015-2022",
+    "bed-and-payload",
+    "trims-and-towing",
+    "used-checklist",
+    "one-engine-or-three"
+  ],
+  "series": {
+    "p35": {
+      "name": "3.5 I5 (2004)",
+      "color": "#9aa5b1"
+    },
+    "p53": {
+      "name": "5.3 V8 (2009–12)",
+      "color": "#9aa5b1"
+    },
+    "p36": {
+      "name": "3.6 V6 (2015–22)",
+      "color": "#2E6E96"
+    },
+    "p27": {
+      "name": "2.7 TurboMax (2023–)",
+      "color": "#e05c2a"
+    },
+    "c04": {
+      "name": "2004 Canyon SL",
+      "color": "#9aa5b1"
+    },
+    "c23": {
+      "name": "2023 Elevation",
+      "color": "#2E6E96"
+    },
+    "c23x": {
+      "name": "2023 AT4X Edition 1",
+      "color": "#e05c2a"
+    },
+    "m36": {
+      "name": "3.6 V6, 4WD crew",
+      "color": "#2E6E96"
+    },
+    "mdsl": {
+      "name": "2.8 Duramax",
+      "color": "#1d7f6e"
+    },
+    "m27": {
+      "name": "2.7 TurboMax, AT4X",
+      "color": "#e05c2a"
+    },
+    "g2": {
+      "name": "Second gen (2015-22)",
+      "color": "#2E6E96"
+    },
+    "g3": {
+      "name": "Third gen (2023-)",
+      "color": "#e05c2a"
+    }
+  },
+  "charts": {
+    "power": {
+      "n": 1,
+      "title": "4 roads to 300 horsepower",
+      "sub": "Peak output by headline engine, 2004 to today.",
+      "source": "GM specifications",
+      "bars": [
+        [
+          "p35",
+          220,
+          "220 hp"
+        ],
+        [
+          "p53",
+          300,
+          "300 hp"
+        ],
+        [
+          "p36",
+          305,
+          "305 hp"
+        ],
+        [
+          "p27",
+          310,
+          "310 hp"
+        ]
+      ]
+    },
+    "price": {
+      "n": 2,
+      "title": "The upmarket march",
+      "sub": "Base and flagship stickers in 2026 dollars — the work truck left the building.",
+      "source": "Original MSRPs, CPI-adjusted",
+      "bars": [
+        [
+          "c04",
+          29700,
+          "$29,700"
+        ],
+        [
+          "c23",
+          42900,
+          "$42,900"
+        ],
+        [
+          "c23x",
+          71600,
+          "$71,600"
+        ]
+      ]
+    },
+    "mpg": {
+      "n": 3,
+      "title": "EPA combined, by engine",
+      "sub": "The departed diesel still owns the economy crown; the AT4X pays a tire tax.",
+      "source": "US EPA figures",
+      "bars": [
+        [
+          "m27",
+          16,
+          "16 mpg"
+        ],
+        [
+          "m36",
+          20,
+          "20 mpg"
+        ],
+        [
+          "mdsl",
+          23,
+          "23 mpg"
+        ]
+      ]
+    },
+    "beds": {
+      "n": 4,
+      "title": "The bed menu, then the bed",
+      "sub": "Bed lengths offered, inches — the redesign kept only the short box.",
+      "source": "GM specifications; Edmunds",
+      "bars": [
+        [
+          "g2",
+          74.0,
+          "74.0 in (long box)"
+        ],
+        [
+          "g2",
+          61.7,
+          "61.7 in (short box)"
+        ],
+        [
+          "g3",
+          61.7,
+          "61.7 in (only box)"
+        ]
+      ]
+    },
+    "payload": {
+      "n": 5,
+      "title": "Payload, trim by trim",
+      "sub": "Maximum payload, pounds — the off-road hardware eats into it.",
+      "source": "Edmunds; Kelley Blue Book, 2024 model year",
+      "bars": [
+        [
+          "g3",
+          1640,
+          "Elevation 2WD - 1,640 lb"
+        ],
+        [
+          "g3",
+          1550,
+          "AT4 - 1,550 lb"
+        ],
+        [
+          "g3",
+          1360,
+          "Denali - 1,360 lb"
+        ],
+        [
+          "g3",
+          1250,
+          "AT4X - 1,250 lb"
+        ],
+        [
+          "g2",
+          1450,
+          "2016 ext cab - 1,450 lb"
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hub-hero": {
+      "credit": "GMC",
+      "alt": "The 2023 GMC Canyon AT4, AT4X AEV and Denali parked on a desert overlook"
+    },
+    "ch1-hero": {
+      "credit": "Carveyance",
+      "alt": "A red 2026 GMC Canyon AT4 with its hood raised on the GMC stand at the 2026 LA Auto Show"
+    },
+    "ch2-hero": {
+      "credit": "GMC",
+      "alt": "A red second-generation GMC Canyon crew cab driving through standing water"
+    },
+    "ch5-hero": {
+      "credit": "GMC",
+      "alt": "The GMC Canyon's 3.6-liter V6 engine"
+    },
+    "ch3-hero": {
+      "credit": "GMC",
+      "alt": "A GMC Canyon with its tailgate open, showing the spray-in bedliner"
+    },
+    "ch4-hero": {
+      "credit": "GMC",
+      "alt": "A GMC Canyon SLT crew cab with kayaks on a bed rack at a boat ramp"
+    },
+    "ch6-hero": {
+      "credit": "GMC",
+      "alt": "A 2022 GMC Canyon AT4 at sunset, the last year of the second generation"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard: 2023 TurboMax Elevation / AT4 scores 7.3 out of 10, rated good"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard: 2023–2026 Denali TurboMax scores 7.4 out of 10, rated good"
+    },
+    "score-3": {
+      "alt": "Carveyance scorecard: 2024–2026 TurboMax Elevation / AT4 scores 7.4 out of 10, rated good"
+    },
+    "score-4": {
+      "alt": "Carveyance scorecard: 2017–2019 3.6L V6 scores 6.9 out of 10, rated competent, with compromises"
+    },
+    "score-5": {
+      "alt": "Carveyance scorecard: 2017–2022 2.5L I4 scores 6.7 out of 10, rated competent, with compromises"
+    },
+    "score-6": {
+      "alt": "Carveyance scorecard: 2017–2022 2.8L Duramax scores 7.0 out of 10, rated good"
+    },
+    "score-7": {
+      "alt": "Carveyance scorecard: 2020–2022 3.6L V6 scores 7.1 out of 10, rated good"
+    },
+    "score-8": {
+      "alt": "Carveyance scorecard: 2023–2026 AT4X / AEV TurboMax scores 7.3 out of 10, rated good"
+    }
+  },
+  "find": {
+    "picker": [
+      {
+        "model": "Canyon",
+        "years": "2023–2026",
+        "ch": "2023-2026"
+      },
+      {
+        "model": "Canyon",
+        "years": "2015–2022",
+        "ch": "2015-2022"
+      }
+    ],
+    "terms": {
+      "": [
+        "Canyon",
+        "GMC Canyon",
+        "mid-size truck",
+        "midsize pickup"
+      ],
+      "2023-2026": [
+        "Canyon AT4X",
+        "TurboMax",
+        "Multimatic DSSV",
+        "Canyon Denali 2023"
+      ],
+      "2015-2022": [
+        "Canyon Duramax",
+        "Canyon diesel",
+        "Canyon Denali",
+        "Canyon V6"
+      ],
+      "used-checklist": [
+        "used Canyon",
+        "Canyon problems",
+        "8-speed shudder",
+        "DEF",
+        "Duramax service"
+      ],
+      "bed-and-payload": [
+        "Canyon bed length",
+        "Canyon payload",
+        "5-foot bed",
+        "long box"
+      ],
+      "trims-and-towing": [
+        "Canyon AT4X vs Denali",
+        "Canyon towing",
+        "7,700 lb",
+        "Duramax towing"
+      ],
+      "one-engine-or-three": [
+        "old vs new Canyon",
+        "2022 vs 2023 Canyon",
+        "Canyon diesel vs TurboMax"
+      ]
+    }
   }
- }
 }

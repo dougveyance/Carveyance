@@ -10,6 +10,8 @@ stats: 366 mi = EPA range, 2017–2018 (360 from 2019) | 3–5 min = Refueling t
 ---
 The Clarity Fuel Cell was the first Clarity to reach customers, on December 19, 2016, in Southern California. It was Honda's third fuel cell car, after the FCX and the FCX Clarity, and like them it was leased, not sold. The lease was $369 a month ($510 in 2026 dollars) for 36 months, with $2,868 ($3,930) due at signing, 20,000 miles a year and up to $15,000 ($20,600) of hydrogen fuel included. There was no option to buy the car at the end.
 
+[[photo:score-3]]
+
 ## What it cost to lease
 
 [[chart:lease]]

@@ -10,6 +10,8 @@ stats: 200 hp = Combined output, 232 lb-ft | 49 mpg = Sedan, EPA combined (hatch
 ---
 Honda last sold a Civic Hybrid in 2015, and for its return in 2025 it built a very different car. The old one was slow and frugal. The new one is frugal and quick, with a 2-motor system borrowed from the Accord and CR-V, and Honda calls it the most powerful Civic other than the Type R. It comes as a sedan or a hatchback, in Sport Hybrid and Sport Touring Hybrid grades, and it doesn't plug in.
 
+[[photo:score-8]]
+
 ## How it drives
 
 A 2.0-liter 4-cylinder and 2 electric motors make 200 hp combined and 232 lb-ft of torque, all of it available from a standstill. Most of the time an electric motor drives the front wheels while the engine runs a generator; at steady highway speeds, a clutch connects the engine to the wheels directly. Car and Driver ran a Sport Touring Hybrid from 0 to 60 mph in 6.2 seconds, 0.6 second quicker than the last Civic Si it had tested. It pulls hard from low speeds, and the 2.0-liter gas Civic, at 150 hp, feels slow beside it.

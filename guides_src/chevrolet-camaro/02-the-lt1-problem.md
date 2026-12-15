@@ -14,6 +14,8 @@ The 6.2-liter naturally aspirated V8 that makes 455 hp is called the **LT1 engin
 
 That is not a trivia point. It is the single most common way to misprice a V8 Camaro.
 
+[[photo:score-1]]
+
 ## What actually separates them
 
 Both cars have the same engine. What the SS adds is the supporting equipment — more serious braking and cooling provision depending on configuration, and a fuller standard specification. New, that gap was about **$3,000**: $34,995 for the LT1 against $37,995 for the SS in 2020.

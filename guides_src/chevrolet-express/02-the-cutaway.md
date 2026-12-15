@@ -8,6 +8,8 @@ dek: A cutaway trades the rear van body for a chassis waiting to become somethin
 photo: ch2-hero
 stats: 12,300 lb = max cutaway GVWR | 3 = wheelbases offered | 20,000 lb = a GCWR that is not a trailer rating | 1 = final-stage label that governs
 ---
+[[photo:score-14]]
+
 ## What it is
 
 The Express 3500 Cutaway is a different proposition from a van, not a variant of one. Chevrolet specifies wheelbases of **139, 159 and 177 inches** and GVWR up to **12,300 lb (5,579 kg)**.

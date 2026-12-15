@@ -8,6 +8,8 @@ dek: The first full hybrid Malibu was good at its job and sold in small numbers 
 photo: ch3-hero
 stats: 182 hp = system output | 46 mpg = combined | 2016–2019 = every year it existed | 4,335 = hybrids in 2016, the best year
 ---
+[[photo:score-5]]
+
 ## What it is
 
 A **1.8-liter four-cylinder with 2 electric motors**, drawing on a **1.5 kWh lithium-ion battery**, for a **182-horsepower system output** and about **46 mpg combined.**

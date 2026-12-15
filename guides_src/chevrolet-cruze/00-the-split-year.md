@@ -8,6 +8,8 @@ dek: Chevrolet launched the second generation and kept the first one on sale bes
 photo: ch0-hero
 stats: 2016 = the split year | 153 hp = the new car | 138 hp = the Limited | D2XX vs Delta = the platforms
 ---
+[[photo:score-1]]
+
 ## What happened
 
 The all-new 2016 Cruze was revealed on **June 24, 2015**, on GM's new **D2XX platform**, and went on sale in May 2016 as a 2016 model.

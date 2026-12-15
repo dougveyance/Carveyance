@@ -8,6 +8,9 @@ dek: All-wheel drive costs $5,300 on the cheapest Equinox EV and $3,300 on the d
 photo: ch4-hero
 stats: $5,300 = AWD on an LT 1 | $3,300 = AWD on an RS | 300 hp = what the second motor brings | 12 mi = the range it costs, from 2025
 ---
+[[photo:score-3]]
+[[photo:score-4]]
+
 ## What the second motor buys
 
 A rear motor, **300 hp**, noticeably stronger acceleration, and traction at both ends.

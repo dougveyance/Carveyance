@@ -10,6 +10,9 @@ stats: ZR2 = Multimatic DSSV dampers | Off-road trims can tow LESS | Check the u
 ---
 The Colorado's off-road trims are the ones people want, which means they are the ones most often bought emotionally. Two things deserve stating plainly before anyone does that.
 
+[[photo:score-7]]
+[[photo:score-8]]
+
 ## Off-road trims sometimes tow less, not more
 
 This surprises people, and it is the opposite of the intuition the badge creates.

@@ -12,6 +12,12 @@ An ordinary Camaro SS is already quick enough to turn a short on-ramp into a tes
 
 The 1LE was the Camaro's answer to an old question about whether American muscle could be disciplined. On a track, the answer was yes.
 
+[[photo:score-5]]
+[[photo:score-6]]
+[[photo:score-7]]
+[[photo:score-8]]
+[[photo:score-9]]
+
 ## SS 1LE — the sensible unsensible choice
 
 The naturally aspirated **LT1's 455 hp** is plenty for a long straight, and its linear delivery is easier to meter when grip is scarce than a supercharger's. The 1LE package adds the chassis tuning, wide performance tires and upgraded cooling that give the car its enthusiast reputation. The original **$6,500 option on the 1SS** included Recaro seats and a suspension reworked to deliver over **1 g of lateral grip**.

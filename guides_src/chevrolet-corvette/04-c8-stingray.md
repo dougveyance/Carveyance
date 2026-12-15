@@ -12,6 +12,10 @@ Every Corvette conversation drifts upward. Somebody mentions the Stingray, someb
 
 Resist that. The ordinary Stingray is the reason the C8 matters, and in a range that now spans $137,100 from bottom to top it is the version that best expresses what a Corvette was always supposed to be: startling performance that you can justify, insure and drive.
 
+[[photo:score-4]]
+[[photo:score-5]]
+[[photo:score-6]]
+
 ## The engine
 
 A naturally aspirated **6.2-liter LT2 V8**, mid-mounted: **490 hp**, or **495** with the performance exhaust that comes as part of the relevant packages. Power reaches the rear wheels through an **8-speed dual-clutch transmission**.

@@ -8,6 +8,8 @@ dek: The diesel's torque changes how the Cruze accelerates at modest speeds, and
 photo: ch1-hero
 stats: 153 hp / 177 lb-ft = the 1.4 | 137 hp / 240 lb-ft = the 1.6 diesel | 2017–2019 = diesel years | 1 = question to ask first
 ---
+[[photo:score-2]]
+
 ## The 1.4-liter turbo gasoline
 
 **153 horsepower and 177 lb-ft**, and the mainstream choice by a wide margin.

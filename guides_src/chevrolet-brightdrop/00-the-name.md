@@ -8,6 +8,9 @@ dek: A Zevo 600 is not a rival to a Chevrolet BrightDrop 600 the way an E-Transi
 photo: ch0-hero
 stats: 4 = badges on one lineage | 400/600 = cubic feet, not kilowatt-hours | 2026 = a model year with no assembly line behind it
 ---
+[[photo:score-1]]
+[[photo:score-2]]
+
 ## The lineage
 
 **2022 — BrightDrop EV600.** The launch vehicle, from a brand GM spun out of its Global Innovation organization in early 2021. Production at CAMI Assembly in Ingersoll, Ontario, began on December 5, 2022.

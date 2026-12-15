@@ -22,6 +22,10 @@ Most coupes offer a manual and an automatic. The sixth-generation Camaro used **
 
 Nobody shops this way, and that is the point. "Automatic" tells you almost nothing about a Camaro, and the distinction matters because the 8-speed and the 10-speed have entirely different problems.
 
+[[photo:score-2]]
+[[photo:score-3]]
+[[photo:score-4]]
+
 ## The engines
 
 **2.0-liter turbo four — 275 hp, 295 lb-ft.** Lighter in character and cheaper to run, and it makes the lightest Camaro in the range by more than 500 lb against a ZL1. It does not make the noise most people associate with the badge, which is the whole objection and a fair one. **Offered through 2023 only** — it was dropped for the final year.

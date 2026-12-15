@@ -12,6 +12,9 @@ The Bolt EUV was Chevrolet acknowledging that the engineering was sound and the 
 
 So for 2022 the EUV arrived with a longer wheelbase, crossover-flavored styling and the same 200-hp front-wheel-drive hardware. Despite the letters, **it did not become an all-wheel-drive SUV**. It is a practical electric hatchback with a taller social ambition, and it is the better car for most families.
 
+[[photo:score-5]]
+[[photo:score-6]]
+
 ## What changes in the back
 
 The point of the whole exercise. Rear passengers get meaningfully more legroom, and the car crosses the line from one where adults in the back are tolerated to one where they are comfortable. For a buyer whose objection to the Bolt EV was that nobody could sit behind them, this is the entire answer.

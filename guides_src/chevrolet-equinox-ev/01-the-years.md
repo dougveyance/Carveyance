@@ -10,6 +10,9 @@ stats: 285 mi = 2024 all-wheel drive | 307 mi = 2025 on | 319 mi = front-wheel d
 ---
 The Equinox EV launched for 2024 and is still in production, which makes this a short history with one genuinely important date in it.
 
+[[photo:score-1]]
+[[photo:score-2]]
+
 ## 2024: the launch, and the range asterisk
 
 The car arrived as one of the least expensive electric vehicles on sale, with a starting price around $35,000 and a front-wheel-drive EPA rating of **319 miles** — a number that put it ahead of rivals costing considerably more.

@@ -12,6 +12,8 @@ stats: 460 hp = Grand Sport, without a supercharger | 650 hp = Z06 | 755 hp = ZR
 
 Four horsepower figures, one architecture, and four genuinely different propositions. Here is how they actually differ for an owner rather than a spec sheet.
 
+[[photo:score-3]]
+
 ## Stingray — the complete sports car
 
 The approachable one, and for a mixed-use buyer often the most enjoyment per dollar in the guide. The LT1 makes **455 hp**, or 460 with the performance exhaust.

@@ -355,6 +355,30 @@
       "want": "A Tahoe and a Suburban together",
       "credit": "Chevrolet",
       "alt": "A Chevrolet Tahoe beside a Chevrolet Suburban"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard: Chevrolet Tahoe 2021–24 5.3 V8 / 10-speed scores 7.5 out of 10, rated good"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard: Chevrolet Tahoe 2025–26 5.3 V8 scores 7.7 out of 10, rated good"
+    },
+    "score-3": {
+      "alt": "Carveyance scorecard: Chevrolet Tahoe 2017–20 5.3 V8 / 6-speed scores 7.1 out of 10, rated good"
+    },
+    "score-4": {
+      "alt": "Carveyance scorecard: Chevrolet Tahoe 2018–20 6.2 V8 / 10-speed scores 7.2 out of 10, rated good"
+    },
+    "score-5": {
+      "alt": "Carveyance scorecard: Chevrolet Tahoe 2021–24 3.0 LM2 diesel scores 7.9 out of 10, rated good"
+    },
+    "score-6": {
+      "alt": "Carveyance scorecard: Chevrolet Tahoe 2025–26 3.0 LZ0 diesel scores 8.1 out of 10, rated excellent"
+    },
+    "score-7": {
+      "alt": "Carveyance scorecard: Chevrolet Tahoe 2021–24 6.2 L87 V8 scores 7.4 out of 10, rated good"
+    },
+    "score-8": {
+      "alt": "Carveyance scorecard: Chevrolet Tahoe 2025–26 6.2 L87 V8 scores 7.6 out of 10, rated good"
     }
   },
   "find": {

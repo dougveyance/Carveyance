@@ -8,6 +8,14 @@ dek: Park a 2024 next to a 2020 and you will not find the difference from the cu
 photo: ch0-hero
 stats: 2018 = the V6 arrives | 2021 = the 6.6 replaces the 6.0 | 2023 = the diesel ends | 2024 = both gearboxes change
 ---
+[[photo:score-1]]
+[[photo:score-2]]
+[[photo:score-3]]
+[[photo:score-4]]
+[[photo:score-5]]
+[[photo:score-6]]
+[[photo:score-7]]
+
 ## The timeline
 
 **2017.** The 4.8-liter V8 is the common cargo baseline at **285 hp and 295 lb-ft**, with a 6.0-liter V8 and a 2.8-liter Duramax turbodiesel also in the range.

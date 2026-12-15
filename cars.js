@@ -78091,7 +78091,7 @@ const CARS = [
      "id": "chevrolet-express"
     }
    ],
-   "quick": "GM's purpose-built electric delivery van, made at CAMI in Ontario in a plant tooled for 30,000 a year. It shipped 497 in 2023 and was cancelled in October 2025 — leaving a few hundred nearly new vans on American lots at about half their original price.",
+   "quick": "GM's purpose-built electric delivery van, made at CAMI in Ontario in a plant tooled for 30,000 a year. It shipped 497 in 2023 and was canceled in October 2025 — leaving a few hundred nearly new vans on American lots at about half their original price.",
    "story": [
     "BrightDrop was spun out of GM's Global Innovation organization in early 2021 as an electric-first delivery van rather than a converted gas one: a standing-height walk-in cargo area, a low step for a driver who gets out 200 times a shift, and 2 body lengths named for their cubic feet rather than their batteries. The 400 holds 412.1 cu ft and the 600 holds 614.7. Power is 240 hp in front-wheel drive or 300 hp with the rear motor added, from a 121 or 173 kWh Ultium pack, and the whole thing is governed to 65 mph. Zevo 600 production began at CAMI Assembly on December 5, 2022; the badge changed from BrightDrop to Chevrolet for 2025.",
     "The engineering was never the problem. CAMI was retooled for 30,000 vans a year with an ambition of 50,000, and it shipped 497 in 2023, fewer than 2,000 across the US and Canada in 2024, and roughly 4,000 in its best year, 2025. Walmart had reserved 5,000 and FedEx had added 2,000 to its order; the reservations did not convert. GM ended production on October 21, 2025 and did not move it elsewhere. What that leaves is strange and interesting: 391 used listings nationally in December 2026 at an average asking price of $37,592, against a 2025 Zevo 600's $76,800 list — and an average 400 on those lots showing 341 miles."
@@ -82672,7 +82672,7 @@ const CARS = [
     "start": 1993,
     "end": 2002,
     "shop": null,
-    "quick": "The Camaro got genuinely fast again, got an LS1, and was then cancelled for 8 years because almost nobody was buying coupes.",
+    "quick": "The Camaro got genuinely fast again, got an LS1, and was then canceled for 8 years because almost nobody was buying coupes.",
     "body": "2-door coupe or convertible",
     "engine": "3.4 and 3.8 V6; 5.7 LT1 then LS1 V8",
     "drive": "Rear-wheel drive",
@@ -85998,5 +85998,236 @@ const CARS = [
        "na": "No separate EPA rating sourced for this version"
       }
      }
-    ]}
+    ]},
+  {
+    "id": "chevrolet-ss",
+    "family": null,
+    "name": "Chevrolet SS (2014–2017)",
+    "aka": [
+      "Holden Commodore VF",
+      "Chevy SS sedan",
+      "SS Sedan"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Holden, Elizabeth, South Australia)",
+    "country": "Australia",
+    "years": "2014–2017",
+    "start": 2014,
+    "end": 2017,
+    "shop": null,
+    "body": "4-door full-size sedan",
+    "engine": "6.2-liter LS3 V8",
+    "drive": "Rear-wheel drive",
+    "gearbox": "6-speed manual (Tremec TR6060) or 6-speed automatic",
+    "specsFor": "2017 SS, 6-speed manual",
+    "power": {
+      "hp": 415,
+      "note": "415 lb-ft at 4,600 rpm; the LS3 also powered the C6 Corvette",
+      "src": "https://www.motor1.com/reviews/143542/2017-chevy-ss-sedan/"
+    },
+    "weight": {
+      "kg": 1944,
+      "lb": 4285,
+      "note": "Car and Driver's tested weight for the 2017 manual. GM's published curb weight is 3,997 lb",
+      "src": "https://sports.yahoo.com/news/2017-chevrolet-ss-manual-224600965.html"
+    },
+    "zero60": {
+      "sec": 4.5,
+      "kind": "tested",
+      "note": "Car and Driver, 2017 manual. The standing quarter took 13.0 sec at 111 mph",
+      "src": "https://sports.yahoo.com/news/2017-chevrolet-ss-manual-224600965.html"
+    },
+    "top": {
+      "mph": 160,
+      "kind": "limited",
+      "note": "Governor-limited; Car and Driver estimate",
+      "src": "https://sports.yahoo.com/news/2017-chevrolet-ss-manual-224600965.html"
+    },
+    "mpg": {
+      "combined": 16,
+      "city": 14,
+      "hwy": 22,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "2017 SS, either gearbox",
+      "src": "https://www.kbb.com/chevrolet/ss/"
+    },
+    "built": {
+      "na": "Chevrolet never published a US production total. The SS ended with Holden's Australian manufacturing in 2017"
+    },
+    "versions": [
+      {
+        "name": "6-speed manual",
+        "detail": "Tremec TR6060 with launch control. The enthusiast's choice and the scarcer of the two",
+        "zero60": {
+          "sec": 4.5,
+          "kind": "tested",
+          "note": "Car and Driver",
+          "src": "https://sports.yahoo.com/news/2017-chevrolet-ss-manual-224600965.html"
+        }
+      },
+      {
+        "name": "6-speed automatic",
+        "detail": "GM Hydra-Matic with TAPshift paddles. The relaxed grand tourer of the pair",
+        "zero60": {
+          "sec": 4.7,
+          "kind": "claimed",
+          "note": "Chevrolet's own figure, based on initial vehicle movement",
+          "src": "https://manualmachine.com/chevrolet/ss2017/2303111-owners-manual"
+        }
+      }
+    ],
+    "quick": "A 415-hp Holden Commodore in an office-park suit — Brembos, Magnetic Ride Control and four real doors, hiding in plain sight.",
+    "story": "The SS is the most accomplished case of automotive camouflage Chevrolet ever sold in America. A restrained grille, a sensible cabin, and under the hood the 6.2-liter LS3 from the C6 Corvette. It arrived as a rebadged Holden Commodore VF and left when Holden stopped building cars. Rear drive, independent suspension, Brembo brakes, Magnetic Ride Control, and a six-speed manual if you wanted one. Its obscurity has become part of the appeal.",
+    "guide": {
+      "url": "/fitdrive/guides/chevrolet-ss/",
+      "title": "The Chevrolet SS Buyer's Guide",
+      "blurb": "The LS3 sedan nobody noticed — manual against automatic, the Australian parts problem, and what a stock car is worth, in 3 chapters."
+    }
+  },
+  {
+    "id": "chevrolet-spark",
+    "family": null,
+    "name": "Chevrolet Spark (2016–2022)",
+    "aka": [
+      "Spark LS",
+      "Spark LT",
+      "Spark ACTIV",
+      "Chevrolet Beat"
+    ],
+    "make": "Chevrolet",
+    "maker": "GM Korea (Changwon, South Korea)",
+    "country": "South Korea",
+    "years": "2016–2022",
+    "start": 2016,
+    "end": 2022,
+    "shop": null,
+    "body": "5-door subcompact hatchback",
+    "engine": "1.4-liter LV7 four",
+    "drive": "Front-wheel drive",
+    "gearbox": "5-speed manual or continuously variable automatic",
+    "specsFor": "2017 Spark LS, 5-speed manual",
+    "power": {
+      "hp": 98,
+      "note": "98 hp at 6,200 rpm and 94 lb-ft at 4,400 rpm",
+      "src": "https://www.edmunds.com/chevrolet/spark/2017/st-401709376/features-specs"
+    },
+    "weight": {
+      "kg": 1019,
+      "lb": 2246,
+      "note": "2017 LS with the manual. The CVT adds about 32 lb",
+      "src": "https://www.edmunds.com/chevrolet/spark/2017/st-401709376/features-specs"
+    },
+    "zero60": {
+      "sec": 10.8,
+      "kind": "estimated",
+      "note": "No instrumented magazine test sourced for the 2017 car",
+      "src": "https://www.carid.com/chevy-spark-accessories/?year=2017"
+    },
+    "top": {
+      "na": "No manufacturer limiter figure published"
+    },
+    "mpg": {
+      "combined": 33,
+      "city": 29,
+      "hwy": 38,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "2017 manual. The CVT is rated 30/38, also 33 combined",
+      "src": "https://www.autoblog.com/buy/2017-Chevrolet-Spark/expert-review/pg-2/"
+    },
+    "built": {
+      "na": "Chevrolet never published a Spark production total. Production ended after the 2022 model year"
+    },
+    "versions": [
+      {
+        "name": "5-speed manual",
+        "detail": "Makes the modest output feel more immediate, and the cheapest way into the car"
+      },
+      {
+        "name": "CVT",
+        "detail": "Asks for a different rhythm and deserves a careful condition check on a used car"
+      }
+    ],
+    "quick": "Ninety-eight horsepower and a very good argument for knowing what you actually need.",
+    "story": "The Spark was designed around a parking space. Its tall-roof hatchback shape looks playful rather than serious, but there is real discipline in pulling useful cabin space out of a 93.9-inch wheelbase. Ninety-eight horsepower is enough when expectations match the machine; hills, full loads and short merge lanes require planning. Chevrolet ended production after 2022, which said more about the economics of very cheap new cars than about the Spark itself.",
+    "guide": {
+      "url": "/fitdrive/guides/chevrolet-spark/",
+      "title": "The Chevrolet Spark Buyer's Guide",
+      "blurb": "The smallest Chevrolet — manual against CVT, what city life does to a car, and when a Cruze is the better buy, in 3 chapters."
+    }
+  },
+  {
+    "id": "chevrolet-volt-2nd-gen",
+    "family": null,
+    "name": "Chevrolet Volt (second generation, 2016–2019)",
+    "aka": [
+      "Volt",
+      "Volt LT",
+      "Volt Premier",
+      "Buick Velite 5",
+      "Voltec"
+    ],
+    "make": "Chevrolet",
+    "maker": "General Motors (Detroit-Hamtramck, Michigan)",
+    "country": "United States",
+    "years": "2016–2019",
+    "start": 2016,
+    "end": 2019,
+    "shop": null,
+    "body": "5-door compact liftback",
+    "engine": "Voltec plug-in hybrid: 18.4 kWh battery with a 1.5-liter range-extending four",
+    "drive": "Front-wheel drive",
+    "gearbox": "Voltec 5ET50 multi-mode electric transaxle",
+    "specsFor": "2017 Volt Premier",
+    "power": {
+      "hp": 149,
+      "note": "149 hp and 294 lb-ft combined; the 1.5-liter range extender makes 101 hp",
+      "src": "https://www.cargurus.com/Cars/2017-Chevrolet-Volt-Reviews-c25655"
+    },
+    "weight": {
+      "kg": 1607,
+      "lb": 3543,
+      "note": "2017 Volt. The 2019 LT is 3,519 lb",
+      "src": "https://www.kbb.com/chevrolet/volt/2017/specs/"
+    },
+    "zero60": {
+      "sec": 8.0,
+      "kind": "estimated",
+      "note": "Autoblog's figure; no instrumented magazine test sourced",
+      "src": "https://www.autoblog.com/buy/2017-Chevrolet-Volt/"
+    },
+    "top": {
+      "na": "No manufacturer limiter figure published"
+    },
+    "mpg": {
+      "combined": 42,
+      "city": 43,
+      "hwy": 42,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "On gasoline once the battery is depleted. EPA electric range is 53 miles, total range 420",
+      "src": "https://www.cars.com/research/chevrolet-volt-2019/specs"
+    },
+    "built": {
+      "na": "Second-generation production ran from 2015 to February 15, 2019; GM published no final total"
+    },
+    "versions": [
+      {
+        "name": "2016–2018",
+        "detail": "53 miles of EPA electric range on a 3.6-kW onboard charger. Some fall under GM special coverage N232432680 for the battery energy control module"
+      },
+      {
+        "name": "2019",
+        "detail": "An available 7.2-kW onboard charger shortens Level 2 sessions where the station can supply the power. Confirm the equipment on the specific car"
+      }
+    ],
+    "quick": "The electric car that brought its own plan B — 53 miles of battery, then 42 mpg of gasoline.",
+    "story": "The second-generation Volt was built around a problem electric-car buyers still recognize: daily driving is short, the occasional long trip is not. Rather than choosing, it put an electric-first drivetrain ahead of a gasoline engine that extends the journey once the charge runs out. Fifty-three EPA miles covered most owners' routine days without starting the engine; 42 mpg covered the rest. GM ended production in February 2019, leaving the fleet dependent on increasingly specialized knowledge of high-voltage electronics.",
+    "guide": {
+      "url": "/fitdrive/guides/chevrolet-volt/",
+      "title": "The Chevrolet Volt Buyer's Guide",
+      "blurb": "The plug-in that brought its own plan B — the BECM special coverage, the mandatory charging test, and why 2019 is different, in 3 chapters."
+    }
+  }
 ];

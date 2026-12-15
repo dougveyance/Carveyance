@@ -8,6 +8,8 @@ dek: A mechanic familiar with the NV200's engine, CVT, cooling and suspension wi
 photo: ch0-hero
 stats: 1 = platform, 2 = badges | NV200 = where the service information lives | VIN = how to verify a part, every time
 ---
+[[photo:score-1]]
+
 ## What the arrangement was
 
 Chevrolet did not build a miniature Express 2500. It did not develop a compact van at all. It took the **Nissan NV200**, a vehicle already in production and already selling in global markets, and brought it to American commercial customers through a dealer network Nissan did not have in that segment.

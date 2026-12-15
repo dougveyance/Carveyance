@@ -14,6 +14,9 @@ The modern Trailblazer does not offer one transmission with a drivetrain option 
 
 So the question "front-drive or all-wheel drive?" is not really about traction. It is about which gearbox you are going to own for the next however many years, and those two devices behave differently, fail differently and are serviced differently.
 
+[[photo:score-3]]
+[[photo:score-4]]
+
 ## Why it is so easy to get wrong
 
 Because nothing on the car announces it. The badge on the tailgate is the same. The trim name is the same. The listing will say "automatic" for both, because a CVT is an automatic in the sense the form field means. A 1.3-liter front-drive Trailblazer does **not** have the all-wheel-drive car's 9-speed — the engine alone does not settle it.

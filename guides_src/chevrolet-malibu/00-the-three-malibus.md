@@ -8,6 +8,8 @@ dek: Chevrolet's own 2017 brochure rates them at 163, 250 and 182 system horsepo
 photo: ch0-hero
 stats: 1.5T = 2016–2025, all of it | 2.0T = 2016–2022, Premier from 2017 | Hybrid = 2016–2019 only | 3 = cars to tell apart
 ---
+[[photo:score-1]]
+
 ## The lineup
 
 **The 1.5-liter turbo — 163 hp.** The volume engine, available every year of the generation and the only one left by 2023. It provides adequate performance when lightly loaded and lacks the effortless surge of the bigger engine. That is a fair description rather than a criticism: most Malibus were bought to commute, and this engine commutes.

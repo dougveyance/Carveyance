@@ -14,6 +14,12 @@ Here is the problem in a sentence. **Chevrolet has sold 3 different 5.3-liter V8
 
 The same is true of the 6.2, and it matters even more there, because the 6.2's two codes sit on opposite sides of a recall.
 
+[[photo:score-7]]
+[[photo:score-8]]
+[[photo:score-9]]
+[[photo:score-10]]
+[[photo:score-11]]
+
 ## The codes, in one table
 
 | RPO | Engine | Cylinder deactivation | Where you find it |

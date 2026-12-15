@@ -8,6 +8,9 @@ dek: The refresh is the most useful dividing line in this generation and the mos
 photo: ch2-hero
 stats: 2019 = the refresh year | CVT = what the base car got | 3 = driver aids added | 0 = assumptions worth making about equipment
 ---
+[[photo:score-3]]
+[[photo:score-4]]
+
 ## What actually changed
 
 **A new face.** The exterior refresh gave the Malibu a revised front end, and it is the quickest way to date one at a glance.

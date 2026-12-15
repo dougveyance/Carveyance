@@ -14,6 +14,13 @@ The gap between the bottom and top of this chart is 755 hp — which is, coincid
 
 These are not trim levels. They are four different machines that happen to share a silhouette.
 
+[[photo:score-7]]
+[[photo:score-8]]
+[[photo:score-9]]
+[[photo:score-10]]
+[[photo:score-11]]
+[[photo:score-12]]
+
 ## Z06 — the one that revs
 
 A **5.5-liter naturally aspirated flat-plane-crank LT6 V8**: **670 hp at 8,400 rpm**, with an 8,600-rpm redline. Rear-wheel drive.

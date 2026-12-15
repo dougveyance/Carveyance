@@ -14,6 +14,9 @@ Most compact crossovers offer one engine, or two if the manufacturer is feeling 
 
 That spread — 137 hp at the bottom, 301 at the top — is wider than the gap between a base Golf and a GTI. It is all one model.
 
+[[photo:score-5]]
+[[photo:score-6]]
+
 ## The 1.5-liter turbo, 2018–2024 · 170 hp
 
 The one you will actually encounter. **170 hp and 203 lb-ft**, through a 6-speed automatic. Unremarkable by design and the right engine for most of the people who buy this car. It is a modern small-displacement turbo, which means it cares about oil: service intervals and oil level are the things to check, and consumption that the owner shrugged off is the thing to walk away from.

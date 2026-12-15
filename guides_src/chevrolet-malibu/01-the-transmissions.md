@@ -8,6 +8,8 @@ dek: The 2019 refresh moved the base car to a CVT. That single change splits thi
 photo: ch1-hero
 stats: 2016–2018 = 1.5T with a 6-speed | 2019–2025 = 1.5T with a CVT | 9T50 = the 2.0's 9-speed | 20 min = the test that finds the problem
 ---
+[[photo:score-2]]
+
 ## What went where
 
 **The 1.5-liter turbo** started with a **6-speed automatic** and moved to a **CVT** with the 2019 refresh. It kept the CVT to the end.

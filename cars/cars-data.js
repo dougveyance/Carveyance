@@ -44996,6 +44996,93 @@ const CARS_INDEX = [
   }
  },
  {
+  "id": "nissan-xterra-wd22",
+  "name": "Nissan Xterra (first generation)",
+  "aka": [
+   "Nissan Paladin",
+   "Nissan Roniz"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Smyrna, Tennessee)",
+  "years": "2000–2004",
+  "start": 2000,
+  "body": "4-door compact SUV",
+  "engine": "3.3-liter V6",
+  "country": "Japan / United States",
+  "quick": "A compact SUV built on the Frontier pickup, sold on roof racks and a stepped roofline rather than on refinement.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or part-time 4WD",
+  "gearbox": "5-speed manual or 4-speed automatic",
+  "specsFor": "2003 Xterra SE 4WD",
+  "guide": null,
+  "shop": null,
+  "hp": 180,
+  "kg": 1885,
+  "kgNote": "Curb, 2003 automatic",
+  "lbs": 4156,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": {
+   "id": "nissan-xterra-n50",
+   "name": "Nissan Xterra (second generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/nissan-xterra-wd22.jpg?v=e4a104db",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-xterra-n50",
+  "name": "Nissan Xterra (second generation)",
+  "aka": [
+   "Xterra PRO-4X"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Canton, Mississippi)",
+  "years": "2005–2015",
+  "start": 2005,
+  "body": "4-door compact SUV",
+  "engine": "4.0-liter V6",
+  "country": "Japan / United States",
+  "quick": "The body-on-frame compact SUV that outlived the fashion for them, discontinued in 2015 with its live rear axle and 4.0-liter V6 intact.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or part-time 4WD",
+  "gearbox": "6-speed manual or 5-speed automatic",
+  "specsFor": "2008–2015 Xterra 4x4",
+  "guide": null,
+  "shop": null,
+  "hp": 261,
+  "kg": 1977,
+  "kgNote": "Curb, 4x4. The range ran to 4,414 lb by equipment",
+  "lbs": 4359,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": "nissan-xterra-wd22",
+   "name": "Nissan Xterra (first generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-xterra-n50.jpg?v=db0690ad",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
   "id": "nissan-z-rz34",
   "name": "Nissan Z (RZ34)",
   "aka": [

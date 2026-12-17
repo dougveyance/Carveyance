@@ -76046,6 +76046,166 @@ const CARS = [
     "match": []
   },
   {
+    "id": "nissan-xterra-wd22",
+    "family": null,
+    "name": "Nissan Xterra (first generation)",
+    "aka": ["Nissan Paladin", "Nissan Roniz"],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Smyrna, Tennessee)",
+    "country": "Japan / United States",
+    "years": "2000–2004",
+    "start": 2000,
+    "end": 2004,
+    "shop": null,
+    "body": "4-door compact SUV",
+    "engine": "3.3-liter V6",
+    "drive": "Rear-wheel drive or part-time 4WD",
+    "gearbox": "5-speed manual or 4-speed automatic",
+    "specsFor": "2003 Xterra SE 4WD",
+    "power": {
+      "hp": 180,
+      "note": "VG33E. 170 hp in 2000–2001, raised to 180 for 2002",
+      "src": "https://www.kbb.com/nissan/xterra/2003/specs"
+    },
+    "weight": {
+      "kg": 1885,
+      "lb": 4156,
+      "note": "Curb, 2003 automatic",
+      "src": "https://www.kbb.com/nissan/xterra/2003/specs"
+    },
+    "zero60": {
+      "na": "No instrumented test sourced for this generation"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "na": "No EPA rating sourced for this generation"
+    },
+    "built": {
+      "na": "No US or worldwide production total sourced for this generation"
+    },
+    "versions": [
+      {
+        "name": "2.4 four",
+        "detail": "KA24DE, 143 hp and 154 lb-ft, 5-speed manual and rear-wheel drive only",
+        "power": {
+          "hp": 143,
+          "note": "With 154 lb-ft",
+          "src": "https://grokipedia.com/page/Nissan_Xterra"
+        }
+      },
+      {
+        "name": "SE S/C",
+        "detail": "Supercharged 3.3 V6, the quickest first-generation Xterra sold here",
+        "power": {
+          "hp": 210,
+          "note": "Supercharged VG33ER",
+          "src": "https://www.kbb.com/nissan/xterra/2003/specs"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": {
+      "name": "Nissan Xterra (second generation)",
+      "id": "nissan-xterra-n50"
+    },
+    "quick": "A compact SUV built on the Frontier pickup, sold on roof racks and a stepped roofline rather than on refinement.",
+    "story": [
+      "Nissan put the Xterra on sale in April 1999 as a 2000 model, built at Smyrna, Tennessee and sharing its platform and most of its bodywork forward of the front doors with the D22 Frontier pickup. The pitch was equipment rather than polish: a first-aid kit in the tailgate, a roof rack with its own storage basket, and a stepped roof that existed to give rear passengers headroom under it.",
+      "The base car used a 143-hp 2.4-liter four with a manual gearbox and rear-wheel drive. Most buyers took the 3.3-liter V6, which made 170 hp at launch and 180 from 2002, and a supercharged SE S/C arrived with 210. The last 2004 cars were built in January 2005."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A first-generation Nissan Xterra"
+    },
+    "guide": null,
+    "match": []
+  },
+  {
+    "id": "nissan-xterra-n50",
+    "family": null,
+    "name": "Nissan Xterra (second generation)",
+    "aka": ["Xterra PRO-4X"],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Canton, Mississippi)",
+    "country": "Japan / United States",
+    "years": "2005–2015",
+    "start": 2005,
+    "end": 2015,
+    "shop": null,
+    "body": "4-door compact SUV",
+    "engine": "4.0-liter V6",
+    "drive": "Rear-wheel drive or part-time 4WD",
+    "gearbox": "6-speed manual or 5-speed automatic",
+    "specsFor": "2008–2015 Xterra 4x4",
+    "power": {
+      "hp": 261,
+      "note": "VQ40DE, with 281 lb-ft. Rated 265 hp from 2005 to 2007 under the older test method",
+      "src": "https://www.auto-data.net/en/nissan-xterra-ii-facelift-2008-4.0-v6-261hp-4x4-45615"
+    },
+    "weight": {
+      "kg": 1977,
+      "lb": 4359,
+      "note": "Curb, 4x4. The range ran to 4,414 lb by equipment",
+      "src": "https://www.auto-data.net/en/nissan-xterra-ii-facelift-2008-4.0-v6-261hp-4x4-45615"
+    },
+    "zero60": {
+      "na": "No instrumented test sourced for this generation"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "na": "No EPA rating sourced for this generation"
+    },
+    "built": {
+      "na": "No US or worldwide production total sourced for this generation"
+    },
+    "versions": [
+      {
+        "name": "2005–2007",
+        "detail": "Same VQ40DE, rated 265 hp before the SAE test method changed",
+        "power": {
+          "hp": 265,
+          "note": "With 281 lb-ft",
+          "src": "https://www.auto-data.net/en/nissan-xterra-ii-4.0-v6-265hp-45609"
+        },
+        "weight": {
+          "kg": 1978,
+          "lb": 4361,
+          "note": "Curb, 2005 4x4",
+          "src": "https://www.auto-data.net/en/nissan-xterra-ii-4.0-v6-265hp-4x4-45611"
+        }
+      },
+      {
+        "name": "PRO-4X",
+        "detail": "The off-road grade: a locking rear differential, skid plates and Bilstein dampers",
+        "power": {
+          "na": "No separate output figure; same 4.0 V6 as the rest of the range"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Nissan Xterra (first generation)",
+      "id": "nissan-xterra-wd22"
+    },
+    "successor": null,
+    "quick": "The body-on-frame compact SUV that outlived the fashion for them, discontinued in 2015 with its live rear axle and 4.0-liter V6 intact.",
+    "story": [
+      "The 2005 Xterra was redesigned alongside the Frontier it was built on, moving to Nissan's F-Alpha platform and to Canton, Mississippi. The 4.0-liter VQ40DE V6 replaced the 3.3 and brought 265 hp, restated as 261 when the SAE changed its test method for 2008. A six-speed manual stayed on the order sheet to the end, which by the 2010s almost nothing else in the class offered.",
+      "Nissan facelifted it for 2009 and then left it largely alone. By the middle of the decade the compact SUV market had moved to car-based crossovers that rode better and used less fuel, and the Xterra had neither. Nissan built the last one in August 2015 and did not replace it."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A 2015 Nissan Xterra, the final model year"
+    },
+    "guide": null,
+    "match": []
+  },
+  {
     "id": "nissan-z-rz34",
     "family": {
       "id": "nissan-z",

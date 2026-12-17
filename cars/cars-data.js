@@ -44409,6 +44409,119 @@ const CARS_INDEX = [
   }
  },
  {
+  "id": "nissan-murano-z52",
+  "name": "Nissan Murano (Z52)",
+  "aka": [
+   "Murano third generation",
+   "Murano Midnight Edition"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company",
+  "years": "2015–2024",
+  "start": 2015,
+  "body": "5-door 2-row crossover",
+  "engine": "3.5-liter V6",
+  "country": "United States",
+  "quick": "The last Murano with a naturally aspirated V6: 260 hp through a CVT in a 2-row crossover built around seats and atmosphere rather than a third row or a tow rating.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "Xtronic CVT",
+  "specsFor": "2024 Murano Platinum AWD",
+  "guide": {
+   "url": "/fitdrive/guides/nissan-murano/",
+   "title": "The Nissan Murano Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 260,
+  "kg": 1889,
+  "kgNote": "Curb, 2024 Platinum AWD. Nissan's 2024 table also lists SV front-drive at 3,926 lb and SV AWD at 4,037",
+  "lbs": 4165,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 23,
+   "city": 20,
+   "hwy": 28,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2019–2024, either drive layout. The 2017–2018 cars were rated 21/28/24"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": {
+   "id": "nissan-murano-z53",
+   "name": "Nissan Murano (Z53)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/nissan-murano-z52.jpg?v=eddeab72",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-murano-z53",
+  "name": "Nissan Murano (Z53)",
+  "aka": [
+   "Murano fourth generation",
+   "Murano VC-Turbo",
+   "Murano Dark Armor"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company",
+  "years": "2025–present",
+  "start": 2025,
+  "body": "5-door 2-row crossover",
+  "engine": "2.0-liter variable-compression turbo inline-4",
+  "country": "United States",
+  "quick": "The redesigned Murano, which finally retired Nissan's CVT for a 9-speed automatic — and swapped a 260-hp V6 for a 241-hp variable-compression turbo four without improving its fuel economy at all.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive; all-wheel drive only from 2026",
+  "gearbox": "9-speed automatic",
+  "specsFor": "2026 Murano Platinum AWD",
+  "guide": {
+   "url": "/fitdrive/guides/nissan-murano/",
+   "title": "The Nissan Murano Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 241,
+  "kg": 1989,
+  "kgNote": "Curb, 2026 Platinum AWD. Nissan lists the SV at 4,290 lb and the SL at 4,355",
+  "lbs": 4386,
+  "z60": {
+   "sec": 7.2,
+   "kind": "tested",
+   "note": "Car and Driver, 2025 Platinum AWD. Quarter mile 15.7 sec at 92 mph; the same test found noticeably slower 50–70 mph response"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 23,
+   "city": 21,
+   "hwy": 27,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2026. The same combined figure as the V6 it replaced"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": "nissan-murano-z52",
+   "name": "Nissan Murano (Z52)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-murano-z53.jpg?v=a51f09b1",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
   "id": "nissan-pathfinder-r52",
   "name": "Nissan Pathfinder (R52)",
   "aka": [

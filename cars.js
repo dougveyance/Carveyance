@@ -74992,6 +74992,183 @@ const CARS = [
     "match": []
   },
   {
+    "id": "nissan-murano-z52",
+    "family": null,
+    "name": "Nissan Murano (Z52)",
+    "aka": ["Murano third generation", "Murano Midnight Edition"],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company",
+    "country": "United States",
+    "years": "2015–2024",
+    "start": 2015,
+    "end": 2024,
+    "shop": null,
+    "body": "5-door 2-row crossover",
+    "engine": "3.5-liter V6",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "Xtronic CVT",
+    "specsFor": "2024 Murano Platinum AWD",
+    "power": {
+      "hp": 260,
+      "note": "With 240 lb-ft, from the naturally aspirated VQ35DE",
+      "src": "https://usa.nissannews.com/en-US/channels/nissan-murano"
+    },
+    "weight": {
+      "kg": 1889,
+      "lb": 4165,
+      "note": "Curb, 2024 Platinum AWD. Nissan's 2024 table also lists SV front-drive at 3,926 lb and SV AWD at 4,037",
+      "src": "https://usa.nissannews.com/en-US/channels/nissan-murano"
+    },
+    "zero60": {
+      "na": "No instrumented test for this configuration published"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "combined": 23,
+      "city": 20,
+      "hwy": 28,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2019–2024, either drive layout. The 2017–2018 cars were rated 21/28/24",
+      "src": "https://usa.nissannews.com/en-US/channels/nissan-murano"
+    },
+    "built": {
+      "na": "Nissan doesn't publish a total for this generation"
+    },
+    "versions": [
+      {
+        "name": "Midnight Edition",
+        "detail": "2018, and again from 2022 on certain SV models: black exterior treatments and dark wheels. A styling package, not a mechanical variant",
+        "power": {
+          "hp": 260,
+          "note": "A styling package on the standard drivetrain",
+          "src": "https://usa.nissannews.com/en-US/channels/nissan-murano"
+        },
+        "weight": { "na": "Nissan hasn't published a figure for the package" },
+        "zero60": { "na": "No instrumented test published" },
+        "mpg": {
+          "combined": 23,
+          "city": 20,
+          "hwy": 28,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "A styling package on the standard drivetrain",
+          "src": "https://usa.nissannews.com/en-US/channels/nissan-murano"
+        }
+      },
+      {
+        "name": "2021 Special Edition",
+        "detail": "A comfort and appearance package, offered the year Safety Shield 360 became standard across the line"
+      }
+    ],
+    "successor": {
+      "name": "Nissan Murano (Z53)",
+      "id": "nissan-murano-z53"
+    },
+    "quick": "The last Murano with a naturally aspirated V6: 260 hp through a CVT in a 2-row crossover built around seats and atmosphere rather than a third row or a tow rating.",
+    "story": [
+      "The third-generation Murano ran from 2015 to 2024 with one engine throughout: a 3.5-liter V6 making 260 hp and 240 lb-ft through an Xtronic CVT, front- or all-wheel drive. Its floating-roof treatment and muscular flanks made it immediately distinguishable from a Rogue or a Pathfinder, and in SL and Platinum form the cabin was built around the sensation of space. Nissan called it a premium crossover; owners were more likely to call it a comfortable place to spend a commute. A 2019 facelift revised the lighting, grille, wheels and interior trim, and dropped the EPA combined figure from 24 mpg to 23.",
+      "From 2021 Safety Shield 360 was standard on every grade, which makes the final years the most interesting of the V6 cars to buy used. Nissan dropped the entry S for 2024 and ended the generation that year. Its lasting used-market question is the CVT: a class settlement led to a warranty extension on qualifying 2015–2018 cars, potentially to 84 months or 84,000 miles. Certain 2015–2018 vehicles also fall under overlapping ABS-actuator recalls 16V636, 18V601 and 19V807, all concerning brake-fluid leakage onto a circuit board with a short and fire risk."
+    ],
+    "articles": [],
+    "guide": {
+      "url": "/fitdrive/guides/nissan-murano/",
+      "title": "The Nissan Murano Buyer's Guide",
+      "blurb": "Both powertrains, why the 2025 redesign bought no fuel economy, the trim ladder year by year and a used checklist with all 9 recall campaigns, in 7 chapters."
+    },
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A copper third-generation Nissan Murano beside a vineyard"
+    },
+    "match": []
+  },
+  {
+    "id": "nissan-murano-z53",
+    "family": null,
+    "name": "Nissan Murano (Z53)",
+    "aka": ["Murano fourth generation", "Murano VC-Turbo", "Murano Dark Armor"],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company",
+    "country": "United States",
+    "years": "2025–present",
+    "start": 2025,
+    "end": null,
+    "shop": null,
+    "body": "5-door 2-row crossover",
+    "engine": "2.0-liter variable-compression turbo inline-4",
+    "drive": "Front-wheel drive or all-wheel drive; all-wheel drive only from 2026",
+    "gearbox": "9-speed automatic",
+    "specsFor": "2026 Murano Platinum AWD",
+    "power": {
+      "hp": 241,
+      "note": "With 260 lb-ft. 19 hp less than the V6 it replaced, and 20 lb-ft more",
+      "src": "https://usa.nissannews.com/en-US/channels/nissan-murano"
+    },
+    "weight": {
+      "kg": 1989,
+      "lb": 4386,
+      "note": "Curb, 2026 Platinum AWD. Nissan lists the SV at 4,290 lb and the SL at 4,355",
+      "src": "https://usa.nissannews.com/en-US/channels/nissan-murano"
+    },
+    "zero60": {
+      "sec": 7.2,
+      "kind": "tested",
+      "note": "Car and Driver, 2025 Platinum AWD. Quarter mile 15.7 sec at 92 mph; the same test found noticeably slower 50–70 mph response",
+      "src": "https://www.caranddriver.com/nissan/murano"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "combined": 23,
+      "city": 21,
+      "hwy": 27,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2026. The same combined figure as the V6 it replaced",
+      "src": "https://usa.nissannews.com/en-US/channels/nissan-murano"
+    },
+    "built": {
+      "na": "Nissan doesn't publish a total for this generation"
+    },
+    "versions": [
+      {
+        "name": "Platinum Technology Package",
+        "detail": "From 2026: adds ProPILOT Assist 2.1, which permits driver-supervised hands-off driving in specified freeway conditions. A Platinum without the package does not have it"
+      },
+      {
+        "name": "SL Comfort Package",
+        "detail": "From 2026: ventilated and massaging front seats, heated rear seats and a motion-activated liftgate, below the Platinum"
+      },
+      {
+        "name": "Dark Armor",
+        "detail": "A later addition to the range, with black exterior detailing. A styling package on the same drivetrain"
+      }
+    ],
+    "predecessor": {
+      "name": "Nissan Murano (Z52)",
+      "id": "nissan-murano-z52"
+    },
+    "quick": "The redesigned Murano, which finally retired Nissan's CVT for a 9-speed automatic — and swapped a 260-hp V6 for a 241-hp variable-compression turbo four without improving its fuel economy at all.",
+    "story": [
+      "The fourth-generation Murano arrived for 2025 with the biggest cabin leap in the nameplate's history: sweeping displays, more elaborate seating, richer textures and a calm, airy dashboard treatment. Underneath, the change that matters most to an owner is the least photogenic. The Xtronic CVT is gone, replaced by a conventional 9-speed automatic behind a 2.0-liter VC-Turbo making 241 hp and 260 lb-ft. Car and Driver recorded 7.2 seconds to 60 mph in a 2025 Platinum AWD, while finding the powertrain relatively slow to answer a 50–70 mph passing request.",
+      "For 2025 the SV could be ordered with front- or all-wheel drive while SL and Platinum were AWD; from 2026 all-wheel drive is standard across SV, SL and Platinum. The EPA combined estimate is 23 mpg, exactly what the V6 managed from 2019, and the maximum trailer rating stays at 1,500 lb. Certain 2025 cars fall under recall 25V173, covering front brake calipers from a limited production window, and 25V821, covering rearview-image display software."
+    ],
+    "articles": [],
+    "guide": {
+      "url": "/fitdrive/guides/nissan-murano/",
+      "title": "The Nissan Murano Buyer's Guide",
+      "blurb": "Both powertrains, why the 2025 redesign bought no fuel economy, the trim ladder year by year and a used checklist with all 9 recall campaigns, in 7 chapters."
+    },
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A blue fourth-generation Nissan Murano in profile on a coastal ridge"
+    },
+    "match": []
+  },
+  {
     "id": "nissan-pathfinder-r52",
     "family": null,
     "name": "Nissan Pathfinder (R52)",

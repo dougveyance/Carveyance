@@ -1,0 +1,112 @@
+{
+  "id": "nissan-sentra",
+  "make": "Nissan",
+  "model": "Sentra",
+  "years": "2017–2026",
+  "byline": "Douglas James",
+  "published": "2026-12-17",
+  "updated": "2026-12-17",
+  "cars": ["nissan-sentra-b17", "nissan-sentra-b18", "nissan-sentra-9th-gen"],
+  "shop": { "cargurus": "d2201" },
+  "chapters": ["2026", "2024-2025", "2020-2023", "sr-turbo", "nismo", "2017-2019", "used-checklist"],
+  "series": {
+    "p18c": { "name": "1.8 four, CVT", "color": "#9aa5b1" },
+    "p18m": { "name": "1.8 four, manual", "color": "#9aa5b1" },
+    "p20":  { "name": "2.0 four, 2020 on", "color": "#2E6E96" },
+    "p16t": { "name": "1.6 turbo, SR Turbo and NISMO", "color": "#e05c2a" },
+    "mnis": { "name": "2019 NISMO", "color": "#e05c2a" },
+    "msrt": { "name": "2019 SR Turbo, CVT", "color": "#e05c2a" },
+    "m19":  { "name": "2019 1.8, CVT", "color": "#9aa5b1" },
+    "m20":  { "name": "2020 S / SV", "color": "#5b7f99" },
+    "m26":  { "name": "2026 S / SV", "color": "#2E6E96" },
+    "m24":  { "name": "2024–2025 S / SV", "color": "#2E6E96" },
+    "a18":  { "name": "1.8 CVT", "color": "#9aa5b1" },
+    "a20":  { "name": "2020 SR Premium", "color": "#5b7f99" },
+    "a26l": { "name": "2026 SL", "color": "#2E6E96" },
+    "a26s": { "name": "2026 SR", "color": "#2E6E96" },
+    "asrt": { "name": "2018 SR Turbo, manual", "color": "#e05c2a" },
+    "anis": { "name": "2017 NISMO, manual", "color": "#e05c2a" }
+  },
+  "charts": {
+    "power": {
+      "n": 1,
+      "title": "Four engines, and the badge that hides 64 of them",
+      "sub": "A 2019 SR made 124 hp. A 2019 SR Turbo made 188. Same 2 letters on the trunk, and nothing on the outside tells you which one you are looking at.",
+      "source": "Nissan press kits",
+      "bars": [
+        ["p18c", 124, "124 hp"],
+        ["p18m", 130, "130 hp"],
+        ["p20", 149, "149 hp"],
+        ["p16t", 188, "188 hp"]
+      ]
+    },
+    "mpg": {
+      "n": 2,
+      "title": "The new one is not the efficient one",
+      "sub": "EPA combined. The 2024–2025 car is the high-water mark at 34 mpg; the redesigned 2026 went backward to 33 despite the sleeker shape.",
+      "source": "Nissan and EPA figures",
+      "bars": [
+        ["mnis", 27, "27 mpg"],
+        ["msrt", 29, "29 mpg"],
+        ["m19", 32, "32 mpg"],
+        ["m20", 33, "33 mpg"],
+        ["m26", 33, "33 mpg"],
+        ["m24", 34, "34 mpg"]
+      ]
+    },
+    "accel": {
+      "n": 3,
+      "title": "Measured, not claimed",
+      "sub": "Car and Driver's instrumented 0–60 mph times. The 2 quickest Sentras of this decade were both discontinued in 2019.",
+      "source": "Car and Driver instrumented tests",
+      "bars": [
+        ["asrt", 7.0, "2018 SR Turbo 6MT — 7.0 sec"],
+        ["anis", 7.0, "2017 NISMO 6MT — 7.0 sec"],
+        ["a26s", 8.3, "2026 SR — 8.3 sec"],
+        ["a26l", 9.1, "2026 SL — 9.1 sec"],
+        ["a20", 9.2, "2020 SR Premium — 9.2 sec"],
+        ["a18", 9.5, "1.8 CVT — 9.5 sec"]
+      ]
+    }
+  },
+  "photos": {
+    "hub-hero":   { "credit": "Nissan", "alt": "A red 2026 Nissan Sentra parked on a street of brownstones" },
+    "ch1-dash":   { "credit": "Nissan", "alt": "The 2026 Nissan Sentra dashboard, with twin 12.3-inch displays" },
+    "ch1-sl":     { "credit": "Nissan", "alt": "The quilted upholstery and blue dashboard trim of a 2026 Nissan Sentra SL" },
+    "ch2-hero":   { "credit": "Nissan", "alt": "A blue 2025 Nissan Sentra on the move" },
+    "ch3-hero":   { "credit": "Nissan", "alt": "A gray 2021 Nissan Sentra parked above a rocky coastline" },
+    "ch4-hero":   { "credit": "Nissan", "alt": "The 1.6-liter turbocharged engine in a Nissan Sentra engine bay" },
+    "ch4-shift":  { "credit": "Nissan", "alt": "The six-speed manual shifter in a Nissan Sentra SR Turbo" },
+    "ch5-hero":   { "credit": "Nissan", "alt": "A white Nissan Sentra NISMO cornering on a racetrack" },
+    "ch6-hero":   { "credit": "Nissan", "alt": "A dark blue 2017 Nissan Sentra parked on a driveway" },
+    "ch6-silver": { "credit": "Nissan", "alt": "A silver Nissan Sentra of the 2017 to 2019 era, seen from the front three-quarter" },
+    "ch7-hero":   { "credit": "Nissan", "alt": "The black and red interior of a 2026 Nissan Sentra, seen from the passenger side" },
+    "score-1": { "alt": "Carveyance scorecard: 2017–2019 1.8L CVT scores 6.5 out of 10" },
+    "score-2": { "alt": "Carveyance scorecard: 2017–2019 1.8L manual scores 6.8 out of 10" },
+    "score-3": { "alt": "Carveyance scorecard: 2017–2019 SR Turbo manual scores 7.1 out of 10" },
+    "score-4": { "alt": "Carveyance scorecard: 2017–2019 SR Turbo CVT scores 6.7 out of 10" },
+    "score-5": { "alt": "Carveyance scorecard: 2017–2019 NISMO manual scores 7.1 out of 10" },
+    "score-6": { "alt": "Carveyance scorecard: 2017–2019 NISMO CVT scores 6.8 out of 10" },
+    "score-7": { "alt": "Carveyance scorecard: 2020–2023 2.0L scores 7.3 out of 10" },
+    "score-8": { "alt": "Carveyance scorecard: 2024–2025 2.0L scores 7.4 out of 10" },
+    "score-9": { "alt": "Carveyance scorecard: 2026 2.0L scores 7.3 out of 10" }
+  },
+  "find": {
+    "picker": [
+      { "model": "Sentra", "years": "2026", "ch": "2026" },
+      { "model": "Sentra", "years": "2020–2025", "ch": "2020-2023" },
+      { "model": "Sentra", "years": "2017–2019", "ch": "2017-2019" },
+      { "model": "SR Turbo or NISMO", "years": "2017–2019", "ch": "sr-turbo" }
+    ],
+    "terms": {
+      "": ["Sentra", "Nissan Sentra", "compact sedan", "cheap sedan", "commuter car"],
+      "2026": ["2026 Sentra", "B19 Sentra", "ninth generation", "Sentra SL", "12.3-inch display"],
+      "2024-2025": ["2024 Sentra", "2025 Sentra", "34 mpg", "Sentra facelift", "24V304", "25V153"],
+      "2020-2023": ["2020 Sentra", "B18 Sentra", "multilink rear suspension", "23V581", "21V461", "23V628"],
+      "sr-turbo": ["Sentra SR Turbo", "188 hp Sentra", "1.6 turbo", "Sentra manual"],
+      "nismo": ["Sentra NISMO", "NISMO sedan", "188 hp", "Sentra track"],
+      "2017-2019": ["B17 Sentra", "1.8 Sentra", "124 hp", "Sentra CVT warranty", "21V135"],
+      "used-checklist": ["used Sentra", "Sentra CVT", "Sentra recalls", "Sentra trims", "Sentra prices"]
+    }
+  }
+}

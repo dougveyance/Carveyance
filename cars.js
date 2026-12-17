@@ -74134,6 +74134,229 @@ const CARS = [
     "match": []
   },
   {
+    "id": "nissan-altima-l32",
+    "family": null,
+    "name": "Nissan Altima (L32)",
+    "aka": ["Altima Coupe", "Altima Hybrid", "Altima 3.5 SR"],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company",
+    "country": "United States",
+    "years": "2007\u20132012",
+    "start": 2007,
+    "end": 2012,
+    "shop": null,
+    "body": "4-door sedan or 2-door coupe",
+    "engine": "2.5-liter four, 3.5-liter V6, or 2.5-liter hybrid",
+    "drive": "Front-wheel drive",
+    "gearbox": "Xtronic CVT or 6-speed manual",
+    "specsFor": "2010 Altima 2.5 S sedan",
+    "power": {
+      "hp": 175,
+      "note": "2.5-liter four at 5,600 rpm, with 180 lb-ft at 3,900",
+      "src": "https://www.edmunds.com/nissan/altima/2010/st-101236310/features-specs"
+    },
+    "weight": { "kg": 1443, "lb": 3180, "note": "Curb, 2010 2.5 sedan", "src": "https://www.iseecars.com/car/2010-nissan-altima-specs" },
+    "zero60": { "na": "No instrumented test sourced for this generation" },
+    "top": { "na": "Nissan never published one" },
+    "mpg": { "combined": 26, "city": 23, "hwy": 32, "unit": "mpg", "kind": "epa", "note": "EPA, 2010 2.5 S", "src": "https://www.edmunds.com/nissan/altima/2010/trims" },
+    "built": { "na": "Nissan doesn't publish a production total for this generation" },
+    "versions": [
+      {
+        "name": "2.5 and 2.5 S",
+        "detail": "The volume cars, and the first Altimas sold only with a CVT",
+        "power": { "hp": 175, "note": "With 180 lb-ft", "src": "https://www.edmunds.com/nissan/altima/2010/st-101236310/features-specs" },
+        "weight": { "kg": 1443, "lb": 3180, "note": "Curb, 2010 sedan", "src": "https://www.iseecars.com/car/2010-nissan-altima-specs" },
+        "zero60": { "na": "No instrumented test sourced for this version" },
+        "mpg": { "combined": 26, "city": 23, "hwy": 32, "unit": "mpg", "kind": "epa", "note": "EPA, 2010 2.5 S", "src": "https://www.edmunds.com/nissan/altima/2010/trims" }
+      },
+      {
+        "name": "3.5 SR",
+        "detail": "270 hp and a sport-tuned chassis; offered as a sedan or a coupe, and with a manual in the coupe",
+        "power": { "hp": 270, "note": "3.5-liter V6 at 6,000 rpm, with 258 lb-ft at 4,400", "src": "https://www.cars.com/research/nissan-altima-2010/specs/322149" },
+        "weight": { "kg": 1574, "lb": 3470, "note": "Curb; the heaviest configuration in KBB's 3,124\u20133,470 lb range for 2010", "src": "https://www.kbb.com/nissan/altima/2010/specs" },
+        "zero60": { "na": "No instrumented test sourced for this version" },
+        "mpg": { "combined": 21, "city": 18, "hwy": 27, "unit": "mpg", "kind": "epa", "note": "EPA, 2010 3.5 SR", "src": "https://www.edmunds.com/nissan/altima/2010/trims" }
+      },
+      {
+        "name": "Hybrid",
+        "detail": "Nissan's only American hybrid sedan of the era, sold in selected states and carrying an 8-year hybrid-component warranty",
+        "power": { "hp": 198, "note": "Combined system output at 5,200 rpm, with 199 lb-ft at 1,500", "src": "https://www.edmunds.com/nissan/altima-hybrid/2010/features-specs" },
+        "weight": { "na": "No curb weight for the Hybrid in the sources used for this card" },
+        "zero60": { "na": "No instrumented test sourced for this version" },
+        "mpg": { "combined": 34, "city": 35, "hwy": 33, "unit": "mpg", "kind": "epa", "note": "EPA, 2010 Altima Hybrid", "src": "https://www.edmunds.com/nissan/altima-hybrid/2010/features-specs" }
+      }
+    ],
+    "predecessor": null,
+    "successor": { "name": "Nissan Altima (L33)", "id": "nissan-altima-l33" },
+    "quick": "The Altima that briefly became three cars: a sedan, a coupe, and the only hybrid Nissan sold in America at the time.",
+    "story": [
+      "The fourth-generation Altima arrived for 2007 on Nissan's D platform, with push-button start, a continuously variable transmission in place of the old automatic, and \u2014 for the first time since the 1990s \u2014 a two-door. The 2.5-liter four made 175 hp; the 3.5-liter V6 made 270. The 3.5 SE was rebadged 3.5 SR for 2010, and the coupe could still be had with a 6-speed manual.",
+      "The Hybrid was the oddity. Built around a Toyota-licensed hybrid system, it made 198 hp, returned 34 mpg combined and was sold only in selected states. It was dropped after 2011, and the Altima would not offer electrification again in this review's window."
+    ],
+    "articles": [],
+    "photo": { "credit": "Nissan", "caption": "A 2010 Nissan Altima" },
+    "match": []
+  },
+  {
+    "id": "nissan-altima-l33",
+    "family": null,
+    "name": "Nissan Altima (L33)",
+    "aka": ["Altima 3.5 SR", "Altima 3.5 SL", "Altima SR Midnight Edition"],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company",
+    "country": "United States",
+    "years": "2013\u20132018",
+    "start": 2013,
+    "end": 2018,
+    "shop": null,
+    "body": "4-door midsize sedan",
+    "engine": "2.5-liter four or 3.5-liter V6",
+    "drive": "Front-wheel drive",
+    "gearbox": "Xtronic CVT",
+    "specsFor": "2018 Altima 2.5 SV",
+    "power": { "hp": 179, "note": "2.5-liter four, with 177 lb-ft; the 3.5 V6 made 270 hp and 251 lb-ft", "src": "https://usa.nissannews.com/en-US/releases/us-2018-nissan-altima-press-kit" },
+    "weight": { "kg": 1466, "lb": 3233, "note": "Curb, 2018 2.5 SV", "src": "https://usa.nissannews.com/en-US/releases/us-2018-nissan-altima-press-kit" },
+    "zero60": {
+      "sec": 8.0,
+      "kind": "tested",
+      "note": "Car and Driver, a 2018 2.5; the retrospective does not name the trim",
+      "src": "https://www.caranddriver.com/nissan/altima"
+    },
+    "top": { "na": "Nissan never published one" },
+    "mpg": { "combined": 31, "city": 27, "hwy": 38, "unit": "mpg", "kind": "epa", "note": "EPA, 2018 2.5 SV", "src": "https://usa.nissannews.com/en-US/releases/us-2018-nissan-altima-press-kit" },
+    "built": { "na": "Nissan doesn't publish a production total for this generation" },
+    "versions": [
+      {
+        "name": "2.5 S",
+        "detail": "The economical starting point; a yet more basic 2.5 existed in early 2017 only",
+        "power": { "hp": 179, "note": "With 177 lb-ft", "src": "https://usa.nissannews.com/en-US/releases/us-2018-nissan-altima-press-kit" },
+        "weight": { "kg": 1457, "lb": 3212, "note": "Curb, 2018 2.5 S", "src": "https://usa.nissannews.com/en-US/releases/us-2018-nissan-altima-press-kit" },
+        "zero60": { "sec": 8.0, "kind": "tested", "note": "The same 2.5 Car and Driver timed in a 2018", "src": "https://www.caranddriver.com/nissan/altima" },
+        "mpg": { "combined": 31, "city": 27, "hwy": 38, "unit": "mpg", "kind": "epa", "note": "EPA, 2018 2.5 S", "src": "https://usa.nissannews.com/en-US/releases/us-2018-nissan-altima-press-kit" }
+      },
+      {
+        "name": "2.5 SR",
+        "detail": "Sportier suspension and styling on the same four-cylinder; the Midnight Edition was its appearance package",
+        "power": { "hp": 179, "note": "With 177 lb-ft", "src": "https://usa.nissannews.com/en-US/releases/us-2018-nissan-altima-press-kit" },
+        "weight": { "kg": 1478, "lb": 3258, "note": "Curb, 2018 2.5 SR", "src": "https://usa.nissannews.com/en-US/releases/us-2018-nissan-altima-press-kit" },
+        "zero60": { "sec": 8.0, "kind": "tested", "note": "The same 2.5 Car and Driver timed in a 2018", "src": "https://www.caranddriver.com/nissan/altima" },
+        "mpg": { "combined": 30, "city": 26, "hwy": 37, "unit": "mpg", "kind": "epa", "note": "EPA, 2018 2.5 SR", "src": "https://usa.nissannews.com/en-US/releases/us-2018-nissan-altima-press-kit" }
+      },
+      {
+        "name": "2.5 SL",
+        "detail": "Leather, more driver assistance and the comfort-first cabin",
+        "power": { "hp": 179, "note": "With 177 lb-ft", "src": "https://usa.nissannews.com/en-US/releases/us-2018-nissan-altima-press-kit" },
+        "weight": { "kg": 1476, "lb": 3254, "note": "Curb, 2018 2.5 SL", "src": "https://usa.nissannews.com/en-US/releases/us-2018-nissan-altima-press-kit" },
+        "zero60": { "sec": 8.0, "kind": "tested", "note": "The same 2.5 Car and Driver timed in a 2018", "src": "https://www.caranddriver.com/nissan/altima" },
+        "mpg": { "combined": 31, "city": 27, "hwy": 38, "unit": "mpg", "kind": "epa", "note": "EPA, 2018 2.5 SL", "src": "https://usa.nissannews.com/en-US/releases/us-2018-nissan-altima-press-kit" }
+      },
+      {
+        "name": "3.5 SR (early 2017 only)",
+        "detail": "The enthusiast's one: 270 hp and sport trim, deleted by the 2017.5 midyear lineup",
+        "power": { "hp": 270, "note": "3.5-liter V6, with 251 lb-ft", "src": "https://usa.nissannews.com/en-US/releases/us-2017-nissan-altima-press-kit" },
+        "weight": { "kg": 1548, "lb": 3412, "note": "Curb, 2017 3.5 SR", "src": "https://usa.nissannews.com/en-US/releases/us-2017-nissan-altima-press-kit" },
+        "zero60": { "na": "No instrumented test sourced for this version" },
+        "mpg": { "combined": 26, "city": 22, "hwy": 32, "unit": "mpg", "kind": "epa", "note": "EPA, 2017 3.5 SR", "src": "https://usa.nissannews.com/en-US/releases/us-2017-nissan-altima-press-kit" }
+      },
+      {
+        "name": "3.5 SL",
+        "detail": "The last V6 Altima sold in America, and the only one in the 2018 range",
+        "power": { "hp": 270, "note": "3.5-liter V6, with 251 lb-ft", "src": "https://usa.nissannews.com/en-US/releases/us-2018-nissan-altima-press-kit" },
+        "weight": { "kg": 1571, "lb": 3463, "note": "Curb, 2018 3.5 SL", "src": "https://usa.nissannews.com/en-US/releases/us-2018-nissan-altima-press-kit" },
+        "zero60": { "na": "No instrumented test sourced for this version" },
+        "mpg": { "combined": 26, "city": 22, "hwy": 32, "unit": "mpg", "kind": "epa", "note": "EPA, 2018 3.5 SL", "src": "https://usa.nissannews.com/en-US/releases/us-2018-nissan-altima-press-kit" }
+      }
+    ],
+    "predecessor": { "name": "Nissan Altima (L32)", "id": "nissan-altima-l32" },
+    "successor": { "name": "Nissan Altima (L34)", "id": "nissan-altima-l34" },
+    "guide": {
+      "url": "/fitdrive/guides/nissan-altima/",
+      "title": "The Nissan Altima Buyer's Guide",
+      "blurb": "Both generations, the last V6, the variable-compression turbo, all-wheel drive, and a used checklist with the CVT inspection and 9 recall campaigns, in 8 chapters."
+    },
+    "quick": "The last front-drive-only Altima, and the last one sold in America with a V6 \u2014 including an early-2017 3.5 SR that a midyear lineup change quietly deleted.",
+    "story": [
+      "The fifth-generation Altima arrived for 2013, lighter than the car it replaced and built around Nissan's Zero Gravity front seats. A substantial 2016 facelift gave it a more assertive nose, a quieter cabin and wider availability of collision warning, and those improvements carried through the final 2017 and 2018 model years. The 2.5-liter four made 179 hp; the 3.5-liter V6 made 270.",
+      "Early 2017 buyers could choose seven versions. Nissan then issued a 2017.5 midyear lineup that cut the range to five and deleted both the base 2.5 and the 3.5 SR \u2014 a product update within the model year, not a separate federal one, and a distinction that still confuses used listings. For 2018 only the 3.5 SL carried the V6, and when the L34 arrived for 2019 a variable-compression turbo took its place."
+    ],
+    "articles": [],
+    "photo": { "credit": "Nissan", "caption": "A 2015 Nissan Altima" },
+    "match": []
+  },
+  {
+    "id": "nissan-altima-l34",
+    "family": null,
+    "name": "Nissan Altima (L34)",
+    "aka": ["Altima VC-Turbo", "Altima AWD", "Altima Edition ONE", "Altima SR Midnight Edition"],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company",
+    "country": "United States",
+    "years": "2019\u2013present",
+    "start": 2019,
+    "end": null,
+    "shop": null,
+    "body": "4-door midsize sedan",
+    "engine": "2.5-liter four, or 2.0-liter variable-compression turbo through 2024",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "Xtronic CVT",
+    "specsFor": "2019 Altima 2.5 Platinum AWD",
+    "power": { "hp": 182, "note": "2.5-liter four with all-wheel drive, with 178 lb-ft; 188 hp and 180 lb-ft with front-wheel drive", "src": "https://usa.nissannews.com/en-US/releases/us-2019-nissan-altima-press-kit" },
+    "weight": { "kg": 1570, "lb": 3462, "note": "Curb, 2019 2.5 Platinum AWD", "src": "https://usa.nissannews.com/en-US/releases/us-2019-nissan-altima-press-kit" },
+    "zero60": { "sec": 7.6, "kind": "tested", "note": "Car and Driver's 40,000-mile 2019 Platinum AWD; quarter mile 15.8 sec at 90 mph", "src": "https://www.caranddriver.com/reviews/a27021737/2019-nissan-altima-reliability-maintenance/" },
+    "top": { "mph": 119, "kind": "limited", "note": "Electronically governed; Car and Driver's measured figure for that car", "src": "https://www.caranddriver.com/reviews/a27021737/2019-nissan-altima-reliability-maintenance/" },
+    "mpg": { "combined": 29, "city": 25, "hwy": 35, "unit": "mpg", "kind": "epa", "note": "EPA, 2019 2.5 Platinum AWD", "src": "https://usa.nissannews.com/en-US/releases/us-2019-nissan-altima-press-kit" },
+    "built": { "na": "Nissan doesn't publish a production total for this generation" },
+    "versions": [
+      {
+        "name": "2.5 front-wheel drive",
+        "detail": "The volume car, and the one this guide recommends first",
+        "power": { "hp": 188, "note": "With 180 lb-ft", "src": "https://usa.nissannews.com/en-US/releases/us-2019-nissan-altima-press-kit" },
+        "weight": { "kg": 1481, "lb": 3265, "note": "Curb, 2019 2.5 SV front-drive", "src": "https://usa.nissannews.com/en-US/releases/us-2019-nissan-altima-press-kit" },
+        "zero60": { "na": "No instrumented test sourced for the front-drive 2.5" },
+        "mpg": { "combined": 32, "city": 28, "hwy": 39, "unit": "mpg", "kind": "epa", "note": "EPA, 2019 2.5 SV front-drive", "src": "https://usa.nissannews.com/en-US/releases/us-2019-nissan-altima-press-kit" }
+      },
+      {
+        "name": "2.5 all-wheel drive",
+        "detail": "The first all-wheel-drive sedan Nissan sold in the US; never offered with the turbo",
+        "power": { "hp": 182, "note": "With 178 lb-ft \u2014 Nissan rates the AWD car lower than the front-drive one", "src": "https://usa.nissannews.com/en-US/releases/us-2019-nissan-altima-press-kit" },
+        "weight": { "kg": 1541, "lb": 3398, "note": "Curb, 2019 2.5 SV AWD", "src": "https://usa.nissannews.com/en-US/releases/us-2019-nissan-altima-press-kit" },
+        "zero60": { "sec": 7.6, "kind": "tested", "note": "Car and Driver's 2019 Platinum AWD", "src": "https://www.caranddriver.com/reviews/a27021737/2019-nissan-altima-reliability-maintenance/" },
+        "mpg": { "combined": 30, "city": 26, "hwy": 36, "unit": "mpg", "kind": "epa", "note": "EPA, 2019 2.5 SV AWD", "src": "https://usa.nissannews.com/en-US/releases/us-2019-nissan-altima-press-kit" }
+      },
+      {
+        "name": "2.0 VC-Turbo",
+        "detail": "The variable-compression engine, 2019 to 2024, front-wheel drive only",
+        "power": { "hp": 248, "note": "On premium fuel, with 280 lb-ft in 2019 and 273 from 2020; 236 hp and 267 lb-ft on regular", "src": "https://usa.nissannews.com/en-US/releases/us-2019-nissan-altima-press-kit" },
+        "weight": { "kg": 1550, "lb": 3418, "note": "Curb, 2019 VC-Turbo SR", "src": "https://usa.nissannews.com/en-US/releases/us-2019-nissan-altima-press-kit" },
+        "zero60": { "sec": 5.9, "kind": "tested", "note": "Car and Driver, 2019 VC-Turbo Platinum", "src": "https://www.caranddriver.com/reviews/a24416421/2019-nissan-altima-turbo-midsize-contender/" },
+        "mpg": { "combined": 29, "city": 25, "hwy": 34, "unit": "mpg", "kind": "epa", "note": "EPA, 2019 VC-Turbo SR", "src": "https://usa.nissannews.com/en-US/releases/us-2019-nissan-altima-press-kit" }
+      },
+      {
+        "name": "2026 SV",
+        "detail": "The simplified late range: SV and SR only, both on the 2.5",
+        "power": { "hp": 188, "note": "With 180 lb-ft; 182 hp and 178 lb-ft with all-wheel drive", "src": "https://usa.nissannews.com/en-US/releases/2026-nissan-altima-press-kit" },
+        "weight": { "kg": 1488, "lb": 3281, "note": "Curb, 2026 SV front-drive, from the factory brochure", "src": "https://www.nissanusa.com/content/dam/Nissan/us/vehicle-brochures/2026/2026-nissan-altima-brochure-en.pdf" },
+        "zero60": { "na": "No instrumented test sourced for this version" },
+        "mpg": { "combined": 30, "city": 26, "hwy": 36, "unit": "mpg", "kind": "epa", "note": "EPA, 2026 SV front-drive; 28 combined with AWD", "src": "https://usa.nissannews.com/en-US/releases/2026-nissan-altima-press-kit" }
+      }
+    ],
+    "predecessor": { "name": "Nissan Altima (L33)", "id": "nissan-altima-l33" },
+    "successor": null,
+    "guide": {
+      "url": "/fitdrive/guides/nissan-altima/",
+      "title": "The Nissan Altima Buyer's Guide",
+      "blurb": "Both generations, the last V6, the variable-compression turbo, all-wheel drive, and a used checklist with the CVT inspection and 9 recall campaigns, in 8 chapters."
+    },
+    "quick": "The Altima that got wider, lower and \u2014 for the first time on a Nissan sedan in America \u2014 available with all-wheel drive, alongside an engine that physically changes its own compression ratio.",
+    "story": [
+      "The sixth-generation Altima arrived for 2019 on a 111.2-inch wheelbase, with a lower stance, a far better dashboard and Apple CarPlay and Android Auto standard across the range. Two things set it apart in the class. All-wheel drive became available, a first for a Nissan sedan in the US, on every 2.5-liter trim at launch. And in place of the departed 3.5-liter V6, Nissan offered the 2.0-liter VC-Turbo, whose linkage varies the effective compression ratio between roughly 8:1 and 14:1. Car and Driver timed a 2019 Platinum VC-Turbo to 60 mph in 5.9 seconds.",
+      "A 2023 facelift brought a sharper nose and an available 12.3-inch display. The VC-Turbo left after 2024, and by 2026 Nissan had cut the US range to SV and SR, both on the naturally aspirated 2.5 with front- or all-wheel drive \u2014 a quiet declaration that there are still people who want a sedan."
+    ],
+    "articles": [],
+    "photo": { "credit": "Nissan", "caption": "A 2019 Nissan Altima" },
+    "match": []
+  },
+  {
     "id": "nissan-armada-ta60",
     "family": null,
     "name": "Nissan Armada (first generation)",

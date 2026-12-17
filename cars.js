@@ -75101,6 +75101,183 @@ const CARS = [
     "match": []
   },
   {
+    "id": "nissan-versa-n17",
+    "family": null,
+    "name": "Nissan Versa (N17 sedan)",
+    "aka": ["Versa second generation", "Versa Sedan"],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company",
+    "country": "Mexico",
+    "years": "2012\u20132019",
+    "start": 2012,
+    "end": 2019,
+    "shop": null,
+    "body": "4-door subcompact sedan",
+    "engine": "1.6-liter inline-4",
+    "drive": "Front-wheel drive",
+    "gearbox": "Xtronic CVT or 5-speed manual",
+    "specsFor": "2019 Versa SV, Xtronic CVT",
+    "power": {
+      "hp": 109,
+      "note": "With 107 lb-ft",
+      "src": "https://usa.nissannews.com/en-US/channels/nissan-versa"
+    },
+    "weight": { "na": "Nissan's figures vary by trim; no single curb weight applies" },
+    "zero60": { "na": "No instrumented test published" },
+    "top": { "na": "Nissan hasn't published one" },
+    "mpg": {
+      "combined": 34,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA combined, CVT. The 5-speed manual on the S is 30 mpg combined",
+      "src": "https://usa.nissannews.com/en-US/channels/nissan-versa"
+    },
+    "built": { "na": "Nissan doesn't publish a total for this generation" },
+    "versions": [
+      {
+        "name": "S 5-speed manual",
+        "detail": "The only manual in the range, and the only way to avoid the CVT in this body",
+        "power": { "hp": 109, "note": "Same engine as the CVT car", "src": "https://usa.nissannews.com/en-US/channels/nissan-versa" },
+        "weight": { "na": "Nissan hasn't published a separate figure" },
+        "zero60": { "na": "No instrumented test published" },
+        "mpg": { "combined": 30, "unit": "mpg", "kind": "epa", "note": "EPA combined \u2014 4 mpg less than the CVT", "src": "https://usa.nissannews.com/en-US/channels/nissan-versa" }
+      }
+    ],
+    "successor": { "name": "Nissan Versa (N18)", "id": "nissan-versa-n18" },
+    "quick": "The upright, inexpensive Versa sedan: 109 hp, a roomy back seat for its footprint, and a 5-speed manual on the S that was the only escape from the CVT.",
+    "story": [
+      "The N17 Versa sedan ran in the US through 2019 with a 1.6-liter four making 109 hp and 107 lb-ft. The S came with a 5-speed manual; the S Plus and SV used the Xtronic CVT, and the 2017 SL did too before the trim was dropped for 2018. Nissan advertised 30 mpg combined for the manual and 34 for the CVT. Its real virtue was packaging \u2014 the tall roof and generous rear seat made it far more useful than its footprint suggested.",
+      "The late-2018 update often called 2018.5 made a rearview camera and a revised 7-inch audio screen standard, which carried into 2019 and is why a 2017 can feel noticeably older than a 2019 with the same mechanical parts. The generation's used-market question is the transmission: Nissan issued separate CVT warranty-extension programs for 2017 and for 2018\u20132019 cars, both to 84 months or 84,000 miles subject to eligibility, and most examples are now past the calendar limit."
+    ],
+    "articles": [],
+    "guide": {
+      "url": "/fitdrive/guides/nissan-versa/",
+      "title": "The Nissan Versa Buyer's Guide",
+      "blurb": "Both bodies and both generations, the CVT programs, the last cheap manual sedan in America, and a used checklist, in 7 chapters."
+    },
+    "photo": { "credit": "Nissan", "caption": "A silver 2019 Nissan Versa sedan" },
+    "match": []
+  },
+  {
+    "id": "nissan-versa-note",
+    "family": null,
+    "name": "Nissan Versa Note",
+    "aka": ["Versa Note hatchback", "Note SR"],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company",
+    "country": "Mexico",
+    "years": "2014\u20132019",
+    "start": 2014,
+    "end": 2019,
+    "shop": null,
+    "body": "5-door subcompact hatchback",
+    "engine": "1.6-liter inline-4",
+    "drive": "Front-wheel drive",
+    "gearbox": "Xtronic CVT",
+    "specsFor": "2019 Versa Note SV",
+    "power": {
+      "hp": 109,
+      "note": "With 107 lb-ft \u2014 the same engine as the sedan",
+      "src": "https://usa.nissannews.com/en-US/channels/nissan-versa"
+    },
+    "weight": { "na": "Nissan's figures vary by trim; no single curb weight applies" },
+    "zero60": { "na": "No instrumented test published" },
+    "top": { "na": "Nissan hasn't published one" },
+    "mpg": {
+      "combined": 34,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA combined. Every US Note used the CVT \u2014 no manual was offered",
+      "src": "https://usa.nissannews.com/en-US/channels/nissan-versa"
+    },
+    "built": { "na": "Nissan doesn't publish a total" },
+    "versions": [
+      { "name": "SR", "detail": "Dresses up the exterior and cabin. No change in output" },
+      { "name": "SL", "detail": "2017 only: equipment that felt oddly luxurious for the money, including an Around View camera system. Dropped for 2018" }
+    ],
+    "quick": "The hatchback Versa, and the clever one: 18.8 cu ft behind the rear seats, 38.3 inches of rear legroom and an adjustable cargo floor, in a car that parks anywhere.",
+    "story": [
+      "The Versa Note shared the Versa name and almost nothing else, wearing a distinct 5-door body with a tall roof and the wheels pushed to the corners. For 2017 Nissan reshaped the front with its V-Motion grille. The mechanical recipe stayed modest \u2014 109 hp, 107 lb-ft, front-wheel drive and a CVT on every US car sold \u2014 but the packaging was the point: 18.8 cubic feet of cargo behind the rear seats, 38.3 inches of rear legroom, and an available Divide-N-Hide adjustable floor that could sit high for a flat surface and a hidden compartment or drop for a deeper well.",
+      "The range was S Plus, SV, SR and SL for 2017; Nissan simplified for 2018, renaming S Plus to S and dropping the SL. Apple CarPlay and Android Auto became available on SV and SR for 2019. The Note left the US lineup after that model year and did not follow the sedan into the 2020 redesign. Nissan's 2017 and 2018\u20132019 CVT warranty-extension programs covered it as well, subject to VIN and settlement conditions, which sets the central inspection priority for any used example."
+    ],
+    "articles": [],
+    "guide": {
+      "url": "/fitdrive/guides/nissan-versa/",
+      "title": "The Nissan Versa Buyer's Guide",
+      "blurb": "Both bodies and both generations, the CVT programs, the last cheap manual sedan in America, and a used checklist, in 7 chapters."
+    },
+    "photo": { "credit": "Nissan", "caption": "An orange 2017 Nissan Versa Note" },
+    "match": []
+  },
+  {
+    "id": "nissan-versa-n18",
+    "family": null,
+    "name": "Nissan Versa (N18)",
+    "aka": ["Versa third generation", "Versa SR"],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company",
+    "country": "Mexico",
+    "years": "2020\u20132025",
+    "start": 2020,
+    "end": 2025,
+    "shop": null,
+    "body": "4-door subcompact sedan",
+    "engine": "1.6-liter inline-4",
+    "drive": "Front-wheel drive",
+    "gearbox": "Xtronic CVT or 5-speed manual",
+    "specsFor": "2025 Versa SV, Xtronic CVT",
+    "power": {
+      "hp": 122,
+      "note": "With 114 lb-ft \u2014 13 hp more than the N17, from the same 1.6-liter displacement",
+      "src": "https://usa.nissannews.com/en-US/channels/nissan-versa"
+    },
+    "weight": { "na": "Nissan's figures vary by trim; no single curb weight applies" },
+    "zero60": { "na": "No instrumented test published" },
+    "top": { "na": "Nissan hasn't published one" },
+    "mpg": {
+      "combined": 35,
+      "hwy": 40,
+      "city": 32,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2023\u20132025 CVT. The 5-speed manual on the S is 30 mpg combined",
+      "src": "https://usa.nissannews.com/en-US/channels/nissan-versa"
+    },
+    "built": { "na": "Nissan doesn't publish a total for this generation" },
+    "versions": [
+      {
+        "name": "S 5-speed manual",
+        "detail": "The last cheap new sedan in America offered with 3 pedals, and available only on the base trim",
+        "power": { "hp": 122, "note": "Same engine as the CVT car", "src": "https://usa.nissannews.com/en-US/channels/nissan-versa" },
+        "weight": { "na": "Nissan hasn't published a separate figure" },
+        "zero60": { "na": "No instrumented test published" },
+        "mpg": { "combined": 30, "unit": "mpg", "kind": "epa", "note": "EPA combined \u2014 5 mpg less than the CVT", "src": "https://usa.nissannews.com/en-US/channels/nissan-versa" }
+      },
+      {
+        "name": "SR",
+        "detail": "17-inch wheels, LED headlights, distinctive trim and a larger 8-inch screen. No extra power"
+      },
+      {
+        "name": "2023 facelift",
+        "detail": "New grille and front styling, revised badging, and an S Plus package that gave the base CVT car smartphone integration and a split-folding rear seat"
+      }
+    ],
+    "predecessor": { "name": "Nissan Versa (N17 sedan)", "id": "nissan-versa-n17" },
+    "quick": "The redesign that stopped apologizing: 122 hp, real safety equipment and a cabin worth sitting in \u2014 and the last new sedan in America you could buy cheap with a manual.",
+    "story": [
+      "The 2020 redesign replaced a transportation appliance with a genuine small sedan. The 1.6-liter four rose to 122 hp and 114 lb-ft, the body acquired sleeker proportions, and the interior stopped looking like a rental-counter afterthought. Forward automatic emergency braking and lane-departure warning became part of the equipment proposition, with SV and SR receiving the broader Safety Shield 360 set. The 5-speed manual survived, but only on the base S; SV and SR were CVT-only.",
+      "A 2023 facelift sharpened the front end and added the S Plus package, and EPA ratings reached up to 32 city, 40 highway and 35 combined on CVT cars. Nissan confirmed that US production ended in December 2025 and that there would be no American 2026 model. Campaigns to check by VIN include a 2020 fuel-tank recall, a 2020\u20132021 front turn-signal bulb recall, a 2021 electronic power steering torque-sensor recall where some cars inspected without a column replacement were later recalled for reinspection, and a 2023\u20132024 driver-airbag recall."
+    ],
+    "articles": [],
+    "guide": {
+      "url": "/fitdrive/guides/nissan-versa/",
+      "title": "The Nissan Versa Buyer's Guide",
+      "blurb": "Both bodies and both generations, the CVT programs, the last cheap manual sedan in America, and a used checklist, in 7 chapters."
+    },
+    "photo": { "credit": "Nissan", "caption": "A red 2023 Nissan Versa" },
+    "match": []
+  },
+  {
     "id": "nissan-sentra-9th-gen",
     "family": null,
     "name": "Nissan Sentra (ninth generation)",

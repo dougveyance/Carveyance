@@ -44474,6 +44474,165 @@ const CARS_INDEX = [
   }
  },
  {
+  "id": "nissan-versa-n17",
+  "name": "Nissan Versa (N17 sedan)",
+  "aka": [
+   "Versa second generation",
+   "Versa Sedan"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company",
+  "years": "2012–2019",
+  "start": 2012,
+  "body": "4-door subcompact sedan",
+  "engine": "1.6-liter inline-4",
+  "country": "Mexico",
+  "quick": "The upright, inexpensive Versa sedan: 109 hp, a roomy back seat for its footprint, and a 5-speed manual on the S that was the only escape from the CVT.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "Xtronic CVT or 5-speed manual",
+  "specsFor": "2019 Versa SV, Xtronic CVT",
+  "guide": {
+   "url": "/fitdrive/guides/nissan-versa/",
+   "title": "The Nissan Versa Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 109,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 34,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, CVT. The 5-speed manual on the S is 30 mpg combined"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": {
+   "id": "nissan-versa-n18",
+   "name": "Nissan Versa (N18)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/nissan-versa-n17.jpg?v=e61fe136",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-versa-note",
+  "name": "Nissan Versa Note",
+  "aka": [
+   "Versa Note hatchback",
+   "Note SR"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company",
+  "years": "2014–2019",
+  "start": 2014,
+  "body": "5-door subcompact hatchback",
+  "engine": "1.6-liter inline-4",
+  "country": "Mexico",
+  "quick": "The hatchback Versa, and the clever one: 18.8 cu ft behind the rear seats, 38.3 inches of rear legroom and an adjustable cargo floor, in a car that parks anywhere.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "Xtronic CVT",
+  "specsFor": "2019 Versa Note SV",
+  "guide": {
+   "url": "/fitdrive/guides/nissan-versa/",
+   "title": "The Nissan Versa Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 109,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 34,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined. Every US Note used the CVT — no manual was offered"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-versa-note.jpg?v=b04b16fc",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-versa-n18",
+  "name": "Nissan Versa (N18)",
+  "aka": [
+   "Versa third generation",
+   "Versa SR"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company",
+  "years": "2020–2025",
+  "start": 2020,
+  "body": "4-door subcompact sedan",
+  "engine": "1.6-liter inline-4",
+  "country": "Mexico",
+  "quick": "The redesign that stopped apologizing: 122 hp, real safety equipment and a cabin worth sitting in — and the last new sedan in America you could buy cheap with a manual.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "Xtronic CVT or 5-speed manual",
+  "specsFor": "2025 Versa SV, Xtronic CVT",
+  "guide": {
+   "url": "/fitdrive/guides/nissan-versa/",
+   "title": "The Nissan Versa Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 122,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 35,
+   "city": 32,
+   "hwy": 40,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2023–2025 CVT. The 5-speed manual on the S is 30 mpg combined"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": "nissan-versa-n17",
+   "name": "Nissan Versa (N17 sedan)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-versa-n18.jpg?v=c6d6731c",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
   "id": "nissan-sentra-9th-gen",
   "name": "Nissan Sentra (ninth generation)",
   "aka": [

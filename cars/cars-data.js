@@ -43995,6 +43995,184 @@ const CARS_INDEX = [
   }
  },
  {
+  "id": "nissan-altima-l32",
+  "name": "Nissan Altima (L32)",
+  "aka": [
+   "Altima Coupe",
+   "Altima Hybrid",
+   "Altima 3.5 SR"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company",
+  "years": "2007–2012",
+  "start": 2007,
+  "body": "4-door sedan or 2-door coupe",
+  "engine": "2.5-liter four, 3.5-liter V6, or 2.5-liter hybrid",
+  "country": "United States",
+  "quick": "The Altima that briefly became three cars: a sedan, a coupe, and the only hybrid Nissan sold in America at the time.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "Xtronic CVT or 6-speed manual",
+  "specsFor": "2010 Altima 2.5 S sedan",
+  "guide": null,
+  "shop": null,
+  "hp": 175,
+  "kg": 1443,
+  "kgNote": "Curb, 2010 2.5 sedan",
+  "lbs": 3180,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 26,
+   "city": 23,
+   "hwy": 32,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2010 2.5 S"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": {
+   "id": "nissan-altima-l33",
+   "name": "Nissan Altima (L33)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/nissan-altima-l32.jpg?v=bbcf093e",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-altima-l33",
+  "name": "Nissan Altima (L33)",
+  "aka": [
+   "Altima 3.5 SR",
+   "Altima 3.5 SL",
+   "Altima SR Midnight Edition"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company",
+  "years": "2013–2018",
+  "start": 2013,
+  "body": "4-door midsize sedan",
+  "engine": "2.5-liter four or 3.5-liter V6",
+  "country": "United States",
+  "quick": "The last front-drive-only Altima, and the last one sold in America with a V6 — including an early-2017 3.5 SR that a midyear lineup change quietly deleted.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "Xtronic CVT",
+  "specsFor": "2018 Altima 2.5 SV",
+  "guide": {
+   "url": "/fitdrive/guides/nissan-altima/",
+   "title": "The Nissan Altima Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 179,
+  "kg": 1466,
+  "kgNote": "Curb, 2018 2.5 SV",
+  "lbs": 3233,
+  "z60": {
+   "sec": 8.0,
+   "kind": "tested",
+   "note": "Car and Driver, a 2018 2.5; the retrospective does not name the trim"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 31,
+   "city": 27,
+   "hwy": 38,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2018 2.5 SV"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": "nissan-altima-l32",
+   "name": "Nissan Altima (L32)"
+  },
+  "next": {
+   "id": "nissan-altima-l34",
+   "name": "Nissan Altima (L34)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/nissan-altima-l33.jpg?v=7b704c0d",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-altima-l34",
+  "name": "Nissan Altima (L34)",
+  "aka": [
+   "Altima VC-Turbo",
+   "Altima AWD",
+   "Altima Edition ONE",
+   "Altima SR Midnight Edition"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company",
+  "years": "2019–present",
+  "start": 2019,
+  "body": "4-door midsize sedan",
+  "engine": "2.5-liter four, or 2.0-liter variable-compression turbo through 2024",
+  "country": "United States",
+  "quick": "The Altima that got wider, lower and — for the first time on a Nissan sedan in America — available with all-wheel drive, alongside an engine that physically changes its own compression ratio.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "Xtronic CVT",
+  "specsFor": "2019 Altima 2.5 Platinum AWD",
+  "guide": {
+   "url": "/fitdrive/guides/nissan-altima/",
+   "title": "The Nissan Altima Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 182,
+  "kg": 1570,
+  "kgNote": "Curb, 2019 2.5 Platinum AWD",
+  "lbs": 3462,
+  "z60": {
+   "sec": 7.6,
+   "kind": "tested",
+   "note": "Car and Driver's 40,000-mile 2019 Platinum AWD; quarter mile 15.8 sec at 90 mph"
+  },
+  "top": {
+   "mph": 119,
+   "kind": "limited",
+   "note": "Electronically governed; Car and Driver's measured figure for that car"
+  },
+  "mpg": {
+   "combined": 29,
+   "city": 25,
+   "hwy": 35,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2019 2.5 Platinum AWD"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": "nissan-altima-l33",
+   "name": "Nissan Altima (L33)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-altima-l34.jpg?v=069bcc75",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
   "id": "nissan-armada-ta60",
   "name": "Nissan Armada (first generation)",
   "aka": [

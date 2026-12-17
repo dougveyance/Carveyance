@@ -1,0 +1,444 @@
+{
+  "id": "nissan-altima",
+  "make": "Nissan",
+  "model": "Altima",
+  "years": "2017–2026",
+  "byline": "Douglas James",
+  "published": "2026-12-17",
+  "updated": "2026-12-17",
+  "cars": [
+    "nissan-altima-l33",
+    "nissan-altima-l34"
+  ],
+  "shop": {
+    "cargurus": "d237"
+  },
+  "chapters": [
+    "2025-2026",
+    "2023-2024",
+    "2019-2022",
+    "2017-2018",
+    "the-v6",
+    "vc-turbo",
+    "awd",
+    "used-checklist"
+  ],
+  "series": {
+    "p25o": {
+      "name": "2.5 four, 2017–2018",
+      "color": "#9aa5b1"
+    },
+    "p35": {
+      "name": "3.5 V6, 2017–2018",
+      "color": "#e05c2a"
+    },
+    "p25n": {
+      "name": "2.5 four, 2019–2026",
+      "color": "#2E6E96"
+    },
+    "pvct": {
+      "name": "2.0 VC-Turbo",
+      "color": "#1d7f6e"
+    },
+    "m17": {
+      "name": "2017–2018 2.5",
+      "color": "#9aa5b1"
+    },
+    "m17v": {
+      "name": "2017–2018 V6",
+      "color": "#e05c2a"
+    },
+    "m19f": {
+      "name": "2019 2.5 FWD",
+      "color": "#2E6E96"
+    },
+    "m19a": {
+      "name": "2019 2.5 AWD",
+      "color": "#2E6E96"
+    },
+    "m26f": {
+      "name": "2026 FWD",
+      "color": "#2E6E96"
+    },
+    "m26a": {
+      "name": "2026 AWD",
+      "color": "#2E6E96"
+    },
+    "svf": {
+      "name": "SV front-drive",
+      "color": "#2E6E96"
+    },
+    "srf": {
+      "name": "SR front-drive",
+      "color": "#2E6E96"
+    },
+    "sva": {
+      "name": "SV all-wheel drive",
+      "color": "#9aa5b1"
+    },
+    "sra": {
+      "name": "SR all-wheel drive",
+      "color": "#9aa5b1"
+    },
+    "y17": {
+      "name": "2017",
+      "color": "#9aa5b1"
+    },
+    "y18": {
+      "name": "2018",
+      "color": "#9aa5b1"
+    },
+    "y19": {
+      "name": "2019, redesign",
+      "color": "#2E6E96"
+    },
+    "y20": {
+      "name": "2020",
+      "color": "#2E6E96"
+    },
+    "y21": {
+      "name": "2021",
+      "color": "#2E6E96"
+    },
+    "y22": {
+      "name": "2022",
+      "color": "#2E6E96"
+    },
+    "y23": {
+      "name": "2023, facelift",
+      "color": "#2E6E96"
+    },
+    "y24": {
+      "name": "2024",
+      "color": "#2E6E96"
+    },
+    "y25": {
+      "name": "2025",
+      "color": "#2E6E96"
+    },
+    "y26": {
+      "name": "2026",
+      "color": "#e05c2a"
+    }
+  },
+  "charts": {
+    "power": {
+      "n": 1,
+      "title": "Four engines, one sedan",
+      "sub": "Factory horsepower. The variable-compression turbo arrived to replace a V6 and very nearly matched it.",
+      "source": "Nissan factory press kits",
+      "bars": [
+        [
+          "p25o",
+          179,
+          "179 hp"
+        ],
+        [
+          "p25n",
+          188,
+          "188 hp"
+        ],
+        [
+          "pvct",
+          248,
+          "248 hp"
+        ],
+        [
+          "p35",
+          270,
+          "270 hp"
+        ]
+      ]
+    },
+    "mpg": {
+      "n": 2,
+      "title": "What each one costs to run",
+      "sub": "EPA combined, by era and drivetrain. The all-wheel-drive penalty is real and small; the V6's is real and large.",
+      "source": "Nissan factory press kits",
+      "bars": [
+        [
+          "m17v",
+          26,
+          "26 mpg"
+        ],
+        [
+          "m26a",
+          28,
+          "28 mpg"
+        ],
+        [
+          "m26f",
+          30,
+          "30 mpg"
+        ],
+        [
+          "m19a",
+          30,
+          "30 mpg"
+        ],
+        [
+          "m17",
+          31,
+          "31 mpg"
+        ],
+        [
+          "m19f",
+          32,
+          "32 mpg"
+        ]
+      ]
+    },
+    "price": {
+      "n": 3,
+      "title": "A decade of asking prices",
+      "sub": "Average nationwide listing price by model year, December 2026. A clean 2017 now advertises for less than a tenth of a new luxury sedan.",
+      "source": "CarGurus national market data, December 1–2 2026, accessed December 10",
+      "bars": [
+        [
+          "y17",
+          9542,
+          "$9,542"
+        ],
+        [
+          "y18",
+          10542,
+          "$10,542"
+        ],
+        [
+          "y19",
+          13017,
+          "$13,017"
+        ],
+        [
+          "y20",
+          13593,
+          "$13,593"
+        ],
+        [
+          "y21",
+          15472,
+          "$15,472"
+        ],
+        [
+          "y22",
+          16415,
+          "$16,415"
+        ],
+        [
+          "y23",
+          19266,
+          "$19,266"
+        ],
+        [
+          "y24",
+          19430,
+          "$19,430"
+        ],
+        [
+          "y25",
+          20155,
+          "$20,155"
+        ],
+        [
+          "y26",
+          22758,
+          "$22,758"
+        ]
+      ]
+    },
+    "msrp": {
+      "n": 4,
+      "title": "What the 2026 range costs new",
+      "sub": "Original MSRP, excluding destination and taxes. Four cars, one engine, and $2,900 between the cheapest and the dearest.",
+      "source": "Nissan 2026 Altima pricing announcement",
+      "bars": [
+        [
+          "svf",
+          27580,
+          "SV FWD — $27,580"
+        ],
+        [
+          "srf",
+          28980,
+          "SR FWD — $28,980"
+        ],
+        [
+          "sva",
+          29080,
+          "SV AWD — $29,080"
+        ],
+        [
+          "sra",
+          30480,
+          "SR AWD — $30,480"
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hub-hero": {
+      "credit": "Nissan",
+      "alt": "A dark red 2019 Nissan Altima photographed at sunset with mountains behind it"
+    },
+    "ch1-hero": {
+      "credit": "Nissan",
+      "alt": "A green 2026 Nissan Altima SR driving through a city street, the background blurred"
+    },
+    "ch1-cabin": {
+      "credit": "Nissan",
+      "alt": "The 2025 Nissan Altima SV Special Edition dashboard, with its 12.3-inch center screen"
+    },
+    "ch2-hero": {
+      "credit": "Nissan",
+      "alt": "A white 2024 Nissan Altima parked under a concrete carport"
+    },
+    "ch3-hero": {
+      "credit": "Nissan",
+      "alt": "A silver 2020 Nissan Altima on a tree-lined road"
+    },
+    "ch3-seats": {
+      "credit": "Nissan",
+      "alt": "The rear seats of a 2019 Nissan Altima, in black leather with orange stitching"
+    },
+    "ch4-hero": {
+      "credit": "Nissan",
+      "alt": "A gray 2017 Nissan Altima SR Midnight Edition with blacked-out wheels and trim"
+    },
+    "ch5-hero": {
+      "credit": "Nissan",
+      "alt": "A white 2017 Nissan Altima with the hood raised, showing the 3.5-liter V6 engine cover"
+    },
+    "ch6-hero": {
+      "credit": "Nissan",
+      "alt": "The Nissan VC-Turbo engine and its intercooler, photographed against black"
+    },
+    "ch6-cutaway": {
+      "credit": "Nissan",
+      "alt": "A cutaway rendering of the Nissan VC-Turbo engine showing its variable-compression linkage"
+    },
+    "ch7-hero": {
+      "credit": "Nissan",
+      "alt": "A dark blue 2019 Nissan Altima AWD on a snow-covered field in falling snow"
+    },
+    "ch8-hero": {
+      "credit": "Nissan",
+      "alt": "A silver 2019 Nissan Altima on a curving road"
+    },
+    "ch8-badge": {
+      "credit": "Nissan",
+      "alt": "Close-up of the VC-TURBO badge on the trunk lid of a Nissan Altima"
+    },
+    "ch8-wheel": {
+      "credit": "Nissan",
+      "alt": "Close-up of a red Nissan Altima's front wheel and tire"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard: 2017–2018 2.5L FWD scores 6.9 out of 10, rated competent, with compromises"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard: 2017–2018 3.5L V6 scores 7.1 out of 10, rated good"
+    },
+    "score-3": {
+      "alt": "Carveyance scorecard: 2019–2022 2.5L FWD scores 7.3 out of 10, rated good"
+    },
+    "score-4": {
+      "alt": "Carveyance scorecard: 2019–2022 2.5L AWD scores 7.2 out of 10, rated good"
+    },
+    "score-5": {
+      "alt": "Carveyance scorecard: 2019–2024 2.0L VC-Turbo scores 7.1 out of 10, rated good"
+    },
+    "score-6": {
+      "alt": "Carveyance scorecard: 2023–2026 2.5L FWD scores 7.4 out of 10, rated good"
+    },
+    "score-7": {
+      "alt": "Carveyance scorecard: 2023–2026 2.5L AWD scores 7.3 out of 10, rated good"
+    }
+  },
+  "find": {
+    "picker": [
+      {
+        "model": "Altima",
+        "years": "2023–2026",
+        "ch": "2023-2024"
+      },
+      {
+        "model": "Altima",
+        "years": "2019–2022",
+        "ch": "2019-2022"
+      },
+      {
+        "model": "Altima",
+        "years": "2017–2018",
+        "ch": "2017-2018"
+      },
+      {
+        "model": "VC-Turbo or V6",
+        "years": "2017–2024",
+        "ch": "vc-turbo"
+      }
+    ],
+    "terms": {
+      "": [
+        "Altima",
+        "Nissan Altima",
+        "midsize sedan",
+        "family sedan",
+        "Nissan sedan"
+      ],
+      "2025-2026": [
+        "2026 Altima",
+        "Altima SV SR",
+        "Altima Midnight Edition",
+        "Altima SV Special Edition"
+      ],
+      "2023-2024": [
+        "2023 Altima facelift",
+        "12.3-inch screen",
+        "Altima SL",
+        "2024 Altima"
+      ],
+      "2019-2022": [
+        "L34 Altima",
+        "2019 Altima redesign",
+        "Altima Platinum",
+        "ProPILOT Assist",
+        "188 hp Altima"
+      ],
+      "2017-2018": [
+        "L33 Altima",
+        "2017.5 Altima",
+        "179 hp Altima",
+        "Altima Midnight Edition",
+        "cheap used sedan"
+      ],
+      "the-v6": [
+        "3.5 SR",
+        "3.5 SL",
+        "270 hp Altima",
+        "V6 Altima",
+        "last six-cylinder Altima"
+      ],
+      "vc-turbo": [
+        "VC-Turbo",
+        "variable compression",
+        "248 hp Altima",
+        "25V437",
+        "Altima Edition ONE"
+      ],
+      "awd": [
+        "Altima AWD",
+        "all-wheel-drive sedan",
+        "182 hp Altima",
+        "winter sedan"
+      ],
+      "used-checklist": [
+        "used Altima",
+        "Altima CVT",
+        "Altima recalls",
+        "Xtronic",
+        "Altima problems",
+        "Altima prices"
+      ]
+    }
+  }
+}

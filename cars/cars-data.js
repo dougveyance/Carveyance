@@ -43823,6 +43823,120 @@ const CARS_INDEX = [
   }
  },
  {
+  "id": "nissan-frontier-d22",
+  "name": "Nissan Frontier (D22)",
+  "aka": [
+   "Frontier Desert Runner",
+   "Frontier SuperCharger",
+   "Frontier SVE"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company",
+  "years": "1998–2004",
+  "start": 1998,
+  "body": "2- and 4-door compact pickup",
+  "engine": "2.4-liter four or 3.3-liter V6, supercharged on some",
+  "country": "United States",
+  "quick": "The truck that replaced the Hardbody and carried Nissan's compact-pickup reputation into the modern era — including, improbably, a supercharged V6 you could order with a manual gearbox.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or four-wheel drive",
+  "gearbox": "5-speed manual or 4-speed automatic",
+  "specsFor": "2004 Frontier King Cab LE V6",
+  "guide": null,
+  "shop": null,
+  "hp": 180,
+  "kg": 1654,
+  "kgNote": "Curb, 2004 King Cab V6",
+  "lbs": 3647,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 17,
+   "city": 15,
+   "hwy": 20,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2004 V6 rear-drive"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": {
+   "id": "nissan-frontier-d40",
+   "name": "Nissan Frontier (D40)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/nissan-frontier-d22.jpg?v=e20ff0d6",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-frontier-d40",
+  "name": "Nissan Frontier (D40)",
+  "aka": [
+   "Frontier PRO-4X",
+   "Frontier Desert Runner",
+   "Frontier Midnight Edition"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company",
+  "years": "2005–2021",
+  "start": 2005,
+  "body": "2- and 4-door midsize pickup",
+  "engine": "2.5-liter four, 4.0-liter V6, then 3.8-liter V6",
+  "country": "United States",
+  "quick": "The Frontier that refused to end: on sale from 2005 to 2021, and still offering a manual gearbox and a naturally aspirated V6 when almost nothing else did.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or four-wheel drive",
+  "gearbox": "5- or 6-speed manual, 5-speed automatic, then 9-speed automatic",
+  "specsFor": "2017–2019 Frontier SV Crew Cab V6 4x2",
+  "guide": {
+   "url": "/fitdrive/guides/nissan-frontier/",
+   "title": "The Nissan Frontier Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 261,
+  "kg": 2019,
+  "kgNote": "Curb, 2019 Crew Cab SV short bed",
+  "lbs": 4452,
+  "z60": {
+   "sec": 7.3,
+   "kind": "tested",
+   "note": "Car and Driver recorded the same figure for a 2017 PRO-4X and a 2020 PRO-4X"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 18,
+   "city": 16,
+   "hwy": 21,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, V6 automatic rear-drive; 17 combined with four-wheel drive"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": "nissan-frontier-d22",
+   "name": "Nissan Frontier (D22)"
+  },
+  "next": {
+   "id": "nissan-frontier-d41",
+   "name": "Nissan Frontier (D41)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/nissan-frontier-d40.jpg?v=33c336b4",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
   "id": "nissan-frontier-d41",
   "name": "Nissan Frontier (D41)",
   "aka": [
@@ -43844,7 +43958,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive or four-wheel drive",
   "gearbox": "9-speed automatic",
   "specsFor": "2026 Frontier PRO-4X Crew Cab 4WD",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/nissan-frontier/",
+   "title": "The Nissan Frontier Buyer's Guide"
+  },
   "shop": null,
   "hp": 310,
   "kg": 2160,

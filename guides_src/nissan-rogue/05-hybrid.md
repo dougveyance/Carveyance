@@ -5,6 +5,7 @@ title: The Best One, and Nobody Bought It
 seo: 2017–2019 Nissan Rogue Hybrid: the forgotten efficient one
 kicker: 2017–2019 Hybrid — SV and SL only
 dek: 34 mpg combined, better than anything Nissan has sold under this badge since. Regionally distributed, quietly discontinued, and now a specialist's used car.
+photo: ch5-hero
 stats: 176 hp = combined system output | 34 mpg = front-drive, combined | 3 = model years sold | 2 = grades offered, SV and SL
 ---
 

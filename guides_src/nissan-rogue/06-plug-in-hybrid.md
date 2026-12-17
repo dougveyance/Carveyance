@@ -5,6 +5,7 @@ title: The Badge Says Nissan
 seo: 2026 Nissan Rogue Plug-in Hybrid: the Mitsubishi-built seven-seater
 kicker: 2026 Plug-in Hybrid — SL and Platinum
 dek: 248 hp, 38 electric miles, seven seats and no DC fast charging. It shares a name with the Rogue and almost nothing else.
+photo: ch6-hero
 stats: 248 hp = system output | 38 mi = EPA electric range | 20 kWh = battery | 7 = seats
 ---
 

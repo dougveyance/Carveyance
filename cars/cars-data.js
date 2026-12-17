@@ -43865,6 +43865,59 @@ const CARS_INDEX = [
   }
  },
  {
+  "id": "nissan-hardbody-d21",
+  "name": "Nissan Hardbody (D21)",
+  "aka": [
+   "Nissan Truck",
+   "Nissan Pickup",
+   "D21",
+   "Nissan Navara"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Smyrna, Tennessee; Hiratsuka, Japan)",
+  "years": "1986–1997",
+  "start": 1986,
+  "body": "2-door compact pickup, regular or King Cab",
+  "engine": "2.4-liter inline-4",
+  "country": "Japan / United States",
+  "quick": "The truck that gave the Frontier its surname. A 2.4-liter compact pickup sold on a flat, square bed and almost nothing else.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or part-time 4WD",
+  "gearbox": "5-speed manual or 4-speed automatic",
+  "specsFor": "1997 Pickup, 2.4 regular cab 2WD",
+  "guide": null,
+  "shop": null,
+  "hp": 134,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 20,
+   "city": 19,
+   "hwy": 23,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 1997 2.4 with the 5-speed manual, rear-wheel drive"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": {
+   "id": "nissan-frontier-d22",
+   "name": "Nissan Frontier (D22)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/nissan-hardbody-d21.jpg?v=75257773",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
   "id": "nissan-frontier-d22",
   "name": "Nissan Frontier (D22)",
   "aka": [
@@ -43905,7 +43958,10 @@ const CARS_INDEX = [
   },
   "built": null,
   "alongside": [],
-  "prev": null,
+  "prev": {
+   "id": "nissan-hardbody-d21",
+   "name": "Nissan Hardbody (D21)"
+  },
   "next": {
    "id": "nissan-frontier-d40",
    "name": "Nissan Frontier (D40)"

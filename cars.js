@@ -73689,6 +73689,96 @@ const CARS = [
     "match": []
   },
   {
+    "id": "nissan-hardbody-d21",
+    "family": null,
+    "name": "Nissan Hardbody (D21)",
+    "aka": ["Nissan Truck", "Nissan Pickup", "D21", "Nissan Navara"],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Smyrna, Tennessee; Hiratsuka, Japan)",
+    "country": "Japan / United States",
+    "years": "1986–1997",
+    "start": 1986,
+    "end": 1997,
+    "shop": null,
+    "body": "2-door compact pickup, regular or King Cab",
+    "engine": "2.4-liter inline-4",
+    "drive": "Rear-wheel drive or part-time 4WD",
+    "gearbox": "5-speed manual or 4-speed automatic",
+    "specsFor": "1997 Pickup, 2.4 regular cab 2WD",
+    "power": {
+      "hp": 134,
+      "note": "KA24E, with 154 lb-ft at 3,600 rpm. The 1986–1989 Z24i made 106",
+      "src": "https://www.kbb.com/nissan/regular-cab/1997/"
+    },
+    "weight": {
+      "na": "No factory curb weight sourced for the regular cab 2WD; the 4WD King Cab figure is in the version rows"
+    },
+    "zero60": {
+      "na": "No instrumented test sourced for this generation"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "combined": 20,
+      "city": 19,
+      "hwy": 23,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 1997 2.4 with the 5-speed manual, rear-wheel drive",
+      "src": "https://mpgbuddy.com/cars/nissan/truck-2wd/1997"
+    },
+    "built": {
+      "na": "Nissan published no US total"
+    },
+    "versions": [
+      {
+        "name": "XE King Cab 4WD",
+        "detail": "The common 4x4: 3,500 lb tow rating and 1,400 lb payload, at a cost of 4 mpg",
+        "weight": {
+          "kg": 1610,
+          "lb": 3550,
+          "note": "Curb, 1997 XE extended cab 4WD",
+          "src": "https://edmunds.com/nissan/truck/1997/extended-cab/st-11098/features-specs"
+        },
+        "mpg": {
+          "combined": 16,
+          "city": 15,
+          "hwy": 18,
+          "unit": "mpg",
+          "kind": "epa",
+          "src": "https://edmunds.com/nissan/truck/1997/extended-cab/st-11098/features-specs"
+        }
+      },
+      {
+        "name": "3.0 V6",
+        "detail": "The first V6 in a small Nissan truck sold here. VG30i with 145 hp to 1989, then VG30E with 153 hp. Dropped after 1995 rather than re-engineered for OBD-II",
+        "power": {
+          "hp": 153,
+          "note": "VG30E, 1990–1995",
+          "src": "https://tractors.fandom.com/wiki/Nissan_Hardbody_Truck"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": {
+      "name": "Nissan Frontier (D22)",
+      "id": "nissan-frontier-d22"
+    },
+    "quick": "The truck that gave the Frontier its surname. A 2.4-liter compact pickup sold on a flat, square bed and almost nothing else.",
+    "story": [
+      "Nissan introduced the D21 in mid-1986 to replace the Datsun 720, and the Hardbody name was never official here: the window sticker said Nissan Truck. It came as a regular cab or a King Cab, with a 6-foot or 7-foot bed, and in 4x2 or part-time 4x4. The base 2.4 made 106 hp as the Z24i, then 134 as the KA24E from 1990. A 3.0 V6 was the first six-cylinder Nissan put in a small truck in the US, and it was dropped after 1995 rather than re-engineered for OBD-II.",
+      "A 1997 regular cab started at $10,999 before options, about $23,100 in 2026 money, and returned 19 mpg city and 23 highway with the 5-speed. Nissan built the last one in 1997 and replaced it for 1998 with the D22, which took the Frontier name. The shape has outlived the truck: Nissan built a Hardbody Edition appearance package for the 2024 Frontier, borrowing the wheels and the decals."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A 1997 Nissan Hardbody regular cab, the final model year"
+    },
+    "guide": null,
+    "match": []
+  },
+  {
     "id": "nissan-frontier-d22",
     "family": null,
     "name": "Nissan Frontier (D22)",
@@ -73821,7 +73911,10 @@ const CARS = [
         }
       }
     ],
-    "predecessor": null,
+    "predecessor": {
+      "name": "Nissan Hardbody (D21)",
+      "id": "nissan-hardbody-d21"
+    },
     "successor": {
       "name": "Nissan Frontier (D40)",
       "id": "nissan-frontier-d40"

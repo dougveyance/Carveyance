@@ -43878,6 +43878,128 @@ const CARS_INDEX = [
   }
  },
  {
+  "id": "nissan-armada-ta60",
+  "name": "Nissan Armada (first generation)",
+  "aka": [
+   "Nissan Pathfinder Armada",
+   "Armada TA60",
+   "Armada WA60"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Japan)",
+  "years": "2004–2015",
+  "start": 2004,
+  "body": "4-door full-size SUV",
+  "engine": "5.6-liter V8",
+  "country": "United States",
+  "quick": "The American Armada before the Patrol connection: a Titan-framed full-size SUV built in Mississippi, sold for one year as the Pathfinder Armada, and the basis of the Infiniti QX56.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or four-wheel drive",
+  "gearbox": "5-speed automatic",
+  "specsFor": "2004 Armada SE rear-drive",
+  "guide": null,
+  "shop": null,
+  "hp": 305,
+  "kg": 2274,
+  "kgNote": "Curb, SE rear-drive",
+  "lbs": 5013,
+  "z60": {
+   "sec": 7.1,
+   "kind": "tested",
+   "note": "2004 SE, Motor Trend; quarter mile 15.34 sec at 88.6 mph"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 14,
+   "city": 12,
+   "hwy": 18,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2004 SE rear-drive"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": {
+   "id": "nissan-armada-y62",
+   "name": "Nissan Armada (second generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/nissan-armada-ta60.jpg?v=5159682f",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-armada-y62",
+  "name": "Nissan Armada (second generation)",
+  "aka": [
+   "Armada Y62",
+   "Armada Platinum Reserve",
+   "Nissan Patrol Y62"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Japan)",
+  "years": "2017–2024",
+  "start": 2017,
+  "body": "4-door full-size SUV",
+  "engine": "5.6-liter V8",
+  "country": "Japan",
+  "quick": "The Armada that became a Patrol: built in Japan on a boxed frame with independent suspension at both ends, and the last one sold in America with a naturally aspirated V8.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or four-wheel drive",
+  "gearbox": "7-speed automatic",
+  "specsFor": "2024 Armada Platinum 4WD",
+  "guide": {
+   "url": "/fitdrive/guides/nissan-armada/",
+   "title": "The Nissan Armada Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 400,
+  "kg": 2737,
+  "kgNote": "Curb, 2024 Platinum four-wheel drive",
+  "lbs": 6034,
+  "z60": {
+   "sec": 5.9,
+   "kind": "tested",
+   "note": "Car and Driver, 2017 Platinum 4WD; quarter mile 14.7 sec at 96 mph"
+  },
+  "top": {
+   "mph": 133,
+   "kind": "limited",
+   "note": "Governor limited; Car and Driver's tested figure for a 2017 Platinum 4WD"
+  },
+  "mpg": {
+   "combined": 16,
+   "city": 14,
+   "hwy": 19,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2024 Platinum rear-drive; 15 combined with four-wheel drive"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": "nissan-armada-ta60",
+   "name": "Nissan Armada (first generation)"
+  },
+  "next": {
+   "id": "nissan-armada-y63",
+   "name": "Nissan Armada (third generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/nissan-armada-y62.jpg?v=c579f1be",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
   "id": "nissan-armada-y63",
   "name": "Nissan Armada (third generation)",
   "aka": [
@@ -43900,7 +44022,10 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive or four-wheel drive",
   "gearbox": "9-speed automatic",
   "specsFor": "2026 Armada Platinum Reserve 4WD",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/nissan-armada/",
+   "title": "The Nissan Armada Buyer's Guide"
+  },
   "shop": null,
   "hp": 425,
   "kg": 2757,
@@ -43923,7 +44048,7 @@ const CARS_INDEX = [
   "built": null,
   "alongside": [],
   "prev": {
-   "id": null,
+   "id": "nissan-armada-y62",
    "name": "Nissan Armada (second generation)"
   },
   "next": null,

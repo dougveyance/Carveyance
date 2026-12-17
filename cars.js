@@ -73752,6 +73752,365 @@ const CARS = [
     "match": []
   },
   {
+    "id": "nissan-armada-ta60",
+    "family": null,
+    "name": "Nissan Armada (first generation)",
+    "aka": [
+      "Nissan Pathfinder Armada",
+      "Armada TA60",
+      "Armada WA60"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Japan)",
+    "country": "United States",
+    "years": "2004\u20132015",
+    "start": 2004,
+    "end": 2015,
+    "shop": null,
+    "body": "4-door full-size SUV",
+    "engine": "5.6-liter V8",
+    "drive": "Rear-wheel drive or four-wheel drive",
+    "gearbox": "5-speed automatic",
+    "specsFor": "2004 Armada SE rear-drive",
+    "power": {
+      "hp": 305,
+      "note": "VK56DE, with 385 lb-ft; rated 317 hp from the 2005 model year",
+      "src": "https://www.cars.com/research/nissan-armada-2004/specs"
+    },
+    "weight": {
+      "kg": 2274,
+      "lb": 5013,
+      "note": "Curb, SE rear-drive",
+      "src": "https://www.edmunds.com/nissan/armada/2004/features-specs"
+    },
+    "zero60": {
+      "sec": 7.1,
+      "kind": "tested",
+      "note": "2004 SE, Motor Trend; quarter mile 15.34 sec at 88.6 mph",
+      "src": "https://www.0-60specs.com/nissan-armada-0-60-times"
+    },
+    "top": {
+      "na": "Nissan never published one"
+    },
+    "mpg": {
+      "combined": 14,
+      "city": 12,
+      "hwy": 18,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2004 SE rear-drive",
+      "src": "https://www.edmunds.com/nissan/armada/2004/features-specs"
+    },
+    "built": {
+      "na": "Nissan doesn't publish a production total for this generation"
+    },
+    "versions": [
+      {
+        "name": "2004 SE and LE",
+        "detail": "The launch cars, rated at 9,100 lb of towing",
+        "power": {
+          "hp": 305,
+          "note": "VK56DE, with 385 lb-ft",
+          "src": "https://www.cars.com/research/nissan-armada-2004/specs"
+        },
+        "weight": {
+          "kg": 2417,
+          "lb": 5328,
+          "note": "Curb, four-wheel drive",
+          "src": "https://www.edmunds.com/nissan/armada/2004/features-specs"
+        },
+        "zero60": {
+          "sec": 7.1,
+          "kind": "tested",
+          "note": "2004 SE, Motor Trend",
+          "src": "https://www.0-60specs.com/nissan-armada-0-60-times"
+        },
+        "mpg": {
+          "combined": 14,
+          "city": 12,
+          "hwy": 17,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, four-wheel drive",
+          "src": "https://www.edmunds.com/nissan/armada/2004/features-specs"
+        }
+      },
+      {
+        "name": "2005\u20132010 SE, LE and SE Off-Road",
+        "detail": "The V8 rating rose to 317 hp; the tow figure fell with the SAE re-rating",
+        "power": {
+          "hp": 317,
+          "note": "VK56DE, with 385 lb-ft",
+          "src": "https://www.kbb.com/nissan/armada/2008/specs"
+        },
+        "weight": {
+          "kg": 2438,
+          "lb": 5374,
+          "note": "Curb, 2008 SE four-wheel drive",
+          "src": "https://www.cars.com/research/nissan-armada-2008/specs/291599/"
+        },
+        "zero60": {
+          "na": "No instrumented test sourced for these years"
+        },
+        "mpg": {
+          "combined": 14,
+          "city": 12,
+          "hwy": 17,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2008 LE",
+          "src": "https://www.cars.com/research/nissan-armada-2008/specs/291604/"
+        }
+      },
+      {
+        "name": "2011\u20132015 SV, SL and Platinum",
+        "detail": "The final years, after SE and Off-Road were dropped for a tidier ladder",
+        "power": {
+          "hp": 317,
+          "note": "VK56DE, with 385 lb-ft",
+          "src": "https://www.cars.com/research/nissan-armada-2015/specs/367683"
+        },
+        "weight": {
+          "kg": 2650,
+          "lb": 5841,
+          "note": "Curb, 2015 SL",
+          "src": "https://www.cars.com/research/nissan-armada-2015/specs/367683"
+        },
+        "zero60": {
+          "na": "No instrumented test sourced for these years"
+        },
+        "mpg": {
+          "combined": 14,
+          "city": 12,
+          "hwy": 18,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2015 SL",
+          "src": "https://www.cars.com/research/nissan-armada-2015/specs/367683"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": {
+      "name": "Nissan Armada (second generation)",
+      "id": "nissan-armada-y62"
+    },
+    "quick": "The American Armada before the Patrol connection: a Titan-framed full-size SUV built in Mississippi, sold for one year as the Pathfinder Armada, and the basis of the Infiniti QX56.",
+    "story": [
+      "Nissan showed the Armada at the 2003 New York show and put it on sale that fall, built in Canton, Mississippi on the Titan pickup's frame. It was the company's first serious answer to the Chevrolet Suburban and the Ford Expedition: eight seats, a 5.6-liter V8 making 305 hp, a 5-speed automatic and a 9,100-lb tow rating. For the 2004 model year only it wore the name Pathfinder Armada. Upstairs, the same vehicle was sold as the Infiniti QX56.",
+      "The V8 rating rose to 317 hp for 2005, and the headline tow figure fell over the following years as the industry moved to the SAE's standardized J2807 test. The 2011 model year retired the SE and Off-Road grades for an SV, SL and Platinum ladder. Production ran to 2015; there was no 2016 Armada in the United States, and when the name returned for 2017 it belonged to a completely different vehicle, built in Japan on the Patrol's architecture."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A 2011 Nissan Armada on a mountain road"
+    },
+    "match": []
+  },
+  {
+    "id": "nissan-armada-y62",
+    "family": null,
+    "name": "Nissan Armada (second generation)",
+    "aka": [
+      "Armada Y62",
+      "Armada Platinum Reserve",
+      "Nissan Patrol Y62"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Japan)",
+    "country": "Japan",
+    "years": "2017\u20132024",
+    "start": 2017,
+    "end": 2024,
+    "shop": null,
+    "body": "4-door full-size SUV",
+    "engine": "5.6-liter V8",
+    "drive": "Rear-wheel drive or four-wheel drive",
+    "gearbox": "7-speed automatic",
+    "specsFor": "2024 Armada Platinum 4WD",
+    "power": {
+      "hp": 400,
+      "note": "VK56VD, with 413 lb-ft on premium fuel; 390 hp and 394 lb-ft for 2017\u20132020",
+      "src": "https://www.kbb.com/nissan/armada/2024/specs"
+    },
+    "weight": {
+      "kg": 2737,
+      "lb": 6034,
+      "note": "Curb, 2024 Platinum four-wheel drive",
+      "src": "https://www.cars.com/research/nissan-armada-2024/specs/442099/"
+    },
+    "zero60": {
+      "sec": 5.9,
+      "kind": "tested",
+      "note": "Car and Driver, 2017 Platinum 4WD; quarter mile 14.7 sec at 96 mph",
+      "src": "https://news.yahoo.com/2017-nissan-armada-215300184.html"
+    },
+    "top": {
+      "mph": 133,
+      "kind": "limited",
+      "note": "Governor limited; Car and Driver's tested figure for a 2017 Platinum 4WD",
+      "src": "https://news.yahoo.com/2017-nissan-armada-215300184.html"
+    },
+    "mpg": {
+      "combined": 16,
+      "city": 14,
+      "hwy": 19,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2024 Platinum rear-drive; 15 combined with four-wheel drive",
+      "src": "https://www.edmunds.com/nissan/armada/2024/st-402018592/features-specs"
+    },
+    "built": {
+      "na": "Nissan doesn't publish a production total for this generation"
+    },
+    "versions": [
+      {
+        "name": "SV",
+        "detail": "The entry grade, and the full V8 for the least money",
+        "power": {
+          "hp": 400,
+          "note": "The same V8 across the 2021\u20132024 ladder",
+          "src": "https://www.kbb.com/nissan/armada/2024/specs"
+        },
+        "weight": {
+          "kg": 2569,
+          "lb": 5664,
+          "note": "Curb, 2024 SV rear-drive",
+          "src": "https://www.cars.com/research/nissan-armada-2024/specs"
+        },
+        "zero60": {
+          "sec": 5.9,
+          "kind": "tested",
+          "note": "The same drivetrain Car and Driver timed in a 2017 Platinum 4WD",
+          "src": "https://news.yahoo.com/2017-nissan-armada-215300184.html"
+        },
+        "mpg": {
+          "combined": 16,
+          "city": 14,
+          "hwy": 19,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, rear-drive",
+          "src": "https://www.edmunds.com/nissan/armada/2024/st-402018592/features-specs"
+        }
+      },
+      {
+        "name": "SL",
+        "detail": "Leather, a power liftgate and the grade we would shop first",
+        "power": {
+          "hp": 400,
+          "note": "The same V8 across the 2021\u20132024 ladder",
+          "src": "https://www.kbb.com/nissan/armada/2024/specs"
+        },
+        "weight": {
+          "kg": 2729,
+          "lb": 6016,
+          "note": "Curb, 2024 SL four-wheel drive",
+          "src": "https://www.cars.com/research/nissan-armada-2024/specs/442098/"
+        },
+        "zero60": {
+          "sec": 5.9,
+          "kind": "tested",
+          "note": "The same drivetrain Car and Driver timed in a 2017 Platinum 4WD",
+          "src": "https://news.yahoo.com/2017-nissan-armada-215300184.html"
+        },
+        "mpg": {
+          "combined": 15,
+          "city": 13,
+          "hwy": 18,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, four-wheel drive",
+          "src": "https://www.edmunds.com/nissan/armada/2024/st-402018592/features-specs"
+        }
+      },
+      {
+        "name": "Platinum",
+        "detail": "Quilted seating and the full convenience list; one-touch power third row from 2022",
+        "power": {
+          "hp": 400,
+          "note": "The same V8 across the 2021\u20132024 ladder",
+          "src": "https://www.kbb.com/nissan/armada/2024/specs"
+        },
+        "weight": {
+          "kg": 2737,
+          "lb": 6034,
+          "note": "Curb, 2024 Platinum four-wheel drive",
+          "src": "https://www.cars.com/research/nissan-armada-2024/specs/442099/"
+        },
+        "zero60": {
+          "sec": 5.9,
+          "kind": "tested",
+          "note": "Car and Driver, 2017 Platinum 4WD",
+          "src": "https://news.yahoo.com/2017-nissan-armada-215300184.html"
+        },
+        "mpg": {
+          "combined": 15,
+          "city": 13,
+          "hwy": 18,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, four-wheel drive",
+          "src": "https://www.edmunds.com/nissan/armada/2024/st-402018592/features-specs"
+        }
+      },
+      {
+        "name": "Platinum Reserve (2018\u20132020)",
+        "detail": "A pre-facelift luxury grade: materials, wheels and trim, not a stronger engine",
+        "power": {
+          "hp": 390,
+          "note": "The 2017\u20132020 V8, with 394 lb-ft",
+          "src": "https://www.cars.com/research/nissan-armada-2017"
+        },
+        "weight": {
+          "kg": 2681,
+          "lb": 5910,
+          "note": "Curb, as weighed by Car and Driver on a 2017 Platinum 4WD",
+          "src": "https://news.yahoo.com/2017-nissan-armada-215300184.html"
+        },
+        "zero60": {
+          "sec": 5.9,
+          "kind": "tested",
+          "note": "Car and Driver, 2017 Platinum 4WD",
+          "src": "https://news.yahoo.com/2017-nissan-armada-215300184.html"
+        },
+        "mpg": {
+          "combined": 15,
+          "city": 13,
+          "hwy": 18,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, four-wheel drive",
+          "src": "https://news.yahoo.com/2017-nissan-armada-215300184.html"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Nissan Armada (first generation)",
+      "id": "nissan-armada-ta60"
+    },
+    "successor": {
+      "name": "Nissan Armada (third generation)",
+      "id": "nissan-armada-y63"
+    },
+    "quick": "The Armada that became a Patrol: built in Japan on a boxed frame with independent suspension at both ends, and the last one sold in America with a naturally aspirated V8.",
+    "story": [
+      "For the 2017 model year Nissan stopped building the Armada in Mississippi and started shipping it from Kyushu, moving the name onto the Y62 Patrol's architecture. The change brought a fully boxed frame, independent front and rear suspension, a direct-injected 5.6-liter V8 making 390 hp and 394 lb-ft, and a 7-speed automatic in place of the old 5-speed. Nissan quoted 8,500 lb of towing when properly equipped. Car and Driver timed a Platinum 4WD to 60 mph in 5.9 seconds.",
+      "The 2021 facelift was substantial: new nose and lights, a standard 12.3-inch center screen, wireless Apple CarPlay, a broader safety package, an available integrated trailer brake controller, and a V8 rated at up to 400 hp and 413 lb-ft on premium fuel. The entry-level S grade arrived late in 2021 and left again for 2024, which was the last V8 year. The replacement, unveiled in September 2024, dropped to a twin-turbo V6."
+    ],
+    "articles": [],
+    "guide": {
+      "url": "/fitdrive/guides/nissan-armada/",
+      "title": "The Nissan Armada Buyer's Guide",
+      "blurb": "All three eras, the PRO-4X and NISMO specialists, the trim ladder year by year, the towing arithmetic and a used checklist with all four recall campaigns, in 7 chapters."
+    },
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A 2017 Nissan Armada beside a coastal lagoon"
+    },
+    "match": []
+  },
+  {
     "id": "nissan-armada-y63",
     "family": null,
     "name": "Nissan Armada (third generation)",
@@ -73843,19 +74202,30 @@ const CARS = [
       "name": "NISMO",
       "detail": "The first NISMO sold in North America; $79,530",
       "power": {
-       "na": "No separate output figure sourced for this version"
+       "hp": 460,
+       "note": "A tuned VR35DDTT on premium fuel, with 516 lb-ft",
+       "src": "https://usa.nissannews.com/en-US/releases/2026-nissan-armada-nismo-press-kit"
       },
       "weight": {
-       "kg": 2757,
-       "lb": 6078,
-       "note": "The published figure is for the body; no separate figure by version",
-       "src": "https://www.edmunds.com/nissan/armada/2026/features-specs/"
+       "kg": 2768,
+       "lb": 6102,
+       "note": "Curb, NISMO four-wheel drive",
+       "src": "https://www.motor1.com/reviews/798744/nissan-armada-nismo-review/"
       },
       "zero60": {
-       "na": "No instrumented test sourced for this version"
+       "sec": 6.2,
+       "kind": "claimed",
+       "note": "Nissan's figure; no independent instrumented test published",
+       "src": "https://www.motor1.com/reviews/798744/nissan-armada-nismo-review/"
       },
       "mpg": {
-       "na": "No EPA rating sourced for this version"
+       "combined": 17,
+       "city": 16,
+       "hwy": 19,
+       "unit": "mpg",
+       "kind": "epa",
+       "note": "EPA, NISMO four-wheel drive",
+       "src": "https://www.motor1.com/reviews/798744/nissan-armada-nismo-review/"
       }
      },
      {
@@ -73891,7 +74261,7 @@ const CARS = [
     ],
     "predecessor": {
       "name": "Nissan Armada (second generation)",
-      "id": null
+      "id": "nissan-armada-y62"
     },
     "successor": null,
     "quick": "The third-generation Armada, Nissan's twin-turbo full-size SUV, and the global Patrol under another name; for 2027 its off-road version brings the Patrol badge back to the US.",
@@ -73900,6 +74270,11 @@ const CARS = [
       "For 2027, Nissan has put the Patrol name on the off-road PRO-4X. The Patrol has been sold almost continuously since 1951, including in the US until 1969, and the Armada Patrol PRO-4X adds NISMO rock sliders and a roof rack, at $81,265 with delivery; production started in November 2026. US Armada sales were 17,465 in 2025. The gray Armada Patrol in the photo, with a roof basket, sat on Nissan's stand at the 2026 Los Angeles Auto Show."
     ],
     "articles": [],
+    "guide": {
+      "url": "/fitdrive/guides/nissan-armada/",
+      "title": "The Nissan Armada Buyer's Guide",
+      "blurb": "All three eras, the PRO-4X and NISMO specialists, the trim ladder year by year, the towing arithmetic and a used checklist with all four recall campaigns, in 7 chapters."
+    },
     "photo": {
       "credit": "Carveyance",
       "caption": "A gray 2027 Armada Patrol PRO-4X at the 2026 Los Angeles Auto Show"

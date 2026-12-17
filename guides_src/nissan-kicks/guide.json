@@ -1,0 +1,107 @@
+{
+  "id": "nissan-kicks",
+  "make": "Nissan",
+  "model": "Kicks",
+  "years": "2018–2026",
+  "byline": "Douglas James",
+  "published": "2026-12-17",
+  "updated": "2026-12-17",
+  "cars": ["nissan-kicks-1st-gen", "nissan-kicks-2nd-gen"],
+  "chapters": ["2025-2026", "awd-and-cargo", "2021-2024", "2018-2020", "kicks-play", "engine-and-cvt", "used-checklist"],
+  "series": {
+    "p16": { "name": "1.6 four, 2018–2024 and the Play", "color": "#9aa5b1" },
+    "p20": { "name": "2.0 four, 2025 on", "color": "#2E6E96" },
+    "m16": { "name": "1.6 front-drive", "color": "#9aa5b1" },
+    "m20f": { "name": "2.0 front-drive", "color": "#2E6E96" },
+    "m20a": { "name": "2.0 all-wheel drive", "color": "#e05c2a" },
+    "c1f": { "name": "2025 on, S and SV front-drive", "color": "#2E6E96" },
+    "c1s": { "name": "2025 on, SR front-drive", "color": "#5b7f99" },
+    "c1a": { "name": "2025 on, all-wheel drive", "color": "#e05c2a" },
+    "w24": { "name": "2024 S", "color": "#9aa5b1" },
+    "w25f": { "name": "2025 S front-drive", "color": "#2E6E96" },
+    "w25a": { "name": "2025 SR all-wheel drive", "color": "#e05c2a" }
+  },
+  "charts": {
+    "power": {
+      "n": 1,
+      "title": "Nineteen horsepower, 7 years apart",
+      "sub": "Every US Kicks built from 2018 to 2024, and the 2025 Kicks Play, used the same 1.6-liter four. The redesign brought the first and only change.",
+      "source": "Nissan press kits",
+      "bars": [
+        ["p16", 122, "122 hp"],
+        ["p20", 141, "141 hp"]
+      ]
+    },
+    "mpg": {
+      "n": 2,
+      "title": "The old one is still the efficient one",
+      "sub": "EPA combined. The 1.6-liter car that nobody called sophisticated remains the most economical Kicks Nissan has sold here.",
+      "source": "EPA and Nissan figures",
+      "bars": [
+        ["m20a", 30, "30 mpg"],
+        ["m20f", 31, "31 mpg"],
+        ["m16", 33, "33 mpg"]
+      ]
+    },
+    "cargo": {
+      "n": 3,
+      "title": "What all-wheel drive costs you in the back",
+      "sub": "Cubic feet behind the rear seat on the redesigned car. The hardware has to live somewhere, and it lives under the load floor.",
+      "source": "Nissan published specifications",
+      "bars": [
+        ["c1a", 23.9, "23.9 cu ft"],
+        ["c1s", 29.2, "29.2 cu ft"],
+        ["c1f", 30.0, "30.0 cu ft"]
+      ]
+    },
+    "weight": {
+      "n": 4,
+      "title": "The price of growing up",
+      "sub": "Factory curb weights in pounds. The heaviest redesigned Kicks carries 623 more than the lightest car it replaced.",
+      "source": "Nissan published specifications",
+      "bars": [
+        ["w24", 2629, "2,629 lb"],
+        ["w25f", 2987, "2,987 lb"],
+        ["w25a", 3252, "3,252 lb"]
+      ]
+    }
+  },
+  "photos": {
+    "hub-hero":   { "credit": "Nissan", "alt": "A gray second-generation Nissan Kicks SR with a red roof, parked above the ocean" },
+    "ch1-hero":   { "credit": "Nissan", "alt": "A gray 2026 Nissan Kicks on the move, seen from the front three-quarter" },
+    "ch1-rear":   { "credit": "Nissan", "alt": "A gray 2026 Nissan Kicks driving past palm trees, seen from the rear three-quarter" },
+    "ch1-screen": { "credit": "Nissan", "alt": "The 12.3-inch touchscreen in a Nissan Kicks, with physical climate dials below it" },
+    "ch2-hero":   { "credit": "Nissan", "alt": "The SR AWD badge on the tailgate of a Nissan Kicks" },
+    "ch2-box":    { "credit": "Nissan", "alt": "A large cardboard box loaded through the open tailgate of a white Nissan Kicks" },
+    "ch2-folded": { "credit": "Nissan", "alt": "The cargo bay of a blue Nissan Kicks with the rear seats folded flat" },
+    "ch2-bags":   { "credit": "Nissan", "alt": "Luggage and bags loaded in the cargo bay of a white Nissan Kicks" },
+    "ch6-hero":   { "credit": "Nissan", "alt": "A gray Nissan Kicks driving on an open road lined with palm trees" },
+    "ch7-hero":   { "credit": "Nissan", "alt": "The front seats of a Nissan Kicks SR, with a Bose badge on the headrest" },
+    "ch7-wheel":  { "credit": "Nissan", "alt": "A large alloy wheel and low-profile tire on a Nissan Kicks" },
+    "ch7-shift":  { "credit": "Nissan", "alt": "The shifter and center console of a Nissan Kicks SR, with orange trim" },
+    "ch7-seat":   { "credit": "Nissan", "alt": "The rear seat and cargo release of a Nissan Kicks" },
+    "score-1": { "alt": "Carveyance scorecard: 2018–2020 1.6L front-drive scores 7.0 out of 10" },
+    "score-2": { "alt": "Carveyance scorecard: 2021–2024 1.6L front-drive scores 7.2 out of 10" },
+    "score-3": { "alt": "Carveyance scorecard: 2025–2026 2.0L front-drive scores 7.4 out of 10" },
+    "score-4": { "alt": "Carveyance scorecard: 2025–2026 2.0L all-wheel drive scores 7.3 out of 10" },
+    "score-5": { "alt": "Carveyance scorecard: 2025 Kicks Play 1.6L front-drive scores 7.0 out of 10" }
+  },
+  "find": {
+    "picker": [
+      { "model": "Kicks", "years": "2025–2026", "ch": "2025-2026" },
+      { "model": "Kicks", "years": "2021–2024", "ch": "2021-2024" },
+      { "model": "Kicks", "years": "2018–2020", "ch": "2018-2020" },
+      { "model": "Kicks Play", "years": "2025", "ch": "kicks-play" }
+    ],
+    "terms": {
+      "": ["Kicks", "Nissan Kicks", "subcompact crossover", "small SUV", "cheap crossover", "city crossover"],
+      "2025-2026": ["2025 Kicks", "2026 Kicks", "second generation Kicks", "141 hp", "12.3-inch screen", "Kicks redesign", "Cold Weather Package"],
+      "awd-and-cargo": ["Kicks AWD", "Kicks all-wheel drive", "Kicks cargo space", "23.9 cubic feet", "Snow mode", "Kicks ground clearance"],
+      "2021-2024": ["2021 Kicks", "2022 Kicks", "2023 Kicks", "2024 Kicks", "Kicks facelift", "Kicks SV", "Kicks SR", "Bose headrest"],
+      "2018-2020": ["2018 Kicks", "2019 Kicks", "2020 Kicks", "Safety Shield 360", "19V654", "25.3 cubic feet"],
+      "kicks-play": ["Kicks Play", "2025 Kicks Play", "carryover Kicks", "Kicks Play S", "old Kicks"],
+      "engine-and-cvt": ["Kicks CVT", "HR16DE", "MR20DD", "Xtronic", "122 hp", "141 hp", "Kicks 0-60"],
+      "used-checklist": ["used Kicks", "Kicks recalls", "26V331", "26V023", "26V145", "24V969", "25V324", "Kicks prices", "Kicks trims"]
+    }
+  }
+}

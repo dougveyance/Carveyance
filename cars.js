@@ -75586,6 +75586,104 @@ const CARS = [
     "match": []
   },
   {
+    "id": "nissan-kicks-1st-gen",
+    "family": null,
+    "name": "Nissan Kicks (first generation)",
+    "aka": ["Kicks Play"],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Aguascalientes, Mexico)",
+    "country": "Japan / Mexico",
+    "years": "2018–2025",
+    "start": 2018,
+    "end": 2025,
+    "shop": null,
+    "body": "4-door small SUV",
+    "engine": "1.6-liter inline-4",
+    "drive": "Front-wheel drive",
+    "gearbox": "CVT",
+    "specsFor": "2024 Kicks S",
+    "power": {
+      "hp": 122,
+      "note": "With 114 lb-ft. Every US car of this generation used it, including the 2025 Kicks Play",
+      "src": "https://usa.nissannews.com/en-US/releases/2024-nissan-kicks-press-kit"
+    },
+    "weight": {
+      "kg": 1192,
+      "lb": 2629,
+      "note": "Curb, 2024 S. The 2018 S was 2,639 lb",
+      "src": "https://usa.nissannews.com/en-US/releases/2024-nissan-kicks-press-kit"
+    },
+    "zero60": {
+      "na": "No instrumented test sourced for this generation"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "combined": 33,
+      "city": 31,
+      "hwy": 36,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, unchanged across every year and grade of this generation",
+      "src": "https://www.fueleconomy.gov/feg/bymodel/2024_Nissan_Kicks.shtml"
+    },
+    "built": {
+      "na": "No US or worldwide production total sourced for this generation"
+    },
+    "versions": [
+      {
+        "name": "S",
+        "detail": "The base car. From $17,990 in 2018, about $24,100 in 2026 money"
+      },
+      {
+        "name": "SV",
+        "detail": "The sensible one: 17-inch wheels, roof rails, the larger screen from 2021, keyless entry and intelligent cruise control",
+        "weight": {
+          "kg": 1216,
+          "lb": 2681,
+          "note": "Curb, 2024 SV",
+          "src": "https://usa.nissannews.com/en-US/releases/2024-nissan-kicks-press-kit"
+        }
+      },
+      {
+        "name": "SR",
+        "detail": "Exterior detailing, upgraded lighting and available Bose audio with speakers in the front headrests. Same 122 hp as the S",
+        "weight": {
+          "kg": 1235,
+          "lb": 2724,
+          "note": "Curb, 2024 SR",
+          "src": "https://usa.nissannews.com/en-US/releases/2024-nissan-kicks-press-kit"
+        }
+      },
+      {
+        "name": "Kicks Play",
+        "detail": "2025 only, S trim only. The outgoing car sold for one extra year alongside its own replacement, at $21,520 before destination — $310 less than the redesigned Kicks S",
+        "weight": {
+          "na": "Nissan published no separate curb weight for the Kicks Play"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": {
+      "name": "Nissan Kicks (second generation)",
+      "id": "nissan-kicks-2nd-gen"
+    },
+    "quick": "The Kicks that never pretended: 122 hp, a CVT, front-wheel drive only, 33 mpg, and no all-wheel-drive version at any price in 8 years.",
+    "story": [
+      "The Kicks reached the US for 2018 at $17,990 before destination, about $24,100 in 2026 money, built in Aguascalientes alongside the Sentra and Versa. It looked like a small SUV and was mechanically much closer to a tall hatchback: a 122-hp 1.6-liter 4-cylinder, a CVT, front-wheel drive, and 25.3 cubic feet behind the rear seat. No US car of this generation was ever offered with all-wheel drive.",
+      "Nissan made Safety Shield 360 standard for 2020 and facelifted the car for 2021 with a wider nose, a new interior and standard Apple CarPlay and Android Auto, leaving the engine and the 33-mpg EPA rating alone. When the redesign arrived for 2025, the old car stayed on for one more year as the Kicks Play, S trim only, before ending after 8 model years."
+    ],
+    "articles": [],
+    "photo": null,
+    "guide": {
+      "url": "/fitdrive/guides/nissan-kicks/2018-2020/",
+      "title": "The Nissan Kicks Buyer's Guide",
+      "blurb": "Both generations, the one-year Kicks Play, the CVT that decides whether a used one is a bargain, and the 6 cubic feet all-wheel drive costs."
+    },
+    "match": []
+  },
+  {
     "id": "nissan-kicks-2nd-gen",
     "family": null,
     "name": "Nissan Kicks (second generation)",
@@ -75595,8 +75693,8 @@ const CARS = [
     "make": "Nissan",
     "maker": "Nissan Motor Company (Aguascalientes, Mexico)",
     "country": "Japan / Mexico",
-    "years": "2024–present",
-    "start": 2024,
+    "years": "2025–present",
+    "start": 2025,
     "end": null,
     "shop": null,
     "body": "4-door small SUV",
@@ -75696,7 +75794,7 @@ const CARS = [
     ],
     "predecessor": {
       "name": "Nissan Kicks (first generation)",
-      "id": null
+      "id": "nissan-kicks-1st-gen"
     },
     "successor": null,
     "quick": "The second-generation Kicks, Nissan's smallest SUV in the US, with a 2.0-liter engine and, for the first time outside Japan, all-wheel drive.",
@@ -75708,6 +75806,11 @@ const CARS = [
     "photo": {
       "credit": "Carveyance",
       "caption": "A white 2027 Kicks Rock Creek at the 2026 Los Angeles Auto Show"
+    },
+    "guide": {
+      "url": "/fitdrive/guides/nissan-kicks/2025-2026/",
+      "title": "The Nissan Kicks Buyer's Guide",
+      "blurb": "Both generations, the one-year Kicks Play, the CVT that decides whether a used one is a bargain, and the 6 cubic feet all-wheel drive costs."
     },
     "match": []
   },

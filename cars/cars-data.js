@@ -44760,6 +44760,55 @@ const CARS_INDEX = [
   }
  },
  {
+  "id": "nissan-kicks-1st-gen",
+  "name": "Nissan Kicks (first generation)",
+  "aka": [
+   "Kicks Play"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Aguascalientes, Mexico)",
+  "years": "2018–2025",
+  "start": 2018,
+  "body": "4-door small SUV",
+  "engine": "1.6-liter inline-4",
+  "country": "Japan / Mexico",
+  "quick": "The Kicks that never pretended: 122 hp, a CVT, front-wheel drive only, 33 mpg, and no all-wheel-drive version at any price in 8 years.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "CVT",
+  "specsFor": "2024 Kicks S",
+  "guide": {
+   "url": "/fitdrive/guides/nissan-kicks/2018-2020/",
+   "title": "The Nissan Kicks Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 122,
+  "kg": 1192,
+  "kgNote": "Curb, 2024 S. The 2018 S was 2,639 lb",
+  "lbs": 2629,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 33,
+   "city": 31,
+   "hwy": 36,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, unchanged across every year and grade of this generation"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": {
+   "id": "nissan-kicks-2nd-gen",
+   "name": "Nissan Kicks (second generation)"
+  },
+  "photo": null
+ },
+ {
   "id": "nissan-kicks-2nd-gen",
   "name": "Nissan Kicks (second generation)",
   "aka": [
@@ -44767,8 +44816,8 @@ const CARS_INDEX = [
   ],
   "make": "Nissan",
   "maker": "Nissan Motor Company (Aguascalientes, Mexico)",
-  "years": "2024–present",
-  "start": 2024,
+  "years": "2025–present",
+  "start": 2025,
   "body": "4-door small SUV",
   "engine": "2.0-liter inline-4",
   "country": "Japan / Mexico",
@@ -44780,7 +44829,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive or all-wheel drive",
   "gearbox": "CVT",
   "specsFor": "2026 Kicks SV FWD",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/nissan-kicks/2025-2026/",
+   "title": "The Nissan Kicks Buyer's Guide"
+  },
   "shop": null,
   "hp": 141,
   "kg": 1372,
@@ -44807,7 +44859,7 @@ const CARS_INDEX = [
   },
   "alongside": [],
   "prev": {
-   "id": null,
+   "id": "nissan-kicks-1st-gen",
    "name": "Nissan Kicks (first generation)"
   },
   "next": null,

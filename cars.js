@@ -74992,6 +74992,92 @@ const CARS = [
     "match": []
   },
   {
+    "id": "nissan-pathfinder-r52",
+    "family": null,
+    "name": "Nissan Pathfinder (R52)",
+    "aka": ["Pathfinder fourth generation", "Pathfinder Rock Creek Edition"],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company",
+    "country": "Japan / United States",
+    "years": "2013–2020",
+    "start": 2013,
+    "end": 2020,
+    "shop": null,
+    "body": "4-door 3-row SUV",
+    "engine": "3.5-liter V6",
+    "drive": "Front-wheel drive or four-wheel drive",
+    "gearbox": "Xtronic CVT",
+    "specsFor": "2020 Pathfinder, front-wheel drive",
+    "power": {
+      "hp": 284,
+      "note": "With 259 lb-ft. The 2017 refresh added direct injection and raised output from 260 hp",
+      "src": "https://usa.nissannews.com/en-US/releases/us-2020-nissan-pathfinder-press-kit"
+    },
+    "weight": {
+      "na": "Nissan's figures vary by trim and drive layout; no single curb weight applies to the generation"
+    },
+    "zero60": {
+      "na": "No instrumented test for this configuration published"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "combined": 23,
+      "city": 20,
+      "hwy": 27,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2020 front-wheel drive. Most four-wheel-drive versions are 19/26/22; Platinum 4WD is 21 combined",
+      "src": "https://usa.nissannews.com/en-US/releases/us-2020-nissan-pathfinder-press-kit"
+    },
+    "built": {
+      "na": "Nissan doesn't publish a total for this generation"
+    },
+    "versions": [
+      {
+        "name": "Rock Creek Edition",
+        "detail": "2019–2020, on SV and SL: black trim, dark accents, unique upholstery and a standard tow hitch and harness. No mechanical change — the later Rock Creek grade is a different thing entirely",
+        "power": {
+          "hp": 284,
+          "note": "An appearance and equipment package on the standard drivetrain",
+          "src": "https://usa.nissannews.com/en-US/releases/us-2020-nissan-pathfinder-press-kit"
+        },
+        "weight": { "na": "Nissan hasn't published a figure for the package" },
+        "zero60": { "na": "No instrumented test published" },
+        "mpg": {
+          "combined": 23,
+          "city": 20,
+          "hwy": 27,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "An appearance and equipment package on the standard drivetrain",
+          "src": "https://usa.nissannews.com/en-US/releases/us-2020-nissan-pathfinder-press-kit"
+        }
+      }
+    ],
+    "successor": {
+      "name": "Nissan Pathfinder (R53)",
+      "id": "nissan-pathfinder-r53"
+    },
+    "quick": "The Pathfinder that gave up its truck frame: a 284-hp V6 through an Xtronic CVT, 7 seats and up to 6,000 lb of towing — the cheap three-row whose transmission decides whether it is a bargain.",
+    "story": [
+      "The fourth-generation Pathfinder dropped the body-on-frame architecture of its predecessors for a unibody crossover platform, and the 2017 refresh was the version that mattered. Nissan gave the 3.5-liter V6 direct injection and revised internals, raising output from 260 hp to 284 with 259 lb-ft, reshaped both ends, and strengthened the structure around the hitch to support an advertised 6,000 lb of towing when properly equipped. Seven seats were standard, with a second row that slid and tipped for third-row access.",
+      "Its lasting used-market question is the Xtronic CVT. Nissan's 2022 dealer bulletin extended coverage on eligible 2015–2018 Pathfinders from 60 months or 60,000 miles to 84 months or 84,000 miles, requiring dealer verification by VIN and noting that exceptions apply; by late 2026 most of these cars have passed those limits. Certain 2017–2019 vehicles also fall under ABS-actuator recalls 18V601 and 19V807, concerning brake-fluid leakage onto a circuit board and a short and fire risk. Nissan skipped the 2021 US model year entirely and launched the replacement as a 2022."
+    ],
+    "articles": [],
+    "guide": {
+      "url": "/fitdrive/guides/nissan-pathfinder/",
+      "title": "The Nissan Pathfinder Buyer's Guide",
+      "blurb": "Both generations, the two completely different Rock Creeks, what 6,000 lb of towing actually requires, and a used checklist with all 9 recall campaigns, in 7 chapters."
+    },
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A dark green Pathfinder Rock Creek Edition, the 2019–2020 appearance package"
+    },
+    "match": []
+  },
+  {
     "id": "nissan-pathfinder-r53",
     "family": null,
     "name": "Nissan Pathfinder (R53)",
@@ -75001,8 +75087,8 @@ const CARS = [
     "make": "Nissan",
     "maker": "Nissan Motor Company",
     "country": "Japan / United States",
-    "years": "2021–present",
-    "start": 2021,
+    "years": "2022–present",
+    "start": 2022,
     "end": null,
     "shop": null,
     "body": "4-door 3-row SUV",
@@ -75083,15 +75169,20 @@ const CARS = [
     ],
     "predecessor": {
       "name": "Nissan Pathfinder (R52)",
-      "id": null
+      "id": "nissan-pathfinder-r52"
     },
     "successor": null,
-    "quick": "The fifth-generation Pathfinder, a 3-row family SUV that dropped the CVT for a 9-speed automatic in 2021 and was refreshed for 2026.",
+    "quick": "The fifth-generation Pathfinder, a 3-row family SUV that dropped the CVT for a 9-speed automatic and was refreshed for 2026. Nissan skipped the 2021 US model year, so it arrived as a 2022.",
     "story": [
       "The Pathfinder began as a 2-door, body-on-frame SUV for the 1987 US model year. The fifth generation was unveiled on February 4, 2021, and Nissan skipped the 2021 model year to launch it as a 2022 model. Its 3.5-liter V6 still makes 284 hp and 259 lb-ft, but a 9-speed automatic replaced the CVT, and the off-road Rock Creek arrived for 2023.",
-      "A facelift unveiled on November 13, 2025, brought new front and rear ends, a bigger grille and a 12.3-inch touchscreen in every version. Sales have grown every year since 2022, to 101,598 in the US in 2025. A 2026 Pathfinder S starts at $37,500. The red Pathfinder in the photo, wearing the 2026 face, sat on Nissan's stand at the 2026 Los Angeles Auto Show."
+      "A facelift unveiled on November 13, 2025, brought new front and rear ends, a bigger grille and a 12.3-inch touchscreen in every version. Sales have grown every year since 2022, to 101,598 in the US in 2025. There is no S grade for 2026: Nissan's lineup is SV, Rock Creek, SL and Platinum, with the SV 2WD listed at $39,990 before destination. The red Pathfinder in the photo, wearing the 2026 face, sat on Nissan's stand at the 2026 Los Angeles Auto Show."
     ],
     "articles": [],
+    "guide": {
+      "url": "/fitdrive/guides/nissan-pathfinder/",
+      "title": "The Nissan Pathfinder Buyer's Guide",
+      "blurb": "Both generations, the two completely different Rock Creeks, what 6,000 lb of towing actually requires, and a used checklist with all 9 recall campaigns, in 7 chapters."
+    },
     "photo": {
       "credit": "Carveyance",
       "caption": "A red 2026 Pathfinder at the 2026 Los Angeles Auto Show"

@@ -44409,6 +44409,60 @@ const CARS_INDEX = [
   }
  },
  {
+  "id": "nissan-pathfinder-r52",
+  "name": "Nissan Pathfinder (R52)",
+  "aka": [
+   "Pathfinder fourth generation",
+   "Pathfinder Rock Creek Edition"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company",
+  "years": "2013–2020",
+  "start": 2013,
+  "body": "4-door 3-row SUV",
+  "engine": "3.5-liter V6",
+  "country": "Japan / United States",
+  "quick": "The Pathfinder that gave up its truck frame: a 284-hp V6 through an Xtronic CVT, 7 seats and up to 6,000 lb of towing — the cheap three-row whose transmission decides whether it is a bargain.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or four-wheel drive",
+  "gearbox": "Xtronic CVT",
+  "specsFor": "2020 Pathfinder, front-wheel drive",
+  "guide": {
+   "url": "/fitdrive/guides/nissan-pathfinder/",
+   "title": "The Nissan Pathfinder Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 284,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 23,
+   "city": 20,
+   "hwy": 27,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2020 front-wheel drive. Most four-wheel-drive versions are 19/26/22; Platinum 4WD is 21 combined"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": {
+   "id": "nissan-pathfinder-r53",
+   "name": "Nissan Pathfinder (R53)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/nissan-pathfinder-r52.jpg?v=e0898be8",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
   "id": "nissan-pathfinder-r53",
   "name": "Nissan Pathfinder (R53)",
   "aka": [
@@ -44416,12 +44470,12 @@ const CARS_INDEX = [
   ],
   "make": "Nissan",
   "maker": "Nissan Motor Company",
-  "years": "2021–present",
-  "start": 2021,
+  "years": "2022–present",
+  "start": 2022,
   "body": "4-door 3-row SUV",
   "engine": "3.5-liter V6",
   "country": "Japan / United States",
-  "quick": "The fifth-generation Pathfinder, a 3-row family SUV that dropped the CVT for a 9-speed automatic in 2021 and was refreshed for 2026.",
+  "quick": "The fifth-generation Pathfinder, a 3-row family SUV that dropped the CVT for a 9-speed automatic and was refreshed for 2026. Nissan skipped the 2021 US model year, so it arrived as a 2022.",
   "articles": [],
   "latest": "",
   "ownDates": [],
@@ -44429,7 +44483,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive or four-wheel drive",
   "gearbox": "9-speed automatic",
   "specsFor": "2026 Pathfinder Platinum 4WD",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/nissan-pathfinder/",
+   "title": "The Nissan Pathfinder Buyer's Guide"
+  },
   "shop": null,
   "hp": 284,
   "kg": 2105,
@@ -44456,7 +44513,7 @@ const CARS_INDEX = [
   },
   "alongside": [],
   "prev": {
-   "id": null,
+   "id": "nissan-pathfinder-r52",
    "name": "Nissan Pathfinder (R52)"
   },
   "next": null,

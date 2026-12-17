@@ -1,0 +1,345 @@
+{
+  "id": "nissan-pathfinder",
+  "make": "Nissan",
+  "model": "Pathfinder",
+  "years": "2017–2026",
+  "byline": "Douglas James",
+  "published": "2026-12-17",
+  "updated": "2026-12-17",
+  "cars": [
+    "nissan-pathfinder-r52",
+    "nissan-pathfinder-r53"
+  ],
+  "shop": {
+    "cargurus": "d2196"
+  },
+  "chapters": [
+    "2026",
+    "2023-2025",
+    "2022",
+    "rock-creek",
+    "2017-2020",
+    "towing-and-seats",
+    "used-checklist"
+  ],
+  "series": {
+    "svfwd": {
+      "name": "2026 SV / SL, front-drive",
+      "color": "#2E6E96"
+    },
+    "sv4wd": {
+      "name": "2026 SV / SL, 4WD",
+      "color": "#2E6E96"
+    },
+    "plat": {
+      "name": "2026 Platinum 4WD",
+      "color": "#5b7f99"
+    },
+    "rc": {
+      "name": "2026 Rock Creek 4WD",
+      "color": "#e05c2a"
+    },
+    "r52f": {
+      "name": "2020 R52, front-drive",
+      "color": "#9aa5b1"
+    },
+    "r524": {
+      "name": "2020 R52, 4WD",
+      "color": "#9aa5b1"
+    },
+    "std": {
+      "name": "Standard rating",
+      "color": "#9aa5b1"
+    },
+    "equip": {
+      "name": "Properly equipped",
+      "color": "#2E6E96"
+    },
+    "row3": {
+      "name": "Behind the third row",
+      "color": "#9aa5b1"
+    },
+    "row2": {
+      "name": "Third row folded",
+      "color": "#5b7f99"
+    },
+    "flat": {
+      "name": "Both rear rows folded",
+      "color": "#2E6E96"
+    },
+    "p284": {
+      "name": "SV / SL / Platinum",
+      "color": "#2E6E96"
+    },
+    "p295": {
+      "name": "Rock Creek, premium fuel",
+      "color": "#e05c2a"
+    }
+  },
+  "charts": {
+    "mpg": {
+      "n": 1,
+      "title": "The price of the rugged look",
+      "sub": "EPA combined. Rock Creek's all-terrain tires and suspension cost 2 mpg against the road-focused trims — about 62 gallons a year at 15,000 miles.",
+      "source": "Nissan 2020 and 2026 press kits",
+      "bars": [
+        [
+          "rc",
+          21,
+          "21 mpg"
+        ],
+        [
+          "r524",
+          22,
+          "22 mpg"
+        ],
+        [
+          "plat",
+          22,
+          "22 mpg"
+        ],
+        [
+          "r52f",
+          23,
+          "23 mpg"
+        ],
+        [
+          "sv4wd",
+          23,
+          "23 mpg"
+        ],
+        [
+          "svfwd",
+          23,
+          "23 mpg"
+        ]
+      ]
+    },
+    "tow": {
+      "n": 2,
+      "title": "6,000 lb is a conditional number",
+      "sub": "On the R53 many S, SV and SL versions are rated 3,500 lb. Rock Creek and Platinum carry the maximum as standard; SV and SL reach it only with the premium towing equipment.",
+      "source": "Nissan press kits and towing guide",
+      "bars": [
+        [
+          "std",
+          3500,
+          "3,500 lb"
+        ],
+        [
+          "equip",
+          6000,
+          "6,000 lb"
+        ]
+      ]
+    },
+    "cargo": {
+      "n": 3,
+      "title": "Where the luggage actually goes",
+      "sub": "Cubic feet in the R53. With all 3 rows up there is 16.6 cu ft — real, but not a week of suitcases for 8 people.",
+      "source": "Nissan 2022 press kit",
+      "bars": [
+        [
+          "row3",
+          16.6,
+          "16.6 cu ft"
+        ],
+        [
+          "row2",
+          45.0,
+          "45.0 cu ft"
+        ],
+        [
+          "flat",
+          80.5,
+          "80.5 cu ft"
+        ]
+      ]
+    },
+    "power": {
+      "n": 4,
+      "title": "Eleven horsepower, with a condition",
+      "sub": "The VQ35DD is the same engine throughout. Rock Creek's higher rating requires premium gasoline — it is not what the car makes on regular.",
+      "source": "Nissan press kits",
+      "bars": [
+        [
+          "p284",
+          284,
+          "284 hp"
+        ],
+        [
+          "p295",
+          295,
+          "295 hp"
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hub-hero": {
+      "credit": "Nissan",
+      "alt": "A dark green Nissan Pathfinder towing a boat on a tree-lined road"
+    },
+    "hub-badge": {
+      "credit": "Nissan",
+      "alt": "The tailgate of a 2026 Nissan Pathfinder, with PATHFINDER spelled across it in block letters"
+    },
+    "ch1-hero": {
+      "credit": "Nissan",
+      "alt": "A light blue 2026 Nissan Pathfinder on a dirt road in open hill country"
+    },
+    "ch1-screen": {
+      "credit": "Nissan",
+      "alt": "The 2026 Nissan Pathfinder's 12.3-inch touchscreen showing wireless Apple CarPlay"
+    },
+    "ch1-cabin": {
+      "credit": "Nissan",
+      "alt": "The dashboard and tan leather front seats of a 2026 Nissan Pathfinder"
+    },
+    "ch2-engine": {
+      "credit": "Nissan",
+      "alt": "The 3.5-liter V6 in a Nissan Pathfinder engine bay"
+    },
+    "ch3-hero": {
+      "credit": "Nissan",
+      "alt": "A dark blue 2022 Nissan Pathfinder throwing up spray through deep mud"
+    },
+    "ch4-hero": {
+      "credit": "Nissan",
+      "alt": "A sand-colored Nissan Pathfinder Rock Creek on a bluff, seen head-on"
+    },
+    "ch4-early": {
+      "credit": "Nissan",
+      "alt": "A dark green fourth-generation Nissan Pathfinder Rock Creek Edition in desert country"
+    },
+    "ch5-hero": {
+      "credit": "Nissan",
+      "alt": "A dark brown 2019 Nissan Pathfinder Platinum parked on a driveway outside a brick house"
+    },
+    "ch5-badges": {
+      "credit": "Nissan",
+      "alt": "The tailgate of a Nissan Pathfinder Platinum, showing the PATHFINDER, 4WD and PLATINUM badges"
+    },
+    "ch6-hero": {
+      "credit": "Nissan",
+      "alt": "A Nissan Pathfinder towing a trailer loaded with two ATVs on a gravel site"
+    },
+    "ch6-cases": {
+      "credit": "Nissan",
+      "alt": "Six hard-shell suitcases loaded into the back of a Nissan Pathfinder with the third row folded"
+    },
+    "ch6-chairs": {
+      "credit": "Nissan",
+      "alt": "Second-row captain's chairs in a Nissan Pathfinder, seen through the open rear door"
+    },
+    "ch6-ply": {
+      "credit": "Nissan",
+      "alt": "A full sheet of plywood lying flat in the back of a Nissan Pathfinder with both rear rows down"
+    },
+    "ch7-hero": {
+      "credit": "Nissan",
+      "alt": "A child-seat tether anchor on the back of a Nissan Pathfinder second-row seat"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard: 2017–2020 R52 V6 CVT scores 6.9 out of 10, rated competent, with compromises"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard: 2022 R53 V6 scores 7.4 out of 10, rated good"
+    },
+    "score-3": {
+      "alt": "Carveyance scorecard: 2023–2025 R53 V6 scores 7.6 out of 10, rated good"
+    },
+    "score-4": {
+      "alt": "Carveyance scorecard: 2026 R53 V6 scores 7.6 out of 10, rated good"
+    },
+    "score-5": {
+      "alt": "Carveyance scorecard: 2023–2026 Rock Creek scores 7.5 out of 10, rated good"
+    }
+  },
+  "find": {
+    "picker": [
+      {
+        "model": "Pathfinder",
+        "years": "2026",
+        "ch": "2026"
+      },
+      {
+        "model": "Pathfinder",
+        "years": "2022–2025",
+        "ch": "2023-2025"
+      },
+      {
+        "model": "Pathfinder",
+        "years": "2017–2020",
+        "ch": "2017-2020"
+      },
+      {
+        "model": "Rock Creek",
+        "years": "2019–2026",
+        "ch": "rock-creek"
+      }
+    ],
+    "terms": {
+      "": [
+        "Pathfinder",
+        "Nissan Pathfinder",
+        "three-row SUV",
+        "family SUV",
+        "7-seat SUV",
+        "8-seat SUV"
+      ],
+      "2026": [
+        "2026 Pathfinder",
+        "12.3-inch screen",
+        "Invisible Hood View",
+        "Front Wide View",
+        "no S grade"
+      ],
+      "2023-2025": [
+        "2023 Pathfinder",
+        "2024 Pathfinder",
+        "2025 Pathfinder",
+        "captain's chairs",
+        "24V154",
+        "25V173"
+      ],
+      "2022": [
+        "2022 Pathfinder",
+        "R53 redesign",
+        "9-speed automatic",
+        "no 2021 Pathfinder",
+        "21V706"
+      ],
+      "rock-creek": [
+        "Rock Creek",
+        "Rock Creek Edition",
+        "295 hp",
+        "all-terrain tires",
+        "Rock Creek Premium"
+      ],
+      "2017-2020": [
+        "R52 Pathfinder",
+        "Pathfinder CVT",
+        "284 hp",
+        "18V601",
+        "19V807",
+        "LATCH AND GLIDE"
+      ],
+      "towing-and-seats": [
+        "Pathfinder towing",
+        "6,000 lb",
+        "3,500 lb",
+        "payload",
+        "tongue weight",
+        "cargo space"
+      ],
+      "used-checklist": [
+        "used Pathfinder",
+        "Pathfinder recalls",
+        "Pathfinder problems",
+        "Pathfinder trims",
+        "CVT warranty extension"
+      ]
+    }
+  }
+}

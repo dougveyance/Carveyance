@@ -26530,6 +26530,48 @@ const CARS_INDEX = [
   }
  },
  {
+  "id": "nissan-leaf-ze0",
+  "name": "Nissan Leaf (first generation)",
+  "aka": [
+   "Venucia e30",
+   "ZE0",
+   "AZE0"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Smyrna, Tennessee; Yokosuka, Japan; Sunderland, England)",
+  "years": "2011–2017",
+  "start": 2011,
+  "body": "5-door hatchback",
+  "engine": "80-kW permanent-magnet synchronous motor",
+  "country": "Japan",
+  "quick": "The first series-produced electric car that ordinary people actually bought, sold for 7 years on a battery with no active cooling.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "Single-speed reduction gear",
+  "specsFor": "2016 Leaf SV, 30 kWh",
+  "guide": null,
+  "shop": null,
+  "hp": 107,
+  "kg": 1500,
+  "kgNote": "Curb, 2017. The range ran to 1,538 kg (3,391 lb) by trim",
+  "lbs": 3307,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-leaf-ze0.jpg?v=fea0c715",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
   "id": "nissan-maxima-j30",
   "name": "Nissan Maxima (third generation)",
   "aka": [

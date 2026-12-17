@@ -38056,6 +38056,78 @@ const CARS = [
     ]
   },
   {
+    "id": "nissan-leaf-ze0",
+    "family": null,
+    "name": "Nissan Leaf (first generation)",
+    "aka": ["Venucia e30", "ZE0", "AZE0"],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Smyrna, Tennessee; Yokosuka, Japan; Sunderland, England)",
+    "country": "Japan",
+    "years": "2011–2017",
+    "start": 2011,
+    "end": 2017,
+    "shop": null,
+    "body": "5-door hatchback",
+    "engine": "80-kW permanent-magnet synchronous motor",
+    "drive": "Front-wheel drive",
+    "gearbox": "Single-speed reduction gear",
+    "specsFor": "2016 Leaf SV, 30 kWh",
+    "power": {
+      "hp": 107,
+      "note": "80 kW. Unchanged across every year and battery size of this generation",
+      "src": "https://en.wikipedia.org/wiki/Nissan_Leaf_(first_generation)"
+    },
+    "weight": {
+      "kg": 1500,
+      "lb": 3307,
+      "note": "Curb, 2017. The range ran to 1,538 kg (3,391 lb) by trim",
+      "src": "https://en.wikipedia.org/wiki/Nissan_Leaf"
+    },
+    "zero60": {
+      "na": "No instrumented US test sourced for this generation"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "na": "An EV. EPA range by model year is recorded in the version rows below"
+    },
+    "built": {
+      "na": "No generation-specific production total sourced"
+    },
+    "versions": [
+      {
+        "name": "24 kWh (2011–2016)",
+        "detail": "EPA range 73 miles at launch, 75 for 2013, then 84 from 2014. Carried on as the S grade in 2016",
+        "weight": {
+          "kg": 1521,
+          "lb": 3354,
+          "note": "Curb, 2011–2012",
+          "src": "https://en.wikipedia.org/wiki/Nissan_Leaf"
+        }
+      },
+      {
+        "name": "30 kWh (2016–2017)",
+        "detail": "SV and SL only. EPA range 107 miles, the largest single jump this generation made",
+        "src": "https://en.wikipedia.org/wiki/Nissan_Leaf"
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "quick": "The first series-produced electric car that ordinary people actually bought, sold for 7 years on a battery with no active cooling.",
+    "story": [
+      "Nissan put the Leaf on sale in December 2010 as a 2011 model, built at Yokosuka and later at Smyrna, Tennessee and Sunderland. One 80-kW motor made 107 hp for the whole run; what changed was the battery. The 24-kWh pack was rated 73 miles by the EPA at launch, 75 for 2013 and 84 from 2014, and a 30-kWh pack arrived for 2016 on the SV and SL rated at 107 miles.",
+      "The pack was air-cooled rather than liquid-cooled, which kept the car cheap and made battery condition the single thing that decides what a used one is worth. It charged on CHAdeMO, a standard that has since largely disappeared from new US cars. The Leaf was the best-selling electric car in the world until the Tesla Model 3 passed it in early 2020."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A 2015 Nissan Leaf"
+    },
+    "guide": null,
+    "match": []
+  },
+  {
     "id": "nissan-maxima-j30",
     "name": "Nissan Maxima (third generation)",
     "family": {

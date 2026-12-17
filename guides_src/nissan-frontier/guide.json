@@ -1,0 +1,152 @@
+{
+  "id": "nissan-frontier",
+  "make": "Nissan",
+  "model": "Frontier",
+  "years": "2017–2026",
+  "byline": "Douglas James",
+  "published": "2026-12-17",
+  "updated": "2026-12-17",
+  "cars": [
+    "nissan-frontier-d40",
+    "nissan-frontier-d41"
+  ],
+  "shop": {
+    "cargurus": "d240"
+  },
+  "chapters": [
+    "2025-2026",
+    "2022-2024",
+    "2020-2021",
+    "2017-2019",
+    "pro-4x",
+    "pro-x-and-desert-runner",
+    "hardbody-and-roush",
+    "used-checklist"
+  ],
+  "series": {
+    "e4":  { "name": "2.5 four, 2017–2019", "color": "#9aa5b1" },
+    "e40": { "name": "4.0 V6, 2017–2019", "color": "#9aa5b1" },
+    "e38": { "name": "3.8 V6, 2020–2026", "color": "#2E6E96" },
+    "m17": { "name": "2017–2019 4.0 V6, 4x4", "color": "#9aa5b1" },
+    "m20": { "name": "2020–2021 3.8 V6, 4x4", "color": "#9aa5b1" },
+    "m26": { "name": "2026 4x4", "color": "#2E6E96" },
+    "mp4": { "name": "2026 PRO-4X", "color": "#e05c2a" },
+    "mpx": { "name": "2026 PRO-X, 4x2", "color": "#1d7f6e" },
+    "t17": { "name": "2017 maximum", "color": "#9aa5b1" },
+    "t25": { "name": "2025 King Cab S 4x2", "color": "#2E6E96" },
+    "t26": { "name": "2026 PRO-4X Crew Cab", "color": "#e05c2a" },
+    "y17": { "name": "2017", "color": "#9aa5b1" },
+    "y18": { "name": "2018", "color": "#9aa5b1" },
+    "y19": { "name": "2019", "color": "#9aa5b1" },
+    "y20": { "name": "2020, new V6", "color": "#9aa5b1" },
+    "y21": { "name": "2021", "color": "#9aa5b1" },
+    "y22": { "name": "2022, redesign", "color": "#2E6E96" },
+    "y23": { "name": "2023", "color": "#2E6E96" },
+    "y24": { "name": "2024", "color": "#2E6E96" },
+    "y25": { "name": "2025, refresh", "color": "#2E6E96" },
+    "y26": { "name": "2026", "color": "#e05c2a" }
+  },
+  "charts": {
+    "power": {
+      "n": 1,
+      "title": "Three engines, one decade",
+      "sub": "Factory horsepower. The 2020 engine swap added 49 hp and not one pound-foot — torque stayed at 281 throughout the V6 era.",
+      "source": "Nissan factory specifications",
+      "bars": [
+        ["e4",  152, "152 hp"],
+        ["e40", 261, "261 hp"],
+        ["e38", 310, "310 hp"]
+      ]
+    },
+    "mpg": {
+      "n": 2,
+      "title": "What the V6 costs to feed",
+      "sub": "EPA combined. Dropping the front axle buys more than the whole decade of engine development did.",
+      "source": "Nissan specifications and US EPA ratings",
+      "bars": [
+        ["m17", 17, "17 mpg"],
+        ["m20", 19, "19 mpg"],
+        ["m26", 19, "19 mpg"],
+        ["mp4", 18, "18 mpg"],
+        ["mpx", 21, "21 mpg"]
+      ]
+    },
+    "tow": {
+      "n": 3,
+      "title": "The headline tow rating belongs to one truck",
+      "sub": "Maximum published ratings, pounds. The 7,150 figure is a properly equipped King Cab S 4x2 — not the PRO-4X most buyers want.",
+      "source": "Nissan tow specifications",
+      "bars": [
+        ["t17", 6710, "2017 max — 6,710 lb"],
+        ["t25", 7150, "2025 King Cab S 4x2 — 7,150 lb"],
+        ["t26", 6270, "2026 PRO-4X Crew Cab — 6,270 lb"]
+      ]
+    },
+    "price": {
+      "n": 4,
+      "title": "The decade, priced",
+      "sub": "Average nationwide asking price by model year, December 2026. The 2022 redesign is where the curve steps.",
+      "source": "CarGurus model-year averages, December 9 data retrieved December 11, 2026",
+      "bars": [
+        ["y17", 15868, "$15,868"],
+        ["y18", 16564, "$16,564"],
+        ["y19", 17383, "$17,383"],
+        ["y20", 19314, "$19,314"],
+        ["y21", 20792, "$20,792"],
+        ["y22", 24818, "$24,818"],
+        ["y23", 30056, "$30,056"],
+        ["y24", 30494, "$30,494"],
+        ["y25", 33113, "$33,113"],
+        ["y26", 34822, "$34,822"]
+      ]
+    }
+  },
+  "photos": {
+    "hub-hero": { "credit": "Nissan", "alt": "A red 2023 Nissan Frontier parked beside a weathered fence among Joshua trees" },
+    "ch1-hero": { "credit": "Nissan", "alt": "An orange 2025 Nissan Frontier PRO-4X parked on a ridge above forested mountains" },
+    "ch1-cabin": { "credit": "Nissan", "alt": "The 2025 Nissan Frontier dashboard, with the large center touchscreen and Frontier lettering across the trim" },
+    "ch2-hero": { "credit": "Nissan", "alt": "A blue 2022 Nissan Frontier driving on a two-lane mountain road" },
+    "ch2-lineup": { "credit": "Nissan", "alt": "Five 2022 Nissan Frontiers in different colors parked side by side outside a white farmhouse" },
+    "ch3-hero": { "credit": "Nissan", "alt": "A dark 2020 Nissan Frontier parked on a desert flat at sunset below rock formations" },
+    "ch4-hero": { "credit": "Nissan", "alt": "A dark green 2017 Nissan Frontier PRO-4X on a rocky trail among aspens" },
+    "ch5-hero": { "credit": "Nissan", "alt": "A green Nissan Frontier PRO-4X climbing a rocky desert trail" },
+    "ch5-shock": { "credit": "Nissan", "alt": "Close-up of a Frontier PRO-4X yellow Bilstein shock absorber and all-terrain tire over gravel" },
+    "ch6-hero": { "credit": "Nissan", "alt": "A white Nissan Frontier PRO-X crew cab on a gravel forest road" },
+    "ch6-dr": { "credit": "Nissan", "alt": "A dark blue Nissan Frontier Desert Runner crew cab with its tailgate decal, parked on a driveway" },
+    "ch7-hero": { "credit": "Nissan", "alt": "A red 2024 Nissan Frontier Hardbody Edition with heritage wheels and a black sport bar, on a mountain road" },
+    "ch7-roush": { "credit": "Nissan", "alt": "A Nissan Frontier PRO-4X R by Roush seen from behind on a desert track" },
+    "ch7-ohlins": { "credit": "Nissan", "alt": "Close-up of the Öhlins coilover and upper control arm fitted to a Frontier PRO-4X R by Roush" },
+    "ch8-hero": { "credit": "Nissan", "alt": "A bronze Nissan Frontier towing a wakeboat on a lakeside road" },
+    "ch8-wheel": { "credit": "Nissan", "alt": "Close-up of a Nissan Frontier black alloy wheel and Michelin tire" },
+    "score-1":  { "alt": "Carveyance scorecard: 2017–2019 2.5L 4-cylinder scores 6.5 out of 10, rated competent, with compromises" },
+    "score-2":  { "alt": "Carveyance scorecard: 2017–2019 4.0L V6 scores 6.9 out of 10, rated competent, with compromises" },
+    "score-3":  { "alt": "Carveyance scorecard: 2020–2021 3.8L V6 scores 6.9 out of 10, rated competent, with compromises" },
+    "score-4":  { "alt": "Carveyance scorecard: 2022–2024 3.8L V6 scores 7.4 out of 10, rated good" },
+    "score-5":  { "alt": "Carveyance scorecard: 2025–2026 3.8L V6 scores 7.4 out of 10, rated good" },
+    "score-6":  { "alt": "Carveyance scorecard: 2017–2019 PRO-4X scores 7.0 out of 10, rated good" },
+    "score-7":  { "alt": "Carveyance scorecard: 2020–2021 PRO-4X scores 7.0 out of 10, rated good" },
+    "score-8":  { "alt": "Carveyance scorecard: 2022–2026 PRO-4X scores 7.5 out of 10, rated good" },
+    "score-9":  { "alt": "Carveyance scorecard: 2017–2019 Desert Runner scores 6.9 out of 10, rated competent, with compromises" },
+    "score-10": { "alt": "Carveyance scorecard: 2022–2026 PRO-X scores 7.4 out of 10, rated good" },
+    "score-11": { "alt": "Carveyance scorecard: 2026 PRO-4X R by Roush scores 7.3 out of 10, rated good" }
+  },
+  "find": {
+    "picker": [
+      { "model": "Frontier", "years": "2025–2026", "ch": "2025-2026" },
+      { "model": "Frontier", "years": "2022–2024", "ch": "2022-2024" },
+      { "model": "Frontier", "years": "2017–2021", "ch": "2017-2019" },
+      { "model": "PRO-4X, PRO-X or Desert Runner", "years": "2017–2026", "ch": "pro-4x" }
+    ],
+    "terms": {
+      "": ["Frontier", "Nissan Frontier", "midsize pickup", "midsize truck", "Nissan pickup", "body-on-frame pickup"],
+      "2025-2026": ["2025 Frontier refresh", "telescoping steering", "12.3-inch screen", "Afterburn Orange", "Dark Armor", "Frontier drive modes"],
+      "2022-2024": ["2022 Frontier redesign", "Frontier SL", "Midnight Edition", "310 hp Frontier", "Frontier Hardbody"],
+      "2020-2021": ["3.8 V6 Frontier", "nine-speed Frontier", "parking pawl recall", "22V457", "22V671"],
+      "2017-2019": ["VQ40", "4.0 V6 Frontier", "manual Frontier", "old Frontier", "cheap used truck"],
+      "pro-4x": ["Frontier PRO-4X", "rear locker", "Bilstein", "low range", "off-road Frontier"],
+      "pro-x-and-desert-runner": ["Frontier PRO-X", "Desert Runner", "2WD off-road truck", "PRO-X vs PRO-4X"],
+      "hardbody-and-roush": ["Hardbody Edition", "PRO-4X R", "Roush Frontier", "Öhlins", "retro Nissan truck"],
+      "used-checklist": ["used Frontier", "Frontier problems", "Frontier recalls", "18V551", "23V273", "Frontier towing"]
+    }
+  }
+}

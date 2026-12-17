@@ -73617,6 +73617,383 @@ const CARS = [
     "match": []
   },
   {
+    "id": "nissan-frontier-d22",
+    "family": null,
+    "name": "Nissan Frontier (D22)",
+    "aka": [
+      "Frontier Desert Runner",
+      "Frontier SuperCharger",
+      "Frontier SVE"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company",
+    "country": "United States",
+    "years": "1998\u20132004",
+    "start": 1998,
+    "end": 2004,
+    "shop": null,
+    "body": "2- and 4-door compact pickup",
+    "engine": "2.4-liter four or 3.3-liter V6, supercharged on some",
+    "drive": "Rear-wheel drive or four-wheel drive",
+    "gearbox": "5-speed manual or 4-speed automatic",
+    "specsFor": "2004 Frontier King Cab LE V6",
+    "power": {
+      "hp": 180,
+      "note": "3.3-liter V6, with 202 lb-ft; 170 hp before 2004, and 210 hp supercharged",
+      "src": "https://www.edmunds.com/nissan/frontier/2004/st-100368922/features-specs"
+    },
+    "weight": {
+      "kg": 1654,
+      "lb": 3647,
+      "note": "Curb, 2004 King Cab V6",
+      "src": "https://www.kbb.com/nissan/frontier-king-cab/2004/specs"
+    },
+    "zero60": {
+      "na": "No instrumented test sourced for this generation"
+    },
+    "top": {
+      "na": "Nissan never published one"
+    },
+    "mpg": {
+      "combined": 17,
+      "city": 15,
+      "hwy": 20,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2004 V6 rear-drive",
+      "src": "https://mpgbuddy.com/cars/nissan/frontier-v6-2wd/2004"
+    },
+    "built": {
+      "na": "Nissan doesn't publish a production total for this generation"
+    },
+    "versions": [
+      {
+        "name": "2.4 four",
+        "detail": "The base truck, and the only Frontier of its era that was genuinely frugal",
+        "power": {
+          "hp": 143,
+          "note": "KA24DE, with 154 lb-ft",
+          "src": "https://www.kbb.com/nissan/frontier-king-cab/2004/specs"
+        },
+        "weight": {
+          "kg": 1470,
+          "lb": 3240,
+          "note": "Curb, 2004 King Cab four-cylinder",
+          "src": "https://www.kbb.com/nissan/frontier-king-cab/2004/specs"
+        },
+        "zero60": {
+          "na": "No instrumented test sourced for this version"
+        },
+        "mpg": {
+          "combined": 22,
+          "city": 20,
+          "hwy": 24,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2004 rear-drive 5-speed manual",
+          "src": "https://mpgbuddy.com/cars/nissan/frontier-2wd/2004"
+        }
+      },
+      {
+        "name": "3.3 V6",
+        "detail": "The volume engine, and what the Desert Runner of this era used",
+        "power": {
+          "hp": 180,
+          "note": "With 202 lb-ft; rated 170 hp before 2004",
+          "src": "https://www.edmunds.com/nissan/frontier/2004/st-100368922/features-specs"
+        },
+        "weight": {
+          "kg": 1654,
+          "lb": 3647,
+          "note": "Curb, 2004 King Cab V6",
+          "src": "https://www.kbb.com/nissan/frontier-king-cab/2004/specs"
+        },
+        "zero60": {
+          "na": "No instrumented test sourced for this version"
+        },
+        "mpg": {
+          "combined": 17,
+          "city": 15,
+          "hwy": 20,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2004 rear-drive automatic",
+          "src": "https://mpgbuddy.com/cars/nissan/frontier-v6-2wd/2004"
+        }
+      },
+      {
+        "name": "3.3 V6 SuperCharger",
+        "detail": "A supercharged compact pickup, offered with the 5-speed manual and asking for premium fuel",
+        "power": {
+          "hp": 210,
+          "note": "Supercharged, with 231 lb-ft; premium fuel required",
+          "src": "https://www.kbb.com/nissan/frontier-king-cab/2004/specs"
+        },
+        "weight": {
+          "kg": 1826,
+          "lb": 4025,
+          "note": "Curb, 2004 King Cab SuperCharger",
+          "src": "https://www.kbb.com/nissan/frontier-king-cab/2004/specs"
+        },
+        "zero60": {
+          "na": "No instrumented test sourced for this version"
+        },
+        "mpg": {
+          "combined": 15,
+          "city": 14,
+          "hwy": 18,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2004 rear-drive automatic",
+          "src": "https://mpgbuddy.com/cars/nissan/frontier-v6-2wd/2004"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": {
+      "name": "Nissan Frontier (D40)",
+      "id": "nissan-frontier-d40"
+    },
+    "quick": "The truck that replaced the Hardbody and carried Nissan's compact-pickup reputation into the modern era \u2014 including, improbably, a supercharged V6 you could order with a manual gearbox.",
+    "story": [
+      "Nissan replaced the Hardbody with the Frontier for the 1998 model year, built in Smyrna, Tennessee. It arrived with a single engine, the 2.4-liter KA24DE four making 143 hp and 154 lb-ft, with a 5-speed manual or 4-speed automatic and available four-wheel drive. A 3.3-liter V6 followed with 170 hp, and for 2001 Nissan added a supercharged version of it making 210 hp and 231 lb-ft \u2014 available with the manual gearbox, and requiring premium fuel.",
+      "A 2000 facelift gave the truck the flared, squared-off look most people picture, and the Crew Cab arrived to make it a four-door. The Desert Runner name started here too: a rear-drive truck with the off-road stance and none of the transfer case, an idea Nissan would return to with the PRO-X two decades later. The D40 replaced it for 2005."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A two-tone 1999 Nissan Frontier"
+    },
+    "match": []
+  },
+  {
+    "id": "nissan-frontier-d40",
+    "family": null,
+    "name": "Nissan Frontier (D40)",
+    "aka": [
+      "Frontier PRO-4X",
+      "Frontier Desert Runner",
+      "Frontier Midnight Edition"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company",
+    "country": "United States",
+    "years": "2005\u20132021",
+    "start": 2005,
+    "end": 2021,
+    "shop": null,
+    "body": "2- and 4-door midsize pickup",
+    "engine": "2.5-liter four, 4.0-liter V6, then 3.8-liter V6",
+    "drive": "Rear-wheel drive or four-wheel drive",
+    "gearbox": "5- or 6-speed manual, 5-speed automatic, then 9-speed automatic",
+    "specsFor": "2017\u20132019 Frontier SV Crew Cab V6 4x2",
+    "power": {
+      "hp": 261,
+      "note": "4.0-liter VQ40 V6, with 281 lb-ft; 310 hp from the 3.8-liter V6 for 2020\u20132021",
+      "src": "https://usa.nissannews.com/en-US/releases/us-2017-nissan-frontier-press-kit"
+    },
+    "weight": {
+      "kg": 2019,
+      "lb": 4452,
+      "note": "Curb, 2019 Crew Cab SV short bed",
+      "src": "https://www.kbb.com/nissan/frontier-crew-cab/2019/specs"
+    },
+    "zero60": {
+      "sec": 7.3,
+      "kind": "tested",
+      "note": "Car and Driver recorded the same figure for a 2017 PRO-4X and a 2020 PRO-4X",
+      "src": "https://www.0-60specs.com/nissan/frontier-0-60-times"
+    },
+    "top": {
+      "na": "Nissan never published one"
+    },
+    "mpg": {
+      "combined": 18,
+      "city": 16,
+      "hwy": 21,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, V6 automatic rear-drive; 17 combined with four-wheel drive",
+      "src": "https://usa.nissannews.com/en-US/releases/us-2017-nissan-frontier-press-kit"
+    },
+    "built": {
+      "na": "Nissan doesn't publish a production total for this generation"
+    },
+    "versions": [
+      {
+        "name": "S",
+        "detail": "The work truck, and the only way to get the four-cylinder",
+        "power": {
+          "hp": 152,
+          "note": "2.5-liter four, with 171 lb-ft; the V6 was also offered",
+          "src": "https://usa.nissannews.com/en-US/releases/us-2017-nissan-frontier-press-kit"
+        },
+        "weight": {
+          "kg": 1722,
+          "lb": 3797,
+          "note": "Curb, 2019 King Cab four-cylinder",
+          "src": "https://www.kbb.com/nissan/frontier/2019/specs/"
+        },
+        "zero60": {
+          "na": "No instrumented test sourced for the four-cylinder"
+        },
+        "mpg": {
+          "combined": 21,
+          "city": 19,
+          "hwy": 23,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2.5-liter four with the 5-speed manual; 19 combined with the automatic",
+          "src": "https://usa.nissannews.com/en-US/releases/us-2017-nissan-frontier-press-kit"
+        }
+      },
+      {
+        "name": "SV",
+        "detail": "The sensible center of the range, and the general-purpose used pick",
+        "power": {
+          "hp": 261,
+          "note": "4.0-liter VQ40 V6, with 281 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/us-2017-nissan-frontier-press-kit"
+        },
+        "weight": {
+          "kg": 2019,
+          "lb": 4452,
+          "note": "Curb, 2019 Crew Cab SV short bed",
+          "src": "https://www.kbb.com/nissan/frontier-crew-cab/2019/specs"
+        },
+        "zero60": {
+          "sec": 7.3,
+          "kind": "tested",
+          "note": "The same V6 Car and Driver timed in a PRO-4X",
+          "src": "https://www.0-60specs.com/nissan/frontier-0-60-times"
+        },
+        "mpg": {
+          "combined": 18,
+          "city": 16,
+          "hwy": 21,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, V6 automatic rear-drive",
+          "src": "https://usa.nissannews.com/en-US/releases/us-2017-nissan-frontier-press-kit"
+        }
+      },
+      {
+        "name": "Desert Runner",
+        "detail": "Rear-drive, with Bilstein dampers and all-terrain tires but no transfer case; dropped after 2019",
+        "power": {
+          "hp": 261,
+          "note": "4.0-liter V6 only, with 281 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/us-2017-nissan-frontier-press-kit"
+        },
+        "weight": {
+          "kg": 1927,
+          "lb": 4248,
+          "note": "Curb, 2019 Crew Cab Desert Runner",
+          "src": "https://www.kbb.com/nissan/frontier-crew-cab/2019/specs"
+        },
+        "zero60": {
+          "sec": 7.3,
+          "kind": "tested",
+          "note": "The same V6 Car and Driver timed in a PRO-4X",
+          "src": "https://www.0-60specs.com/nissan/frontier-0-60-times"
+        },
+        "mpg": {
+          "combined": 18,
+          "city": 16,
+          "hwy": 21,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, V6 automatic rear-drive",
+          "src": "https://usa.nissannews.com/en-US/releases/us-2017-nissan-frontier-press-kit"
+        }
+      },
+      {
+        "name": "PRO-4X",
+        "detail": "Four-wheel drive with low range, an electronic locking rear differential, Bilstein dampers and skid protection",
+        "power": {
+          "hp": 261,
+          "note": "4.0-liter V6 through 2019; 310 hp from the 3.8-liter for 2020\u20132021",
+          "src": "https://usa.nissannews.com/en-US/releases/us-2017-nissan-frontier-press-kit"
+        },
+        "weight": {
+          "kg": 2074,
+          "lb": 4573,
+          "note": "Curb, 2019 Crew Cab PRO-4X",
+          "src": "https://www.kbb.com/nissan/frontier-crew-cab/2019/specs"
+        },
+        "zero60": {
+          "sec": 7.3,
+          "kind": "tested",
+          "note": "Car and Driver, 2017 PRO-4X; the same figure for a 2020 PRO-4X",
+          "src": "https://www.0-60specs.com/nissan/frontier-0-60-times"
+        },
+        "mpg": {
+          "combined": 17,
+          "city": 15,
+          "hwy": 21,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, V6 automatic four-wheel drive",
+          "src": "https://usa.nissannews.com/en-US/releases/us-2017-nissan-frontier-press-kit"
+        }
+      },
+      {
+        "name": "SL",
+        "detail": "The comfort trim, dropped for 2020 and brought back for 2024 on the next generation",
+        "power": {
+          "hp": 261,
+          "note": "4.0-liter V6, with 281 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/us-2017-nissan-frontier-press-kit"
+        },
+        "weight": {
+          "kg": 2097,
+          "lb": 4624,
+          "note": "Curb, 2019 Crew Cab SL",
+          "src": "https://www.kbb.com/nissan/frontier-crew-cab/2019/specs"
+        },
+        "zero60": {
+          "sec": 7.3,
+          "kind": "tested",
+          "note": "The same V6 Car and Driver timed in a PRO-4X",
+          "src": "https://www.0-60specs.com/nissan/frontier-0-60-times"
+        },
+        "mpg": {
+          "combined": 17,
+          "city": 15,
+          "hwy": 21,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, V6 automatic four-wheel drive",
+          "src": "https://usa.nissannews.com/en-US/releases/us-2017-nissan-frontier-press-kit"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Nissan Frontier (D22)",
+      "id": "nissan-frontier-d22"
+    },
+    "successor": {
+      "name": "Nissan Frontier (D41)",
+      "id": "nissan-frontier-d41"
+    },
+    "guide": {
+      "url": "/fitdrive/guides/nissan-frontier/",
+      "title": "The Nissan Frontier Buyer's Guide",
+      "blurb": "All four eras, the PRO-4X across the decade, the two rear-drive off-roaders, the Hardbody and Roush specials, and a used checklist with 15 recall campaigns, in 8 chapters."
+    },
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A 2005 Nissan Frontier King Cab"
+    },
+    "quick": "The Frontier that refused to end: on sale from 2005 to 2021, and still offering a manual gearbox and a naturally aspirated V6 when almost nothing else did.",
+    "story": [
+      "The second American Frontier arrived for 2005 on Nissan's F-Alpha frame, sharing its bones with the Pathfinder and the Xterra. It grew into the midsize class with a fully boxed ladder frame, double-wishbone front suspension and a leaf-sprung solid rear axle, and it stayed there for sixteen model years. Through 2019 the engines were a 152-hp 2.5-liter four and a 261-hp 4.0-liter VQ40 V6, with manual gearboxes available in selected configurations \u2014 a rarity by the end.",
+      "Then Nissan did something unusual. For 2020 it replaced both engines with a new 310-hp 3.8-liter direct-injection V6 and a 9-speed automatic, leaving the fifteen-year-old body and interior in place. The 2021 truck was the last of them; the redesigned D41 that followed inherited that powertrain unchanged."
+    ],
+    "articles": [],
+    "match": []
+  },
+  {
     "id": "nissan-frontier-d41",
     "family": null,
     "name": "Nissan Frontier (D41)",
@@ -73745,6 +74122,11 @@ const CARS = [
       "For 2027, an SV-based Sport Edition adds black trim, all-terrain tires and a skid plate, and a PRO-4X R package brings tougher all-terrain tires to the off-road PRO-4X, which already has Bilstein shocks and a locking rear differential. Towing is rated at up to 7,150 lb. A 2026 Frontier S King Cab starts at $32,150. The gray Frontier PRO-4X in the photo, with a row of lights on its roof, sat on Nissan's stand at the 2026 Los Angeles Auto Show."
     ],
     "articles": [],
+    "guide": {
+      "url": "/fitdrive/guides/nissan-frontier/",
+      "title": "The Nissan Frontier Buyer's Guide",
+      "blurb": "All four eras, the PRO-4X across the decade, the two rear-drive off-roaders, the Hardbody and Roush specials, and a used checklist with 15 recall campaigns, in 8 chapters."
+    },
     "photo": {
       "credit": "Carveyance",
       "caption": "A gray 2027 Frontier PRO-4X at the 2026 Los Angeles Auto Show"

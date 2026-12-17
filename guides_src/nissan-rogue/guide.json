@@ -1,0 +1,338 @@
+{
+  "id": "nissan-rogue",
+  "make": "Nissan",
+  "model": "Rogue",
+  "years": "2017–2026",
+  "byline": "Douglas James",
+  "published": "2026-12-17",
+  "updated": "2026-12-17",
+  "cars": [
+    "nissan-rogue-2nd-gen",
+    "nissan-rogue-3rd-gen"
+  ],
+  "shop": {
+    "cargurus": "d2200"
+  },
+  "chapters": [
+    "2024-2026",
+    "vc-turbo",
+    "2021",
+    "2017-2020",
+    "hybrid",
+    "plug-in-hybrid",
+    "used-checklist"
+  ],
+  "series": {
+    "p25o": {
+      "name": "2.5 four, 2017–2020",
+      "color": "#9aa5b1"
+    },
+    "phyb": {
+      "name": "Hybrid system, 2017–2019",
+      "color": "#1d7f6e"
+    },
+    "p25n": {
+      "name": "2.5 four, 2021",
+      "color": "#9aa5b1"
+    },
+    "pvct": {
+      "name": "1.5 VC-Turbo, 2022–2026",
+      "color": "#2E6E96"
+    },
+    "pphev": {
+      "name": "Plug-in hybrid, 2026",
+      "color": "#e05c2a"
+    },
+    "m20": {
+      "name": "2020 gas, front-drive",
+      "color": "#9aa5b1"
+    },
+    "m19h": {
+      "name": "2019 Hybrid, front-drive",
+      "color": "#1d7f6e"
+    },
+    "m21": {
+      "name": "2021 S, front-drive",
+      "color": "#9aa5b1"
+    },
+    "m22": {
+      "name": "2022 S/SV, front-drive",
+      "color": "#2E6E96"
+    },
+    "m26": {
+      "name": "2026.5 S/SV, front-drive",
+      "color": "#2E6E96"
+    },
+    "mrc": {
+      "name": "2026.5 Rock Creek AWD",
+      "color": "#e05c2a"
+    },
+    "a17": {
+      "name": "2017 AWD",
+      "color": "#9aa5b1"
+    },
+    "a21": {
+      "name": "2021 Platinum AWD",
+      "color": "#9aa5b1"
+    },
+    "a22": {
+      "name": "2022 Platinum AWD",
+      "color": "#2E6E96"
+    },
+    "a24": {
+      "name": "2024 Platinum AWD",
+      "color": "#2E6E96"
+    }
+  },
+  "charts": {
+    "power": {
+      "n": 1,
+      "title": "Five powertrains, one badge",
+      "sub": "Factory output. The 2026 plug-in hybrid is a Mitsubishi-built vehicle sharing the name — its figure is a system rating, not an engine rating.",
+      "source": "Nissan factory press kits",
+      "bars": [
+        [
+          "p25o",
+          170,
+          "170 hp"
+        ],
+        [
+          "phyb",
+          176,
+          "176 hp, system"
+        ],
+        [
+          "p25n",
+          181,
+          "181 hp"
+        ],
+        [
+          "pvct",
+          201,
+          "201 hp"
+        ],
+        [
+          "pphev",
+          248,
+          "248 hp, system"
+        ]
+      ]
+    },
+    "mpg": {
+      "n": 2,
+      "title": "What each one returns",
+      "sub": "EPA combined for named configurations — not an average across the model line. The forgotten 2019 Hybrid still beats everything that followed it.",
+      "source": "Nissan factory press kits",
+      "bars": [
+        [
+          "m20",
+          29,
+          "29 mpg"
+        ],
+        [
+          "mrc",
+          29,
+          "29 mpg"
+        ],
+        [
+          "m21",
+          30,
+          "30 mpg"
+        ],
+        [
+          "m26",
+          32,
+          "32 mpg"
+        ],
+        [
+          "m22",
+          33,
+          "33 mpg"
+        ],
+        [
+          "m19h",
+          34,
+          "34 mpg"
+        ]
+      ]
+    },
+    "accel": {
+      "n": 3,
+      "title": "Measured, not claimed",
+      "sub": "Car and Driver's instrumented 0-60 mph times for specific Platinum AWD test cars. The 2022 turbo is the quickest Rogue they have timed.",
+      "source": "Car and Driver instrumented tests",
+      "bars": [
+        [
+          "a17",
+          9.1,
+          "2017 AWD — 9.1 sec"
+        ],
+        [
+          "a21",
+          8.2,
+          "2021 Platinum AWD — 8.2 sec"
+        ],
+        [
+          "a24",
+          8.0,
+          "2024 Platinum AWD — 8.0 sec"
+        ],
+        [
+          "a22",
+          7.8,
+          "2022 Platinum AWD — 7.8 sec"
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hub-hero": {
+      "credit": "Nissan",
+      "alt": "A champagne-colored 2022 Nissan Rogue on a mountain road"
+    },
+    "hub-lineup": {
+      "credit": "Nissan",
+      "alt": "A white 2023 Nissan Rogue Midnight Edition parked in open desert country at sunset"
+    },
+    "ch1-hero": {
+      "credit": "Nissan",
+      "alt": "A dark green 2026 Nissan Rogue parked beside a glass building at dusk"
+    },
+    "ch1-rockcreek": {
+      "credit": "Nissan",
+      "alt": "A sand-colored Nissan Rogue Rock Creek parked beside a creek among trees"
+    },
+    "ch1-cargo": {
+      "credit": "Nissan",
+      "alt": "The cargo area of a dark green 2026 Nissan Rogue loaded with outdoor gear"
+    },
+    "ch2-hero": {
+      "credit": "Nissan",
+      "alt": "The engine bay of a Nissan Rogue, showing the VC-Turbo engine cover"
+    },
+    "ch2-plant": {
+      "credit": "Nissan",
+      "alt": "A worker assembling a Nissan VC-Turbo engine at the Decherd engine plant"
+    },
+    "ch3-hero": {
+      "credit": "Nissan",
+      "alt": "A dark red 2021 Nissan Rogue, the first year of the redesign"
+    },
+    "ch3-cabin": {
+      "credit": "Nissan",
+      "alt": "The Nissan Rogue dashboard with Apple CarPlay on the center screen"
+    },
+    "ch4-hero": {
+      "credit": "Nissan",
+      "alt": "A red 2019 Nissan Rogue on a road among tall trees"
+    },
+    "ch7-hero": {
+      "credit": "Nissan",
+      "alt": "A silver 2022 Nissan Rogue driving on a mountain road"
+    },
+    "ch7-seat": {
+      "credit": "Nissan",
+      "alt": "A rear-facing child seat installed in the back of a Nissan Rogue, with the rear door open wide"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard: 2017–2020 2.5L CVT scores 6.9 out of 10, rated competent, with compromises"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard: 2021 2.5L CVT scores 7.5 out of 10, rated good"
+    },
+    "score-3": {
+      "alt": "Carveyance scorecard: 2022–2026 1.5L VC-Turbo scores 7.2 out of 10, rated good"
+    },
+    "score-4": {
+      "alt": "Carveyance scorecard: 2025–2026 Rock Creek scores 7.1 out of 10, rated good"
+    },
+    "score-5": {
+      "alt": "Carveyance scorecard: 2017–2019 Hybrid scores 6.8 out of 10, rated competent, with compromises"
+    },
+    "score-6": {
+      "alt": "Carveyance scorecard: 2026 Plug-in Hybrid scores 7.4 out of 10, rated good"
+    }
+  },
+  "find": {
+    "picker": [
+      {
+        "model": "Rogue",
+        "years": "2022–2026",
+        "ch": "vc-turbo"
+      },
+      {
+        "model": "Rogue",
+        "years": "2021",
+        "ch": "2021"
+      },
+      {
+        "model": "Rogue",
+        "years": "2017–2020",
+        "ch": "2017-2020"
+      },
+      {
+        "model": "Hybrid or Plug-in Hybrid",
+        "years": "2017–2026",
+        "ch": "hybrid"
+      }
+    ],
+    "terms": {
+      "": [
+        "Rogue",
+        "Nissan Rogue",
+        "compact crossover",
+        "compact SUV",
+        "family crossover"
+      ],
+      "2024-2026": [
+        "Rogue Rock Creek",
+        "Rogue Dark Armor",
+        "Google built-in",
+        "2024 Rogue facelift",
+        "Rogue towing"
+      ],
+      "vc-turbo": [
+        "1.5 VC-Turbo",
+        "variable compression",
+        "201 hp Rogue",
+        "25V437",
+        "26V080",
+        "26V081"
+      ],
+      "2021": [
+        "2021 Rogue redesign",
+        "181 hp Rogue",
+        "Rogue Platinum",
+        "butterfly console"
+      ],
+      "2017-2020": [
+        "T32 Rogue",
+        "170 hp Rogue",
+        "Rogue CVT",
+        "Divide-N-Hide",
+        "23V093"
+      ],
+      "hybrid": [
+        "Rogue Hybrid",
+        "2017 Rogue Hybrid",
+        "176 hp",
+        "21V839",
+        "34 mpg Rogue"
+      ],
+      "plug-in-hybrid": [
+        "Rogue PHEV",
+        "Rogue Plug-in Hybrid",
+        "Outlander PHEV twin",
+        "38 miles electric",
+        "seven-seat Rogue"
+      ],
+      "used-checklist": [
+        "used Rogue",
+        "Rogue problems",
+        "Rogue CVT",
+        "Rogue recalls",
+        "Rogue trims"
+      ]
+    }
+  }
+}

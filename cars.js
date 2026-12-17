@@ -75225,6 +75225,271 @@ const CARS = [
     "match": []
   },
   {
+    "id": "nissan-rogue-2nd-gen",
+    "family": null,
+    "name": "Nissan Rogue (second generation, T32)",
+    "aka": ["Rogue T32", "Nissan X-Trail T32", "Rogue Hybrid"],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company",
+    "country": "Japan / United States",
+    "years": "2014–2020",
+    "start": 2014,
+    "end": 2020,
+    "shop": null,
+    "body": "5-door compact crossover",
+    "engine": "2.5-liter inline-4",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "Xtronic CVT",
+    "specsFor": "2017 Rogue AWD, as tested by Car and Driver",
+    "power": {
+      "hp": 170,
+      "note": "With 175 lb-ft, from the 2.5-liter QR25DE",
+      "src": "https://usa.nissannews.com/en-US/channels/nissan-rogue"
+    },
+    "weight": {
+      "kg": 1676,
+      "lb": 3694,
+      "note": "Curb, as weighed by Car and Driver",
+      "src": "https://www.caranddriver.com/nissan/rogue"
+    },
+    "zero60": {
+      "sec": 9.1,
+      "kind": "tested",
+      "note": "Car and Driver instrumented test",
+      "src": "https://www.caranddriver.com/nissan/rogue"
+    },
+    "top": {
+      "mph": 118,
+      "kmh": 190,
+      "kind": "tested",
+      "note": "Governor-limited, recorded by Car and Driver",
+      "src": "https://www.caranddriver.com/nissan/rogue"
+    },
+    "mpg": {
+      "combined": 29,
+      "city": 26,
+      "hwy": 33,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2020 front-wheel drive. All-wheel drive is 25/32/27",
+      "src": "https://usa.nissannews.com/en-US/channels/nissan-rogue"
+    },
+    "built": { "na": "Nissan doesn't publish a total for this generation" },
+    "versions": [
+      {
+        "name": "Hybrid SV / SL",
+        "detail": "2017–2019 only, regionally distributed, and the most efficient Rogue Nissan has sold",
+        "power": {
+          "hp": 176,
+          "note": "Combined system output of the 2.0-liter four and a 30-kW motor; not the sum of the 2 peaks",
+          "src": "https://usa.nissannews.com/en-US/channels/nissan-rogue"
+        },
+        "weight": {
+          "kg": 1663,
+          "lb": 3666,
+          "note": "Curb, 2019 Hybrid SV front-wheel drive",
+          "src": "https://usa.nissannews.com/en-US/channels/nissan-rogue"
+        },
+        "zero60": { "na": "No instrumented test published" },
+        "mpg": {
+          "combined": 34,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA combined, front-wheel drive. All-wheel drive is 33. Nissan published no city/highway split this guide could verify",
+          "src": "https://usa.nissannews.com/en-US/channels/nissan-rogue"
+        }
+      },
+      {
+        "name": "Rogue Sport",
+        "detail": "A separate, smaller vehicle sold alongside this one, not a trim of it"
+      }
+    ],
+    "quick": "The Rogue that made Nissan's numbers: a 170-hp 2.5-liter four and a CVT in a usefully square box, sold in enormous quantity, and offered for 3 years with a hybrid system almost nobody bought.",
+    "story": [
+      "The T32 Rogue arrived for 2014 and ran through 2020, and for several of those years it was the best-selling vehicle in Nissan's lineup. The formula was deliberately unambitious: a 2.5-liter QR25DE four making 170 hp and 175 lb-ft, an Xtronic continuously variable transmission, front or all-wheel drive, and a cabin built around a flat cargo floor and a second row that slid and reclined. Nissan's Divide-N-Hide system used removable panels to split the cargo hold horizontally or vertically. Some 2017 examples were sold with a small third row.",
+      "From 2017 to 2019 Nissan also sold a Rogue Hybrid, a 2.0-liter four with a 30-kW motor for 176 hp of combined system output, in SV and SL grades only and distributed regionally. At 34 mpg combined with front-wheel drive it remains the most efficient Rogue sold in the US, and Nissan discontinued it after 2019. The generation's lasting used-market issue is its transmission: a documented settlement extended coverage on eligible 2014–2018 Rogue CVTs to 84 months or 84,000 miles, a window most of these cars have now passed."
+    ],
+    "articles": [],
+    "guide": {
+      "url": "/fitdrive/guides/nissan-rogue/",
+      "title": "The Nissan Rogue Buyer's Guide",
+      "blurb": "All 5 powertrains sold under this badge from 2017 to 2026, the forgotten Hybrid, the VC-Turbo recall picture, the trim decoder and a used checklist, in 7 chapters."
+    },
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A gray second-generation Nissan Rogue on the move"
+    },
+    "match": []
+  },
+  {
+    "id": "nissan-rogue-3rd-gen",
+    "family": null,
+    "name": "Nissan Rogue (third generation, T33)",
+    "aka": ["Rogue T33", "Rogue VC-Turbo", "Rogue Rock Creek", "Rogue Dark Armor"],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company",
+    "country": "Japan / United States",
+    "years": "2021–2026",
+    "start": 2021,
+    "end": 2026,
+    "shop": null,
+    "body": "5-door compact crossover",
+    "engine": "1.5-liter variable-compression turbo inline-3",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "Xtronic CVT",
+    "specsFor": "2022 Rogue Platinum AWD, as tested by Car and Driver",
+    "power": {
+      "hp": 201,
+      "note": "With 225 lb-ft, from the 1.5-liter KR15DDT. The 2021 car used a 181-hp 2.5-liter four instead",
+      "src": "https://usa.nissannews.com/en-US/channels/nissan-rogue"
+    },
+    "weight": {
+      "kg": 1685,
+      "lb": 3715,
+      "note": "Curb, as weighed by Car and Driver",
+      "src": "https://www.caranddriver.com/nissan/rogue"
+    },
+    "zero60": {
+      "sec": 7.8,
+      "kind": "tested",
+      "note": "Car and Driver instrumented test, and the quickest Rogue they have timed",
+      "src": "https://www.caranddriver.com/nissan/rogue"
+    },
+    "top": {
+      "mph": 120,
+      "kmh": 193,
+      "kind": "tested",
+      "note": "Governor-limited, recorded by Car and Driver",
+      "src": "https://www.caranddriver.com/nissan/rogue"
+    },
+    "mpg": {
+      "combined": 33,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA combined, 2022 S/SV front-wheel drive. All-wheel drive is 31. Nissan gives trim-group combined figures rather than a city/highway split",
+      "src": "https://usa.nissannews.com/en-US/channels/nissan-rogue"
+    },
+    "built": { "na": "Nissan doesn't publish a total for this generation" },
+    "versions": [
+      {
+        "name": "2021 2.5-liter",
+        "detail": "The redesign's first year, before the VC-Turbo arrived, and the only year this body was sold with a conventional four",
+        "power": {
+          "hp": 181,
+          "note": "With 181 lb-ft, from the naturally aspirated 2.5-liter PR25DD",
+          "src": "https://usa.nissannews.com/en-US/channels/nissan-rogue"
+        },
+        "weight": {
+          "kg": 1650,
+          "lb": 3638,
+          "note": "Curb, 2021 Platinum AWD, as weighed by Car and Driver",
+          "src": "https://www.caranddriver.com/nissan/rogue"
+        },
+        "zero60": {
+          "sec": 8.2,
+          "kind": "tested",
+          "note": "Car and Driver instrumented test, 2021 Platinum AWD",
+          "src": "https://www.caranddriver.com/nissan/rogue"
+        },
+        "mpg": {
+          "combined": 30,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA combined, S front-wheel drive. Higher front-drive trims are 29",
+          "src": "https://usa.nissannews.com/en-US/channels/nissan-rogue"
+        }
+      },
+      {
+        "name": "Rock Creek",
+        "detail": "From 2025, with Falken WildPeak all-terrain tires, Hill Descent Control and a tubular roof rack. No extra power",
+        "power": {
+          "hp": 201,
+          "note": "An all-terrain package on the same drivetrain",
+          "src": "https://usa.nissannews.com/en-US/channels/nissan-rogue"
+        },
+        "weight": {
+          "kg": 1676,
+          "lb": 3694,
+          "note": "Curb, 2026.5 Rock Creek AWD, Nissan's figure",
+          "src": "https://usa.nissannews.com/en-US/channels/nissan-rogue"
+        },
+        "zero60": { "na": "No instrumented test published" },
+        "mpg": {
+          "combined": 29,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA combined, 2026.5 AWD. The all-terrain tires cost 2 mpg against a conventional AWD Rogue",
+          "src": "https://usa.nissannews.com/en-US/channels/nissan-rogue"
+        }
+      },
+      {
+        "name": "Dark Armor",
+        "detail": "From 2026, on the SV grade: black exterior detailing, upgraded wheels and added amenities. No extra power",
+        "power": {
+          "hp": 201,
+          "note": "A styling and equipment package on the same drivetrain",
+          "src": "https://usa.nissannews.com/en-US/channels/nissan-rogue"
+        },
+        "weight": {
+          "kg": 1627,
+          "lb": 3588,
+          "note": "Curb, 2026.5 Dark Armor front-wheel drive, Nissan's figure",
+          "src": "https://usa.nissannews.com/en-US/channels/nissan-rogue"
+        },
+        "zero60": { "na": "No instrumented test published" },
+        "mpg": {
+          "combined": 32,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA combined, 2026.5 front-wheel drive",
+          "src": "https://usa.nissannews.com/en-US/channels/nissan-rogue"
+        }
+      },
+      {
+        "name": "Plug-in Hybrid",
+        "detail": "For 2026, a rebadged Mitsubishi Outlander PHEV with 7 seats, standard all-wheel drive and 38 EPA-rated electric miles. J1772 AC charging only",
+        "power": {
+          "hp": 248,
+          "note": "Combined system output, with 332 lb-ft, from a 2.4-liter four and 2 motors",
+          "src": "https://usa.nissannews.com/en-US/channels/nissan-rogue"
+        },
+        "weight": { "na": "Nissan hasn't published a curb weight this guide could verify" },
+        "zero60": { "na": "No instrumented test published" },
+        "mpg": {
+          "combined": 26,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA gasoline-only. 64 MPGe combined, with a 20-kWh battery and 38 miles of electric range",
+          "src": "https://usa.nissannews.com/en-US/channels/nissan-rogue"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Nissan Rogue (second generation, T32)",
+      "id": "nissan-rogue-2nd-gen"
+    },
+    "successor": {
+      "name": "Nissan Rogue (fourth generation)",
+      "id": "nissan-rogue-4th-gen"
+    },
+    "quick": "The redesigned Rogue, sold for 1 year with a conventional 181-hp four and then for 5 with a 201-hp variable-compression turbo three — a genuinely clever engine now carrying several open safety campaigns.",
+    "story": [
+      "The T33 Rogue arrived for 2021 on a new platform, with a cabin that jumped forward by about a decade, a Platinum grade added at the top of the range and a 181-hp naturally aspirated 2.5-liter four. That engine lasted exactly 1 model year. From 2022 the conventional Rogue used the 1.5-liter KR15DDT VC-Turbo, a three-cylinder whose multi-link mechanism varies its compression ratio continuously between roughly 8:1 and 14:1, making 201 hp and 225 lb-ft — 31 hp and 44 lb-ft more than the four it replaced, from 1 fewer cylinder.",
+      "The 2024 facelift brought Google built-in. Rock Creek followed for 2025 with all-terrain tires and Hill Descent Control, Dark Armor for 2026, and a Mitsubishi-built Plug-in Hybrid alongside them. The VC-Turbo's record is the generation's open question: recalls 25V437 and 26V080 cover engine bearing concerns on specified populations, 26V081 an engine control module software condition on certain 2024–2025 cars, and NHTSA's investigation closeout records that Nissan would extend coverage to 10 years or 120,000 miles for the 25V437 subject population after a dealer inspection. Every one of these is defined by VIN, not by model year."
+    ],
+    "articles": [],
+    "guide": {
+      "url": "/fitdrive/guides/nissan-rogue/",
+      "title": "The Nissan Rogue Buyer's Guide",
+      "blurb": "All 5 powertrains sold under this badge from 2017 to 2026, the forgotten Hybrid, the VC-Turbo recall picture, the trim decoder and a used checklist, in 7 chapters."
+    },
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A dark green 2026 Nissan Rogue in profile against a city skyline"
+    },
+    "match": []
+  },
+  {
     "id": "nissan-rogue-4th-gen",
     "family": null,
     "name": "Nissan Rogue (fourth generation)",
@@ -75277,8 +75542,8 @@ const CARS = [
       }
     ],
     "predecessor": {
-      "name": "Nissan Rogue (third generation)",
-      "id": null
+      "name": "Nissan Rogue (third generation, T33)",
+      "id": "nissan-rogue-3rd-gen"
     },
     "successor": null,
     "quick": "The fourth-generation Rogue, unveiled in April 2026, and the first Nissan in the US with e-Power, a hybrid whose gas engine only charges the battery while electric motors drive all 4 wheels.",

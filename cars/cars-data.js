@@ -44525,6 +44525,133 @@ const CARS_INDEX = [
   }
  },
  {
+  "id": "nissan-rogue-2nd-gen",
+  "name": "Nissan Rogue (second generation, T32)",
+  "aka": [
+   "Rogue T32",
+   "Nissan X-Trail T32",
+   "Rogue Hybrid"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company",
+  "years": "2014–2020",
+  "start": 2014,
+  "body": "5-door compact crossover",
+  "engine": "2.5-liter inline-4",
+  "country": "Japan / United States",
+  "quick": "The Rogue that made Nissan's numbers: a 170-hp 2.5-liter four and a CVT in a usefully square box, sold in enormous quantity, and offered for 3 years with a hybrid system almost nobody bought.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "Xtronic CVT",
+  "specsFor": "2017 Rogue AWD, as tested by Car and Driver",
+  "guide": {
+   "url": "/fitdrive/guides/nissan-rogue/",
+   "title": "The Nissan Rogue Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 170,
+  "kg": 1676,
+  "kgNote": "Curb, as weighed by Car and Driver",
+  "lbs": 3694,
+  "z60": {
+   "sec": 9.1,
+   "kind": "tested",
+   "note": "Car and Driver instrumented test"
+  },
+  "top": {
+   "mph": 118,
+   "kind": "tested",
+   "note": "Governor-limited, recorded by Car and Driver"
+  },
+  "mpg": {
+   "combined": 29,
+   "city": 26,
+   "hwy": 33,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2020 front-wheel drive. All-wheel drive is 25/32/27"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-rogue-2nd-gen.jpg?v=b8e2fe66",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-rogue-3rd-gen",
+  "name": "Nissan Rogue (third generation, T33)",
+  "aka": [
+   "Rogue T33",
+   "Rogue VC-Turbo",
+   "Rogue Rock Creek",
+   "Rogue Dark Armor"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company",
+  "years": "2021–2026",
+  "start": 2021,
+  "body": "5-door compact crossover",
+  "engine": "1.5-liter variable-compression turbo inline-3",
+  "country": "Japan / United States",
+  "quick": "The redesigned Rogue, sold for 1 year with a conventional 181-hp four and then for 5 with a 201-hp variable-compression turbo three — a genuinely clever engine now carrying several open safety campaigns.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "Xtronic CVT",
+  "specsFor": "2022 Rogue Platinum AWD, as tested by Car and Driver",
+  "guide": {
+   "url": "/fitdrive/guides/nissan-rogue/",
+   "title": "The Nissan Rogue Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 201,
+  "kg": 1685,
+  "kgNote": "Curb, as weighed by Car and Driver",
+  "lbs": 3715,
+  "z60": {
+   "sec": 7.8,
+   "kind": "tested",
+   "note": "Car and Driver instrumented test, and the quickest Rogue they have timed"
+  },
+  "top": {
+   "mph": 120,
+   "kind": "tested",
+   "note": "Governor-limited, recorded by Car and Driver"
+  },
+  "mpg": {
+   "combined": 33,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 2022 S/SV front-wheel drive. All-wheel drive is 31. Nissan gives trim-group combined figures rather than a city/highway split"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": "nissan-rogue-2nd-gen",
+   "name": "Nissan Rogue (second generation, T32)"
+  },
+  "next": {
+   "id": "nissan-rogue-4th-gen",
+   "name": "Nissan Rogue (fourth generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/nissan-rogue-3rd-gen.jpg?v=55ffa59b",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
   "id": "nissan-rogue-4th-gen",
   "name": "Nissan Rogue (fourth generation)",
   "aka": [
@@ -44565,8 +44692,8 @@ const CARS_INDEX = [
   "built": null,
   "alongside": [],
   "prev": {
-   "id": null,
-   "name": "Nissan Rogue (third generation)"
+   "id": "nissan-rogue-3rd-gen",
+   "name": "Nissan Rogue (third generation, T33)"
   },
   "next": null,
   "photo": {

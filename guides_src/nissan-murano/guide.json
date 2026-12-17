@@ -1,0 +1,310 @@
+{
+  "id": "nissan-murano",
+  "make": "Nissan",
+  "model": "Murano",
+  "years": "2017–2026",
+  "byline": "Douglas James",
+  "published": "2026-12-17",
+  "updated": "2026-12-17",
+  "cars": [
+    "nissan-murano-z52",
+    "nissan-murano-z53"
+  ],
+  "shop": {
+    "cargurus": "d2195"
+  },
+  "chapters": [
+    "2026",
+    "2025",
+    "2021-2024",
+    "2019-2020",
+    "2017-2018",
+    "v6-vs-turbo",
+    "used-checklist"
+  ],
+  "series": {
+    "v6": {
+      "name": "3.5-liter V6, 2017–2024",
+      "color": "#9aa5b1"
+    },
+    "vct": {
+      "name": "2.0-liter VC-Turbo, 2025–2026",
+      "color": "#2E6E96"
+    },
+    "m18": {
+      "name": "2017–2018",
+      "color": "#9aa5b1"
+    },
+    "m24": {
+      "name": "2019–2024",
+      "color": "#5b7f99"
+    },
+    "m26": {
+      "name": "2025–2026",
+      "color": "#2E6E96"
+    },
+    "w1": {
+      "name": "2024 SV, front-drive",
+      "color": "#9aa5b1"
+    },
+    "w2": {
+      "name": "2024 SV AWD",
+      "color": "#9aa5b1"
+    },
+    "w3": {
+      "name": "2024 Platinum AWD",
+      "color": "#5b7f99"
+    },
+    "w4": {
+      "name": "2026 SV AWD",
+      "color": "#2E6E96"
+    },
+    "w5": {
+      "name": "2026 Platinum AWD",
+      "color": "#2E6E96"
+    }
+  },
+  "charts": {
+    "power": {
+      "n": 1,
+      "title": "Nineteen horsepower gone",
+      "sub": "The 2025 redesign swapped a naturally aspirated V6 for a variable-compression turbo four. Peak output went down.",
+      "source": "Nissan press kits",
+      "bars": [
+        [
+          "vct",
+          241,
+          "241 hp"
+        ],
+        [
+          "v6",
+          260,
+          "260 hp"
+        ]
+      ]
+    },
+    "torque": {
+      "n": 2,
+      "title": "Twenty pound-feet gained",
+      "sub": "And in the other direction. The turbo four makes more torque than the V6 it replaced — which is why the specification sheet cannot tell you which one feels better.",
+      "source": "Nissan press kits",
+      "bars": [
+        [
+          "v6",
+          240,
+          "240 lb-ft"
+        ],
+        [
+          "vct",
+          260,
+          "260 lb-ft"
+        ]
+      ]
+    },
+    "mpg": {
+      "n": 3,
+      "title": "Ten years, one mpg",
+      "sub": "EPA combined, and the figure that did not move. A new engine, a new transmission and a new platform bought nothing at the pump.",
+      "source": "Nissan press kits",
+      "bars": [
+        [
+          "m24",
+          23,
+          "23 mpg"
+        ],
+        [
+          "m26",
+          23,
+          "23 mpg"
+        ],
+        [
+          "m18",
+          24,
+          "24 mpg"
+        ]
+      ]
+    },
+    "weight": {
+      "n": 4,
+      "title": "The new one is heavier",
+      "sub": "Curb weight in pounds, from Nissan's own tables. The 2026 SV weighs more than the 2024 Platinum did — which is part of why 19 fewer horsepower did not cost acceleration.",
+      "source": "Nissan 2024 and 2026 press kits",
+      "bars": [
+        [
+          "w1",
+          3926,
+          "3,926 lb"
+        ],
+        [
+          "w2",
+          4037,
+          "4,037 lb"
+        ],
+        [
+          "w3",
+          4165,
+          "4,165 lb"
+        ],
+        [
+          "w4",
+          4290,
+          "4,290 lb"
+        ],
+        [
+          "w5",
+          4386,
+          "4,386 lb"
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hub-hero": {
+      "credit": "Nissan",
+      "alt": "A blue Nissan Murano on a ridge above a bank of coastal fog"
+    },
+    "hub-cc": {
+      "credit": "Nissan",
+      "alt": "A teal Nissan Murano CrossCabriolet with its roof down, parked among vineyard rows"
+    },
+    "ch1-hero": {
+      "credit": "Nissan",
+      "alt": "A blue Nissan Murano parked outside a modern timber cabin"
+    },
+    "ch1-wheel": {
+      "credit": "Nissan",
+      "alt": "The Nissan Murano steering wheel, showing the driver-assistance controls on the spoke"
+    },
+    "ch2-hero": {
+      "credit": "Nissan",
+      "alt": "A dark Nissan Murano on a coastal road at sunset"
+    },
+    "ch2-cabin": {
+      "credit": "Nissan",
+      "alt": "The cream-upholstered cabin of a 2025 Nissan Murano, seen from the back seat toward the windshield"
+    },
+    "ch2-console": {
+      "credit": "Nissan",
+      "alt": "The center console and quilted cream seats of a 2025 Nissan Murano"
+    },
+    "ch3-hero": {
+      "credit": "Nissan",
+      "alt": "A white 2023 Nissan Murano on a city street, moving past a glass building"
+    },
+    "ch4-hero": {
+      "credit": "Nissan",
+      "alt": "A blue 2019 Nissan Murano on a tree-lined road in fall"
+    },
+    "ch5-hero": {
+      "credit": "Nissan",
+      "alt": "A dark 2017 Nissan Murano Midnight Edition in a daylit warehouse"
+    },
+    "ch6-hero": {
+      "credit": "Nissan",
+      "alt": "A blue Nissan Murano on a winding coastal road in fog"
+    },
+    "ch7-hero": {
+      "credit": "Nissan",
+      "alt": "A close-up of a Nissan Murano wheel and tire"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard: 2017–2018 3.5L V6 CVT scores 7.0 out of 10, rated good"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard: 2019–2020 3.5L V6 CVT scores 7.2 out of 10, rated good"
+    },
+    "score-3": {
+      "alt": "Carveyance scorecard: 2021–2024 3.5L V6 CVT scores 7.3 out of 10, rated good"
+    },
+    "score-4": {
+      "alt": "Carveyance scorecard: 2025 2.0L VC-Turbo 9-speed scores 7.3 out of 10, rated good"
+    },
+    "score-5": {
+      "alt": "Carveyance scorecard: 2026 2.0L VC-Turbo AWD scores 7.3 out of 10, rated good"
+    }
+  },
+  "find": {
+    "picker": [
+      {
+        "model": "Murano",
+        "years": "2025–2026",
+        "ch": "2025"
+      },
+      {
+        "model": "Murano",
+        "years": "2021–2024",
+        "ch": "2021-2024"
+      },
+      {
+        "model": "Murano",
+        "years": "2017–2020",
+        "ch": "2017-2018"
+      },
+      {
+        "model": "V6 or turbo?",
+        "years": "2017–2026",
+        "ch": "v6-vs-turbo"
+      }
+    ],
+    "terms": {
+      "": [
+        "Murano",
+        "Nissan Murano",
+        "two-row crossover",
+        "premium crossover",
+        "5-seat SUV"
+      ],
+      "2026": [
+        "2026 Murano",
+        "ProPILOT Assist 2.1",
+        "standard AWD",
+        "SL Comfort Package",
+        "Platinum Technology Package"
+      ],
+      "2025": [
+        "2025 Murano",
+        "VC-Turbo Murano",
+        "241 hp",
+        "9-speed automatic",
+        "25V173",
+        "25V821"
+      ],
+      "2021-2024": [
+        "2021 Murano",
+        "2024 Murano",
+        "Safety Shield 360",
+        "Midnight Edition",
+        "last V6 Murano",
+        "24V053"
+      ],
+      "2019-2020": [
+        "2019 Murano",
+        "2020 Murano",
+        "Murano facelift",
+        "21V170",
+        "21V402"
+      ],
+      "2017-2018": [
+        "2017 Murano",
+        "2018 Murano",
+        "2017.5 Murano",
+        "Midnight Edition",
+        "19V807",
+        "18V601"
+      ],
+      "v6-vs-turbo": [
+        "V6 vs VC-Turbo",
+        "260 hp vs 241 hp",
+        "CVT vs 9-speed",
+        "Murano powertrain"
+      ],
+      "used-checklist": [
+        "used Murano",
+        "Murano CVT",
+        "Murano recalls",
+        "Murano trims",
+        "Murano problems"
+      ]
+    }
+  }
+}

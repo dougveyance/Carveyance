@@ -74887,6 +74887,220 @@ const CARS = [
     "match": []
   },
   {
+    "id": "nissan-sentra-b17",
+    "family": null,
+    "name": "Nissan Sentra (B17)",
+    "aka": ["Sentra seventh generation", "Sentra SR Turbo", "Sentra NISMO"],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company",
+    "country": "Mexico",
+    "years": "2013–2019",
+    "start": 2013,
+    "end": 2019,
+    "shop": null,
+    "body": "4-door compact sedan",
+    "engine": "1.8-liter inline-4",
+    "drive": "Front-wheel drive",
+    "gearbox": "Xtronic CVT or 6-speed manual",
+    "specsFor": "2019 Sentra S, front-wheel drive",
+    "power": {
+      "hp": 124,
+      "note": "With 125 lb-ft. The S with the 6-speed manual is rated 130 hp and 128 lb-ft instead",
+      "src": "https://usa.nissannews.com/en-US/channels/nissan-sentra"
+    },
+    "weight": {
+      "kg": 1293,
+      "lb": 2851,
+      "note": "Curb, 2019 S 6-speed manual. The S CVT is 2,889 lb and the SL 2,976",
+      "src": "https://usa.nissannews.com/en-US/channels/nissan-sentra"
+    },
+    "zero60": {
+      "sec": 9.5,
+      "kind": "tested",
+      "note": "Car and Driver, a 1.8-liter CVT example",
+      "src": "https://www.caranddriver.com/nissan/sentra"
+    },
+    "top": { "na": "Nissan hasn't published one for the 1.8" },
+    "mpg": {
+      "combined": 32,
+      "city": 29,
+      "hwy": 37,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2019 CVT. The 6-speed manual is 27/35/30",
+      "src": "https://usa.nissannews.com/en-US/channels/nissan-sentra"
+    },
+    "built": { "na": "Nissan doesn't publish a total for this generation" },
+    "versions": [
+      {
+        "name": "SR Turbo",
+        "detail": "2017–2019: a 1.6-liter turbo with 188 hp, upgraded brakes and suspension tuning, 6-speed manual or a specially tuned CVT. 64 hp more than the ordinary SR of the same year",
+        "power": {
+          "hp": 188,
+          "note": "With 177 lb-ft, from the 1.6-liter direct-injected turbo",
+          "src": "https://usa.nissannews.com/en-US/channels/nissan-sentra"
+        },
+        "weight": {
+          "kg": 1370,
+          "lb": 3020,
+          "note": "Curb, 2018 6-speed manual, as weighed by Car and Driver",
+          "src": "https://www.caranddriver.com/nissan/sentra"
+        },
+        "zero60": {
+          "sec": 7.0,
+          "kind": "tested",
+          "note": "Car and Driver, 2018 manual. Quarter mile 15.4 sec at 94 mph; 0.85 g on the skidpad",
+          "src": "https://www.caranddriver.com/nissan/sentra"
+        },
+        "mpg": {
+          "combined": 29,
+          "city": 27,
+          "hwy": 33,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2019 turbo CVT, on premium fuel",
+          "src": "https://usa.nissannews.com/en-US/channels/nissan-sentra"
+        }
+      },
+      {
+        "name": "NISMO",
+        "detail": "2017–2019: the same 188-hp turbo as the SR Turbo, with a reinforced body, revised steering and suspension, 18-inch wheels and sport seats. Chassis work, not extra power",
+        "power": {
+          "hp": 188,
+          "note": "Identical to the SR Turbo. The NISMO money went into the chassis",
+          "src": "https://usa.nissannews.com/en-US/channels/nissan-sentra"
+        },
+        "weight": {
+          "kg": 1380,
+          "lb": 3043,
+          "note": "Curb, 2017 6-speed manual, as weighed by Car and Driver",
+          "src": "https://www.caranddriver.com/nissan/sentra"
+        },
+        "zero60": {
+          "sec": 7.0,
+          "kind": "tested",
+          "note": "Car and Driver, 2017 manual. 0.88 g on the skidpad, against 0.85 for the SR Turbo. MotorTrend's separate test recorded 7.3 sec",
+          "src": "https://www.caranddriver.com/nissan/sentra"
+        },
+        "mpg": {
+          "combined": 27,
+          "city": 25,
+          "hwy": 31,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2019 manual, on premium fuel. The CVT is 25/30/27",
+          "src": "https://usa.nissannews.com/en-US/channels/nissan-sentra"
+        }
+      }
+    ],
+    "successor": { "name": "Nissan Sentra (B18)", "id": "nissan-sentra-b18" },
+    "quick": "The cheap, roomy Sentra — and the only modern one offered with a manual or a turbo. A 2019 SR makes 124 hp; a 2019 SR Turbo makes 188, and nothing outside tells you which.",
+    "story": [
+      "The B17 Sentra arrived for 2013 and ran through 2019, built in Mexico, with a 1.8-liter four making 124 hp through an Xtronic CVT or 130 hp through a 6-speed manual in the S. It was already dated against the best of its class by the end, but it was quiet, comfortable for the money, and carried a 15.1 cubic-foot trunk — larger than the 14.3 Nissan publishes for the much newer 2026 car.",
+      "For 2017 Nissan added the SR Turbo and the NISMO, both using a 188-hp 1.6-liter turbo. Car and Driver timed manual examples of each at 7.0 seconds to 60 mph; the NISMO's reinforced chassis pulled 0.88 g on the skidpad against the SR Turbo's 0.85, on identical power. Both died after 2019, along with the manual. The generation's used-market question is its CVT: Nissan extended coverage on eligible 2013–2017 cars under one program and eligible 2018–2019 cars under another, both to 84 months or 84,000 miles from the in-service date, and most are now past it. Certain 2016–2019 cars also fall under brake-light-switch recall 21V135."
+    ],
+    "articles": [],
+    "guide": {
+      "url": "/fitdrive/guides/nissan-sentra/",
+      "title": "The Nissan Sentra Buyer's Guide",
+      "blurb": "All 3 generations and all 4 engines, the 64-hp gap hiding behind the SR badge, the CVT inspection and a used checklist with all 11 recall campaigns, in 7 chapters."
+    },
+    "photo": { "credit": "Nissan", "caption": "A dark blue 2017 Nissan Sentra" },
+    "match": []
+  },
+  {
+    "id": "nissan-sentra-b18",
+    "family": null,
+    "name": "Nissan Sentra (B18)",
+    "aka": ["Sentra eighth generation", "Sentra SR Midnight Edition"],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company",
+    "country": "Mexico",
+    "years": "2020–2025",
+    "start": 2020,
+    "end": 2025,
+    "shop": null,
+    "body": "4-door compact sedan",
+    "engine": "2.0-liter inline-4",
+    "drive": "Front-wheel drive",
+    "gearbox": "Xtronic CVT",
+    "specsFor": "2024 Sentra SV, front-wheel drive",
+    "power": {
+      "hp": 149,
+      "note": "With 146 lb-ft, from the direct-injected 2.0-liter",
+      "src": "https://usa.nissannews.com/en-US/channels/nissan-sentra"
+    },
+    "weight": {
+      "kg": 1378,
+      "lb": 3038,
+      "note": "Curb, 2024 SV. The S is 3,036 lb and the SR 3,084",
+      "src": "https://usa.nissannews.com/en-US/channels/nissan-sentra"
+    },
+    "zero60": {
+      "sec": 9.2,
+      "kind": "tested",
+      "note": "Car and Driver, a 2020 SR Premium",
+      "src": "https://www.caranddriver.com/nissan/sentra"
+    },
+    "top": { "na": "Nissan hasn't published one" },
+    "mpg": {
+      "combined": 34,
+      "city": 30,
+      "hwy": 40,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2024–2025 S and SV — the best combined figure of any Sentra in this guide. The SR is 30/38/33, and the 2020 launch cars were 29/39/33",
+      "src": "https://usa.nissannews.com/en-US/channels/nissan-sentra"
+    },
+    "built": { "na": "Nissan doesn't publish a total for this generation" },
+    "versions": [
+      {
+        "name": "2024–2025 facelift",
+        "detail": "Revised nose, recalibrated CVT and idle stop/start, which lifted S and SV to 34 mpg combined from 33",
+        "power": {
+          "hp": 149,
+          "note": "Unchanged through the facelift",
+          "src": "https://usa.nissannews.com/en-US/channels/nissan-sentra"
+        },
+        "weight": {
+          "kg": 1378,
+          "lb": 3038,
+          "note": "Curb, 2024 SV",
+          "src": "https://usa.nissannews.com/en-US/channels/nissan-sentra"
+        },
+        "zero60": { "na": "No instrumented test published for the facelifted car" },
+        "mpg": {
+          "combined": 34,
+          "city": 30,
+          "hwy": 40,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, S and SV",
+          "src": "https://usa.nissannews.com/en-US/channels/nissan-sentra"
+        }
+      },
+      {
+        "name": "SR",
+        "detail": "A styling and equipment grade on 18-inch wheels. No extra power — the same 149 hp as every other B18"
+      }
+    ],
+    "predecessor": { "name": "Nissan Sentra (B17)", "id": "nissan-sentra-b17" },
+    "successor": { "name": "Nissan Sentra (ninth generation)", "id": "nissan-sentra-9th-gen" },
+    "quick": "The redesign that gave the Sentra an independent rear suspension and a cabin worth sitting in — and dropped the manual, the turbo and the NISMO in one go.",
+    "story": [
+      "The 2020 redesign was deeper than the mini-Altima styling suggested. A new 2.0-liter four made 149 hp and 146 lb-ft, and the chassis finally adopted an independent multilink rear suspension in place of the B17's torsion beam. The cabin gained materials and a layout arranged with real confidence. Every US car used a CVT: Nissan dropped the 6-speed manual, the 188-hp SR Turbo and the NISMO at the same time, and the SR badge has indicated equipment rather than power ever since.",
+      "The 2024 facelift sharpened the nose, recalibrated the transmission and added idle stop/start, lifting S and SV to 34 mpg combined — the highest figure in the 2017–2026 Sentra range, and better than the 2026 car that replaced it. The generation's defining used-market issue is a steering campaign: certain 2020–2022 cars fall under recall 23V581 for inner tie rods that may bend or break, and it expands the earlier 21V461 action rather than replacing it, so a repair under the first does not satisfy the second."
+    ],
+    "articles": [],
+    "guide": {
+      "url": "/fitdrive/guides/nissan-sentra/",
+      "title": "The Nissan Sentra Buyer's Guide",
+      "blurb": "All 3 generations and all 4 engines, the 64-hp gap hiding behind the SR badge, the CVT inspection and a used checklist with all 11 recall campaigns, in 7 chapters."
+    },
+    "photo": { "credit": "Nissan", "caption": "A gray 2021 Nissan Sentra above a rocky coastline" },
+    "match": []
+  },
+  {
     "id": "nissan-sentra-9th-gen",
     "family": null,
     "name": "Nissan Sentra (ninth generation)",
@@ -74897,8 +75111,8 @@ const CARS = [
     "make": "Nissan",
     "maker": "Nissan Motor Company (Aguascalientes, Mexico)",
     "country": "Japan / Mexico",
-    "years": "2025–present",
-    "start": 2025,
+    "years": "2026–present",
+    "start": 2026,
     "end": null,
     "shop": null,
     "body": "4-door compact sedan",
@@ -74975,8 +75189,8 @@ const CARS = [
      }
     ],
     "predecessor": {
-      "name": "Nissan Sentra (eighth generation)",
-      "id": null
+      "name": "Nissan Sentra (B18)",
+      "id": "nissan-sentra-b18"
     },
     "successor": null,
     "quick": "The ninth-generation Sentra, shown in September 2025 as a 2026 model, still with a 149-hp 2.0 and a CVT, retuned for 2027.",
@@ -74985,6 +75199,11 @@ const CARS = [
       "For 2027, Nissan retuned the CVT for smoother, more direct response and added a Midnight Edition for the SR. Prices run from $24,135 to $29,235 with delivery, and the most efficient version is rated at 30 mpg city and 38 highway. US Sentra sales were 152,578 in 2025. The red Sentra in the photo, with a black roof, sat on Nissan's stand at the 2026 Los Angeles Auto Show."
     ],
     "articles": [],
+    "guide": {
+      "url": "/fitdrive/guides/nissan-sentra/",
+      "title": "The Nissan Sentra Buyer's Guide",
+      "blurb": "All 3 generations and all 4 engines, the 64-hp gap hiding behind the SR badge, the CVT inspection and a used checklist with all 11 recall campaigns, in 7 chapters."
+    },
     "photo": {
       "credit": "Carveyance",
       "caption": "A red 2027 Sentra at the 2026 Los Angeles Auto Show"

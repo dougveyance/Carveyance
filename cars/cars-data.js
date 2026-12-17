@@ -44354,6 +44354,126 @@ const CARS_INDEX = [
   }
  },
  {
+  "id": "nissan-sentra-b17",
+  "name": "Nissan Sentra (B17)",
+  "aka": [
+   "Sentra seventh generation",
+   "Sentra SR Turbo",
+   "Sentra NISMO"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company",
+  "years": "2013–2019",
+  "start": 2013,
+  "body": "4-door compact sedan",
+  "engine": "1.8-liter inline-4",
+  "country": "Mexico",
+  "quick": "The cheap, roomy Sentra — and the only modern one offered with a manual or a turbo. A 2019 SR makes 124 hp; a 2019 SR Turbo makes 188, and nothing outside tells you which.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "Xtronic CVT or 6-speed manual",
+  "specsFor": "2019 Sentra S, front-wheel drive",
+  "guide": {
+   "url": "/fitdrive/guides/nissan-sentra/",
+   "title": "The Nissan Sentra Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 124,
+  "kg": 1293,
+  "kgNote": "Curb, 2019 S 6-speed manual. The S CVT is 2,889 lb and the SL 2,976",
+  "lbs": 2851,
+  "z60": {
+   "sec": 9.5,
+   "kind": "tested",
+   "note": "Car and Driver, a 1.8-liter CVT example"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 32,
+   "city": 29,
+   "hwy": 37,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2019 CVT. The 6-speed manual is 27/35/30"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": {
+   "id": "nissan-sentra-b18",
+   "name": "Nissan Sentra (B18)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/nissan-sentra-b17.jpg?v=6b625780",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-sentra-b18",
+  "name": "Nissan Sentra (B18)",
+  "aka": [
+   "Sentra eighth generation",
+   "Sentra SR Midnight Edition"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company",
+  "years": "2020–2025",
+  "start": 2020,
+  "body": "4-door compact sedan",
+  "engine": "2.0-liter inline-4",
+  "country": "Mexico",
+  "quick": "The redesign that gave the Sentra an independent rear suspension and a cabin worth sitting in — and dropped the manual, the turbo and the NISMO in one go.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "Xtronic CVT",
+  "specsFor": "2024 Sentra SV, front-wheel drive",
+  "guide": {
+   "url": "/fitdrive/guides/nissan-sentra/",
+   "title": "The Nissan Sentra Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 149,
+  "kg": 1378,
+  "kgNote": "Curb, 2024 SV. The S is 3,036 lb and the SR 3,084",
+  "lbs": 3038,
+  "z60": {
+   "sec": 9.2,
+   "kind": "tested",
+   "note": "Car and Driver, a 2020 SR Premium"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 34,
+   "city": 30,
+   "hwy": 40,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2024–2025 S and SV — the best combined figure of any Sentra in this guide. The SR is 30/38/33, and the 2020 launch cars were 29/39/33"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": "nissan-sentra-b17",
+   "name": "Nissan Sentra (B17)"
+  },
+  "next": {
+   "id": "nissan-sentra-9th-gen",
+   "name": "Nissan Sentra (ninth generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/nissan-sentra-b18.jpg?v=46d91d86",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
   "id": "nissan-sentra-9th-gen",
   "name": "Nissan Sentra (ninth generation)",
   "aka": [
@@ -44362,8 +44482,8 @@ const CARS_INDEX = [
   ],
   "make": "Nissan",
   "maker": "Nissan Motor Company (Aguascalientes, Mexico)",
-  "years": "2025–present",
-  "start": 2025,
+  "years": "2026–present",
+  "start": 2026,
   "body": "4-door compact sedan",
   "engine": "2.0-liter inline-4",
   "country": "Japan / Mexico",
@@ -44375,7 +44495,10 @@ const CARS_INDEX = [
   "drive": "Front-wheel drive",
   "gearbox": "CVT",
   "specsFor": "2026 Sentra SV",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/nissan-sentra/",
+   "title": "The Nissan Sentra Buyer's Guide"
+  },
   "shop": null,
   "hp": 149,
   "kg": 1405,
@@ -44398,8 +44521,8 @@ const CARS_INDEX = [
   "built": null,
   "alongside": [],
   "prev": {
-   "id": null,
-   "name": "Nissan Sentra (eighth generation)"
+   "id": "nissan-sentra-b18",
+   "name": "Nissan Sentra (B18)"
   },
   "next": null,
   "photo": {

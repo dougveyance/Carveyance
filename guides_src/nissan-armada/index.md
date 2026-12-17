@@ -37,6 +37,8 @@ To see the two generations head to head on one screen, [compare them side by sid
 
 ## The first Armada, 2004–2015
 
+[[photo:first-gen]]
+
 Before the Patrol connection there was a different truck entirely: the [2004–2015 Armada](/cars/nissan-armada-ta60/), built in Canton, Mississippi on the Titan's frame, sold for one year as the Pathfinder Armada and badged Infiniti QX56 upstairs. It arrived with 305 hp and a 9,100-lb tow rating, gained a 317-hp V8 and lost the big tow figure to the SAE's re-rating, and ran until 2015 — there was no 2016 Armada in America while Nissan changed horses. Its card carries that era; FitDrive's shop links cover roughly the last decade, so the first generation is a private-market hunt.
 
 ## The rivals

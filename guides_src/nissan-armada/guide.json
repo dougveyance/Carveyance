@@ -23,21 +23,66 @@
     "used-checklist"
   ],
   "series": {
-    "p17": { "name": "2017–2020 V8", "color": "#9aa5b1" },
-    "p21": { "name": "2021–2024 V8", "color": "#9aa5b1" },
-    "p25": { "name": "2025–2026 V6", "color": "#2E6E96" },
-    "pn":  { "name": "2026 NISMO", "color": "#e05c2a" },
-    "m8r": { "name": "V8, rear-drive", "color": "#9aa5b1" },
-    "m8f": { "name": "V8, 4WD", "color": "#9aa5b1" },
-    "m6r": { "name": "V6, rear-drive", "color": "#2E6E96" },
-    "m6f": { "name": "V6, 4WD", "color": "#2E6E96" },
-    "m6p": { "name": "V6, PRO-4X", "color": "#e05c2a" },
-    "g2":  { "name": "2017–2024", "color": "#9aa5b1" },
-    "g3":  { "name": "2025–2026", "color": "#2E6E96" },
-    "y17": { "name": "2017", "color": "#9aa5b1" },
-    "y21": { "name": "2021", "color": "#9aa5b1" },
-    "y24": { "name": "2024, last V8", "color": "#2E6E96" },
-    "y25": { "name": "2025, redesign", "color": "#e05c2a" }
+    "p17": {
+      "name": "2017–2020 V8",
+      "color": "#9aa5b1"
+    },
+    "p21": {
+      "name": "2021–2024 V8",
+      "color": "#9aa5b1"
+    },
+    "p25": {
+      "name": "2025–2026 V6",
+      "color": "#2E6E96"
+    },
+    "pn": {
+      "name": "2026 NISMO",
+      "color": "#e05c2a"
+    },
+    "m8r": {
+      "name": "V8, rear-drive",
+      "color": "#9aa5b1"
+    },
+    "m8f": {
+      "name": "V8, 4WD",
+      "color": "#9aa5b1"
+    },
+    "m6r": {
+      "name": "V6, rear-drive",
+      "color": "#2E6E96"
+    },
+    "m6f": {
+      "name": "V6, 4WD",
+      "color": "#2E6E96"
+    },
+    "m6p": {
+      "name": "V6, PRO-4X",
+      "color": "#e05c2a"
+    },
+    "g2": {
+      "name": "2017–2024",
+      "color": "#9aa5b1"
+    },
+    "g3": {
+      "name": "2025–2026",
+      "color": "#2E6E96"
+    },
+    "y17": {
+      "name": "2017",
+      "color": "#9aa5b1"
+    },
+    "y21": {
+      "name": "2021",
+      "color": "#9aa5b1"
+    },
+    "y24": {
+      "name": "2024, last V8",
+      "color": "#2E6E96"
+    },
+    "y25": {
+      "name": "2025, redesign",
+      "color": "#e05c2a"
+    }
   },
   "charts": {
     "power": {
@@ -46,10 +91,26 @@
       "sub": "Factory horsepower by era — the 2025 twin-turbo V6 beat the V8 it replaced, and the NISMO went further on premium fuel.",
       "source": "Nissan press kits and specifications",
       "bars": [
-        ["p17", 390, "390 hp"],
-        ["p21", 400, "400 hp"],
-        ["p25", 425, "425 hp"],
-        ["pn",  460, "460 hp"]
+        [
+          "p17",
+          390,
+          "390 hp"
+        ],
+        [
+          "p21",
+          400,
+          "400 hp"
+        ],
+        [
+          "p25",
+          425,
+          "425 hp"
+        ],
+        [
+          "pn",
+          460,
+          "460 hp"
+        ]
       ]
     },
     "mpg": {
@@ -58,11 +119,31 @@
       "sub": "EPA combined. Dropping two cylinders and adding two turbochargers moved the Armada from thirsty to slightly less thirsty.",
       "source": "US EPA ratings via Nissan specifications",
       "bars": [
-        ["m8r", 16, "16 mpg"],
-        ["m8f", 15, "15 mpg"],
-        ["m6r", 18, "18 mpg"],
-        ["m6f", 17, "17 mpg"],
-        ["m6p", 16, "16 mpg"]
+        [
+          "m8r",
+          16,
+          "16 mpg"
+        ],
+        [
+          "m8f",
+          15,
+          "15 mpg"
+        ],
+        [
+          "m6r",
+          18,
+          "18 mpg"
+        ],
+        [
+          "m6f",
+          17,
+          "17 mpg"
+        ],
+        [
+          "m6p",
+          16,
+          "16 mpg"
+        ]
       ]
     },
     "cargo": {
@@ -71,8 +152,16 @@
       "sub": "Cargo behind the third row, cubic feet. A real gain, and still short of a Suburban.",
       "source": "Nissan published cargo volumes",
       "bars": [
-        ["g2", 16.5, "2017–2024 — 16.5"],
-        ["g3", 20.4, "2025–2026 — 20.4"]
+        [
+          "g2",
+          16.5,
+          "2017–2024 — 16.5"
+        ],
+        [
+          "g3",
+          20.4,
+          "2025–2026 — 20.4"
+        ]
       ]
     },
     "price": {
@@ -81,10 +170,26 @@
       "sub": "Average nationwide asking price by model year, December 2026 (2024 figure from the November 30 snapshot). Listings, not sale prices.",
       "source": "CarGurus nationwide listings",
       "bars": [
-        ["y17", 13635, "$13,635"],
-        ["y21", 24952, "$24,952"],
-        ["y24", 36784, "$36,784"],
-        ["y25", 57049, "$57,049"]
+        [
+          "y17",
+          13635,
+          "$13,635"
+        ],
+        [
+          "y21",
+          24952,
+          "$24,952"
+        ],
+        [
+          "y24",
+          36784,
+          "$36,784"
+        ],
+        [
+          "y25",
+          57049,
+          "$57,049"
+        ]
       ]
     }
   },
@@ -151,24 +256,95 @@
     },
     "score-5": {
       "alt": "Carveyance scorecard: 2025–2026 PRO-4X scores 7.5 out of 10, rated good"
+    },
+    "first-gen": {
+      "credit": "Nissan",
+      "alt": "A dark green 2004 Nissan Armada SE parked on a rocky beach, seen from above and behind"
     }
   },
   "find": {
     "picker": [
-      { "model": "Armada", "years": "2025–2026", "ch": "2025-2026" },
-      { "model": "Armada", "years": "2021–2024", "ch": "2021-2024" },
-      { "model": "Armada", "years": "2017–2020", "ch": "2017-2020" },
-      { "model": "PRO-4X or NISMO", "years": "2025–2026", "ch": "pro-4x-and-nismo" }
+      {
+        "model": "Armada",
+        "years": "2025–2026",
+        "ch": "2025-2026"
+      },
+      {
+        "model": "Armada",
+        "years": "2021–2024",
+        "ch": "2021-2024"
+      },
+      {
+        "model": "Armada",
+        "years": "2017–2020",
+        "ch": "2017-2020"
+      },
+      {
+        "model": "PRO-4X or NISMO",
+        "years": "2025–2026",
+        "ch": "pro-4x-and-nismo"
+      }
     ],
     "terms": {
-      "": ["Armada", "Nissan Armada", "full-size SUV", "3-row SUV", "body-on-frame SUV", "Nissan Patrol"],
-      "2025-2026": ["VR35DDTT", "twin-turbo Armada", "2025 Armada redesign", "Armada air suspension", "ProPILOT Assist 2.1", "Invisible Hood View"],
-      "2021-2024": ["2021 Armada facelift", "400 hp Armada", "12.3-inch screen", "Armada Midnight Edition", "last V8 Armada"],
-      "2017-2020": ["Y62 Armada", "VK56VD", "390 hp Armada", "Armada Platinum Reserve", "cheap V8 SUV"],
-      "pro-4x-and-nismo": ["Armada PRO-4X", "Armada NISMO", "460 hp Armada", "rear locker", "33-degree approach angle"],
-      "trims-and-years": ["Armada SV SL Platinum", "Platinum Reserve", "Armada trim levels", "Armada year by year"],
-      "towing-and-space": ["Armada towing", "8,500 lb", "Armada third row", "tongue weight", "Armada cargo space"],
-      "used-checklist": ["used Armada", "Armada problems", "Armada recalls", "19V654", "21V373", "26V455", "Armada buying guide"]
+      "": [
+        "Armada",
+        "Nissan Armada",
+        "full-size SUV",
+        "3-row SUV",
+        "body-on-frame SUV",
+        "Nissan Patrol"
+      ],
+      "2025-2026": [
+        "VR35DDTT",
+        "twin-turbo Armada",
+        "2025 Armada redesign",
+        "Armada air suspension",
+        "ProPILOT Assist 2.1",
+        "Invisible Hood View"
+      ],
+      "2021-2024": [
+        "2021 Armada facelift",
+        "400 hp Armada",
+        "12.3-inch screen",
+        "Armada Midnight Edition",
+        "last V8 Armada"
+      ],
+      "2017-2020": [
+        "Y62 Armada",
+        "VK56VD",
+        "390 hp Armada",
+        "Armada Platinum Reserve",
+        "cheap V8 SUV"
+      ],
+      "pro-4x-and-nismo": [
+        "Armada PRO-4X",
+        "Armada NISMO",
+        "460 hp Armada",
+        "rear locker",
+        "33-degree approach angle"
+      ],
+      "trims-and-years": [
+        "Armada SV SL Platinum",
+        "Platinum Reserve",
+        "Armada trim levels",
+        "Armada year by year"
+      ],
+      "towing-and-space": [
+        "Armada towing",
+        "8,500 lb",
+        "Armada third row",
+        "tongue weight",
+        "Armada cargo space"
+      ],
+      "used-checklist": [
+        "used Armada",
+        "Armada problems",
+        "Armada recalls",
+        "19V654",
+        "21V373",
+        "26V455",
+        "Armada buying guide"
+      ]
     }
   }
 }

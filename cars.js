@@ -38236,8 +38236,8 @@ const CARS = [
     ],
     "predecessor": null,
     "successor": {
-      "name": "Nissan Maxima (fourth generation)",
-      "id": null
+      "name": "Nissan Maxima (A32)",
+      "id": "nissan-maxima-a32"
     },
     "quick": "The sedan that put '4DSC' — 4-Door Sports Car — in its own window glass, and then ran with Audis and BMWs in the comparison tests to prove it. The SE with a 5-speed is the one.",
     "story": [
@@ -74351,7 +74351,10 @@ const CARS = [
         "mpg": { "combined": 34, "city": 35, "hwy": 33, "unit": "mpg", "kind": "epa", "note": "EPA, 2010 Altima Hybrid", "src": "https://www.edmunds.com/nissan/altima-hybrid/2010/features-specs" }
       }
     ],
-    "predecessor": null,
+    "predecessor": {
+      "name": "Nissan Altima (L31)",
+      "id": "nissan-altima-l31"
+    },
     "successor": { "name": "Nissan Altima (L33)", "id": "nissan-altima-l33" },
     "quick": "The Altima that briefly became three cars: a sedan, a coupe, and the only hybrid Nissan sold in America at the time.",
     "story": [
@@ -75158,6 +75161,10 @@ const CARS = [
         }
       }
     ],
+    "predecessor": {
+      "name": "Nissan Sentra (B16)",
+      "id": "nissan-sentra-b16"
+    },
     "successor": { "name": "Nissan Sentra (B18)", "id": "nissan-sentra-b18" },
     "quick": "The cheap, roomy Sentra — and the only modern one offered with a manual or a turbo. A 2019 SR makes 124 hp; a 2019 SR Turbo makes 188, and nothing outside tells you which.",
     "story": [
@@ -75447,6 +75454,10 @@ const CARS = [
         "detail": "A comfort and appearance package, offered the year Safety Shield 360 became standard across the line"
       }
     ],
+    "predecessor": {
+      "name": "Nissan Murano (Z51)",
+      "id": "nissan-murano-z51"
+    },
     "successor": {
       "name": "Nissan Murano (Z53)",
       "id": "nissan-murano-z53"
@@ -75956,6 +75967,10 @@ const CARS = [
         "detail": "A separate, smaller vehicle sold alongside this one, not a trim of it"
       }
     ],
+    "predecessor": {
+      "name": "Nissan Rogue (first generation)",
+      "id": "nissan-rogue-s35"
+    },
     "quick": "The Rogue that made Nissan's numbers: a 170-hp 2.5-liter four and a CVT in a usefully square box, sold in enormous quantity, and offered for 3 years with a hybrid system almost nobody bought.",
     "story": [
       "The T32 Rogue arrived for 2014 and ran through 2020, and for several of those years it was the best-selling vehicle in Nissan's lineup. The formula was deliberately unambitious: a 2.5-liter QR25DE four making 170 hp and 175 lb-ft, an Xtronic continuously variable transmission, front or all-wheel drive, and a cabin built around a flat cargo floor and a second row that slid and reclined. Nissan's Divide-N-Hide system used removable panels to split the cargo hold horizontally or vertically. Some 2017 examples were sold with a small third row.",
@@ -88286,5 +88301,1117 @@ const CARS = [
       "title": "The Chevrolet Volt Buyer's Guide",
       "blurb": "The plug-in that brought its own plan B — the BECM special coverage, the mandatory charging test, and why 2019 is different, in 3 chapters."
     }
+  },
+  {
+    "id": "nissan-maxima-a32",
+    "family": null,
+    "name": "Nissan Maxima (A32)",
+    "aka": [
+      "Infiniti I30",
+      "Nissan Cefiro",
+      "Maxima QX"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Smyrna, Tennessee)",
+    "country": "Japan / United States",
+    "years": "1995–1999",
+    "start": 1995,
+    "end": 1999,
+    "shop": null,
+    "body": "4-door sedan",
+    "engine": "3.0-liter V6",
+    "drive": "Front-wheel drive",
+    "gearbox": "5-speed manual or 4-speed automatic",
+    "specsFor": "1997 Maxima SE, 3.0 V6",
+    "power": {
+      "hp": 190,
+      "note": "VQ30DE, with 205 lb-ft. The only engine offered in North America",
+      "src": "https://www.kbb.com/nissan/maxima/1995/specs"
+    },
+    "weight": {
+      "kg": 1302,
+      "lb": 2870,
+      "note": "Curb",
+      "src": "https://www.carwhere.com/marques/nissan/maxima"
+    },
+    "zero60": {
+      "na": "No instrumented test sourced for this generation"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "na": "No EPA rating sourced for this generation"
+    },
+    "built": {
+      "na": "No US or worldwide production total sourced for this generation"
+    },
+    "versions": [
+      {
+        "name": "SE",
+        "detail": "The sporting trim, and the only Maxima of this era offered with a 5-speed manual in the US"
+      }
+    ],
+    "predecessor": {
+      "name": "Nissan Maxima (J30)",
+      "id": "nissan-maxima-j30"
+    },
+    "successor": {
+      "name": "Nissan Maxima (A33)",
+      "id": "nissan-maxima-a33"
+    },
+    "quick": "The Maxima that introduced the VQ V6, and the car Infiniti sold alongside it as the I30.",
+    "story": [
+      "Nissan redesigned the Maxima for 1995 around the new VQ30DE, a 3.0-liter V6 making 190 hp and 205 lb-ft. It replaced the older VG series and began a run that would see VQ engines in almost everything Nissan built for the next 2 decades. In North America it was the only engine offered.",
+      "Infiniti sold the same car as the I30 with different trim, and Nissan sold it in Europe as the Maxima QX. At 2,870 lb it was light for a 6-cylinder sedan, which is most of why it felt quicker than its numbers suggested."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A Nissan Maxima SE of the A32 generation"
+    },
+    "guide": null,
+    "match": []
+  },
+  {
+    "id": "nissan-maxima-a33",
+    "family": null,
+    "name": "Nissan Maxima (A33)",
+    "aka": [
+      "Nissan Cefiro",
+      "Maxima QX"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Smyrna, Tennessee)",
+    "country": "Japan / United States",
+    "years": "2000–2003",
+    "start": 2000,
+    "end": 2003,
+    "shop": null,
+    "body": "4-door sedan",
+    "engine": "3.5-liter V6",
+    "drive": "Front-wheel drive",
+    "gearbox": "5-speed manual or 4-speed automatic",
+    "specsFor": "2002 Maxima SE, 3.5 V6",
+    "power": {
+      "hp": 255,
+      "note": "VQ35DE, from 2002. The 2000–2001 cars used a 3.0 VQ30DE-K",
+      "src": "https://auto-data.net/en/nissan-maxima-qx-v-a33-3.5-i-v6-24v-255hp-673"
+    },
+    "weight": {
+      "kg": 1460,
+      "lb": 3219,
+      "note": "Curb, 3.5",
+      "src": "https://auto-data.net/en/nissan-maxima-qx-v-a33-3.5-i-v6-24v-255hp-673"
+    },
+    "zero60": {
+      "na": "No instrumented test sourced for this generation"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "na": "No EPA rating sourced for this generation"
+    },
+    "built": {
+      "na": "No US or worldwide production total sourced for this generation"
+    },
+    "versions": [
+      {
+        "name": "2000–2001 3.0",
+        "detail": "The launch engine, a VQ30DE-K, replaced by the 3.5 for 2002",
+        "power": {
+          "na": "No separate output figure sourced for the US 3.0"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Nissan Maxima (A32)",
+      "id": "nissan-maxima-a32"
+    },
+    "successor": {
+      "name": "Nissan Maxima (A34)",
+      "id": "nissan-maxima-a34"
+    },
+    "quick": "The shortest Maxima generation, and the one where the 3.5-liter VQ35DE arrived.",
+    "story": [
+      "The A33 ran only 4 model years in the US. It launched for 2000 with a 3.0-liter VQ30DE-K and was substantially rethought for 2002, when the 3.5-liter VQ35DE arrived with 255 hp and the styling was reworked.",
+      "It is the least celebrated modern Maxima, sitting between the A32 that made the VQ's reputation and the much larger A34 that followed. The 2002–2003 cars are the ones worth seeking: same body, considerably more engine."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A Nissan Maxima of the A33 generation, seen from the rear"
+    },
+    "guide": null,
+    "match": []
+  },
+  {
+    "id": "nissan-maxima-a34",
+    "family": null,
+    "name": "Nissan Maxima (A34)",
+    "aka": [
+      "Maxima QX"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Smyrna, Tennessee)",
+    "country": "Japan / United States",
+    "years": "2004–2008",
+    "start": 2004,
+    "end": 2008,
+    "shop": null,
+    "body": "4-door sedan",
+    "engine": "3.5-liter V6",
+    "drive": "Front-wheel drive",
+    "gearbox": "6-speed manual or CVT",
+    "specsFor": "2004 Maxima SE, 3.5 V6",
+    "power": {
+      "hp": 265,
+      "note": "VQ35DE",
+      "src": "https://www.kbb.com/nissan/maxima/2004/specs"
+    },
+    "weight": {
+      "kg": 1610,
+      "lb": 3549,
+      "note": "Curb",
+      "src": "https://auto-data.net/en/nissan-maxima-qx-vi-a34-3.5-i-v6-24v-268hp-669"
+    },
+    "zero60": {
+      "na": "No instrumented test sourced for this generation"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "na": "No EPA rating sourced for this generation"
+    },
+    "built": {
+      "na": "No US or worldwide production total sourced for this generation"
+    },
+    "versions": [
+      {
+        "name": "SE 6-speed manual",
+        "detail": "A 6-speed manual was offered on the SE, the last Maxima sold here with 3 pedals"
+      }
+    ],
+    "predecessor": {
+      "name": "Nissan Maxima (A33)",
+      "id": "nissan-maxima-a33"
+    },
+    "successor": {
+      "name": "Nissan Maxima (A35)",
+      "id": "nissan-maxima-a35"
+    },
+    "quick": "The biggest Maxima yet, built on the Altima's platform and the last one offered with a manual gearbox.",
+    "story": [
+      "For 2004 the Maxima moved to the FF-L platform it shared with the Altima and grew substantially. The 3.5-liter VQ35DE made 265 hp, and a 6-speed manual was available on the SE: the last time a Maxima was sold in America with a clutch pedal.",
+      "It is the generation that began the Maxima's drift away from the compact sports sedan the A32 had been, toward the larger front-drive 4-door coupe Nissan marketed from 2009 onward."
+    ],
+    "articles": [],
+    "photo": null,
+    "guide": null,
+    "match": []
+  },
+  {
+    "id": "nissan-maxima-a35",
+    "family": null,
+    "name": "Nissan Maxima (A35)",
+    "aka": [
+      "4-Door Sports Car"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Smyrna, Tennessee)",
+    "country": "Japan / United States",
+    "years": "2009–2014",
+    "start": 2009,
+    "end": 2014,
+    "shop": null,
+    "body": "4-door sedan",
+    "engine": "3.5-liter V6",
+    "drive": "Front-wheel drive",
+    "gearbox": "CVT",
+    "specsFor": "2009 Maxima SV, 3.5 V6",
+    "power": {
+      "hp": 290,
+      "note": "VQ35DE",
+      "src": "https://www.auto-data.net/en/nissan-maxima-model-84"
+    },
+    "weight": {
+      "kg": 1629,
+      "lb": 3591,
+      "note": "Curb, SE",
+      "src": "https://automobile.fandom.com/wiki/Nissan_Maxima"
+    },
+    "zero60": {
+      "na": "No instrumented test sourced for this generation"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "na": "No EPA rating sourced for this generation"
+    },
+    "built": {
+      "na": "No US or worldwide production total sourced for this generation"
+    },
+    "versions": [
+      {
+        "name": "Sport Package",
+        "detail": "Paddle shifters, a sport-tuned suspension and 19-inch wheels"
+      }
+    ],
+    "predecessor": {
+      "name": "Nissan Maxima (A34)",
+      "id": "nissan-maxima-a34"
+    },
+    "successor": null,
+    "quick": "The one Nissan advertised as a 4-Door Sports Car, with 290 hp and no manual gearbox at all.",
+    "story": [
+      "The A35 arrived for 2009 shorter and wider than the A34, with 290 hp from the VQ35DE and a CVT as the only transmission. Nissan marketed it as a 4-Door Sports Car, a line that invited more argument than it settled.",
+      "There is no manual. That is the detail that divides opinion on this generation, because the outgoing A34 had offered one and the A35's extra power never fully answered for its absence."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A Nissan Maxima of the A35 generation"
+    },
+    "guide": null,
+    "match": []
+  },
+  {
+    "id": "nissan-sentra-b15",
+    "family": null,
+    "name": "Nissan Sentra (B15)",
+    "aka": [
+      "Nissan Sunny",
+      "Sentra SE-R Spec V"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Aguascalientes, Mexico)",
+    "country": "Japan / Mexico",
+    "years": "2000–2006",
+    "start": 2000,
+    "end": 2006,
+    "shop": null,
+    "body": "4-door sedan",
+    "engine": "1.8-liter inline-4",
+    "drive": "Front-wheel drive",
+    "gearbox": "5-speed manual, 6-speed manual or 4-speed automatic",
+    "specsFor": "2002 Sentra, 1.8",
+    "power": {
+      "hp": 126,
+      "note": "QG18DE. The SE-R and SE-R Spec V used a 2.5-liter QR25DE instead",
+      "src": "https://www.automoli.com/au/vehicles/nissan/sentra/sentra-b15-270/"
+    },
+    "weight": {
+      "na": "No factory curb weight sourced for this generation"
+    },
+    "zero60": {
+      "na": "No instrumented test sourced for this generation"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "na": "No EPA rating sourced for this generation"
+    },
+    "built": {
+      "na": "No US or worldwide production total sourced for this generation"
+    },
+    "versions": [
+      {
+        "name": "SE-R and SE-R Spec V",
+        "detail": "From 2002, a 2.5-liter QR25DE in place of the 1.8, with the Spec V getting a 6-speed manual and a limited-slip differential",
+        "power": {
+          "na": "No US output figure sourced for the B15 SE-R"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": {
+      "name": "Nissan Sentra (B16)",
+      "id": "nissan-sentra-b16"
+    },
+    "quick": "The Sentra that brought the SE-R badge back, with a 2.5-liter four in a car otherwise built to a price.",
+    "story": [
+      "The B15 ran 7 model years, built in Aguascalientes. Most were 1.8-liter cars sold on price. What makes the generation interesting is the 2002 return of the SE-R, and above it the SE-R Spec V, which took the 2.5-liter QR25DE, a 6-speed manual and a limited-slip differential.",
+      "Nissan had invented the sport compact category with the 1991 Sentra SE-R and then let it lapse. The B15 Spec V was the attempt to get it back."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A Nissan Sentra SE-R of the B15 generation"
+    },
+    "guide": null,
+    "match": []
+  },
+  {
+    "id": "nissan-sentra-b16",
+    "family": null,
+    "name": "Nissan Sentra (B16)",
+    "aka": [
+      "Sentra SE-R Spec V"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Aguascalientes, Mexico)",
+    "country": "Japan / Mexico",
+    "years": "2007–2012",
+    "start": 2007,
+    "end": 2012,
+    "shop": null,
+    "body": "4-door sedan",
+    "engine": "2.0-liter inline-4",
+    "drive": "Front-wheel drive",
+    "gearbox": "6-speed manual or CVT",
+    "specsFor": "2012 Sentra S, 2.0",
+    "power": {
+      "hp": 140,
+      "note": "MR20DE",
+      "src": "https://www.kbb.com/nissan/sentra/2012/specs/"
+    },
+    "weight": {
+      "na": "No factory curb weight sourced for this generation"
+    },
+    "zero60": {
+      "na": "No instrumented test sourced for this generation"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "na": "No EPA rating sourced for this generation"
+    },
+    "built": {
+      "na": "No US or worldwide production total sourced for this generation"
+    },
+    "versions": [
+      {
+        "name": "SE-R",
+        "detail": "2.5-liter QR25DE with the CVT",
+        "power": {
+          "hp": 177,
+          "note": "QR25DE",
+          "src": "https://usa.nissannews.com/en-US/releases/us-2012-nissan-sentra-press-kit"
+        }
+      },
+      {
+        "name": "SE-R Spec V",
+        "detail": "The high-output QR25DE with a 6-speed manual, premium fuel and a limited-slip differential",
+        "power": {
+          "hp": 200,
+          "note": "High-output QR25DE",
+          "src": "https://usa.nissannews.com/en-US/releases/us-2012-nissan-sentra-press-kit"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Nissan Sentra (B15)",
+      "id": "nissan-sentra-b15"
+    },
+    "successor": {
+      "name": "Nissan Sentra (B17)",
+      "id": "nissan-sentra-b17"
+    },
+    "quick": "The last Sentra with a genuine hot version: a 200-hp SE-R Spec V with a 6-speed manual.",
+    "story": [
+      "The B16 arrived for 2007 on a 2.0-liter MR20DE making 140 hp, with a CVT that became the volume choice. In March 2007 Nissan added the SE-R at 177 hp and the SE-R Spec V at 200, both on the 2.5-liter QR25DE.",
+      "The Spec V is the one that matters. It took the high-output engine, a 6-speed manual, a limited-slip differential and premium fuel, and it was the last Sentra sold here with that much intent behind it. Nothing in the B17 or B18 replaced it."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A Nissan Sentra of the B16 generation"
+    },
+    "guide": null,
+    "match": []
+  },
+  {
+    "id": "nissan-altima-u13",
+    "family": null,
+    "name": "Nissan Altima (U13)",
+    "aka": [
+      "Nissan Stanza Altima",
+      "Nissan Bluebird"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Smyrna, Tennessee)",
+    "country": "Japan / United States",
+    "years": "1993–1997",
+    "start": 1993,
+    "end": 1997,
+    "shop": null,
+    "body": "4-door sedan",
+    "engine": "2.4-liter inline-4",
+    "drive": "Front-wheel drive",
+    "gearbox": "5-speed manual or 4-speed automatic",
+    "specsFor": "1995 Altima GXE, 2.4",
+    "power": {
+      "hp": 150,
+      "note": "KA24DE, with 154 lb-ft. The only engine offered",
+      "src": "https://www.chise.org/ipfs/QmXoypizjW3WknFiJnKLwHCnL72vedxjQkDDP1mXWo6uco/wiki/Nissan_Altima.html"
+    },
+    "weight": {
+      "kg": 1294,
+      "lb": 2853,
+      "note": "Curb",
+      "src": "https://auto-data.net/en/nissan-altima-i-2.4i-150hp-780"
+    },
+    "zero60": {
+      "na": "No instrumented test sourced for this generation"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "na": "No EPA rating sourced for this generation"
+    },
+    "built": {
+      "na": "No US or worldwide production total sourced for this generation"
+    },
+    "versions": [],
+    "predecessor": null,
+    "successor": {
+      "name": "Nissan Altima (L30)",
+      "id": "nissan-altima-l30"
+    },
+    "quick": "The first Altima, a compact car with one engine, built at Smyrna from 1992.",
+    "story": [
+      "The Altima replaced the Stanza for 1993 and was badged Stanza Altima for its first year. Every one used the 2.4-liter KA24DE making 150 hp, with a 5-speed manual or a 4-speed automatic. It was a compact car then, not the mid-sizer the nameplate later became.",
+      "Most of the final-year cars were sold as 1997.5 models, carrying the added structure needed to meet the 1997 side-impact standard."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A Nissan Altima of the U13 generation"
+    },
+    "guide": null,
+    "match": []
+  },
+  {
+    "id": "nissan-altima-l30",
+    "family": null,
+    "name": "Nissan Altima (L30)",
+    "aka": [
+      "Nissan Bluebird (U14)"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Smyrna, Tennessee)",
+    "country": "Japan / United States",
+    "years": "1998–2001",
+    "start": 1998,
+    "end": 2001,
+    "shop": null,
+    "body": "4-door sedan",
+    "engine": "2.4-liter inline-4",
+    "drive": "Front-wheel drive",
+    "gearbox": "5-speed manual or 4-speed automatic",
+    "specsFor": "1999 Altima GXE, 2.4",
+    "power": {
+      "hp": 155,
+      "note": "KA24DE. Rated 150 hp at launch, 155 from the 1999 update",
+      "src": "https://ipfs.ssi.eecc.de/ipns/en.wikipedia-on-ipfs.org/wiki/Nissan_Altima"
+    },
+    "weight": {
+      "na": "No factory curb weight sourced for this generation"
+    },
+    "zero60": {
+      "na": "No instrumented test sourced for this generation"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "na": "No EPA rating sourced for this generation"
+    },
+    "built": {
+      "na": "No US or worldwide production total sourced for this generation"
+    },
+    "versions": [],
+    "predecessor": {
+      "name": "Nissan Altima (U13)",
+      "id": "nissan-altima-u13"
+    },
+    "successor": {
+      "name": "Nissan Altima (L31)",
+      "id": "nissan-altima-l31"
+    },
+    "quick": "The generation that moved the Altima into the mid-size class, still on one 4-cylinder engine.",
+    "story": [
+      "The L30 arrived for 1998, larger than the U13 and reclassified as a mid-size car. The engine did not change in kind: the 2.4-liter KA24DE carried over, rated 150 hp and then 155 after the 1999 update.",
+      "It is the quietest chapter in the Altima's history. No V6 was offered, the styling was deliberately anonymous, and the car sold on space and price until the L31 arrived in 2002 and changed the model's reputation entirely."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A Nissan Altima of the L30 generation"
+    },
+    "guide": null,
+    "match": []
+  },
+  {
+    "id": "nissan-altima-l31",
+    "family": null,
+    "name": "Nissan Altima (L31)",
+    "aka": [
+      "Altima SE-R"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Smyrna, Tennessee)",
+    "country": "Japan / United States",
+    "years": "2002–2006",
+    "start": 2002,
+    "end": 2006,
+    "shop": null,
+    "body": "4-door sedan",
+    "engine": "2.5-liter inline-4",
+    "drive": "Front-wheel drive",
+    "gearbox": "5-speed manual, 6-speed manual, 4-speed or 5-speed automatic",
+    "specsFor": "2002 Altima 2.5 S",
+    "power": {
+      "hp": 175,
+      "note": "QR25DE. A 3.5-liter VQ35DE V6 was the alternative",
+      "src": "https://www.auto-data.net/en/compare?carId1=777"
+    },
+    "weight": {
+      "na": "No factory curb weight sourced for this generation"
+    },
+    "zero60": {
+      "na": "No instrumented test sourced for this generation"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "na": "No EPA rating sourced for this generation"
+    },
+    "built": {
+      "na": "No US or worldwide production total sourced for this generation"
+    },
+    "versions": [
+      {
+        "name": "3.5 V6",
+        "detail": "The VQ35DE, which made the Altima genuinely quick and is the reason this generation is remembered",
+        "power": {
+          "na": "No single US output figure sourced; it rose across the generation"
+        }
+      },
+      {
+        "name": "SE-R",
+        "detail": "2005–2006 only, the most powerful L31 and the only Altima to wear the SE-R badge",
+        "power": {
+          "na": "No US output figure sourced for the Altima SE-R"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Nissan Altima (L30)",
+      "id": "nissan-altima-l30"
+    },
+    "successor": {
+      "name": "Nissan Altima (L32)",
+      "id": "nissan-altima-l32"
+    },
+    "quick": "The Altima that got a V6 and won North American Car of the Year, turning a rental-lot nameplate into a real one.",
+    "story": [
+      "The L31 arrived for 2002 much larger, much better looking, and for the first time with a V6. The 2.5-liter QR25DE made 175 hp as the base engine; the 3.5-liter VQ35DE above it did far more, and it is the reason this generation is remembered at all. It won North American Car of the Year for 2002.",
+      "Nissan added an Altima SE-R for 2005 and 2006, the only time the badge appeared on this model. Build quality and oil consumption on early QR25DE cars are the usual cautions."
+    ],
+    "articles": [],
+    "photo": null,
+    "guide": null,
+    "match": []
+  },
+  {
+    "id": "nissan-pathfinder-wd21",
+    "family": null,
+    "name": "Nissan Pathfinder (WD21)",
+    "aka": [
+      "Nissan Terrano"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Japan)",
+    "country": "Japan",
+    "years": "1987–1995",
+    "start": 1987,
+    "end": 1995,
+    "shop": null,
+    "body": "2-door or 4-door SUV",
+    "engine": "3.0-liter V6",
+    "drive": "Rear-wheel drive or part-time 4WD",
+    "gearbox": "5-speed manual or 4-speed automatic",
+    "specsFor": "1995 Pathfinder SE 4WD",
+    "power": {
+      "hp": 153,
+      "note": "VG30E. Rated 143 hp before the 1990 fuel-injection revision",
+      "src": "https://www.kbb.com/nissan/pathfinder/1995/specs"
+    },
+    "weight": {
+      "kg": 1876,
+      "lb": 4135,
+      "note": "Curb, 1995",
+      "src": "https://www.kbb.com/nissan/pathfinder/1995/specs"
+    },
+    "zero60": {
+      "na": "No instrumented test sourced for this generation"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "combined": 15,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA combined, 1995",
+      "src": "https://www.kbb.com/nissan/pathfinder/1995/specs"
+    },
+    "built": {
+      "na": "No US or worldwide production total sourced for this generation"
+    },
+    "versions": [
+      {
+        "name": "2.4 four",
+        "detail": "The base engine at launch, 106 hp",
+        "power": {
+          "hp": 106,
+          "note": "Z24i",
+          "src": "https://grokipedia.com/page/Nissan_Pathfinder"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": {
+      "name": "Nissan Pathfinder (R50)",
+      "id": "nissan-pathfinder-r50"
+    },
+    "quick": "The body-on-frame original, built on the Hardbody pickup and sold as a 2-door before it was a 4-door.",
+    "story": [
+      "Nissan brought the Pathfinder to America for 1987 to answer the Toyota 4Runner, building it body-on-frame on the D21 Hardbody pickup. It came only as a 2-door at first; the 4-door followed in 1989, with rear door handles hidden in the C-pillar to preserve the 2-door's profile.",
+      "The 3.0-liter VG30E made 143 hp and then 153 after a 1990 revision to its fuel injection. North American production ended after 1995."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A Nissan Pathfinder of the WD21 generation"
+    },
+    "guide": null,
+    "match": []
+  },
+  {
+    "id": "nissan-pathfinder-r50",
+    "family": null,
+    "name": "Nissan Pathfinder (R50)",
+    "aka": [
+      "Infiniti QX4",
+      "Nissan Terrano"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Japan)",
+    "country": "Japan",
+    "years": "1996–2004",
+    "start": 1996,
+    "end": 2004,
+    "shop": null,
+    "body": "4-door SUV",
+    "engine": "3.3-liter V6",
+    "drive": "Rear-wheel drive or 4WD",
+    "gearbox": "5-speed manual or 4-speed automatic",
+    "specsFor": "1996 Pathfinder SE 4WD, 3.3 V6",
+    "power": {
+      "hp": 168,
+      "note": "VG33E",
+      "src": "https://www.autotrader.com/videos/Nissan/Pathfinder"
+    },
+    "weight": {
+      "kg": 1890,
+      "lb": 4167,
+      "note": "Curb, lighter configurations of this generation",
+      "src": "https://www.encycarpedia.com/us/nissan/96-pathfinder"
+    },
+    "zero60": {
+      "na": "No instrumented test sourced for this generation"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "na": "No EPA rating sourced for this generation"
+    },
+    "built": {
+      "na": "No US or worldwide production total sourced for this generation"
+    },
+    "versions": [
+      {
+        "name": "3.5 V6",
+        "detail": "From 2001, the VQ35DE in place of the 3.3",
+        "power": {
+          "hp": 240,
+          "note": "VQ35DE, 2004",
+          "src": "https://www.kbb.com/nissan/pathfinder/2004/specs"
+        },
+        "weight": {
+          "kg": 1952,
+          "lb": 4304,
+          "note": "Curb, 2004 4WD",
+          "src": "https://www.kbb.com/nissan/pathfinder/2004/specs"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Nissan Pathfinder (WD21)",
+      "id": "nissan-pathfinder-wd21"
+    },
+    "successor": {
+      "name": "Nissan Pathfinder (R51)",
+      "id": null
+    },
+    "quick": "The unibody Pathfinder, sold alongside its own luxury twin as the Infiniti QX4.",
+    "story": [
+      "For 1996 the Pathfinder left the pickup frame behind for a unibody, gaining ride quality and aerodynamics and losing some of the WD21's bluntness. The 3.3-liter VG33E made 168 hp at launch.",
+      "Infiniti sold the same vehicle as the QX4 from 1997. The 3.5-liter VQ35DE replaced the 3.3 for 2001 and lifted output substantially, to 240 hp by 2004, which is the version most worth finding."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A Nissan Pathfinder of the R50 generation"
+    },
+    "guide": null,
+    "match": []
+  },
+  {
+    "id": "nissan-rogue-s35",
+    "family": null,
+    "name": "Nissan Rogue (first generation)",
+    "aka": [
+      "S35",
+      "Rogue Select"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Kyushu, Japan)",
+    "country": "Japan",
+    "years": "2008–2013",
+    "start": 2008,
+    "end": 2013,
+    "shop": null,
+    "body": "4-door compact SUV",
+    "engine": "2.5-liter inline-4",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "CVT",
+    "specsFor": "2012 Rogue S FWD",
+    "power": {
+      "hp": 170,
+      "note": "QR25DE, with 175 lb-ft",
+      "src": "https://www.kbb.com/nissan/rogue/2012/specs/"
+    },
+    "weight": {
+      "kg": 1486,
+      "lb": 3276,
+      "note": "Curb, 2012 S front-wheel drive",
+      "src": "https://www.cars.com/research/nissan-rogue-2012/specs/337680/"
+    },
+    "zero60": {
+      "na": "No instrumented test sourced for this generation"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "combined": 24,
+      "city": 22,
+      "hwy": 26,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2012",
+      "src": "https://www.kbb.com/nissan/rogue/2012/specs/"
+    },
+    "built": {
+      "na": "No US or worldwide production total sourced for this generation"
+    },
+    "versions": [
+      {
+        "name": "Rogue Select",
+        "detail": "The 2014–2015 carryover: this body sold for 2 extra years alongside the redesigned Rogue, the same trick Nissan later played with the Kicks Play"
+      },
+      {
+        "name": "AWD",
+        "detail": "Adds about 150 lb",
+        "weight": {
+          "kg": 1555,
+          "lb": 3428,
+          "note": "Curb, 2012 S all-wheel drive",
+          "src": "https://www.cars.com/research/nissan-rogue-2012/specs/337677/"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": {
+      "name": "Nissan Rogue (second generation)",
+      "id": "nissan-rogue-2nd-gen"
+    },
+    "quick": "Nissan's first compact crossover for America, one engine and a CVT from the first day to the last.",
+    "story": [
+      "The Rogue arrived for 2008 as Nissan's answer to the RAV4 and CR-V, built in Kyushu on the same platform family as the Sentra. One engine, the 170-hp QR25DE, drove a CVT; there was never a V6 or a manual.",
+      "It outlived its own replacement. When the redesigned Rogue arrived for 2014, Nissan kept building this one as the Rogue Select for 2 more years, the same move it would repeat a decade later with the Kicks Play."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A first-generation Nissan Rogue"
+    },
+    "guide": null,
+    "match": []
+  },
+  {
+    "id": "nissan-murano-z51",
+    "family": null,
+    "name": "Nissan Murano (Z51)",
+    "aka": [
+      "Murano CrossCabriolet"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Kyushu, Japan)",
+    "country": "Japan",
+    "years": "2009–2014",
+    "start": 2009,
+    "end": 2014,
+    "shop": null,
+    "body": "4-door mid-size SUV",
+    "engine": "3.5-liter V6",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "CVT",
+    "specsFor": "2009 Murano SL AWD",
+    "power": {
+      "hp": 265,
+      "note": "VQ35DE, with 246 lb-ft",
+      "src": "https://www.kbb.com/nissan/murano/2009/specs"
+    },
+    "weight": {
+      "na": "No factory curb weight sourced for this generation"
+    },
+    "zero60": {
+      "na": "No instrumented test sourced for this generation"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "combined": 20,
+      "city": 18,
+      "hwy": 23,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2009",
+      "src": "https://www.kbb.com/nissan/murano/2009/specs"
+    },
+    "built": {
+      "na": "No US or worldwide production total sourced for this generation"
+    },
+    "versions": [
+      {
+        "name": "CrossCabriolet",
+        "detail": "The 2-door convertible version, sold 2011–2014 and given its own Index card"
+      }
+    ],
+    "predecessor": {
+      "name": "Nissan Murano (Z50)",
+      "id": null
+    },
+    "successor": {
+      "name": "Nissan Murano (Z52)",
+      "id": "nissan-murano-z52"
+    },
+    "quick": "The second Murano, and the only mid-size SUV of its era to spawn a 2-door convertible.",
+    "story": [
+      "The Z51 arrived for 2009 with the 3.5-liter VQ35DE making 265 hp through a CVT, front- or all-wheel drive. It kept the first Murano's formula: a V6 crossover sold on cabin quality and ride rather than on any pretense of capability.",
+      "Its distinction is what Nissan did next. In 2011 it cut the roof and 2 doors off and sold the result as the Murano CrossCabriolet, a decision nobody has repeated."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A Nissan Murano of the Z51 generation"
+    },
+    "guide": null,
+    "match": []
+  },
+  {
+    "id": "nissan-murano-crosscabriolet",
+    "family": null,
+    "name": "Nissan Murano CrossCabriolet",
+    "aka": [
+      "CrossCab"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Kyushu, Japan)",
+    "country": "Japan",
+    "years": "2011–2014",
+    "start": 2011,
+    "end": 2014,
+    "shop": null,
+    "body": "2-door convertible SUV",
+    "engine": "3.5-liter V6",
+    "drive": "All-wheel drive",
+    "gearbox": "CVT",
+    "specsFor": "2012 Murano CrossCabriolet AWD",
+    "power": {
+      "hp": 265,
+      "note": "VQ35DE, with 248 lb-ft",
+      "src": "https://www.auto-data.net/en/nissan-murano-crosscabriolet-ii-z51-facelift-2010-3.5-v6-265hp-4wd-cvt-37776"
+    },
+    "weight": {
+      "kg": 2013,
+      "lb": 4438,
+      "note": "Curb",
+      "src": "https://www.auto-data.net/en/nissan-murano-crosscabriolet-ii-z51-facelift-2010-3.5-v6-265hp-4wd-cvt-37776"
+    },
+    "zero60": {
+      "na": "No instrumented test sourced for this generation"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "na": "No EPA rating sourced"
+    },
+    "built": {
+      "na": "No US or worldwide production total sourced for this generation"
+    },
+    "versions": [],
+    "predecessor": null,
+    "successor": null,
+    "quick": "A 4,438-lb, 4-seat, 2-door convertible SUV that cost more than a Z. Nobody has built one since.",
+    "story": [
+      "Nissan took the Z51 Murano, removed the roof and 2 of the doors, and sold the result from 2011 as the CrossCabriolet. It kept the 265-hp VQ35DE, all-wheel drive and the CVT, seated 4, and weighed 4,438 lb with the structure needed to replace the roof it no longer had.",
+      "A 2012 car listed at $44,540, which was Z money for something that was neither quick nor practical. Fewer than 4 model years later it was gone, and no manufacturer has tried a convertible mid-size SUV since. That is most of why it is worth a card."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A Nissan Murano CrossCabriolet"
+    },
+    "guide": null,
+    "match": []
+  },
+  {
+    "id": "nissan-versa-c11",
+    "family": null,
+    "name": "Nissan Versa (C11)",
+    "aka": [
+      "Nissan Tiida",
+      "Nissan Latio"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Aguascalientes, Mexico)",
+    "country": "Japan / Mexico",
+    "years": "2007–2012",
+    "start": 2007,
+    "end": 2012,
+    "shop": null,
+    "body": "4-door sedan or 5-door hatchback",
+    "engine": "1.8-liter inline-4",
+    "drive": "Front-wheel drive",
+    "gearbox": "6-speed manual, 4-speed automatic or CVT",
+    "specsFor": "2008 Versa 1.8 S hatchback",
+    "power": {
+      "hp": 122,
+      "note": "MR18DE, with 127 lb-ft",
+      "src": "https://www.truedelta.com/-Rogue-vs-Nissan-Versa-specs-comparison,776-198,2008-2012"
+    },
+    "weight": {
+      "na": "No factory curb weight sourced for this generation"
+    },
+    "zero60": {
+      "na": "No instrumented test sourced for this generation"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "na": "No EPA rating sourced for this generation"
+    },
+    "built": {
+      "na": "No US or worldwide production total sourced for this generation"
+    },
+    "versions": [
+      {
+        "name": "1.6",
+        "detail": "Added for 2009 as the cheapest new car sold in America at the time"
+      }
+    ],
+    "predecessor": null,
+    "successor": {
+      "name": "Nissan Versa (N17)",
+      "id": null
+    },
+    "quick": "The first US Versa, sold as a hatchback as well as a sedan and briefly the cheapest new car in America.",
+    "story": [
+      "The Versa reached America for 2007 as a rebadged Tiida, built in Aguascalientes and offered as both a 5-door hatchback and a sedan. The 1.8-liter MR18DE made 122 hp, with a 6-speed manual, a 4-speed automatic or a CVT.",
+      "Nissan added a stripped 1.6 for 2009 that undercut everything else on sale in the US. The hatchback is the version worth remembering, because the generations that followed dropped it in favor of the sedan and the Note."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A Nissan Versa hatchback of the C11 generation"
+    },
+    "guide": null,
+    "match": []
+  },
+  {
+    "id": "nissan-cube-z12",
+    "family": null,
+    "name": "Nissan Cube (Z12)",
+    "aka": [
+      "Z12"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Japan)",
+    "country": "Japan",
+    "years": "2009–2014",
+    "start": 2009,
+    "end": 2014,
+    "shop": null,
+    "body": "5-door hatchback",
+    "engine": "1.8-liter inline-4",
+    "drive": "Front-wheel drive",
+    "gearbox": "6-speed manual or CVT",
+    "specsFor": "2010 Cube 1.8 S",
+    "power": {
+      "hp": 122,
+      "note": "MR18DE, with 127 lb-ft",
+      "src": "https://proxy.ifixit.com/Device/Nissan_Cube"
+    },
+    "weight": {
+      "na": "No factory curb weight sourced for this generation"
+    },
+    "zero60": {
+      "na": "No instrumented test sourced for this generation"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "na": "No EPA rating sourced for this generation"
+    },
+    "built": {
+      "na": "No US or worldwide production total sourced for this generation"
+    },
+    "versions": [
+      {
+        "name": "Krom",
+        "detail": "The appearance version, with its own fascias, 16-inch wheels and interior trim"
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "quick": "An asymmetric box with a wraparound rear window on one side only, sold in America for 6 model years.",
+    "story": [
+      "Nissan brought the third-generation Cube to America for 2009 with the 122-hp MR18DE and a choice of 6-speed manual or CVT. The styling was the product: a deliberately asymmetric body whose rear window wrapped around the left side and stopped square on the right, and a dashboard ringed with a ripple pattern meant to suggest water.",
+      "It sold on personality rather than numbers and never found a large audience here. Nissan withdrew it from the US after 2014, leaving it as one of the few genuinely odd shapes the company has sold in America."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A Nissan Cube of the Z12 generation"
+    },
+    "guide": null,
+    "match": []
   }
 ];

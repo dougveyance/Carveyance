@@ -26622,8 +26622,8 @@ const CARS_INDEX = [
   "alongside": [],
   "prev": null,
   "next": {
-   "id": null,
-   "name": "Nissan Maxima (fourth generation)"
+   "id": "nissan-maxima-a32",
+   "name": "Nissan Maxima (A32)"
   },
   "photo": {
    "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/1989-91_Nissan_Maxima.jpg/960px-1989-91_Nissan_Maxima.jpg",
@@ -44133,7 +44133,10 @@ const CARS_INDEX = [
   },
   "built": null,
   "alongside": [],
-  "prev": null,
+  "prev": {
+   "id": "nissan-altima-l31",
+   "name": "Nissan Altima (L31)"
+  },
   "next": {
    "id": "nissan-altima-l33",
    "name": "Nissan Altima (L33)"
@@ -44499,7 +44502,10 @@ const CARS_INDEX = [
   },
   "built": null,
   "alongside": [],
-  "prev": null,
+  "prev": {
+   "id": "nissan-sentra-b16",
+   "name": "Nissan Sentra (B16)"
+  },
   "next": {
    "id": "nissan-sentra-b18",
    "name": "Nissan Sentra (B18)"
@@ -44672,7 +44678,10 @@ const CARS_INDEX = [
   },
   "built": null,
   "alongside": [],
-  "prev": null,
+  "prev": {
+   "id": "nissan-murano-z51",
+   "name": "Nissan Murano (Z51)"
+  },
   "next": {
    "id": "nissan-murano-z53",
    "name": "Nissan Murano (Z53)"
@@ -44967,7 +44976,10 @@ const CARS_INDEX = [
   },
   "built": null,
   "alongside": [],
-  "prev": null,
+  "prev": {
+   "id": "nissan-rogue-s35",
+   "name": "Nissan Rogue (first generation)"
+  },
   "next": null,
   "photo": {
    "card": "/assets/images/cars/nissan-rogue-2nd-gen.jpg?v=b8e2fe66",
@@ -52740,5 +52752,732 @@ const CARS_INDEX = [
   "prev": null,
   "next": null,
   "photo": null
+ },
+ {
+  "id": "nissan-maxima-a32",
+  "name": "Nissan Maxima (A32)",
+  "aka": [
+   "Infiniti I30",
+   "Nissan Cefiro",
+   "Maxima QX"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Smyrna, Tennessee)",
+  "years": "1995–1999",
+  "start": 1995,
+  "body": "4-door sedan",
+  "engine": "3.0-liter V6",
+  "country": "Japan / United States",
+  "quick": "The Maxima that introduced the VQ V6, and the car Infiniti sold alongside it as the I30.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "5-speed manual or 4-speed automatic",
+  "specsFor": "1997 Maxima SE, 3.0 V6",
+  "guide": null,
+  "shop": null,
+  "hp": 190,
+  "kg": 1302,
+  "kgNote": "Curb",
+  "lbs": 2870,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": "nissan-maxima-j30",
+   "name": "Nissan Maxima (J30)"
+  },
+  "next": {
+   "id": "nissan-maxima-a33",
+   "name": "Nissan Maxima (A33)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/nissan-maxima-a32.jpg?v=39cf1303",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-maxima-a33",
+  "name": "Nissan Maxima (A33)",
+  "aka": [
+   "Nissan Cefiro",
+   "Maxima QX"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Smyrna, Tennessee)",
+  "years": "2000–2003",
+  "start": 2000,
+  "body": "4-door sedan",
+  "engine": "3.5-liter V6",
+  "country": "Japan / United States",
+  "quick": "The shortest Maxima generation, and the one where the 3.5-liter VQ35DE arrived.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "5-speed manual or 4-speed automatic",
+  "specsFor": "2002 Maxima SE, 3.5 V6",
+  "guide": null,
+  "shop": null,
+  "hp": 255,
+  "kg": 1460,
+  "kgNote": "Curb, 3.5",
+  "lbs": 3219,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": "nissan-maxima-a32",
+   "name": "Nissan Maxima (A32)"
+  },
+  "next": {
+   "id": "nissan-maxima-a34",
+   "name": "Nissan Maxima (A34)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/nissan-maxima-a33.jpg?v=b81d8a88",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-maxima-a34",
+  "name": "Nissan Maxima (A34)",
+  "aka": [
+   "Maxima QX"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Smyrna, Tennessee)",
+  "years": "2004–2008",
+  "start": 2004,
+  "body": "4-door sedan",
+  "engine": "3.5-liter V6",
+  "country": "Japan / United States",
+  "quick": "The biggest Maxima yet, built on the Altima's platform and the last one offered with a manual gearbox.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "6-speed manual or CVT",
+  "specsFor": "2004 Maxima SE, 3.5 V6",
+  "guide": null,
+  "shop": null,
+  "hp": 265,
+  "kg": 1610,
+  "kgNote": "Curb",
+  "lbs": 3549,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": "nissan-maxima-a33",
+   "name": "Nissan Maxima (A33)"
+  },
+  "next": {
+   "id": "nissan-maxima-a35",
+   "name": "Nissan Maxima (A35)"
+  },
+  "photo": null
+ },
+ {
+  "id": "nissan-maxima-a35",
+  "name": "Nissan Maxima (A35)",
+  "aka": [
+   "4-Door Sports Car"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Smyrna, Tennessee)",
+  "years": "2009–2014",
+  "start": 2009,
+  "body": "4-door sedan",
+  "engine": "3.5-liter V6",
+  "country": "Japan / United States",
+  "quick": "The one Nissan advertised as a 4-Door Sports Car, with 290 hp and no manual gearbox at all.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "CVT",
+  "specsFor": "2009 Maxima SV, 3.5 V6",
+  "guide": null,
+  "shop": null,
+  "hp": 290,
+  "kg": 1629,
+  "kgNote": "Curb, SE",
+  "lbs": 3591,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": "nissan-maxima-a34",
+   "name": "Nissan Maxima (A34)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-maxima-a35.jpg?v=e11bac31",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-sentra-b15",
+  "name": "Nissan Sentra (B15)",
+  "aka": [
+   "Nissan Sunny",
+   "Sentra SE-R Spec V"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Aguascalientes, Mexico)",
+  "years": "2000–2006",
+  "start": 2000,
+  "body": "4-door sedan",
+  "engine": "1.8-liter inline-4",
+  "country": "Japan / Mexico",
+  "quick": "The Sentra that brought the SE-R badge back, with a 2.5-liter four in a car otherwise built to a price.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "5-speed manual, 6-speed manual or 4-speed automatic",
+  "specsFor": "2002 Sentra, 1.8",
+  "guide": null,
+  "shop": null,
+  "hp": 126,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": {
+   "id": "nissan-sentra-b16",
+   "name": "Nissan Sentra (B16)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/nissan-sentra-b15.jpg?v=ae80720d",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-sentra-b16",
+  "name": "Nissan Sentra (B16)",
+  "aka": [
+   "Sentra SE-R Spec V"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Aguascalientes, Mexico)",
+  "years": "2007–2012",
+  "start": 2007,
+  "body": "4-door sedan",
+  "engine": "2.0-liter inline-4",
+  "country": "Japan / Mexico",
+  "quick": "The last Sentra with a genuine hot version: a 200-hp SE-R Spec V with a 6-speed manual.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "6-speed manual or CVT",
+  "specsFor": "2012 Sentra S, 2.0",
+  "guide": null,
+  "shop": null,
+  "hp": 140,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": "nissan-sentra-b15",
+   "name": "Nissan Sentra (B15)"
+  },
+  "next": {
+   "id": "nissan-sentra-b17",
+   "name": "Nissan Sentra (B17)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/nissan-sentra-b16.jpg?v=93745984",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-altima-u13",
+  "name": "Nissan Altima (U13)",
+  "aka": [
+   "Nissan Stanza Altima",
+   "Nissan Bluebird"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Smyrna, Tennessee)",
+  "years": "1993–1997",
+  "start": 1993,
+  "body": "4-door sedan",
+  "engine": "2.4-liter inline-4",
+  "country": "Japan / United States",
+  "quick": "The first Altima, a compact car with one engine, built at Smyrna from 1992.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "5-speed manual or 4-speed automatic",
+  "specsFor": "1995 Altima GXE, 2.4",
+  "guide": null,
+  "shop": null,
+  "hp": 150,
+  "kg": 1294,
+  "kgNote": "Curb",
+  "lbs": 2853,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": {
+   "id": "nissan-altima-l30",
+   "name": "Nissan Altima (L30)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/nissan-altima-u13.jpg?v=087fc00d",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-altima-l30",
+  "name": "Nissan Altima (L30)",
+  "aka": [
+   "Nissan Bluebird (U14)"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Smyrna, Tennessee)",
+  "years": "1998–2001",
+  "start": 1998,
+  "body": "4-door sedan",
+  "engine": "2.4-liter inline-4",
+  "country": "Japan / United States",
+  "quick": "The generation that moved the Altima into the mid-size class, still on one 4-cylinder engine.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "5-speed manual or 4-speed automatic",
+  "specsFor": "1999 Altima GXE, 2.4",
+  "guide": null,
+  "shop": null,
+  "hp": 155,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": "nissan-altima-u13",
+   "name": "Nissan Altima (U13)"
+  },
+  "next": {
+   "id": "nissan-altima-l31",
+   "name": "Nissan Altima (L31)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/nissan-altima-l30.jpg?v=17793a9a",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-altima-l31",
+  "name": "Nissan Altima (L31)",
+  "aka": [
+   "Altima SE-R"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Smyrna, Tennessee)",
+  "years": "2002–2006",
+  "start": 2002,
+  "body": "4-door sedan",
+  "engine": "2.5-liter inline-4",
+  "country": "Japan / United States",
+  "quick": "The Altima that got a V6 and won North American Car of the Year, turning a rental-lot nameplate into a real one.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "5-speed manual, 6-speed manual, 4-speed or 5-speed automatic",
+  "specsFor": "2002 Altima 2.5 S",
+  "guide": null,
+  "shop": null,
+  "hp": 175,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": "nissan-altima-l30",
+   "name": "Nissan Altima (L30)"
+  },
+  "next": {
+   "id": "nissan-altima-l32",
+   "name": "Nissan Altima (L32)"
+  },
+  "photo": null
+ },
+ {
+  "id": "nissan-pathfinder-wd21",
+  "name": "Nissan Pathfinder (WD21)",
+  "aka": [
+   "Nissan Terrano"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Japan)",
+  "years": "1987–1995",
+  "start": 1987,
+  "body": "2-door or 4-door SUV",
+  "engine": "3.0-liter V6",
+  "country": "Japan",
+  "quick": "The body-on-frame original, built on the Hardbody pickup and sold as a 2-door before it was a 4-door.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or part-time 4WD",
+  "gearbox": "5-speed manual or 4-speed automatic",
+  "specsFor": "1995 Pathfinder SE 4WD",
+  "guide": null,
+  "shop": null,
+  "hp": 153,
+  "kg": 1876,
+  "kgNote": "Curb, 1995",
+  "lbs": 4135,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 15,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined, 1995"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": {
+   "id": "nissan-pathfinder-r50",
+   "name": "Nissan Pathfinder (R50)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/nissan-pathfinder-wd21.jpg?v=47cfe35b",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-pathfinder-r50",
+  "name": "Nissan Pathfinder (R50)",
+  "aka": [
+   "Infiniti QX4",
+   "Nissan Terrano"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Japan)",
+  "years": "1996–2004",
+  "start": 1996,
+  "body": "4-door SUV",
+  "engine": "3.3-liter V6",
+  "country": "Japan",
+  "quick": "The unibody Pathfinder, sold alongside its own luxury twin as the Infiniti QX4.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or 4WD",
+  "gearbox": "5-speed manual or 4-speed automatic",
+  "specsFor": "1996 Pathfinder SE 4WD, 3.3 V6",
+  "guide": null,
+  "shop": null,
+  "hp": 168,
+  "kg": 1890,
+  "kgNote": "Curb, lighter configurations of this generation",
+  "lbs": 4167,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": "nissan-pathfinder-wd21",
+   "name": "Nissan Pathfinder (WD21)"
+  },
+  "next": {
+   "id": null,
+   "name": "Nissan Pathfinder (R51)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/nissan-pathfinder-r50.jpg?v=25660c09",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-rogue-s35",
+  "name": "Nissan Rogue (first generation)",
+  "aka": [
+   "S35",
+   "Rogue Select"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Kyushu, Japan)",
+  "years": "2008–2013",
+  "start": 2008,
+  "body": "4-door compact SUV",
+  "engine": "2.5-liter inline-4",
+  "country": "Japan",
+  "quick": "Nissan's first compact crossover for America, one engine and a CVT from the first day to the last.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "CVT",
+  "specsFor": "2012 Rogue S FWD",
+  "guide": null,
+  "shop": null,
+  "hp": 170,
+  "kg": 1486,
+  "kgNote": "Curb, 2012 S front-wheel drive",
+  "lbs": 3276,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 24,
+   "city": 22,
+   "hwy": 26,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2012"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": {
+   "id": "nissan-rogue-2nd-gen",
+   "name": "Nissan Rogue (second generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/nissan-rogue-s35.jpg?v=b6ef6346",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-murano-z51",
+  "name": "Nissan Murano (Z51)",
+  "aka": [
+   "Murano CrossCabriolet"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Kyushu, Japan)",
+  "years": "2009–2014",
+  "start": 2009,
+  "body": "4-door mid-size SUV",
+  "engine": "3.5-liter V6",
+  "country": "Japan",
+  "quick": "The second Murano, and the only mid-size SUV of its era to spawn a 2-door convertible.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "CVT",
+  "specsFor": "2009 Murano SL AWD",
+  "guide": null,
+  "shop": null,
+  "hp": 265,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 20,
+   "city": 18,
+   "hwy": 23,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2009"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Nissan Murano (Z50)"
+  },
+  "next": {
+   "id": "nissan-murano-z52",
+   "name": "Nissan Murano (Z52)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/nissan-murano-z51.jpg?v=e2d7d2f8",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-murano-crosscabriolet",
+  "name": "Nissan Murano CrossCabriolet",
+  "aka": [
+   "CrossCab"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Kyushu, Japan)",
+  "years": "2011–2014",
+  "start": 2011,
+  "body": "2-door convertible SUV",
+  "engine": "3.5-liter V6",
+  "country": "Japan",
+  "quick": "A 4,438-lb, 4-seat, 2-door convertible SUV that cost more than a Z. Nobody has built one since.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive",
+  "gearbox": "CVT",
+  "specsFor": "2012 Murano CrossCabriolet AWD",
+  "guide": null,
+  "shop": null,
+  "hp": 265,
+  "kg": 2013,
+  "kgNote": "Curb",
+  "lbs": 4438,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-murano-crosscabriolet.jpg?v=9cb28e2c",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-versa-c11",
+  "name": "Nissan Versa (C11)",
+  "aka": [
+   "Nissan Tiida",
+   "Nissan Latio"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Aguascalientes, Mexico)",
+  "years": "2007–2012",
+  "start": 2007,
+  "body": "4-door sedan or 5-door hatchback",
+  "engine": "1.8-liter inline-4",
+  "country": "Japan / Mexico",
+  "quick": "The first US Versa, sold as a hatchback as well as a sedan and briefly the cheapest new car in America.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "6-speed manual, 4-speed automatic or CVT",
+  "specsFor": "2008 Versa 1.8 S hatchback",
+  "guide": null,
+  "shop": null,
+  "hp": 122,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": {
+   "id": null,
+   "name": "Nissan Versa (N17)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/nissan-versa-c11.jpg?v=f9bf1664",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-cube-z12",
+  "name": "Nissan Cube (Z12)",
+  "aka": [
+   "Z12"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Japan)",
+  "years": "2009–2014",
+  "start": 2009,
+  "body": "5-door hatchback",
+  "engine": "1.8-liter inline-4",
+  "country": "Japan",
+  "quick": "An asymmetric box with a wraparound rear window on one side only, sold in America for 6 model years.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "6-speed manual or CVT",
+  "specsFor": "2010 Cube 1.8 S",
+  "guide": null,
+  "shop": null,
+  "hp": 122,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-cube-z12.jpg?v=6f6bed02",
+   "pos": "",
+   "fit": ""
+  }
  }
 ];

@@ -75971,6 +75971,10 @@ const CARS = [
       "name": "Nissan Rogue (first generation)",
       "id": "nissan-rogue-s35"
     },
+    "successor": {
+      "name": "Nissan Rogue (third generation)",
+      "id": "nissan-rogue-3rd-gen"
+    },
     "quick": "The Rogue that made Nissan's numbers: a 170-hp 2.5-liter four and a CVT in a usefully square box, sold in enormous quantity, and offered for 3 years with a hybrid system almost nobody bought.",
     "story": [
       "The T32 Rogue arrived for 2014 and ran through 2020, and for several of those years it was the best-selling vehicle in Nissan's lineup. The formula was deliberately unambitious: a 2.5-liter QR25DE four making 170 hp and 175 lb-ft, an Xtronic continuously variable transmission, front or all-wheel drive, and a cabin built around a flat cargo floor and a second row that slid and reclined. Nissan's Divide-N-Hide system used removable panels to split the cargo hold horizontally or vertically. Some 2017 examples were sold with a small third row.",

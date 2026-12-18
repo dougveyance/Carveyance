@@ -44980,7 +44980,10 @@ const CARS_INDEX = [
    "id": "nissan-rogue-s35",
    "name": "Nissan Rogue (first generation)"
   },
-  "next": null,
+  "next": {
+   "id": "nissan-rogue-3rd-gen",
+   "name": "Nissan Rogue (third generation)"
+  },
   "photo": {
    "card": "/assets/images/cars/nissan-rogue-2nd-gen.jpg?v=b8e2fe66",
    "pos": "",

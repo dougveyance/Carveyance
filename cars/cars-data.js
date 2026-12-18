@@ -26530,6 +26530,64 @@ const CARS_INDEX = [
   }
  },
  {
+  "id": "nissan-maxima-a36",
+  "name": "Nissan Maxima (A36)",
+  "aka": [
+   "4-Door Sports Car",
+   "40th Anniversary Edition"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Smyrna, Tennessee)",
+  "years": "2016–2023",
+  "start": 2016,
+  "body": "4-door sedan",
+  "engine": "3.5-liter V6",
+  "country": "Japan / United States",
+  "quick": "The last Maxima: 300 hp from a naturally aspirated V6, a CVT, front-wheel drive only, and no manual or all-wheel-drive version in any year.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "CVT",
+  "specsFor": "2020 Maxima SR",
+  "guide": {
+   "url": "/fitdrive/guides/nissan-maxima/",
+   "title": "The Nissan Maxima Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 300,
+  "kg": 1662,
+  "kgNote": "Curb, 2020 SR. The range ran from 3,478 lb (2017 S) to 3,730 lb (2023 Platinum)",
+  "lbs": 3664,
+  "z60": {
+   "sec": 5.8,
+   "kind": "tested",
+   "note": "Car and Driver, 2019 Platinum. A 2017 Platinum ran 5.7"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 24,
+   "city": 20,
+   "hwy": 30,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2019–2023. The 2017–2018 cars were rated 25 combined"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Nissan Maxima (A35)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-maxima-a36.jpg?v=28601a3c",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
   "id": "nissan-maxima-j30",
   "name": "Nissan Maxima (third generation)",
   "aka": [

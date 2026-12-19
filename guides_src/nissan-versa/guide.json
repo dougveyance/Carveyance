@@ -1,0 +1,83 @@
+{
+  "id": "nissan-versa",
+  "make": "Nissan",
+  "model": "Versa",
+  "years": "2017–2025",
+  "byline": "Douglas James",
+  "published": "2026-12-17",
+  "updated": "2026-12-17",
+  "cars": ["nissan-versa-n17", "nissan-versa-note", "nissan-versa-n18"],
+  "shop": { "cargurus": "d2202" },
+  "chapters": ["2023-2025", "2020-2022", "the-manual", "2017-2019", "versa-note", "the-end", "used-checklist"],
+  "series": {
+    "p109": { "name": "1.6 four, 2017–2019", "color": "#9aa5b1" },
+    "p122": { "name": "1.6 four, 2020–2025", "color": "#2E6E96" },
+    "mman": { "name": "5-speed manual, either generation", "color": "#e05c2a" },
+    "mold": { "name": "2017–2019 CVT", "color": "#9aa5b1" },
+    "mnew": { "name": "2020–2025 CVT", "color": "#2E6E96" },
+    "hman": { "name": "Manual, highway", "color": "#e05c2a" },
+    "hold": { "name": "2017–2019 CVT, highway", "color": "#9aa5b1" },
+    "hnew": { "name": "2023–2025 CVT, highway", "color": "#2E6E96" }
+  },
+  "charts": {
+    "power": {
+      "n": 1,
+      "title": "Thirteen horsepower, nine model years apart",
+      "sub": "The 1.6-liter four is the only engine the Versa was ever sold with in the US. The 2020 redesign found 13 more hp and 7 more lb-ft out of it.",
+      "source": "Nissan press kits",
+      "bars": [
+        ["p109", 109, "109 hp"],
+        ["p122", 122, "122 hp"]
+      ]
+    },
+    "mpg": {
+      "n": 2,
+      "title": "The manual is not the economy choice",
+      "sub": "EPA combined. The 5-speed costs 4 to 5 mpg against the CVT in both generations — choosing it is a preference, not a saving.",
+      "source": "Nissan and EPA figures",
+      "bars": [
+        ["mman", 30, "30 mpg"],
+        ["mold", 34, "34 mpg"],
+        ["mnew", 35, "35 mpg"]
+      ]
+    }
+  },
+  "photos": {
+    "hub-hero":   { "credit": "Nissan", "alt": "A red 2023 Nissan Versa seen head-on against a concrete building" },
+    "ch1-hero":   { "credit": "Nissan", "alt": "A red 2023 Nissan Versa photographed from above on a paved plaza" },
+    "ch1-cabin":  { "credit": "Nissan", "alt": "The interior of a 2023 Nissan Versa, with Apple CarPlay on the center screen and red stitching" },
+    "ch2-hero":   { "credit": "Nissan", "alt": "A red 2020 Nissan Versa parked beside the water with palm trees behind it" },
+    "ch3-hero":   { "credit": "Nissan", "alt": "The interior of a Nissan Versa S, showing the five-speed manual shifter" },
+    "ch4-hero":   { "credit": "Nissan", "alt": "A silver 2019 Nissan Versa sedan photographed from above" },
+    "ch5-hero":   { "credit": "Nissan", "alt": "An orange 2017 Nissan Versa Note seen head-on outside an old factory" },
+    "ch5-side":   { "credit": "Nissan", "alt": "An orange Nissan Versa Note in profile, showing its tall roof and short overhangs" },
+    "ch5-rear":   { "credit": "Nissan", "alt": "The open rear of an orange Nissan Versa Note, showing the hatch opening" },
+    "ch6-hero":   { "credit": "Nissan", "alt": "The VERSA badge on the rear of a red Nissan Versa" },
+    "ch7-hero":   { "credit": "Nissan", "alt": "The 1.6-liter four-cylinder engine bay of a Nissan Versa Note" },
+    "score-1": { "alt": "Carveyance scorecard: 2017–2019 sedan manual scores 6.7 out of 10" },
+    "score-2": { "alt": "Carveyance scorecard: 2017–2019 sedan CVT scores 6.3 out of 10" },
+    "score-3": { "alt": "Carveyance scorecard: 2017–2019 Note CVT scores 6.6 out of 10" },
+    "score-4": { "alt": "Carveyance scorecard: 2020–2022 sedan manual scores 7.2 out of 10" },
+    "score-5": { "alt": "Carveyance scorecard: 2020–2022 sedan CVT scores 7.1 out of 10" },
+    "score-6": { "alt": "Carveyance scorecard: 2023–2025 sedan manual scores 7.3 out of 10" },
+    "score-7": { "alt": "Carveyance scorecard: 2023–2025 sedan CVT scores 7.2 out of 10" }
+  },
+  "find": {
+    "picker": [
+      { "model": "Versa", "years": "2023–2025", "ch": "2023-2025" },
+      { "model": "Versa", "years": "2020–2022", "ch": "2020-2022" },
+      { "model": "Versa", "years": "2017–2019", "ch": "2017-2019" },
+      { "model": "Versa Note", "years": "2017–2019", "ch": "versa-note" }
+    ],
+    "terms": {
+      "": ["Versa", "Nissan Versa", "subcompact", "cheapest new car", "economy sedan"],
+      "2023-2025": ["2023 Versa", "2025 Versa", "40 mpg highway", "S Plus package", "last Versa"],
+      "2020-2022": ["2020 Versa", "N18 Versa", "122 hp", "Safety Shield 360", "fuel tank recall"],
+      "the-manual": ["Versa manual", "5-speed Versa", "manual S", "last manual sedan"],
+      "2017-2019": ["N17 Versa", "109 hp", "Versa CVT warranty", "2018.5 Versa"],
+      "versa-note": ["Versa Note", "Divide-N-Hide", "18.8 cu ft", "Note SR", "Note hatchback"],
+      "the-end": ["Versa discontinued", "December 2025", "affordable car", "no 2026 Versa"],
+      "used-checklist": ["used Versa", "Versa CVT", "Versa recalls", "Versa trims"]
+    }
+  }
+}

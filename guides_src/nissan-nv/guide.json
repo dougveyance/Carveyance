@@ -1,0 +1,134 @@
+{
+  "id": "nissan-nv",
+  "make": "Nissan",
+  "model": "NV",
+  "years": "2017–2021",
+  "byline": "Douglas James",
+  "published": "2026-12-18",
+  "updated": "2026-12-18",
+  "cars": ["nissan-nv", "nissan-nv200", "nissan-nv200-taxi"],
+  "shop": { "cargurus": "d2188", "model": "NV Cargo" },
+  "chapters": ["nv1500-cargo", "nv2500-hd-cargo", "nv3500-hd-cargo", "nv-passenger", "nv200", "nv200-taxi", "engines-warranty-recalls", "used-checklist"],
+  "series": {
+    "pl200": { "name": "NV200 S", "color": "#9aa5b1" },
+    "pl15": { "name": "NV1500 S V6, standard roof", "color": "#5b7f99" },
+    "pl25v8": { "name": "NV2500 HD SV V8, standard roof", "color": "#e05c2a" },
+    "pl25v6": { "name": "NV2500 HD SV V6, standard roof", "color": "#2E6E96" },
+    "pl35": { "name": "NV3500 HD SV V8, standard roof", "color": "#1d4a66" },
+    "cg200": { "name": "NV200", "color": "#9aa5b1" },
+    "cgstd": { "name": "Full-size NV, standard roof", "color": "#5b7f99" },
+    "cghi": { "name": "Full-size NV, high roof", "color": "#2E6E96" },
+    "twpv6": { "name": "NV Passenger V6", "color": "#9aa5b1" },
+    "twcv6": { "name": "NV Cargo V6", "color": "#5b7f99" },
+    "twpv8": { "name": "NV Passenger V8", "color": "#e05c2a" },
+    "twcv8": { "name": "NV Cargo V8", "color": "#2E6E96" },
+    "hp4": { "name": "NV200 2.0 four", "color": "#9aa5b1" },
+    "hp6": { "name": "4.0 V6", "color": "#5b7f99" },
+    "hp8": { "name": "5.6 V8", "color": "#2E6E96" }
+  },
+  "charts": {
+    "payload": {
+      "n": 1,
+      "title": "The bigger engine carries less",
+      "sub": "Maximum payload in pounds for representative 2021 vans. The driver, passengers, shelving and partitions all come out of these figures.",
+      "source": "Nissan and Kelley Blue Book 2021 specifications",
+      "bars": [
+        ["pl200", 1480, "1,480 lb"],
+        ["pl15", 2730, "2,730 lb"],
+        ["pl25v8", 2920, "2,920 lb"],
+        ["pl25v6", 3120, "3,120 lb"],
+        ["pl35", 3720, "3,720 lb"]
+      ]
+    },
+    "cargo": {
+      "n": 2,
+      "title": "What the high roof buys",
+      "sub": "Cargo volume in cubic feet. The full-size high roof holds more than 2.5 times as much as the compact NV200.",
+      "source": "Nissan 2021 specifications",
+      "bars": [
+        ["cg200", 122.7, "122.7 cu ft"],
+        ["cgstd", 234.1, "234.1 cu ft"],
+        ["cghi", 323.1, "323.1 cu ft"]
+      ]
+    },
+    "tow": {
+      "n": 3,
+      "title": "The V8 is the towing engine",
+      "sub": "Maximum towing in pounds for a properly equipped van. Passengers and cargo count against the same weight ratings as the trailer.",
+      "source": "Nissan 2021 specifications",
+      "bars": [
+        ["twpv6", 6200, "6,200 lb"],
+        ["twcv6", 6900, "6,900 lb"],
+        ["twpv8", 8700, "8,700 lb"],
+        ["twcv8", 9400, "9,400 lb"]
+      ]
+    },
+    "power": {
+      "n": 4,
+      "title": "One badge, three engines",
+      "sub": "Horsepower for the engines Nissan sold in the NV family from 2017 to 2021. The NV200's four drove the front wheels through a CVT; the V6 and V8 drove the rear wheels through geared automatics.",
+      "source": "Nissan press kits",
+      "bars": [
+        ["hp4", 131, "131 hp"],
+        ["hp6", 261, "261 hp"],
+        ["hp8", 375, "375 hp"]
+      ]
+    }
+  },
+  "photos": {
+    "hub-hero":   { "credit": "Nissan", "alt": "A silver Nissan NV high-roof van towing an enclosed trailer past a city skyline" },
+    "ch1-hero":   { "credit": "Nissan", "alt": "A white standard-roof Nissan NV and a high-roof NV working on a construction site" },
+    "ch1-cab":    { "credit": "Nissan", "alt": "The dashboard and front seats of a Nissan NV Cargo, with the center console and storage" },
+    "ch1-bay":    { "credit": "Nissan", "alt": "The empty cargo bay of a Nissan NV Cargo, seen from between the front seats" },
+    "ch2-hero":   { "credit": "Nissan", "alt": "A white Nissan NV high-roof cargo van beside a forklift at a warehouse" },
+    "ch2-side":   { "credit": "Nissan", "alt": "A blue Nissan NV high-roof cargo van seen from the side" },
+    "ch3-hero":   { "credit": "Nissan", "alt": "A worker inside an upfitted 2021 Nissan NV high-roof van with shelving and storage bins" },
+    "ch3-rear":   { "credit": "Nissan", "alt": "A 2021 Nissan NV high-roof van with its rear doors open at a warehouse loading area" },
+    "ch3-blue":   { "credit": "Nissan", "alt": "A blue Nissan NV high-roof cargo van seen from the rear" },
+    "ch4-hero":   { "credit": "Nissan", "alt": "A silver Nissan NV Passenger van on a dirt road beside a mountain lake" },
+    "ch4-seats":  { "credit": "Nissan", "alt": "The 12-seat interior of a Nissan NV Passenger, with four rows of seats" },
+    "ch4-tow":    { "credit": "Nissan", "alt": "A black Nissan NV Passenger van towing a travel trailer at sunset" },
+    "ch4-rows":   { "credit": "Nissan", "alt": "The rear rows of seats inside a Nissan NV Passenger" },
+    "ch5-hero":   { "credit": "Nissan", "alt": "A worker loading a Nissan NV200 with shelving outside a storefront" },
+    "ch5-bay":    { "credit": "Nissan", "alt": "The cargo area of a Nissan NV200 seen through its open rear doors" },
+    "ch5-dash":   { "credit": "Nissan", "alt": "The dashboard and touchscreen of a Nissan NV200" },
+    "ch5-side":   { "credit": "Nissan", "alt": "A white Nissan NV200 with business graphics parked by the water" },
+    "ch6-hero":   { "credit": "Nissan", "alt": "Yellow Nissan NV200 Taxis among traffic in Times Square, New York" },
+    "ch7-hero":   { "credit": "Nissan", "alt": "A silver Nissan NV high-roof cargo van" },
+    "ch7-cab":    { "credit": "Nissan", "alt": "The dashboard and center console of a Nissan NV, seen from the passenger side" },
+    "ch7-nv200":  { "credit": "Nissan", "alt": "The front seats of a Nissan NV200, with the passenger seat folded down as a desk" },
+    "ch8-hero":   { "credit": "Nissan", "alt": "A red Nissan NV Passenger van with a roof box in a pine forest" },
+    "ch8-cab":    { "credit": "Nissan", "alt": "The passenger side of a Nissan NV Cargo cab" },
+    "ch8-garage": { "credit": "Nissan", "alt": "A black Nissan NV200 in a parking garage" },
+    "score-1": { "alt": "Carveyance scorecard: 2017–2021 NV1500 Cargo V6 scores 6.5 out of 10" },
+    "score-2": { "alt": "Carveyance scorecard: 2017–2021 NV2500 HD Cargo V6 scores 6.6 out of 10" },
+    "score-3": { "alt": "Carveyance scorecard: 2017–2021 NV2500 HD Cargo V8 scores 6.8 out of 10" },
+    "score-4": { "alt": "Carveyance scorecard: 2017–2021 NV3500 HD Cargo V8 scores 6.8 out of 10" },
+    "score-5": { "alt": "Carveyance scorecard: 2017–2021 NV3500 HD Passenger V6 scores 6.6 out of 10" },
+    "score-6": { "alt": "Carveyance scorecard: 2017–2021 NV3500 HD Passenger V8 scores 6.8 out of 10" },
+    "score-7": { "alt": "Carveyance scorecard: 2017–2019 NV200 scores 6.5 out of 10" },
+    "score-8": { "alt": "Carveyance scorecard: 2020–2021 NV200 scores 6.7 out of 10" },
+    "score-9": { "alt": "Carveyance scorecard: 2017–2019 NV200 Taxi scores 6.4 out of 10" }
+  },
+  "find": {
+    "picker": [
+      { "model": "NV1500", "years": "2017–2021", "ch": "nv1500-cargo" },
+      { "model": "NV2500 HD", "years": "2017–2021", "ch": "nv2500-hd-cargo" },
+      { "model": "NV3500 HD", "years": "2017–2021", "ch": "nv3500-hd-cargo" },
+      { "model": "NV Passenger", "years": "2017–2021", "ch": "nv-passenger" },
+      { "model": "NV200", "years": "2017–2021", "ch": "nv200" },
+      { "model": "NV200 Taxi", "years": "2017–2019", "ch": "nv200-taxi" }
+    ],
+    "terms": {
+      "": ["NV", "Nissan NV", "NV Cargo", "Nissan van", "work van", "cargo van", "commercial van", "full-size van"],
+      "nv1500-cargo": ["NV1500", "NV 1500", "NV1500 S", "NV1500 SV", "standard roof", "light-duty van"],
+      "nv2500-hd-cargo": ["NV2500", "NV 2500", "NV2500 HD", "high roof", "NV2500 V8", "NV2500 V6", "323 cubic feet"],
+      "nv3500-hd-cargo": ["NV3500", "NV 3500", "NV3500 HD", "heavy-duty van", "NV3500 SL", "upfit", "shelving", "9,400 lb towing"],
+      "nv-passenger": ["NV Passenger", "NV3500 Passenger", "12-passenger van", "12 seats", "shuttle van", "church van", "NVP"],
+      "nv200": ["NV200", "NV200 S", "NV200 SV", "compact cargo van", "small van", "Chevrolet City Express", "City Express", "NV200 CarPlay"],
+      "nv200-taxi": ["NV200 Taxi", "Taxi of Tomorrow", "New York taxi", "yellow cab", "NYC cab", "wheelchair taxi", "BraunAbility"],
+      "engines-warranty-recalls": ["NV V8", "Endurance V8", "4.0 V6", "NV200 CVT", "NTB19-060D", "18V551", "19V654", "25V676", "PMA56", "NV warranty", "5-year 100,000-mile warranty"],
+      "used-checklist": ["used NV", "used NV200", "NV prices", "NV200 prices", "NV recalls", "NV checklist", "NV alternatives"]
+    }
+  }
+}

@@ -88512,7 +88512,10 @@ const CARS = [
       "It is the generation that began the Maxima's drift away from the compact sports sedan the A32 had been, toward the larger front-drive 4-door coupe Nissan marketed from 2009 onward."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A Nissan Maxima of the A34 generation"
+    },
     "guide": null,
     "match": []
   },
@@ -88921,7 +88924,10 @@ const CARS = [
       "Nissan added an Altima SE-R for 2005 and 2006, the only time the badge appeared on this model. Build quality and oil consumption on early QR25DE cars are the usual cautions."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A Nissan Altima of the L31 generation"
+    },
     "guide": null,
     "match": []
   },

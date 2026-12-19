@@ -52891,7 +52891,11 @@ const CARS_INDEX = [
    "id": "nissan-maxima-a35",
    "name": "Nissan Maxima (A35)"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/nissan-maxima-a34.jpg?v=fb469d60",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "nissan-maxima-a35",
@@ -53156,7 +53160,11 @@ const CARS_INDEX = [
    "id": "nissan-altima-l32",
    "name": "Nissan Altima (L32)"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/nissan-altima-l31.jpg?v=cb2d3ec0",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "nissan-pathfinder-wd21",

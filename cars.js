@@ -38128,6 +38128,97 @@ const CARS = [
     "match": []
   },
   {
+    "id": "nissan-maxima-a36",
+    "family": null,
+    "name": "Nissan Maxima (A36)",
+    "aka": ["4-Door Sports Car", "40th Anniversary Edition"],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Smyrna, Tennessee)",
+    "country": "Japan / United States",
+    "years": "2016–2023",
+    "start": 2016,
+    "end": 2023,
+    "shop": null,
+    "body": "4-door sedan",
+    "engine": "3.5-liter V6",
+    "drive": "Front-wheel drive",
+    "gearbox": "CVT",
+    "specsFor": "2020 Maxima SR",
+    "power": {
+      "hp": 300,
+      "note": "VQ35DE, with 261 lb-ft at 4,400 rpm. Identical in every trim and every model year of this generation",
+      "src": "https://usa.nissannews.com/en-US/releases/2020-nissan-maxima-press-kit"
+    },
+    "weight": {
+      "kg": 1662,
+      "lb": 3664,
+      "note": "Curb, 2020 SR. The range ran from 3,478 lb (2017 S) to 3,730 lb (2023 Platinum)",
+      "src": "https://usa.nissannews.com/en-US/releases/2020-nissan-maxima-press-kit"
+    },
+    "zero60": {
+      "sec": 5.8,
+      "kind": "tested",
+      "note": "Car and Driver, 2019 Platinum. A 2017 Platinum ran 5.7",
+      "src": "https://www.caranddriver.com/nissan/maxima"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "combined": 24,
+      "city": 20,
+      "hwy": 30,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2019–2023. The 2017–2018 cars were rated 25 combined",
+      "src": "https://usa.nissannews.com/en-US/releases/2020-nissan-maxima-press-kit"
+    },
+    "built": {
+      "na": "Nissan published no generation total"
+    },
+    "versions": [
+      {
+        "name": "SR",
+        "detail": "Sport-tuned dampers, a larger front stabilizer bar, 19-inch wheels on 245/40R19 tires, paddle shifters and Alcantara inserts. Same 300 hp as the S"
+      },
+      {
+        "name": "Platinum",
+        "detail": "The near-luxury grade. From $44,250 in 2023, before a $1,115 destination charge",
+        "weight": {
+          "kg": 1692,
+          "lb": 3730,
+          "note": "Curb, 2023 Platinum",
+          "src": "https://usa.nissannews.com/en-US/releases/2023-nissan-maxima-press-kit"
+        }
+      },
+      {
+        "name": "40th Anniversary Edition",
+        "detail": "2021 only, a $2,125 package on the $42,320 Platinum: Ruby Slate Gray Pearl over a black roof, red semi-aniline leather, white gauge faces and heated rear seats. Nissan called it limited production but published no build total"
+      }
+    ],
+    "predecessor": {
+      "name": "Nissan Maxima (A35)",
+      "id": "nissan-maxima-a35"
+    },
+    "successor": null,
+    "quick": "The last Maxima: 300 hp from a naturally aspirated V6, a CVT, front-wheel drive only, and no manual or all-wheel-drive version in any year.",
+    "story": [
+      "The eighth-generation Maxima arrived for 2016 and ran through 2023, built at Smyrna. One engine served the whole generation: the 3.5-liter VQ35DE, 300 hp and 261 lb-ft, in every trim from the S to the Platinum. There was never an all-wheel-drive version, never a manual gearbox, and never a hotter model above the SR, whose sport dampers and larger front stabilizer bar changed the chassis and not the output.",
+      "Nissan facelifted it for 2019, made Safety Shield 360 standard across all 5 grades for 2020, simplified the range to SV, SR and Platinum for 2021, and marked 40 years of the US nameplate with a 40th Anniversary Edition that same year. 2023 was the final model year; there is no 2024 or later Maxima."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A 2021 Nissan Maxima"
+    },
+    "guide": {
+      "url": "/fitdrive/guides/nissan-maxima/",
+      "title": "The Nissan Maxima Buyer's Guide",
+      "blurb": "All 7 model years of the last Maxima, the SR's real chassis differences, the 40th Anniversary Edition, and the CVT settlement that covers only part of the range."
+    },
+    "match": []
+  },
+  {
     "id": "nissan-maxima-j30",
     "name": "Nissan Maxima (third generation)",
     "family": {
@@ -88851,7 +88942,10 @@ const CARS = [
       "name": "Nissan Maxima (A34)",
       "id": "nissan-maxima-a34"
     },
-    "successor": null,
+    "successor": {
+      "name": "Nissan Maxima (A36)",
+      "id": "nissan-maxima-a36"
+    },
     "quick": "The one Nissan advertised as a 4-Door Sports Car, with 290 hp and no manual gearbox at all.",
     "story": [
       "The A35 arrived for 2009 shorter and wider than the A34, with 290 hp from the VQ35DE and a CVT as the only transmission. Nissan marketed it as a 4-Door Sports Car, a line that invited more argument than it settled.",

@@ -1,0 +1,123 @@
+{
+  "id": "nissan-maxima",
+  "make": "Nissan",
+  "model": "Maxima",
+  "years": "2017–2023",
+  "byline": "Douglas James",
+  "published": "2026-12-17",
+  "updated": "2026-12-17",
+  "cars": ["nissan-maxima-a36"],
+  "chapters": ["2021-2023", "2019-2020", "2017-2018", "the-sr", "40th-anniversary", "the-cvt", "used-checklist"],
+  "series": {
+    "ps":   { "name": "S", "color": "#9aa5b1" },
+    "psv":  { "name": "SV", "color": "#9aa5b1" },
+    "psl":  { "name": "SL", "color": "#9aa5b1" },
+    "psr":  { "name": "SR", "color": "#e05c2a" },
+    "ppl":  { "name": "Platinum", "color": "#2E6E96" },
+    "m178": { "name": "2017–2018", "color": "#2E6E96" },
+    "m1923":{ "name": "2019–2023", "color": "#5b7f99" },
+    "w17":  { "name": "2017 S", "color": "#9aa5b1" },
+    "w20":  { "name": "2020 SR", "color": "#e05c2a" },
+    "w23":  { "name": "2023 Platinum", "color": "#2E6E96" },
+    "y17":  { "name": "2017", "color": "#9aa5b1" },
+    "y18":  { "name": "2018", "color": "#9aa5b1" },
+    "y19":  { "name": "2019", "color": "#5b7f99" },
+    "y20":  { "name": "2020", "color": "#5b7f99" },
+    "y21":  { "name": "2021", "color": "#2E6E96" },
+    "y22":  { "name": "2022", "color": "#2E6E96" },
+    "y23":  { "name": "2023", "color": "#2E6E96" }
+  },
+  "charts": {
+    "power": {
+      "n": 1,
+      "title": "Every trim. Every year. The same number.",
+      "sub": "Horsepower by grade across all 7 model years. The SR's sport dampers, stabilizer bar and 19-inch wheels are real. Its engine is the one from the S.",
+      "source": "Nissan press kits, 2017 through 2023",
+      "bars": [
+        ["ps", 300, "300 hp"],
+        ["psv", 300, "300 hp"],
+        ["psl", 300, "300 hp"],
+        ["psr", 300, "300 hp"],
+        ["ppl", 300, "300 hp"]
+      ]
+    },
+    "prices": {
+      "n": 2,
+      "title": "What 7 identical engines are worth",
+      "sub": "National average asking prices on December 11, 2026. Every one of these cars makes 300 hp; the spread is equipment, condition and the year on the title.",
+      "source": "CarGurus national listing averages",
+      "bars": [
+        ["y17", 12363, "$12,363"],
+        ["y18", 13723, "$13,723"],
+        ["y19", 16100, "$16,100"],
+        ["y20", 16573, "$16,573"],
+        ["y21", 19359, "$19,359"],
+        ["y22", 21558, "$21,558"],
+        ["y23", 26134, "$26,134"]
+      ]
+    },
+    "weight": {
+      "n": 3,
+      "title": "252 pounds, and not one extra horsepower",
+      "sub": "Factory curb weights. The Maxima gained equipment across 7 years while its output stayed exactly where it started.",
+      "source": "Nissan published specifications",
+      "bars": [
+        ["w17", 3478, "3,478 lb"],
+        ["w20", 3664, "3,664 lb"],
+        ["w23", 3730, "3,730 lb"]
+      ]
+    },
+    "mpg": {
+      "n": 4,
+      "title": "The facelift cost a mile per gallon",
+      "sub": "EPA combined. The engine never changed, so it is tempting to carry the early figure forward. Nissan's own tables say otherwise.",
+      "source": "Nissan published EPA figures",
+      "bars": [
+        ["m1923", 24, "24 mpg"],
+        ["m178", 25, "25 mpg"]
+      ]
+    }
+  },
+  "photos": {
+    "hub-hero":   { "credit": "Nissan", "alt": "A white Nissan Maxima in a dark architectural tunnel" },
+    "ch1-hero":   { "credit": "Nissan", "alt": "A red 2021 Nissan Maxima on the move in dry hills" },
+    "ch1-static": { "credit": "Nissan", "alt": "A red 2021 Nissan Maxima parked beside a modern building" },
+    "ch1-rear":   { "credit": "Nissan", "alt": "The quilted black rear seats of a 2023 Nissan Maxima" },
+    "ch2-hero":   { "credit": "Nissan", "alt": "An orange 2020 Nissan Maxima parked outside a brick house" },
+    "ch2-cabin":  { "credit": "Nissan", "alt": "The dashboard and front seats of a facelifted Nissan Maxima" },
+    "ch3-hero":   { "credit": "Nissan", "alt": "A dark red 2018 Nissan Maxima on a canyon road" },
+    "ch3-house":  { "credit": "Nissan", "alt": "A dark red Nissan Maxima outside a modern house at dusk" },
+    "ch4-hero":   { "credit": "Nissan", "alt": "The driver's side of a Nissan Maxima SR cabin, with red stitching" },
+    "ch4-detail": { "credit": "Nissan", "alt": "The steering wheel and door controls of a 2023 Nissan Maxima" },
+    "ch5-hero":   { "credit": "Nissan", "alt": "A gray 2021 Nissan Maxima 40th Anniversary Edition on a country road" },
+    "ch5-rear":   { "credit": "Nissan", "alt": "The rear three-quarter view of a 2021 Nissan Maxima 40th Anniversary Edition, showing its black roof" },
+    "ch5-badge":  { "credit": "Nissan", "alt": "The MAXIMA 40th Anniversary badge on the tail of a 2021 Nissan Maxima" },
+    "ch5-seats":  { "credit": "Nissan", "alt": "The red leather seats of a 2021 Nissan Maxima 40th Anniversary Edition" },
+    "ch5-emboss": { "credit": "Nissan", "alt": "40th Anniversary embossed into the red leather of a Nissan Maxima seat" },
+    "ch6-hero":   { "credit": "Nissan", "alt": "The dashboard and center console of a 2023 Nissan Maxima" },
+    "ch7-hero":   { "credit": "Nissan", "alt": "A white 2023 Nissan Maxima seen from the rear three-quarter" },
+    "ch7-cabin":  { "credit": "Nissan", "alt": "The tan leather interior of a 2023 Nissan Maxima" },
+    "score-1": { "alt": "Carveyance scorecard: 2017–2018 V6 scores 7.2 out of 10" },
+    "score-2": { "alt": "Carveyance scorecard: 2019–2020 V6 scores 7.4 out of 10" },
+    "score-3": { "alt": "Carveyance scorecard: 2021–2023 V6 scores 7.4 out of 10" },
+    "score-4": { "alt": "Carveyance scorecard: 2017–2023 SR V6 scores 7.3 out of 10" }
+  },
+  "find": {
+    "picker": [
+      { "model": "Maxima", "years": "2021–2023", "ch": "2021-2023" },
+      { "model": "Maxima", "years": "2019–2020", "ch": "2019-2020" },
+      { "model": "Maxima", "years": "2017–2018", "ch": "2017-2018" },
+      { "model": "Maxima SR", "years": "2017–2023", "ch": "the-sr" }
+    ],
+    "terms": {
+      "": ["Maxima", "Nissan Maxima", "4-Door Sports Car", "V6 sedan", "full-size sedan", "A36"],
+      "2021-2023": ["2021 Maxima", "2022 Maxima", "2023 Maxima", "last Maxima", "final year", "Maxima discontinued"],
+      "2019-2020": ["2019 Maxima", "2020 Maxima", "Maxima facelift", "Safety Shield 360", "SR Premium Package"],
+      "2017-2018": ["2017 Maxima", "2018 Maxima", "Midnight Edition", "2017.5 Maxima", "25 mpg"],
+      "the-sr": ["Maxima SR", "sport suspension", "19-inch wheels", "Alcantara", "paddle shifters", "stabilizer bar"],
+      "40th-anniversary": ["40th Anniversary", "Ruby Slate Gray Pearl", "red leather Maxima", "white gauges", "anniversary edition"],
+      "the-cvt": ["Maxima CVT", "CVT settlement", "Xtronic", "19V807", "19V654", "ABS actuator", "84 months"],
+      "used-checklist": ["used Maxima", "Maxima prices", "Maxima trims", "best Maxima year", "Maxima AWD"]
+    }
+  }
+}

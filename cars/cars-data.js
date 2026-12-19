@@ -38252,6 +38252,10 @@ const CARS_INDEX = [
    {
     "id": "chevrolet-express",
     "name": "Chevrolet Express"
+   },
+   {
+    "id": "nissan-nv200",
+    "name": "Nissan NV200"
    }
   ],
   "prev": null,
@@ -45377,6 +45381,179 @@ const CARS_INDEX = [
   "next": null,
   "photo": {
    "card": "/assets/images/cars/nissan-rogue-4th-gen.jpg?v=28ea3945",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-nv",
+  "name": "Nissan NV (full-size)",
+  "aka": [
+   "NV Cargo",
+   "NV Passenger",
+   "NV1500",
+   "NV2500 HD",
+   "NV3500 HD"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Canton, Mississippi)",
+  "years": "2012–2021",
+  "start": 2012,
+  "body": "Full-size cargo and passenger van",
+  "engine": "4.0-liter V6 or 5.6-liter V8",
+  "country": "Japan / United States",
+  "quick": "A pickup truck's nose on a warehouse: body-on-frame, rear drive, a V6 or a 375-hp V8, a standing-height high roof and a 5-year, 100,000-mile warranty. Nissan built it for 10 model years and ended it in 2021 with no replacement.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "5-speed automatic (V6) or 7-speed automatic (V8)",
+  "specsFor": "2021 NV3500 HD SV V8, high roof",
+  "guide": {
+   "url": "/fitdrive/guides/nissan-nv/",
+   "title": "The Nissan NV Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 375,
+  "kg": 2873,
+  "kgNote": "Curb, as specified. Rated to carry 3,550 lb and tow 9,400 lb",
+  "lbs": 6335,
+  "z60": null,
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": "nissan-nv200",
+    "name": "Nissan NV200"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-nv.jpg?v=5d098794",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-nv200",
+  "name": "Nissan NV200",
+  "aka": [
+   "NV200 Compact Cargo",
+   "NV200 S",
+   "NV200 SV"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Cuernavaca, Mexico)",
+  "years": "2013–2021",
+  "start": 2013,
+  "body": "Compact cargo van",
+  "engine": "2.0-liter inline-4",
+  "country": "Japan / Mexico",
+  "quick": "A delivery van that fits a city: 186.3 inches long, 122.7 cu ft behind the seats, 25 mpg, and from 2020 standard Apple CarPlay and Android Auto. The CVT is the thing to check.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "CVT",
+  "specsFor": "2021 NV200 S",
+  "guide": {
+   "url": "/fitdrive/guides/nissan-nv/nv200/",
+   "title": "The Nissan NV Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 131,
+  "kg": 1485,
+  "kgNote": "Curb, 2021 S. The SV is 3,282 lb",
+  "lbs": 3274,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 25,
+   "city": 24,
+   "hwy": 26,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": null
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "nissan-nv",
+    "name": "Nissan NV (full-size)"
+   },
+   {
+    "id": "nissan-nv200-taxi",
+    "name": "Nissan NV200 Taxi"
+   },
+   {
+    "id": "chevrolet-city-express",
+    "name": "Chevrolet City Express"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-nv200.jpg?v=51f5f616",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-nv200-taxi",
+  "name": "Nissan NV200 Taxi",
+  "aka": [
+   "Taxi of Tomorrow",
+   "New York taxi"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company",
+  "years": "2014–2019",
+  "start": 2014,
+  "body": "Purpose-built taxi",
+  "engine": "2.0-liter inline-4",
+  "country": "Japan / Mexico",
+  "quick": "The cab New York chose in 2011 and designed around the person in the back seat. Nissan calls it the city's official taxi from 2013 to 2018; a used one has usually lived a very hard life.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "CVT",
+  "specsFor": "2019 NV200 Taxi",
+  "guide": {
+   "url": "/fitdrive/guides/nissan-nv/nv200-taxi/",
+   "title": "The Nissan NV Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 131,
+  "kg": null,
+  "kgNote": "",
+  "lbs": null,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 24,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "Nissan's combined figure"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "nissan-nv200",
+    "name": "Nissan NV200"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-nv200-taxi.jpg?v=cad0666b",
    "pos": "",
    "fit": ""
   }

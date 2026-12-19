@@ -76119,7 +76119,10 @@ const CARS = [
       "Nissan made Safety Shield 360 standard for 2020 and facelifted the car for 2021 with a wider nose, a new interior and standard Apple CarPlay and Android Auto, leaving the engine and the 33-mpg EPA rating alone. When the redesign arrived for 2025, the old car stayed on for one more year as the Kicks Play, S trim only, before ending after 8 model years."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A 2018 Nissan Kicks"
+    },
     "guide": {
       "url": "/fitdrive/guides/nissan-kicks/2018-2020/",
       "title": "The Nissan Kicks Buyer's Guide",

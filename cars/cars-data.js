@@ -45130,7 +45130,11 @@ const CARS_INDEX = [
    "id": "nissan-kicks-2nd-gen",
    "name": "Nissan Kicks (second generation)"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/nissan-kicks-1st-gen.jpg?v=faf792e6",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "nissan-kicks-2nd-gen",

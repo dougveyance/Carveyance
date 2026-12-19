@@ -76119,7 +76119,10 @@ const CARS = [
       "Nissan made Safety Shield 360 standard for 2020 and facelifted the car for 2021 with a wider nose, a new interior and standard Apple CarPlay and Android Auto, leaving the engine and the 33-mpg EPA rating alone. When the redesign arrived for 2025, the old car stayed on for one more year as the Kicks Play, S trim only, before ending after 8 model years."
     ],
     "articles": [],
-    "photo": null,
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A 2018 Nissan Kicks"
+    },
     "guide": {
       "url": "/fitdrive/guides/nissan-kicks/2018-2020/",
       "title": "The Nissan Kicks Buyer's Guide",
@@ -76255,6 +76258,100 @@ const CARS = [
       "url": "/fitdrive/guides/nissan-kicks/2025-2026/",
       "title": "The Nissan Kicks Buyer's Guide",
       "blurb": "Both generations, the one-year Kicks Play, the CVT that decides whether a used one is a bargain, and the 6 cubic feet all-wheel drive costs."
+    },
+    "match": []
+  },
+  {
+    "id": "nissan-rogue-sport",
+    "family": null,
+    "name": "Nissan Rogue Sport",
+    "aka": [
+      "Nissan Qashqai (J11)",
+      "Qashqai"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Kyushu, Japan)",
+    "country": "Japan",
+    "years": "2017–2022",
+    "start": 2017,
+    "end": 2022,
+    "shop": null,
+    "body": "5-door compact crossover",
+    "engine": "2.0-liter inline-4",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "CVT",
+    "specsFor": "2020 Rogue Sport S, front-wheel drive",
+    "power": {
+      "hp": 141,
+      "note": "At 6,000 rpm, with 147 lb-ft at 4,400 rpm. Identical in every US trim and model year",
+      "src": "https://usa.nissannews.com/releases/2022-rogue-sport-press-kit"
+    },
+    "weight": {
+      "kg": 1479,
+      "lb": 3261,
+      "note": "Curb, 2020 S front-wheel drive. A 2022 SV with all-wheel drive is listed at 1,572 kg (3,466 lb)",
+      "src": "https://www.edmunds.com/nissan/rogue-sport/2020/features-specs/"
+    },
+    "zero60": {
+      "sec": 10.0,
+      "kind": "tested",
+      "note": "Car and Driver, 2017 SL all-wheel drive weighing 1,561 kg (3,441 lb). Motor Trend reported 9.8 seconds in an early test",
+      "src": "https://autos.yahoo.com/2017-nissan-rogue-sport-awd-222500567.html"
+    },
+    "top": {
+      "mph": 112,
+      "kind": "tested",
+      "note": "Car and Driver, 2017 SL all-wheel drive, limited by aerodynamic drag",
+      "src": "https://autos.yahoo.com/2017-nissan-rogue-sport-awd-222500567.html"
+    },
+    "mpg": {
+      "combined": 28,
+      "city": 25,
+      "hwy": 32,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, front-wheel drive, every model year. All-wheel drive is rated 24 city, 30 highway, 27 combined",
+      "src": "https://www.fueleconomy.gov/feg/bymodel/2018_Nissan_Rogue.shtml"
+    },
+    "built": {
+      "na": "Nissan published no US Rogue Sport production total, and global Qashqai totals cannot stand in for it"
+    },
+    "versions": [
+      {
+        "name": "Front-wheel drive",
+        "detail": "Standard on the S, SV and SL in every year. EPA 25 city, 32 highway, 28 combined"
+      },
+      {
+        "name": "All-wheel drive",
+        "detail": "Intelligent All-Wheel Drive on every trim: $1,350 extra from 2017 to 2020, $1,400 for 2021 and $1,500 for 2022. EPA 24 city, 30 highway, 27 combined",
+        "weight": {
+          "kg": 1572,
+          "lb": 3466,
+          "note": "Curb, 2022 SV all-wheel drive",
+          "src": "https://www.edmunds.com/nissan/rogue-sport/2022/features-specs/"
+        }
+      },
+      {
+        "name": "2020 facelift",
+        "detail": "New front and rear styling, Safety Shield 360 standard on every trim, and knee airbags for both front occupants according to IIHS"
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "quick": "The second-generation Qashqai sold in America under the Rogue name: a 141-hp 2.0-liter four and a CVT in a compact, comfortable crossover that was never as sporty as its badge, offered for 6 model years.",
+    "story": [
+      "Nissan put the Rogue Sport on sale in the United States on May 11, 2017. It was the second-generation Qashqai, assembled in Kyushu, Japan, and named after the Rogue, then Nissan's best-selling vehicle, rather than sold under its European name. At launch the front-drive S cost $21,420, about $29,200 in 2026 money. Every US example used the same 141-hp 2.0-liter four and Xtronic CVT, with front-wheel drive standard and all-wheel drive available on the S, SV and SL.",
+      "Apple CarPlay and Android Auto became standard for 2019, along with Safety Shield 360 on the SV and SL. A 2020 facelift brought new front and rear styling, made Safety Shield 360 standard on every trim and, according to IIHS, added knee airbags for the driver and front passenger. Nissan ended US sales after the 2022 model year, and the newer Qashqai sold elsewhere never came to America as a Rogue Sport."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A 2021 Nissan Rogue Sport"
+    },
+    "guide": {
+      "url": "/fitdrive/guides/nissan-rogue-sport/",
+      "title": "The Nissan Rogue Sport Buyer's Guide",
+      "blurb": "All 6 model years, what all-wheel drive really costs, why the cheapest trim carries the most, and the CVT warranty extension the Rogue Sport never got."
     },
     "match": []
   },

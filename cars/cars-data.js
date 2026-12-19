@@ -45130,7 +45130,11 @@ const CARS_INDEX = [
    "id": "nissan-kicks-2nd-gen",
    "name": "Nissan Kicks (second generation)"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/nissan-kicks-1st-gen.jpg?v=faf792e6",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "nissan-kicks-2nd-gen",
@@ -45189,6 +45193,65 @@ const CARS_INDEX = [
   "next": null,
   "photo": {
    "card": "/assets/images/cars/nissan-kicks-2nd-gen.jpg?v=17554d5b",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-rogue-sport",
+  "name": "Nissan Rogue Sport",
+  "aka": [
+   "Nissan Qashqai (J11)",
+   "Qashqai"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Kyushu, Japan)",
+  "years": "2017–2022",
+  "start": 2017,
+  "body": "5-door compact crossover",
+  "engine": "2.0-liter inline-4",
+  "country": "Japan",
+  "quick": "The second-generation Qashqai sold in America under the Rogue name: a 141-hp 2.0-liter four and a CVT in a compact, comfortable crossover that was never as sporty as its badge, offered for 6 model years.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "CVT",
+  "specsFor": "2020 Rogue Sport S, front-wheel drive",
+  "guide": {
+   "url": "/fitdrive/guides/nissan-rogue-sport/",
+   "title": "The Nissan Rogue Sport Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 141,
+  "kg": 1479,
+  "kgNote": "Curb, 2020 S front-wheel drive. A 2022 SV with all-wheel drive is listed at 1,572 kg (3,466 lb)",
+  "lbs": 3261,
+  "z60": {
+   "sec": 10.0,
+   "kind": "tested",
+   "note": "Car and Driver, 2017 SL all-wheel drive weighing 1,561 kg (3,441 lb). Motor Trend reported 9.8 seconds in an early test"
+  },
+  "top": {
+   "mph": 112,
+   "kind": "tested",
+   "note": "Car and Driver, 2017 SL all-wheel drive, limited by aerodynamic drag"
+  },
+  "mpg": {
+   "combined": 28,
+   "city": 25,
+   "hwy": 32,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, front-wheel drive, every model year. All-wheel drive is rated 24 city, 30 highway, 27 combined"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-rogue-sport.jpg?v=3d36a35a",
    "pos": "",
    "fit": ""
   }

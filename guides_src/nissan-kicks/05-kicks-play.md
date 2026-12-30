@@ -5,6 +5,7 @@ title: Three Hundred and Ten Dollars
 seo: 2025 Nissan Kicks Play: the one-year encore, and the $310 problem
 kicker: 2025 only — the carryover
 dek: For one model year Nissan sold the old Kicks alongside its own replacement. The gap between them at list price was $310, and that number is the whole story.
+photo: ch5-hero
 stats: 2025 = the only model year | S = the only trim | $21,520 = MSRP before destination, about $22,400 in 2026 money | $310 = how much less than the redesigned Kicks S
 ---
 
@@ -17,6 +18,8 @@ The name sounded like a special edition. It was a farewell appearance. Nissan ca
 Price, mostly. Nissan announced $21,520 before a $1,390 destination charge, which is about $22,400 in 2026 money. For that you got a 7-inch touchscreen with Apple CarPlay and Android Auto, cruise control, Safety Shield 360, split-folding rear seats, 3 USB ports and 16-inch wheels. Those are sensible things to have, and the lighter old car kept its 33 mpg combined rating, which is 2 better than the redesign manages on front-wheel drive.
 
 So the Play was not pointless. It served somebody who wanted basic transportation with a useful hatchback, standard driver assistance and a low number on the window. Secondhand, it may still appeal to a buyer who knows the old car and prefers a simple cabin to a large screen.
+
+[[photo:ch5-cargo]]
 
 ## The problem with it
 

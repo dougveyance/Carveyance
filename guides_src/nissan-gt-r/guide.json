@@ -1,0 +1,542 @@
+{
+  "id": "nissan-gt-r",
+  "make": "Nissan",
+  "model": "GT-R",
+  "years": "2017–2024",
+  "byline": "Douglas James",
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "cars": [
+    "nissan-gt-r-r35"
+  ],
+  "shop": {
+    "cargurus": "d1103",
+    "model": "GT-R"
+  },
+  "chapters": [
+    "premium-and-pure",
+    "track-edition",
+    "t-spec-and-editions",
+    "nismo",
+    "year-by-year",
+    "ownership",
+    "recalls-and-checklist"
+  ],
+  "series": {
+    "w09": {
+      "name": "2009, the launch car",
+      "color": "#c9d1d9"
+    },
+    "w12": {
+      "name": "2012",
+      "color": "#9aa5b1"
+    },
+    "w13": {
+      "name": "2013 to 2016",
+      "color": "#7f8c99"
+    },
+    "w17": {
+      "name": "2017 to 2024 Premium, Pure, T-spec and 2017–2019 Track Edition",
+      "color": "#2E6E96"
+    },
+    "w20": {
+      "name": "2020 Track Edition",
+      "color": "#1d4a66"
+    },
+    "wn": {
+      "name": "2017 to 2024 NISMO",
+      "color": "#e05c2a"
+    },
+    "t09": {
+      "name": "2009 GT-R, Car and Driver",
+      "color": "#c9d1d9"
+    },
+    "t12": {
+      "name": "2012 Premium, Car and Driver",
+      "color": "#9aa5b1"
+    },
+    "t15": {
+      "name": "2015 NISMO, Car and Driver",
+      "color": "#f0936b"
+    },
+    "t17p": {
+      "name": "2017 Premium, MotorTrend",
+      "color": "#2E6E96"
+    },
+    "t17n": {
+      "name": "2017 NISMO, MotorTrend",
+      "color": "#e05c2a"
+    },
+    "t18": {
+      "name": "2018 Track Edition, Car and Driver",
+      "color": "#1d4a66"
+    },
+    "k19p": {
+      "name": "2019 Premium",
+      "color": "#2E6E96"
+    },
+    "k19n": {
+      "name": "2019 NISMO",
+      "color": "#f0936b"
+    },
+    "k20n": {
+      "name": "2020 NISMO",
+      "color": "#e05c2a"
+    },
+    "k24p": {
+      "name": "2024 Premium",
+      "color": "#1d4a66"
+    },
+    "k24n": {
+      "name": "2024 NISMO",
+      "color": "#b8441a"
+    },
+    "p17": {
+      "name": "2017 Premium",
+      "color": "#2E6E96"
+    },
+    "p19": {
+      "name": "2019 Premium",
+      "color": "#2E6E96"
+    },
+    "p20": {
+      "name": "2020 Premium",
+      "color": "#2E6E96"
+    },
+    "p23": {
+      "name": "2023 Premium, as announced",
+      "color": "#2E6E96"
+    },
+    "p24": {
+      "name": "2024 Premium",
+      "color": "#2E6E96"
+    },
+    "n17": {
+      "name": "2017 NISMO",
+      "color": "#e05c2a"
+    },
+    "n19": {
+      "name": "2019 NISMO",
+      "color": "#e05c2a"
+    },
+    "n20": {
+      "name": "2020 NISMO",
+      "color": "#e05c2a"
+    },
+    "n23": {
+      "name": "2023 NISMO, as announced",
+      "color": "#e05c2a"
+    },
+    "n24": {
+      "name": "2024 NISMO",
+      "color": "#e05c2a"
+    }
+  },
+  "charts": {
+    "power": {
+      "n": 1,
+      "title": "From 480 to 600",
+      "sub": "Horsepower of the US R35 GT-R over its life. From 2017, the regular car made 565 hp and the NISMO 600.",
+      "source": "Nissan press kits; J.D. Power",
+      "bars": [
+        [
+          "w09",
+          480,
+          "480 hp"
+        ],
+        [
+          "w12",
+          530,
+          "530 hp"
+        ],
+        [
+          "w13",
+          545,
+          "545 hp"
+        ],
+        [
+          "w17",
+          565,
+          "565 hp"
+        ],
+        [
+          "w20",
+          600,
+          "600 hp"
+        ],
+        [
+          "wn",
+          600,
+          "600 hp"
+        ]
+      ]
+    },
+    "zero60": {
+      "n": 2,
+      "title": "Under 3 seconds, every time",
+      "sub": "Seconds from 0 to 60 mph in instrumented magazine tests. From 2012 onward, every tested GT-R did it in 2.9 seconds. Each result describes one car on one day.",
+      "source": "Car and Driver and MotorTrend, compiled by 0-60specs",
+      "bars": [
+        [
+          "t09",
+          3.2,
+          "3.2 sec"
+        ],
+        [
+          "t12",
+          2.9,
+          "2.9 sec"
+        ],
+        [
+          "t15",
+          2.9,
+          "2.9 sec"
+        ],
+        [
+          "t17p",
+          2.9,
+          "2.9 sec"
+        ],
+        [
+          "t17n",
+          2.9,
+          "2.9 sec"
+        ],
+        [
+          "t18",
+          2.9,
+          "2.9 sec"
+        ]
+      ]
+    },
+    "weight": {
+      "n": 3,
+      "title": "Lighter, not light",
+      "sub": "Curb weight in pounds. The 2020 revisions took about 45 lb out of the NISMO, which still weighs nearly 2 tons.",
+      "source": "Kelley Blue Book, from Nissan specifications",
+      "bars": [
+        [
+          "k19p",
+          3933,
+          "3,933 lb"
+        ],
+        [
+          "k19n",
+          3911,
+          "3,911 lb"
+        ],
+        [
+          "k20n",
+          3865,
+          "3,865 lb"
+        ],
+        [
+          "k24p",
+          3935,
+          "3,935 lb"
+        ],
+        [
+          "k24n",
+          3867,
+          "3,867 lb"
+        ]
+      ]
+    },
+    "prices": {
+      "n": 4,
+      "title": "Cheaper in real terms",
+      "sub": "Base prices before destination, with each figure's value in 2026 dollars. The 2023 prices are as Nissan announced them in October 2022; it raised them later.",
+      "source": "Nissan pricing releases; Autoblog; Cars.com; Edmunds",
+      "bars": [
+        [
+          "n17",
+          174990,
+          "$174,990, about $243,900 today"
+        ],
+        [
+          "n19",
+          175540,
+          "$175,540, about $233,800 today"
+        ],
+        [
+          "n20",
+          210740,
+          "$210,740, about $275,700 today"
+        ],
+        [
+          "n23",
+          210740,
+          "$210,740, about $240,900 today"
+        ],
+        [
+          "n24",
+          221090,
+          "$221,090, about $242,700 today"
+        ],
+        [
+          "p17",
+          109990,
+          "$109,990, about $153,300 today"
+        ],
+        [
+          "p19",
+          110540,
+          "$110,540, about $147,300 today"
+        ],
+        [
+          "p20",
+          113540,
+          "$113,540, about $148,600 today"
+        ],
+        [
+          "p23",
+          113540,
+          "$113,540, about $129,800 today"
+        ],
+        [
+          "p24",
+          121090,
+          "$121,090, about $132,900 today"
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hub-hero": {
+      "credit": "Nissan",
+      "alt": "A 2024 Nissan GT-R NISMO and T-spec driving toward a desert sunset"
+    },
+    "ch1-hero": {
+      "credit": "Nissan",
+      "alt": "A gray 2018 Nissan GT-R parked on a country driveway"
+    },
+    "ch1-cabin": {
+      "credit": "Nissan",
+      "alt": "The steering wheel and dashboard of a 2024 Nissan GT-R"
+    },
+    "ch1-road": {
+      "credit": "Nissan",
+      "alt": "A 2024 Nissan GT-R on a canyon road"
+    },
+    "ch1-blue": {
+      "credit": "Nissan",
+      "alt": "A dark blue Nissan GT-R driving on an open road"
+    },
+    "ch2-hero": {
+      "credit": "Nissan",
+      "alt": "A red 2017 Nissan GT-R Track Edition on a curving road"
+    },
+    "ch2-seat": {
+      "credit": "Nissan",
+      "alt": "A red Recaro seat in a Nissan GT-R"
+    },
+    "ch2-track": {
+      "credit": "Nissan",
+      "alt": "A gray 2017 Nissan GT-R on a racetrack"
+    },
+    "ch3-hero": {
+      "credit": "Nissan",
+      "alt": "A green 2024 Nissan GT-R T-spec with gold wheels among desert rocks"
+    },
+    "ch3-wheel": {
+      "credit": "Nissan",
+      "alt": "The bronze forged wheel and yellow brake caliper of a 2024 Nissan GT-R T-spec"
+    },
+    "ch3-console": {
+      "credit": "Nissan",
+      "alt": "The center console of a 2024 Nissan GT-R T-spec with its T-spec plate"
+    },
+    "ch3-takumi": {
+      "credit": "Nissan",
+      "alt": "The hand-built engine plate on a 2024 Nissan GT-R"
+    },
+    "ch3-pair": {
+      "credit": "Nissan",
+      "alt": "2 green 2024 Nissan GT-R T-specs in a studio"
+    },
+    "ch4-hero": {
+      "credit": "Nissan",
+      "alt": "A gray 2024 Nissan GT-R NISMO in the desert at sunset"
+    },
+    "ch4-road": {
+      "credit": "Nissan",
+      "alt": "A gray 2024 Nissan GT-R NISMO driving fast on a desert road"
+    },
+    "ch4-brake": {
+      "credit": "Nissan",
+      "alt": "The carbon-ceramic brake rotor of a 2024 Nissan GT-R NISMO"
+    },
+    "ch4-wing": {
+      "credit": "Nissan",
+      "alt": "The swan-neck rear wing of a 2024 Nissan GT-R NISMO"
+    },
+    "ch4-fender": {
+      "credit": "Nissan",
+      "alt": "The carbon-fiber front fender vent and NISMO badge of a 2024 Nissan GT-R"
+    },
+    "ch5-hero": {
+      "credit": "Nissan",
+      "alt": "A silver 2010 Nissan GT-R on a racetrack"
+    },
+    "ch5-2015": {
+      "credit": "Nissan",
+      "alt": "A red 2015 Nissan GT-R in a studio"
+    },
+    "ch5-aero": {
+      "credit": "Nissan",
+      "alt": "An airflow visualization over a 2024 Nissan GT-R"
+    },
+    "ch5-final": {
+      "credit": "Nissan",
+      "alt": "A 2024 Nissan GT-R NISMO and T-spec parked among wind turbines"
+    },
+    "ch6-hero": {
+      "credit": "Nissan",
+      "alt": "The engine bay of a 2024 Nissan GT-R T-spec"
+    },
+    "ch6-gauges": {
+      "credit": "Nissan",
+      "alt": "The instrument cluster of a 2024 Nissan GT-R NISMO"
+    },
+    "ch6-display": {
+      "credit": "Nissan",
+      "alt": "The multi-function display of a 2024 Nissan GT-R showing performance readouts"
+    },
+    "ch6-caliper": {
+      "credit": "Nissan",
+      "alt": "A bronze wheel and yellow caliper on a 2024 Nissan GT-R T-spec"
+    },
+    "ch7-hero": {
+      "credit": "Nissan",
+      "alt": "A 2024 Nissan GT-R T-spec seen from behind on a winding road"
+    },
+    "ch7-tire": {
+      "credit": "Nissan",
+      "alt": "The front wheel, tire and yellow caliper of a 2024 Nissan GT-R NISMO"
+    },
+    "ch7-engine": {
+      "credit": "Nissan",
+      "alt": "The red-topped engine of a 2024 Nissan GT-R NISMO"
+    },
+    "ch7-carbon": {
+      "credit": "Nissan",
+      "alt": "The carbon-fiber side skirt and rear wheel of a 2024 Nissan GT-R NISMO"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard: Nissan GT-R Premium, 2017–2021 and 2023–2024, scores 7.8 out of 10"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard: 2018–2019 Nissan GT-R Pure scores 7.7 out of 10"
+    },
+    "score-3": {
+      "alt": "Carveyance scorecard: 2017–2019 Nissan GT-R Track Edition scores 7.7 out of 10"
+    },
+    "score-4": {
+      "alt": "Carveyance scorecard: 2020 Nissan GT-R Track Edition scores 7.8 out of 10"
+    },
+    "score-5": {
+      "alt": "Carveyance scorecard: 2021 and 2024 Nissan GT-R T-spec scores 7.7 out of 10"
+    },
+    "score-6": {
+      "alt": "Carveyance scorecard: 2017–2019 Nissan GT-R NISMO scores 7.6 out of 10"
+    },
+    "score-7": {
+      "alt": "Carveyance scorecard: Nissan GT-R NISMO, 2020–2021 and 2023–2024, scores 7.7 out of 10"
+    }
+  },
+  "find": {
+    "picker": [
+      {
+        "model": "GT-R Premium",
+        "years": "2017–2024",
+        "ch": "premium-and-pure"
+      },
+      {
+        "model": "GT-R Pure",
+        "years": "2018–2019",
+        "ch": "premium-and-pure"
+      },
+      {
+        "model": "GT-R Track Edition",
+        "years": "2017–2020",
+        "ch": "track-edition"
+      },
+      {
+        "model": "GT-R T-spec",
+        "years": "2021–2024",
+        "ch": "t-spec-and-editions"
+      },
+      {
+        "model": "GT-R NISMO",
+        "years": "2017–2024",
+        "ch": "nismo"
+      }
+    ],
+    "terms": {
+      "": [
+        "Nissan GT-R",
+        "GT-R",
+        "R35",
+        "Godzilla",
+        "GTR",
+        "Nissan GTR"
+      ],
+      "premium-and-pure": [
+        "GT-R Premium",
+        "GT-R Pure",
+        "565 hp",
+        "Premium"
+      ],
+      "track-edition": [
+        "Track Edition",
+        "GT-R Track Edition",
+        "Recaro",
+        "2020 Track Edition"
+      ],
+      "t-spec-and-editions": [
+        "T-spec",
+        "Takumi Edition",
+        "Skyline Edition",
+        "50th Anniversary",
+        "Millennium Jade",
+        "Midnight Purple",
+        "Bayside Blue",
+        "NISMO Special Edition"
+      ],
+      "nismo": [
+        "GT-R NISMO",
+        "NISMO",
+        "600 hp",
+        "carbon-ceramic brakes",
+        "front limited-slip differential"
+      ],
+      "year-by-year": [
+        "2017 GT-R",
+        "2018 GT-R",
+        "2019 GT-R",
+        "2020 GT-R",
+        "2021 GT-R",
+        "2022 GT-R",
+        "2023 GT-R",
+        "2024 GT-R",
+        "2009 GT-R"
+      ],
+      "ownership": [
+        "VR38DETT",
+        "GR6",
+        "dual-clutch",
+        "GT-R maintenance",
+        "GT-R tune",
+        "GT-R brakes"
+      ],
+      "recalls-and-checklist": [
+        "GT-R recall",
+        "21V402",
+        "19V654",
+        "steering knuckle",
+        "NTB20-021",
+        "P26DE"
+      ]
+    }
+  }
+}

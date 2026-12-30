@@ -35719,7 +35719,7 @@ const CARS = [
     },
     "successor": {
       "name": "Nissan GT-R (R35)",
-      "id": null
+      "id": "nissan-gt-r-r35"
     },
     "alongside": [
       {
@@ -35740,6 +35740,339 @@ const CARS = [
     "match": [
       "Nissan Skyline GT-R",
       "Nissan GT-R R34"
+    ]
+  },
+  {
+    "id": "nissan-gt-r-r35",
+    "family": {
+      "id": "nissan-gt-r",
+      "name": "Nissan Skyline GT-R / GT-R"
+    },
+    "name": "Nissan GT-R (R35)",
+    "aka": [
+      "R35",
+      "GT-R",
+      "Godzilla",
+      "GT-R NISMO",
+      "GT-R T-spec",
+      "GT-R Track Edition"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Tochigi, Japan)",
+    "country": "Japan",
+    "years": "2009–2024",
+    "start": 2009,
+    "end": 2024,
+    "shop": null,
+    "body": "2-door 2+2 coupe",
+    "engine": "3.8-liter twin-turbo V6",
+    "drive": "All-wheel drive (ATTESA E-TS)",
+    "gearbox": "6-speed dual-clutch automatic",
+    "specsFor": "2017–2024 GT-R Premium",
+    "power": {
+      "hp": 565,
+      "note": "Hand-built VR38DETT with 467 lb-ft; the NISMO made 600 hp",
+      "src": "https://usa.nissannews.com/releases/2024-nissan-gt-r-press-kit"
+    },
+    "weight": {
+      "kg": 1784,
+      "lb": 3933,
+      "note": "Curb, 2019 Premium",
+      "src": "https://www.kbb.com/nissan/gt-r/2019/specs/"
+    },
+    "zero60": {
+      "sec": 2.9,
+      "kind": "tested",
+      "note": "MotorTrend, 2017 GT-R Premium",
+      "src": "https://www.0-60specs.com/nissan/gt-r-0-60-times"
+    },
+    "top": {
+      "mph": 196,
+      "kind": "claimed",
+      "note": "Nissan's official figure for the 2017-on cars, NISMO included, from its UK specifications",
+      "src": "https://www.parkers.co.uk/nissan/gt-r/review"
+    },
+    "mpg": {
+      "combined": 18,
+      "city": 16,
+      "hwy": 22,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2019 GT-R; every 2017–2024 GT-R shares the rating",
+      "src": "https://www.edmunds.com/nissan/gt-r/2019/features-specs"
+    },
+    "built": {
+      "count": 13896,
+      "approx": true,
+      "note": "Sold in the US, 2008–2025, including leftover cars sold after North American production ended in October 2024",
+      "src": "https://carsalesbase.com/us-nissan-gt-r/"
+    },
+    "versions": [
+      {
+        "name": "Premium and Pure, 2017–2024",
+        "detail": "The refreshed car, with 565 hp, a new cabin and an 8-inch touchscreen. A 2017 Premium listed at $109,990, about $153,300 today; the 2018–2019 Pure, at $99,990, about $136,400",
+        "power": {
+          "hp": 565,
+          "note": "With 467 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/us-2017-nissan-gt-r-press-kit"
+        },
+        "weight": {
+          "kg": 1784,
+          "lb": 3933,
+          "note": "Curb, 2019 Premium; the 2019 Pure was 3,929 lb",
+          "src": "https://www.kbb.com/nissan/gt-r/2019/specs/"
+        },
+        "zero60": {
+          "sec": 2.9,
+          "kind": "tested",
+          "note": "MotorTrend, 2017 GT-R Premium",
+          "src": "https://www.0-60specs.com/nissan/gt-r-0-60-times"
+        },
+        "top": {
+          "mph": 196,
+          "kind": "claimed",
+          "note": "Nissan's official figure for the 2017-on cars, from its UK specifications",
+          "src": "https://www.parkers.co.uk/nissan/gt-r/review"
+        },
+        "mpg": {
+          "combined": 18,
+          "city": 16,
+          "hwy": 22,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2019 GT-R",
+          "src": "https://www.edmunds.com/nissan/gt-r/2019/features-specs"
+        }
+      },
+      {
+        "name": "Track Edition, 2017–2019",
+        "detail": "The Premium's 565-hp engine with NISMO-style suspension, extra body bonding and Recaro seats. It listed at $127,990 in 2017, about $174,700 today",
+        "power": {
+          "hp": 565,
+          "note": "With 467 lb-ft",
+          "src": "https://www.kbb.com/nissan/gt-r/2019/specs/"
+        },
+        "weight": {
+          "kg": 1776,
+          "lb": 3915,
+          "note": "Curb, 2019 Track Edition",
+          "src": "https://www.kbb.com/nissan/gt-r/2019/specs/"
+        },
+        "zero60": {
+          "sec": 2.9,
+          "kind": "tested",
+          "note": "Car and Driver, 2018 GT-R Track Edition, with an 11.1-sec quarter-mile at 126 mph",
+          "src": "https://www.0-60specs.com/nissan/gt-r-0-60-times"
+        },
+        "top": {
+          "mph": 196,
+          "kind": "claimed",
+          "note": "Nissan's official figure for the 2017-on cars, from its UK specifications",
+          "src": "https://www.parkers.co.uk/nissan/gt-r/review"
+        },
+        "mpg": {
+          "combined": 18,
+          "city": 16,
+          "hwy": 22,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2019 GT-R",
+          "src": "https://www.edmunds.com/nissan/gt-r/2019/features-specs"
+        }
+      },
+      {
+        "name": "Track Edition, 2020",
+        "detail": "The NISMO's 600-hp engine, a carbon-fiber roof and optional carbon-ceramic brakes. It listed at $145,540, about $190,400 today; Cars.com also lists a few 2021 cars",
+        "power": {
+          "hp": 600,
+          "note": "With 481 lb-ft, from the NISMO",
+          "src": "https://www.nissanusa.com/interactivebrochures/sportscars/gtr/gt-r-track-edition/m/"
+        },
+        "weight": {
+          "kg": 1777,
+          "lb": 3918,
+          "note": "Curb, 2020 Track Edition",
+          "src": "https://www.kbb.com/nissan/gt-r/2020/specs/"
+        },
+        "zero60": {
+          "na": "No instrumented test sourced for this version"
+        },
+        "top": {
+          "mph": 196,
+          "kind": "claimed",
+          "note": "Nissan's official figure for the 2017-on cars, from its UK specifications",
+          "src": "https://www.parkers.co.uk/nissan/gt-r/review"
+        },
+        "mpg": {
+          "combined": 18,
+          "city": 16,
+          "hwy": 22,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2021 GT-R; every 2017–2024 GT-R shares the rating",
+          "src": "https://fueleconomy.gov/feg/noframes/42924.shtml"
+        }
+      },
+      {
+        "name": "T-spec, 2021 and 2024",
+        "detail": "Limited production, with the 565-hp engine, carbon-ceramic brakes and special colors. A 2021 T-spec listed at $138,490, about $171,000 today, and a 2024 at $141,090, about $154,900. The 2024 Takumi Edition was built on it",
+        "power": {
+          "hp": 565,
+          "note": "With 467 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/release-3466d2b2c8245fb1139352fedb0a7d00-new-limited-production-t-spec-edition-joins-nissan-gt-r-lineup"
+        },
+        "weight": {
+          "kg": 1785,
+          "lb": 3935,
+          "note": "Curb, 2024 T-spec",
+          "src": "https://www.kbb.com/nissan/gt-r/2024/specs/"
+        },
+        "zero60": {
+          "na": "No instrumented test sourced for this version"
+        },
+        "top": {
+          "mph": 196,
+          "kind": "claimed",
+          "note": "Nissan's official figure for the 2017-on cars, from its UK specifications",
+          "src": "https://www.parkers.co.uk/nissan/gt-r/review"
+        },
+        "mpg": {
+          "combined": 18,
+          "city": 16,
+          "hwy": 22,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2021 GT-R",
+          "src": "https://fueleconomy.gov/feg/noframes/42924.shtml"
+        }
+      },
+      {
+        "name": "NISMO, 2017–2019",
+        "detail": "600 hp, NISMO suspension and aero, carbon-fiber bodywork and steel Brembo brakes. It listed at $174,990 in 2017, about $243,900 today",
+        "power": {
+          "hp": 600,
+          "note": "With 481 lb-ft",
+          "src": "https://www.kbb.com/nissan/gt-r/2019/specs/"
+        },
+        "weight": {
+          "kg": 1774,
+          "lb": 3911,
+          "note": "Curb, 2019 NISMO",
+          "src": "https://www.kbb.com/nissan/gt-r/2019/specs/"
+        },
+        "zero60": {
+          "sec": 2.9,
+          "kind": "tested",
+          "note": "MotorTrend, 2017 GT-R NISMO",
+          "src": "https://www.0-60specs.com/nissan/gt-r-0-60-times"
+        },
+        "top": {
+          "mph": 196,
+          "kind": "claimed",
+          "note": "Nissan's official figure for the 2017-on cars, from its UK specifications",
+          "src": "https://www.parkers.co.uk/nissan/gt-r/review"
+        },
+        "mpg": {
+          "combined": 18,
+          "city": 16,
+          "hwy": 22,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2019 GT-R NISMO",
+          "src": "https://www.edmunds.com/nissan/gt-r/2019/nismo/features-specs"
+        }
+      },
+      {
+        "name": "NISMO, 2020–2024",
+        "detail": "GT3-derived turbochargers, carbon-ceramic brakes and lighter carbon panels from 2020, and a front limited-slip differential for 2024. A 2020 listed at $210,740, about $275,700 today; a 2024 at $221,090, about $242,700",
+        "power": {
+          "hp": 600,
+          "note": "With 481 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/2020-nissan-gt-r-press-kit"
+        },
+        "weight": {
+          "kg": 1753,
+          "lb": 3865,
+          "note": "Curb, 2020 NISMO; the 2024 NISMO was 3,867 lb",
+          "src": "https://www.kbb.com/nissan/gt-r/2020/specs/"
+        },
+        "zero60": {
+          "na": "No instrumented test sourced for this version"
+        },
+        "top": {
+          "mph": 196,
+          "kind": "claimed",
+          "note": "Nissan's official figure for the 2017-on cars, from its UK specifications",
+          "src": "https://www.parkers.co.uk/nissan/gt-r/review"
+        },
+        "mpg": {
+          "combined": 18,
+          "city": 16,
+          "hwy": 22,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2021 GT-R",
+          "src": "https://fueleconomy.gov/feg/noframes/42924.shtml"
+        }
+      },
+      {
+        "name": "Premium, 2009–2016",
+        "detail": "The early car, before the 2017 refresh. Power rose from 480 hp at launch to 485 for 2011, 530 for 2012 and 545 from 2013. A 2009 GT-R listed at $69,850 before destination, about $108,500 in 2026 money",
+        "power": {
+          "hp": 545,
+          "note": "2013–2016; 480 hp in 2009–2010, 485 in 2011 and 530 in 2012",
+          "src": "https://www.jdpower.com/cars/history/nissan/gt-r"
+        },
+        "weight": {
+          "kg": 1738,
+          "lb": 3831,
+          "note": "Curb, 2015 GT-R, per iSeeCars",
+          "src": "https://www.iseecars.com/car/2015-nissan-gt__r-specs"
+        },
+        "zero60": {
+          "sec": 2.9,
+          "kind": "tested",
+          "note": "Car and Driver, 2012 GT-R Premium; a 2009 car took 3.2 sec",
+          "src": "https://www.0-60specs.com/nissan/gt-r-0-60-times"
+        },
+        "top": {
+          "na": "Nissan's claimed figure changed over these years; it was 196 mph by the 2016 car",
+          "src": "https://www.evo.co.uk/nissan/gtr/17556/nissan-gt-r-review-the-gt-r-has-never-been-more-usable-yet-its-still-blisteringly/page/0/2"
+        },
+        "mpg": {
+          "combined": 19,
+          "city": 16,
+          "hwy": 23,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2012–2016 (via MPGBuddy); the 2011 car was rated 17 mpg combined",
+          "src": "https://mpgbuddy.com/cars/nissan/gt-r/2014"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Nissan Skyline GT-R (R34)",
+      "id": "nissan-skyline-gtr-r34"
+    },
+    "successor": null,
+    "alongside": [],
+    "quick": "Godzilla for everyone: a hand-built 565-hp twin-turbo V6, all-wheel drive and 4 seats, sold in America for 15 model years and still under 3 seconds to 60 mph at the end.",
+    "story": [
+      "The R35 dropped the Skyline name and went global. It arrived in the US in 2008 as a 2009 model with 480 hp, a rear-mounted 6-speed dual-clutch transaxle and the ATTESA E-TS all-wheel-drive system, and it made far more expensive cars look slow. Nissan kept developing it almost every year, raising the output to 545 hp by 2013, and the 2017 refresh brought 565 hp, a new nose and a much better cabin. The NISMO made 600 hp, and Track Edition and T-spec versions filled the space between.",
+      "There was no 2022 model year in the US; Nissan sold leftover 2021 cars instead, then brought the GT-R back for 2023 and gave it a final aerodynamic refresh for 2024, with the Skyline and Takumi editions as farewells. North American production ended in October 2024. Used, the gearbox, the brakes and any modifications matter more than the model year."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A gray 2018 Nissan GT-R"
+    },
+    "guide": {
+      "url": "/fitdrive/guides/nissan-gt-r/",
+      "title": "The Nissan GT-R Buyer's Guide",
+      "blurb": "The 2017 to 2024 Premium, Pure, Track Edition, T-spec and NISMO, the 2018 to 2021 recalls, and the checks that matter before buying an R35."
+    },
+    "match": [
+      "Nissan GT-R"
     ]
   },
   {
@@ -38053,6 +38386,245 @@ const CARS = [
     },
     "match": [
       "Bricklin SV-1"
+    ]
+  },
+  {
+    "id": "nissan-ariya",
+    "family": null,
+    "name": "Nissan Ariya",
+    "aka": [
+      "Ariya",
+      "FE0",
+      "Ariya e-4ORCE"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Japan)",
+    "country": "Japan",
+    "years": "2023–2025 (US)",
+    "start": 2023,
+    "end": 2025,
+    "shop": null,
+    "body": "5-door electric crossover",
+    "engine": "1 or 2 externally excited synchronous motors; 63 or 87 kWh usable battery",
+    "drive": "Front-wheel drive or e-4ORCE all-wheel drive",
+    "gearbox": "Single-speed reduction gear",
+    "specsFor": "2024 Ariya Evolve+ FWD, 87 kWh",
+    "power": {
+      "hp": 238,
+      "note": "Single front motor with 221 lb-ft; e-4ORCE versions made 335 or 389 hp",
+      "src": "https://usa.nissannews.com/en-US/releases/2024-nissan-ariya-press-kit"
+    },
+    "weight": {
+      "kg": 2090,
+      "lb": 4608,
+      "note": "Curb, Evolve+ FWD",
+      "src": "https://usa.nissannews.com/en-US/releases/2024-nissan-ariya-press-kit"
+    },
+    "zero60": {
+      "sec": 7.5,
+      "kind": "tested",
+      "note": "Car and Driver, 2023 Empower+ FWD, the same 238-hp drivetrain",
+      "src": "https://www.0-60specs.com/nissan/ariya-0-60-times"
+    },
+    "top": {
+      "na": "Nissan didn't publish a US figure"
+    },
+    "mpg": {
+      "combined": 98,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "EPA combined; 289-mile EPA range",
+      "src": "https://insideevs.com/news/722025/2024-nissan-ariya-epa-range-consumption-price/"
+    },
+    "built": {
+      "count": 48369,
+      "approx": true,
+      "note": "Sold in the US, 2022–2025 (201 in 2022, 13,464 in 2023, 19,798 in 2024, 14,906 in 2025)",
+      "src": "https://cleantechnica.com/2026/01/05/nissans-us-electric-vehicle-sales-absolutely-crash/"
+    },
+    "versions": [
+      {
+        "name": "Engage FWD, 63 kWh",
+        "detail": "The entry Ariya, sold 2023–2025. Listed at $43,190 for 2023, about $49,400 in 2026 money, and $39,590 for 2024",
+        "power": {
+          "hp": 214,
+          "note": "Single front motor with 221 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/2024-nissan-ariya-press-kit"
+        },
+        "weight": {
+          "kg": 1961,
+          "lb": 4323,
+          "note": "Curb, Engage FWD",
+          "src": "https://usa.nissannews.com/en-US/releases/2024-nissan-ariya-press-kit"
+        },
+        "zero60": {
+          "na": "No instrumented test found; Nissan quoted 7.2 sec for its single-motor cars"
+        },
+        "mpg": {
+          "combined": 101,
+          "unit": "MPGe",
+          "kind": "epa",
+          "note": "EPA combined; 216-mile EPA range",
+          "src": "https://insideevs.com/news/722025/2024-nissan-ariya-epa-range-consumption-price/"
+        }
+      },
+      {
+        "name": "Engage e-4ORCE, 63 kWh",
+        "detail": "Small battery with dual-motor all-wheel drive, 2023–2025. The shortest-range US Ariya",
+        "power": {
+          "hp": 335,
+          "note": "Dual motors with 413 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/2024-nissan-ariya-press-kit"
+        },
+        "weight": {
+          "kg": 2090,
+          "lb": 4608,
+          "note": "Curb, Engage e-4ORCE",
+          "src": "https://usa.nissannews.com/en-US/releases/2024-nissan-ariya-press-kit"
+        },
+        "zero60": {
+          "na": "No instrumented test found for the 335-hp version"
+        },
+        "mpg": {
+          "combined": 95,
+          "unit": "MPGe",
+          "kind": "epa",
+          "note": "EPA combined; 205-mile EPA range",
+          "src": "https://insideevs.com/news/722025/2024-nissan-ariya-epa-range-consumption-price/"
+        }
+      },
+      {
+        "name": "Venture+ FWD, 87 kWh",
+        "detail": "The range specialist of 2023–2024, with plainer equipment. Listed at $41,190 for 2024, about $43,900 today",
+        "power": {
+          "hp": 238,
+          "note": "Single front motor with 221 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/2024-nissan-ariya-press-kit"
+        },
+        "weight": {
+          "kg": 2054,
+          "lb": 4528,
+          "note": "Curb, Venture+",
+          "src": "https://usa.nissannews.com/en-US/releases/2024-nissan-ariya-press-kit"
+        },
+        "zero60": {
+          "sec": 7.5,
+          "kind": "tested",
+          "note": "Car and Driver's figure for a 2023 Empower+ with the same motor; the lighter Venture+ wasn't tested",
+          "src": "https://www.0-60specs.com/nissan/ariya-0-60-times"
+        },
+        "mpg": {
+          "combined": 103,
+          "unit": "MPGe",
+          "kind": "epa",
+          "note": "EPA combined; 304-mile EPA range",
+          "src": "https://insideevs.com/news/722025/2024-nissan-ariya-epa-range-consumption-price/"
+        }
+      },
+      {
+        "name": "Evolve+, Empower+ and Premiere FWD, 87 kWh",
+        "detail": "Long-range front-drivers with more equipment. The Evolve+ ran 2023–2025, the Empower+ 2023–2024 and the Premiere launch edition 2023 only",
+        "power": {
+          "hp": 238,
+          "note": "Single front motor with 221 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/2024-nissan-ariya-press-kit"
+        },
+        "weight": {
+          "kg": 2090,
+          "lb": 4608,
+          "note": "Curb, Evolve+ and Empower+ FWD",
+          "src": "https://usa.nissannews.com/en-US/releases/2024-nissan-ariya-press-kit"
+        },
+        "zero60": {
+          "sec": 7.5,
+          "kind": "tested",
+          "note": "Car and Driver, 2023 Empower+",
+          "src": "https://www.0-60specs.com/nissan/ariya-0-60-times"
+        },
+        "mpg": {
+          "combined": 98,
+          "unit": "MPGe",
+          "kind": "epa",
+          "note": "EPA combined; 289-mile EPA range",
+          "src": "https://insideevs.com/news/722025/2024-nissan-ariya-epa-range-consumption-price/"
+        }
+      },
+      {
+        "name": "Engage+ and Evolve+ e-4ORCE, 87 kWh",
+        "detail": "Long-range battery with dual-motor all-wheel drive, 2023–2025. Rated to tow 1,500 lb",
+        "power": {
+          "hp": 389,
+          "note": "Dual motors with 442 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/2024-nissan-ariya-press-kit"
+        },
+        "weight": {
+          "kg": 2222,
+          "lb": 4899,
+          "note": "Curb, Engage+ and Evolve+ e-4ORCE",
+          "src": "https://usa.nissannews.com/en-US/releases/2024-nissan-ariya-press-kit"
+        },
+        "zero60": {
+          "sec": 5.0,
+          "kind": "tested",
+          "note": "Car and Driver's figure for a heavier 2023 Platinum+ with the same drivetrain",
+          "src": "https://autos.yahoo.com/2023-nissan-ariya-e-4orce-120000961.html"
+        },
+        "mpg": {
+          "combined": 92,
+          "unit": "MPGe",
+          "kind": "epa",
+          "note": "EPA combined; 272-mile EPA range",
+          "src": "https://insideevs.com/news/722025/2024-nissan-ariya-epa-range-consumption-price/"
+        }
+      },
+      {
+        "name": "Platinum+ e-4ORCE, 87 kWh",
+        "detail": "The luxury Ariya, 2023–2025, with Nappa leather, Bose audio and ProPILOT Assist 2.0. 257 EPA miles and 87 MPGe on the optional 20-inch wheels",
+        "power": {
+          "hp": 389,
+          "note": "Dual motors with 442 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/2024-nissan-ariya-press-kit"
+        },
+        "weight": {
+          "kg": 2294,
+          "lb": 5057,
+          "note": "Curb, 19-inch wheels. Nissan's 2024 table printed 5,507 lb, but its axle weights sum to 5,057",
+          "src": "https://usa.nissannews.com/en-US/releases/2024-nissan-ariya-press-kit"
+        },
+        "zero60": {
+          "sec": 5.0,
+          "kind": "tested",
+          "note": "Car and Driver, 2023 Platinum+ on 20-inch wheels",
+          "src": "https://autos.yahoo.com/2023-nissan-ariya-e-4orce-120000961.html"
+        },
+        "mpg": {
+          "combined": 90,
+          "unit": "MPGe",
+          "kind": "epa",
+          "note": "EPA combined on 19-inch wheels; 267-mile EPA range",
+          "src": "https://insideevs.com/news/722025/2024-nissan-ariya-epa-range-consumption-price/"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "quick": "Nissan's second electric car: a quiet, beautifully finished crossover with a liquid-cooled battery, sold new in the US for just 3 model years.",
+    "story": [
+      "The Ariya was meant to follow the Leaf with a more sophisticated electric car: a crossover with a liquid-cooled battery, a CCS1 fast-charging port and available dual-motor e-4ORCE all-wheel drive. Chip shortages pushed its US launch back from 2021, and the first front-drive cars reached customers at the end of 2022 as 2023 models, with the e-4ORCE versions following in March 2023. It came with a 63- or 87-kWh usable battery and 214 to 389 hp.",
+      "Nissan cut prices by up to $6,000, about $6,400 in 2026 money, for 2024, and sold 19,798 Ariyas in the US that year. Selected 2023 cars were covered by 4 federal recalls, including an inverter software fix for 9,813 cars. In September 2025, Nissan paused US production after the 2025 model year to focus on the new Leaf, though the Ariya continues in Canada and other markets. The gray car in the photo is a 2024 model."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A gray 2024 Nissan Ariya"
+    },
+    "guide": {
+      "url": "/fitdrive/guides/nissan-ariya/",
+      "title": "The Nissan Ariya Buyer's Guide",
+      "blurb": "Every 2023 to 2025 US Ariya, which battery and trim to buy, charging, the 2023 recalls and what to check before buying."
+    },
+    "match": [
+      "Nissan Ariya"
     ]
   },
   {
@@ -62949,6 +63521,10 @@ const CARS = [
     {
      "name": "Chevrolet Express",
      "id": "chevrolet-express"
+    },
+    {
+     "name": "Nissan NV200",
+     "id": "nissan-nv200"
     }
    ],
    "quick": "A Nissan NV200 wearing a bow tie. Chevrolet needed a compact work van, Nissan had one, and the result ran 4 model years before being retired after 2018 — 131 hp, a CVT and 122.7 cu ft behind the front seats.",
@@ -76544,6 +77120,100 @@ const CARS = [
     "match": []
   },
   {
+    "id": "nissan-rogue-sport",
+    "family": null,
+    "name": "Nissan Rogue Sport",
+    "aka": [
+      "Nissan Qashqai (J11)",
+      "Qashqai"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Kyushu, Japan)",
+    "country": "Japan",
+    "years": "2017–2022",
+    "start": 2017,
+    "end": 2022,
+    "shop": null,
+    "body": "5-door compact crossover",
+    "engine": "2.0-liter inline-4",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "CVT",
+    "specsFor": "2020 Rogue Sport S, front-wheel drive",
+    "power": {
+      "hp": 141,
+      "note": "At 6,000 rpm, with 147 lb-ft at 4,400 rpm. Identical in every US trim and model year",
+      "src": "https://usa.nissannews.com/releases/2022-rogue-sport-press-kit"
+    },
+    "weight": {
+      "kg": 1479,
+      "lb": 3261,
+      "note": "Curb, 2020 S front-wheel drive. A 2022 SV with all-wheel drive is listed at 1,572 kg (3,466 lb)",
+      "src": "https://www.edmunds.com/nissan/rogue-sport/2020/features-specs/"
+    },
+    "zero60": {
+      "sec": 10.0,
+      "kind": "tested",
+      "note": "Car and Driver, 2017 SL all-wheel drive weighing 1,561 kg (3,441 lb). Motor Trend reported 9.8 seconds in an early test",
+      "src": "https://autos.yahoo.com/2017-nissan-rogue-sport-awd-222500567.html"
+    },
+    "top": {
+      "mph": 112,
+      "kind": "tested",
+      "note": "Car and Driver, 2017 SL all-wheel drive, limited by aerodynamic drag",
+      "src": "https://autos.yahoo.com/2017-nissan-rogue-sport-awd-222500567.html"
+    },
+    "mpg": {
+      "combined": 28,
+      "city": 25,
+      "hwy": 32,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, front-wheel drive, every model year. All-wheel drive is rated 24 city, 30 highway, 27 combined",
+      "src": "https://www.fueleconomy.gov/feg/bymodel/2018_Nissan_Rogue.shtml"
+    },
+    "built": {
+      "na": "Nissan published no US Rogue Sport production total, and global Qashqai totals cannot stand in for it"
+    },
+    "versions": [
+      {
+        "name": "Front-wheel drive",
+        "detail": "Standard on the S, SV and SL in every year. EPA 25 city, 32 highway, 28 combined"
+      },
+      {
+        "name": "All-wheel drive",
+        "detail": "Intelligent All-Wheel Drive on every trim: $1,350 extra from 2017 to 2020, $1,400 for 2021 and $1,500 for 2022. EPA 24 city, 30 highway, 27 combined",
+        "weight": {
+          "kg": 1572,
+          "lb": 3466,
+          "note": "Curb, 2022 SV all-wheel drive",
+          "src": "https://www.edmunds.com/nissan/rogue-sport/2022/features-specs/"
+        }
+      },
+      {
+        "name": "2020 facelift",
+        "detail": "New front and rear styling, Safety Shield 360 standard on every trim, and knee airbags for both front occupants according to IIHS"
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "quick": "The second-generation Qashqai sold in America under the Rogue name: a 141-hp 2.0-liter four and a CVT in a compact, comfortable crossover that was never as sporty as its badge, offered for 6 model years.",
+    "story": [
+      "Nissan put the Rogue Sport on sale in the United States on May 11, 2017. It was the second-generation Qashqai, assembled in Kyushu, Japan, and named after the Rogue, then Nissan's best-selling vehicle, rather than sold under its European name. At launch the front-drive S cost $21,420, about $29,200 in 2026 money. Every US example used the same 141-hp 2.0-liter four and Xtronic CVT, with front-wheel drive standard and all-wheel drive available on the S, SV and SL.",
+      "Apple CarPlay and Android Auto became standard for 2019, along with Safety Shield 360 on the SV and SL. A 2020 facelift brought new front and rear styling, made Safety Shield 360 standard on every trim and, according to IIHS, added knee airbags for the driver and front passenger. Nissan ended US sales after the 2022 model year, and the newer Qashqai sold elsewhere never came to America as a Rogue Sport."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A 2021 Nissan Rogue Sport"
+    },
+    "guide": {
+      "url": "/fitdrive/guides/nissan-rogue-sport/",
+      "title": "The Nissan Rogue Sport Buyer's Guide",
+      "blurb": "All 6 model years, what all-wheel drive really costs, why the cheapest trim carries the most, and the CVT warranty extension the Rogue Sport never got."
+    },
+    "match": []
+  },
+  {
     "id": "nissan-rogue-2nd-gen",
     "family": null,
     "name": "Nissan Rogue (second generation, T32)",
@@ -76886,6 +77556,493 @@ const CARS = [
     "match": []
   },
   {
+    "id": "nissan-nv",
+    "family": null,
+    "name": "Nissan NV (full-size)",
+    "aka": [
+      "NV Cargo",
+      "NV Passenger",
+      "NV1500",
+      "NV2500 HD",
+      "NV3500 HD"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Canton, Mississippi)",
+    "country": "Japan / United States",
+    "years": "2012–2021",
+    "start": 2012,
+    "end": 2021,
+    "shop": null,
+    "body": "Full-size cargo and passenger van",
+    "engine": "4.0-liter V6 or 5.6-liter V8",
+    "drive": "Rear-wheel drive",
+    "gearbox": "5-speed automatic (V6) or 7-speed automatic (V8)",
+    "specsFor": "2021 NV3500 HD SV V8, high roof",
+    "power": {
+      "hp": 375,
+      "note": "5.6-liter Endurance V8, with 387 lb-ft. The 4.0-liter V6 made 261 hp",
+      "src": "https://usa.nissannews.com/en-US/releases/2021-nissan-nv-cargo-press-kit"
+    },
+    "weight": {
+      "kg": 2873,
+      "lb": 6335,
+      "note": "Curb, as specified. Rated to carry 3,550 lb and tow 9,400 lb",
+      "src": "https://www.cars.com/research/nissan-nv_cargo_nv3500_hd-2021/specs/413625/"
+    },
+    "zero60": {
+      "sec": 7.5,
+      "kind": "tested",
+      "note": "Car and Driver, 2017 NV3500 HD SL V8 high roof",
+      "src": "https://www.0-60specs.com/nissan/nv-0-60-times"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "na": "Not EPA rated. Every full-size NV is rated above 8,500 lb GVWR (8,550 lb for the NV1500, up to 9,900 lb for the NV3500), which exempts it from fuel-economy labels"
+    },
+    "built": {
+      "count": 161732,
+      "approx": true,
+      "note": "Sold in the US, 2011–2021 (every full-size NV Cargo and Passenger)",
+      "src": "https://carsalesbase.com/us-nissan-nv-van/"
+    },
+    "versions": [
+      {
+        "name": "NV1500 Cargo V6",
+        "detail": "Standard roof only. Rated to carry up to 2,730 lb in 2021 S form. From $30,540 in 2021, about $37,700 in 2026 money",
+        "power": {
+          "hp": 261,
+          "note": "4.0-liter V6 with 281 lb-ft and a 5-speed automatic",
+          "src": "https://usa.nissannews.com/en-US/releases/2021-nissan-nv-cargo-press-kit"
+        },
+        "weight": {
+          "kg": 2639,
+          "lb": 5817,
+          "note": "Curb, 2021 NV1500 S V6, standard roof",
+          "src": "https://usa.nissannews.com/en-US/releases/2021-nissan-nv-cargo-press-kit"
+        },
+        "zero60": {
+          "na": "No instrumented test published for the V6 vans"
+        },
+        "mpg": {
+          "na": "Not EPA rated. Every full-size NV is rated above 8,500 lb GVWR (8,550 lb for the NV1500, up to 9,900 lb for the NV3500), which exempts it from fuel-economy labels"
+        }
+      },
+      {
+        "name": "NV2500 HD Cargo V6",
+        "detail": "Standard or high roof. The SV standard-roof V6 carried 3,120 lb in 2021. From $31,440 in 2021, about $38,800 today",
+        "power": {
+          "hp": 261,
+          "note": "4.0-liter V6 with 281 lb-ft and a 5-speed automatic",
+          "src": "https://usa.nissannews.com/en-US/releases/2021-nissan-nv-cargo-press-kit"
+        },
+        "weight": {
+          "kg": 2639,
+          "lb": 5818,
+          "note": "Curb, 2021 NV2500 S V6, standard roof. The SV V6 high roof is 6,120 lb",
+          "src": "https://usa.nissannews.com/en-US/releases/2021-nissan-nv-cargo-press-kit"
+        },
+        "zero60": {
+          "na": "No instrumented test published for the V6 vans"
+        },
+        "mpg": {
+          "na": "Not EPA rated. Every full-size NV is rated above 8,500 lb GVWR (8,550 lb for the NV1500, up to 9,900 lb for the NV3500), which exempts it from fuel-economy labels"
+        }
+      },
+      {
+        "name": "NV2500 HD Cargo V8",
+        "detail": "SV only for 2021, standard or high roof. Carries 200 lb less than the V6 version but tows 9,400 lb",
+        "power": {
+          "hp": 375,
+          "note": "5.6-liter Endurance V8 with 387 lb-ft and a 7-speed automatic",
+          "src": "https://usa.nissannews.com/en-US/releases/2021-nissan-nv-cargo-press-kit"
+        },
+        "weight": {
+          "kg": 2800,
+          "lb": 6172,
+          "note": "Curb, 2021 NV2500 SV V8, standard roof. The high roof is 6,335 lb",
+          "src": "https://usa.nissannews.com/en-US/releases/2021-nissan-nv-cargo-press-kit"
+        },
+        "zero60": {
+          "sec": 7.5,
+          "kind": "tested",
+          "note": "Car and Driver's figure for the NV3500 SL V8 high roof, the same V8 about 170 lb heavier; the NV2500 V8 itself wasn't tested",
+          "src": "https://www.0-60specs.com/nissan/nv-0-60-times"
+        },
+        "mpg": {
+          "na": "Not EPA rated. Every full-size NV is rated above 8,500 lb GVWR (8,550 lb for the NV1500, up to 9,900 lb for the NV3500), which exempts it from fuel-economy labels"
+        }
+      },
+      {
+        "name": "NV3500 HD Cargo V8",
+        "detail": "V8 only, with the highest payload ratings in the range: up to 3,720 lb in 2021 SV standard-roof form. From $36,230 in 2021, about $44,700 today",
+        "power": {
+          "hp": 375,
+          "note": "5.6-liter Endurance V8 with 387 lb-ft and a 7-speed automatic",
+          "src": "https://usa.nissannews.com/en-US/releases/2021-nissan-nv-cargo-press-kit"
+        },
+        "weight": {
+          "kg": 2873,
+          "lb": 6335,
+          "note": "Curb, 2021 NV3500 SV V8 high roof, as specified by Cars.com. Nissan's sheet lists 6,342 lb; the standard roof is 6,180 lb",
+          "src": "https://www.cars.com/research/nissan-nv_cargo_nv3500_hd-2021/specs/413625/"
+        },
+        "zero60": {
+          "sec": 7.5,
+          "kind": "tested",
+          "note": "Car and Driver, 2017 NV3500 HD SL V8 high roof",
+          "src": "https://www.0-60specs.com/nissan/nv-0-60-times"
+        },
+        "mpg": {
+          "na": "Not EPA rated. Every full-size NV is rated above 8,500 lb GVWR (8,550 lb for the NV1500, up to 9,900 lb for the NV3500), which exempts it from fuel-economy labels"
+        }
+      },
+      {
+        "name": "NV3500 HD Passenger V6",
+        "detail": "12 seats, S and SV. Rated to tow 6,200 lb. From $36,760 in 2021, about $45,400 today",
+        "power": {
+          "hp": 261,
+          "note": "4.0-liter V6 with 281 lb-ft and a 5-speed automatic",
+          "src": "https://www.truecar.com/nissan/nv-passenger/specs/"
+        },
+        "weight": {
+          "kg": 3044,
+          "lb": 6710,
+          "note": "Curb, 2021 NV3500 HD Passenger S V6. GVWR 9,520 lb",
+          "src": "https://www.truecar.com/nissan/nv-passenger/specs/"
+        },
+        "zero60": {
+          "na": "No instrumented test published for the V6 vans"
+        },
+        "mpg": {
+          "na": "Not EPA rated. Every full-size NV is rated above 8,500 lb GVWR (8,550 lb for the NV1500, up to 9,900 lb for the NV3500), which exempts it from fuel-economy labels"
+        }
+      },
+      {
+        "name": "NV3500 HD Passenger V8",
+        "detail": "12 seats, SL. Rated to tow 8,700 lb. From $43,510 in 2021, about $53,700 today",
+        "power": {
+          "hp": 375,
+          "note": "5.6-liter Endurance V8 with 387 lb-ft and a 7-speed automatic",
+          "src": "https://www.truecar.com/nissan/nv-passenger/2019/nv3500-hd-sl-v8/specs/"
+        },
+        "weight": {
+          "kg": 3165,
+          "lb": 6978,
+          "note": "Curb, 2021 NV3500 HD Passenger SL V8",
+          "src": "https://www.motormatchup.com/catalog/Nissan/NV-Passenger-Nv3500-HD/2021/SL-V8-3DR-RWD-Passenger-VAN"
+        },
+        "zero60": {
+          "sec": 7.5,
+          "kind": "tested",
+          "note": "Car and Driver's figure for the NV3500 Cargo SL V8, the same V8 about 640 lb lighter; the Passenger wasn't tested",
+          "src": "https://www.0-60specs.com/nissan/nv-0-60-times"
+        },
+        "mpg": {
+          "na": "Not EPA rated. Every full-size NV is rated above 8,500 lb GVWR (8,550 lb for the NV1500, up to 9,900 lb for the NV3500), which exempts it from fuel-economy labels"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Nissan NV200",
+        "id": "nissan-nv200"
+      }
+    ],
+    "quick": "A pickup truck's nose on a warehouse: body-on-frame, rear drive, a V6 or a 375-hp V8, a standing-height high roof and a 5-year, 100,000-mile warranty. Nissan built it for 10 model years and ended it in 2021 with no replacement.",
+    "story": [
+      "Nissan entered the American full-size van market for 2012 with a van built like a truck. The NV was assembled in Canton, Mississippi, on a body-on-frame layout with its engine under a pickup-style hood rather than tucked beneath the cab, which gave the driver and passenger real footroom. It came as the NV1500, NV2500 HD and NV3500 HD Cargo, with a standard roof or a high roof tall enough to stand up in, and as a 12-seat NV3500 Passenger.",
+      "For 2017 Nissan replaced the 317-hp V8 with the 5.6-liter Endurance V8, rated at 375 hp and 387 lb-ft and paired with a 7-speed automatic, while the 261-hp V6 kept its 5-speed. A rear camera became standard for 2018 and a 7-inch display for 2019. The NV never came close to the Ford Transit in sales, and in October 2020 Nissan announced that production would end in the summer of 2021. Nearly every used one has worked for a living, so the door label and the service records matter more than the trim badge."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A Nissan NV high-roof cargo van"
+    },
+    "guide": {
+      "url": "/fitdrive/guides/nissan-nv/",
+      "title": "The Nissan NV Buyer's Guide",
+      "blurb": "Every NV Cargo and Passenger from 2017 to 2021, the roof and engine choices that change what each can carry, the recalls to check by VIN, and what they cost now."
+    },
+    "match": []
+  },
+  {
+    "id": "nissan-nv200",
+    "family": null,
+    "name": "Nissan NV200",
+    "aka": [
+      "NV200 Compact Cargo",
+      "NV200 S",
+      "NV200 SV"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Cuernavaca, Mexico)",
+    "country": "Japan / Mexico",
+    "years": "2013–2021",
+    "start": 2013,
+    "end": 2021,
+    "shop": null,
+    "body": "Compact cargo van",
+    "engine": "2.0-liter inline-4",
+    "drive": "Front-wheel drive",
+    "gearbox": "CVT",
+    "specsFor": "2021 NV200 S",
+    "power": {
+      "hp": 131,
+      "note": "With 139 lb-ft",
+      "src": "https://usa.nissannews.com/en-US/releases/2021-nissan-nv200-compact-cargo-press-kit"
+    },
+    "weight": {
+      "kg": 1485,
+      "lb": 3274,
+      "note": "Curb, 2021 S. The SV is 3,282 lb",
+      "src": "https://usa.nissannews.com/en-US/releases/2021-nissan-nv200-compact-cargo-press-kit"
+    },
+    "zero60": {
+      "sec": 10.1,
+      "kind": "tested",
+      "note": "Motor Trend, 2013 NV200 SV; Car and Driver also recorded 10.1 sec",
+      "src": "https://www.0-60specs.com/nissan/nv200-0-60-times"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "combined": 25,
+      "city": 24,
+      "hwy": 26,
+      "unit": "mpg",
+      "kind": "epa",
+      "src": "https://usa.nissannews.com/en-US/releases/2020-nissan-nv200-compact-cargo-press-kit"
+    },
+    "built": {
+      "count": 143739,
+      "approx": true,
+      "note": "Sold in the US, 2013–2021",
+      "src": "https://goodcarbadcar.net/?p=3438"
+    },
+    "versions": [
+      {
+        "name": "S",
+        "detail": "The base van. Rated to carry 1,480 lb. Standard cruise control from 2021. From $23,630 in 2021, about $29,200 in 2026 money",
+        "power": {
+          "hp": 131,
+          "note": "2.0-liter four with 139 lb-ft and a CVT",
+          "src": "https://usa.nissannews.com/en-US/releases/2021-nissan-nv200-compact-cargo-press-kit"
+        },
+        "weight": {
+          "kg": 1485,
+          "lb": 3274,
+          "note": "Curb, 2021 S",
+          "src": "https://usa.nissannews.com/en-US/releases/2021-nissan-nv200-compact-cargo-press-kit"
+        },
+        "zero60": {
+          "sec": 10.1,
+          "kind": "tested",
+          "note": "Motor Trend, 2013 NV200 SV; Car and Driver also recorded 10.1 sec",
+          "src": "https://www.0-60specs.com/nissan/nv200-0-60-times"
+        },
+        "mpg": {
+          "combined": 25,
+          "city": 24,
+          "hwy": 26,
+          "unit": "mpg",
+          "kind": "epa",
+          "src": "https://usa.nissannews.com/en-US/releases/2020-nissan-nv200-compact-cargo-press-kit"
+        }
+      },
+      {
+        "name": "SV",
+        "detail": "Adds heated power mirrors and remote keyless entry, and rear sonar from 2021. Rated to carry 1,450 lb. From $24,680 in 2021, about $30,500 today",
+        "power": {
+          "hp": 131,
+          "note": "2.0-liter four with 139 lb-ft and a CVT",
+          "src": "https://usa.nissannews.com/en-US/releases/2021-nissan-nv200-compact-cargo-press-kit"
+        },
+        "weight": {
+          "kg": 1489,
+          "lb": 3282,
+          "note": "Curb, 2021 SV",
+          "src": "https://usa.nissannews.com/en-US/releases/2021-nissan-nv200-compact-cargo-press-kit"
+        },
+        "zero60": {
+          "sec": 10.1,
+          "kind": "tested",
+          "note": "Motor Trend, 2013 NV200 SV",
+          "src": "https://www.0-60specs.com/nissan/nv200-0-60-times"
+        },
+        "mpg": {
+          "combined": 25,
+          "city": 24,
+          "hwy": 26,
+          "unit": "mpg",
+          "kind": "epa",
+          "src": "https://usa.nissannews.com/en-US/releases/2020-nissan-nv200-compact-cargo-press-kit"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Nissan NV (full-size)",
+        "id": "nissan-nv"
+      },
+      {
+        "name": "Nissan NV200 Taxi",
+        "id": "nissan-nv200-taxi"
+      },
+      {
+        "name": "Chevrolet City Express",
+        "id": "chevrolet-city-express"
+      }
+    ],
+    "quick": "A delivery van that fits a city: 186.3 inches long, 122.7 cu ft behind the seats, 25 mpg, and from 2020 standard Apple CarPlay and Android Auto. The CVT is the thing to check.",
+    "story": [
+      "Nissan added the NV200 to its American commercial range for 2013 as a small, front-drive alternative to its full-size NV. It used a 131-hp 2.0-liter four and a CVT, was rated at 24 mpg city and 26 highway, and packed 122.7 cubic feet of cargo space, sliding doors on both sides and split rear doors into a van 186.3 inches long. Chevrolet sold it with its own badge as the City Express from 2015 to 2018, and a purpose-built version became New York's Taxi of Tomorrow.",
+      "A rear camera and a 5.0-inch display became standard for 2018, and for 2020 Nissan made a 7-inch touchscreen with Apple CarPlay and Android Auto standard. Production ended in 2021 with no 2022 model. Used, the questions are the CVT, which Nissan's service bulletin NTB19-060D addresses, and recall 25V676, announced in October 2025 for a fuel-tank sensor harness that can blow the fuel-pump fuse and stall the engine."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A Nissan NV200"
+    },
+    "guide": {
+      "url": "/fitdrive/guides/nissan-nv/nv200/",
+      "title": "The Nissan NV Buyer's Guide",
+      "blurb": "The NV200 from 2017 to 2021, the CarPlay year, the CVT test to run before buying, and the 2025 fuel-pump recall."
+    },
+    "match": []
+  },
+  {
+    "id": "nissan-nv200-taxi",
+    "family": null,
+    "name": "Nissan NV200 Taxi",
+    "aka": [
+      "Taxi of Tomorrow",
+      "New York taxi"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company",
+    "country": "Japan / Mexico",
+    "years": "2014–2019",
+    "start": 2014,
+    "end": 2019,
+    "shop": null,
+    "body": "Purpose-built taxi",
+    "engine": "2.0-liter inline-4",
+    "drive": "Front-wheel drive",
+    "gearbox": "CVT",
+    "specsFor": "2019 NV200 Taxi",
+    "power": {
+      "hp": 131,
+      "note": "With 139 lb-ft, the same engine as the NV200 cargo van",
+      "src": "https://www.nissanusa.com/vehicles/commercial/nyc-taxi.html"
+    },
+    "weight": {
+      "kg": 1488,
+      "lb": 3280,
+      "note": "As listed by AutoDeal Canada for the 2017 Taxi; Nissan published no curb weight for it",
+      "src": "https://autodealcanada.com/en/brand/nissan/nv200-nyc-taxi/2017/fiche-technique"
+    },
+    "zero60": {
+      "sec": 12.6,
+      "kind": "tested",
+      "note": "MotorWeek, 2014 NV200 Taxi",
+      "src": "https://www.0-60specs.com/nissan/nv200-0-60-times"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "combined": 24,
+      "city": 23,
+      "hwy": 26,
+      "unit": "mpg",
+      "kind": "epa",
+      "src": "https://www.kbb.com/nissan/nv200-taxi/2019/specs"
+    },
+    "built": {
+      "na": "Nissan did not report NV200 Taxi sales separately from the NV200"
+    },
+    "versions": [
+      {
+        "name": "NV200 Taxi",
+        "detail": "Seats 4 passengers behind a partition, with sliding doors on both sides, a fixed step and grab handles, a transparent roof panel and passenger charging points",
+        "power": {
+          "hp": 131,
+          "note": "2.0-liter four with 139 lb-ft and a CVT",
+          "src": "https://www.nissanusa.com/vehicles/commercial/nyc-taxi.html"
+        },
+        "weight": {
+          "kg": 1488,
+          "lb": 3280,
+          "note": "As listed by AutoDeal Canada for the 2017 Taxi; Nissan published no curb weight for it",
+          "src": "https://autodealcanada.com/en/brand/nissan/nv200-nyc-taxi/2017/fiche-technique"
+        },
+        "zero60": {
+          "sec": 12.6,
+          "kind": "tested",
+          "note": "MotorWeek, 2014 NV200 Taxi",
+          "src": "https://www.0-60specs.com/nissan/nv200-0-60-times"
+        },
+        "mpg": {
+          "combined": 24,
+          "city": 23,
+          "hwy": 26,
+          "unit": "mpg",
+          "kind": "epa",
+          "src": "https://www.kbb.com/nissan/nv200-taxi/2019/specs"
+        }
+      },
+      {
+        "name": "Wheelchair-accessible",
+        "detail": "Converted with BraunAbility, with a rear-entry ramp and restraint system",
+        "power": {
+          "hp": 131,
+          "note": "Same 2.0-liter four and CVT as the standard Taxi",
+          "src": "https://www.nissanusa.com/vehicles/commercial/nyc-taxi.html"
+        },
+        "weight": {
+          "na": "No curb weight published for the converted taxi; the ramp and lowered floor add weight over the standard Taxi"
+        },
+        "zero60": {
+          "na": "No instrumented test published for the accessible taxi"
+        },
+        "mpg": {
+          "na": "No separate EPA rating for the BraunAbility conversion"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Nissan NV200",
+        "id": "nissan-nv200"
+      }
+    ],
+    "quick": "The cab New York chose in 2011 and designed around the person in the back seat. Nissan calls it the city's official taxi from 2013 to 2018; a used one has usually lived a very hard life.",
+    "story": [
+      "New York's Taxi and Limousine Commission began its Taxi of Tomorrow program in 2007 to replace sedans drafted into cab service, and on May 3, 2011 it chose Nissan. The NV200 Taxi kept the compact van's 131-hp 2.0-liter four and CVT and rebuilt the rear around the rider, with sliding doors, a flat floor, a transparent roof panel, an intercom, passenger charging and independent rear air conditioning. Nissan said it was the first New York taxi crash-tested with its taxi equipment, partition included, installed.",
+      "The rollout was contested. A 2013 New York State Supreme Court ruling found the commission lacked the power to make the NV200 the only permitted cab, and the commission eventually set April 20, 2015 as the program's start, when more than 500 were already in service. Nissan's own history gives it as the city's official taxi from 2013 to 2018. It carried a 3-year, 36,000-mile basic warranty and a 5-year, 150,000-mile powertrain warranty, not the cargo vans' terms."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "Nissan NV200 Taxis in Times Square"
+    },
+    "guide": {
+      "url": "/fitdrive/guides/nissan-nv/nv200-taxi/",
+      "title": "The Nissan NV Buyer's Guide",
+      "blurb": "The Taxi of Tomorrow's history, what changed from the cargo van, and how to judge a former cab."
+    },
+    "match": []
+  },
+  {
     "id": "nissan-xterra-wd22",
     "family": null,
     "name": "Nissan Xterra (first generation)",
@@ -77046,6 +78203,419 @@ const CARS = [
     "match": []
   },
   {
+    "id": "nissan-350z-z33",
+    "family": {
+      "id": "nissan-z",
+      "name": "Nissan Z"
+    },
+    "name": "Nissan 350Z (Z33)",
+    "aka": [
+      "350Z",
+      "Fairlady Z (Z33)",
+      "350Z Roadster",
+      "350Z NISMO"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company",
+    "country": "Japan",
+    "years": "2003–2009",
+    "start": 2003,
+    "end": 2009,
+    "shop": {
+      "list": "collector"
+    },
+    "body": "2-door sports coupe or roadster",
+    "engine": "3.5-liter V6",
+    "drive": "Rear-wheel drive",
+    "gearbox": "6-speed manual or 5-speed automatic",
+    "specsFor": "2007 350Z coupe, 6-speed manual",
+    "power": {
+      "hp": 306,
+      "note": "VQ35HR V6 with 268 lb-ft, from 2007; earlier cars made 287 hp",
+      "src": "https://kbb.com/nissan/350z/2007/"
+    },
+    "weight": {
+      "kg": 1515,
+      "lb": 3339,
+      "note": "Curb, 2007 base coupe",
+      "src": "https://www.kbb.com/nissan/350z/2007/specs"
+    },
+    "zero60": {
+      "sec": 5.2,
+      "kind": "tested",
+      "note": "Car and Driver, 2007 350Z Enthusiast coupe",
+      "src": "https://www.0-60specs.com/nissan/350z-0-60-times"
+    },
+    "top": {
+      "na": "Nissan didn't publish a US figure"
+    },
+    "mpg": {
+      "combined": 20,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA (revised method), 2007 coupe, manual",
+      "src": "https://driveclean.ca.gov/taxonomy/term/43610",
+      "city": 18,
+      "hwy": 25
+    },
+    "built": {
+      "count": 165694,
+      "approx": true,
+      "note": "Sold in the US, 2002–2009 (calendar years, coupe and Roadster)",
+      "src": "https://goodcarbadcar.net/nissan-350z-sales-figures"
+    },
+    "versions": [
+      {
+        "name": "Coupe, 2003–2006",
+        "detail": "VQ35DE V6. The 2003 base coupe listed at $26,370; Track, Enthusiast, Performance and Touring trims sat above it",
+        "power": {
+          "hp": 287,
+          "note": "VQ35DE V6 with 274 lb-ft; the Rev-Up version in the 2005 35th Anniversary Edition made 300 hp",
+          "src": "https://www.edmunds.com/nissan/350z/2003/st-100074345/features-specs"
+        },
+        "weight": {
+          "kg": 1446,
+          "lb": 3188,
+          "note": "Curb, 2003 base coupe",
+          "src": "https://www.edmunds.com/nissan/350z/2003/coupe/features-specs"
+        },
+        "zero60": {
+          "sec": 5.4,
+          "kind": "tested",
+          "note": "Car and Driver, 2003 350Z Track coupe",
+          "src": "https://www.0-60specs.com/nissan/350z-0-60-times"
+        },
+        "mpg": {
+          "combined": 20,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA (revised method), 2003 coupe, manual",
+          "src": "https://www.edmunds.com/nissan/350z/2003/coupe/features-specs",
+          "city": 18,
+          "hwy": 24
+        }
+      },
+      {
+        "name": "Coupe, 2007–2009",
+        "detail": "VQ35HR V6 with a 7,500-rpm redline and a bulged hood; the coupe ended after 2008, the Roadster after 2009",
+        "power": {
+          "hp": 306,
+          "note": "VQ35HR V6 with 268 lb-ft",
+          "src": "https://kbb.com/nissan/350z/2007/"
+        },
+        "weight": {
+          "kg": 1515,
+          "lb": 3339,
+          "note": "Curb, 2007 base coupe",
+          "src": "https://www.kbb.com/nissan/350z/2007/specs"
+        },
+        "zero60": {
+          "sec": 5.2,
+          "kind": "tested",
+          "note": "Car and Driver, 2007 350Z Enthusiast coupe",
+          "src": "https://www.0-60specs.com/nissan/350z-0-60-times"
+        },
+        "mpg": {
+          "combined": 20,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA (revised method), 2007 coupe, manual",
+          "src": "https://driveclean.ca.gov/taxonomy/term/43610",
+          "city": 18,
+          "hwy": 25
+        }
+      },
+      {
+        "name": "Roadster",
+        "detail": "Power soft top, sold from the 2004 model year through 2009",
+        "power": {
+          "hp": 306,
+          "note": "From 2007; 287 hp before that",
+          "src": "https://kbb.com/nissan/350z/2007/"
+        },
+        "weight": {
+          "kg": 1623,
+          "lb": 3578,
+          "note": "Curb, 2007 Roadster Enthusiast, automatic",
+          "src": "https://www.cars.com/research/nissan-350z-2007/specs/289051"
+        },
+        "zero60": {
+          "sec": 5.5,
+          "kind": "tested",
+          "note": "Car and Driver, 2004 350Z Touring Roadster",
+          "src": "https://www.0-60specs.com/nissan/350z-0-60-times"
+        },
+        "mpg": {
+          "combined": 20,
+          "city": 17,
+          "hwy": 24,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA (revised method), 2007 Roadster, manual",
+          "src": "https://mpgbuddy.com/cars/nissan/350z-roadster/2007"
+        }
+      },
+      {
+        "name": "NISMO 350Z",
+        "detail": "2007–2008 coupe with NISMO bodywork, suspension and 18- and 19-inch wheels",
+        "power": {
+          "hp": 306,
+          "note": "VQ35HR V6 with 268 lb-ft",
+          "src": "https://www.cars.com/research/nissan-350z-2007/specs/293062"
+        },
+        "weight": {
+          "kg": 1520,
+          "lb": 3352,
+          "note": "Curb, 2007 NISMO",
+          "src": "https://www.cars.com/research/nissan-350z-2007/specs/293062"
+        },
+        "zero60": {
+          "sec": 5.2,
+          "kind": "tested",
+          "note": "Car and Driver, 2007 NISMO 350Z",
+          "src": "https://www.0-60specs.com/nissan/350z-0-60-times"
+        },
+        "mpg": {
+          "combined": 20,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA (revised method), 2007 coupe, manual, the same drivetrain",
+          "src": "https://driveclean.ca.gov/taxonomy/term/43610",
+          "city": 18,
+          "hwy": 25
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Nissan 300ZX (Z32)",
+      "id": null
+    },
+    "successor": {
+      "name": "Nissan 370Z (Z34)",
+      "id": "nissan-370z-z34"
+    },
+    "quick": "The Z that brought Nissan back to affordable sports cars after a 6-year absence: a 3.5-liter V6, rear drive, 2 seats and a price under $30,000 at launch.",
+    "story": [
+      "Nissan stopped selling the 300ZX in the US after 1996 and returned with the 350Z, which went on sale in August 2002 as a 2003 model. It used the front-midship FM platform and a 3.5-liter VQ35DE V6 rated at 287 hp, with a 6-speed manual or 5-speed automatic, and the 2003 base coupe listed at $26,370. A Roadster followed as a 2004 model.",
+      "For 2007 the 350Z switched to the VQ35HR V6, rated at 306 hp with a 7,500-rpm redline, and a NISMO version joined the coupe range. It sold strongly, with more than 36,000 US sales in 2003 alone, before the 370Z replaced it for 2009. The red coupe in the photo shows the original shape."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A red Nissan 350Z coupe"
+    },
+    "match": [
+      "Nissan 350Z"
+    ]
+  },
+  {
+    "id": "nissan-370z-z34",
+    "family": {
+      "id": "nissan-z",
+      "name": "Nissan Z"
+    },
+    "name": "Nissan 370Z (Z34)",
+    "aka": [
+      "370Z",
+      "Fairlady Z (Z34)",
+      "370Z NISMO",
+      "370Z Roadster"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Tochigi, Japan)",
+    "country": "Japan",
+    "years": "2009–2020",
+    "start": 2009,
+    "end": 2020,
+    "shop": null,
+    "body": "2-door sports coupe or roadster",
+    "engine": "3.7-liter V6",
+    "drive": "Rear-wheel drive",
+    "gearbox": "6-speed manual or 7-speed automatic",
+    "specsFor": "2020 370Z, 6-speed manual",
+    "power": {
+      "hp": 332,
+      "note": "VQ37VHR V6 with 270 lb-ft; the NISMO made 350 hp",
+      "src": "https://usa.nissannews.com/en-US/releases/us-2020-nissan-370z-coupe-press-kit"
+    },
+    "weight": {
+      "kg": 1512,
+      "lb": 3333,
+      "note": "Curb, 2020 base coupe, manual",
+      "src": "https://usa.nissannews.com/en-US/releases/us-2020-nissan-370z-coupe-press-kit"
+    },
+    "zero60": {
+      "sec": 5.0,
+      "kind": "tested",
+      "note": "Car and Driver, 2019 370Z Heritage Edition, manual",
+      "src": "https://autos.yahoo.com/2019-nissan-370z-manual-tested-164700927.html"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "combined": 20,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2019 coupe, manual",
+      "src": "https://www.cargurus.com/research/2019-Nissan-370Z-c27758",
+      "city": 17,
+      "hwy": 26
+    },
+    "built": {
+      "count": 74254,
+      "approx": true,
+      "note": "Sold in the US, 2009–2021, coupe and Roadster. The 2009 figure excludes the last 3,819 350Zs",
+      "src": "https://carsalesbase.com/us-nissan-370z/"
+    },
+    "versions": [
+      {
+        "name": "Coupe, manual",
+        "detail": "Base, Sport, Touring and Sport Touring trims over the years; the Sport added a limited-slip differential and bigger brakes. A 2020 base coupe listed at $30,090, about $39,400 in 2026 money",
+        "power": {
+          "hp": 332,
+          "note": "3.7-liter V6 with 270 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/us-2020-nissan-370z-coupe-press-kit"
+        },
+        "weight": {
+          "kg": 1512,
+          "lb": 3333,
+          "note": "Curb, 2020 base coupe, manual",
+          "src": "https://usa.nissannews.com/en-US/releases/us-2020-nissan-370z-coupe-press-kit"
+        },
+        "zero60": {
+          "sec": 5.0,
+          "kind": "tested",
+          "note": "Car and Driver, 2019 370Z Heritage Edition, manual",
+          "src": "https://autos.yahoo.com/2019-nissan-370z-manual-tested-164700927.html"
+        },
+        "mpg": {
+          "combined": 20,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2019 coupe, manual",
+          "src": "https://www.cargurus.com/research/2019-Nissan-370Z-c27758",
+          "city": 17,
+          "hwy": 26
+        }
+      },
+      {
+        "name": "Coupe, automatic",
+        "detail": "7-speed automatic with paddle shifters. Slightly more economical than the manual",
+        "power": {
+          "hp": 332,
+          "note": "3.7-liter V6 with 270 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/us-2020-nissan-370z-coupe-press-kit"
+        },
+        "weight": {
+          "kg": 1525,
+          "lb": 3362,
+          "note": "Curb, 2020 base coupe, automatic",
+          "src": "https://usa.nissannews.com/en-US/releases/us-2020-nissan-370z-coupe-press-kit"
+        },
+        "zero60": {
+          "sec": 4.6,
+          "kind": "tested",
+          "note": "Car and Driver, 2009 370Z Touring automatic; no later automatic coupe was tested",
+          "src": "https://www.0-60specs.com/nissan/370z-0-60-times"
+        },
+        "mpg": {
+          "combined": 22,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2019 coupe, automatic",
+          "src": "https://www.cargurus.com/research/2019-Nissan-370Z-c27758",
+          "city": 19,
+          "hwy": 26
+        }
+      },
+      {
+        "name": "NISMO",
+        "detail": "350 hp, NISMO suspension and bodywork, 19-inch forged RAYS wheels and Recaro seats. A 2020 NISMO manual listed at $45,790, about $59,900 today",
+        "power": {
+          "hp": 350,
+          "note": "3.7-liter V6 with 276 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/us-2020-nissan-370z-coupe-press-kit"
+        },
+        "weight": {
+          "kg": 1568,
+          "lb": 3457,
+          "note": "Curb, 2020 NISMO, manual",
+          "src": "https://usa.nissannews.com/en-US/releases/us-2020-nissan-370z-coupe-press-kit"
+        },
+        "zero60": {
+          "sec": 4.9,
+          "kind": "tested",
+          "note": "Car and Driver, 2015 370Z NISMO automatic",
+          "src": "https://www.0-60specs.com/nissan/370z-0-60-times"
+        },
+        "mpg": {
+          "combined": 20,
+          "city": 17,
+          "hwy": 26,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2019 NISMO, manual",
+          "src": "https://www.cars.com/research/nissan-370z-2019"
+        }
+      },
+      {
+        "name": "Roadster",
+        "detail": "Power soft top, sold 2010–2019 in the US; the 2019 Roadster came only as an automatic. A 2017 Roadster listed at $41,820, about $58,300 today",
+        "power": {
+          "hp": 332,
+          "note": "3.7-liter V6 with 270 lb-ft, shared with the coupe",
+          "src": "https://usa.nissannews.com/en-US/releases/us-2019-nissan-370z-coupe-press-kit"
+        },
+        "weight": {
+          "kg": 1585,
+          "lb": 3494,
+          "note": "Curb, 2018 base Roadster",
+          "src": "https://usa.nissannews.com/en-US/releases/us-2018-nissan-370z-coupe-press-kit"
+        },
+        "zero60": {
+          "sec": 5.1,
+          "kind": "tested",
+          "note": "Car and Driver, 2010 370Z Touring Roadster, manual",
+          "src": "https://www.0-60specs.com/nissan/370z-0-60-times"
+        },
+        "mpg": {
+          "combined": 21,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2019 Roadster, automatic",
+          "src": "https://mpgbuddy.com/cars/nissan/370z-roadster/2019",
+          "city": 18,
+          "hwy": 25
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Nissan 350Z (Z33)",
+      "id": "nissan-350z-z33"
+    },
+    "successor": {
+      "name": "Nissan Z (RZ34)",
+      "id": "nissan-z-rz34"
+    },
+    "quick": "The last naturally aspirated Z: a 332-hp 3.7-liter V6, rear drive and a manual for anyone who wanted one, built for 12 model years and still loud, honest fun.",
+    "story": [
+      "Nissan replaced the 350Z with the 370Z for the 2009 model year, with a shorter wheelbase, a 3.7-liter VQ37VHR V6 rated at 332 hp and the option of a 6-speed manual with SynchroRev Match, which blipped the throttle on downshifts. A Roadster followed for 2010, and a NISMO version with 350 hp, stiffer suspension and its own bodywork sat at the top of the range. The car was built at Nissan's Tochigi plant in Japan.",
+      "It changed only in detail for the rest of its life. For 2018 it gained revised lighting, a sharper throttle and an EXEDY clutch on manual cars, and Heritage and 50th Anniversary editions dressed it in history. The Roadster ended after 2019 and the coupe after 2020, with leftover cars sold into 2021 and no 2021 or 2022 model year. Used, the manual's clutch hydraulics are the thing to check."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A blue Nissan 370Z coupe"
+    },
+    "guide": {
+      "url": "/fitdrive/guides/nissan-z/370z-coupe/",
+      "title": "The Nissan Z Buyer's Guide",
+      "blurb": "The 2017 to 2020 370Z coupe, NISMO and Roadster, which trim and gearbox to choose, and what to inspect before buying."
+    },
+    "match": []
+  },
+  {
     "id": "nissan-z-rz34",
     "family": {
       "id": "nissan-z",
@@ -77080,13 +78650,13 @@ const CARS = [
       "src": "https://www.edmunds.com/nissan/z/2026/features-specs/"
     },
     "zero60": {
-     "sec": 4.9,
-     "kind": "tested",
-     "note": "Z with the 6-speed manual, tested by CarBuzz. Car and Driver recorded 3.9 sec for the 420-hp NISMO automatic",
-     "src": "https://carbuzz.com/ranked-quickest-cars-tested-in-2025-from-0-60/"
+      "sec": 4.5,
+      "kind": "tested",
+      "note": "Car and Driver, 2023 Z Performance, manual; 4.3 sec with the automatic, and 4.1 sec for a manual retested on 93-octane fuel",
+      "src": "https://www.0-60specs.com/nissan/z-0-60-times"
     },
     "top": {
-      "na": "Nissan hasn't published one"
+      "na": "Nissan hasn't published one in its US specifications"
     },
     "mpg": {
       "combined": 20,
@@ -77104,48 +78674,116 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Nissan_Z_(RZ34)"
     },
     "versions": [
-     {
-      "name": "Performance",
-      "detail": "With the 6-speed manual"
-     },
-     {
-      "name": "Nismo",
-      "detail": "From the 2024 model year; a manual became available for 2026",
-      "power": {
-       "hp": 420,
-       "note": "With 384 lb-ft",
-       "src": "https://en.wikipedia.org/wiki/Nissan_Z_(RZ34)"
+      {
+        "name": "Sport",
+        "detail": "18-inch wheels, open differential. A 2026 Sport listed at $42,970",
+        "power": {
+          "hp": 400,
+          "note": "3.0-liter twin-turbo V6 with 350 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/2026-nissan-z-specifications"
+        },
+        "weight": {
+          "kg": 1581,
+          "lb": 3486,
+          "note": "Curb, 2026 Sport, manual; 3,549 lb with the automatic",
+          "src": "https://usa.nissannews.com/en-US/releases/2026-nissan-z-specifications"
+        },
+        "zero60": {
+          "sec": 4.5,
+          "kind": "tested",
+          "note": "Car and Driver's figure for the 2023 Performance manual; the Sport itself wasn't tested",
+          "src": "https://www.0-60specs.com/nissan/z-0-60-times"
+        },
+        "mpg": {
+          "combined": 20,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2026 Sport, manual; 22 mpg with the automatic",
+          "src": "https://usa.nissannews.com/en-US/releases/2026-nissan-z-specifications"
+        }
       },
-      "weight": {
-       "kg": 1604,
-       "lb": 3536,
-       "note": "The published figure is for the body; no separate figure by version",
-       "src": "https://www.edmunds.com/nissan/z/2026/features-specs/"
+      {
+        "name": "Performance",
+        "detail": "Limited-slip differential, bigger brakes, 19-inch forged RAYS wheels. A 2026 Performance listed at $52,970",
+        "power": {
+          "hp": 400,
+          "note": "3.0-liter twin-turbo V6 with 350 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/2026-nissan-z-specifications"
+        },
+        "weight": {
+          "kg": 1604,
+          "lb": 3536,
+          "note": "Curb, 2026 Performance, manual; 3,602 lb with the automatic",
+          "src": "https://usa.nissannews.com/en-US/releases/2026-nissan-z-specifications"
+        },
+        "zero60": {
+          "sec": 4.5,
+          "kind": "tested",
+          "note": "Car and Driver, 2023 Z Performance, manual; 4.3 sec with the automatic",
+          "src": "https://www.0-60specs.com/nissan/z-0-60-times"
+        },
+        "mpg": {
+          "combined": 20,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, Performance, manual; 22 mpg with the automatic",
+          "src": "https://usa.nissannews.com/en-US/releases/2026-nissan-z-specifications",
+          "city": 18,
+          "hwy": 24
+        }
       },
-      "zero60": {
-       "na": "No instrumented test sourced for this version"
-      },
-      "mpg": {
-       "na": "No EPA rating sourced for this version"
+      {
+        "name": "NISMO",
+        "detail": "From 2024. Automatic only through 2026; a manual arrived for 2027. A 2026 NISMO listed at $65,750",
+        "power": {
+          "hp": 420,
+          "note": "NISMO-tuned twin-turbo V6 with 384 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/2026-nissan-z-specifications"
+        },
+        "weight": {
+          "kg": 1680,
+          "lb": 3704,
+          "note": "Curb, 2026 NISMO",
+          "src": "https://usa.nissannews.com/en-US/releases/2026-nissan-z-specifications"
+        },
+        "zero60": {
+          "sec": 3.9,
+          "kind": "tested",
+          "note": "Car and Driver, 2024 Z NISMO",
+          "src": "https://www.0-60specs.com/nissan/z-0-60-times"
+        },
+        "mpg": {
+          "combined": 19,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, NISMO",
+          "src": "https://cars.com/articles/how-much-is-the-2025-nissan-z-505830",
+          "city": 17,
+          "hwy": 24
+        }
       }
-     }
     ],
     "predecessor": {
-      "name": "Nissan 370Z",
-      "id": null
+      "name": "Nissan 370Z (Z34)",
+      "id": "nissan-370z-z34"
     },
     "successor": null,
     "quick": "The seventh-generation Z, a retro-styled 400-hp twin-turbo sports car with a manual still offered, facelifted for 2027.",
     "story": [
-      "Nissan showed the Proto Z concept on September 15, 2020, and unveiled the production Z in New York on August 17, 2021. Built in Tochigi, Japan, it uses a 3.0-liter twin-turbo V6 with 400 hp and 350 lb-ft, and a 6-speed manual or a 9-speed automatic licensed from Mercedes-Benz. Parts shortages pushed the first deliveries to late 2022. A 420-hp Nismo followed for 2024.",
-      "For 2027, the regular Z gets a new front bumper with a split grille and a Z logo in place of the Nissan badge, and the Nismo, which got a manual for 2026, adds front brake rotors from the GT-R and loses 19 lb. US sales have risen each year, to 5,487 in 2025. A 2026 Z Sport starts at $42,970. The green Z in the photo, with a black roof, sat on Nissan's stand at the 2026 Los Angeles Auto Show."
+      "Nissan showed the Proto Z concept on September 15, 2020, and unveiled the production Z in New York on August 17, 2021. Built in Tochigi, Japan, it uses a 3.0-liter twin-turbo V6 with 400 hp and 350 lb-ft, and a 6-speed manual or a 9-speed automatic licensed from Mercedes-Benz. Parts shortages pushed the first US deliveries into the summer of 2022. A 420-hp Nismo followed for 2024.",
+      "For 2027, the regular Z gets a new front bumper with a split grille and a Z logo in place of the Nissan badge, and the Nismo gains a manual and front brake rotors from the GT-R and loses 19 lb. US sales have risen each year, to 5,487 in 2025. A 2026 Z Sport starts at $42,970. The green Z in the photo, with a black roof, sat on Nissan's stand at the 2026 Los Angeles Auto Show."
     ],
     "articles": [],
     "photo": {
       "credit": "Carveyance",
       "caption": "A green Z with a black roof at the 2026 Los Angeles Auto Show"
     },
-    "match": []
+    "match": [],
+    "guide": {
+      "url": "/fitdrive/guides/nissan-z/",
+      "title": "The Nissan Z Buyer's Guide",
+      "blurb": "The 2023 to 2026 Z Sport, Performance and NISMO, the early-car campaigns to check by VIN, and how it compares with the 370Z."
+    }
   },
   {
     "id": "volkswagen-jetta-mk7",
@@ -79138,7 +80776,7 @@ const CARS = [
   },
   {
     "id": "nissan-300zx-z31",
-    "family": {"id": "nissan-300zx-z31", "name": "Nissan 300ZX (Z31)"},
+    "family": {"id": "nissan-z", "name": "Nissan Z"},
     "name": "Nissan 300ZX (Z31)",
     "aka": [
       "Z31",

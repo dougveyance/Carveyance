@@ -25557,11 +25557,85 @@ const CARS_INDEX = [
    "name": "Nissan Skyline GT-R (R33)"
   },
   "next": {
-   "id": null,
+   "id": "nissan-gt-r-r35",
    "name": "Nissan GT-R (R35)"
   },
   "photo": {
    "card": "/assets/images/cars/nissan-skyline-gtr-r34.jpg?v=4a0eec08",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-gt-r-r35",
+  "name": "Nissan GT-R (R35)",
+  "aka": [
+   "R35",
+   "GT-R",
+   "Godzilla",
+   "GT-R NISMO",
+   "GT-R T-spec",
+   "GT-R Track Edition"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Tochigi, Japan)",
+  "years": "2009–2024",
+  "start": 2009,
+  "body": "2-door 2+2 coupe",
+  "engine": "3.8-liter twin-turbo V6",
+  "country": "Japan",
+  "quick": "Godzilla for everyone: a hand-built 565-hp twin-turbo V6, all-wheel drive and 4 seats, sold in America for 15 model years and still under 3 seconds to 60 mph at the end.",
+  "articles": [
+   "the-skyline-comes-back"
+  ],
+  "latest": "2026-12-21",
+  "ownDates": [],
+  "dates": [
+   "2026-12-21"
+  ],
+  "drive": "All-wheel drive (ATTESA E-TS)",
+  "gearbox": "6-speed dual-clutch automatic",
+  "specsFor": "2017–2024 GT-R Premium",
+  "guide": {
+   "url": "/fitdrive/guides/nissan-gt-r/",
+   "title": "The Nissan GT-R Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 565,
+  "kg": 1784,
+  "kgNote": "Curb, 2019 Premium",
+  "lbs": 3933,
+  "z60": {
+   "sec": 2.9,
+   "kind": "tested",
+   "note": "MotorTrend, 2017 GT-R Premium"
+  },
+  "top": {
+   "mph": 196,
+   "kind": "claimed",
+   "note": "Nissan's official figure for the 2017-on cars, NISMO included, from its UK specifications"
+  },
+  "mpg": {
+   "combined": 18,
+   "city": 16,
+   "hwy": 22,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2019 GT-R; every 2017–2024 GT-R shares the rating"
+  },
+  "built": {
+   "count": 13896,
+   "approx": true,
+   "note": "Sold in the US, 2008–2025, including leftover cars sold after North American production ended in October 2024"
+  },
+  "alongside": [],
+  "prev": {
+   "id": "nissan-skyline-gtr-r34",
+   "name": "Nissan Skyline GT-R (R34)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-gt-r-r35.jpg?v=3f37ca1c",
    "pos": "",
    "fit": ""
   }
@@ -26732,6 +26806,66 @@ const CARS_INDEX = [
   "next": null,
   "photo": {
    "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/d/d2/Bricklin_SV-1_1975.jpg/960px-Bricklin_SV-1_1975.jpg",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-ariya",
+  "name": "Nissan Ariya",
+  "aka": [
+   "Ariya",
+   "FE0",
+   "Ariya e-4ORCE"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Japan)",
+  "years": "2023–2025 (US)",
+  "start": 2023,
+  "body": "5-door electric crossover",
+  "engine": "1 or 2 externally excited synchronous motors; 63 or 87 kWh usable battery",
+  "country": "Japan",
+  "quick": "Nissan's second electric car: a quiet, beautifully finished crossover with a liquid-cooled battery, sold new in the US for just 3 model years.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or e-4ORCE all-wheel drive",
+  "gearbox": "Single-speed reduction gear",
+  "specsFor": "2024 Ariya Evolve+ FWD, 87 kWh",
+  "guide": {
+   "url": "/fitdrive/guides/nissan-ariya/",
+   "title": "The Nissan Ariya Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 238,
+  "kg": 2090,
+  "kgNote": "Curb, Evolve+ FWD",
+  "lbs": 4608,
+  "z60": {
+   "sec": 7.5,
+   "kind": "tested",
+   "note": "Car and Driver, 2023 Empower+ FWD, the same 238-hp drivetrain"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 98,
+   "city": null,
+   "hwy": null,
+   "unit": "MPGe",
+   "kind": "epa",
+   "note": "EPA combined; 289-mile EPA range"
+  },
+  "built": {
+   "count": 48369,
+   "approx": true,
+   "note": "Sold in the US, 2022–2025 (201 in 2022, 13,464 in 2023, 19,798 in 2024, 14,906 in 2025)"
+  },
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-ariya.jpg?v=ba57e4b5",
    "pos": "",
    "fit": ""
   }
@@ -38485,6 +38619,10 @@ const CARS_INDEX = [
    {
     "id": "chevrolet-express",
     "name": "Chevrolet Express"
+   },
+   {
+    "id": "nissan-nv200",
+    "name": "Nissan NV200"
    }
   ],
   "prev": null,
@@ -45499,6 +45637,65 @@ const CARS_INDEX = [
   }
  },
  {
+  "id": "nissan-rogue-sport",
+  "name": "Nissan Rogue Sport",
+  "aka": [
+   "Nissan Qashqai (J11)",
+   "Qashqai"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Kyushu, Japan)",
+  "years": "2017–2022",
+  "start": 2017,
+  "body": "5-door compact crossover",
+  "engine": "2.0-liter inline-4",
+  "country": "Japan",
+  "quick": "The second-generation Qashqai sold in America under the Rogue name: a 141-hp 2.0-liter four and a CVT in a compact, comfortable crossover that was never as sporty as its badge, offered for 6 model years.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "CVT",
+  "specsFor": "2020 Rogue Sport S, front-wheel drive",
+  "guide": {
+   "url": "/fitdrive/guides/nissan-rogue-sport/",
+   "title": "The Nissan Rogue Sport Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 141,
+  "kg": 1479,
+  "kgNote": "Curb, 2020 S front-wheel drive. A 2022 SV with all-wheel drive is listed at 1,572 kg (3,466 lb)",
+  "lbs": 3261,
+  "z60": {
+   "sec": 10.0,
+   "kind": "tested",
+   "note": "Car and Driver, 2017 SL all-wheel drive weighing 1,561 kg (3,441 lb). Motor Trend reported 9.8 seconds in an early test"
+  },
+  "top": {
+   "mph": 112,
+   "kind": "tested",
+   "note": "Car and Driver, 2017 SL all-wheel drive, limited by aerodynamic drag"
+  },
+  "mpg": {
+   "combined": 28,
+   "city": 25,
+   "hwy": 32,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, front-wheel drive, every model year. All-wheel drive is rated 24 city, 30 highway, 27 combined"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-rogue-sport.jpg?v=3d36a35a",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
   "id": "nissan-rogue-2nd-gen",
   "name": "Nissan Rogue (second generation, T32)",
   "aka": [
@@ -45683,6 +45880,199 @@ const CARS_INDEX = [
   }
  },
  {
+  "id": "nissan-nv",
+  "name": "Nissan NV (full-size)",
+  "aka": [
+   "NV Cargo",
+   "NV Passenger",
+   "NV1500",
+   "NV2500 HD",
+   "NV3500 HD"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Canton, Mississippi)",
+  "years": "2012–2021",
+  "start": 2012,
+  "body": "Full-size cargo and passenger van",
+  "engine": "4.0-liter V6 or 5.6-liter V8",
+  "country": "Japan / United States",
+  "quick": "A pickup truck's nose on a warehouse: body-on-frame, rear drive, a V6 or a 375-hp V8, a standing-height high roof and a 5-year, 100,000-mile warranty. Nissan built it for 10 model years and ended it in 2021 with no replacement.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "5-speed automatic (V6) or 7-speed automatic (V8)",
+  "specsFor": "2021 NV3500 HD SV V8, high roof",
+  "guide": {
+   "url": "/fitdrive/guides/nissan-nv/",
+   "title": "The Nissan NV Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 375,
+  "kg": 2873,
+  "kgNote": "Curb, as specified. Rated to carry 3,550 lb and tow 9,400 lb",
+  "lbs": 6335,
+  "z60": {
+   "sec": 7.5,
+   "kind": "tested",
+   "note": "Car and Driver, 2017 NV3500 HD SL V8 high roof"
+  },
+  "top": null,
+  "mpg": null,
+  "built": {
+   "count": 161732,
+   "approx": true,
+   "note": "Sold in the US, 2011–2021 (every full-size NV Cargo and Passenger)"
+  },
+  "alongside": [
+   {
+    "id": "nissan-nv200",
+    "name": "Nissan NV200"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-nv.jpg?v=5d098794",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-nv200",
+  "name": "Nissan NV200",
+  "aka": [
+   "NV200 Compact Cargo",
+   "NV200 S",
+   "NV200 SV"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Cuernavaca, Mexico)",
+  "years": "2013–2021",
+  "start": 2013,
+  "body": "Compact cargo van",
+  "engine": "2.0-liter inline-4",
+  "country": "Japan / Mexico",
+  "quick": "A delivery van that fits a city: 186.3 inches long, 122.7 cu ft behind the seats, 25 mpg, and from 2020 standard Apple CarPlay and Android Auto. The CVT is the thing to check.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "CVT",
+  "specsFor": "2021 NV200 S",
+  "guide": {
+   "url": "/fitdrive/guides/nissan-nv/nv200/",
+   "title": "The Nissan NV Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 131,
+  "kg": 1485,
+  "kgNote": "Curb, 2021 S. The SV is 3,282 lb",
+  "lbs": 3274,
+  "z60": {
+   "sec": 10.1,
+   "kind": "tested",
+   "note": "Motor Trend, 2013 NV200 SV; Car and Driver also recorded 10.1 sec"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 25,
+   "city": 24,
+   "hwy": 26,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": null
+  },
+  "built": {
+   "count": 143739,
+   "approx": true,
+   "note": "Sold in the US, 2013–2021"
+  },
+  "alongside": [
+   {
+    "id": "nissan-nv",
+    "name": "Nissan NV (full-size)"
+   },
+   {
+    "id": "nissan-nv200-taxi",
+    "name": "Nissan NV200 Taxi"
+   },
+   {
+    "id": "chevrolet-city-express",
+    "name": "Chevrolet City Express"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-nv200.jpg?v=51f5f616",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-nv200-taxi",
+  "name": "Nissan NV200 Taxi",
+  "aka": [
+   "Taxi of Tomorrow",
+   "New York taxi"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company",
+  "years": "2014–2019",
+  "start": 2014,
+  "body": "Purpose-built taxi",
+  "engine": "2.0-liter inline-4",
+  "country": "Japan / Mexico",
+  "quick": "The cab New York chose in 2011 and designed around the person in the back seat. Nissan calls it the city's official taxi from 2013 to 2018; a used one has usually lived a very hard life.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "CVT",
+  "specsFor": "2019 NV200 Taxi",
+  "guide": {
+   "url": "/fitdrive/guides/nissan-nv/nv200-taxi/",
+   "title": "The Nissan NV Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 131,
+  "kg": 1488,
+  "kgNote": "As listed by AutoDeal Canada for the 2017 Taxi; Nissan published no curb weight for it",
+  "lbs": 3280,
+  "z60": {
+   "sec": 12.6,
+   "kind": "tested",
+   "note": "MotorWeek, 2014 NV200 Taxi"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 24,
+   "city": 23,
+   "hwy": 26,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": null
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "nissan-nv200",
+    "name": "Nissan NV200"
+   }
+  ],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-nv200-taxi.jpg?v=cad0666b",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
   "id": "nissan-xterra-wd22",
   "name": "Nissan Xterra (first generation)",
   "aka": [
@@ -45770,6 +46160,143 @@ const CARS_INDEX = [
   }
  },
  {
+  "id": "nissan-350z-z33",
+  "name": "Nissan 350Z (Z33)",
+  "aka": [
+   "350Z",
+   "Fairlady Z (Z33)",
+   "350Z Roadster",
+   "350Z NISMO"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company",
+  "years": "2003–2009",
+  "start": 2003,
+  "body": "2-door sports coupe or roadster",
+  "engine": "3.5-liter V6",
+  "country": "Japan",
+  "quick": "The Z that brought Nissan back to affordable sports cars after a 6-year absence: a 3.5-liter V6, rear drive, 2 seats and a price under $30,000 at launch.",
+  "articles": [
+   "ahead-of-the-applause"
+  ],
+  "latest": "2026-08-14",
+  "ownDates": [],
+  "dates": [
+   "2026-08-14"
+  ],
+  "drive": "Rear-wheel drive",
+  "gearbox": "6-speed manual or 5-speed automatic",
+  "specsFor": "2007 350Z coupe, 6-speed manual",
+  "guide": null,
+  "shop": {
+   "list": "collector"
+  },
+  "hp": 306,
+  "kg": 1515,
+  "kgNote": "Curb, 2007 base coupe",
+  "lbs": 3339,
+  "z60": {
+   "sec": 5.2,
+   "kind": "tested",
+   "note": "Car and Driver, 2007 350Z Enthusiast coupe"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 20,
+   "city": 18,
+   "hwy": 25,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA (revised method), 2007 coupe, manual"
+  },
+  "built": {
+   "count": 165694,
+   "approx": true,
+   "note": "Sold in the US, 2002–2009 (calendar years, coupe and Roadster)"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Nissan 300ZX (Z32)"
+  },
+  "next": {
+   "id": "nissan-370z-z34",
+   "name": "Nissan 370Z (Z34)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/nissan-350z-z33.jpg?v=4826b1f0",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-370z-z34",
+  "name": "Nissan 370Z (Z34)",
+  "aka": [
+   "370Z",
+   "Fairlady Z (Z34)",
+   "370Z NISMO",
+   "370Z Roadster"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Tochigi, Japan)",
+  "years": "2009–2020",
+  "start": 2009,
+  "body": "2-door sports coupe or roadster",
+  "engine": "3.7-liter V6",
+  "country": "Japan",
+  "quick": "The last naturally aspirated Z: a 332-hp 3.7-liter V6, rear drive and a manual for anyone who wanted one, built for 12 model years and still loud, honest fun.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "6-speed manual or 7-speed automatic",
+  "specsFor": "2020 370Z, 6-speed manual",
+  "guide": {
+   "url": "/fitdrive/guides/nissan-z/370z-coupe/",
+   "title": "The Nissan Z Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 332,
+  "kg": 1512,
+  "kgNote": "Curb, 2020 base coupe, manual",
+  "lbs": 3333,
+  "z60": {
+   "sec": 5.0,
+   "kind": "tested",
+   "note": "Car and Driver, 2019 370Z Heritage Edition, manual"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 20,
+   "city": 17,
+   "hwy": 26,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2019 coupe, manual"
+  },
+  "built": {
+   "count": 74254,
+   "approx": true,
+   "note": "Sold in the US, 2009–2021, coupe and Roadster. The 2009 figure excludes the last 3,819 350Zs"
+  },
+  "alongside": [],
+  "prev": {
+   "id": "nissan-350z-z33",
+   "name": "Nissan 350Z (Z33)"
+  },
+  "next": {
+   "id": "nissan-z-rz34",
+   "name": "Nissan Z (RZ34)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/nissan-370z-z34.jpg?v=0f4f5471",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
   "id": "nissan-z-rz34",
   "name": "Nissan Z (RZ34)",
   "aka": [
@@ -45791,16 +46318,19 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive",
   "gearbox": "6-speed manual or 9-speed automatic",
   "specsFor": "2026 Z Performance, 6-speed manual",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/nissan-z/",
+   "title": "The Nissan Z Buyer's Guide"
+  },
   "shop": null,
   "hp": 400,
   "kg": 1604,
   "kgNote": "Curb, Performance manual",
   "lbs": 3536,
   "z60": {
-   "sec": 4.9,
+   "sec": 4.5,
    "kind": "tested",
-   "note": "Z with the 6-speed manual, tested by CarBuzz. Car and Driver recorded 3.9 sec for the 420-hp NISMO automatic"
+   "note": "Car and Driver, 2023 Z Performance, manual; 4.3 sec with the automatic, and 4.1 sec for a manual retested on 93-octane fuel"
   },
   "top": null,
   "mpg": {
@@ -45818,8 +46348,8 @@ const CARS_INDEX = [
   },
   "alongside": [],
   "prev": {
-   "id": null,
-   "name": "Nissan 370Z"
+   "id": "nissan-370z-z34",
+   "name": "Nissan 370Z (Z34)"
   },
   "next": null,
   "photo": {

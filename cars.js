@@ -76030,10 +76030,289 @@ const CARS = [
     "match": []
   },
   {
+    "id": "nissan-juke-f15",
+    "family": null,
+    "name": "Nissan Juke (F15)",
+    "aka": [
+      "Juke",
+      "F15",
+      "Juke NISMO",
+      "Juke NISMO RS",
+      "Juke Black Pearl"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Oppama, Japan)",
+    "country": "Japan",
+    "years": "2011–2017 (US)",
+    "start": 2011,
+    "end": 2017,
+    "shop": null,
+    "body": "5-door subcompact crossover",
+    "engine": "1.6-liter turbocharged 4-cylinder",
+    "drive": "Front-wheel drive or torque-vectoring all-wheel drive",
+    "gearbox": "CVT or 6-speed manual",
+    "specsFor": "2017 Juke SV, front-wheel drive",
+    "power": {
+      "hp": 188,
+      "note": "MR16DDT turbo with 177 lb-ft; the manual NISMO RS made 215 hp",
+      "src": "https://usa.nissannews.com/en-US/releases/us-2017-nissan-juke-press-kit"
+    },
+    "weight": {
+      "kg": 1364,
+      "lb": 3008,
+      "note": "Curb, 2017 SV, front-wheel drive",
+      "src": "https://usa.nissannews.com/en-US/releases/us-2017-nissan-juke-press-kit"
+    },
+    "zero60": {
+      "sec": 7.0,
+      "kind": "tested",
+      "note": "Car and Driver, 2011 Juke SL with front-wheel drive and the manual; no front-drive CVT car was tested",
+      "src": "https://www.0-60specs.com/nissan/juke-0-60-times"
+    },
+    "top": {
+      "na": "Nissan didn't publish a US figure"
+    },
+    "mpg": {
+      "combined": 29,
+      "city": 28,
+      "hwy": 32,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2017 front-wheel drive",
+      "src": "https://usa.nissannews.com/en-US/releases/us-2017-nissan-juke-press-kit"
+    },
+    "built": {
+      "count": 214821,
+      "approx": true,
+      "note": "Sold in the US, 2010–2019, including leftover cars sold after the 2017 model year",
+      "src": "https://carfigures.com/us-market-brand/nissan/juke"
+    },
+    "versions": [
+      {
+        "name": "S, SV and SL, front-wheel drive",
+        "detail": "The regular Juke, CVT-only for 2017. A 2017 S listed at $20,250 before destination, about $28,200 in 2026 money; an SL at $25,240, about $35,200",
+        "power": {
+          "hp": 188,
+          "note": "With 177 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/us-2017-nissan-juke-press-kit"
+        },
+        "weight": {
+          "kg": 1364,
+          "lb": 3008,
+          "note": "Curb, 2017 SV; the S was 2,977 lb and the SL 3,032",
+          "src": "https://usa.nissannews.com/en-US/releases/us-2017-nissan-juke-press-kit"
+        },
+        "zero60": {
+          "sec": 7.0,
+          "kind": "tested",
+          "note": "Car and Driver, 2011 SL with the manual, offered on early front-drive cars; no front-drive CVT car was tested",
+          "src": "https://www.0-60specs.com/nissan/juke-0-60-times"
+        },
+        "top": {
+          "na": "Nissan didn't publish a US figure"
+        },
+        "mpg": {
+          "combined": 29,
+          "city": 28,
+          "hwy": 32,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2017",
+          "src": "https://usa.nissannews.com/en-US/releases/us-2017-nissan-juke-press-kit"
+        }
+      },
+      {
+        "name": "S, SV and SL, all-wheel drive",
+        "detail": "Torque-vectoring all-wheel drive with a multi-link rear suspension and the CVT. A 2017 SV AWD listed at $24,400, about $34,000 today",
+        "power": {
+          "hp": 188,
+          "note": "With 177 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/us-2017-nissan-juke-press-kit"
+        },
+        "weight": {
+          "kg": 1447,
+          "lb": 3190,
+          "note": "Curb, 2017 SV AWD; the S AWD was 3,160 lb and the SL AWD 3,214",
+          "src": "https://usa.nissannews.com/en-US/releases/us-2017-nissan-juke-press-kit"
+        },
+        "zero60": {
+          "sec": 6.9,
+          "kind": "tested",
+          "note": "Car and Driver, 2015 Juke SL AWD",
+          "src": "https://www.0-60specs.com/nissan/juke-0-60-times"
+        },
+        "top": {
+          "na": "Nissan didn't publish a US figure"
+        },
+        "mpg": {
+          "combined": 28,
+          "city": 26,
+          "hwy": 30,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2017",
+          "src": "https://usa.nissannews.com/en-US/releases/us-2017-nissan-juke-press-kit"
+        }
+      },
+      {
+        "name": "NISMO, front-wheel drive manual",
+        "detail": "NISMO styling, a retuned chassis, 18-inch wheels and a 6-speed manual. A 2017 listed at $24,830, about $34,600 today",
+        "power": {
+          "hp": 188,
+          "note": "With 177 lb-ft for 2015–2017; the 2013–2014 NISMO made 197 hp",
+          "src": "https://usa.nissannews.com/en-US/releases/release-824a4b10b5e64300b8b0df0c60a5296a-us-2017-nissan-juke-nismo-nismo-rs-press-kit"
+        },
+        "weight": {
+          "kg": 1321,
+          "lb": 2913,
+          "note": "Curb, 2017 NISMO manual",
+          "src": "https://usa.nissannews.com/en-US/releases/release-824a4b10b5e64300b8b0df0c60a5296a-us-2017-nissan-juke-nismo-nismo-rs-press-kit"
+        },
+        "zero60": {
+          "sec": 6.9,
+          "kind": "tested",
+          "note": "MotorWeek, 2013 Juke NISMO with 197 hp",
+          "src": "https://www.0-60specs.com/nissan/juke-0-60-times"
+        },
+        "top": {
+          "na": "Nissan didn't publish a US figure"
+        },
+        "mpg": {
+          "combined": 29,
+          "city": 27,
+          "hwy": 33,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2017",
+          "src": "https://usa.nissannews.com/en-US/releases/release-824a4b10b5e64300b8b0df0c60a5296a-us-2017-nissan-juke-nismo-nismo-rs-press-kit"
+        }
+      },
+      {
+        "name": "NISMO, all-wheel drive CVT",
+        "detail": "The NISMO with the CVT, paddle shifters and torque-vectoring all-wheel drive. A 2017 listed at $27,230, about $38,000 today",
+        "power": {
+          "hp": 188,
+          "note": "With 177 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/release-824a4b10b5e64300b8b0df0c60a5296a-us-2017-nissan-juke-nismo-nismo-rs-press-kit"
+        },
+        "weight": {
+          "kg": 1442,
+          "lb": 3180,
+          "note": "Curb, 2017 NISMO AWD",
+          "src": "https://usa.nissannews.com/en-US/releases/release-824a4b10b5e64300b8b0df0c60a5296a-us-2017-nissan-juke-nismo-nismo-rs-press-kit"
+        },
+        "zero60": {
+          "na": "No instrumented test sourced for this version"
+        },
+        "top": {
+          "na": "Nissan didn't publish a US figure"
+        },
+        "mpg": {
+          "combined": 28,
+          "city": 26,
+          "hwy": 30,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2017",
+          "src": "https://usa.nissannews.com/en-US/releases/release-824a4b10b5e64300b8b0df0c60a5296a-us-2017-nissan-juke-nismo-nismo-rs-press-kit"
+        }
+      },
+      {
+        "name": "NISMO RS, front-wheel drive manual",
+        "detail": "A stronger gearbox, a helical limited-slip differential, bigger brakes, a reinforced body and Recaro seats. A 2017 listed at $28,020, about $39,100 today",
+        "power": {
+          "hp": 215,
+          "note": "With 210 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/release-824a4b10b5e64300b8b0df0c60a5296a-us-2017-nissan-juke-nismo-nismo-rs-press-kit"
+        },
+        "weight": {
+          "kg": 1352,
+          "lb": 2981,
+          "note": "Curb, 2017 NISMO RS manual",
+          "src": "https://usa.nissannews.com/en-US/releases/release-824a4b10b5e64300b8b0df0c60a5296a-us-2017-nissan-juke-nismo-nismo-rs-press-kit"
+        },
+        "zero60": {
+          "sec": 6.4,
+          "kind": "tested",
+          "note": "MotorTrend, 2015 Juke NISMO RS manual; Car and Driver timed a 2014 car at 6.7 sec",
+          "src": "https://www.0-60specs.com/nissan/juke-0-60-times"
+        },
+        "top": {
+          "na": "Nissan didn't publish a US figure"
+        },
+        "mpg": {
+          "combined": 28,
+          "city": 26,
+          "hwy": 31,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2017",
+          "src": "https://usa.nissannews.com/en-US/releases/release-824a4b10b5e64300b8b0df0c60a5296a-us-2017-nissan-juke-nismo-nismo-rs-press-kit"
+        }
+      },
+      {
+        "name": "NISMO RS, all-wheel drive CVT",
+        "detail": "The RS with the CVT and torque-vectoring all-wheel drive, but less torque and no limited-slip differential. A 2017 listed at $30,020, about $41,800 today",
+        "power": {
+          "hp": 211,
+          "note": "With 184 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/release-824a4b10b5e64300b8b0df0c60a5296a-us-2017-nissan-juke-nismo-nismo-rs-press-kit"
+        },
+        "weight": {
+          "kg": 1454,
+          "lb": 3206,
+          "note": "Curb, 2017 NISMO RS AWD",
+          "src": "https://usa.nissannews.com/en-US/releases/release-824a4b10b5e64300b8b0df0c60a5296a-us-2017-nissan-juke-nismo-nismo-rs-press-kit"
+        },
+        "zero60": {
+          "na": "No instrumented test sourced for this version"
+        },
+        "top": {
+          "na": "Nissan didn't publish a US figure"
+        },
+        "mpg": {
+          "combined": 26,
+          "city": 25,
+          "hwy": 29,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2017",
+          "src": "https://usa.nissannews.com/en-US/releases/release-824a4b10b5e64300b8b0df0c60a5296a-us-2017-nissan-juke-nismo-nismo-rs-press-kit"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": {
+      "name": "Nissan Kicks (first generation)",
+      "id": "nissan-kicks-1st-gen"
+    },
+    "alongside": [],
+    "quick": "The small crossover that got there first: a 188-hp turbo, frog-eyed styling and a motorcycle-tank console, with manual NISMO and 215-hp NISMO RS versions for the brave.",
+    "story": [
+      "Nissan launched the Juke in America in late 2010 as a 2011 model, years before small, bold crossovers filled every showroom. Every US car had a turbocharged 1.6-liter engine with at least 188 hp, and buyers could choose front-wheel drive or a clever torque-vectoring all-wheel-drive system. The NISMO arrived for 2013 and the NISMO RS for 2014, the latter with 215 hp, a limited-slip differential and Recaro seats in front-drive manual form. It sold more than 35,000 a year in the US at its peak.",
+      "By 2017, its final US model year, the regular trims were CVT-only, the manual lived on in the NISMO and NISMO RS, and a 1,000-car Black Pearl Edition dressed the SV in black and white. Nissan replaced it for 2018 with the roomier, 125-hp Kicks. Used, the CVT's history matters more than anything else, and NISMO RS owners should confirm a 2018 brake recall was done."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A yellow 2017 Nissan Juke"
+    },
+    "guide": {
+      "url": "/fitdrive/guides/nissan-juke/",
+      "title": "The Nissan Juke Buyer's Guide",
+      "blurb": "The 2017 S, SV, SL, NISMO, NISMO RS and Black Pearl Edition, the CVT and recall checks, and which one to buy."
+    },
+    "match": [
+      "Nissan Juke"
+    ]
+  },
+  {
     "id": "nissan-kicks-1st-gen",
     "family": null,
     "name": "Nissan Kicks (first generation)",
-    "aka": ["Kicks Play"],
+    "aka": [
+      "Kicks Play"
+    ],
     "make": "Nissan",
     "maker": "Nissan Motor Company (Aguascalientes, Mexico)",
     "country": "Japan / Mexico",
@@ -76108,7 +76387,10 @@ const CARS = [
         }
       }
     ],
-    "predecessor": null,
+    "predecessor": {
+      "name": "Nissan Juke (F15)",
+      "id": "nissan-juke-f15"
+    },
     "successor": {
       "name": "Nissan Kicks (second generation)",
       "id": "nissan-kicks-2nd-gen"

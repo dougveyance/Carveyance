@@ -1,0 +1,159 @@
+{
+  "id": "nissan-z",
+  "make": "Nissan",
+  "model": "Z",
+  "years": "2017–2026",
+  "byline": "Douglas James",
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "cars": ["nissan-370z-z34", "nissan-z-rz34"],
+  "shop": { "cargurus": "d3204", "model": "Z" },
+  "chapters": ["2023-2026-z", "z-nismo", "370z-coupe", "370z-nismo", "370z-roadster", "special-editions", "engines-and-recalls", "used-checklist"],
+  "series": {
+    "z370": { "name": "370Z", "color": "#9aa5b1" },
+    "z370n": { "name": "370Z NISMO", "color": "#5b7f99" },
+    "zz": { "name": "Z", "color": "#2E6E96" },
+    "zzn": { "name": "Z NISMO", "color": "#e05c2a" },
+    "t370": { "name": "2019 370Z manual", "color": "#9aa5b1" },
+    "t370n": { "name": "2015 370Z NISMO automatic", "color": "#5b7f99" },
+    "tzm": { "name": "2023 Z Performance manual", "color": "#1d4a66" },
+    "tza": { "name": "2023 Z Performance automatic", "color": "#2E6E96" },
+    "tzn": { "name": "2024 Z NISMO automatic", "color": "#e05c2a" },
+    "w370": { "name": "2020 370Z manual", "color": "#9aa5b1" },
+    "w370n": { "name": "2020 370Z NISMO manual", "color": "#5b7f99" },
+    "w370r": { "name": "2018 370Z Roadster", "color": "#e05c2a" },
+    "wzs": { "name": "2026 Z Sport manual", "color": "#7fa6c2" },
+    "wzp": { "name": "2026 Z Performance manual", "color": "#2E6E96" },
+    "wzn": { "name": "2026 Z NISMO", "color": "#1d4a66" },
+    "p370": { "name": "370Z", "color": "#9aa5b1" },
+    "pz": { "name": "Z", "color": "#2E6E96" }
+  },
+  "charts": {
+    "power": {
+      "n": 1,
+      "title": "More power each step",
+      "sub": "Horsepower for each version of the Z sold in the US from 2017 to 2026.",
+      "source": "Nissan press kits",
+      "bars": [
+        ["z370", 332, "332 hp"],
+        ["z370n", 350, "350 hp"],
+        ["zz", 400, "400 hp"],
+        ["zzn", 420, "420 hp"]
+      ]
+    },
+    "zero60": {
+      "n": 2,
+      "title": "Half a second, then more",
+      "sub": "Seconds from 0 to 60 mph in Car and Driver's instrumented tests. Each result describes one car on one day, not every car of that type.",
+      "source": "Car and Driver, via Yahoo Autos and 0-60specs",
+      "bars": [
+        ["t370", 5.0, "5.0 sec"],
+        ["t370n", 4.9, "4.9 sec"],
+        ["tzm", 4.5, "4.5 sec"],
+        ["tza", 4.3, "4.3 sec"],
+        ["tzn", 3.9, "3.9 sec"]
+      ]
+    },
+    "weight": {
+      "n": 3,
+      "title": "The Roadster carries its roof",
+      "sub": "Curb weight in pounds from Nissan's specifications. The Roadster weighs about 160 lb more than a base coupe and nearly as much as a modern Z.",
+      "source": "Nissan press kits and 2026 Z specifications",
+      "bars": [
+        ["w370", 3333, "3,333 lb"],
+        ["w370n", 3457, "3,457 lb"],
+        ["w370r", 3494, "3,494 lb"],
+        ["wzs", 3486, "3,486 lb"],
+        ["wzp", 3536, "3,536 lb"],
+        ["wzn", 3704, "3,704 lb"]
+      ]
+    },
+    "torque": {
+      "n": 4,
+      "title": "Where the turbos earn their keep",
+      "sub": "Peak torque in lb-ft. The twin-turbo Z makes 80 lb-ft more than the 370Z, and makes it much lower in the rev range.",
+      "source": "Nissan press kits",
+      "bars": [
+        ["z370", 270, "270 lb-ft"],
+        ["z370n", 276, "276 lb-ft"],
+        ["zz", 350, "350 lb-ft"],
+        ["zzn", 384, "384 lb-ft"]
+      ]
+    },
+    "prices": {
+      "n": 5,
+      "title": "Two price ladders",
+      "sub": "Average listing price by model year, all trims. Asking prices, not sale prices, dated December 9, 2026.",
+      "source": "CarGurus model-year averages",
+      "bars": [
+        ["p370", 22897, "2017 370Z $22,897"],
+        ["p370", 24542, "2018 370Z $24,542"],
+        ["p370", 25464, "2019 370Z $25,464"],
+        ["p370", 28241, "2020 370Z $28,241"],
+        ["pz", 39472, "2023 Z $39,472"],
+        ["pz", 41641, "2024 Z $41,641"],
+        ["pz", 41144, "2025 Z $41,144"],
+        ["pz", 42795, "2026 Z $42,795"]
+      ]
+    }
+  },
+  "photos": {
+    "hub-hero":     { "credit": "Nissan", "alt": "A gray 2023 Nissan Z parked beside a red Datsun 240Z" },
+    "ch1-hero":     { "credit": "Nissan", "alt": "A blue 2023 Nissan Z seen from behind at dusk, with mountains in the distance" },
+    "ch1-cab":      { "credit": "Nissan", "alt": "The cabin of a Nissan Z, with red and black seats and the center touchscreen" },
+    "ch1-gauges":   { "credit": "Nissan", "alt": "The steering wheel, digital gauges and dashboard of a Nissan Z" },
+    "ch1-front":    { "credit": "Nissan", "alt": "A blue 2025 Nissan Z seen from the front" },
+    "ch2-hero":     { "credit": "Nissan", "alt": "A gray Nissan Z NISMO driving on a road beneath a bridge" },
+    "ch3-hero":     { "credit": "Nissan", "alt": "A red Nissan 370Z coupe cornering on a banked track, seen from above" },
+    "ch3-track":    { "credit": "Nissan", "alt": "A white Nissan 370Z coupe driving on a racetrack" },
+    "ch3-motion":   { "credit": "Nissan", "alt": "A blue Nissan 370Z coupe driving fast past a building" },
+    "ch3-side":     { "credit": "Nissan", "alt": "A blue Nissan 370Z coupe photographed in a studio" },
+    "ch4-hero":     { "credit": "Nissan", "alt": "A white Nissan 370Z NISMO with red trim parked on a rooftop" },
+    "ch4-rear":     { "credit": "Nissan", "alt": "The rear of a white Nissan 370Z NISMO, with its tall spoiler" },
+    "ch4-wheel":    { "credit": "Nissan", "alt": "A forged NISMO wheel and red brake caliper on a white 370Z NISMO" },
+    "ch4-cabin":    { "credit": "Nissan", "alt": "The cabin of a 370Z NISMO, with red-and-black Recaro seats" },
+    "ch5-hero":     { "credit": "Nissan", "alt": "A red Nissan 370Z Roadster with its top down, driving on an open road" },
+    "ch5-pair":     { "credit": "Nissan", "alt": "A red 370Z Roadster with its top down and a silver 370Z coupe driving together" },
+    "ch6-hero":     { "credit": "Nissan", "alt": "An orange 2024 Nissan Z Heritage Edition driving across a suspension bridge" },
+    "ch6-heritage": { "credit": "Nissan", "alt": "A blue 2019 Nissan 370Z Heritage Edition parked at sunset" },
+    "ch6-50th":     { "credit": "Nissan", "alt": "A white and red 2020 Nissan 370Z 50th Anniversary Edition beneath a bridge" },
+    "ch6-proto":    { "credit": "Nissan", "alt": "A yellow 2023 Nissan Z Proto Spec and a blue Z seen from above at sunset" },
+    "ch6-purple":   { "credit": "Nissan", "alt": "A Midnight Purple 2026 Nissan Z Heritage Edition with bronze wheels" },
+    "ch7-hero":     { "credit": "Nissan", "alt": "A red Nissan 370Z coupe seen from above on a dark background" },
+    "ch7-vr30":     { "credit": "Nissan", "alt": "The 3.0-liter twin-turbo V6 engine of a Nissan Z" },
+    "ch7-vq37":     { "credit": "Nissan", "alt": "The 3.7-liter V6 engine of a Nissan 370Z NISMO, with its red engine cover" },
+    "ch8-hero":     { "credit": "Nissan", "alt": "A gray 2023 Nissan Z beside a red Datsun 240Z, front ends close together" },
+    "ch8-cockpit":  { "credit": "Nissan", "alt": "A wide view of a 370Z NISMO cockpit, with Recaro seats and the steering wheel" },
+    "ch8-cabin":    { "credit": "Nissan", "alt": "The interior of a Nissan Z, with red trim and a 6-speed manual gear lever" },
+    "score-1":  { "alt": "Carveyance scorecard: 2017–2018 Nissan 370Z manual scores 7.2 out of 10" },
+    "score-2":  { "alt": "Carveyance scorecard: 2017–2020 Nissan 370Z automatic scores 7.0 out of 10" },
+    "score-3":  { "alt": "Carveyance scorecard: 2019–2020 Nissan 370Z manual scores 7.2 out of 10" },
+    "score-4":  { "alt": "Carveyance scorecard: 2017–2019 Nissan 370Z Roadster scores 6.9 out of 10" },
+    "score-5":  { "alt": "Carveyance scorecard: 2017–2020 Nissan 370Z NISMO scores 7.2 out of 10" },
+    "score-6":  { "alt": "Carveyance scorecard: 2023–2024 Nissan Z Sport scores 7.3 out of 10" },
+    "score-7":  { "alt": "Carveyance scorecard: 2023–2024 Nissan Z Performance scores 7.3 out of 10" },
+    "score-8":  { "alt": "Carveyance scorecard: 2025–2026 Nissan Z Sport scores 7.3 out of 10" },
+    "score-9":  { "alt": "Carveyance scorecard: 2025–2026 Nissan Z Performance scores 7.4 out of 10" },
+    "score-10": { "alt": "Carveyance scorecard: 2024–2026 Nissan Z NISMO scores 7.3 out of 10" }
+  },
+  "find": {
+    "picker": [
+      { "model": "Z", "years": "2023–2026", "ch": "2023-2026-z" },
+      { "model": "Z NISMO", "years": "2024–2026", "ch": "z-nismo" },
+      { "model": "370Z", "years": "2017–2020", "ch": "370z-coupe" },
+      { "model": "370Z NISMO", "years": "2017–2020", "ch": "370z-nismo" },
+      { "model": "370Z Roadster", "years": "2017–2019", "ch": "370z-roadster" }
+    ],
+    "terms": {
+      "": ["Nissan Z", "Z", "370Z", "Nissan 370Z", "Z car", "Fairlady Z", "Nissan sports car"],
+      "2023-2026-z": ["Z Sport", "Z Performance", "RZ34", "twin-turbo Z", "400 hp Z", "2023 Z", "2024 Z", "2025 Z", "2026 Z", "Bayside Blue"],
+      "z-nismo": ["Z NISMO", "NISMO", "420 hp", "Z NISMO automatic"],
+      "370z-coupe": ["370Z Sport", "370Z Touring", "370Z Sport Touring", "370Z manual", "370Z automatic", "Z34", "VQ37"],
+      "370z-nismo": ["370Z NISMO", "NISMO Tech", "350 hp", "Recaro"],
+      "370z-roadster": ["370Z Roadster", "370Z convertible", "soft top", "Touring Sport Roadster"],
+      "special-editions": ["Heritage Edition", "50th Anniversary", "Proto Spec", "Midnight Purple", "New Sight Orange", "BRE", "240 cars"],
+      "engines-and-recalls": ["VR30DDTT", "VQ37VHR", "clutch slave cylinder", "P2A19", "PC950", "22V-671", "23V-725", "24V-798", "18V-153", "park pawl recall", "second gear grind"],
+      "used-checklist": ["used 370Z", "used Z", "370Z prices", "Z prices", "370Z checklist", "Z alternatives", "Supra vs Z"]
+    }
+  }
+}

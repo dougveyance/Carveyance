@@ -63521,6 +63521,10 @@ const CARS = [
     {
      "name": "Chevrolet Express",
      "id": "chevrolet-express"
+    },
+    {
+     "name": "Nissan NV200",
+     "id": "nissan-nv200"
     }
    ],
    "quick": "A Nissan NV200 wearing a bow tie. Chevrolet needed a compact work van, Nissan had one, and the result ran 4 model years before being retired after 2018 — 131 hp, a CVT and 122.7 cu ft behind the front seats.",
@@ -77266,6 +77270,493 @@ const CARS = [
     "photo": {
       "credit": "Carveyance",
       "caption": "A blue 2027 Rogue Hybrid at the 2026 Los Angeles Auto Show"
+    },
+    "match": []
+  },
+  {
+    "id": "nissan-nv",
+    "family": null,
+    "name": "Nissan NV (full-size)",
+    "aka": [
+      "NV Cargo",
+      "NV Passenger",
+      "NV1500",
+      "NV2500 HD",
+      "NV3500 HD"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Canton, Mississippi)",
+    "country": "Japan / United States",
+    "years": "2012–2021",
+    "start": 2012,
+    "end": 2021,
+    "shop": null,
+    "body": "Full-size cargo and passenger van",
+    "engine": "4.0-liter V6 or 5.6-liter V8",
+    "drive": "Rear-wheel drive",
+    "gearbox": "5-speed automatic (V6) or 7-speed automatic (V8)",
+    "specsFor": "2021 NV3500 HD SV V8, high roof",
+    "power": {
+      "hp": 375,
+      "note": "5.6-liter Endurance V8, with 387 lb-ft. The 4.0-liter V6 made 261 hp",
+      "src": "https://usa.nissannews.com/en-US/releases/2021-nissan-nv-cargo-press-kit"
+    },
+    "weight": {
+      "kg": 2873,
+      "lb": 6335,
+      "note": "Curb, as specified. Rated to carry 3,550 lb and tow 9,400 lb",
+      "src": "https://www.cars.com/research/nissan-nv_cargo_nv3500_hd-2021/specs/413625/"
+    },
+    "zero60": {
+      "sec": 7.5,
+      "kind": "tested",
+      "note": "Car and Driver, 2017 NV3500 HD SL V8 high roof",
+      "src": "https://www.0-60specs.com/nissan/nv-0-60-times"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "na": "Not EPA rated. Every full-size NV is rated above 8,500 lb GVWR (8,550 lb for the NV1500, up to 9,900 lb for the NV3500), which exempts it from fuel-economy labels"
+    },
+    "built": {
+      "count": 161732,
+      "approx": true,
+      "note": "Sold in the US, 2011–2021 (every full-size NV Cargo and Passenger)",
+      "src": "https://carsalesbase.com/us-nissan-nv-van/"
+    },
+    "versions": [
+      {
+        "name": "NV1500 Cargo V6",
+        "detail": "Standard roof only. Rated to carry up to 2,730 lb in 2021 S form. From $30,540 in 2021, about $37,700 in 2026 money",
+        "power": {
+          "hp": 261,
+          "note": "4.0-liter V6 with 281 lb-ft and a 5-speed automatic",
+          "src": "https://usa.nissannews.com/en-US/releases/2021-nissan-nv-cargo-press-kit"
+        },
+        "weight": {
+          "kg": 2639,
+          "lb": 5817,
+          "note": "Curb, 2021 NV1500 S V6, standard roof",
+          "src": "https://usa.nissannews.com/en-US/releases/2021-nissan-nv-cargo-press-kit"
+        },
+        "zero60": {
+          "na": "No instrumented test published for the V6 vans"
+        },
+        "mpg": {
+          "na": "Not EPA rated. Every full-size NV is rated above 8,500 lb GVWR (8,550 lb for the NV1500, up to 9,900 lb for the NV3500), which exempts it from fuel-economy labels"
+        }
+      },
+      {
+        "name": "NV2500 HD Cargo V6",
+        "detail": "Standard or high roof. The SV standard-roof V6 carried 3,120 lb in 2021. From $31,440 in 2021, about $38,800 today",
+        "power": {
+          "hp": 261,
+          "note": "4.0-liter V6 with 281 lb-ft and a 5-speed automatic",
+          "src": "https://usa.nissannews.com/en-US/releases/2021-nissan-nv-cargo-press-kit"
+        },
+        "weight": {
+          "kg": 2639,
+          "lb": 5818,
+          "note": "Curb, 2021 NV2500 S V6, standard roof. The SV V6 high roof is 6,120 lb",
+          "src": "https://usa.nissannews.com/en-US/releases/2021-nissan-nv-cargo-press-kit"
+        },
+        "zero60": {
+          "na": "No instrumented test published for the V6 vans"
+        },
+        "mpg": {
+          "na": "Not EPA rated. Every full-size NV is rated above 8,500 lb GVWR (8,550 lb for the NV1500, up to 9,900 lb for the NV3500), which exempts it from fuel-economy labels"
+        }
+      },
+      {
+        "name": "NV2500 HD Cargo V8",
+        "detail": "SV only for 2021, standard or high roof. Carries 200 lb less than the V6 version but tows 9,400 lb",
+        "power": {
+          "hp": 375,
+          "note": "5.6-liter Endurance V8 with 387 lb-ft and a 7-speed automatic",
+          "src": "https://usa.nissannews.com/en-US/releases/2021-nissan-nv-cargo-press-kit"
+        },
+        "weight": {
+          "kg": 2800,
+          "lb": 6172,
+          "note": "Curb, 2021 NV2500 SV V8, standard roof. The high roof is 6,335 lb",
+          "src": "https://usa.nissannews.com/en-US/releases/2021-nissan-nv-cargo-press-kit"
+        },
+        "zero60": {
+          "sec": 7.5,
+          "kind": "tested",
+          "note": "Car and Driver's figure for the NV3500 SL V8 high roof, the same V8 about 170 lb heavier; the NV2500 V8 itself wasn't tested",
+          "src": "https://www.0-60specs.com/nissan/nv-0-60-times"
+        },
+        "mpg": {
+          "na": "Not EPA rated. Every full-size NV is rated above 8,500 lb GVWR (8,550 lb for the NV1500, up to 9,900 lb for the NV3500), which exempts it from fuel-economy labels"
+        }
+      },
+      {
+        "name": "NV3500 HD Cargo V8",
+        "detail": "V8 only, with the highest payload ratings in the range: up to 3,720 lb in 2021 SV standard-roof form. From $36,230 in 2021, about $44,700 today",
+        "power": {
+          "hp": 375,
+          "note": "5.6-liter Endurance V8 with 387 lb-ft and a 7-speed automatic",
+          "src": "https://usa.nissannews.com/en-US/releases/2021-nissan-nv-cargo-press-kit"
+        },
+        "weight": {
+          "kg": 2873,
+          "lb": 6335,
+          "note": "Curb, 2021 NV3500 SV V8 high roof, as specified by Cars.com. Nissan's sheet lists 6,342 lb; the standard roof is 6,180 lb",
+          "src": "https://www.cars.com/research/nissan-nv_cargo_nv3500_hd-2021/specs/413625/"
+        },
+        "zero60": {
+          "sec": 7.5,
+          "kind": "tested",
+          "note": "Car and Driver, 2017 NV3500 HD SL V8 high roof",
+          "src": "https://www.0-60specs.com/nissan/nv-0-60-times"
+        },
+        "mpg": {
+          "na": "Not EPA rated. Every full-size NV is rated above 8,500 lb GVWR (8,550 lb for the NV1500, up to 9,900 lb for the NV3500), which exempts it from fuel-economy labels"
+        }
+      },
+      {
+        "name": "NV3500 HD Passenger V6",
+        "detail": "12 seats, S and SV. Rated to tow 6,200 lb. From $36,760 in 2021, about $45,400 today",
+        "power": {
+          "hp": 261,
+          "note": "4.0-liter V6 with 281 lb-ft and a 5-speed automatic",
+          "src": "https://www.truecar.com/nissan/nv-passenger/specs/"
+        },
+        "weight": {
+          "kg": 3044,
+          "lb": 6710,
+          "note": "Curb, 2021 NV3500 HD Passenger S V6. GVWR 9,520 lb",
+          "src": "https://www.truecar.com/nissan/nv-passenger/specs/"
+        },
+        "zero60": {
+          "na": "No instrumented test published for the V6 vans"
+        },
+        "mpg": {
+          "na": "Not EPA rated. Every full-size NV is rated above 8,500 lb GVWR (8,550 lb for the NV1500, up to 9,900 lb for the NV3500), which exempts it from fuel-economy labels"
+        }
+      },
+      {
+        "name": "NV3500 HD Passenger V8",
+        "detail": "12 seats, SL. Rated to tow 8,700 lb. From $43,510 in 2021, about $53,700 today",
+        "power": {
+          "hp": 375,
+          "note": "5.6-liter Endurance V8 with 387 lb-ft and a 7-speed automatic",
+          "src": "https://www.truecar.com/nissan/nv-passenger/2019/nv3500-hd-sl-v8/specs/"
+        },
+        "weight": {
+          "kg": 3165,
+          "lb": 6978,
+          "note": "Curb, 2021 NV3500 HD Passenger SL V8",
+          "src": "https://www.motormatchup.com/catalog/Nissan/NV-Passenger-Nv3500-HD/2021/SL-V8-3DR-RWD-Passenger-VAN"
+        },
+        "zero60": {
+          "sec": 7.5,
+          "kind": "tested",
+          "note": "Car and Driver's figure for the NV3500 Cargo SL V8, the same V8 about 640 lb lighter; the Passenger wasn't tested",
+          "src": "https://www.0-60specs.com/nissan/nv-0-60-times"
+        },
+        "mpg": {
+          "na": "Not EPA rated. Every full-size NV is rated above 8,500 lb GVWR (8,550 lb for the NV1500, up to 9,900 lb for the NV3500), which exempts it from fuel-economy labels"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Nissan NV200",
+        "id": "nissan-nv200"
+      }
+    ],
+    "quick": "A pickup truck's nose on a warehouse: body-on-frame, rear drive, a V6 or a 375-hp V8, a standing-height high roof and a 5-year, 100,000-mile warranty. Nissan built it for 10 model years and ended it in 2021 with no replacement.",
+    "story": [
+      "Nissan entered the American full-size van market for 2012 with a van built like a truck. The NV was assembled in Canton, Mississippi, on a body-on-frame layout with its engine under a pickup-style hood rather than tucked beneath the cab, which gave the driver and passenger real footroom. It came as the NV1500, NV2500 HD and NV3500 HD Cargo, with a standard roof or a high roof tall enough to stand up in, and as a 12-seat NV3500 Passenger.",
+      "For 2017 Nissan replaced the 317-hp V8 with the 5.6-liter Endurance V8, rated at 375 hp and 387 lb-ft and paired with a 7-speed automatic, while the 261-hp V6 kept its 5-speed. A rear camera became standard for 2018 and a 7-inch display for 2019. The NV never came close to the Ford Transit in sales, and in October 2020 Nissan announced that production would end in the summer of 2021. Nearly every used one has worked for a living, so the door label and the service records matter more than the trim badge."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A Nissan NV high-roof cargo van"
+    },
+    "guide": {
+      "url": "/fitdrive/guides/nissan-nv/",
+      "title": "The Nissan NV Buyer's Guide",
+      "blurb": "Every NV Cargo and Passenger from 2017 to 2021, the roof and engine choices that change what each can carry, the recalls to check by VIN, and what they cost now."
+    },
+    "match": []
+  },
+  {
+    "id": "nissan-nv200",
+    "family": null,
+    "name": "Nissan NV200",
+    "aka": [
+      "NV200 Compact Cargo",
+      "NV200 S",
+      "NV200 SV"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Cuernavaca, Mexico)",
+    "country": "Japan / Mexico",
+    "years": "2013–2021",
+    "start": 2013,
+    "end": 2021,
+    "shop": null,
+    "body": "Compact cargo van",
+    "engine": "2.0-liter inline-4",
+    "drive": "Front-wheel drive",
+    "gearbox": "CVT",
+    "specsFor": "2021 NV200 S",
+    "power": {
+      "hp": 131,
+      "note": "With 139 lb-ft",
+      "src": "https://usa.nissannews.com/en-US/releases/2021-nissan-nv200-compact-cargo-press-kit"
+    },
+    "weight": {
+      "kg": 1485,
+      "lb": 3274,
+      "note": "Curb, 2021 S. The SV is 3,282 lb",
+      "src": "https://usa.nissannews.com/en-US/releases/2021-nissan-nv200-compact-cargo-press-kit"
+    },
+    "zero60": {
+      "sec": 10.1,
+      "kind": "tested",
+      "note": "Motor Trend, 2013 NV200 SV; Car and Driver also recorded 10.1 sec",
+      "src": "https://www.0-60specs.com/nissan/nv200-0-60-times"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "combined": 25,
+      "city": 24,
+      "hwy": 26,
+      "unit": "mpg",
+      "kind": "epa",
+      "src": "https://usa.nissannews.com/en-US/releases/2020-nissan-nv200-compact-cargo-press-kit"
+    },
+    "built": {
+      "count": 143739,
+      "approx": true,
+      "note": "Sold in the US, 2013–2021",
+      "src": "https://goodcarbadcar.net/?p=3438"
+    },
+    "versions": [
+      {
+        "name": "S",
+        "detail": "The base van. Rated to carry 1,480 lb. Standard cruise control from 2021. From $23,630 in 2021, about $29,200 in 2026 money",
+        "power": {
+          "hp": 131,
+          "note": "2.0-liter four with 139 lb-ft and a CVT",
+          "src": "https://usa.nissannews.com/en-US/releases/2021-nissan-nv200-compact-cargo-press-kit"
+        },
+        "weight": {
+          "kg": 1485,
+          "lb": 3274,
+          "note": "Curb, 2021 S",
+          "src": "https://usa.nissannews.com/en-US/releases/2021-nissan-nv200-compact-cargo-press-kit"
+        },
+        "zero60": {
+          "sec": 10.1,
+          "kind": "tested",
+          "note": "Motor Trend, 2013 NV200 SV; Car and Driver also recorded 10.1 sec",
+          "src": "https://www.0-60specs.com/nissan/nv200-0-60-times"
+        },
+        "mpg": {
+          "combined": 25,
+          "city": 24,
+          "hwy": 26,
+          "unit": "mpg",
+          "kind": "epa",
+          "src": "https://usa.nissannews.com/en-US/releases/2020-nissan-nv200-compact-cargo-press-kit"
+        }
+      },
+      {
+        "name": "SV",
+        "detail": "Adds heated power mirrors and remote keyless entry, and rear sonar from 2021. Rated to carry 1,450 lb. From $24,680 in 2021, about $30,500 today",
+        "power": {
+          "hp": 131,
+          "note": "2.0-liter four with 139 lb-ft and a CVT",
+          "src": "https://usa.nissannews.com/en-US/releases/2021-nissan-nv200-compact-cargo-press-kit"
+        },
+        "weight": {
+          "kg": 1489,
+          "lb": 3282,
+          "note": "Curb, 2021 SV",
+          "src": "https://usa.nissannews.com/en-US/releases/2021-nissan-nv200-compact-cargo-press-kit"
+        },
+        "zero60": {
+          "sec": 10.1,
+          "kind": "tested",
+          "note": "Motor Trend, 2013 NV200 SV",
+          "src": "https://www.0-60specs.com/nissan/nv200-0-60-times"
+        },
+        "mpg": {
+          "combined": 25,
+          "city": 24,
+          "hwy": 26,
+          "unit": "mpg",
+          "kind": "epa",
+          "src": "https://usa.nissannews.com/en-US/releases/2020-nissan-nv200-compact-cargo-press-kit"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Nissan NV (full-size)",
+        "id": "nissan-nv"
+      },
+      {
+        "name": "Nissan NV200 Taxi",
+        "id": "nissan-nv200-taxi"
+      },
+      {
+        "name": "Chevrolet City Express",
+        "id": "chevrolet-city-express"
+      }
+    ],
+    "quick": "A delivery van that fits a city: 186.3 inches long, 122.7 cu ft behind the seats, 25 mpg, and from 2020 standard Apple CarPlay and Android Auto. The CVT is the thing to check.",
+    "story": [
+      "Nissan added the NV200 to its American commercial range for 2013 as a small, front-drive alternative to its full-size NV. It used a 131-hp 2.0-liter four and a CVT, was rated at 24 mpg city and 26 highway, and packed 122.7 cubic feet of cargo space, sliding doors on both sides and split rear doors into a van 186.3 inches long. Chevrolet sold it with its own badge as the City Express from 2015 to 2018, and a purpose-built version became New York's Taxi of Tomorrow.",
+      "A rear camera and a 5.0-inch display became standard for 2018, and for 2020 Nissan made a 7-inch touchscreen with Apple CarPlay and Android Auto standard. Production ended in 2021 with no 2022 model. Used, the questions are the CVT, which Nissan's service bulletin NTB19-060D addresses, and recall 25V676, announced in October 2025 for a fuel-tank sensor harness that can blow the fuel-pump fuse and stall the engine."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A Nissan NV200"
+    },
+    "guide": {
+      "url": "/fitdrive/guides/nissan-nv/nv200/",
+      "title": "The Nissan NV Buyer's Guide",
+      "blurb": "The NV200 from 2017 to 2021, the CarPlay year, the CVT test to run before buying, and the 2025 fuel-pump recall."
+    },
+    "match": []
+  },
+  {
+    "id": "nissan-nv200-taxi",
+    "family": null,
+    "name": "Nissan NV200 Taxi",
+    "aka": [
+      "Taxi of Tomorrow",
+      "New York taxi"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company",
+    "country": "Japan / Mexico",
+    "years": "2014–2019",
+    "start": 2014,
+    "end": 2019,
+    "shop": null,
+    "body": "Purpose-built taxi",
+    "engine": "2.0-liter inline-4",
+    "drive": "Front-wheel drive",
+    "gearbox": "CVT",
+    "specsFor": "2019 NV200 Taxi",
+    "power": {
+      "hp": 131,
+      "note": "With 139 lb-ft, the same engine as the NV200 cargo van",
+      "src": "https://www.nissanusa.com/vehicles/commercial/nyc-taxi.html"
+    },
+    "weight": {
+      "kg": 1488,
+      "lb": 3280,
+      "note": "As listed by AutoDeal Canada for the 2017 Taxi; Nissan published no curb weight for it",
+      "src": "https://autodealcanada.com/en/brand/nissan/nv200-nyc-taxi/2017/fiche-technique"
+    },
+    "zero60": {
+      "sec": 12.6,
+      "kind": "tested",
+      "note": "MotorWeek, 2014 NV200 Taxi",
+      "src": "https://www.0-60specs.com/nissan/nv200-0-60-times"
+    },
+    "top": {
+      "na": "Nissan hasn't published one"
+    },
+    "mpg": {
+      "combined": 24,
+      "city": 23,
+      "hwy": 26,
+      "unit": "mpg",
+      "kind": "epa",
+      "src": "https://www.kbb.com/nissan/nv200-taxi/2019/specs"
+    },
+    "built": {
+      "na": "Nissan did not report NV200 Taxi sales separately from the NV200"
+    },
+    "versions": [
+      {
+        "name": "NV200 Taxi",
+        "detail": "Seats 4 passengers behind a partition, with sliding doors on both sides, a fixed step and grab handles, a transparent roof panel and passenger charging points",
+        "power": {
+          "hp": 131,
+          "note": "2.0-liter four with 139 lb-ft and a CVT",
+          "src": "https://www.nissanusa.com/vehicles/commercial/nyc-taxi.html"
+        },
+        "weight": {
+          "kg": 1488,
+          "lb": 3280,
+          "note": "As listed by AutoDeal Canada for the 2017 Taxi; Nissan published no curb weight for it",
+          "src": "https://autodealcanada.com/en/brand/nissan/nv200-nyc-taxi/2017/fiche-technique"
+        },
+        "zero60": {
+          "sec": 12.6,
+          "kind": "tested",
+          "note": "MotorWeek, 2014 NV200 Taxi",
+          "src": "https://www.0-60specs.com/nissan/nv200-0-60-times"
+        },
+        "mpg": {
+          "combined": 24,
+          "city": 23,
+          "hwy": 26,
+          "unit": "mpg",
+          "kind": "epa",
+          "src": "https://www.kbb.com/nissan/nv200-taxi/2019/specs"
+        }
+      },
+      {
+        "name": "Wheelchair-accessible",
+        "detail": "Converted with BraunAbility, with a rear-entry ramp and restraint system",
+        "power": {
+          "hp": 131,
+          "note": "Same 2.0-liter four and CVT as the standard Taxi",
+          "src": "https://www.nissanusa.com/vehicles/commercial/nyc-taxi.html"
+        },
+        "weight": {
+          "na": "No curb weight published for the converted taxi; the ramp and lowered floor add weight over the standard Taxi"
+        },
+        "zero60": {
+          "na": "No instrumented test published for the accessible taxi"
+        },
+        "mpg": {
+          "na": "No separate EPA rating for the BraunAbility conversion"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Nissan NV200",
+        "id": "nissan-nv200"
+      }
+    ],
+    "quick": "The cab New York chose in 2011 and designed around the person in the back seat. Nissan calls it the city's official taxi from 2013 to 2018; a used one has usually lived a very hard life.",
+    "story": [
+      "New York's Taxi and Limousine Commission began its Taxi of Tomorrow program in 2007 to replace sedans drafted into cab service, and on May 3, 2011 it chose Nissan. The NV200 Taxi kept the compact van's 131-hp 2.0-liter four and CVT and rebuilt the rear around the rider, with sliding doors, a flat floor, a transparent roof panel, an intercom, passenger charging and independent rear air conditioning. Nissan said it was the first New York taxi crash-tested with its taxi equipment, partition included, installed.",
+      "The rollout was contested. A 2013 New York State Supreme Court ruling found the commission lacked the power to make the NV200 the only permitted cab, and the commission eventually set April 20, 2015 as the program's start, when more than 500 were already in service. Nissan's own history gives it as the city's official taxi from 2013 to 2018. It carried a 3-year, 36,000-mile basic warranty and a 5-year, 150,000-mile powertrain warranty, not the cargo vans' terms."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "Nissan NV200 Taxis in Times Square"
+    },
+    "guide": {
+      "url": "/fitdrive/guides/nissan-nv/nv200-taxi/",
+      "title": "The Nissan NV Buyer's Guide",
+      "blurb": "The Taxi of Tomorrow's history, what changed from the cargo van, and how to judge a former cab."
     },
     "match": []
   },

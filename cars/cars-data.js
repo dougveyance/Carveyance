@@ -45419,10 +45419,18 @@ const CARS_INDEX = [
   "kg": 2873,
   "kgNote": "Curb, as specified. Rated to carry 3,550 lb and tow 9,400 lb",
   "lbs": 6335,
-  "z60": null,
+  "z60": {
+   "sec": 7.5,
+   "kind": "tested",
+   "note": "Car and Driver, 2017 NV3500 HD SL V8 high roof"
+  },
   "top": null,
   "mpg": null,
-  "built": null,
+  "built": {
+   "count": 161732,
+   "approx": true,
+   "note": "Sold in the US, 2011–2021 (every full-size NV Cargo and Passenger)"
+  },
   "alongside": [
    {
     "id": "nissan-nv200",
@@ -45469,7 +45477,11 @@ const CARS_INDEX = [
   "kg": 1485,
   "kgNote": "Curb, 2021 S. The SV is 3,282 lb",
   "lbs": 3274,
-  "z60": null,
+  "z60": {
+   "sec": 10.1,
+   "kind": "tested",
+   "note": "Motor Trend, 2013 NV200 SV; Car and Driver also recorded 10.1 sec"
+  },
   "top": null,
   "mpg": {
    "combined": 25,
@@ -45479,7 +45491,11 @@ const CARS_INDEX = [
    "kind": "epa",
    "note": null
   },
-  "built": null,
+  "built": {
+   "count": 143739,
+   "approx": true,
+   "note": "Sold in the US, 2013–2021"
+  },
   "alongside": [
    {
     "id": "nissan-nv",
@@ -45530,18 +45546,22 @@ const CARS_INDEX = [
   },
   "shop": null,
   "hp": 131,
-  "kg": null,
-  "kgNote": "",
-  "lbs": null,
-  "z60": null,
+  "kg": 1488,
+  "kgNote": "As listed by AutoDeal Canada for the 2017 Taxi; Nissan published no curb weight for it",
+  "lbs": 3280,
+  "z60": {
+   "sec": 12.6,
+   "kind": "tested",
+   "note": "MotorWeek, 2014 NV200 Taxi"
+  },
   "top": null,
   "mpg": {
    "combined": 24,
-   "city": null,
-   "hwy": null,
+   "city": 23,
+   "hwy": 26,
    "unit": "mpg",
    "kind": "epa",
-   "note": "Nissan's combined figure"
+   "note": null
   },
   "built": null,
   "alongside": [

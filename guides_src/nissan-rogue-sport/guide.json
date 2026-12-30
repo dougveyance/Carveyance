@@ -1,0 +1,104 @@
+{
+  "id": "nissan-rogue-sport",
+  "make": "Nissan",
+  "model": "Rogue Sport",
+  "years": "2017–2022",
+  "byline": "Douglas James",
+  "published": "2026-12-18",
+  "updated": "2026-12-18",
+  "cars": ["nissan-rogue-sport"],
+  "shop": { "cargurus": "d2513" },
+  "chapters": ["2020-2022", "2019", "2017-2018", "fwd-or-awd", "trims-and-cargo", "cvt-and-recalls", "used-checklist"],
+  "series": {
+    "y17": { "name": "2017", "color": "#9aa5b1" },
+    "y18": { "name": "2018", "color": "#9aa5b1" },
+    "y19": { "name": "2019", "color": "#5b7f99" },
+    "y20": { "name": "2020", "color": "#2E6E96" },
+    "y21": { "name": "2021", "color": "#2E6E96" },
+    "y22": { "name": "2022", "color": "#2E6E96" },
+    "m17l": { "name": "2017 S, at launch", "color": "#9aa5b1" },
+    "m17r": { "name": "2017 S, in 2026 dollars", "color": "#2E6E96" },
+    "m22l": { "name": "2022 S, at launch", "color": "#9aa5b1" },
+    "m22r": { "name": "2022 S, in 2026 dollars", "color": "#2E6E96" },
+    "fc": { "name": "FWD city", "color": "#2E6E96" },
+    "ac": { "name": "AWD city", "color": "#e05c2a" },
+    "fh": { "name": "FWD highway", "color": "#2E6E96" },
+    "ah": { "name": "AWD highway", "color": "#e05c2a" },
+    "fb": { "name": "FWD combined", "color": "#2E6E96" },
+    "ab": { "name": "AWD combined", "color": "#e05c2a" },
+    "cs": { "name": "S, seat up", "color": "#2E6E96" },
+    "cv": { "name": "SV and SL, seat up", "color": "#9aa5b1" },
+    "csf": { "name": "S, seat folded", "color": "#2E6E96" },
+    "cvf": { "name": "SV and SL, seat folded", "color": "#9aa5b1" }
+  },
+  "charts": {
+    "prices": {
+      "n": 1,
+      "title": "Two steps taller than the rest",
+      "sub": "National average asking prices on December 10, 2026. The 2020 facelift added about $2,000. The 2022, which Nissan did not change, added about $3,200 more.",
+      "source": "CarGurus national listing averages",
+      "bars": [["y17", 11655, "$11,655"], ["y18", 12244, "$12,244"], ["y19", 13072, "$13,072"], ["y20", 15047, "$15,047"], ["y21", 16009, "$16,009"], ["y22", 19199, "$19,199"]]
+    },
+    "msrp": {
+      "n": 2,
+      "title": "The last one was the cheapest one",
+      "sub": "Launch price of the front-drive S before destination, then and in 2026 dollars. Nissan raised the 2022 by $100 in a year of high inflation.",
+      "source": "Nissan pricing releases, 2017 and 2022; US Bureau of Labor Statistics CPI",
+      "bars": [["m17l", 21420, "$21,420"], ["m17r", 29200, "about $29,200"], ["m22l", 24260, "$24,260"], ["m22r", 27700, "about $27,700"]]
+    },
+    "mpg": {
+      "n": 3,
+      "title": "What the rear axle costs at the pump",
+      "sub": "EPA ratings, unchanged across all 6 model years. Over 12,000 miles, the combined gap comes to about 16 gallons a year.",
+      "source": "fueleconomy.gov; Nissan press kits",
+      "bars": [["fc", 25, "25 mpg"], ["ac", 24, "24 mpg"], ["fh", 32, "32 mpg"], ["ah", 30, "30 mpg"], ["fb", 28, "28 mpg"], ["ab", 27, "27 mpg"]]
+    },
+    "cargo": {
+      "n": 4,
+      "title": "The base car carries the most",
+      "sub": "Cargo volume in cubic feet. The Divide-N-Hide floor on the SV and SL trades 7.8 cubic feet, with the seat folded, for a flat floor and hidden storage.",
+      "source": "Nissan press kits; Autoblog and Cars.com specifications",
+      "bars": [["cs", 22.9, "22.9 cu ft"], ["cv", 20.0, "about 20 cu ft"], ["csf", 61.1, "61.1 cu ft"], ["cvf", 53.3, "53.3 cu ft"]]
+    }
+  },
+  "photos": {
+    "hub-hero":   { "credit": "Nissan", "alt": "A red facelifted Nissan Rogue Sport parked inside an empty industrial building" },
+    "ch1-hero":   { "credit": "Nissan", "alt": "A white facelifted Nissan Rogue Sport driving on a winding road" },
+    "ch1-face":   { "credit": "Nissan", "alt": "The V-shaped grille and headlights of a facelifted Nissan Rogue Sport" },
+    "ch1-tail":   { "credit": "Nissan", "alt": "A rear lamp of a white facelifted Nissan Rogue Sport" },
+    "ch2-hero":   { "credit": "Nissan", "alt": "A red pre-facelift Nissan Rogue Sport driving between city buildings" },
+    "ch2-screen": { "credit": "Nissan", "alt": "The 7-inch touchscreen and center stack of a Nissan Rogue Sport" },
+    "ch3-hero":   { "credit": "Nissan", "alt": "An orange 2017 Nissan Rogue Sport seen from the front three-quarter" },
+    "ch4-hero":   { "credit": "Nissan", "alt": "A white Nissan Rogue Sport SL AWD seen from the rear three-quarter" },
+    "ch4-road":   { "credit": "Nissan", "alt": "A white Nissan Rogue Sport on a country road beside a white fence" },
+    "ch5-hero":   { "credit": "Nissan", "alt": "The cargo area of a white Nissan Rogue Sport, seen through the open hatch" },
+    "ch5-seat":   { "credit": "Nissan", "alt": "The rear bench of a Nissan Rogue Sport with black leather upholstery" },
+    "ch5-wheel":  { "credit": "Nissan", "alt": "A two-tone alloy wheel on a white Nissan Rogue Sport" },
+    "ch6-hero":   { "credit": "Nissan", "alt": "The 2.0-liter four-cylinder engine bay of a Nissan Rogue Sport" },
+    "ch6-shift":  { "credit": "Nissan", "alt": "The CVT shift lever and center console of a Nissan Rogue Sport" },
+    "ch7-hero":   { "credit": "Nissan", "alt": "A white Nissan Rogue Sport parked in front of a weathered concrete wall" },
+    "ch7-gauges": { "credit": "Nissan", "alt": "The analog gauges and driver-assistance display of a Nissan Rogue Sport" },
+    "ch7-cabin":  { "credit": "Nissan", "alt": "The dashboard and front seats of a Nissan Rogue Sport, seen from the back seat" },
+    "score-1":    { "alt": "Carveyance scorecard: 2017–2018 front-drive scores 6.8 out of 10" },
+    "score-2":    { "alt": "Carveyance scorecard: 2019 front-drive scores 6.9 out of 10" },
+    "score-3":    { "alt": "Carveyance scorecard: 2020–2022 front-drive scores 7.0 out of 10" },
+    "score-4":    { "alt": "Carveyance scorecard: 2020–2022 all-wheel drive scores 6.9 out of 10" }
+  },
+  "find": {
+    "picker": [
+      { "model": "Rogue Sport", "years": "2020–2022", "ch": "2020-2022" },
+      { "model": "Rogue Sport", "years": "2019", "ch": "2019" },
+      { "model": "Rogue Sport", "years": "2017–2018", "ch": "2017-2018" }
+    ],
+    "terms": {
+      "": ["Rogue Sport", "Nissan Rogue Sport", "Qashqai", "J11", "small SUV", "subcompact crossover"],
+      "2020-2022": ["2020 Rogue Sport", "2021 Rogue Sport", "2022 Rogue Sport", "Rogue Sport facelift", "last Rogue Sport", "Rogue Sport discontinued"],
+      "2019": ["2019 Rogue Sport", "Rogue Sport CarPlay", "Rogue Sport Android Auto", "ProPILOT Assist"],
+      "2017-2018": ["2017 Rogue Sport", "2018 Rogue Sport", "Qashqai USA", "Rogue Sport 0-60"],
+      "fwd-or-awd": ["Rogue Sport AWD", "Rogue Sport all-wheel drive", "Intelligent All-Wheel Drive", "Rogue Sport snow", "Rogue Sport mpg"],
+      "trims-and-cargo": ["Rogue Sport S", "Rogue Sport SV", "Rogue Sport SL", "Divide-N-Hide", "Rogue Sport cargo space", "Rogue Sport trims"],
+      "cvt-and-recalls": ["Rogue Sport CVT", "Rogue Sport transmission", "CVT settlement", "19V654", "23V093", "21V525", "21V555", "jackknife key recall"],
+      "used-checklist": ["used Rogue Sport", "Rogue Sport prices", "best Rogue Sport year", "Rogue Sport vs Kicks", "Rogue Sport vs CX-30"]
+    }
+  }
+}

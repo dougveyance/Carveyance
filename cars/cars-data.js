@@ -25557,11 +25557,85 @@ const CARS_INDEX = [
    "name": "Nissan Skyline GT-R (R33)"
   },
   "next": {
-   "id": null,
+   "id": "nissan-gt-r-r35",
    "name": "Nissan GT-R (R35)"
   },
   "photo": {
    "card": "/assets/images/cars/nissan-skyline-gtr-r34.jpg?v=4a0eec08",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-gt-r-r35",
+  "name": "Nissan GT-R (R35)",
+  "aka": [
+   "R35",
+   "GT-R",
+   "Godzilla",
+   "GT-R NISMO",
+   "GT-R T-spec",
+   "GT-R Track Edition"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Tochigi, Japan)",
+  "years": "2009–2024",
+  "start": 2009,
+  "body": "2-door 2+2 coupe",
+  "engine": "3.8-liter twin-turbo V6",
+  "country": "Japan",
+  "quick": "Godzilla for everyone: a hand-built 565-hp twin-turbo V6, all-wheel drive and 4 seats, sold in America for 15 model years and still under 3 seconds to 60 mph at the end.",
+  "articles": [
+   "the-skyline-comes-back"
+  ],
+  "latest": "2026-12-21",
+  "ownDates": [],
+  "dates": [
+   "2026-12-21"
+  ],
+  "drive": "All-wheel drive (ATTESA E-TS)",
+  "gearbox": "6-speed dual-clutch automatic",
+  "specsFor": "2017–2024 GT-R Premium",
+  "guide": {
+   "url": "/fitdrive/guides/nissan-gt-r/",
+   "title": "The Nissan GT-R Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 565,
+  "kg": 1784,
+  "kgNote": "Curb, 2019 Premium",
+  "lbs": 3933,
+  "z60": {
+   "sec": 2.9,
+   "kind": "tested",
+   "note": "MotorTrend, 2017 GT-R Premium"
+  },
+  "top": {
+   "mph": 196,
+   "kind": "claimed",
+   "note": "Nissan's official figure for the 2017-on cars, NISMO included, from its UK specifications"
+  },
+  "mpg": {
+   "combined": 18,
+   "city": 16,
+   "hwy": 22,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2019 GT-R; every 2017–2024 GT-R shares the rating"
+  },
+  "built": {
+   "count": 13896,
+   "approx": true,
+   "note": "Sold in the US, 2008–2025, including leftover cars sold after North American production ended in October 2024"
+  },
+  "alongside": [],
+  "prev": {
+   "id": "nissan-skyline-gtr-r34",
+   "name": "Nissan Skyline GT-R (R34)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-gt-r-r35.jpg?v=3f37ca1c",
    "pos": "",
    "fit": ""
   }

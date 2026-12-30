@@ -45455,6 +45455,71 @@ const CARS_INDEX = [
   }
  },
  {
+  "id": "nissan-juke-f15",
+  "name": "Nissan Juke (F15)",
+  "aka": [
+   "Juke",
+   "F15",
+   "Juke NISMO",
+   "Juke NISMO RS",
+   "Juke Black Pearl"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Oppama, Japan)",
+  "years": "2011–2017 (US)",
+  "start": 2011,
+  "body": "5-door subcompact crossover",
+  "engine": "1.6-liter turbocharged 4-cylinder",
+  "country": "Japan",
+  "quick": "The small crossover that got there first: a 188-hp turbo, frog-eyed styling and a motorcycle-tank console, with manual NISMO and 215-hp NISMO RS versions for the brave.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or torque-vectoring all-wheel drive",
+  "gearbox": "CVT or 6-speed manual",
+  "specsFor": "2017 Juke SV, front-wheel drive",
+  "guide": {
+   "url": "/fitdrive/guides/nissan-juke/",
+   "title": "The Nissan Juke Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 188,
+  "kg": 1364,
+  "kgNote": "Curb, 2017 SV, front-wheel drive",
+  "lbs": 3008,
+  "z60": {
+   "sec": 7.0,
+   "kind": "tested",
+   "note": "Car and Driver, 2011 Juke SL with front-wheel drive and the manual; no front-drive CVT car was tested"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 29,
+   "city": 28,
+   "hwy": 32,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2017 front-wheel drive"
+  },
+  "built": {
+   "count": 214821,
+   "approx": true,
+   "note": "Sold in the US, 2010–2019, including leftover cars sold after the 2017 model year"
+  },
+  "alongside": [],
+  "prev": null,
+  "next": {
+   "id": "nissan-kicks-1st-gen",
+   "name": "Nissan Kicks (first generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/nissan-juke-f15.jpg?v=034486a6",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
   "id": "nissan-kicks-1st-gen",
   "name": "Nissan Kicks (first generation)",
   "aka": [
@@ -45496,7 +45561,10 @@ const CARS_INDEX = [
   },
   "built": null,
   "alongside": [],
-  "prev": null,
+  "prev": {
+   "id": "nissan-juke-f15",
+   "name": "Nissan Juke (F15)"
+  },
   "next": {
    "id": "nissan-kicks-2nd-gen",
    "name": "Nissan Kicks (second generation)"

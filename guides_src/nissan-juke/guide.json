@@ -1,0 +1,456 @@
+{
+  "id": "nissan-juke",
+  "make": "Nissan",
+  "model": "Juke",
+  "years": "2017",
+  "byline": "Douglas James",
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "cars": [
+    "nissan-juke-f15"
+  ],
+  "shop": {
+    "cargurus": "d2072",
+    "model": "Juke"
+  },
+  "chapters": [
+    "s-sv-sl",
+    "nismo",
+    "nismo-rs",
+    "black-pearl",
+    "specs-and-hardware",
+    "recalls-and-checklist"
+  ],
+  "series": {
+    "kicks": {
+      "name": "2018 Kicks, its replacement",
+      "color": "#c9d1d9"
+    },
+    "reg": {
+      "name": "S, SV and SL",
+      "color": "#2E6E96"
+    },
+    "nis": {
+      "name": "NISMO",
+      "color": "#f0936b"
+    },
+    "rsa": {
+      "name": "NISMO RS, all-wheel drive CVT",
+      "color": "#b8441a"
+    },
+    "rsm": {
+      "name": "NISMO RS, front-wheel drive manual",
+      "color": "#e05c2a"
+    },
+    "e_regf": {
+      "name": "S, SV and SL, front-wheel drive",
+      "color": "#2E6E96"
+    },
+    "e_rega": {
+      "name": "S, SV and SL, all-wheel drive",
+      "color": "#1d4a66"
+    },
+    "e_nisf": {
+      "name": "NISMO, front-wheel drive manual",
+      "color": "#f0936b"
+    },
+    "e_nisa": {
+      "name": "NISMO, all-wheel drive CVT",
+      "color": "#d87a52"
+    },
+    "e_rsf": {
+      "name": "NISMO RS, front-wheel drive manual",
+      "color": "#e05c2a"
+    },
+    "e_rsa": {
+      "name": "NISMO RS, all-wheel drive CVT",
+      "color": "#b8441a"
+    },
+    "t11": {
+      "name": "2011 SL, front-wheel drive manual, Car and Driver",
+      "color": "#c9d1d9"
+    },
+    "t15sl": {
+      "name": "2015 SL, all-wheel drive CVT, Car and Driver",
+      "color": "#2E6E96"
+    },
+    "t13n": {
+      "name": "2013 NISMO, front-wheel drive manual, MotorWeek",
+      "color": "#f0936b"
+    },
+    "t14rs": {
+      "name": "2014 NISMO RS, manual, Car and Driver",
+      "color": "#d87a52"
+    },
+    "t15rs": {
+      "name": "2015 NISMO RS, manual, MotorTrend",
+      "color": "#e05c2a"
+    },
+    "w_sf": {
+      "name": "S, front-wheel drive",
+      "color": "#9fc0d6"
+    },
+    "w_sa": {
+      "name": "S, all-wheel drive",
+      "color": "#7aa6c4"
+    },
+    "w_vf": {
+      "name": "SV, front-wheel drive",
+      "color": "#4f86ad"
+    },
+    "w_va": {
+      "name": "SV, all-wheel drive",
+      "color": "#2E6E96"
+    },
+    "w_lf": {
+      "name": "SL, front-wheel drive",
+      "color": "#245a7c"
+    },
+    "w_la": {
+      "name": "SL, all-wheel drive",
+      "color": "#1d4a66"
+    },
+    "w_nf": {
+      "name": "NISMO, manual",
+      "color": "#f0936b"
+    },
+    "w_na": {
+      "name": "NISMO, all-wheel drive",
+      "color": "#d87a52"
+    },
+    "w_rf": {
+      "name": "NISMO RS, manual",
+      "color": "#e05c2a"
+    },
+    "w_ra": {
+      "name": "NISMO RS, all-wheel drive",
+      "color": "#b8441a"
+    }
+  },
+  "charts": {
+    "power": {
+      "n": 1,
+      "title": "188 hp was the starting point",
+      "sub": "Horsepower of the 2017 Juke by version, with the 2018 Kicks that replaced it.",
+      "source": "Nissan press kits; Consumer Reports",
+      "bars": [
+        [
+          "kicks",
+          125,
+          "125 hp"
+        ],
+        [
+          "reg",
+          188,
+          "188 hp"
+        ],
+        [
+          "nis",
+          188,
+          "188 hp"
+        ],
+        [
+          "rsa",
+          211,
+          "211 hp, 184 lb-ft"
+        ],
+        [
+          "rsm",
+          215,
+          "215 hp, 210 lb-ft"
+        ]
+      ]
+    },
+    "economy": {
+      "n": 2,
+      "title": "Small differences, worth knowing",
+      "sub": "EPA combined fuel economy in mpg for each 2017 version. All-wheel drive and the RS tune cost a little.",
+      "source": "Nissan 2017 Juke and Juke NISMO press kits",
+      "bars": [
+        [
+          "e_regf",
+          29,
+          "29 mpg"
+        ],
+        [
+          "e_rega",
+          28,
+          "28 mpg"
+        ],
+        [
+          "e_nisf",
+          29,
+          "29 mpg"
+        ],
+        [
+          "e_nisa",
+          28,
+          "28 mpg"
+        ],
+        [
+          "e_rsf",
+          28,
+          "28 mpg"
+        ],
+        [
+          "e_rsa",
+          26,
+          "26 mpg"
+        ]
+      ]
+    },
+    "zero60": {
+      "n": 3,
+      "title": "Older tests, same hardware",
+      "sub": "Seconds from 0 to 60 mph in instrumented magazine tests of earlier Jukes. We haven't found a test of a 2017 car, so treat these as a guide, not a 2017 figure.",
+      "source": "Car and Driver, MotorTrend and MotorWeek, compiled by 0-60specs",
+      "bars": [
+        [
+          "t11",
+          7.0,
+          "7.0 sec"
+        ],
+        [
+          "t15sl",
+          6.9,
+          "6.9 sec"
+        ],
+        [
+          "t13n",
+          6.9,
+          "6.9 sec"
+        ],
+        [
+          "t14rs",
+          6.7,
+          "6.7 sec"
+        ],
+        [
+          "t15rs",
+          6.4,
+          "6.4 sec"
+        ]
+      ]
+    },
+    "weight": {
+      "n": 4,
+      "title": "All-wheel drive adds up",
+      "sub": "Curb weight in pounds for each 2017 version. All-wheel drive adds about 180 to 270 lb.",
+      "source": "Nissan 2017 Juke and Juke NISMO press kits",
+      "bars": [
+        [
+          "w_sf",
+          2977,
+          "2,977 lb"
+        ],
+        [
+          "w_sa",
+          3160,
+          "3,160 lb"
+        ],
+        [
+          "w_vf",
+          3008,
+          "3,008 lb"
+        ],
+        [
+          "w_va",
+          3190,
+          "3,190 lb"
+        ],
+        [
+          "w_lf",
+          3032,
+          "3,032 lb"
+        ],
+        [
+          "w_la",
+          3214,
+          "3,214 lb"
+        ],
+        [
+          "w_nf",
+          2913,
+          "2,913 lb"
+        ],
+        [
+          "w_na",
+          3180,
+          "3,180 lb"
+        ],
+        [
+          "w_rf",
+          2981,
+          "2,981 lb"
+        ],
+        [
+          "w_ra",
+          3206,
+          "3,206 lb"
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hub-hero": {
+      "credit": "Nissan",
+      "alt": "A black 2017 Nissan Juke Black Pearl Edition in a white studio"
+    },
+    "ch1-hero": {
+      "credit": "Nissan",
+      "alt": "A yellow 2017 Nissan Juke parked by the ocean"
+    },
+    "ch1-badge": {
+      "credit": "Nissan",
+      "alt": "The SV AWD badge on the tailgate of a 2017 Nissan Juke"
+    },
+    "ch1-cabin": {
+      "credit": "Nissan",
+      "alt": "The dashboard and steering wheel of a 2017 Nissan Juke SV, in Black Pearl trim"
+    },
+    "ch2-hero": {
+      "credit": "Nissan",
+      "alt": "A black Nissan Juke NISMO with red mirrors on a mountain road"
+    },
+    "ch3-hero": {
+      "credit": "Nissan",
+      "alt": "A black Nissan Juke NISMO RS on a city street"
+    },
+    "ch4-hero": {
+      "credit": "Nissan",
+      "alt": "A 2017 Nissan Juke Black Pearl Edition with white mirrors and bumper accents"
+    },
+    "ch4-rear": {
+      "credit": "Nissan",
+      "alt": "The rear of a 2017 Nissan Juke Black Pearl Edition, with its white spoiler and bumper trim"
+    },
+    "ch4-lamp": {
+      "credit": "Nissan",
+      "alt": "The white headlight surround of a 2017 Nissan Juke Black Pearl Edition"
+    },
+    "ch4-badge": {
+      "credit": "Nissan",
+      "alt": "The Juke Black Pearl badge"
+    },
+    "ch4-console": {
+      "credit": "Nissan",
+      "alt": "The white motorcycle-style center console of a 2017 Nissan Juke Black Pearl Edition"
+    },
+    "ch4-spoiler": {
+      "credit": "Nissan",
+      "alt": "The white rear spoiler of a 2017 Nissan Juke Black Pearl Edition"
+    },
+    "ch4-wheel": {
+      "credit": "Nissan",
+      "alt": "The gloss-black 17-inch wheel of a 2017 Nissan Juke Black Pearl Edition"
+    },
+    "ch5-hero": {
+      "credit": "Nissan",
+      "alt": "The 1.6-liter turbocharged engine of a 2013 Nissan Juke, the same engine family as the 2017 car"
+    },
+    "ch5-shifter": {
+      "credit": "Nissan",
+      "alt": "The CVT selector and I-CON controls of a 2013 Nissan Juke"
+    },
+    "ch5-early": {
+      "credit": "Nissan",
+      "alt": "A gray 2012 Nissan Juke with the original front styling, on a rocky beach"
+    },
+    "ch6-hero": {
+      "credit": "Nissan",
+      "alt": "A yellow 2013 Nissan Juke driving on a desert road"
+    },
+    "ch6-red": {
+      "credit": "Nissan",
+      "alt": "A red 2014 Nissan Juke parked under a bridge"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard: 2017 Nissan Juke S, SV and SL with front-wheel drive scores 6.7 out of 10"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard: 2017 Nissan Juke S, SV and SL with all-wheel drive scores 6.6 out of 10"
+    },
+    "score-3": {
+      "alt": "Carveyance scorecard: 2017 Nissan Juke NISMO with front-wheel drive and the manual scores 7.0 out of 10"
+    },
+    "score-4": {
+      "alt": "Carveyance scorecard: 2017 Nissan Juke NISMO with all-wheel drive and the CVT scores 6.7 out of 10"
+    },
+    "score-5": {
+      "alt": "Carveyance scorecard: 2017 Nissan Juke NISMO RS with front-wheel drive and the manual scores 7.1 out of 10"
+    },
+    "score-6": {
+      "alt": "Carveyance scorecard: 2017 Nissan Juke NISMO RS with all-wheel drive and the CVT scores 6.7 out of 10"
+    }
+  },
+  "find": {
+    "picker": [
+      {
+        "model": "Juke S, SV or SL",
+        "years": "2017",
+        "ch": "s-sv-sl"
+      },
+      {
+        "model": "Juke NISMO",
+        "years": "2017",
+        "ch": "nismo"
+      },
+      {
+        "model": "Juke NISMO RS",
+        "years": "2017",
+        "ch": "nismo-rs"
+      },
+      {
+        "model": "Juke Black Pearl Edition",
+        "years": "2017",
+        "ch": "black-pearl"
+      }
+    ],
+    "terms": {
+      "": [
+        "Nissan Juke",
+        "Juke",
+        "F15",
+        "2017 Juke"
+      ],
+      "s-sv-sl": [
+        "Juke S",
+        "Juke SV",
+        "Juke SL",
+        "I-CON",
+        "Around View Monitor",
+        "torque vectoring"
+      ],
+      "nismo": [
+        "Juke NISMO",
+        "NISMO manual",
+        "NISMO AWD"
+      ],
+      "nismo-rs": [
+        "Juke NISMO RS",
+        "NISMO RS",
+        "Recaro",
+        "limited-slip differential"
+      ],
+      "black-pearl": [
+        "Black Pearl",
+        "Black Pearl Edition",
+        "280Z Black Pearl"
+      ],
+      "specs-and-hardware": [
+        "Juke specs",
+        "MR16DDT",
+        "curb weight",
+        "Juke mpg",
+        "Juke horsepower"
+      ],
+      "recalls-and-checklist": [
+        "Juke CVT",
+        "CVT warranty extension",
+        "18V086",
+        "NTB20-091",
+        "Juke recall"
+      ]
+    }
+  }
+}

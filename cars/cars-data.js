@@ -26811,6 +26811,66 @@ const CARS_INDEX = [
   }
  },
  {
+  "id": "nissan-ariya",
+  "name": "Nissan Ariya",
+  "aka": [
+   "Ariya",
+   "FE0",
+   "Ariya e-4ORCE"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Japan)",
+  "years": "2023–2025 (US)",
+  "start": 2023,
+  "body": "5-door electric crossover",
+  "engine": "1 or 2 externally excited synchronous motors; 63 or 87 kWh usable battery",
+  "country": "Japan",
+  "quick": "Nissan's second electric car: a quiet, beautifully finished crossover with a liquid-cooled battery, sold new in the US for just 3 model years.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or e-4ORCE all-wheel drive",
+  "gearbox": "Single-speed reduction gear",
+  "specsFor": "2024 Ariya Evolve+ FWD, 87 kWh",
+  "guide": {
+   "url": "/fitdrive/guides/nissan-ariya/",
+   "title": "The Nissan Ariya Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 238,
+  "kg": 2090,
+  "kgNote": "Curb, Evolve+ FWD",
+  "lbs": 4608,
+  "z60": {
+   "sec": 7.5,
+   "kind": "tested",
+   "note": "Car and Driver, 2023 Empower+ FWD, the same 238-hp drivetrain"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 98,
+   "city": null,
+   "hwy": null,
+   "unit": "MPGe",
+   "kind": "epa",
+   "note": "EPA combined; 289-mile EPA range"
+  },
+  "built": {
+   "count": 48369,
+   "approx": true,
+   "note": "Sold in the US, 2022–2025 (201 in 2022, 13,464 in 2023, 19,798 in 2024, 14,906 in 2025)"
+  },
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-ariya.jpg?v=ba57e4b5",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
   "id": "nissan-leaf-ze0",
   "name": "Nissan Leaf (first generation)",
   "aka": [

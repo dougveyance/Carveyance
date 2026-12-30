@@ -38389,6 +38389,245 @@ const CARS = [
     ]
   },
   {
+    "id": "nissan-ariya",
+    "family": null,
+    "name": "Nissan Ariya",
+    "aka": [
+      "Ariya",
+      "FE0",
+      "Ariya e-4ORCE"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Japan)",
+    "country": "Japan",
+    "years": "2023–2025 (US)",
+    "start": 2023,
+    "end": 2025,
+    "shop": null,
+    "body": "5-door electric crossover",
+    "engine": "1 or 2 externally excited synchronous motors; 63 or 87 kWh usable battery",
+    "drive": "Front-wheel drive or e-4ORCE all-wheel drive",
+    "gearbox": "Single-speed reduction gear",
+    "specsFor": "2024 Ariya Evolve+ FWD, 87 kWh",
+    "power": {
+      "hp": 238,
+      "note": "Single front motor with 221 lb-ft; e-4ORCE versions made 335 or 389 hp",
+      "src": "https://usa.nissannews.com/en-US/releases/2024-nissan-ariya-press-kit"
+    },
+    "weight": {
+      "kg": 2090,
+      "lb": 4608,
+      "note": "Curb, Evolve+ FWD",
+      "src": "https://usa.nissannews.com/en-US/releases/2024-nissan-ariya-press-kit"
+    },
+    "zero60": {
+      "sec": 7.5,
+      "kind": "tested",
+      "note": "Car and Driver, 2023 Empower+ FWD, the same 238-hp drivetrain",
+      "src": "https://www.0-60specs.com/nissan/ariya-0-60-times"
+    },
+    "top": {
+      "na": "Nissan didn't publish a US figure"
+    },
+    "mpg": {
+      "combined": 98,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "EPA combined; 289-mile EPA range",
+      "src": "https://insideevs.com/news/722025/2024-nissan-ariya-epa-range-consumption-price/"
+    },
+    "built": {
+      "count": 48369,
+      "approx": true,
+      "note": "Sold in the US, 2022–2025 (201 in 2022, 13,464 in 2023, 19,798 in 2024, 14,906 in 2025)",
+      "src": "https://cleantechnica.com/2026/01/05/nissans-us-electric-vehicle-sales-absolutely-crash/"
+    },
+    "versions": [
+      {
+        "name": "Engage FWD, 63 kWh",
+        "detail": "The entry Ariya, sold 2023–2025. Listed at $43,190 for 2023, about $49,400 in 2026 money, and $39,590 for 2024",
+        "power": {
+          "hp": 214,
+          "note": "Single front motor with 221 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/2024-nissan-ariya-press-kit"
+        },
+        "weight": {
+          "kg": 1961,
+          "lb": 4323,
+          "note": "Curb, Engage FWD",
+          "src": "https://usa.nissannews.com/en-US/releases/2024-nissan-ariya-press-kit"
+        },
+        "zero60": {
+          "na": "No instrumented test found; Nissan quoted 7.2 sec for its single-motor cars"
+        },
+        "mpg": {
+          "combined": 101,
+          "unit": "MPGe",
+          "kind": "epa",
+          "note": "EPA combined; 216-mile EPA range",
+          "src": "https://insideevs.com/news/722025/2024-nissan-ariya-epa-range-consumption-price/"
+        }
+      },
+      {
+        "name": "Engage e-4ORCE, 63 kWh",
+        "detail": "Small battery with dual-motor all-wheel drive, 2023–2025. The shortest-range US Ariya",
+        "power": {
+          "hp": 335,
+          "note": "Dual motors with 413 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/2024-nissan-ariya-press-kit"
+        },
+        "weight": {
+          "kg": 2090,
+          "lb": 4608,
+          "note": "Curb, Engage e-4ORCE",
+          "src": "https://usa.nissannews.com/en-US/releases/2024-nissan-ariya-press-kit"
+        },
+        "zero60": {
+          "na": "No instrumented test found for the 335-hp version"
+        },
+        "mpg": {
+          "combined": 95,
+          "unit": "MPGe",
+          "kind": "epa",
+          "note": "EPA combined; 205-mile EPA range",
+          "src": "https://insideevs.com/news/722025/2024-nissan-ariya-epa-range-consumption-price/"
+        }
+      },
+      {
+        "name": "Venture+ FWD, 87 kWh",
+        "detail": "The range specialist of 2023–2024, with plainer equipment. Listed at $41,190 for 2024, about $43,900 today",
+        "power": {
+          "hp": 238,
+          "note": "Single front motor with 221 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/2024-nissan-ariya-press-kit"
+        },
+        "weight": {
+          "kg": 2054,
+          "lb": 4528,
+          "note": "Curb, Venture+",
+          "src": "https://usa.nissannews.com/en-US/releases/2024-nissan-ariya-press-kit"
+        },
+        "zero60": {
+          "sec": 7.5,
+          "kind": "tested",
+          "note": "Car and Driver's figure for a 2023 Empower+ with the same motor; the lighter Venture+ wasn't tested",
+          "src": "https://www.0-60specs.com/nissan/ariya-0-60-times"
+        },
+        "mpg": {
+          "combined": 103,
+          "unit": "MPGe",
+          "kind": "epa",
+          "note": "EPA combined; 304-mile EPA range",
+          "src": "https://insideevs.com/news/722025/2024-nissan-ariya-epa-range-consumption-price/"
+        }
+      },
+      {
+        "name": "Evolve+, Empower+ and Premiere FWD, 87 kWh",
+        "detail": "Long-range front-drivers with more equipment. The Evolve+ ran 2023–2025, the Empower+ 2023–2024 and the Premiere launch edition 2023 only",
+        "power": {
+          "hp": 238,
+          "note": "Single front motor with 221 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/2024-nissan-ariya-press-kit"
+        },
+        "weight": {
+          "kg": 2090,
+          "lb": 4608,
+          "note": "Curb, Evolve+ and Empower+ FWD",
+          "src": "https://usa.nissannews.com/en-US/releases/2024-nissan-ariya-press-kit"
+        },
+        "zero60": {
+          "sec": 7.5,
+          "kind": "tested",
+          "note": "Car and Driver, 2023 Empower+",
+          "src": "https://www.0-60specs.com/nissan/ariya-0-60-times"
+        },
+        "mpg": {
+          "combined": 98,
+          "unit": "MPGe",
+          "kind": "epa",
+          "note": "EPA combined; 289-mile EPA range",
+          "src": "https://insideevs.com/news/722025/2024-nissan-ariya-epa-range-consumption-price/"
+        }
+      },
+      {
+        "name": "Engage+ and Evolve+ e-4ORCE, 87 kWh",
+        "detail": "Long-range battery with dual-motor all-wheel drive, 2023–2025. Rated to tow 1,500 lb",
+        "power": {
+          "hp": 389,
+          "note": "Dual motors with 442 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/2024-nissan-ariya-press-kit"
+        },
+        "weight": {
+          "kg": 2222,
+          "lb": 4899,
+          "note": "Curb, Engage+ and Evolve+ e-4ORCE",
+          "src": "https://usa.nissannews.com/en-US/releases/2024-nissan-ariya-press-kit"
+        },
+        "zero60": {
+          "sec": 5.0,
+          "kind": "tested",
+          "note": "Car and Driver's figure for a heavier 2023 Platinum+ with the same drivetrain",
+          "src": "https://autos.yahoo.com/2023-nissan-ariya-e-4orce-120000961.html"
+        },
+        "mpg": {
+          "combined": 92,
+          "unit": "MPGe",
+          "kind": "epa",
+          "note": "EPA combined; 272-mile EPA range",
+          "src": "https://insideevs.com/news/722025/2024-nissan-ariya-epa-range-consumption-price/"
+        }
+      },
+      {
+        "name": "Platinum+ e-4ORCE, 87 kWh",
+        "detail": "The luxury Ariya, 2023–2025, with Nappa leather, Bose audio and ProPILOT Assist 2.0. 257 EPA miles and 87 MPGe on the optional 20-inch wheels",
+        "power": {
+          "hp": 389,
+          "note": "Dual motors with 442 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/2024-nissan-ariya-press-kit"
+        },
+        "weight": {
+          "kg": 2294,
+          "lb": 5057,
+          "note": "Curb, 19-inch wheels. Nissan's 2024 table printed 5,507 lb, but its axle weights sum to 5,057",
+          "src": "https://usa.nissannews.com/en-US/releases/2024-nissan-ariya-press-kit"
+        },
+        "zero60": {
+          "sec": 5.0,
+          "kind": "tested",
+          "note": "Car and Driver, 2023 Platinum+ on 20-inch wheels",
+          "src": "https://autos.yahoo.com/2023-nissan-ariya-e-4orce-120000961.html"
+        },
+        "mpg": {
+          "combined": 90,
+          "unit": "MPGe",
+          "kind": "epa",
+          "note": "EPA combined on 19-inch wheels; 267-mile EPA range",
+          "src": "https://insideevs.com/news/722025/2024-nissan-ariya-epa-range-consumption-price/"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "quick": "Nissan's second electric car: a quiet, beautifully finished crossover with a liquid-cooled battery, sold new in the US for just 3 model years.",
+    "story": [
+      "The Ariya was meant to follow the Leaf with a more sophisticated electric car: a crossover with a liquid-cooled battery, a CCS1 fast-charging port and available dual-motor e-4ORCE all-wheel drive. Chip shortages pushed its US launch back from 2021, and the first front-drive cars reached customers at the end of 2022 as 2023 models, with the e-4ORCE versions following in March 2023. It came with a 63- or 87-kWh usable battery and 214 to 389 hp.",
+      "Nissan cut prices by up to $6,000, about $6,400 in 2026 money, for 2024, and sold 19,798 Ariyas in the US that year. Selected 2023 cars were covered by 4 federal recalls, including an inverter software fix for 9,813 cars. In September 2025, Nissan paused US production after the 2025 model year to focus on the new Leaf, though the Ariya continues in Canada and other markets. The gray car in the photo is a 2024 model."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A gray 2024 Nissan Ariya"
+    },
+    "guide": {
+      "url": "/fitdrive/guides/nissan-ariya/",
+      "title": "The Nissan Ariya Buyer's Guide",
+      "blurb": "Every 2023 to 2025 US Ariya, which battery and trim to buy, charging, the 2023 recalls and what to check before buying."
+    },
+    "match": [
+      "Nissan Ariya"
+    ]
+  },
+  {
     "id": "nissan-leaf-ze0",
     "family": null,
     "name": "Nissan Leaf (first generation)",

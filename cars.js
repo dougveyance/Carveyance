@@ -78046,7 +78046,10 @@ const CARS = [
     "id": "nissan-xterra-wd22",
     "family": null,
     "name": "Nissan Xterra (first generation)",
-    "aka": ["Nissan Paladin", "Nissan Roniz"],
+    "aka": [
+      "Nissan Paladin",
+      "Nissan Roniz"
+    ],
     "make": "Nissan",
     "maker": "Nissan Motor Company (Smyrna, Tennessee)",
     "country": "Japan / United States",
@@ -78058,47 +78061,155 @@ const CARS = [
     "engine": "3.3-liter V6",
     "drive": "Rear-wheel drive or part-time 4WD",
     "gearbox": "5-speed manual or 4-speed automatic",
-    "specsFor": "2003 Xterra SE 4WD",
+    "specsFor": "2003–2004 Xterra SE 4WD, automatic",
     "power": {
       "hp": 180,
-      "note": "VG33E. 170 hp in 2000–2001, raised to 180 for 2002",
-      "src": "https://www.kbb.com/nissan/xterra/2003/specs"
+      "note": "VG33E with 202 lb-ft. 170 hp from 2000 to 2002, raised to 180 for 2003; the supercharged version made 210",
+      "src": "https://nissannews.com/en-US/nissan/usa/channels/Xterra-Press-Kits/presskits/2003-nissan-xterra"
     },
     "weight": {
       "kg": 1885,
       "lb": 4156,
-      "note": "Curb, 2003 automatic",
-      "src": "https://www.kbb.com/nissan/xterra/2003/specs"
+      "note": "Curb, 2003 4WD automatic",
+      "src": "https://www.edmunds.com/nissan/xterra/2003/features-specs"
     },
     "zero60": {
-      "na": "No instrumented test sourced for this generation"
+      "na": "No instrumented test of the 180-hp V6 sourced; Car and Driver timed a 170-hp 2000 SE 4x4 manual at 10.4 sec"
     },
     "top": {
       "na": "Nissan hasn't published one"
     },
     "mpg": {
-      "na": "No EPA rating sourced for this generation"
+      "combined": 16,
+      "city": 14,
+      "hwy": 19,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2003 V6 4WD (via MPGBuddy)",
+      "src": "https://mpgbuddy.com/cars/nissan/xterra-v6-4wd/2003"
     },
     "built": {
-      "na": "No US or worldwide production total sourced for this generation"
+      "na": "No complete US or worldwide total sourced; Nissan sold 88,578 Xterras in the US in 2000",
+      "src": "https://wardsauto.com/nissan/nissan-xterra-on-way-out-"
     },
     "versions": [
       {
-        "name": "2.4 four",
-        "detail": "KA24DE, 143 hp and 154 lb-ft, 5-speed manual and rear-wheel drive only",
+        "name": "3.3 V6, 2003–2004",
+        "detail": "The core Xterra: XE or SE, 2WD or part-time 4WD, 5-speed manual or 4-speed automatic. A 2003 SE 4WD automatic listed at $26,999",
         "power": {
-          "hp": 143,
-          "note": "With 154 lb-ft",
-          "src": "https://grokipedia.com/page/Nissan_Xterra"
+          "hp": 180,
+          "note": "With 202 lb-ft",
+          "src": "https://nissannews.com/en-US/nissan/usa/channels/Xterra-Press-Kits/presskits/2003-nissan-xterra"
+        },
+        "weight": {
+          "kg": 1885,
+          "lb": 4156,
+          "note": "Curb, 2003 4WD automatic",
+          "src": "https://www.edmunds.com/nissan/xterra/2003/features-specs"
+        },
+        "zero60": {
+          "na": "No instrumented test of the 180-hp V6 sourced"
+        },
+        "top": {
+          "na": "Nissan hasn't published one"
+        },
+        "mpg": {
+          "combined": 16,
+          "city": 14,
+          "hwy": 19,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2003 V6 4WD (via MPGBuddy)",
+          "src": "https://mpgbuddy.com/cars/nissan/xterra-v6-4wd/2003"
         }
       },
       {
-        "name": "SE S/C",
-        "detail": "Supercharged 3.3 V6, the quickest first-generation Xterra sold here",
+        "name": "3.3 V6, 2000–2002",
+        "detail": "The launch V6, with 170 hp until Nissan added 10 for 2003",
+        "power": {
+          "hp": 170,
+          "note": "With 200 lb-ft",
+          "src": "https://www.cargurus.com/research/2001-Nissan-Xterra-c3016"
+        },
+        "weight": {
+          "kg": 1851,
+          "lb": 4080,
+          "note": "2000 SE 4x4, as tested (via 0-60specs)",
+          "src": "https://www.0-60specs.com/nissan/xterra-0-60-times"
+        },
+        "zero60": {
+          "sec": 10.4,
+          "kind": "tested",
+          "note": "Car and Driver, 2000 Xterra SE 4x4, manual",
+          "src": "https://www.0-60specs.com/nissan/xterra-0-60-times"
+        },
+        "top": {
+          "na": "Nissan hasn't published one"
+        },
+        "mpg": {
+          "combined": 16,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA combined, 2000 V6 2WD (via MPGBuddy)",
+          "src": "https://mpgbuddy.com/cars/nissan/xterra-v6-2wd/2003"
+        }
+      },
+      {
+        "name": "Supercharged 3.3 V6, 2002–2004",
+        "detail": "The quickest first-generation Xterra, shared with the Frontier S/C and requiring premium fuel. A 2003 SE S/C 4WD listed at $27,999",
         "power": {
           "hp": 210,
-          "note": "Supercharged VG33ER",
-          "src": "https://www.kbb.com/nissan/xterra/2003/specs"
+          "note": "With 246 lb-ft",
+          "src": "https://nissannews.com/en-US/nissan/usa/channels/Xterra-Press-Kits/presskits/2003-nissan-xterra"
+        },
+        "weight": {
+          "kg": 1905,
+          "lb": 4200,
+          "note": "Curb, 2003 SE S/C 4WD",
+          "src": "https://www.kbb.com/nissan/xterra/2003/se-s-c-sport-utility-4d"
+        },
+        "zero60": {
+          "na": "No instrumented test sourced for this version"
+        },
+        "top": {
+          "na": "Nissan hasn't published one"
+        },
+        "mpg": {
+          "combined": 15,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA combined, 2003 SE S/C 2WD automatic (via Edmunds)",
+          "src": "https://www.edmunds.com/nissan/xterra/2003/st-100155727/features-specs"
+        }
+      },
+      {
+        "name": "2.4 four, 2000–2004",
+        "detail": "The entry XE: KA24DE 4-cylinder, 5-speed manual and rear-wheel drive only. It listed at $17,999",
+        "power": {
+          "hp": 143,
+          "note": "With 154 lb-ft",
+          "src": "https://www.cars.com/research/nissan-xterra-2001/specs"
+        },
+        "weight": {
+          "kg": 1589,
+          "lb": 3504,
+          "note": "Curb, 2001 XE 4-cylinder",
+          "src": "https://www.edmunds.com/nissan/xterra/2001/suv/st-100001614/features-specs"
+        },
+        "zero60": {
+          "na": "No instrumented test sourced for this version"
+        },
+        "top": {
+          "na": "Nissan hasn't published one"
+        },
+        "mpg": {
+          "combined": 19,
+          "city": 17,
+          "hwy": 22,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2001 XE 4-cylinder (via Edmunds)",
+          "src": "https://www.edmunds.com/nissan/xterra/2001/suv/st-100001614/features-specs"
         }
       }
     ],
@@ -78109,8 +78220,8 @@ const CARS = [
     },
     "quick": "A compact SUV built on the Frontier pickup, sold on roof racks and a stepped roofline rather than on refinement.",
     "story": [
-      "Nissan put the Xterra on sale in April 1999 as a 2000 model, built at Smyrna, Tennessee and sharing its platform and most of its bodywork forward of the front doors with the D22 Frontier pickup. The pitch was equipment rather than polish: a first-aid kit in the tailgate, a roof rack with its own storage basket, and a stepped roof that existed to give rear passengers headroom under it.",
-      "The base car used a 143-hp 2.4-liter four with a manual gearbox and rear-wheel drive. Most buyers took the 3.3-liter V6, which made 170 hp at launch and 180 from 2002, and a supercharged SE S/C arrived with 210. The last 2004 cars were built in January 2005."
+      "Nissan launched the Xterra as a 2000 model, built at Smyrna, Tennessee, and sharing its platform and most of its bodywork forward of the front doors with the D22 Frontier pickup. The pitch was equipment rather than polish: a first-aid kit in the tailgate, a roof rack with its own storage basket, and a stepped roof that existed to give rear passengers headroom under it.",
+      "The base XE used a 143-hp 2.4-liter four with a manual gearbox and rear-wheel drive. Most buyers took the 3.3-liter V6, which made 170 hp at launch and 180 from 2003, and a 210-hp supercharged version arrived for 2002. Nissan sold 88,578 in the US in 2000 alone."
     ],
     "articles": [],
     "photo": {
@@ -78124,9 +78235,12 @@ const CARS = [
     "id": "nissan-xterra-n50",
     "family": null,
     "name": "Nissan Xterra (second generation)",
-    "aka": ["Xterra PRO-4X"],
+    "aka": [
+      "Xterra PRO-4X",
+      "Xterra Off-Road"
+    ],
     "make": "Nissan",
-    "maker": "Nissan Motor Company (Canton, Mississippi)",
+    "maker": "Nissan (Smyrna, Tennessee, and Canton, Mississippi)",
     "country": "Japan / United States",
     "years": "2005–2015",
     "start": 2005,
@@ -78136,51 +78250,131 @@ const CARS = [
     "engine": "4.0-liter V6",
     "drive": "Rear-wheel drive or part-time 4WD",
     "gearbox": "6-speed manual or 5-speed automatic",
-    "specsFor": "2008–2015 Xterra 4x4",
+    "specsFor": "2015 Xterra PRO-4X 4x4, automatic",
     "power": {
       "hp": 261,
-      "note": "VQ40DE, with 281 lb-ft. Rated 265 hp from 2005 to 2007 under the older test method",
-      "src": "https://www.auto-data.net/en/nissan-xterra-ii-facelift-2008-4.0-v6-261hp-4x4-45615"
+      "note": "VQ40DE with 281 lb-ft. Rated 265 hp from 2005 to 2007",
+      "src": "https://usa.nissannews.com:443/en-US/releases/release-1e794aeb627440178449733116d9f057-us-2015-nissan-xterra-press-kit"
     },
     "weight": {
-      "kg": 1977,
-      "lb": 4359,
-      "note": "Curb, 4x4. The range ran to 4,414 lb by equipment",
-      "src": "https://www.auto-data.net/en/nissan-xterra-ii-facelift-2008-4.0-v6-261hp-4x4-45615"
+      "kg": 2009,
+      "lb": 4429,
+      "note": "Curb, 2015 PRO-4X automatic",
+      "src": "https://www.kbb.com/nissan/xterra/2015/specs/"
     },
     "zero60": {
-      "na": "No instrumented test sourced for this generation"
+      "na": "No instrumented test of a PRO-4X sourced; Car and Driver timed a 2006 Off-Road manual at 7.0 sec"
     },
     "top": {
       "na": "Nissan hasn't published one"
     },
     "mpg": {
-      "na": "No EPA rating sourced for this generation"
+      "combined": 17,
+      "city": 15,
+      "hwy": 20,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2015 4WD, manual or automatic",
+      "src": "https://www.fueleconomy.gov/feg/bymodel/2015_Nissan_Xterra.shtml"
     },
     "built": {
-      "na": "No US or worldwide production total sourced for this generation"
+      "count": 339566,
+      "approx": true,
+      "note": "Sold in the US, 2005–2017, including leftovers; the 2005 figure includes some last first-generation cars",
+      "src": "https://carsalesbase.com/us-nissan-x-terra/"
     },
     "versions": [
       {
-        "name": "2005–2007",
-        "detail": "Same VQ40DE, rated 265 hp before the SAE test method changed",
+        "name": "PRO-4X, 2011–2015",
+        "detail": "The off-road grade, called Off-Road until 2010: Bilstein shocks, a locking rear differential, skid plates for the oil pan, fuel tank and transfer case, and off-road lights on the roof rack. 4x4 only, with a 6-speed manual or 5-speed automatic. A 2015 automatic listed at $31,640, about $44,700 in 2026 money",
         "power": {
-          "hp": 265,
+          "hp": 261,
           "note": "With 281 lb-ft",
-          "src": "https://www.auto-data.net/en/nissan-xterra-ii-4.0-v6-265hp-45609"
+          "src": "https://usa.nissannews.com:443/en-US/releases/release-1e794aeb627440178449733116d9f057-us-2015-nissan-xterra-press-kit"
         },
         "weight": {
-          "kg": 1978,
-          "lb": 4361,
-          "note": "Curb, 2005 4x4",
-          "src": "https://www.auto-data.net/en/nissan-xterra-ii-4.0-v6-265hp-4x4-45611"
+          "kg": 2009,
+          "lb": 4429,
+          "note": "Curb, 2015 automatic; the manual was 4,413 lb",
+          "src": "https://www.kbb.com/nissan/xterra/2015/specs/"
+        },
+        "zero60": {
+          "na": "No instrumented test of a PRO-4X sourced; Car and Driver timed a 2006 Off-Road manual at 7.0 sec"
+        },
+        "top": {
+          "na": "Nissan hasn't published one"
+        },
+        "mpg": {
+          "combined": 17,
+          "city": 15,
+          "hwy": 20,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2015 4WD, manual or automatic",
+          "src": "https://www.fueleconomy.gov/feg/bymodel/2015_Nissan_Xterra.shtml"
         }
       },
       {
-        "name": "PRO-4X",
-        "detail": "The off-road grade: a locking rear differential, skid plates and Bilstein dampers",
+        "name": "X and S, 2011–2015",
+        "detail": "The regular Xterras, with 2WD or 4WD and a manual or automatic. A 2015 X 4x2 listed at $23,660, about $33,400 today; 4x4 versions weighed up to about 4,360 lb",
         "power": {
-          "na": "No separate output figure; same 4.0 V6 as the rest of the range"
+          "hp": 261,
+          "note": "With 281 lb-ft",
+          "src": "https://usa.nissannews.com:443/en-US/releases/release-1e794aeb627440178449733116d9f057-us-2015-nissan-xterra-press-kit"
+        },
+        "weight": {
+          "kg": 1878,
+          "lb": 4140,
+          "note": "Curb, 2015 X 4x2",
+          "src": "https://www.iseecars.com/car/nissan-xterra-specs"
+        },
+        "zero60": {
+          "na": "No test of a 2011–2015 X or S sourced; MotorTrend timed a 2008 Off-Road automatic at 7.4 sec"
+        },
+        "top": {
+          "na": "Nissan hasn't published one"
+        },
+        "mpg": {
+          "combined": 18,
+          "city": 16,
+          "hwy": 22,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2015 2WD automatic; 4WD versions were rated 15/20/17",
+          "src": "https://www.fueleconomy.gov/feg/bymodel/2015_Nissan_Xterra.shtml"
+        }
+      },
+      {
+        "name": "2005–2010",
+        "detail": "The original second-generation car, in X, S, SE and Off-Road trims, facelifted for 2009 with standard side airbags. Rated 265 hp until 2007 and 261 from 2008 under the new SAE test",
+        "power": {
+          "hp": 265,
+          "note": "2005–2007, with 284 lb-ft; 261 hp and 281 lb-ft from 2008",
+          "src": "https://www.0-60specs.com/nissan/xterra-0-60-times"
+        },
+        "weight": {
+          "kg": 1969,
+          "lb": 4340,
+          "note": "2006 Off-Road 4x4, as tested (via 0-60specs)",
+          "src": "https://www.0-60specs.com/nissan/xterra-0-60-times"
+        },
+        "zero60": {
+          "sec": 7.0,
+          "kind": "tested",
+          "note": "Car and Driver, 2006 Off-Road 4x4, manual; MotorTrend timed automatics at 7.4 sec",
+          "src": "https://www.0-60specs.com/nissan/xterra-0-60-times"
+        },
+        "top": {
+          "na": "Nissan hasn't published one"
+        },
+        "mpg": {
+          "combined": 17,
+          "city": 16,
+          "hwy": 20,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2008 4WD manual (via MPGBuddy); the automatic was rated 14/20",
+          "src": "https://mpgbuddy.com/cars/nissan/xterra-4wd/2008"
         }
       }
     ],
@@ -78188,16 +78382,19 @@ const CARS = [
       "name": "Nissan Xterra (first generation)",
       "id": "nissan-xterra-wd22"
     },
-    "successor": null,
-    "quick": "The body-on-frame compact SUV that outlived the fashion for them, discontinued in 2015 with its live rear axle and 4.0-liter V6 intact.",
+    "successor": {
+      "name": "Nissan Xterra (next generation, announced)",
+      "id": null
+    },
+    "quick": "The body-on-frame compact SUV that outlived the fashion for them: a 261-hp 4.0-liter V6, a live rear axle, a manual to the end and, in PRO-4X form, a locking rear differential.",
     "story": [
-      "The 2005 Xterra was redesigned alongside the Frontier it was built on, moving to Nissan's F-Alpha platform and to Canton, Mississippi. The 4.0-liter VQ40DE V6 replaced the 3.3 and brought 265 hp, restated as 261 when the SAE changed its test method for 2008. A six-speed manual stayed on the order sheet to the end, which by the 2010s almost nothing else in the class offered.",
-      "Nissan facelifted it for 2009 and then left it largely alone. By the middle of the decade the compact SUV market had moved to car-based crossovers that rode better and used less fuel, and the Xterra had neither. Nissan built the last one in August 2015 and did not replace it."
+      "The 2005 Xterra was redesigned alongside the Frontier it was built on, moving to Nissan's F-Alpha platform. The 4.0-liter VQ40DE V6 replaced the 3.3 and brought 265 hp, restated as 261 when the SAE changed its test method for 2008, and Car and Driver ran a 2006 Off-Road to 60 mph in 7.0 seconds. A 6-speed manual stayed on the order sheet to the end, which by the 2010s almost nothing else in the class offered.",
+      "Nissan facelifted it for 2009, renamed the Off-Road the PRO-4X for 2011 and then left it largely alone. US sales fell from 73,447 in 2005 to 10,672 in 2015 as buyers moved to car-based crossovers, and the 2015 model was the last. Nissan has since confirmed a new body-on-frame Xterra, to be built at Canton, Mississippi, alongside the next Frontier."
     ],
     "articles": [],
     "photo": {
       "credit": "Nissan",
-      "caption": "A 2015 Nissan Xterra, the final model year"
+      "caption": "A 2015 Nissan Xterra PRO-4X, with its rack-mounted off-road lights"
     },
     "guide": null,
     "match": []

@@ -1,0 +1,570 @@
+{
+  "id": "nissan-ariya",
+  "make": "Nissan",
+  "model": "Ariya",
+  "years": "2023–2025",
+  "byline": "Douglas James",
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "cars": [
+    "nissan-ariya"
+  ],
+  "shop": {
+    "cargurus": "d3216",
+    "model": "Ariya"
+  },
+  "chapters": [
+    "engage-63-kwh",
+    "long-range-fwd",
+    "long-range-e-4orce",
+    "platinum-plus",
+    "year-by-year",
+    "trim-decoder",
+    "charging-and-battery",
+    "recalls-and-checklist"
+  ],
+  "series": {
+    "r1": {
+      "name": "Engage FWD, 63 kWh",
+      "color": "#9aa5b1"
+    },
+    "r2": {
+      "name": "Engage e-4ORCE, 63 kWh",
+      "color": "#5b7f99"
+    },
+    "r3": {
+      "name": "Venture+ FWD, 2023–2024",
+      "color": "#1d4a66"
+    },
+    "r4": {
+      "name": "Evolve+, Empower+ and Premiere FWD",
+      "color": "#2E6E96"
+    },
+    "r5": {
+      "name": "Engage+ and Evolve+ e-4ORCE",
+      "color": "#7fa6c2"
+    },
+    "r6": {
+      "name": "Platinum+ e-4ORCE, 19-inch wheels",
+      "color": "#e05c2a"
+    },
+    "r7": {
+      "name": "Platinum+ e-4ORCE, 20-inch wheels",
+      "color": "#f0936b"
+    },
+    "p1": {
+      "name": "63 kWh FWD",
+      "color": "#9aa5b1"
+    },
+    "p2": {
+      "name": "87 kWh FWD",
+      "color": "#2E6E96"
+    },
+    "p3": {
+      "name": "63 kWh e-4ORCE",
+      "color": "#5b7f99"
+    },
+    "p4": {
+      "name": "87 kWh e-4ORCE",
+      "color": "#e05c2a"
+    },
+    "e23": {
+      "name": "2023 Engage FWD",
+      "color": "#9aa5b1"
+    },
+    "e24": {
+      "name": "2024 Engage FWD",
+      "color": "#9aa5b1"
+    },
+    "e25": {
+      "name": "2025 Engage FWD",
+      "color": "#9aa5b1"
+    },
+    "v23": {
+      "name": "2023 Evolve+ FWD",
+      "color": "#2E6E96"
+    },
+    "v24": {
+      "name": "2024 Evolve+ FWD",
+      "color": "#2E6E96"
+    },
+    "v25": {
+      "name": "2025 Evolve+ FWD",
+      "color": "#2E6E96"
+    },
+    "t23": {
+      "name": "2023 Platinum+ e-4ORCE",
+      "color": "#e05c2a"
+    },
+    "t24": {
+      "name": "2024 Platinum+ e-4ORCE",
+      "color": "#e05c2a"
+    },
+    "t25": {
+      "name": "2025 Platinum+ e-4ORCE",
+      "color": "#e05c2a"
+    },
+    "h1": {
+      "name": "Empower+ FWD, EPA rating",
+      "color": "#9aa5b1"
+    },
+    "h2": {
+      "name": "Empower+ FWD, Car and Driver at 75 mph",
+      "color": "#2E6E96"
+    },
+    "h3": {
+      "name": "Platinum+ 20-inch, EPA rating",
+      "color": "#f0936b"
+    },
+    "h4": {
+      "name": "Platinum+ 20-inch, Consumer Reports at 70 mph",
+      "color": "#e05c2a"
+    },
+    "h5": {
+      "name": "Platinum+ 20-inch, Car and Driver at 75 mph",
+      "color": "#1d4a66"
+    },
+    "c1": {
+      "name": "23V657, inverter software",
+      "color": "#e05c2a"
+    },
+    "c2": {
+      "name": "24V560, inverter follow-up",
+      "color": "#f0936b"
+    },
+    "c3": {
+      "name": "23V131, steering-wheel bolt",
+      "color": "#2E6E96"
+    },
+    "c4": {
+      "name": "24V391, front motor",
+      "color": "#1d4a66"
+    }
+  },
+  "charts": {
+    "range": {
+      "n": 1,
+      "title": "The battery decides the distance",
+      "sub": "EPA-rated range in miles for every US Ariya configuration, 2023 to 2025. The figures didn't change from year to year.",
+      "source": "US EPA, via InsideEVs; Nissan press kits",
+      "bars": [
+        [
+          "r3",
+          304,
+          "304 mi"
+        ],
+        [
+          "r4",
+          289,
+          "289 mi"
+        ],
+        [
+          "r5",
+          272,
+          "272 mi"
+        ],
+        [
+          "r6",
+          267,
+          "267 mi"
+        ],
+        [
+          "r7",
+          257,
+          "257 mi"
+        ],
+        [
+          "r1",
+          216,
+          "216 mi"
+        ],
+        [
+          "r2",
+          205,
+          "205 mi"
+        ]
+      ]
+    },
+    "power": {
+      "n": 2,
+      "title": "4 outputs from 2 batteries",
+      "sub": "Horsepower for each US Ariya powertrain. The second motor adds far more power than the bigger battery does.",
+      "source": "Nissan press kits",
+      "bars": [
+        [
+          "p1",
+          214,
+          "214 hp"
+        ],
+        [
+          "p2",
+          238,
+          "238 hp"
+        ],
+        [
+          "p3",
+          335,
+          "335 hp"
+        ],
+        [
+          "p4",
+          389,
+          "389 hp"
+        ]
+      ]
+    },
+    "prices": {
+      "n": 3,
+      "title": "The 2024 reset",
+      "sub": "Base prices before destination for 3 representative versions, with each figure's value in 2026 dollars. Nissan cut the long-range trims by $6,000 for 2024, about $6,400 today.",
+      "source": "Nissan pricing releases; Detroit Free Press; Electrek",
+      "bars": [
+        [
+          "t23",
+          60190,
+          "$60,190, about $68,800 today"
+        ],
+        [
+          "t24",
+          54190,
+          "$54,190, about $57,800 today"
+        ],
+        [
+          "t25",
+          54370,
+          "$54,370, about $58,000 today"
+        ],
+        [
+          "v23",
+          50190,
+          "$50,190, about $57,400 today"
+        ],
+        [
+          "v24",
+          44190,
+          "$44,190, about $47,100 today"
+        ],
+        [
+          "v25",
+          44370,
+          "$44,370, about $47,300 today"
+        ],
+        [
+          "e23",
+          43190,
+          "$43,190, about $49,400 today"
+        ],
+        [
+          "e24",
+          39590,
+          "$39,590, about $42,200 today"
+        ],
+        [
+          "e25",
+          39770,
+          "$39,770, about $42,400 today"
+        ]
+      ]
+    },
+    "highway": {
+      "n": 4,
+      "title": "Speed costs range",
+      "sub": "Miles on one charge: EPA ratings against highway tests at a steady 70 or 75 mph. Each test describes one car on one day.",
+      "source": "US EPA via InsideEVs; Car and Driver via Yahoo; Consumer Reports",
+      "bars": [
+        [
+          "h1",
+          289,
+          "289 mi"
+        ],
+        [
+          "h2",
+          240,
+          "240 mi"
+        ],
+        [
+          "h3",
+          257,
+          "257 mi"
+        ],
+        [
+          "h4",
+          253,
+          "253 mi"
+        ],
+        [
+          "h5",
+          210,
+          "210 mi"
+        ]
+      ]
+    },
+    "recalls": {
+      "n": 5,
+      "title": "4 recalls, all on 2023 cars",
+      "sub": "Number of US Ariyas named in each federal recall. Each covered selected 2023 VINs, not every 2023 car.",
+      "source": "NHTSA Part 573 reports",
+      "bars": [
+        [
+          "c1",
+          9813,
+          "9,813 cars"
+        ],
+        [
+          "c2",
+          1188,
+          "1,188 cars"
+        ],
+        [
+          "c3",
+          1063,
+          "1,063 cars"
+        ],
+        [
+          "c4",
+          84,
+          "84 cars"
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hub-hero": {
+      "credit": "Nissan",
+      "alt": "A copper 2023 Nissan Ariya driving along a country road under a cloudy sky"
+    },
+    "ch1-hero": {
+      "credit": "Nissan",
+      "alt": "A gray 2024 Nissan Ariya driving past a brick house"
+    },
+    "ch1-home": {
+      "credit": "Nissan",
+      "alt": "A gray 2024 Nissan Ariya on a suburban street"
+    },
+    "ch1-cargo": {
+      "credit": "Nissan",
+      "alt": "The cargo area of a 2023 Nissan Ariya with the rear seats up"
+    },
+    "ch2-hero": {
+      "credit": "Nissan",
+      "alt": "A copper 2023 Nissan Ariya parked on grass in front of trees"
+    },
+    "ch2-dash": {
+      "credit": "Nissan",
+      "alt": "The dashboard of a 2023 Nissan Ariya, with its 2 wide screens and steering wheel"
+    },
+    "ch2-cabin": {
+      "credit": "Nissan",
+      "alt": "The front cabin of a 2023 Nissan Ariya seen through the driver's door"
+    },
+    "ch2-side": {
+      "credit": "Nissan",
+      "alt": "A copper 2023 Nissan Ariya in profile on a grassy field"
+    },
+    "ch3-hero": {
+      "credit": "Nissan",
+      "alt": "A copper 2023 Nissan Ariya driving on a hillside road, seen from the rear"
+    },
+    "ch3-road": {
+      "credit": "Nissan",
+      "alt": "A copper 2023 Nissan Ariya on a winding road through golden hills"
+    },
+    "ch3-front": {
+      "credit": "Nissan",
+      "alt": "The front of a copper 2023 Nissan Ariya on a road through dry grass"
+    },
+    "ch4-hero": {
+      "credit": "Nissan",
+      "alt": "A copper 2023 Nissan Ariya seen from above, showing its glass roof"
+    },
+    "ch4-seats": {
+      "credit": "Nissan",
+      "alt": "The front seats and center console of a 2023 Nissan Ariya"
+    },
+    "ch4-dash": {
+      "credit": "Nissan",
+      "alt": "The dashboard of a 2023 Nissan Ariya with its wood-effect trim and screens"
+    },
+    "ch4-roof": {
+      "credit": "Nissan",
+      "alt": "The light gray front seats of a 2024 Nissan Ariya under its open glass roof"
+    },
+    "ch5-hero": {
+      "credit": "Nissan",
+      "alt": "A gray 2025 Nissan Ariya parked on a gravel drive"
+    },
+    "ch5-launch": {
+      "credit": "Nissan",
+      "alt": "A copper Nissan Ariya on display at a launch event"
+    },
+    "ch5-2024": {
+      "credit": "Nissan",
+      "alt": "A gray 2024 Nissan Ariya parked under blossoming trees"
+    },
+    "ch5-console": {
+      "credit": "Nissan",
+      "alt": "The center console of a 2024 Nissan Ariya with its phone tray"
+    },
+    "ch6-hero": {
+      "credit": "Nissan",
+      "alt": "A gray 2024 Nissan Ariya in profile under blossoming trees"
+    },
+    "ch6-rear": {
+      "credit": "Nissan",
+      "alt": "The rear seat of a 2024 Nissan Ariya in light gray upholstery"
+    },
+    "ch6-wood": {
+      "credit": "Nissan",
+      "alt": "The wood-trimmed center console and gear selector of a 2024 Nissan Ariya"
+    },
+    "ch6-wheel": {
+      "credit": "Nissan",
+      "alt": "A 19-inch wheel on a copper 2023 Nissan Ariya"
+    },
+    "ch7-hero": {
+      "credit": "Nissan",
+      "alt": "A copper 2023 Nissan Ariya plugged into a DC fast charger"
+    },
+    "ch7-plug": {
+      "credit": "Nissan",
+      "alt": "A gray 2024 Nissan Ariya charging at a public charger"
+    },
+    "ch7-screen": {
+      "credit": "Nissan",
+      "alt": "The touchscreen of a 2023 Nissan Ariya showing its audio menu"
+    },
+    "ch8-hero": {
+      "credit": "Nissan",
+      "alt": "The rear of a gray 2024 Nissan Ariya on a gravel drive"
+    },
+    "ch8-wheel": {
+      "credit": "Nissan",
+      "alt": "The steering wheel of a 2023 Nissan Ariya"
+    },
+    "ch8-hatch": {
+      "credit": "Nissan",
+      "alt": "A copper 2023 Nissan Ariya with its tailgate open"
+    },
+    "ch8-tire": {
+      "credit": "Nissan",
+      "alt": "The front wheel and tire of a gray 2024 Nissan Ariya"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard: 2023–2025 Nissan Ariya 63 kWh Engage FWD scores 7.2 out of 10"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard: 2023–2025 Nissan Ariya 63 kWh Engage e-4ORCE scores 7.2 out of 10"
+    },
+    "score-3": {
+      "alt": "Carveyance scorecard: 2023–2025 Nissan Ariya 87 kWh FWD scores 7.6 out of 10"
+    },
+    "score-4": {
+      "alt": "Carveyance scorecard: 2023–2025 Nissan Ariya 87 kWh e-4ORCE scores 7.6 out of 10"
+    },
+    "score-5": {
+      "alt": "Carveyance scorecard: 2023–2025 Nissan Ariya Platinum+ e-4ORCE scores 7.6 out of 10"
+    }
+  },
+  "find": {
+    "picker": [
+      {
+        "model": "Ariya Engage, 63 kWh",
+        "years": "2023–2025",
+        "ch": "engage-63-kwh"
+      },
+      {
+        "model": "Ariya Venture+, Evolve+ or Empower+ FWD",
+        "years": "2023–2025",
+        "ch": "long-range-fwd"
+      },
+      {
+        "model": "Ariya Engage+ or Evolve+ e-4ORCE",
+        "years": "2023–2025",
+        "ch": "long-range-e-4orce"
+      },
+      {
+        "model": "Ariya Platinum+",
+        "years": "2023–2025",
+        "ch": "platinum-plus"
+      }
+    ],
+    "terms": {
+      "": [
+        "Nissan Ariya",
+        "Ariya",
+        "Ariya EV",
+        "Nissan electric SUV",
+        "Nissan electric crossover",
+        "FE0"
+      ],
+      "engage-63-kwh": [
+        "Ariya Engage",
+        "Engage FWD",
+        "Engage e-4ORCE",
+        "63 kWh",
+        "66 kWh",
+        "standard range Ariya",
+        "base Ariya"
+      ],
+      "long-range-fwd": [
+        "Venture+",
+        "Evolve+",
+        "Empower+",
+        "Premiere",
+        "87 kWh",
+        "91 kWh",
+        "304 miles",
+        "long range Ariya"
+      ],
+      "long-range-e-4orce": [
+        "Engage+",
+        "Evolve+ e-4ORCE",
+        "e-4ORCE",
+        "AWD Ariya",
+        "dual motor Ariya",
+        "389 hp"
+      ],
+      "platinum-plus": [
+        "Platinum+",
+        "Ariya Platinum",
+        "20-inch wheels",
+        "ProPILOT Assist 2.0",
+        "Nappa leather"
+      ],
+      "year-by-year": [
+        "2023 Ariya",
+        "2024 Ariya",
+        "2025 Ariya",
+        "2026 Ariya",
+        "Ariya discontinued",
+        "Ariya price cut"
+      ],
+      "trim-decoder": [
+        "Ariya trims",
+        "Ariya NISMO",
+        "which Ariya",
+        "Ariya trim levels"
+      ],
+      "charging-and-battery": [
+        "Ariya charging",
+        "NACS adapter",
+        "Supercharger",
+        "e-Step",
+        "e-Pedal Step",
+        "battery warranty",
+        "CCS1",
+        "Level 2"
+      ],
+      "recalls-and-checklist": [
+        "Ariya recall",
+        "23V657",
+        "24V560",
+        "23V131",
+        "24V391",
+        "P6A01",
+        "12-volt battery",
+        "inverter"
+      ]
+    }
+  }
+}

@@ -45505,6 +45505,65 @@ const CARS_INDEX = [
   }
  },
  {
+  "id": "nissan-rogue-sport",
+  "name": "Nissan Rogue Sport",
+  "aka": [
+   "Nissan Qashqai (J11)",
+   "Qashqai"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Kyushu, Japan)",
+  "years": "2017–2022",
+  "start": 2017,
+  "body": "5-door compact crossover",
+  "engine": "2.0-liter inline-4",
+  "country": "Japan",
+  "quick": "The second-generation Qashqai sold in America under the Rogue name: a 141-hp 2.0-liter four and a CVT in a compact, comfortable crossover that was never as sporty as its badge, offered for 6 model years.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "CVT",
+  "specsFor": "2020 Rogue Sport S, front-wheel drive",
+  "guide": {
+   "url": "/fitdrive/guides/nissan-rogue-sport/",
+   "title": "The Nissan Rogue Sport Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 141,
+  "kg": 1479,
+  "kgNote": "Curb, 2020 S front-wheel drive. A 2022 SV with all-wheel drive is listed at 1,572 kg (3,466 lb)",
+  "lbs": 3261,
+  "z60": {
+   "sec": 10.0,
+   "kind": "tested",
+   "note": "Car and Driver, 2017 SL all-wheel drive weighing 1,561 kg (3,441 lb). Motor Trend reported 9.8 seconds in an early test"
+  },
+  "top": {
+   "mph": 112,
+   "kind": "tested",
+   "note": "Car and Driver, 2017 SL all-wheel drive, limited by aerodynamic drag"
+  },
+  "mpg": {
+   "combined": 28,
+   "city": 25,
+   "hwy": 32,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, front-wheel drive, every model year. All-wheel drive is rated 24 city, 30 highway, 27 combined"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-rogue-sport.jpg?v=3d36a35a",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
   "id": "nissan-rogue-2nd-gen",
   "name": "Nissan Rogue (second generation, T32)",
   "aka": [
@@ -45776,6 +45835,143 @@ const CARS_INDEX = [
   }
  },
  {
+  "id": "nissan-350z-z33",
+  "name": "Nissan 350Z (Z33)",
+  "aka": [
+   "350Z",
+   "Fairlady Z (Z33)",
+   "350Z Roadster",
+   "350Z NISMO"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company",
+  "years": "2003–2009",
+  "start": 2003,
+  "body": "2-door sports coupe or roadster",
+  "engine": "3.5-liter V6",
+  "country": "Japan",
+  "quick": "The Z that brought Nissan back to affordable sports cars after a 6-year absence: a 3.5-liter V6, rear drive, 2 seats and a price under $30,000 at launch.",
+  "articles": [
+   "ahead-of-the-applause"
+  ],
+  "latest": "2026-08-14",
+  "ownDates": [],
+  "dates": [
+   "2026-08-14"
+  ],
+  "drive": "Rear-wheel drive",
+  "gearbox": "6-speed manual or 5-speed automatic",
+  "specsFor": "2007 350Z coupe, 6-speed manual",
+  "guide": null,
+  "shop": {
+   "list": "collector"
+  },
+  "hp": 306,
+  "kg": 1515,
+  "kgNote": "Curb, 2007 base coupe",
+  "lbs": 3339,
+  "z60": {
+   "sec": 5.2,
+   "kind": "tested",
+   "note": "Car and Driver, 2007 350Z Enthusiast coupe"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 20,
+   "city": 18,
+   "hwy": 25,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA (revised method), 2007 coupe, manual"
+  },
+  "built": {
+   "count": 165694,
+   "approx": true,
+   "note": "Sold in the US, 2002–2009 (calendar years, coupe and Roadster)"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Nissan 300ZX (Z32)"
+  },
+  "next": {
+   "id": "nissan-370z-z34",
+   "name": "Nissan 370Z (Z34)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/nissan-350z-z33.jpg?v=4826b1f0",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-370z-z34",
+  "name": "Nissan 370Z (Z34)",
+  "aka": [
+   "370Z",
+   "Fairlady Z (Z34)",
+   "370Z NISMO",
+   "370Z Roadster"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Tochigi, Japan)",
+  "years": "2009–2020",
+  "start": 2009,
+  "body": "2-door sports coupe or roadster",
+  "engine": "3.7-liter V6",
+  "country": "Japan",
+  "quick": "The last naturally aspirated Z: a 332-hp 3.7-liter V6, rear drive and a manual for anyone who wanted one, built for 12 model years and still loud, honest fun.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive",
+  "gearbox": "6-speed manual or 7-speed automatic",
+  "specsFor": "2020 370Z, 6-speed manual",
+  "guide": {
+   "url": "/fitdrive/guides/nissan-z/370z-coupe/",
+   "title": "The Nissan Z Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 332,
+  "kg": 1512,
+  "kgNote": "Curb, 2020 base coupe, manual",
+  "lbs": 3333,
+  "z60": {
+   "sec": 5.0,
+   "kind": "tested",
+   "note": "Car and Driver, 2019 370Z Heritage Edition, manual"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 20,
+   "city": 17,
+   "hwy": 26,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2019 coupe, manual"
+  },
+  "built": {
+   "count": 74254,
+   "approx": true,
+   "note": "Sold in the US, 2009–2021, coupe and Roadster. The 2009 figure excludes the last 3,819 350Zs"
+  },
+  "alongside": [],
+  "prev": {
+   "id": "nissan-350z-z33",
+   "name": "Nissan 350Z (Z33)"
+  },
+  "next": {
+   "id": "nissan-z-rz34",
+   "name": "Nissan Z (RZ34)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/nissan-370z-z34.jpg?v=0f4f5471",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
   "id": "nissan-z-rz34",
   "name": "Nissan Z (RZ34)",
   "aka": [
@@ -45797,16 +45993,19 @@ const CARS_INDEX = [
   "drive": "Rear-wheel drive",
   "gearbox": "6-speed manual or 9-speed automatic",
   "specsFor": "2026 Z Performance, 6-speed manual",
-  "guide": null,
+  "guide": {
+   "url": "/fitdrive/guides/nissan-z/",
+   "title": "The Nissan Z Buyer's Guide"
+  },
   "shop": null,
   "hp": 400,
   "kg": 1604,
   "kgNote": "Curb, Performance manual",
   "lbs": 3536,
   "z60": {
-   "sec": 4.9,
+   "sec": 4.5,
    "kind": "tested",
-   "note": "Z with the 6-speed manual, tested by CarBuzz. Car and Driver recorded 3.9 sec for the 420-hp NISMO automatic"
+   "note": "Car and Driver, 2023 Z Performance, manual; 4.3 sec with the automatic, and 4.1 sec for a manual retested on 93-octane fuel"
   },
   "top": null,
   "mpg": {
@@ -45824,8 +46023,8 @@ const CARS_INDEX = [
   },
   "alongside": [],
   "prev": {
-   "id": null,
-   "name": "Nissan 370Z"
+   "id": "nissan-370z-z34",
+   "name": "Nissan 370Z (Z34)"
   },
   "next": null,
   "photo": {

@@ -35719,7 +35719,7 @@ const CARS = [
     },
     "successor": {
       "name": "Nissan GT-R (R35)",
-      "id": null
+      "id": "nissan-gt-r-r35"
     },
     "alongside": [
       {
@@ -35740,6 +35740,339 @@ const CARS = [
     "match": [
       "Nissan Skyline GT-R",
       "Nissan GT-R R34"
+    ]
+  },
+  {
+    "id": "nissan-gt-r-r35",
+    "family": {
+      "id": "nissan-gt-r",
+      "name": "Nissan Skyline GT-R / GT-R"
+    },
+    "name": "Nissan GT-R (R35)",
+    "aka": [
+      "R35",
+      "GT-R",
+      "Godzilla",
+      "GT-R NISMO",
+      "GT-R T-spec",
+      "GT-R Track Edition"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Tochigi, Japan)",
+    "country": "Japan",
+    "years": "2009–2024",
+    "start": 2009,
+    "end": 2024,
+    "shop": null,
+    "body": "2-door 2+2 coupe",
+    "engine": "3.8-liter twin-turbo V6",
+    "drive": "All-wheel drive (ATTESA E-TS)",
+    "gearbox": "6-speed dual-clutch automatic",
+    "specsFor": "2017–2024 GT-R Premium",
+    "power": {
+      "hp": 565,
+      "note": "Hand-built VR38DETT with 467 lb-ft; the NISMO made 600 hp",
+      "src": "https://usa.nissannews.com/releases/2024-nissan-gt-r-press-kit"
+    },
+    "weight": {
+      "kg": 1784,
+      "lb": 3933,
+      "note": "Curb, 2019 Premium",
+      "src": "https://www.kbb.com/nissan/gt-r/2019/specs/"
+    },
+    "zero60": {
+      "sec": 2.9,
+      "kind": "tested",
+      "note": "MotorTrend, 2017 GT-R Premium",
+      "src": "https://www.0-60specs.com/nissan/gt-r-0-60-times"
+    },
+    "top": {
+      "mph": 196,
+      "kind": "claimed",
+      "note": "Nissan's official figure for the 2017-on cars, NISMO included, from its UK specifications",
+      "src": "https://www.parkers.co.uk/nissan/gt-r/review"
+    },
+    "mpg": {
+      "combined": 18,
+      "city": 16,
+      "hwy": 22,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2019 GT-R; every 2017–2024 GT-R shares the rating",
+      "src": "https://www.edmunds.com/nissan/gt-r/2019/features-specs"
+    },
+    "built": {
+      "count": 13896,
+      "approx": true,
+      "note": "Sold in the US, 2008–2025, including leftover cars sold after North American production ended in October 2024",
+      "src": "https://carsalesbase.com/us-nissan-gt-r/"
+    },
+    "versions": [
+      {
+        "name": "Premium and Pure, 2017–2024",
+        "detail": "The refreshed car, with 565 hp, a new cabin and an 8-inch touchscreen. A 2017 Premium listed at $109,990, about $153,300 today; the 2018–2019 Pure, at $99,990, about $136,400",
+        "power": {
+          "hp": 565,
+          "note": "With 467 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/us-2017-nissan-gt-r-press-kit"
+        },
+        "weight": {
+          "kg": 1784,
+          "lb": 3933,
+          "note": "Curb, 2019 Premium; the 2019 Pure was 3,929 lb",
+          "src": "https://www.kbb.com/nissan/gt-r/2019/specs/"
+        },
+        "zero60": {
+          "sec": 2.9,
+          "kind": "tested",
+          "note": "MotorTrend, 2017 GT-R Premium",
+          "src": "https://www.0-60specs.com/nissan/gt-r-0-60-times"
+        },
+        "top": {
+          "mph": 196,
+          "kind": "claimed",
+          "note": "Nissan's official figure for the 2017-on cars, from its UK specifications",
+          "src": "https://www.parkers.co.uk/nissan/gt-r/review"
+        },
+        "mpg": {
+          "combined": 18,
+          "city": 16,
+          "hwy": 22,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2019 GT-R",
+          "src": "https://www.edmunds.com/nissan/gt-r/2019/features-specs"
+        }
+      },
+      {
+        "name": "Track Edition, 2017–2019",
+        "detail": "The Premium's 565-hp engine with NISMO-style suspension, extra body bonding and Recaro seats. It listed at $127,990 in 2017, about $174,700 today",
+        "power": {
+          "hp": 565,
+          "note": "With 467 lb-ft",
+          "src": "https://www.kbb.com/nissan/gt-r/2019/specs/"
+        },
+        "weight": {
+          "kg": 1776,
+          "lb": 3915,
+          "note": "Curb, 2019 Track Edition",
+          "src": "https://www.kbb.com/nissan/gt-r/2019/specs/"
+        },
+        "zero60": {
+          "sec": 2.9,
+          "kind": "tested",
+          "note": "Car and Driver, 2018 GT-R Track Edition, with an 11.1-sec quarter-mile at 126 mph",
+          "src": "https://www.0-60specs.com/nissan/gt-r-0-60-times"
+        },
+        "top": {
+          "mph": 196,
+          "kind": "claimed",
+          "note": "Nissan's official figure for the 2017-on cars, from its UK specifications",
+          "src": "https://www.parkers.co.uk/nissan/gt-r/review"
+        },
+        "mpg": {
+          "combined": 18,
+          "city": 16,
+          "hwy": 22,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2019 GT-R",
+          "src": "https://www.edmunds.com/nissan/gt-r/2019/features-specs"
+        }
+      },
+      {
+        "name": "Track Edition, 2020",
+        "detail": "The NISMO's 600-hp engine, a carbon-fiber roof and optional carbon-ceramic brakes. It listed at $145,540, about $190,400 today; Cars.com also lists a few 2021 cars",
+        "power": {
+          "hp": 600,
+          "note": "With 481 lb-ft, from the NISMO",
+          "src": "https://www.nissanusa.com/interactivebrochures/sportscars/gtr/gt-r-track-edition/m/"
+        },
+        "weight": {
+          "kg": 1777,
+          "lb": 3918,
+          "note": "Curb, 2020 Track Edition",
+          "src": "https://www.kbb.com/nissan/gt-r/2020/specs/"
+        },
+        "zero60": {
+          "na": "No instrumented test sourced for this version"
+        },
+        "top": {
+          "mph": 196,
+          "kind": "claimed",
+          "note": "Nissan's official figure for the 2017-on cars, from its UK specifications",
+          "src": "https://www.parkers.co.uk/nissan/gt-r/review"
+        },
+        "mpg": {
+          "combined": 18,
+          "city": 16,
+          "hwy": 22,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2021 GT-R; every 2017–2024 GT-R shares the rating",
+          "src": "https://fueleconomy.gov/feg/noframes/42924.shtml"
+        }
+      },
+      {
+        "name": "T-spec, 2021 and 2024",
+        "detail": "Limited production, with the 565-hp engine, carbon-ceramic brakes and special colors. A 2021 T-spec listed at $138,490, about $171,000 today, and a 2024 at $141,090, about $154,900. The 2024 Takumi Edition was built on it",
+        "power": {
+          "hp": 565,
+          "note": "With 467 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/release-3466d2b2c8245fb1139352fedb0a7d00-new-limited-production-t-spec-edition-joins-nissan-gt-r-lineup"
+        },
+        "weight": {
+          "kg": 1785,
+          "lb": 3935,
+          "note": "Curb, 2024 T-spec",
+          "src": "https://www.kbb.com/nissan/gt-r/2024/specs/"
+        },
+        "zero60": {
+          "na": "No instrumented test sourced for this version"
+        },
+        "top": {
+          "mph": 196,
+          "kind": "claimed",
+          "note": "Nissan's official figure for the 2017-on cars, from its UK specifications",
+          "src": "https://www.parkers.co.uk/nissan/gt-r/review"
+        },
+        "mpg": {
+          "combined": 18,
+          "city": 16,
+          "hwy": 22,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2021 GT-R",
+          "src": "https://fueleconomy.gov/feg/noframes/42924.shtml"
+        }
+      },
+      {
+        "name": "NISMO, 2017–2019",
+        "detail": "600 hp, NISMO suspension and aero, carbon-fiber bodywork and steel Brembo brakes. It listed at $174,990 in 2017, about $243,900 today",
+        "power": {
+          "hp": 600,
+          "note": "With 481 lb-ft",
+          "src": "https://www.kbb.com/nissan/gt-r/2019/specs/"
+        },
+        "weight": {
+          "kg": 1774,
+          "lb": 3911,
+          "note": "Curb, 2019 NISMO",
+          "src": "https://www.kbb.com/nissan/gt-r/2019/specs/"
+        },
+        "zero60": {
+          "sec": 2.9,
+          "kind": "tested",
+          "note": "MotorTrend, 2017 GT-R NISMO",
+          "src": "https://www.0-60specs.com/nissan/gt-r-0-60-times"
+        },
+        "top": {
+          "mph": 196,
+          "kind": "claimed",
+          "note": "Nissan's official figure for the 2017-on cars, from its UK specifications",
+          "src": "https://www.parkers.co.uk/nissan/gt-r/review"
+        },
+        "mpg": {
+          "combined": 18,
+          "city": 16,
+          "hwy": 22,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2019 GT-R NISMO",
+          "src": "https://www.edmunds.com/nissan/gt-r/2019/nismo/features-specs"
+        }
+      },
+      {
+        "name": "NISMO, 2020–2024",
+        "detail": "GT3-derived turbochargers, carbon-ceramic brakes and lighter carbon panels from 2020, and a front limited-slip differential for 2024. A 2020 listed at $210,740, about $275,700 today; a 2024 at $221,090, about $242,700",
+        "power": {
+          "hp": 600,
+          "note": "With 481 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/2020-nissan-gt-r-press-kit"
+        },
+        "weight": {
+          "kg": 1753,
+          "lb": 3865,
+          "note": "Curb, 2020 NISMO; the 2024 NISMO was 3,867 lb",
+          "src": "https://www.kbb.com/nissan/gt-r/2020/specs/"
+        },
+        "zero60": {
+          "na": "No instrumented test sourced for this version"
+        },
+        "top": {
+          "mph": 196,
+          "kind": "claimed",
+          "note": "Nissan's official figure for the 2017-on cars, from its UK specifications",
+          "src": "https://www.parkers.co.uk/nissan/gt-r/review"
+        },
+        "mpg": {
+          "combined": 18,
+          "city": 16,
+          "hwy": 22,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2021 GT-R",
+          "src": "https://fueleconomy.gov/feg/noframes/42924.shtml"
+        }
+      },
+      {
+        "name": "Premium, 2009–2016",
+        "detail": "The early car, before the 2017 refresh. Power rose from 480 hp at launch to 485 for 2011, 530 for 2012 and 545 from 2013. A 2009 GT-R listed at $69,850 before destination, about $108,500 in 2026 money",
+        "power": {
+          "hp": 545,
+          "note": "2013–2016; 480 hp in 2009–2010, 485 in 2011 and 530 in 2012",
+          "src": "https://www.jdpower.com/cars/history/nissan/gt-r"
+        },
+        "weight": {
+          "kg": 1738,
+          "lb": 3831,
+          "note": "Curb, 2015 GT-R, per iSeeCars",
+          "src": "https://www.iseecars.com/car/2015-nissan-gt__r-specs"
+        },
+        "zero60": {
+          "sec": 2.9,
+          "kind": "tested",
+          "note": "Car and Driver, 2012 GT-R Premium; a 2009 car took 3.2 sec",
+          "src": "https://www.0-60specs.com/nissan/gt-r-0-60-times"
+        },
+        "top": {
+          "na": "Nissan's claimed figure changed over these years; it was 196 mph by the 2016 car",
+          "src": "https://www.evo.co.uk/nissan/gtr/17556/nissan-gt-r-review-the-gt-r-has-never-been-more-usable-yet-its-still-blisteringly/page/0/2"
+        },
+        "mpg": {
+          "combined": 19,
+          "city": 16,
+          "hwy": 23,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2012–2016 (via MPGBuddy); the 2011 car was rated 17 mpg combined",
+          "src": "https://mpgbuddy.com/cars/nissan/gt-r/2014"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Nissan Skyline GT-R (R34)",
+      "id": "nissan-skyline-gtr-r34"
+    },
+    "successor": null,
+    "alongside": [],
+    "quick": "Godzilla for everyone: a hand-built 565-hp twin-turbo V6, all-wheel drive and 4 seats, sold in America for 15 model years and still under 3 seconds to 60 mph at the end.",
+    "story": [
+      "The R35 dropped the Skyline name and went global. It arrived in the US in 2008 as a 2009 model with 480 hp, a rear-mounted 6-speed dual-clutch transaxle and the ATTESA E-TS all-wheel-drive system, and it made far more expensive cars look slow. Nissan kept developing it almost every year, raising the output to 545 hp by 2013, and the 2017 refresh brought 565 hp, a new nose and a much better cabin. The NISMO made 600 hp, and Track Edition and T-spec versions filled the space between.",
+      "There was no 2022 model year in the US; Nissan sold leftover 2021 cars instead, then brought the GT-R back for 2023 and gave it a final aerodynamic refresh for 2024, with the Skyline and Takumi editions as farewells. North American production ended in October 2024. Used, the gearbox, the brakes and any modifications matter more than the model year."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A gray 2018 Nissan GT-R"
+    },
+    "guide": {
+      "url": "/fitdrive/guides/nissan-gt-r/",
+      "title": "The Nissan GT-R Buyer's Guide",
+      "blurb": "The 2017 to 2024 Premium, Pure, Track Edition, T-spec and NISMO, the 2018 to 2021 recalls, and the checks that matter before buying an R35."
+    },
+    "match": [
+      "Nissan GT-R"
     ]
   },
   {

@@ -82482,36 +82482,6 @@ const CARS = [
     },
     "versions": [
       {
-        "name": "3.5 V6, front-wheel drive",
-        "detail": "Base and Technology grades. Launched at $46,900 for 2022, about $60,600 in 2026 money; $51,800 for 2026",
-        "power": {
-          "hp": 290,
-          "note": "With 267 lb-ft",
-          "src": "https://acuranews.com/en-US/releases/release-3218246f2a30245c9ce289ef6e0e0cbc-2025-acura-mdx-specifications-features"
-        },
-        "weight": {
-          "kg": 1936,
-          "lb": 4268,
-          "note": "Curb weight, 2026 base car",
-          "src": "https://acuranews.com/en-US/releases/release-3218246f2a30245c9ce289ef6e0e0cbc-2025-acura-mdx-specifications-features"
-        },
-        "zero60": {
-          "na": "No instrumented test of a front-drive car found"
-        },
-        "top": {
-          "na": "Acura published no top speed"
-        },
-        "mpg": {
-          "combined": 22,
-          "city": 19,
-          "hwy": 26,
-          "unit": "mpg",
-          "kind": "epa",
-          "note": "EPA, 2022–2026",
-          "src": "https://acuranews.com/en-US/releases/release-3218246f2a30245c9ce289ef6e0df8aa-2026-acura-mdx-pricing-epa-ratings"
-        }
-      },
-      {
         "name": "3.5 V6, SH-AWD",
         "detail": "Base, Technology, A-Spec, Advance and, from 2025, A-Spec with Advance. $54,000 to $68,900 for 2026",
         "power": {
@@ -82538,6 +82508,36 @@ const CARS = [
           "combined": 21,
           "city": 19,
           "hwy": 25,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2022–2026",
+          "src": "https://acuranews.com/en-US/releases/release-3218246f2a30245c9ce289ef6e0df8aa-2026-acura-mdx-pricing-epa-ratings"
+        }
+      },
+      {
+        "name": "3.5 V6, front-wheel drive",
+        "detail": "Base and Technology grades. Launched at $46,900 for 2022, about $60,600 in 2026 money; $51,800 for 2026",
+        "power": {
+          "hp": 290,
+          "note": "With 267 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/release-3218246f2a30245c9ce289ef6e0e0cbc-2025-acura-mdx-specifications-features"
+        },
+        "weight": {
+          "kg": 1936,
+          "lb": 4268,
+          "note": "Curb weight, 2026 base car",
+          "src": "https://acuranews.com/en-US/releases/release-3218246f2a30245c9ce289ef6e0e0cbc-2025-acura-mdx-specifications-features"
+        },
+        "zero60": {
+          "na": "No instrumented test of a front-drive car found"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 22,
+          "city": 19,
+          "hwy": 26,
           "unit": "mpg",
           "kind": "epa",
           "note": "EPA, 2022–2026",
@@ -82601,6 +82601,551 @@ const CARS = [
       "title": "The Acura MDX Buyer's Guide",
       "blurb": "Every 2016 to 2026 US MDX, the V6, the Sport Hybrid and the Type S, trims and prices, space and towing, the recalls and what to check."
     }
+  },
+  {
+    "id": "acura-rdx-1st-gen",
+    "family": {
+      "id": "acura-rdx",
+      "name": "Acura RDX"
+    },
+    "name": "Acura RDX (first generation)",
+    "aka": [
+      "TB1",
+      "TB2",
+      "RDX Turbo"
+    ],
+    "make": "Acura",
+    "maker": "Honda (Marysville, Ohio)",
+    "country": "Japan / United States",
+    "years": "2007–2012",
+    "start": 2007,
+    "end": 2012,
+    "shop": null,
+    "body": "5-door SUV",
+    "engine": "2.3-liter turbocharged inline-4",
+    "drive": "All-wheel drive (SH-AWD); front-wheel drive from 2010",
+    "gearbox": "5-speed automatic",
+    "specsFor": "2007 RDX",
+    "power": {
+      "hp": 240,
+      "note": "At 6,000 rpm, with 260 lb-ft at 4,500 rpm",
+      "src": "https://www.wardsauto.com/news/archive-wards-solid-but-lacking/769215/"
+    },
+    "weight": {
+      "kg": 1800,
+      "lb": 3968,
+      "note": "Curb weight",
+      "src": "https://www.kbb.com/acura/rdx/2007"
+    },
+    "zero60": {
+      "sec": 6.5,
+      "kind": "tested",
+      "note": "Car and Driver, 2007 RDX with the Technology Package",
+      "src": "https://www.0-60specs.com/acura/rdx-0-60-times"
+    },
+    "top": {
+      "na": "Acura published no top speed"
+    },
+    "mpg": {
+      "combined": 21,
+      "city": 19,
+      "hwy": 23,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA label figures, 2007, 19 city and 23 highway; combined worked out the EPA way from the city and highway ratings",
+      "src": "https://www.cars.com/research/acura-rdx-2007/specs/285430/"
+    },
+    "built": {
+      "count": 118209,
+      "approx": true,
+      "note": "US sales in calendar years 2006–2012; the 2012 total includes some early second-generation cars",
+      "src": "https://en.wikipedia.org/wiki/Acura_RDX"
+    },
+    "versions": [
+      {
+        "name": "SH-AWD (2007–2009)",
+        "detail": "Acura's first turbocharged engine and the first SH-AWD SUV, with one option, the Technology Package. Listed at $32,995 for 2007, about $54,700 in 2026 money",
+        "power": {
+          "hp": 240,
+          "note": "With 260 lb-ft",
+          "src": "https://www.wardsauto.com/news/archive-wards-solid-but-lacking/769215/"
+        },
+        "weight": {
+          "kg": 1800,
+          "lb": 3968,
+          "note": "Curb weight",
+          "src": "https://www.kbb.com/acura/rdx/2007"
+        },
+        "zero60": {
+          "sec": 6.5,
+          "kind": "tested",
+          "note": "Car and Driver, 2007 RDX with the Technology Package",
+          "src": "https://www.0-60specs.com/acura/rdx-0-60-times"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 21,
+          "city": 19,
+          "hwy": 23,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2007; combined worked out the EPA way from the city and highway ratings",
+          "src": "https://www.cars.com/research/acura-rdx-2007/specs/285430/"
+        }
+      },
+      {
+        "name": "Refreshed, FWD or SH-AWD (2010–2012)",
+        "detail": "A new grille and, for the first time, a cheaper front-wheel-drive version alongside SH-AWD",
+        "power": {
+          "hp": 240,
+          "note": "With 260 lb-ft",
+          "src": "https://www.wardsauto.com/news/archive-wards-solid-but-lacking/769215/"
+        },
+        "weight": {
+          "kg": 1800,
+          "lb": 3968,
+          "note": "The 2007 figure; no separate figure sourced for the refreshed car",
+          "src": "https://www.kbb.com/acura/rdx/2007"
+        },
+        "zero60": {
+          "sec": 6.4,
+          "kind": "tested",
+          "note": "Car and Driver, 2010 RDX with the Technology Package",
+          "src": "https://www.0-60specs.com/acura/rdx-0-60-times"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 21,
+          "city": 19,
+          "hwy": 24,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2012 front-wheel drive, as reported by Edmunds",
+          "src": "https://www.edmunds.com/acura/rdx/2013/review/"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": {
+      "name": "Acura RDX (second generation)",
+      "id": "acura-rdx-2nd-gen"
+    },
+    "quick": "Acura's first turbocharged car and the first SUV with SH-AWD: a sporty compact crossover with a 240-hp 2.3-liter turbo four, aimed squarely at the BMW X3.",
+    "story": [
+      "The RDX made its production debut at the 2006 New York Auto Show and reached dealers on August 10, 2006, as a 2007 model, built in Marysville, Ohio. It brought Acura's first turbocharged engine, a 2.3-liter four with a variable-flow turbo making 240 hp and 260 lb-ft, the first use of Super Handling All-Wheel Drive in an SUV and Acura's first standard 18-inch wheels. It started at $32,995, about $54,700 in 2026 money, with a single option, the Technology Package.",
+      "Car and Driver timed a 2007 RDX at 6.5 seconds to 60 mph, but some reviewers found the turbo lag noticeable, and sales peaked at 23,356 in 2007. A 2010 refresh brought a new grille and a cheaper front-wheel-drive version. The second generation, which replaced the turbo with a V6, went on sale in April 2012. The white RDX in the photo is a 2007."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Acura",
+      "caption": "A 2007 Acura RDX"
+    },
+    "guide": null,
+    "match": []
+  },
+  {
+    "id": "acura-rdx-2nd-gen",
+    "family": {
+      "id": "acura-rdx",
+      "name": "Acura RDX"
+    },
+    "name": "Acura RDX (second generation)",
+    "aka": [
+      "TB3",
+      "TB4",
+      "RDX V6"
+    ],
+    "make": "Acura",
+    "maker": "Honda (East Liberty, Ohio)",
+    "country": "Japan / United States",
+    "years": "2013–2018",
+    "start": 2013,
+    "end": 2018,
+    "shop": {
+      "cargurus": "d921",
+      "model": "RDX"
+    },
+    "body": "5-door SUV",
+    "engine": "3.5-liter V6",
+    "drive": "Front-wheel drive or all-wheel drive",
+    "gearbox": "6-speed automatic",
+    "specsFor": "2016 RDX AWD",
+    "power": {
+      "hp": 279,
+      "note": "At 6,200 rpm, with 252 lb-ft at 4,900 rpm",
+      "src": "https://prnewswire.com/news-releases/ready-for-liftoff-2016-acura-rdx-launching-with-more-performance-luxury-appointments-and-advanced-safety-technology-than-ever-before-300066153.html"
+    },
+    "weight": {
+      "kg": 1770,
+      "lb": 3902,
+      "note": "Curb weight, 2016 base AWD car",
+      "src": "https://prnewswire.com/news-releases/ready-for-liftoff-2016-acura-rdx-launching-with-more-performance-luxury-appointments-and-advanced-safety-technology-than-ever-before-300066153.html"
+    },
+    "zero60": {
+      "sec": 6.2,
+      "kind": "tested",
+      "note": "Car and Driver, 2016 AWD",
+      "src": "https://www.caranddriver.com/reviews/a15104582/2016-acura-rdx-awd-instrumented-test-review/"
+    },
+    "top": {
+      "na": "Acura published no top speed"
+    },
+    "mpg": {
+      "combined": 22,
+      "city": 19,
+      "hwy": 27,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2016–2018 AWD",
+      "src": "https://acuranews.com/en-US/releases/release-470c73acb3da44da9a69822a7128fc6a-2016-acura-pricing-and-epa-data"
+    },
+    "built": {
+      "count": 307877,
+      "approx": true,
+      "note": "US sales in calendar years 2013–2018; the generation also sold from April 2012, and the 2018 total includes early third-generation cars",
+      "src": "https://en.wikipedia.org/wiki/Acura_RDX"
+    },
+    "versions": [
+      {
+        "name": "273 hp, FWD or AWD (2013–2015)",
+        "detail": "A 3.5-liter V6 with cylinder deactivation and a simpler all-wheel-drive system in place of SH-AWD. Listed at $34,320 with front-wheel drive for 2013, about $50,000 in 2026 money",
+        "power": {
+          "hp": 273,
+          "note": "At 6,200 rpm, with 251 lb-ft",
+          "src": "https://www.autoblog.com/2012/04/02/2013-acura-rdx-first-drive-review/"
+        },
+        "weight": {
+          "kg": 1686,
+          "lb": 3717,
+          "note": "Curb weight, front-wheel drive; 3,838 lb with all-wheel drive",
+          "src": "https://www.autoblog.com/buy/2013-Acura-RDX/"
+        },
+        "zero60": {
+          "sec": 6.2,
+          "kind": "tested",
+          "note": "Car and Driver, 2014 RDX with the Technology Package",
+          "src": "https://www.0-60specs.com/acura/rdx-0-60-times"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 23,
+          "city": 20,
+          "hwy": 28,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2013 front-wheel drive; all-wheel drive 19 city, 27 highway, 22 combined",
+          "src": "https://www.consumerreports.org/cro/news/2012/02/pricing-2013-acura-rdx-to-start-at-34-320/index.htm"
+        }
+      },
+      {
+        "name": "279 hp, front-wheel drive (2016–2018)",
+        "detail": "The 2016 refresh: more power, LED headlights and taillights, and the optional AcuraWatch Plus safety suite. Listed at $35,370 for 2016, about $49,900 in 2026 money",
+        "power": {
+          "hp": 279,
+          "note": "With 252 lb-ft",
+          "src": "https://prnewswire.com/news-releases/ready-for-liftoff-2016-acura-rdx-launching-with-more-performance-luxury-appointments-and-advanced-safety-technology-than-ever-before-300066153.html"
+        },
+        "weight": {
+          "kg": 1695,
+          "lb": 3737,
+          "note": "Curb weight, 2016 base car",
+          "src": "https://prnewswire.com/news-releases/ready-for-liftoff-2016-acura-rdx-launching-with-more-performance-luxury-appointments-and-advanced-safety-technology-than-ever-before-300066153.html"
+        },
+        "zero60": {
+          "na": "No instrumented test of a front-drive car found"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 23,
+          "city": 20,
+          "hwy": 28,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2016–2018",
+          "src": "https://acuranews.com/en-US/releases/release-470c73acb3da44da9a69822a7128fc6a-2016-acura-pricing-and-epa-data"
+        }
+      },
+      {
+        "name": "279 hp, all-wheel drive (2016–2018)",
+        "detail": "All-wheel drive could send up to half the torque to the rear on wet roads. $1,500 more than front-wheel drive",
+        "power": {
+          "hp": 279,
+          "note": "With 252 lb-ft",
+          "src": "https://prnewswire.com/news-releases/ready-for-liftoff-2016-acura-rdx-launching-with-more-performance-luxury-appointments-and-advanced-safety-technology-than-ever-before-300066153.html"
+        },
+        "weight": {
+          "kg": 1770,
+          "lb": 3902,
+          "note": "Curb weight, 2016 base AWD car",
+          "src": "https://prnewswire.com/news-releases/ready-for-liftoff-2016-acura-rdx-launching-with-more-performance-luxury-appointments-and-advanced-safety-technology-than-ever-before-300066153.html"
+        },
+        "zero60": {
+          "sec": 6.2,
+          "kind": "tested",
+          "note": "Car and Driver, 2016 AWD",
+          "src": "https://www.caranddriver.com/reviews/a15104582/2016-acura-rdx-awd-instrumented-test-review/"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 22,
+          "city": 19,
+          "hwy": 27,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2016–2018",
+          "src": "https://acuranews.com/en-US/releases/release-470c73acb3da44da9a69822a7128fc6a-2016-acura-pricing-and-epa-data"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Acura RDX (first generation)",
+      "id": "acura-rdx-1st-gen"
+    },
+    "successor": {
+      "name": "Acura RDX (third generation)",
+      "id": "acura-rdx-3rd-gen"
+    },
+    "quick": "The V6 RDX: smoother, roomier and more efficient than the turbo car before it, with a 3.5-liter V6 and simpler all-wheel drive, and the generation that made the RDX a best-seller.",
+    "story": [
+      "The second RDX went on sale on April 2, 2012, as a 2013 model. It swapped the first car's turbo four for a 273-hp 3.5-liter V6 with Variable Cylinder Management and replaced SH-AWD with a simpler, lighter all-wheel-drive system, offered alongside front-wheel drive. It began at $34,320, about $50,000 in 2026 money, and US sales jumped from 15,196 in 2011 to more than 44,000 a year.",
+      "A 2016 refresh raised output to 279 hp, added LED headlights and taillights and offered the AcuraWatch Plus safety suite for the first time. Car and Driver timed a 2016 all-wheel-drive car at 6.2 seconds to 60 mph. Sales peaked at 63,580 in 2018, the final year before the turbo third generation arrived. The car in the photo is from before the 2016 refresh."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Acura",
+      "caption": "A second-generation Acura RDX from before the 2016 refresh"
+    },
+    "guide": {
+      "url": "/fitdrive/guides/acura-rdx/",
+      "title": "The Acura RDX Buyer's Guide",
+      "blurb": "Every 2016 to 2026 US RDX, the V6 and the turbo, front-wheel drive and SH-AWD, trims and PMC Editions, the recalls and what to check."
+    },
+    "match": []
+  },
+  {
+    "id": "acura-rdx-3rd-gen",
+    "family": {
+      "id": "acura-rdx",
+      "name": "Acura RDX"
+    },
+    "name": "Acura RDX (third generation)",
+    "aka": [
+      "TC1",
+      "TC2",
+      "RDX A-Spec",
+      "RDX PMC Edition"
+    ],
+    "make": "Acura",
+    "maker": "Honda (East Liberty, Ohio)",
+    "country": "United States",
+    "years": "2019–2026",
+    "start": 2019,
+    "end": 2026,
+    "shop": {
+      "cargurus": "d921",
+      "model": "RDX"
+    },
+    "body": "5-door SUV",
+    "engine": "2.0-liter turbocharged inline-4",
+    "drive": "Front-wheel drive or all-wheel drive (SH-AWD); SH-AWD only from 2024",
+    "gearbox": "10-speed automatic",
+    "specsFor": "2019 RDX A-Spec SH-AWD, Car and Driver's test car",
+    "power": {
+      "hp": 272,
+      "note": "With 280 lb-ft from 1,600 to 4,500 rpm",
+      "src": "https://acuranews.com/en-US/releases/2019-acura-rdx-press-kit"
+    },
+    "weight": {
+      "kg": 1813,
+      "lb": 3997,
+      "note": "Car and Driver's 2019 A-Spec SH-AWD test car",
+      "src": "https://www.caranddriver.com/reviews/a22805391/2019-acura-rdx-a-spec-value-not-performance/"
+    },
+    "zero60": {
+      "sec": 6.6,
+      "kind": "tested",
+      "note": "Car and Driver, 2019 A-Spec SH-AWD; a 2022 A-Spec with Advance ran 6.2",
+      "src": "https://www.caranddriver.com/reviews/a22805391/2019-acura-rdx-a-spec-value-not-performance/"
+    },
+    "top": {
+      "na": "Acura published no top speed"
+    },
+    "mpg": {
+      "combined": 23,
+      "city": 21,
+      "hwy": 26,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, A-Spec SH-AWD",
+      "src": "https://acuranews.com/en-US/releases/release-39a718b714be43329ad141e166206a72-2019-acura-rdx-pricing-and-epa-data"
+    },
+    "built": {
+      "count": 311266,
+      "approx": true,
+      "note": "US sales in calendar years 2019–2025, not counting the 2019 models sold from June 2018",
+      "src": "https://en.wikipedia.org/wiki/Acura_RDX"
+    },
+    "versions": [
+      {
+        "name": "SH-AWD (2019–2023)",
+        "detail": "Torque-vectoring SH-AWD, a $2,000 option in 2019 and $2,200 by 2022, when the refresh brought a new face and wireless phone connection",
+        "power": {
+          "hp": 272,
+          "note": "With 280 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/2019-acura-rdx-press-kit"
+        },
+        "weight": {
+          "kg": 1813,
+          "lb": 3997,
+          "note": "Car and Driver's 2019 A-Spec test car",
+          "src": "https://www.caranddriver.com/reviews/a22805391/2019-acura-rdx-a-spec-value-not-performance/"
+        },
+        "zero60": {
+          "sec": 6.6,
+          "kind": "tested",
+          "note": "Car and Driver, 2019 A-Spec; a 2022 A-Spec with Advance ran 6.2",
+          "src": "https://www.caranddriver.com/reviews/a22805391/2019-acura-rdx-a-spec-value-not-performance/"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 23,
+          "city": 21,
+          "hwy": 27,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2019–2023; A-Spec 26 highway",
+          "src": "https://acuranews.com/en-US/releases/release-39a718b714be43329ad141e166206a72-2019-acura-rdx-pricing-and-epa-data"
+        }
+      },
+      {
+        "name": "Front-wheel drive (2019–2023)",
+        "detail": "The standard car, Technology and A-Spec, and the Advance until 2021. Listed at $37,400 for 2019, about $48,900 in 2026 money",
+        "power": {
+          "hp": 272,
+          "note": "With 280 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/2019-acura-rdx-press-kit"
+        },
+        "weight": {
+          "kg": 1821,
+          "lb": 4014,
+          "note": "The 2026 SH-AWD figure; no front-drive figure sourced",
+          "src": "https://acuranews.com/en-US/releases/2026-acura-rdx-specifications-features"
+        },
+        "zero60": {
+          "na": "No instrumented test of a front-drive car found"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 24,
+          "city": 22,
+          "hwy": 28,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2019–2023; A-Spec 27 highway",
+          "src": "https://acuranews.com/en-US/releases/release-39a718b714be43329ad141e166206a72-2019-acura-rdx-pricing-and-epa-data"
+        }
+      },
+      {
+        "name": "SH-AWD standard (2024–2026)",
+        "detail": "Front-wheel drive dropped; a new grille and console for 2025. $45,100 to $54,850 for 2026",
+        "power": {
+          "hp": 272,
+          "note": "With 280 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/2026-acura-rdx-specifications-features"
+        },
+        "weight": {
+          "kg": 1821,
+          "lb": 4014,
+          "note": "Curb weight, 2026 base car",
+          "src": "https://acuranews.com/en-US/releases/2026-acura-rdx-specifications-features"
+        },
+        "zero60": {
+          "na": "No Car and Driver test found; Motor Trend recorded 6.7 in a 2025 A-Spec with Advance"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 23,
+          "city": 21,
+          "hwy": 27,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2024–2026",
+          "src": "https://acuranews.com/en-US/releases/release-2a30447979673882e0608a518f07df8f-2026-acura-rdx-pricing-and-epa-ratings-september"
+        }
+      },
+      {
+        "name": "PMC Edition (2021–2022)",
+        "detail": "Hand-assembled at the NSX's Performance Manufacturing Center: 360 in Thermal Orange Pearl for 2021 at $51,000, and 200 in Long Beach Blue Pearl for 2022 at $53,300",
+        "power": {
+          "hp": 272,
+          "note": "With 280 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/thermal-orange-2021-rdx-pmc-edition-arrives-in-time-for-halloween"
+        },
+        "weight": {
+          "kg": 1813,
+          "lb": 3997,
+          "note": "Car and Driver's 2019 A-Spec SH-AWD test car; no separate PMC figure",
+          "src": "https://www.caranddriver.com/reviews/a22805391/2019-acura-rdx-a-spec-value-not-performance/"
+        },
+        "zero60": {
+          "sec": 6.4,
+          "kind": "tested",
+          "note": "Motor Trend, 2021 PMC Edition",
+          "src": "https://www.0-60specs.com/acura/rdx-0-60-times"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 23,
+          "city": 21,
+          "hwy": 26,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2022 PMC Edition",
+          "src": "https://acuranews.com/en-US/releases/release-c6473ddd47194fbdccbf7a6f5405c132-2022-acura-rdx-pricing-and-epa-ratings"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Acura RDX (second generation)",
+      "id": "acura-rdx-2nd-gen"
+    },
+    "successor": null,
+    "quick": "The first Acura designed, engineered and built in America: a 272-hp turbo four, a 10-speed and torque-vectoring SH-AWD, and the last RDX before a hybrid replacement.",
+    "story": [
+      "The third RDX reached dealers on June 1, 2018, as a 2019 model. Styled in Los Angeles, engineered in Raymond, Ohio, and built in East Liberty, it rode on its own platform with a body 38.3% stiffer than before, and it returned to a turbo four, a 272-hp 2.0-liter with 280 lb-ft, driving through a 10-speed automatic. SH-AWD came back too, able to send all of the rear axle's torque to either rear wheel. It started at $37,400 for 2019. A 2022 refresh brought a new face and wireless phone connection, and from 2024 every RDX had SH-AWD.",
+      "Acura hand-built 560 PMC Editions at the NSX factory in 2021 and 2022. In January 2026 it announced that RDX production would end later that year because suppliers could no longer provide key parts, and that a hybrid fourth generation would follow in a couple of years, making 2026 the final model year. The blue RDX in the photo is a 2022 A-Spec with Advance."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Acura",
+      "caption": "A 2022 Acura RDX A-Spec with Advance"
+    },
+    "guide": {
+      "url": "/fitdrive/guides/acura-rdx/",
+      "title": "The Acura RDX Buyer's Guide",
+      "blurb": "Every 2016 to 2026 US RDX, the V6 and the turbo, front-wheel drive and SH-AWD, trims and PMC Editions, the recalls and what to check."
+    },
+    "match": [
+      "Acura RDX"
+    ]
   },
   {
     "id": "acura-adx",

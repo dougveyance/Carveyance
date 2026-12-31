@@ -47708,6 +47708,202 @@ const CARS_INDEX = [
   }
  },
  {
+  "id": "acura-rdx-1st-gen",
+  "name": "Acura RDX (first generation)",
+  "aka": [
+   "TB1",
+   "TB2",
+   "RDX Turbo"
+  ],
+  "make": "Acura",
+  "maker": "Honda (Marysville, Ohio)",
+  "years": "2007–2012",
+  "start": 2007,
+  "body": "5-door SUV",
+  "engine": "2.3-liter turbocharged inline-4",
+  "country": "Japan / United States",
+  "quick": "Acura's first turbocharged car and the first SUV with SH-AWD: a sporty compact crossover with a 240-hp 2.3-liter turbo four, aimed squarely at the BMW X3.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive (SH-AWD); front-wheel drive from 2010",
+  "gearbox": "5-speed automatic",
+  "specsFor": "2007 RDX",
+  "guide": null,
+  "shop": null,
+  "hp": 240,
+  "kg": 1800,
+  "kgNote": "Curb weight",
+  "lbs": 3968,
+  "z60": {
+   "sec": 6.5,
+   "kind": "tested",
+   "note": "Car and Driver, 2007 RDX with the Technology Package"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 21,
+   "city": 19,
+   "hwy": 23,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA label figures, 2007, 19 city and 23 highway; combined worked out the EPA way from the city and highway ratings"
+  },
+  "built": {
+   "count": 118209,
+   "approx": true,
+   "note": "US sales in calendar years 2006–2012; the 2012 total includes some early second-generation cars"
+  },
+  "alongside": [],
+  "prev": null,
+  "next": {
+   "id": "acura-rdx-2nd-gen",
+   "name": "Acura RDX (second generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/acura-rdx-1st-gen.jpg?v=c6f4a63f",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "acura-rdx-2nd-gen",
+  "name": "Acura RDX (second generation)",
+  "aka": [
+   "TB3",
+   "TB4",
+   "RDX V6"
+  ],
+  "make": "Acura",
+  "maker": "Honda (East Liberty, Ohio)",
+  "years": "2013–2018",
+  "start": 2013,
+  "body": "5-door SUV",
+  "engine": "3.5-liter V6",
+  "country": "Japan / United States",
+  "quick": "The V6 RDX: smoother, roomier and more efficient than the turbo car before it, with a 3.5-liter V6 and simpler all-wheel drive, and the generation that made the RDX a best-seller.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive",
+  "gearbox": "6-speed automatic",
+  "specsFor": "2016 RDX AWD",
+  "guide": {
+   "url": "/fitdrive/guides/acura-rdx/",
+   "title": "The Acura RDX Buyer's Guide"
+  },
+  "shop": {
+   "cargurus": "d921",
+   "model": "RDX"
+  },
+  "hp": 279,
+  "kg": 1770,
+  "kgNote": "Curb weight, 2016 base AWD car",
+  "lbs": 3902,
+  "z60": {
+   "sec": 6.2,
+   "kind": "tested",
+   "note": "Car and Driver, 2016 AWD"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 22,
+   "city": 19,
+   "hwy": 27,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2016–2018 AWD"
+  },
+  "built": {
+   "count": 307877,
+   "approx": true,
+   "note": "US sales in calendar years 2013–2018; the generation also sold from April 2012, and the 2018 total includes early third-generation cars"
+  },
+  "alongside": [],
+  "prev": {
+   "id": "acura-rdx-1st-gen",
+   "name": "Acura RDX (first generation)"
+  },
+  "next": {
+   "id": "acura-rdx-3rd-gen",
+   "name": "Acura RDX (third generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/acura-rdx-2nd-gen.jpg?v=57265bd9",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "acura-rdx-3rd-gen",
+  "name": "Acura RDX (third generation)",
+  "aka": [
+   "TC1",
+   "TC2",
+   "RDX A-Spec",
+   "RDX PMC Edition"
+  ],
+  "make": "Acura",
+  "maker": "Honda (East Liberty, Ohio)",
+  "years": "2019–2026",
+  "start": 2019,
+  "body": "5-door SUV",
+  "engine": "2.0-liter turbocharged inline-4",
+  "country": "United States",
+  "quick": "The first Acura designed, engineered and built in America: a 272-hp turbo four, a 10-speed and torque-vectoring SH-AWD, and the last RDX before a hybrid replacement.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive (SH-AWD); SH-AWD only from 2024",
+  "gearbox": "10-speed automatic",
+  "specsFor": "2019 RDX A-Spec SH-AWD, Car and Driver's test car",
+  "guide": {
+   "url": "/fitdrive/guides/acura-rdx/",
+   "title": "The Acura RDX Buyer's Guide"
+  },
+  "shop": {
+   "cargurus": "d921",
+   "model": "RDX"
+  },
+  "hp": 272,
+  "kg": 1813,
+  "kgNote": "Car and Driver's 2019 A-Spec SH-AWD test car",
+  "lbs": 3997,
+  "z60": {
+   "sec": 6.6,
+   "kind": "tested",
+   "note": "Car and Driver, 2019 A-Spec SH-AWD; a 2022 A-Spec with Advance ran 6.2"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 23,
+   "city": 21,
+   "hwy": 26,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, A-Spec SH-AWD"
+  },
+  "built": {
+   "count": 311266,
+   "approx": true,
+   "note": "US sales in calendar years 2019–2025, not counting the 2019 models sold from June 2018"
+  },
+  "alongside": [],
+  "prev": {
+   "id": "acura-rdx-2nd-gen",
+   "name": "Acura RDX (second generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/acura-rdx-3rd-gen.jpg?v=59aa12d5",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
   "id": "acura-adx",
   "name": "Acura ADX",
   "aka": [

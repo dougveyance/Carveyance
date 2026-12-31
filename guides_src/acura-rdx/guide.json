@@ -1,0 +1,623 @@
+{
+ "id": "acura-rdx",
+ "make": "Acura",
+ "model": "RDX",
+ "years": "2016–2026",
+ "byline": "Douglas James",
+ "published": "2026-12-30",
+ "updated": "2026-12-30",
+ "cars": [
+  "acura-rdx-2nd-gen",
+  "acura-rdx-3rd-gen"
+ ],
+ "shop": {
+  "cargurus": "d921",
+  "model": "RDX"
+ },
+ "chapters": [
+  "v6",
+  "turbo",
+  "sh-awd-years",
+  "years-and-trims",
+  "space-and-cabin",
+  "recalls-and-checklist"
+ ],
+ "series": {
+  "b2016": {
+   "name": "2016 RDX, FWD",
+   "color": "#7fa6c2"
+  },
+  "b2017": {
+   "name": "2017 RDX, FWD",
+   "color": "#7fa6c2"
+  },
+  "b2018": {
+   "name": "2018 RDX, FWD",
+   "color": "#7fa6c2"
+  },
+  "b2019": {
+   "name": "2019 RDX, FWD",
+   "color": "#2E6E96"
+  },
+  "b2020": {
+   "name": "2020 RDX, FWD",
+   "color": "#2E6E96"
+  },
+  "b2021": {
+   "name": "2021 RDX, FWD",
+   "color": "#2E6E96"
+  },
+  "b2022": {
+   "name": "2022 RDX, FWD",
+   "color": "#2E6E96"
+  },
+  "b2023": {
+   "name": "2023 RDX, FWD",
+   "color": "#2E6E96"
+  },
+  "b2024": {
+   "name": "2024 RDX, SH-AWD",
+   "color": "#e05c2a"
+  },
+  "b2025": {
+   "name": "2025 RDX, SH-AWD",
+   "color": "#e05c2a"
+  },
+  "b2026": {
+   "name": "2026 RDX, SH-AWD",
+   "color": "#e05c2a"
+  },
+  "z16": {
+   "name": "2016 V6, all-wheel drive",
+   "color": "#7fa6c2"
+  },
+  "z19": {
+   "name": "2019 A-Spec SH-AWD",
+   "color": "#2E6E96"
+  },
+  "z22": {
+   "name": "2022 A-Spec with Advance SH-AWD",
+   "color": "#e05c2a"
+  },
+  "e1": {
+   "name": "2016–18 V6, FWD",
+   "color": "#7fa6c2"
+  },
+  "e2": {
+   "name": "2016–18 V6, AWD",
+   "color": "#7fa6c2"
+  },
+  "e3": {
+   "name": "2019–23 turbo, FWD",
+   "color": "#2E6E96"
+  },
+  "e4": {
+   "name": "2019–26 turbo, SH-AWD",
+   "color": "#e05c2a"
+  },
+  "l1": {
+   "name": "RDX",
+   "color": "#7fa6c2"
+  },
+  "l2": {
+   "name": "Technology",
+   "color": "#2E6E96"
+  },
+  "l3": {
+   "name": "A-Spec",
+   "color": "#2E6E96"
+  },
+  "l4": {
+   "name": "Advance",
+   "color": "#1d4a66"
+  },
+  "l5": {
+   "name": "A-Spec with Advance",
+   "color": "#e05c2a"
+  },
+  "c1": {
+   "name": "2018 V6, behind 2nd row",
+   "color": "#7fa6c2"
+  },
+  "c2": {
+   "name": "2026, behind 2nd row",
+   "color": "#e05c2a"
+  },
+  "c3": {
+   "name": "2018 V6, behind 1st row",
+   "color": "#7fa6c2"
+  },
+  "c4": {
+   "name": "2026, behind 1st row",
+   "color": "#e05c2a"
+  },
+  "u2016": {
+   "name": "2016 RDX",
+   "color": "#7fa6c2"
+  },
+  "u2017": {
+   "name": "2017 RDX",
+   "color": "#7fa6c2"
+  },
+  "u2018": {
+   "name": "2018 RDX",
+   "color": "#7fa6c2"
+  },
+  "u2019": {
+   "name": "2019 RDX",
+   "color": "#2E6E96"
+  },
+  "u2020": {
+   "name": "2020 RDX",
+   "color": "#2E6E96"
+  },
+  "u2021": {
+   "name": "2021 RDX",
+   "color": "#2E6E96"
+  },
+  "u2022": {
+   "name": "2022 RDX",
+   "color": "#2E6E96"
+  },
+  "u2023": {
+   "name": "2023 RDX",
+   "color": "#2E6E96"
+  },
+  "u2024": {
+   "name": "2024 RDX",
+   "color": "#e05c2a"
+  },
+  "u2025": {
+   "name": "2025 RDX",
+   "color": "#e05c2a"
+  },
+  "u2026": {
+   "name": "2026 RDX",
+   "color": "#e05c2a"
+  }
+ },
+ "charts": {
+  "base": {
+   "n": 1,
+   "title": "What the cheapest RDX cost, in 2026 dollars",
+   "sub": "The cheapest RDX on Acura's price list for each model year, before destination, converted to 2026 dollars from the year the list was published, with the original price in parentheses. From 2024 the cheapest RDX has SH-AWD, because front-wheel drive was dropped.",
+   "source": "Acura pricing releases for each model year; US CPI",
+   "bars": [
+    [
+     "b2016",
+     49900,
+     "$49,900 ($35,370 then)"
+    ],
+    [
+     "b2017",
+     49300,
+     "$49,300 ($35,370 then)"
+    ],
+    [
+     "b2018",
+     48900,
+     "$48,900 ($35,800 then)"
+    ],
+    [
+     "b2019",
+     48900,
+     "$48,900 ($37,400 then)"
+    ],
+    [
+     "b2020",
+     49500,
+     "$49,500 ($37,800 then)"
+    ],
+    [
+     "b2021",
+     47400,
+     "$47,400 ($38,400 then)"
+    ],
+    [
+     "b2022",
+     48500,
+     "$48,500 ($39,300 then)"
+    ],
+    [
+     "b2023",
+     45800,
+     "$45,800 ($41,750 then)"
+    ],
+    [
+     "b2024",
+     48400,
+     "$48,400 ($44,050 then)"
+    ],
+    [
+     "b2025",
+     47700,
+     "$47,700 ($44,700 then)"
+    ],
+    [
+     "b2026",
+     45100,
+     "$45,100 ($45,100 then)"
+    ]
+   ]
+  },
+  "zero60": {
+   "n": 2,
+   "title": "0 to 60 mph, as Car and Driver measured it",
+   "sub": "Seconds, one test car each. The old V6 and the turbo are closely matched in a straight line.",
+   "source": "Car and Driver instrumented tests, as published or as reported",
+   "bars": [
+    [
+     "z16",
+     6.2,
+     "6.2 sec"
+    ],
+    [
+     "z19",
+     6.6,
+     "6.6 sec"
+    ],
+    [
+     "z22",
+     6.2,
+     "6.2 sec"
+    ]
+   ]
+  },
+  "economy": {
+   "n": 3,
+   "title": "EPA combined fuel economy",
+   "sub": "Miles per gallon. The A-Spec is rated 1 mpg lower on the highway but the same combined.",
+   "source": "Acura pricing and EPA releases, 2016 to 2026",
+   "bars": [
+    [
+     "e1",
+     23,
+     "23 mpg"
+    ],
+    [
+     "e2",
+     22,
+     "22 mpg"
+    ],
+    [
+     "e3",
+     24,
+     "24 mpg"
+    ],
+    [
+     "e4",
+     23,
+     "23 mpg"
+    ]
+   ]
+  },
+  "ladder": {
+   "n": 4,
+   "title": "The final RDX range, 2026",
+   "sub": "Launch prices before destination, announced September 1, 2026. Every 2026 RDX has SH-AWD. Destination was $1,550.",
+   "source": "Acura 2026 RDX pricing and EPA release",
+   "bars": [
+    [
+     "l1",
+     45100,
+     "$45,100"
+    ],
+    [
+     "l2",
+     47700,
+     "$47,700"
+    ],
+    [
+     "l3",
+     50700,
+     "$50,700"
+    ],
+    [
+     "l4",
+     52850,
+     "$52,850"
+    ],
+    [
+     "l5",
+     54850,
+     "$54,850"
+    ]
+   ]
+  },
+  "cargo": {
+   "n": 5,
+   "title": "Cargo space, V6 against turbo",
+   "sub": "Cubic feet, Acura's standard SAE figures. The turbo car has more room behind the rear seat and slightly less with it folded.",
+   "source": "Acura 2018 and 2026 RDX specifications",
+   "bars": [
+    [
+     "c1",
+     26.1,
+     "26.1 cu ft"
+    ],
+    [
+     "c2",
+     29.5,
+     "29.5 cu ft"
+    ],
+    [
+     "c3",
+     61.3,
+     "61.3 cu ft"
+    ],
+    [
+     "c4",
+     58.9,
+     "58.9 cu ft"
+    ]
+   ]
+  },
+  "used": {
+   "n": 6,
+   "title": "Average asking price by model year",
+   "sub": "CarGurus nationwide average listing price, all versions mixed together, December 18, 2026. Asking prices, not sale prices, and they will change.",
+   "source": "CarGurus Acura RDX price trends",
+   "bars": [
+    [
+     "u2016",
+     14030,
+     "$14,030"
+    ],
+    [
+     "u2017",
+     15559,
+     "$15,559"
+    ],
+    [
+     "u2018",
+     17209,
+     "$17,209"
+    ],
+    [
+     "u2019",
+     21850,
+     "$21,850"
+    ],
+    [
+     "u2020",
+     23589,
+     "$23,589"
+    ],
+    [
+     "u2021",
+     26136,
+     "$26,136"
+    ],
+    [
+     "u2022",
+     30273,
+     "$30,273"
+    ],
+    [
+     "u2023",
+     33730,
+     "$33,730"
+    ],
+    [
+     "u2024",
+     36234,
+     "$36,234"
+    ],
+    [
+     "u2025",
+     40774,
+     "$40,774"
+    ],
+    [
+     "u2026",
+     45282,
+     "$45,282"
+    ]
+   ]
+  }
+ },
+ "photos": {
+  "hub-hero": {
+   "credit": "Acura",
+   "alt": "A blue 2022 Acura RDX A-Spec with Advance parked on an empty desert airfield",
+   "caption": "A 2022 RDX A-Spec with Advance"
+  },
+  "hub-2019": {
+   "credit": "Acura",
+   "alt": "A blue 2019 Acura RDX A-Spec driving through a city",
+   "caption": "A 2019 RDX A-Spec"
+  },
+  "ch1-hero": {
+   "credit": "Acura",
+   "alt": "A silver 2016 Acura RDX driving on a coastal road",
+   "caption": "A 2016 RDX"
+  },
+  "ch1-rear": {
+   "credit": "Acura",
+   "alt": "The rear of a silver 2017 Acura RDX on a country road",
+   "caption": "A 2017 RDX"
+  },
+  "ch1-cabin": {
+   "credit": "Acura",
+   "alt": "The gray dashboard of a 2016 Acura RDX",
+   "caption": "The 2016 RDX cabin, with its conventional gear lever"
+  },
+  "ch2-hero": {
+   "credit": "Acura",
+   "alt": "A white 2019 Acura RDX driving on a forest road",
+   "caption": "A 2019 RDX with the Advance Package"
+  },
+  "ch2-engine": {
+   "credit": "Acura",
+   "alt": "The 2.0-liter turbocharged engine of a 2019 Acura RDX",
+   "caption": "The 2.0-liter turbo four in a 2019 RDX"
+  },
+  "ch2-dash": {
+   "credit": "Acura",
+   "alt": "The parchment-colored dashboard of a 2019 Acura RDX",
+   "caption": "The 2019 RDX cabin, with the 10.2-inch screen"
+  },
+  "ch2-2022": {
+   "credit": "Acura",
+   "alt": "A dark purple 2022 Acura RDX kicking up dust",
+   "caption": "A 2022 RDX, with the refreshed front end"
+  },
+  "ch3-hero": {
+   "credit": "Acura",
+   "alt": "A gray 2025 Acura RDX driving across a bridge",
+   "caption": "A 2025 RDX, with the frameless grille"
+  },
+  "ch3-cabin": {
+   "credit": "Acura",
+   "alt": "The black cabin of a 2022 Acura RDX showing the touchpad on the console",
+   "caption": "The touchpad on the console, which the RDX kept to the end"
+  },
+  "ch4-hero": {
+   "credit": "Acura",
+   "alt": "A blue 2022 Acura RDX PMC Edition in front of a gold wall",
+   "caption": "A 2022 RDX PMC Edition in Long Beach Blue Pearl"
+  },
+  "ch4-pmc-cabin": {
+   "credit": "Acura",
+   "alt": "The white and black cabin of a 2022 Acura RDX PMC Edition",
+   "caption": "The 2022 PMC Edition cabin"
+  },
+  "ch4-red": {
+   "credit": "Acura",
+   "alt": "A red third-generation Acura RDX in front of the Golden Gate Bridge",
+   "caption": "A third-generation RDX from before the 2022 refresh"
+  },
+  "ch4-pmc-front": {
+   "credit": "Acura",
+   "alt": "A blue 2022 Acura RDX PMC Edition in a dim warehouse",
+   "caption": "One of the 200 RDX PMC Editions built for 2022"
+  },
+  "ch5-hero": {
+   "credit": "Acura",
+   "alt": "A red Acura RDX with its tailgate open and 2 people sitting in the cargo area in the desert",
+   "caption": "A third-generation RDX with the tailgate open"
+  },
+  "ch5-roof": {
+   "credit": "Acura",
+   "alt": "The panoramic moonroof of an Acura RDX seen from the rear seat",
+   "caption": "The panoramic moonroof, standard on every third-generation RDX"
+  },
+  "ch5-cabin": {
+   "credit": "Acura",
+   "alt": "The parchment-colored cabin of a 2020 Acura RDX Advance",
+   "caption": "The 2020 RDX Advance cabin"
+  },
+  "ch6-hero": {
+   "credit": "Acura",
+   "alt": "A white 2019 Acura RDX parked outside a lodge at dusk",
+   "caption": "A 2019 RDX with the Advance Package"
+  },
+  "score-1": {
+   "credit": "Carveyance",
+   "alt": "Carveyance scorecard for the 2016–2018 RDX, front-wheel drive"
+  },
+  "score-2": {
+   "credit": "Carveyance",
+   "alt": "Carveyance scorecard for the 2016–2018 RDX, all-wheel drive"
+  },
+  "score-3": {
+   "credit": "Carveyance",
+   "alt": "Carveyance scorecard for the 2019–2023 RDX, front-wheel drive"
+  },
+  "score-4": {
+   "credit": "Carveyance",
+   "alt": "Carveyance scorecard for the 2019–2023 RDX SH-AWD"
+  },
+  "score-5": {
+   "credit": "Carveyance",
+   "alt": "Carveyance scorecard for the 2024–2026 RDX SH-AWD"
+  }
+ },
+ "find": {
+  "picker": [
+   {
+    "model": "RDX V6, front-wheel drive or all-wheel drive",
+    "years": "2016–2018",
+    "ch": "v6"
+   },
+   {
+    "model": "RDX turbo, front-wheel drive or SH-AWD",
+    "years": "2019–2023",
+    "ch": "turbo"
+   },
+   {
+    "model": "RDX turbo, SH-AWD",
+    "years": "2024–2026",
+    "ch": "sh-awd-years"
+   }
+  ],
+  "terms": {
+   "": [
+    "Acura RDX",
+    "RDX",
+    "Acura compact SUV",
+    "Acura 5-seat SUV"
+   ],
+   "v6": [
+    "2016 RDX",
+    "2017 RDX",
+    "2018 RDX",
+    "RDX V6",
+    "RDX 3.5",
+    "RDX timing belt",
+    "RDX AWD 2016",
+    "second-generation RDX"
+   ],
+   "turbo": [
+    "2019 RDX",
+    "2020 RDX",
+    "2021 RDX",
+    "2022 RDX",
+    "2023 RDX",
+    "RDX 2.0 turbo",
+    "RDX turbo",
+    "RDX SH-AWD",
+    "RDX 10-speed",
+    "third-generation RDX",
+    "RDX 0-60"
+   ],
+   "sh-awd-years": [
+    "2024 RDX",
+    "2025 RDX",
+    "2026 RDX",
+    "RDX discontinued",
+    "last RDX",
+    "RDX hybrid",
+    "RDX production ends"
+   ],
+   "years-and-trims": [
+    "RDX trims",
+    "RDX A-Spec",
+    "RDX Advance",
+    "RDX Technology",
+    "RDX PMC Edition",
+    "RDX price",
+    "RDX A-Spec Advance"
+   ],
+   "space-and-cabin": [
+    "RDX cargo",
+    "RDX touchpad",
+    "RDX rear seat",
+    "RDX dimensions",
+    "RDX child seat",
+    "RDX CarPlay",
+    "RDX IIHS"
+   ],
+   "recalls-and-checklist": [
+    "RDX recall",
+    "RDX recalls",
+    "RDX fuel pump",
+    "RDX Takata",
+    "RDX rear glass",
+    "RDX FAKRA",
+    "RDX reliability",
+    "RDX used price"
+   ]
+  }
+ }
+}

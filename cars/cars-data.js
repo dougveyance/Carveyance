@@ -28221,6 +28221,135 @@ const CARS_INDEX = [
   }
  },
  {
+  "id": "acura-zdx-2nd-gen",
+  "name": "Acura ZDX (second generation)",
+  "aka": [
+   "2024 ZDX",
+   "ZDX A-Spec",
+   "ZDX Type S"
+  ],
+  "make": "Acura",
+  "maker": "General Motors (Spring Hill, Tennessee), for Acura",
+  "years": "2024",
+  "start": 2024,
+  "body": "Midsize electric SUV",
+  "engine": "Battery-electric: 1 motor (RWD) or 2 motors (AWD), 102-kWh battery",
+  "country": "USA",
+  "quick": "Acura's first electric car, built by GM in Tennessee on the Cadillac Lyriq's platform: up to 499 hp and 313 miles of range, and gone after one model year.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or all-wheel drive",
+  "gearbox": "Single-speed",
+  "specsFor": "2024 ZDX A-Spec, all-wheel drive, US market (MotorTrend test)",
+  "guide": {
+   "url": "/fitdrive/guides/acura-zdx/",
+   "title": "The Acura ZDX Buyer's Guide"
+  },
+  "shop": {
+   "cargurus": "d2065",
+   "model": "ZDX"
+  },
+  "hp": 490,
+  "kg": 2678,
+  "kgNote": "Curb weight, A-Spec AWD",
+  "lbs": 5904,
+  "z60": {
+   "sec": 5.4,
+   "kind": "tested",
+   "note": "MotorTrend test; Consumer Reports measured 5.7 sec"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 87,
+   "city": 94,
+   "hwy": 80,
+   "unit": "MPGe",
+   "kind": "epa",
+   "note": "EPA combined, A-Spec AWD; 304-mile range"
+  },
+  "built": {
+   "count": 19509,
+   "approx": true,
+   "note": "Sold in the US, 2024 to November 2026; production ended in September 2025"
+  },
+  "alongside": [],
+  "prev": {
+   "id": "acura-zdx-1st-gen",
+   "name": "Acura ZDX (first generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/acura-zdx-2nd-gen.jpg?v=2453fcff",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "acura-zdx-1st-gen",
+  "name": "Acura ZDX (first generation)",
+  "aka": [
+   "ZDX Technology Package",
+   "ZDX Advance Package",
+   "YB1"
+  ],
+  "make": "Acura",
+  "maker": "Honda (Alliston, Ontario)",
+  "years": "2010–2013",
+  "start": 2010,
+  "body": "5-door coupe-style crossover",
+  "engine": "3.7-liter V6",
+  "country": "Canada",
+  "quick": "The first Acura designed start to finish in its California studio: a 300-hp coupe-shaped crossover on the MDX's platform that found only 6,118 US buyers.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive (SH-AWD)",
+  "gearbox": "6-speed automatic",
+  "specsFor": "2010 ZDX with Advance Package (Car and Driver test)",
+  "guide": {
+   "url": "/fitdrive/guides/acura-zdx/",
+   "title": "The Acura ZDX Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 300,
+  "kg": 2024,
+  "kgNote": "Curb weight, Advance Package",
+  "lbs": 4462,
+  "z60": {
+   "sec": 6.4,
+   "kind": "tested",
+   "note": "Car and Driver test; MotorTrend recorded 6.5 and 6.8 sec"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 19,
+   "city": 16,
+   "hwy": 23,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA combined"
+  },
+  "built": {
+   "count": 7191,
+   "approx": true,
+   "note": "Built and sold in North America; 6,118 were sold in the US"
+  },
+  "alongside": [],
+  "prev": null,
+  "next": {
+   "id": "acura-zdx-2nd-gen",
+   "name": "Acura ZDX (second generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/acura-zdx-1st-gen.jpg?v=eaa82019",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
   "id": "nissan-240sx-s13",
   "name": "Nissan 240SX (S13)",
   "aka": [

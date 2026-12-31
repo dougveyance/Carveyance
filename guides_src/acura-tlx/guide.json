@@ -1,0 +1,650 @@
+{
+ "id": "acura-tlx",
+ "make": "Acura",
+ "model": "TLX",
+ "years": "2016–2025",
+ "byline": "Douglas James",
+ "published": "2026-12-31",
+ "updated": "2026-12-31",
+ "cars": [
+  "acura-tlx-1st-gen",
+  "acura-tlx-2nd-gen",
+  "acura-tl-3rd-gen",
+  "acura-tl-2nd-gen",
+  "acura-cl-2nd-gen",
+  "acura-cl-1st-gen"
+ ],
+ "shop": {
+  "cargurus": "d2278",
+  "model": "TLX"
+ },
+ "chapters": [
+  "first-generation",
+  "second-generation",
+  "type-s",
+  "years-and-trims",
+  "recalls-and-checklist"
+ ],
+ "series": {
+  "p99": {
+   "name": "1999 3.2TL",
+   "color": "#7fa6c2"
+  },
+  "p04": {
+   "name": "2004 TL",
+   "color": "#7fa6c2"
+  },
+  "p15a": {
+   "name": "2015 TLX 2.4",
+   "color": "#2E6E96"
+  },
+  "p15b": {
+   "name": "2015 TLX V6",
+   "color": "#2E6E96"
+  },
+  "p21a": {
+   "name": "2021 TLX 2.0T",
+   "color": "#e05c2a"
+  },
+  "p21s": {
+   "name": "2021 TLX Type S",
+   "color": "#e05c2a"
+  },
+  "p24": {
+   "name": "2024 TLX Technology",
+   "color": "#e05c2a"
+  },
+  "s15": {
+   "name": "2015",
+   "color": "#2E6E96"
+  },
+  "s16": {
+   "name": "2016",
+   "color": "#2E6E96"
+  },
+  "s17": {
+   "name": "2017",
+   "color": "#2E6E96"
+  },
+  "s18": {
+   "name": "2018",
+   "color": "#2E6E96"
+  },
+  "s19": {
+   "name": "2019",
+   "color": "#2E6E96"
+  },
+  "s20": {
+   "name": "2020",
+   "color": "#2E6E96"
+  },
+  "s21": {
+   "name": "2021",
+   "color": "#e05c2a"
+  },
+  "s22": {
+   "name": "2022",
+   "color": "#e05c2a"
+  },
+  "s23": {
+   "name": "2023",
+   "color": "#e05c2a"
+  },
+  "s24": {
+   "name": "2024",
+   "color": "#e05c2a"
+  },
+  "s25": {
+   "name": "2025",
+   "color": "#e05c2a"
+  },
+  "e24": {
+   "name": "2.4 4-cylinder, 2015–2020",
+   "color": "#2E6E96"
+  },
+  "e35": {
+   "name": "3.5 V6, 2015–2020",
+   "color": "#2E6E96"
+  },
+  "e20": {
+   "name": "2.0 turbo 4-cylinder, 2021–2025",
+   "color": "#e05c2a"
+  },
+  "e30": {
+   "name": "3.0 turbo V6, Type S",
+   "color": "#e05c2a"
+  },
+  "m24": {
+   "name": "2.4, 2018–2020",
+   "color": "#2E6E96"
+  },
+  "m35f": {
+   "name": "V6 front-wheel drive, 2019–2020",
+   "color": "#2E6E96"
+  },
+  "m35a": {
+   "name": "V6 SH-AWD, 2019–2020",
+   "color": "#2E6E96"
+  },
+  "m20f": {
+   "name": "2.0T front-wheel drive",
+   "color": "#e05c2a"
+  },
+  "m20a": {
+   "name": "2.0T SH-AWD",
+   "color": "#e05c2a"
+  },
+  "mts": {
+   "name": "Type S",
+   "color": "#e05c2a"
+  },
+  "u16": {
+   "name": "2016",
+   "color": "#2E6E96"
+  },
+  "u17": {
+   "name": "2017",
+   "color": "#2E6E96"
+  },
+  "u18": {
+   "name": "2018",
+   "color": "#2E6E96"
+  },
+  "u19": {
+   "name": "2019",
+   "color": "#2E6E96"
+  },
+  "u20": {
+   "name": "2020",
+   "color": "#2E6E96"
+  },
+  "u21": {
+   "name": "2021",
+   "color": "#e05c2a"
+  },
+  "u22": {
+   "name": "2022",
+   "color": "#e05c2a"
+  },
+  "u23": {
+   "name": "2023",
+   "color": "#e05c2a"
+  },
+  "u24": {
+   "name": "2024",
+   "color": "#e05c2a"
+  },
+  "u25": {
+   "name": "2025",
+   "color": "#e05c2a"
+  }
+ },
+ "charts": {
+  "price": {
+   "n": 1,
+   "title": "What a new TL or TLX cost, in 2026 dollars",
+   "sub": "The cheapest version of each, before destination, converted to 2026 dollars from the year the price was announced, with the original price in parentheses.",
+   "source": "Acura pricing releases; Cars.com; Carscoops; US CPI",
+   "bars": [
+    [
+     "p99",
+     57400,
+     "$57,400 ($27,950 then)"
+    ],
+    [
+     "p04",
+     59400,
+     "$59,400 ($32,650 then)"
+    ],
+    [
+     "p15a",
+     43800,
+     "$43,800 ($30,995 then)"
+    ],
+    [
+     "p15b",
+     49800,
+     "$49,800 ($35,220 then)"
+    ],
+    [
+     "p21a",
+     48500,
+     "$48,500 ($37,500 then)"
+    ],
+    [
+     "p21s",
+     64600,
+     "$64,600 ($52,300 then)"
+    ],
+    [
+     "p24",
+     49400,
+     "$49,400 ($45,000 then)"
+    ]
+   ]
+  },
+  "sales": {
+   "n": 2,
+   "title": "US sales of the TLX, by calendar year",
+   "sub": "The TLX sold best in its first full year and declined almost every year after. The redesigned car lifted 2021, and 2025 includes the last cars built in July.",
+   "source": "GoodCarBadCar",
+   "bars": [
+    [
+     "s15",
+     47080,
+     "47,080"
+    ],
+    [
+     "s16",
+     37156,
+     "37,156"
+    ],
+    [
+     "s17",
+     34846,
+     "34,846"
+    ],
+    [
+     "s18",
+     30468,
+     "30,468"
+    ],
+    [
+     "s19",
+     26548,
+     "26,548"
+    ],
+    [
+     "s20",
+     21785,
+     "21,785"
+    ],
+    [
+     "s21",
+     26100,
+     "26,100"
+    ],
+    [
+     "s22",
+     11508,
+     "11,508"
+    ],
+    [
+     "s23",
+     16731,
+     "16,731"
+    ],
+    [
+     "s24",
+     7378,
+     "7,378"
+    ],
+    [
+     "s25",
+     8030,
+     "8,030"
+    ]
+   ]
+  },
+  "engines": {
+   "n": 3,
+   "title": "Horsepower by engine",
+   "sub": "Peak horsepower for the 4 engines the TLX offered. The 2.0T has less power than the old V6 but more torque, 280 lb-ft against 267.",
+   "source": "Acura specifications, 2020 and 2025",
+   "bars": [
+    [
+     "e24",
+     206,
+     "206 hp"
+    ],
+    [
+     "e35",
+     290,
+     "290 hp"
+    ],
+    [
+     "e20",
+     272,
+     "272 hp"
+    ],
+    [
+     "e30",
+     355,
+     "355 hp"
+    ]
+   ]
+  },
+  "economy": {
+   "n": 4,
+   "title": "EPA combined fuel economy",
+   "sub": "Miles per gallon on the EPA's combined cycle, for the later first-generation cars and the second generation. A-Spec versions of the first generation are rated 1 mpg lower.",
+   "source": "Acura pricing and EPA releases for 2020 and 2025",
+   "bars": [
+    [
+     "m24",
+     27,
+     "27 mpg"
+    ],
+    [
+     "m35f",
+     24,
+     "24 mpg"
+    ],
+    [
+     "m35a",
+     23,
+     "23 mpg"
+    ],
+    [
+     "m20f",
+     25,
+     "25 mpg"
+    ],
+    [
+     "m20a",
+     24,
+     "24 mpg"
+    ],
+    [
+     "mts",
+     21,
+     "21 mpg"
+    ]
+   ]
+  },
+  "used": {
+   "n": 5,
+   "title": "Average asking prices by model year, December 2026",
+   "sub": "National averages of TLXs listed for sale, all engines and trims together. Asking prices, not sale prices.",
+   "source": "CarGurus price trends, retrieved December 18, 2026",
+   "bars": [
+    [
+     "u16",
+     14455,
+     "$14,500"
+    ],
+    [
+     "u17",
+     15314,
+     "$15,300"
+    ],
+    [
+     "u18",
+     17972,
+     "$18,000"
+    ],
+    [
+     "u19",
+     19780,
+     "$19,800"
+    ],
+    [
+     "u20",
+     21395,
+     "$21,400"
+    ],
+    [
+     "u21",
+     26591,
+     "$26,600"
+    ],
+    [
+     "u22",
+     30893,
+     "$30,900"
+    ],
+    [
+     "u23",
+     34227,
+     "$34,200"
+    ],
+    [
+     "u24",
+     37209,
+     "$37,200"
+    ],
+    [
+     "u25",
+     40569,
+     "$40,600"
+    ]
+   ]
+  }
+ },
+ "photos": {
+  "hub-hero": {
+   "credit": "Acura",
+   "alt": "A gold 2021 Acura TLX Type S cornering past a red and white curb on a race track",
+   "caption": "A 2021 TLX Type S in Tiger Eye Pearl"
+  },
+  "hub-2016": {
+   "credit": "Acura",
+   "alt": "A dark blue 2016 Acura TLX parked by a modern building",
+   "caption": "A 2016 TLX 2.4"
+  },
+  "hub-2021": {
+   "credit": "Acura",
+   "alt": "A red 2021 Acura TLX parked on a road among trees",
+   "caption": "A 2021 TLX with the Advance Package"
+  },
+  "ch1-hero": {
+   "credit": "Acura",
+   "alt": "A white 2020 Acura TLX A-Spec driving down a city street",
+   "caption": "A 2020 TLX A-Spec"
+  },
+  "ch1-cabin16": {
+   "credit": "Acura",
+   "alt": "The dashboard and gray leather seats of a 2016 Acura TLX",
+   "caption": "The cabin of a 2016 TLX 2.4"
+  },
+  "ch1-badge": {
+   "credit": "Acura",
+   "alt": "The chrome SH-AWD badge on the trunk of a white Acura TLX",
+   "caption": "The SH-AWD badge on a 2020 TLX"
+  },
+  "ch1-white": {
+   "credit": "Acura",
+   "alt": "A white 2020 Acura TLX A-Spec parked in front of a house",
+   "caption": "A 2020 TLX A-Spec"
+  },
+  "ch1-cabin20": {
+   "credit": "Acura",
+   "alt": "The dashboard and brown leather seats of a 2020 Acura TLX",
+   "caption": "The cabin of a 2020 TLX"
+  },
+  "ch1-pmc": {
+   "credit": "Acura",
+   "alt": "A red 2020 Acura TLX PMC Edition parked on gravel in front of hills",
+   "caption": "A 2020 TLX PMC Edition in Valencia Red Pearl"
+  },
+  "ch1-pmccabin": {
+   "credit": "Acura",
+   "alt": "The black and red interior of a 2020 Acura TLX PMC Edition",
+   "caption": "The 2020 PMC Edition's cabin"
+  },
+  "ch2-hero": {
+   "credit": "Acura",
+   "alt": "A blue 2021 Acura TLX A-Spec driving on a hillside road",
+   "caption": "A 2021 TLX A-Spec"
+  },
+  "ch2-red": {
+   "credit": "Acura",
+   "alt": "A red 2021 Acura TLX parked on a road among trees, seen from the front",
+   "caption": "A 2021 TLX with the Advance Package"
+  },
+  "ch2-rear": {
+   "credit": "Acura",
+   "alt": "The rear of a blue 2021 Acura TLX A-Spec parked on a forest road",
+   "caption": "A 2021 TLX A-Spec"
+  },
+  "ch3-hero": {
+   "credit": "Acura",
+   "alt": "A gold 2021 Acura TLX Type S driving toward the camera on a race track",
+   "caption": "A 2021 TLX Type S"
+  },
+  "ch3-rear": {
+   "credit": "Acura",
+   "alt": "The rear of a gold 2021 Acura TLX Type S cornering on a race track",
+   "caption": "The Type S's quad exhaust tips"
+  },
+  "ch3-blue": {
+   "credit": "Acura",
+   "alt": "A blue 2021 Acura TLX Type S seen from the side on a country road",
+   "caption": "A 2021 TLX Type S"
+  },
+  "ch3-mode": {
+   "credit": "Acura",
+   "alt": "The drive-mode dial and transmission buttons in an Acura TLX Type S",
+   "caption": "The Type S's drive-mode dial"
+  },
+  "ch3-cabin": {
+   "credit": "Acura",
+   "alt": "The dashboard and white leather seats of a 2021 Acura TLX Type S",
+   "caption": "A 2021 Type S with the white interior"
+  },
+  "ch3-2024": {
+   "credit": "Acura",
+   "alt": "The rear of a silver 2024 Acura TLX Type S driving on a desert road",
+   "caption": "A 2024 TLX Type S"
+  },
+  "ch3-cabin24": {
+   "credit": "Acura",
+   "alt": "The dashboard and red leather seats of a 2024 Acura TLX Type S with its larger center screen",
+   "caption": "The 2024 Type S's cabin, with the bigger screen"
+  },
+  "ch4-hero": {
+   "credit": "Acura",
+   "alt": "A gold 2021 Acura TLX Type S parked under dramatic clouds",
+   "caption": "A 2021 TLX Type S"
+  },
+  "ch4-blue": {
+   "credit": "Acura",
+   "alt": "The rear of a blue 2021 Acura TLX Type S driving on a country road",
+   "caption": "A 2021 TLX Type S"
+  },
+  "ch4-red": {
+   "credit": "Acura",
+   "alt": "The dashboard and red leather seats of a 2021 Acura TLX Type S",
+   "caption": "The red interior of a 2021 Type S"
+  },
+  "ch5-hero": {
+   "credit": "Acura",
+   "alt": "A gold 2021 Acura TLX Type S driving on a race track",
+   "caption": "A 2021 TLX Type S"
+  },
+  "ch5-white": {
+   "credit": "Acura",
+   "alt": "A white 2020 Acura TLX A-Spec driving down a city street",
+   "caption": "A 2020 TLX A-Spec"
+  },
+  "ch5-cluster": {
+   "credit": "Acura",
+   "alt": "The red-ringed instrument cluster of an Acura TLX Type S showing the SH-AWD display",
+   "caption": "The Type S's instruments"
+  },
+  "score-1": {
+   "credit": "Carveyance",
+   "alt": "Carveyance scorecard for the 2016–2020 TLX 2.4"
+  },
+  "score-2": {
+   "credit": "Carveyance",
+   "alt": "Carveyance scorecard for the 2016–2020 TLX V6 with front-wheel drive"
+  },
+  "score-3": {
+   "credit": "Carveyance",
+   "alt": "Carveyance scorecard for the 2016–2020 TLX V6 SH-AWD"
+  },
+  "score-4": {
+   "credit": "Carveyance",
+   "alt": "Carveyance scorecard for the 2021–2025 TLX 2.0T with front-wheel drive"
+  },
+  "score-5": {
+   "credit": "Carveyance",
+   "alt": "Carveyance scorecard for the 2021–2025 TLX 2.0T SH-AWD"
+  },
+  "score-6": {
+   "credit": "Carveyance",
+   "alt": "Carveyance scorecard for the 2021–2025 TLX Type S"
+  }
+ },
+ "find": {
+  "picker": [
+   {
+    "model": "TLX 2.4, or V6 with P-AWS or SH-AWD",
+    "years": "2016–2020",
+    "ch": "first-generation"
+   },
+   {
+    "model": "TLX 2.0T, front-wheel drive or SH-AWD",
+    "years": "2021–2025",
+    "ch": "second-generation"
+   },
+   {
+    "model": "TLX Type S",
+    "years": "2021–2025",
+    "ch": "type-s"
+   }
+  ],
+  "terms": {
+   "": [
+    "Acura TLX",
+    "TLX",
+    "Acura sport sedan",
+    "Acura midsize sedan",
+    "TL replacement",
+    "TSX replacement",
+    "Acura TLX discontinued"
+   ],
+   "first-generation": [
+    "2016 TLX",
+    "2017 TLX",
+    "TLX 2.4",
+    "TLX V6",
+    "TLX SH-AWD",
+    "TLX P-AWS",
+    "TLX 8-speed dual-clutch",
+    "TLX 9-speed",
+    "2020 TLX PMC Edition",
+    "TLX A-Spec 2018"
+   ],
+   "second-generation": [
+    "2021 TLX",
+    "TLX 2.0T",
+    "TLX turbo",
+    "TLX 10-speed",
+    "TLX touchpad",
+    "TLX A-Spec",
+    "TLX Advance",
+    "2024 TLX refresh"
+   ],
+   "type-s": [
+    "TLX Type S",
+    "TLX Type S 355 hp",
+    "TLX Type S PMC Edition",
+    "TLX Type S 0-60",
+    "TLX Type S vs M340i",
+    "TLX 3.0 turbo V6"
+   ],
+   "years-and-trims": [
+    "TLX trims",
+    "TLX Technology Package",
+    "TLX price",
+    "TLX model years",
+    "2023 TLX",
+    "2025 TLX",
+    "last TLX",
+    "TLX end of production"
+   ],
+   "recalls-and-checklist": [
+    "TLX recall",
+    "TLX recalls",
+    "TLX connecting rod",
+    "TLX engine failure",
+    "TLX fuel pump recall",
+    "TLX brake pedal recall",
+    "TLX reliability",
+    "TLX used price"
+   ]
+  }
+ }
+}

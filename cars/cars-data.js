@@ -46971,6 +46971,77 @@ const CARS_INDEX = [
   }
  },
  {
+  "id": "acura-ilx",
+  "name": "Acura ILX",
+  "aka": [
+   "ILX",
+   "ILX A-Spec",
+   "ILX Hybrid",
+   "DE1",
+   "DE2",
+   "DE3"
+  ],
+  "make": "Acura",
+  "maker": "Honda (Greensburg, Indiana, 2012–2014; Marysville, Ohio, 2015–2022)",
+  "years": "2013–2022",
+  "start": 2013,
+  "body": "4-door compact sedan",
+  "engine": "2.4-liter inline-4; 2.0-liter inline-4 or 1.5-liter hybrid before 2016",
+  "country": "Japan / United States",
+  "quick": "Acura's entry sedan for 10 model years: a Civic-based compact that found its best form in 2016, with a 201-hp, high-revving 2.4-liter and an 8-speed dual-clutch gearbox in every car.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "8-speed dual-clutch (2016–2022); 5-speed automatic, 6-speed manual or CVT before",
+  "specsFor": "2019–2022 ILX, 2.4-liter with 8-speed DCT",
+  "guide": {
+   "url": "/fitdrive/guides/acura-ilx/",
+   "title": "The Acura ILX Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 201,
+  "kg": 1404,
+  "kgNote": "Curb, 2022 base ILX",
+  "lbs": 3095,
+  "z60": {
+   "sec": 6.6,
+   "kind": "tested",
+   "note": "Car and Driver, 2016 ILX A-Spec, the same engine and gearbox; no 2019–2022 car was instrumented-tested"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 28,
+   "city": 24,
+   "hwy": 34,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, every 2019–2022 ILX"
+  },
+  "built": {
+   "count": 154984,
+   "approx": true,
+   "note": "Sold in the US, 2012–2023, including 2,812 hybrids"
+  },
+  "alongside": [
+   {
+    "id": "honda-civic-9th-gen",
+    "name": "Honda Civic (ninth generation)"
+   }
+  ],
+  "prev": null,
+  "next": {
+   "id": "acura-integra-de",
+   "name": "Acura Integra (fifth generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/acura-ilx.jpg?v=4316c605",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
   "id": "acura-integra-de",
   "name": "Acura Integra (fifth generation)",
   "aka": [

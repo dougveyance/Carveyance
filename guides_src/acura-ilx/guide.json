@@ -1,0 +1,505 @@
+{
+  "id": "acura-ilx",
+  "make": "Acura",
+  "model": "ILX",
+  "years": "2016–2022",
+  "byline": "Douglas James",
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "cars": [
+    "acura-ilx"
+  ],
+  "shop": {
+    "cargurus": "d2137",
+    "model": "ILX"
+  },
+  "chapters": [
+    "2019-2022",
+    "2016-2018",
+    "powertrain",
+    "trims-and-a-spec",
+    "year-by-year",
+    "recalls-and-checklist"
+  ],
+  "series": {
+    "y2016": {
+      "name": "2016 ILX",
+      "color": "#7fa6c2"
+    },
+    "y2017": {
+      "name": "2017 ILX",
+      "color": "#7fa6c2"
+    },
+    "y2018": {
+      "name": "2018 ILX",
+      "color": "#7fa6c2"
+    },
+    "y2019": {
+      "name": "2019 ILX",
+      "color": "#2E6E96"
+    },
+    "y2020": {
+      "name": "2020 ILX",
+      "color": "#2E6E96"
+    },
+    "y2021": {
+      "name": "2021 ILX",
+      "color": "#2E6E96"
+    },
+    "y2022": {
+      "name": "2022 ILX",
+      "color": "#e05c2a"
+    },
+    "t13m": {
+      "name": "2013 ILX 2.4, 6-speed manual (Car and Driver)",
+      "color": "#9aa5b1"
+    },
+    "t16a": {
+      "name": "2016 ILX A-Spec (Car and Driver)",
+      "color": "#2E6E96"
+    },
+    "t16t": {
+      "name": "2016 ILX Technology Plus and A-Spec (MotorTrend)",
+      "color": "#2E6E96"
+    },
+    "t16w": {
+      "name": "2016 ILX Technology Plus and A-Spec (MotorWeek)",
+      "color": "#7fa6c2"
+    },
+    "t15": {
+      "name": "2015 ILX 2.0, 5-speed automatic (Car and Driver)",
+      "color": "#9aa5b1"
+    },
+    "t13h": {
+      "name": "2013 ILX Hybrid (MotorTrend)",
+      "color": "#9aa5b1"
+    },
+    "p0": {
+      "name": "Base ILX",
+      "color": "#7fa6c2"
+    },
+    "pp": {
+      "name": "Premium",
+      "color": "#2E6E96"
+    },
+    "pt": {
+      "name": "Technology",
+      "color": "#2E6E96"
+    },
+    "ppa": {
+      "name": "Premium and A-Spec",
+      "color": "#e05c2a"
+    },
+    "pta": {
+      "name": "Technology and A-Spec",
+      "color": "#e05c2a"
+    },
+    "s2016": {
+      "name": "2016",
+      "color": "#7fa6c2"
+    },
+    "s2017": {
+      "name": "2017",
+      "color": "#7fa6c2"
+    },
+    "s2018": {
+      "name": "2018",
+      "color": "#7fa6c2"
+    },
+    "s2019": {
+      "name": "2019",
+      "color": "#2E6E96"
+    },
+    "s2020": {
+      "name": "2020",
+      "color": "#2E6E96"
+    },
+    "s2021": {
+      "name": "2021",
+      "color": "#2E6E96"
+    },
+    "s2022": {
+      "name": "2022",
+      "color": "#2E6E96"
+    }
+  },
+  "charts": {
+    "launch": {
+      "n": 1,
+      "title": "The ILX got cheaper as it got better",
+      "sub": "Base launch price of each model year, converted to 2026 dollars. The 2019 restyle cut the price by $2,200 while making the AcuraWatch driver aids standard.",
+      "source": "Acura press releases; US Bureau of Labor Statistics CPI",
+      "bars": [
+        [
+          "y2016",
+          39400,
+          "$39,400 ($27,900)"
+        ],
+        [
+          "y2017",
+          39000,
+          "$39,000 ($27,990)"
+        ],
+        [
+          "y2018",
+          38300,
+          "$38,300 ($28,100)"
+        ],
+        [
+          "y2019",
+          34500,
+          "$34,500 ($25,900)"
+        ],
+        [
+          "y2020",
+          33500,
+          "$33,500 ($25,900)"
+        ],
+        [
+          "y2021",
+          33700,
+          "$33,700 ($26,100)"
+        ],
+        [
+          "y2022",
+          31200,
+          "$31,200 ($27,300)"
+        ]
+      ]
+    },
+    "zero60": {
+      "n": 2,
+      "title": "The dual-clutch car matched the old manual",
+      "sub": "Tested 0-60 mph times in seconds for every ILX powertrain. Shorter is quicker. The 2016 to 2022 cars all use the same 201-hp engine and 8-speed DCT.",
+      "source": "Car and Driver, MotorTrend and MotorWeek, compiled by 0-60 Specs",
+      "bars": [
+        [
+          "t13h",
+          10.8,
+          "10.8 sec"
+        ],
+        [
+          "t15",
+          8.3,
+          "8.3 sec"
+        ],
+        [
+          "t16w",
+          7.1,
+          "7.1 sec"
+        ],
+        [
+          "t16t",
+          6.8,
+          "6.8 sec"
+        ],
+        [
+          "t16a",
+          6.6,
+          "6.6 sec"
+        ],
+        [
+          "t13m",
+          6.4,
+          "6.4 sec"
+        ]
+      ]
+    },
+    "packages": {
+      "n": 3,
+      "title": "Five ways to buy a 2019 ILX",
+      "sub": "Launch prices of the 2019 combinations, before destination, with 2026 equivalents. Only $5,650 separated the cheapest from the most expensive.",
+      "source": "Acura 2019 ILX pricing release; US Bureau of Labor Statistics CPI",
+      "bars": [
+        [
+          "p0",
+          25900,
+          "$25,900 (about $34,500)"
+        ],
+        [
+          "pp",
+          27650,
+          "$27,650 (about $36,800)"
+        ],
+        [
+          "pt",
+          29550,
+          "$29,550 (about $39,400)"
+        ],
+        [
+          "ppa",
+          29650,
+          "$29,650 (about $39,500)"
+        ],
+        [
+          "pta",
+          31550,
+          "$31,550 (about $42,000)"
+        ]
+      ]
+    },
+    "used": {
+      "n": 4,
+      "title": "What each model year is listed for",
+      "sub": "Average nationwide asking price of a used ILX by model year, all trims, mileages and conditions, December 2026. Asking prices, not sale prices.",
+      "source": "CarGurus price trends, accessed December 18, 2026",
+      "bars": [
+        [
+          "y2016",
+          13025,
+          "$13,025"
+        ],
+        [
+          "y2017",
+          13805,
+          "$13,805"
+        ],
+        [
+          "y2018",
+          14421,
+          "$14,421"
+        ],
+        [
+          "y2019",
+          17958,
+          "$17,958"
+        ],
+        [
+          "y2020",
+          18806,
+          "$18,806"
+        ],
+        [
+          "y2021",
+          21027,
+          "$21,027"
+        ],
+        [
+          "y2022",
+          21849,
+          "$21,849"
+        ]
+      ]
+    },
+    "sales": {
+      "n": 5,
+      "title": "The restyle brought buyers back, briefly",
+      "sub": "ILX sales in the US by calendar year. The final cars were sold in 2022.",
+      "source": "Acura sales data via GoodCarBadCar",
+      "bars": [
+        [
+          "s2016",
+          14597,
+          "14,597"
+        ],
+        [
+          "s2017",
+          11757,
+          "11,757"
+        ],
+        [
+          "s2018",
+          11273,
+          "11,273"
+        ],
+        [
+          "s2019",
+          14685,
+          "14,685"
+        ],
+        [
+          "s2020",
+          13414,
+          "13,414"
+        ],
+        [
+          "s2021",
+          13900,
+          "13,900"
+        ],
+        [
+          "s2022",
+          6296,
+          "6,296"
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hub-hero": {
+      "credit": "Acura",
+      "alt": "A red 2019 Acura ILX A-Spec driving past glass office towers",
+      "caption": "A 2019 ILX A-Spec"
+    },
+    "ch1-hero": {
+      "credit": "Acura",
+      "alt": "A dark gray 2019 Acura ILX driving on a coastal highway",
+      "caption": "A 2019 ILX"
+    },
+    "ch1-cabin": {
+      "credit": "Acura",
+      "alt": "The black leather front seats, steering wheel and dual-screen dashboard of a 2019 Acura ILX",
+      "caption": "The 2019 ILX cabin"
+    },
+    "ch1-screen": {
+      "credit": "Acura",
+      "alt": "The lower touchscreen of a 2019 Acura ILX showing Android Auto",
+      "caption": "Android Auto on the 2019 ILX's lower screen"
+    },
+    "ch2-hero": {
+      "credit": "Acura",
+      "alt": "A blue 2016 Acura ILX driving fast on a road with mountains behind it",
+      "caption": "A 2016 ILX"
+    },
+    "ch2-dash": {
+      "credit": "Acura",
+      "alt": "The dashboard of a 2016 Acura ILX with its 2 screens and the dual-clutch gear selector",
+      "caption": "The 2016 ILX dashboard"
+    },
+    "ch2-rear": {
+      "credit": "Acura",
+      "alt": "A silver 2016 Acura ILX seen from behind on a country road",
+      "caption": "A 2016 ILX"
+    },
+    "ch3-hero": {
+      "credit": "Acura",
+      "alt": "A dark gray 2016 Acura ILX seen from above, driving on a blurred road",
+      "caption": "A 2016 ILX"
+    },
+    "ch3-engine": {
+      "credit": "Acura",
+      "alt": "The direct-injected 2.4-liter four-cylinder engine in a 2016 Acura ILX",
+      "caption": "The 2016 ILX's 201-hp 2.4-liter"
+    },
+    "ch4-hero": {
+      "credit": "Acura",
+      "alt": "A bright blue 2019 Acura ILX A-Spec with dark wheels parked in a glass building",
+      "caption": "A 2019 ILX A-Spec"
+    },
+    "ch4-2016aspec": {
+      "credit": "Acura",
+      "alt": "A blue 2016 Acura ILX A-Spec with its rear spoiler, parked in a hangar",
+      "caption": "A 2016 ILX A-Spec"
+    },
+    "ch4-red": {
+      "credit": "Acura",
+      "alt": "The red leather front seats of a 2019 Acura ILX A-Spec",
+      "caption": "The 2019 A-Spec's red interior"
+    },
+    "ch5-hero": {
+      "credit": "Acura",
+      "alt": "A white 2019 Acura ILX A-Spec driving through a city at night",
+      "caption": "A 2019 ILX A-Spec"
+    },
+    "ch5-front": {
+      "credit": "Acura",
+      "alt": "A blue 2016 Acura ILX parked in front of the San Francisco Bay Bridge at dusk",
+      "caption": "A 2016 ILX"
+    },
+    "ch6-hero": {
+      "credit": "Acura",
+      "alt": "A red 2019 Acura ILX A-Spec seen from behind in a white hangar",
+      "caption": "A 2019 ILX A-Spec"
+    },
+    "ch6-side": {
+      "credit": "Acura",
+      "alt": "A silver 2016 Acura ILX parked side-on beneath large oak trees",
+      "caption": "A 2016 ILX"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard for the 2019 to 2022 Acura ILX: 7.6 out of 10"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard for the 2016 to 2018 Acura ILX: 7.4 out of 10"
+    }
+  },
+  "find": {
+    "picker": [
+      {
+        "model": "ILX, Premium, Technology or A-Spec",
+        "years": "2019–2022",
+        "ch": "2019-2022"
+      },
+      {
+        "model": "ILX, Premium, Technology Plus, A-Spec or Special Edition",
+        "years": "2016–2018",
+        "ch": "2016-2018"
+      }
+    ],
+    "terms": {
+      "": [
+        "Acura ILX",
+        "ILX",
+        "Acura ILX sedan",
+        "ILX sedan",
+        "entry Acura",
+        "Acura compact sedan"
+      ],
+      "2019-2022": [
+        "2019 ILX",
+        "2020 ILX",
+        "2021 ILX",
+        "2022 ILX",
+        "ILX facelift",
+        "ILX AcuraWatch",
+        "ILX CarPlay",
+        "ILX Android Auto",
+        "last ILX"
+      ],
+      "2016-2018": [
+        "2016 ILX",
+        "2017 ILX",
+        "2018 ILX",
+        "ILX Special Edition",
+        "AcuraWatch Plus",
+        "Technology Plus",
+        "Tech Plus",
+        "Jewel Eye"
+      ],
+      "powertrain": [
+        "ILX engine",
+        "2.4-liter",
+        "K24",
+        "K24V7",
+        "8DCT",
+        "8-speed DCT",
+        "dual-clutch",
+        "ILX transmission",
+        "torque converter",
+        "17-015",
+        "ILX premium fuel"
+      ],
+      "trims-and-a-spec": [
+        "ILX A-Spec",
+        "A-Spec",
+        "ILX Premium",
+        "ILX Technology",
+        "ILX trims",
+        "ILX packages",
+        "red interior"
+      ],
+      "year-by-year": [
+        "ILX model years",
+        "ILX years",
+        "ILX price",
+        "ILX value",
+        "ILX sales"
+      ],
+      "recalls-and-checklist": [
+        "ILX recall",
+        "ILX recalls",
+        "19V424",
+        "21V215",
+        "23V858",
+        "25V859",
+        "19V052",
+        "16V061",
+        "19V182",
+        "Takata",
+        "ILX fuel pump",
+        "ILX driveshaft",
+        "ILX brake recall"
+      ]
+    }
+  }
+}

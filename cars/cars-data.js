@@ -26885,29 +26885,239 @@ const CARS_INDEX = [
   "body": "5-door hatchback",
   "engine": "80-kW permanent-magnet synchronous motor",
   "country": "Japan",
-  "quick": "The first series-produced electric car that ordinary people actually bought, sold for 7 years on a battery with no active cooling.",
+  "quick": "The first electric car that ordinary Americans bought in numbers, sold for 7 years on a battery with no active cooling.",
+  "articles": [
+   "natural-selection"
+  ],
+  "latest": "2026-09-28",
+  "ownDates": [],
+  "dates": [
+   "2026-09-28"
+  ],
+  "drive": "Front-wheel drive",
+  "gearbox": "Single-speed reduction gear",
+  "specsFor": "2017 Leaf SV, 30 kWh",
+  "guide": {
+   "url": "/fitdrive/guides/nissan-leaf/",
+   "title": "The Nissan Leaf Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 107,
+  "kg": 1536,
+  "kgNote": "Curb, 2017 SV; the S was 3,323 lb and the SL 3,405",
+  "lbs": 3386,
+  "z60": {
+   "sec": 10.4,
+   "kind": "tested",
+   "note": "Car and Driver, 2016 SL with the same 30-kWh hardware"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 112,
+   "city": null,
+   "hwy": null,
+   "unit": "MPGe",
+   "kind": "epa",
+   "note": "EPA combined, 2017; 107-mile EPA range"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": {
+   "id": "nissan-leaf-ze1",
+   "name": "Nissan Leaf (second generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/nissan-leaf-ze0.jpg?v=fea0c715",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-leaf-ze1",
+  "name": "Nissan Leaf (second generation)",
+  "aka": [
+   "ZE1",
+   "Leaf PLUS",
+   "Leaf e+",
+   "Leaf SV PLUS"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan (Smyrna, Tennessee, for the US)",
+  "years": "2018–2025 (US)",
+  "start": 2018,
+  "body": "5-door hatchback",
+  "engine": "110-kW or 160-kW AC synchronous motor; 40, 60 or 62 kWh passively cooled battery",
+  "country": "Japan",
+  "quick": "The Leaf that looked like a normal car: a sharper hatchback with e-Pedal one-pedal driving, a 40-kWh or long-range PLUS battery, and passive battery cooling to the end.",
   "articles": [],
   "latest": "",
   "ownDates": [],
   "dates": [],
   "drive": "Front-wheel drive",
   "gearbox": "Single-speed reduction gear",
-  "specsFor": "2016 Leaf SV, 30 kWh",
-  "guide": null,
+  "specsFor": "2023–2025 Leaf SV PLUS, 60 kWh",
+  "guide": {
+   "url": "/fitdrive/guides/nissan-leaf/",
+   "title": "The Nissan Leaf Buyer's Guide"
+  },
   "shop": null,
-  "hp": 107,
-  "kg": 1500,
-  "kgNote": "Curb, 2017. The range ran to 1,538 kg (3,391 lb) by trim",
-  "lbs": 3307,
-  "z60": null,
+  "hp": 214,
+  "kg": 1769,
+  "kgNote": "Curb, 2025 SV PLUS",
+  "lbs": 3900,
+  "z60": {
+   "sec": 6.7,
+   "kind": "tested",
+   "note": "MotorTrend, 2024 SV PLUS"
+  },
   "top": null,
-  "mpg": null,
+  "mpg": {
+   "combined": 109,
+   "city": null,
+   "hwy": null,
+   "unit": "MPGe",
+   "kind": "epa",
+   "note": "EPA combined, 2025; 212-mile EPA range"
+  },
   "built": null,
   "alongside": [],
-  "prev": null,
+  "prev": {
+   "id": "nissan-leaf-ze0",
+   "name": "Nissan Leaf (first generation)"
+  },
+  "next": {
+   "id": "nissan-leaf-3rd-gen",
+   "name": "Nissan Leaf (third generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/nissan-leaf-ze1.jpg?v=04039264",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-leaf-3rd-gen",
+  "name": "Nissan Leaf (third generation)",
+  "aka": [
+   "Leaf S+",
+   "Leaf SV+",
+   "Leaf Platinum+",
+   "2026 Leaf"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan Motor Company (Tochigi, Japan)",
+  "years": "2026–present",
+  "start": 2026,
+  "body": "5-door electric crossover",
+  "engine": "160-kW AC synchronous motor; 75 kWh liquid-cooled battery",
+  "country": "Japan",
+  "quick": "The Leaf rebuilt as a low electric crossover, with a liquid-cooled 75-kWh battery, a built-in Tesla-style NACS port and up to 303 miles of range.",
+  "articles": [
+   "industry-brief-2026-12-21",
+   "natural-selection"
+  ],
+  "latest": "2026-12-21",
+  "ownDates": [],
+  "dates": [
+   "2026-12-21",
+   "2026-09-28"
+  ],
+  "drive": "Front-wheel drive",
+  "gearbox": "Single-speed reduction gear",
+  "specsFor": "2026 Leaf S+, 75 kWh",
+  "guide": {
+   "url": "/fitdrive/guides/nissan-leaf/",
+   "title": "The Nissan Leaf Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 214,
+  "kg": 1899,
+  "kgNote": "Curb, S+",
+  "lbs": 4187,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 121,
+   "city": null,
+   "hwy": null,
+   "unit": "MPGe",
+   "kind": "epa",
+   "note": "EPA combined, 131 city and 111 highway; 303-mile EPA range"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": "nissan-leaf-ze1",
+   "name": "Nissan Leaf (second generation)"
+  },
   "next": null,
   "photo": {
-   "card": "/assets/images/cars/nissan-leaf-ze0.jpg?v=fea0c715",
+   "card": "/assets/images/cars/nissan-leaf-3rd-gen.jpg?v=dcedebfb",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "nissan-quest-re52",
+  "name": "Nissan Quest (fourth generation)",
+  "aka": [
+   "RE52",
+   "E52",
+   "Quest LE",
+   "Quest Platinum"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan (Kyushu, Japan)",
+  "years": "2011–2017",
+  "start": 2011,
+  "body": "Minivan with 2 sliding doors, 7 seats",
+  "engine": "3.5-liter VQ35DE V6",
+  "country": "Japan",
+  "quick": "Nissan's last minivan: a quiet, comfortable seven-seater with a 260-hp V6 and a CVT, sold for 2017 mostly to rental fleets.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "CVT",
+  "specsFor": "2017 Quest SV",
+  "guide": {
+   "url": "/fitdrive/guides/nissan-quest/",
+   "title": "The Nissan Quest Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 260,
+  "kg": 1988,
+  "kgNote": "Curb, 2017 SV; 4,344 to 4,548 lb by trim",
+  "lbs": 4383,
+  "z60": {
+   "sec": 7.9,
+   "kind": "tested",
+   "note": "Car and Driver, 2011 LE; MotorTrend timed a 2014 LE at the same"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 22,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2017; 20 city and 27 highway"
+  },
+  "built": {
+   "count": 79349,
+   "approx": true,
+   "note": "US sales reported for the fourth generation from 2011 to spring 2017"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Nissan Quest (third generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-quest-re52.jpg?v=f85d93fb",
    "pos": "",
    "fit": ""
   }

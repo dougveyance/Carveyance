@@ -1,0 +1,446 @@
+{
+  "id": "nissan-quest",
+  "make": "Nissan",
+  "model": "Quest",
+  "years": "2017",
+  "byline": "Douglas James",
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "cars": [
+    "nissan-quest-re52"
+  ],
+  "shop": {
+    "cargurus": "d248",
+    "model": "Quest"
+  },
+  "chapters": [
+    "the-2017-quest",
+    "trims",
+    "v6-and-cvt",
+    "cabin-and-cargo",
+    "safety-and-checklist"
+  ],
+  "series": {
+    "pts": {
+      "name": "S",
+      "color": "#9aa5b1"
+    },
+    "wts": {
+      "name": "S",
+      "color": "#9aa5b1"
+    },
+    "yts": {
+      "name": "S",
+      "color": "#9aa5b1"
+    },
+    "ptv": {
+      "name": "SV",
+      "color": "#2E6E96"
+    },
+    "wtv": {
+      "name": "SV",
+      "color": "#2E6E96"
+    },
+    "ytv": {
+      "name": "SV",
+      "color": "#2E6E96"
+    },
+    "ptl": {
+      "name": "SL",
+      "color": "#5b7f99"
+    },
+    "wtl": {
+      "name": "SL",
+      "color": "#5b7f99"
+    },
+    "ytl": {
+      "name": "SL",
+      "color": "#5b7f99"
+    },
+    "ptp": {
+      "name": "Platinum",
+      "color": "#e05c2a"
+    },
+    "wtp": {
+      "name": "Platinum",
+      "color": "#e05c2a"
+    },
+    "ytp": {
+      "name": "Platinum",
+      "color": "#e05c2a"
+    },
+    "z14": {
+      "name": "2014 LE (MotorTrend)",
+      "color": "#e05c2a"
+    },
+    "z11c": {
+      "name": "2011 LE (Car and Driver)",
+      "color": "#e05c2a"
+    },
+    "z11m": {
+      "name": "2011 LE (MotorTrend)",
+      "color": "#f0936b"
+    },
+    "z11e": {
+      "name": "2011 (Edmunds)",
+      "color": "#f0936b"
+    },
+    "z04": {
+      "name": "2004 3.5 SE (Car and Driver)",
+      "color": "#2E6E96"
+    },
+    "z07": {
+      "name": "2007 3.5 SL (Car and Driver)",
+      "color": "#2E6E96"
+    },
+    "z99": {
+      "name": "1999 GXE (MotorTrend)",
+      "color": "#9aa5b1"
+    },
+    "z95": {
+      "name": "1995 GXE (MotorTrend)",
+      "color": "#9aa5b1"
+    },
+    "c1": {
+      "name": "Behind the front seats (Nissan)",
+      "color": "#1d4a66"
+    },
+    "c2": {
+      "name": "Behind the 2nd row (Nissan)",
+      "color": "#2E6E96"
+    },
+    "c3": {
+      "name": "Behind the 3rd row, with the well (Nissan)",
+      "color": "#e05c2a"
+    },
+    "c4": {
+      "name": "Behind the 3rd row, above the floor (Edmunds)",
+      "color": "#f0936b"
+    }
+  },
+  "charts": {
+    "prices": {
+      "n": 1,
+      "title": "What a new 2017 Quest cost",
+      "sub": "Launch MSRP of each 2017 trim before the $960 destination charge, in 2026 dollars.",
+      "source": "iSeeCars; Kelley Blue Book; US CPI",
+      "bars": [
+        [
+          "pts",
+          36300,
+          "$36,300"
+        ],
+        [
+          "ptv",
+          41700,
+          "$41,700"
+        ],
+        [
+          "ptl",
+          46500,
+          "$46,500"
+        ],
+        [
+          "ptp",
+          59000,
+          "$59,000"
+        ]
+      ]
+    },
+    "weight": {
+      "n": 2,
+      "title": "Equipment adds weight",
+      "sub": "Factory curb weight in pounds for each 2017 Quest trim.",
+      "source": "Nissan",
+      "bars": [
+        [
+          "wts",
+          4344,
+          "4,344 lb"
+        ],
+        [
+          "wtv",
+          4383,
+          "4,383 lb"
+        ],
+        [
+          "wtl",
+          4474,
+          "4,474 lb"
+        ],
+        [
+          "wtp",
+          4548,
+          "4,548 lb"
+        ]
+      ]
+    },
+    "payload": {
+      "n": 3,
+      "title": "Payload falls as the trims climb",
+      "sub": "Nissan's rated payload in pounds, including passengers. Every trim tows 3,500 lb.",
+      "source": "Nissan",
+      "bars": [
+        [
+          "yts",
+          1447,
+          "1,447 lb"
+        ],
+        [
+          "ytv",
+          1416,
+          "1,416 lb"
+        ],
+        [
+          "ytl",
+          1315,
+          "1,315 lb"
+        ],
+        [
+          "ytp",
+          1250,
+          "1,250 lb"
+        ]
+      ]
+    },
+    "zero60": {
+      "n": 4,
+      "title": "Quicker with every generation",
+      "sub": "Instrumented 0-60 mph times for Quests from 1995 to 2014, in seconds. Shorter bars are quicker.",
+      "source": "0-60 Specs, collecting Car and Driver and MotorTrend tests; Edmunds",
+      "bars": [
+        [
+          "z14",
+          7.9,
+          "7.9 sec"
+        ],
+        [
+          "z11c",
+          7.9,
+          "7.9 sec"
+        ],
+        [
+          "z11m",
+          8.0,
+          "8.0 sec"
+        ],
+        [
+          "z11e",
+          9.0,
+          "9.0 sec"
+        ],
+        [
+          "z04",
+          7.9,
+          "7.9 sec"
+        ],
+        [
+          "z07",
+          8.8,
+          "8.8 sec"
+        ],
+        [
+          "z99",
+          11.2,
+          "11.2 sec"
+        ],
+        [
+          "z95",
+          11.4,
+          "11.4 sec"
+        ]
+      ]
+    },
+    "cargo": {
+      "n": 5,
+      "title": "Two ways to measure the back",
+      "sub": "Cargo volume in cubic feet. Nissan's third-row figure counts the underfloor well; Edmunds' doesn't.",
+      "source": "Nissan; Edmunds",
+      "bars": [
+        [
+          "c1",
+          108.4,
+          "108.4 cu ft"
+        ],
+        [
+          "c2",
+          63.6,
+          "63.6 cu ft"
+        ],
+        [
+          "c3",
+          37.1,
+          "37.1 cu ft"
+        ],
+        [
+          "c4",
+          25.7,
+          "25.7 cu ft"
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hub-hero": {
+      "credit": "Nissan",
+      "alt": "A brown 2017 Nissan Quest parked in front of a modern house"
+    },
+    "hub-1997": {
+      "credit": "Nissan",
+      "alt": "A silver 1997 Nissan Quest, from the first generation, parked by a playground"
+    },
+    "ch1-hero": {
+      "credit": "Nissan",
+      "alt": "A silver fourth-generation Nissan Quest seen from the side in front of a glass building"
+    },
+    "ch1-rear": {
+      "credit": "Nissan",
+      "alt": "The back of a light gold 2014 Nissan Quest parked among desert plants"
+    },
+    "ch1-dash": {
+      "credit": "Nissan",
+      "alt": "The dashboard, steering wheel and front seats of a 2014 Nissan Quest"
+    },
+    "ch1-cabin": {
+      "credit": "Nissan",
+      "alt": "The light-colored cabin of a fourth-generation Nissan Quest, seen from behind the front seats"
+    },
+    "ch2-hero": {
+      "credit": "Nissan",
+      "alt": "A light gold 2014 Nissan Quest parked in front of a modern building"
+    },
+    "ch2-wheel": {
+      "credit": "Nissan",
+      "alt": "The alloy wheel and tire of a 2014 Nissan Quest"
+    },
+    "ch2-roof": {
+      "credit": "Nissan",
+      "alt": "The glass roof panels of a 2014 Nissan Quest, seen from above"
+    },
+    "ch2-screen": {
+      "credit": "Nissan",
+      "alt": "The overhead rear entertainment screen in a 2014 Nissan Quest"
+    },
+    "ch2-console": {
+      "credit": "Nissan",
+      "alt": "The center stack, shifter and climate controls of a 2014 Nissan Quest"
+    },
+    "ch3-hero": {
+      "credit": "Nissan",
+      "alt": "A light gold 2014 Nissan Quest seen from the side, with mountains behind"
+    },
+    "ch3-engine": {
+      "credit": "Nissan",
+      "alt": "The 3.5-liter V6 under the hood of a fourth-generation Nissan Quest"
+    },
+    "ch3-shifter": {
+      "credit": "Nissan",
+      "alt": "The shifter, push-button start and climate controls of a 2014 Nissan Quest"
+    },
+    "ch3-gauges": {
+      "credit": "Nissan",
+      "alt": "The instrument cluster of a 2014 Nissan Quest"
+    },
+    "ch4-hero": {
+      "credit": "Nissan",
+      "alt": "The cargo area of a 2014 Nissan Quest with the second and third rows folded flat"
+    },
+    "ch4-well": {
+      "credit": "Nissan",
+      "alt": "The deep cargo well behind the third row of a 2014 Nissan Quest"
+    },
+    "ch4-seats": {
+      "credit": "Nissan",
+      "alt": "The second-row captain's chairs of a 2014 Nissan Quest, seen through the open sliding door"
+    },
+    "ch4-hatch": {
+      "credit": "Nissan",
+      "alt": "The open tailgate of a 2014 Nissan Quest with plants and garden supplies loaded inside"
+    },
+    "ch4-flat": {
+      "credit": "Nissan",
+      "alt": "The folded seats of a 2014 Nissan Quest, seen from the tailgate"
+    },
+    "ch5-hero": {
+      "credit": "Nissan",
+      "alt": "A light gold 2014 Nissan Quest parked under a building at dusk"
+    },
+    "ch5-front": {
+      "credit": "Nissan",
+      "alt": "The front of a light gold 2014 Nissan Quest"
+    },
+    "ch5-tail": {
+      "credit": "Nissan",
+      "alt": "The tailgate, chrome trim and taillight of a 2014 Nissan Quest"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard: 2017 Nissan Quest scores 6.6 out of 10"
+    }
+  },
+  "find": {
+    "picker": [
+      {
+        "model": "Quest S",
+        "years": "2017",
+        "ch": "trims"
+      },
+      {
+        "model": "Quest SV",
+        "years": "2017",
+        "ch": "trims"
+      },
+      {
+        "model": "Quest SL or Platinum",
+        "years": "2017",
+        "ch": "trims"
+      }
+    ],
+    "terms": {
+      "": [
+        "Nissan Quest",
+        "Quest",
+        "Quest minivan",
+        "Nissan minivan",
+        "RE52",
+        "E52"
+      ],
+      "the-2017-quest": [
+        "2017 Quest",
+        "Quest review",
+        "last Quest",
+        "Quest discontinued"
+      ],
+      "trims": [
+        "Quest S",
+        "Quest SV",
+        "Quest SL",
+        "Quest Platinum",
+        "Quest trims",
+        "Quest fleet"
+      ],
+      "v6-and-cvt": [
+        "Quest CVT",
+        "Quest transmission",
+        "CVT judder",
+        "P17F0",
+        "VQ35DE",
+        "Quest towing",
+        "Quest mpg"
+      ],
+      "cabin-and-cargo": [
+        "Quest cargo",
+        "Quest seats",
+        "captain's chairs",
+        "Quest third row",
+        "cargo well"
+      ],
+      "safety-and-checklist": [
+        "Quest safety",
+        "Quest crash test",
+        "small overlap",
+        "Quest recall",
+        "ex-rental Quest"
+      ]
+    }
+  }
+}

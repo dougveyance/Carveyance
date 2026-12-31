@@ -1,0 +1,407 @@
+{
+  "id": "acura-adx",
+  "make": "Acura",
+  "model": "ADX",
+  "years": "2025–2026",
+  "byline": "Douglas James",
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "cars": [
+    "acura-adx"
+  ],
+  "shop": {
+    "cargurus": "d3387",
+    "model": "ADX"
+  },
+  "chapters": [
+    "front-wheel-drive",
+    "all-wheel-drive",
+    "trims-and-prices",
+    "space-and-cabin",
+    "ownership-and-checklist"
+  ],
+  "series": {
+    "bf": {
+      "name": "ADX, FWD",
+      "color": "#7fa6c2"
+    },
+    "ba": {
+      "name": "ADX, AWD",
+      "color": "#7fa6c2"
+    },
+    "af": {
+      "name": "A-Spec, FWD",
+      "color": "#2E6E96"
+    },
+    "aa": {
+      "name": "A-Spec, AWD",
+      "color": "#2E6E96"
+    },
+    "vf": {
+      "name": "A-Spec with Advance, FWD",
+      "color": "#1d4a66"
+    },
+    "va": {
+      "name": "A-Spec with Advance, AWD",
+      "color": "#e05c2a"
+    },
+    "fc": {
+      "name": "FWD, city",
+      "color": "#2E6E96"
+    },
+    "fh": {
+      "name": "FWD, highway",
+      "color": "#2E6E96"
+    },
+    "fm": {
+      "name": "FWD, combined",
+      "color": "#1d4a66"
+    },
+    "ac": {
+      "name": "AWD, city",
+      "color": "#7fa6c2"
+    },
+    "ah": {
+      "name": "AWD, highway",
+      "color": "#7fa6c2"
+    },
+    "am": {
+      "name": "AWD, combined",
+      "color": "#9aa5b1"
+    },
+    "w1": {
+      "name": "Base ADX, FWD",
+      "color": "#2E6E96"
+    },
+    "w2": {
+      "name": "Base ADX, AWD",
+      "color": "#7fa6c2"
+    },
+    "w3": {
+      "name": "A-Spec with Advance, AWD",
+      "color": "#e05c2a"
+    },
+    "w4": {
+      "name": "Car and Driver's A-Spec with Advance AWD, as tested",
+      "color": "#9aa5b1"
+    },
+    "y25": {
+      "name": "2025 ADX",
+      "color": "#2E6E96"
+    },
+    "y26": {
+      "name": "2026 ADX",
+      "color": "#e05c2a"
+    },
+    "c1": {
+      "name": "Base and A-Spec, behind rear seat",
+      "color": "#2E6E96"
+    },
+    "c2": {
+      "name": "A-Spec with Advance, behind rear seat",
+      "color": "#e05c2a"
+    },
+    "c3": {
+      "name": "Base and A-Spec, rear seat folded",
+      "color": "#2E6E96"
+    },
+    "c4": {
+      "name": "A-Spec with Advance, rear seat folded",
+      "color": "#e05c2a"
+    }
+  },
+  "charts": {
+    "ladder": {
+      "n": 1,
+      "title": "Six ways to buy an ADX",
+      "sub": "Launch prices before destination, the same for 2025 and 2026. All-wheel drive adds $2,000 to every grade.",
+      "source": "Acura 2025 and 2026 ADX pricing releases",
+      "bars": [
+        [
+          "bf",
+          35000,
+          "$35,000"
+        ],
+        [
+          "ba",
+          37000,
+          "$37,000"
+        ],
+        [
+          "af",
+          38000,
+          "$38,000"
+        ],
+        [
+          "aa",
+          40000,
+          "$40,000"
+        ],
+        [
+          "vf",
+          42000,
+          "$42,000"
+        ],
+        [
+          "va",
+          44000,
+          "$44,000"
+        ]
+      ]
+    },
+    "economy": {
+      "n": 2,
+      "title": "Front-wheel drive saves 1 mpg everywhere",
+      "sub": "EPA fuel economy in mpg, identical for 2025 and 2026.",
+      "source": "Acura 2025 and 2026 ADX pricing and EPA releases",
+      "bars": [
+        [
+          "fh",
+          31,
+          "31 mpg"
+        ],
+        [
+          "ah",
+          30,
+          "30 mpg"
+        ],
+        [
+          "fm",
+          28,
+          "28 mpg"
+        ],
+        [
+          "am",
+          27,
+          "27 mpg"
+        ],
+        [
+          "fc",
+          26,
+          "26 mpg"
+        ],
+        [
+          "ac",
+          25,
+          "25 mpg"
+        ]
+      ]
+    },
+    "weight": {
+      "n": 3,
+      "title": "All-wheel drive adds weight, not power",
+      "sub": "Curb weight in pounds. Every version has the same 190 hp.",
+      "source": "Acura 2025 ADX press kit and 2026 specifications; Car and Driver",
+      "bars": [
+        [
+          "w1",
+          3369,
+          "3,369 lb"
+        ],
+        [
+          "w2",
+          3514,
+          "3,514 lb"
+        ],
+        [
+          "w4",
+          3601,
+          "3,601 lb"
+        ],
+        [
+          "w3",
+          3611,
+          "3,611 lb"
+        ]
+      ]
+    },
+    "used": {
+      "n": 4,
+      "title": "What each model year is listed for",
+      "sub": "Average nationwide asking price of a used ADX by model year, all grades and both drivetrains. Asking prices, not sale prices, from a page cached in October 2026.",
+      "source": "CarGurus price trends, retrieved December 30, 2026",
+      "bars": [
+        [
+          "y25",
+          34829,
+          "$34,829"
+        ],
+        [
+          "y26",
+          36642,
+          "$36,642"
+        ]
+      ]
+    },
+    "cargo": {
+      "n": 5,
+      "title": "The Advance gives up a little space to its subwoofer",
+      "sub": "Cargo volume in cubic feet.",
+      "source": "Acura 2026 ADX specifications",
+      "bars": [
+        [
+          "c3",
+          55.1,
+          "55.1 cu ft"
+        ],
+        [
+          "c4",
+          53.9,
+          "53.9 cu ft"
+        ],
+        [
+          "c1",
+          24.4,
+          "24.4 cu ft"
+        ],
+        [
+          "c2",
+          23.2,
+          "23.2 cu ft"
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hub-hero": {
+      "credit": "Acura",
+      "alt": "A bright blue 2025 Acura ADX A-Spec driving on a desert highway at dusk",
+      "caption": "A 2025 ADX A-Spec with Advance"
+    },
+    "ch1-hero": {
+      "credit": "Acura",
+      "alt": "A gray 2025 Acura ADX driving toward the camera on a mountain road",
+      "caption": "A 2025 ADX A-Spec with Advance, fitted with Acura accessories"
+    },
+    "ch1-front": {
+      "credit": "Acura",
+      "alt": "The light gray and blue cabin of a 2025 Acura ADX seen from the rear seat",
+      "caption": "The 2025 ADX A-Spec cabin"
+    },
+    "ch2-hero": {
+      "credit": "Acura",
+      "alt": "A gray 2025 Acura ADX seen from behind cornering on a mountain road",
+      "caption": "A 2025 ADX A-Spec with Advance, fitted with Acura accessories"
+    },
+    "ch2-rear": {
+      "credit": "Acura",
+      "alt": "The rear wheel and dark lower bodywork of a gray 2025 Acura ADX",
+      "caption": "A 2025 ADX A-Spec with Advance, fitted with Acura accessories"
+    },
+    "ch3-hero": {
+      "credit": "Acura",
+      "alt": "A gray 2025 Acura ADX A-Spec driving on a winding road above a valley",
+      "caption": "A 2025 ADX A-Spec with Advance, fitted with Acura accessories"
+    },
+    "ch3-red": {
+      "credit": "Acura",
+      "alt": "The red and black interior of a 2025 Acura ADX A-Spec",
+      "caption": "A 2025 ADX A-Spec interior"
+    },
+    "ch3-screen": {
+      "credit": "Acura",
+      "alt": "A driver touching the 9-inch touchscreen of a 2025 Acura ADX at sunset",
+      "caption": "The 9-inch touchscreen"
+    },
+    "ch4-hero": {
+      "credit": "Acura",
+      "alt": "A gray 2025 Acura ADX parked on a mountain overlook, seen from behind",
+      "caption": "A 2025 ADX A-Spec with Advance, fitted with Acura accessories"
+    },
+    "ch4-rear-seat": {
+      "credit": "Acura",
+      "alt": "The light gray rear seat with blue accents in a 2025 Acura ADX",
+      "caption": "The ADX's rear seat"
+    },
+    "ch4-cargo": {
+      "credit": "Acura",
+      "alt": "The underfloor storage tray in the cargo area of a 2025 Acura ADX",
+      "caption": "Storage under the ADX's cargo floor"
+    },
+    "ch5-hero": {
+      "credit": "Acura",
+      "alt": "A gray 2025 Acura ADX parked head-on at a mountain overlook",
+      "caption": "A 2025 ADX A-Spec with Advance, fitted with Acura accessories"
+    },
+    "ch5-front": {
+      "credit": "Acura",
+      "alt": "The diamond grille and headlight of a gray 2025 Acura ADX",
+      "caption": "A 2025 ADX A-Spec with Advance, fitted with Acura accessories"
+    },
+    "ch5-detail": {
+      "credit": "Acura",
+      "alt": "The center console and gear selector buttons of a 2025 Acura ADX",
+      "caption": "The ADX's center console"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard for the 2025 to 2026 Acura ADX with front-wheel drive: 7.2 out of 10, provisional"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard for the 2025 to 2026 Acura ADX with all-wheel drive: 7.2 out of 10, provisional"
+    }
+  },
+  "find": {
+    "picker": [
+      {
+        "model": "ADX, A-Spec or A-Spec with Advance, FWD",
+        "years": "2025–2026",
+        "ch": "front-wheel-drive"
+      },
+      {
+        "model": "ADX, A-Spec or A-Spec with Advance, AWD",
+        "years": "2025–2026",
+        "ch": "all-wheel-drive"
+      }
+    ],
+    "terms": {
+      "": [
+        "Acura ADX",
+        "ADX",
+        "Acura small SUV",
+        "Acura compact SUV",
+        "ADX crossover"
+      ],
+      "front-wheel-drive": [
+        "ADX FWD",
+        "ADX front-wheel drive",
+        "ADX mpg",
+        "ADX engine",
+        "ADX 1.5 turbo",
+        "ADX head gasket",
+        "26-001"
+      ],
+      "all-wheel-drive": [
+        "ADX AWD",
+        "ADX all-wheel drive",
+        "ADX SH-AWD",
+        "ADX snow",
+        "ADX 0-60"
+      ],
+      "trims-and-prices": [
+        "ADX A-Spec",
+        "ADX Advance",
+        "ADX price",
+        "ADX trims",
+        "2025 ADX",
+        "2026 ADX",
+        "ADX Bang & Olufsen"
+      ],
+      "space-and-cabin": [
+        "ADX cargo",
+        "ADX rear seat",
+        "ADX dimensions",
+        "ADX Google built-in",
+        "ADX CarPlay",
+        "ADX weight"
+      ],
+      "ownership-and-checklist": [
+        "ADX recall",
+        "ADX recalls",
+        "ADX warranty",
+        "ADX reliability",
+        "ADX software update",
+        "26-005"
+      ]
+    }
+  }
+}

@@ -81777,7 +81777,8 @@ const CARS = [
     "family": null,
     "name": "Acura ADX",
     "aka": [
-      "ADX A-Spec"
+      "ADX A-Spec",
+      "ADX A-Spec with Advance"
     ],
     "make": "Acura",
     "maker": "Honda (Celaya, Mexico)",
@@ -81790,23 +81791,23 @@ const CARS = [
     "engine": "1.5-liter turbo inline-4",
     "drive": "Front-wheel drive or all-wheel drive",
     "gearbox": "CVT",
-    "specsFor": "2026 ADX AWD with A-Spec and Advance packages",
+    "specsFor": "2025–2026 ADX A-Spec with Advance, AWD",
     "power": {
       "hp": 190,
-      "note": "With 179 lb-ft",
-      "src": "https://www.edmunds.com/acura/adx/2026/features-specs/"
+      "note": "At 6,000 rpm, with 179 lb-ft from 1,700 rpm; the same in every version",
+      "src": "https://acuranews.com/en-US/releases/release-fc717d1a3195503017d66b669d031097-2025-adx-press-kit"
     },
     "weight": {
       "kg": 1638,
       "lb": 3611,
-      "note": "Curb, AWD with A-Spec and Advance packages",
-      "src": "https://www.edmunds.com/acura/adx/2026/features-specs/"
+      "note": "Curb, A-Spec with Advance, AWD",
+      "src": "https://acuranews.com/en-US/releases/release-c6bc9770aed09765fad31482f4010970-2026-acura-adx-specifications-features"
     },
     "zero60": {
-     "sec": 8.2,
-     "kind": "tested",
-     "note": "Motor Trend, ADX AWD with the CVT. Quarter mile 16.4 sec at 87.8 mph; a second run recorded 8.4",
-     "src": "https://www.0-60specs.com/0-60-times"
+      "sec": 8.7,
+      "kind": "tested",
+      "note": "Car and Driver, 2025 A-Spec with Advance, AWD",
+      "src": "https://www.caranddriver.com/reviews/a64907151/2025-acura-adx-test/"
     },
     "top": {
       "na": "Acura hasn't published one"
@@ -81817,47 +81818,145 @@ const CARS = [
       "hwy": 30,
       "unit": "mpg",
       "kind": "epa",
-      "note": "EPA, 2026 AWD with A-Spec and Advance packages (via Edmunds)",
-      "src": "https://www.edmunds.com/acura/adx/2026/features-specs/"
+      "note": "EPA, AWD, 2025 and 2026",
+      "src": "https://acuranews.com/en-US/releases/release-2a30447979673882e0608a518f07fb20-2026-acura-adx-pricing-epa-ratings-september"
     },
     "built": {
       "na": "Acura hasn't published a total"
     },
     "versions": [
-     {
-      "name": "AWD A-Spec Advance",
-      "detail": "The most popular version; $44,000"
-     },
-     {
-      "name": "FWD",
-      "detail": "From $35,000",
-      "power": {
-       "hp": 190,
-       "note": "The same engine with front-wheel drive rather than all-wheel drive",
-       "src": "https://www.edmunds.com/acura/adx/2026/features-specs/"
+      {
+        "name": "ADX and A-Spec, FWD",
+        "detail": "The lightest and most economical ADX. $35,000 for the base car and $38,000 for the A-Spec in both 2025 and 2026; the 2025 base price is about $36,400 in 2026 money",
+        "power": {
+          "hp": 190,
+          "note": "With 179 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/release-fc717d1a3195503017d66b669d031097-2025-adx-press-kit"
+        },
+        "weight": {
+          "kg": 1528,
+          "lb": 3369,
+          "note": "Curb, base ADX, FWD",
+          "src": "https://acuranews.com/en-US/releases/release-c6bc9770aed09765fad31482f4010970-2026-acura-adx-specifications-features"
+        },
+        "zero60": {
+          "sec": 8.7,
+          "kind": "tested",
+          "note": "Car and Driver's AWD A-Spec with Advance; no front-drive ADX was instrumented-tested",
+          "src": "https://www.caranddriver.com/reviews/a64907151/2025-acura-adx-test/"
+        },
+        "top": {
+          "na": "Acura hasn't published one"
+        },
+        "mpg": {
+          "combined": 28,
+          "city": 26,
+          "hwy": 31,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, FWD, 2025 and 2026",
+          "src": "https://acuranews.com/en-US/releases/release-2a30447979673882e0608a518f07fb20-2026-acura-adx-pricing-epa-ratings-september"
+        }
       },
-      "weight": {
-       "kg": 1638,
-       "lb": 3611,
-       "note": "The same engine with front-wheel drive rather than all-wheel drive",
-       "src": "https://www.edmunds.com/acura/adx/2026/features-specs/"
+      {
+        "name": "ADX and A-Spec, AWD",
+        "detail": "Intelligent Control System all-wheel drive, able to send more than half the torque to the rear. $37,000 and $40,000",
+        "power": {
+          "hp": 190,
+          "note": "With 179 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/release-fc717d1a3195503017d66b669d031097-2025-adx-press-kit"
+        },
+        "weight": {
+          "kg": 1594,
+          "lb": 3514,
+          "note": "Curb, base ADX, AWD",
+          "src": "https://acuranews.com/en-US/releases/release-c6bc9770aed09765fad31482f4010970-2026-acura-adx-specifications-features"
+        },
+        "zero60": {
+          "sec": 8.7,
+          "kind": "tested",
+          "note": "Car and Driver, 2025 A-Spec with Advance, AWD",
+          "src": "https://www.caranddriver.com/reviews/a64907151/2025-acura-adx-test/"
+        },
+        "top": {
+          "na": "Acura hasn't published one"
+        },
+        "mpg": {
+          "combined": 27,
+          "city": 25,
+          "hwy": 30,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, AWD, 2025 and 2026",
+          "src": "https://acuranews.com/en-US/releases/release-2a30447979673882e0608a518f07fb20-2026-acura-adx-pricing-epa-ratings-september"
+        }
       },
-      "zero60": {
-       "sec": 8.2,
-       "kind": "tested",
-       "note": "The same engine with front-wheel drive rather than all-wheel drive",
-       "src": "https://www.0-60specs.com/0-60-times"
+      {
+        "name": "A-Spec with Advance, FWD",
+        "detail": "Leather, Bang & Olufsen audio, Google built-in, a multi-view camera and parking sensors. $42,000",
+        "power": {
+          "hp": 190,
+          "note": "With 179 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/release-fc717d1a3195503017d66b669d031097-2025-adx-press-kit"
+        },
+        "weight": {
+          "kg": 1638,
+          "lb": 3611,
+          "note": "Acura publishes the AWD figure, 3,611 lb; the FWD car is lighter by roughly the 145 lb that separates the base cars",
+          "src": "https://acuranews.com/en-US/releases/release-c6bc9770aed09765fad31482f4010970-2026-acura-adx-specifications-features"
+        },
+        "zero60": {
+          "sec": 8.7,
+          "kind": "tested",
+          "note": "Car and Driver's AWD A-Spec with Advance; no front-drive ADX was instrumented-tested",
+          "src": "https://www.caranddriver.com/reviews/a64907151/2025-acura-adx-test/"
+        },
+        "top": {
+          "na": "Acura hasn't published one"
+        },
+        "mpg": {
+          "combined": 28,
+          "city": 26,
+          "hwy": 31,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, FWD, 2025 and 2026",
+          "src": "https://acuranews.com/en-US/releases/release-2a30447979673882e0608a518f07fb20-2026-acura-adx-pricing-epa-ratings-september"
+        }
       },
-      "mpg": {
-       "combined": 27,
-       "city": 25,
-       "hwy": 30,
-       "unit": "mpg",
-       "kind": "epa",
-       "note": "The same engine with front-wheel drive rather than all-wheel drive",
-       "src": "https://www.edmunds.com/acura/adx/2026/features-specs/"
+      {
+        "name": "A-Spec with Advance, AWD",
+        "detail": "The most expensive ADX, at $44,000, about $45,700 in 2026 money for a 2025",
+        "power": {
+          "hp": 190,
+          "note": "With 179 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/release-fc717d1a3195503017d66b669d031097-2025-adx-press-kit"
+        },
+        "weight": {
+          "kg": 1638,
+          "lb": 3611,
+          "note": "Curb",
+          "src": "https://acuranews.com/en-US/releases/release-c6bc9770aed09765fad31482f4010970-2026-acura-adx-specifications-features"
+        },
+        "zero60": {
+          "sec": 8.7,
+          "kind": "tested",
+          "note": "Car and Driver, 2025 A-Spec with Advance, AWD",
+          "src": "https://www.caranddriver.com/reviews/a64907151/2025-acura-adx-test/"
+        },
+        "top": {
+          "na": "Acura hasn't published one"
+        },
+        "mpg": {
+          "combined": 27,
+          "city": 25,
+          "hwy": 30,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, AWD, 2025 and 2026",
+          "src": "https://acuranews.com/en-US/releases/release-2a30447979673882e0608a518f07fb20-2026-acura-adx-pricing-epa-ratings-september"
+        }
       }
-     }
     ],
     "predecessor": null,
     "successor": null,
@@ -81867,17 +81966,24 @@ const CARS = [
         "id": "acura-integra-de"
       }
     ],
-    "quick": "Acura's smallest SUV, unveiled in November 2024 and built in Mexico on the same architecture as the Honda HR-V, with a version of the Integra's 1.5-liter turbo.",
+    "quick": "Acura's smallest SUV and the first Acura built in Mexico: an Integra-related crossover with a 190-hp 1.5-liter turbo, a CVT and front- or all-wheel drive, priced from $35,000.",
     "story": [
-      "Acura unveiled the ADX on November 14, 2024, and it went on sale in early 2025 as the smallest SUV in the lineup. It shares its architecture with the Honda HR-V and ZR-V and is built at Honda's plant in Celaya, Mexico, alongside the HR-V.",
-      "Its engine is a version of the Integra's turbocharged 1.5-liter 4-cylinder, making 190 hp and 179 lb-ft through a CVT, with front- or all-wheel drive. A 2026 ADX starts at $35,000. The gray ADX in the photo sat on Acura's stand at the 2026 Los Angeles Auto Show."
+      "Acura unveiled the ADX on November 14, 2024, and began shipping it to US dealers in March 2025 as a 2025 model. It's built at Honda's plant in Celaya, Guanajuato, alongside the HR-V, on the same global architecture as the Integra, and it was the first Acura made in Mexico. Its engine is a 190-hp version of the Integra's turbocharged 1.5-liter four, with a CVT and front- or all-wheel drive, and it was offered as the base ADX, A-Spec and A-Spec with Advance.",
+      "Prices ran from $35,000 to $44,000 for both 2025 and 2026, and the IIHS named it a 2025 Top Safety Pick. In September 2026 Acura extended warranty coverage for a qualifying cylinder-head-gasket condition on eligible 2025 and 2026 cars to 10 years or 150,000 miles. The gray ADX in the photo sat on Acura's stand at the 2026 Los Angeles Auto Show."
     ],
     "articles": [],
     "photo": {
       "credit": "Carveyance",
       "caption": "A gray ADX at the 2026 Los Angeles Auto Show"
     },
-    "match": []
+    "match": [
+      "Acura ADX"
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/acura-adx/",
+      "title": "The Acura ADX Buyer's Guide",
+      "blurb": "Every 2025 and 2026 ADX, front- or all-wheel drive, the trims and prices, space, the head-gasket warranty extension and what to check before buying."
+    }
   },
   {
     "id": "porsche-macan-electric",

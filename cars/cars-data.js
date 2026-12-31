@@ -47438,7 +47438,8 @@ const CARS_INDEX = [
   "id": "acura-adx",
   "name": "Acura ADX",
   "aka": [
-   "ADX A-Spec"
+   "ADX A-Spec",
+   "ADX A-Spec with Advance"
   ],
   "make": "Acura",
   "maker": "Honda (Celaya, Mexico)",
@@ -47447,24 +47448,27 @@ const CARS_INDEX = [
   "body": "4-door small luxury SUV",
   "engine": "1.5-liter turbo inline-4",
   "country": "Japan / Mexico",
-  "quick": "Acura's smallest SUV, unveiled in November 2024 and built in Mexico on the same architecture as the Honda HR-V, with a version of the Integra's 1.5-liter turbo.",
+  "quick": "Acura's smallest SUV and the first Acura built in Mexico: an Integra-related crossover with a 190-hp 1.5-liter turbo, a CVT and front- or all-wheel drive, priced from $35,000.",
   "articles": [],
   "latest": "",
   "ownDates": [],
   "dates": [],
   "drive": "Front-wheel drive or all-wheel drive",
   "gearbox": "CVT",
-  "specsFor": "2026 ADX AWD with A-Spec and Advance packages",
-  "guide": null,
+  "specsFor": "2025–2026 ADX A-Spec with Advance, AWD",
+  "guide": {
+   "url": "/fitdrive/guides/acura-adx/",
+   "title": "The Acura ADX Buyer's Guide"
+  },
   "shop": null,
   "hp": 190,
   "kg": 1638,
-  "kgNote": "Curb, AWD with A-Spec and Advance packages",
+  "kgNote": "Curb, A-Spec with Advance, AWD",
   "lbs": 3611,
   "z60": {
-   "sec": 8.2,
+   "sec": 8.7,
    "kind": "tested",
-   "note": "Motor Trend, ADX AWD with the CVT. Quarter mile 16.4 sec at 87.8 mph; a second run recorded 8.4"
+   "note": "Car and Driver, 2025 A-Spec with Advance, AWD"
   },
   "top": null,
   "mpg": {
@@ -47473,7 +47477,7 @@ const CARS_INDEX = [
    "hwy": 30,
    "unit": "mpg",
    "kind": "epa",
-   "note": "EPA, 2026 AWD with A-Spec and Advance packages (via Edmunds)"
+   "note": "EPA, AWD, 2025 and 2026"
   },
   "built": null,
   "alongside": [

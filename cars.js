@@ -39139,6 +39139,239 @@ const CARS = [
     ]
   },
   {
+    "id": "nissan-quest-re52",
+    "family": null,
+    "name": "Nissan Quest (fourth generation)",
+    "aka": [
+      "RE52",
+      "E52",
+      "Quest LE",
+      "Quest Platinum"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan (Kyushu, Japan)",
+    "country": "Japan",
+    "years": "2011–2017",
+    "start": 2011,
+    "end": 2017,
+    "shop": null,
+    "body": "Minivan with 2 sliding doors, 7 seats",
+    "engine": "3.5-liter VQ35DE V6",
+    "drive": "Front-wheel drive",
+    "gearbox": "CVT",
+    "specsFor": "2017 Quest SV",
+    "power": {
+      "hp": 260,
+      "note": "At 6,000 rpm, with 240 lb-ft at 4,400 rpm",
+      "src": "https://usa.nissannews.com/en-US/releases/2017-nissan-quest-specifications"
+    },
+    "weight": {
+      "kg": 1988,
+      "lb": 4383,
+      "note": "Curb, 2017 SV; 4,344 to 4,548 lb by trim",
+      "src": "https://usa.nissannews.com/en-US/releases/2017-nissan-quest-specifications"
+    },
+    "zero60": {
+      "sec": 7.9,
+      "kind": "tested",
+      "note": "Car and Driver, 2011 LE; MotorTrend timed a 2014 LE at the same",
+      "src": "https://www.0-60specs.com/nissan/quest-0-60-times"
+    },
+    "top": {
+      "na": "Nissan didn't publish a US figure"
+    },
+    "mpg": {
+      "combined": 22,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2017; 20 city and 27 highway",
+      "src": "https://usa.nissannews.com/en-US/releases/2017-nissan-quest-specifications"
+    },
+    "built": {
+      "count": 79349,
+      "approx": true,
+      "note": "US sales reported for the fourth generation from 2011 to spring 2017",
+      "src": "https://thetruthaboutcars.com/2017/05/official-nissan-quest-dead-discontinued-defunct-cancelled/"
+    },
+    "versions": [
+      {
+        "name": "SV (2017)",
+        "detail": "Power sliding doors, rearview camera and tri-zone climate control. Listed at $30,540 before destination, about $41,700 in 2026 money, and the most common 2017 Quest",
+        "power": {
+          "hp": 260,
+          "note": "At 6,000 rpm, with 240 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/2017-nissan-quest-specifications"
+        },
+        "weight": {
+          "kg": 1988,
+          "lb": 4383,
+          "note": "Curb",
+          "src": "https://usa.nissannews.com/en-US/releases/2017-nissan-quest-specifications"
+        },
+        "zero60": {
+          "sec": 7.9,
+          "kind": "tested",
+          "note": "Car and Driver's figure for a 2011 LE with the same drivetrain",
+          "src": "https://www.0-60specs.com/nissan/quest-0-60-times"
+        },
+        "top": {
+          "na": "Nissan didn't publish a US figure"
+        },
+        "mpg": {
+          "combined": 22,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 20 city and 27 highway",
+          "src": "https://usa.nissannews.com/en-US/releases/2017-nissan-quest-specifications"
+        }
+      },
+      {
+        "name": "S (2017)",
+        "detail": "Steel wheels, cloth seats and manual sliding doors. Listed at $26,580, about $36,300 today",
+        "power": {
+          "hp": 260,
+          "note": "At 6,000 rpm, with 240 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/2017-nissan-quest-specifications"
+        },
+        "weight": {
+          "kg": 1970,
+          "lb": 4344,
+          "note": "Curb",
+          "src": "https://usa.nissannews.com/en-US/releases/2017-nissan-quest-specifications"
+        },
+        "zero60": {
+          "sec": 7.9,
+          "kind": "tested",
+          "note": "Car and Driver's figure for a 2011 LE with the same drivetrain",
+          "src": "https://www.0-60specs.com/nissan/quest-0-60-times"
+        },
+        "top": {
+          "na": "Nissan didn't publish a US figure"
+        },
+        "mpg": {
+          "combined": 22,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 20 city and 27 highway",
+          "src": "https://usa.nissannews.com/en-US/releases/2017-nissan-quest-specifications"
+        }
+      },
+      {
+        "name": "SL (2017)",
+        "detail": "Leather, a power liftgate, one-touch sliding doors and 18-inch wheels. Listed at $34,110, about $46,500 today",
+        "power": {
+          "hp": 260,
+          "note": "At 6,000 rpm, with 240 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/2017-nissan-quest-specifications"
+        },
+        "weight": {
+          "kg": 2029,
+          "lb": 4474,
+          "note": "Curb",
+          "src": "https://usa.nissannews.com/en-US/releases/2017-nissan-quest-specifications"
+        },
+        "zero60": {
+          "sec": 7.9,
+          "kind": "tested",
+          "note": "Car and Driver's figure for a 2011 LE with the same drivetrain",
+          "src": "https://www.0-60specs.com/nissan/quest-0-60-times"
+        },
+        "top": {
+          "na": "Nissan didn't publish a US figure"
+        },
+        "mpg": {
+          "combined": 22,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 20 city and 27 highway",
+          "src": "https://usa.nissannews.com/en-US/releases/2017-nissan-quest-specifications"
+        }
+      },
+      {
+        "name": "Platinum (2017)",
+        "detail": "Navigation, xenon headlights, blind-spot warning and a power-return third row. Listed at $43,230, about $59,000 today",
+        "power": {
+          "hp": 260,
+          "note": "At 6,000 rpm, with 240 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/2017-nissan-quest-specifications"
+        },
+        "weight": {
+          "kg": 2063,
+          "lb": 4548,
+          "note": "Curb",
+          "src": "https://usa.nissannews.com/en-US/releases/2017-nissan-quest-specifications"
+        },
+        "zero60": {
+          "sec": 7.9,
+          "kind": "tested",
+          "note": "Car and Driver's figure for a 2011 LE with the same drivetrain",
+          "src": "https://www.0-60specs.com/nissan/quest-0-60-times"
+        },
+        "top": {
+          "na": "Nissan didn't publish a US figure"
+        },
+        "mpg": {
+          "combined": 22,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 20 city and 27 highway",
+          "src": "https://usa.nissannews.com/en-US/releases/2017-nissan-quest-specifications"
+        }
+      },
+      {
+        "name": "2011–2016",
+        "detail": "The same van and powertrain. It launched for 2011 in S, SV, SL and LE trims",
+        "power": {
+          "hp": 260,
+          "note": "With 240 lb-ft",
+          "src": "https://edmunds.com/nissan/quest/2011/review"
+        },
+        "weight": {
+          "na": "Not sourced by year; close to the 2017 trims"
+        },
+        "zero60": {
+          "sec": 7.9,
+          "kind": "tested",
+          "note": "Car and Driver, 2011 LE",
+          "src": "https://www.0-60specs.com/nissan/quest-0-60-times"
+        },
+        "top": {
+          "na": "Nissan didn't publish a US figure"
+        },
+        "mpg": {
+          "combined": 21,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2011; 19 city and 24 highway",
+          "src": "https://consumerguide.com/?p=10092"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Nissan Quest (third generation)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "Nissan's last minivan: a quiet, comfortable seven-seater with a 260-hp V6 and a CVT, sold for 2017 mostly to rental fleets.",
+    "story": [
+      "After skipping the 2010 model year, Nissan brought the Quest back for 2011 as a widened version of the Japanese-market Elgrand, built in Kyushu, Japan. Every one has a 260-hp 3.5-liter V6, a CVT, front-wheel drive and 7 seats, with captain's chairs in the second row and a deep cargo well behind the third. Edmunds found it the quietest of 5 minivans at a 70-mph cruise in 2011, and Car and Driver ran an LE from 0 to 60 mph in 7.9 seconds.",
+      "It never sold well, with 79,349 US sales reported for the generation, and the driver-side small-overlap test hurt it: the IIHS rated every 2011 to 2017 Quest Poor, and Consumer Reports withdrew its recommendation in 2014. The 2017 model went almost entirely to fleets, and in May 2017 Nissan confirmed the Quest had been discontinued in the US. The brown van in the photo is a 2017."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A brown 2017 Nissan Quest"
+    },
+    "guide": {
+      "url": "/fitdrive/guides/nissan-quest/",
+      "title": "The Nissan Quest Buyer's Guide",
+      "blurb": "The 2017 Quest's trims, its V6 and CVT, the cargo space, the crash ratings and what to check on an ex-fleet van."
+    },
+    "match": [
+      "Nissan Quest"
+    ]
+  },
+  {
     "id": "nissan-maxima-a36",
     "family": null,
     "name": "Nissan Maxima (A36)",

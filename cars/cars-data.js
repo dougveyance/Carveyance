@@ -27059,6 +27059,70 @@ const CARS_INDEX = [
   }
  },
  {
+  "id": "nissan-quest-re52",
+  "name": "Nissan Quest (fourth generation)",
+  "aka": [
+   "RE52",
+   "E52",
+   "Quest LE",
+   "Quest Platinum"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan (Kyushu, Japan)",
+  "years": "2011–2017",
+  "start": 2011,
+  "body": "Minivan with 2 sliding doors, 7 seats",
+  "engine": "3.5-liter VQ35DE V6",
+  "country": "Japan",
+  "quick": "Nissan's last minivan: a quiet, comfortable seven-seater with a 260-hp V6 and a CVT, sold for 2017 mostly to rental fleets.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "CVT",
+  "specsFor": "2017 Quest SV",
+  "guide": {
+   "url": "/fitdrive/guides/nissan-quest/",
+   "title": "The Nissan Quest Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 260,
+  "kg": 1988,
+  "kgNote": "Curb, 2017 SV; 4,344 to 4,548 lb by trim",
+  "lbs": 4383,
+  "z60": {
+   "sec": 7.9,
+   "kind": "tested",
+   "note": "Car and Driver, 2011 LE; MotorTrend timed a 2014 LE at the same"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 22,
+   "city": null,
+   "hwy": null,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2017; 20 city and 27 highway"
+  },
+  "built": {
+   "count": 79349,
+   "approx": true,
+   "note": "US sales reported for the fourth generation from 2011 to spring 2017"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Nissan Quest (third generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-quest-re52.jpg?v=f85d93fb",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
   "id": "nissan-maxima-a36",
   "name": "Nissan Maxima (A36)",
   "aka": [

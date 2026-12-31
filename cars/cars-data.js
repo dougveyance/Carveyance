@@ -39992,11 +39992,16 @@ const CARS_INDEX = [
    "approx": false,
    "note": "US sales: 1997, 1998, 2000 and 2001"
   },
-  "alongside": [],
+  "alongside": [
+   {
+    "id": "acura-integra-3rd-gen",
+    "name": "Acura Integra (third generation)"
+   }
+  ],
   "prev": null,
   "next": {
-   "id": null,
-   "name": "Acura RSX Type-S"
+   "id": "acura-rsx",
+   "name": "Acura RSX"
   },
   "photo": {
    "card": "/assets/images/cars/acura-integra-type-r-dc2.jpg?v=549bf8d2",
@@ -46971,11 +46976,278 @@ const CARS_INDEX = [
   }
  },
  {
+  "id": "acura-integra-1st-gen",
+  "name": "Acura Integra (first generation)",
+  "aka": [
+   "Integra RS",
+   "Integra LS",
+   "Honda Quint Integra",
+   "DA1"
+  ],
+  "make": "Acura",
+  "maker": "Honda (Japan)",
+  "years": "1986–1989",
+  "start": 1986,
+  "body": "3-door or 5-door hatchback",
+  "engine": "1.6-liter DOHC 16-valve inline-4",
+  "country": "Japan",
+  "quick": "One of the 2 cars that launched Acura in March 1986: a light, high-revving hatchback with a twin-cam 1.6 and pop-up headlights, and a Car and Driver 10Best winner in its second year.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "5-speed manual or 4-speed automatic",
+  "specsFor": "1986 Integra LS 3-door, 5-speed",
+  "guide": null,
+  "shop": null,
+  "hp": 113,
+  "kg": 1080,
+  "kgNote": "Car and Driver's 1986 LS 3-door test car",
+  "lbs": 2380,
+  "z60": {
+   "sec": 8.8,
+   "kind": "tested",
+   "note": "Car and Driver, 1986 LS 3-door"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 25,
+   "city": 23,
+   "hwy": 28,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 1986 5-speed, 23 city and 28 highway; combined worked out the EPA way from the city and highway ratings"
+  },
+  "built": {
+   "count": 217455,
+   "approx": true,
+   "note": "Sold in the US in calendar years 1986–1989"
+  },
+  "alongside": [],
+  "prev": null,
+  "next": {
+   "id": "acura-integra-2nd-gen",
+   "name": "Acura Integra (second generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/acura-integra-1st-gen.jpg?v=c23a9fb8",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "acura-integra-2nd-gen",
+  "name": "Acura Integra (second generation)",
+  "aka": [
+   "Integra GS-R",
+   "Integra RS",
+   "Integra LS",
+   "Integra GS",
+   "DA9",
+   "DB1",
+   "DB2"
+  ],
+  "make": "Acura",
+  "maker": "Honda (Suzuka, Japan)",
+  "years": "1990–1993",
+  "start": 1990,
+  "body": "3-door hatchback or 4-door sedan",
+  "engine": "1.8-liter DOHC inline-4; 1.7-liter DOHC VTEC in the GS-R",
+  "country": "Japan",
+  "quick": "The Integra that grew up and got VTEC: a bigger 1.8-liter, double-wishbone suspension all around, a new sedan, and from 1992 the 160-hp GS-R.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "5-speed manual or 4-speed automatic; manual only in the GS-R",
+  "specsFor": "1992 Integra GS-R 3-door",
+  "guide": null,
+  "shop": null,
+  "hp": 160,
+  "kg": 1213,
+  "kgNote": "Car and Driver's 1992 GS-R test car",
+  "lbs": 2675,
+  "z60": {
+   "sec": 6.8,
+   "kind": "tested",
+   "note": "Car and Driver, 1992 GS-R 3-door"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 23,
+   "city": 21,
+   "hwy": 26,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 1992 GS-R 5-speed, 21 city and 26 highway; combined worked out the EPA way from the city and highway ratings"
+  },
+  "built": {
+   "count": 262245,
+   "approx": true,
+   "note": "Sold in the US in calendar years 1990–1993"
+  },
+  "alongside": [],
+  "prev": {
+   "id": "acura-integra-1st-gen",
+   "name": "Acura Integra (first generation)"
+  },
+  "next": {
+   "id": "acura-integra-3rd-gen",
+   "name": "Acura Integra (third generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/acura-integra-2nd-gen.jpg?v=43f226ff",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "acura-integra-3rd-gen",
+  "name": "Acura Integra (third generation)",
+  "aka": [
+   "Integra GS-R",
+   "Integra LS",
+   "Integra RS",
+   "Integra GS",
+   "DC2",
+   "DC4",
+   "DB7",
+   "DB8"
+  ],
+  "make": "Acura",
+  "maker": "Honda (Suzuka, Japan)",
+  "years": "1994–2001",
+  "start": 1994,
+  "body": "3-door hatchback or 4-door sedan",
+  "engine": "1.8-liter DOHC inline-4; 1.8-liter DOHC VTEC in the GS-R and Type R",
+  "country": "Japan",
+  "quick": "The Integra most people picture: 4 round headlights, a 170-hp VTEC GS-R that could be had as a sedan, and the Type R at the top. Eight model years, and the last car to wear the name until 2023.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "5-speed manual or 4-speed automatic; manual only in the GS-R and Type R",
+  "specsFor": "1994 Integra GS-R 3-door",
+  "guide": null,
+  "shop": null,
+  "hp": 170,
+  "kg": 1197,
+  "kgNote": "Car and Driver's 1994 GS-R test car",
+  "lbs": 2639,
+  "z60": {
+   "sec": 6.9,
+   "kind": "tested",
+   "note": "Car and Driver, 1994 GS-R 3-door"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 24,
+   "city": 22,
+   "hwy": 28,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 1994 GS-R 5-speed, 22 city and 28 highway; combined worked out the EPA way from the city and highway ratings"
+  },
+  "built": {
+   "count": 314478,
+   "approx": true,
+   "note": "Sold in the US in calendar years 1994–2001, including 10,409 Type Rs"
+  },
+  "alongside": [
+   {
+    "id": "acura-integra-type-r-dc2",
+    "name": "Acura Integra Type R (DC2)"
+   }
+  ],
+  "prev": {
+   "id": "acura-integra-2nd-gen",
+   "name": "Acura Integra (second generation)"
+  },
+  "next": {
+   "id": "acura-rsx",
+   "name": "Acura RSX"
+  },
+  "photo": {
+   "card": "/assets/images/cars/acura-integra-3rd-gen.jpg?v=954ded28",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "acura-rsx",
+  "name": "Acura RSX",
+  "aka": [
+   "RSX Type-S",
+   "Honda Integra (DC5)",
+   "DC5"
+  ],
+  "make": "Acura",
+  "maker": "Honda (Suzuka, Japan)",
+  "years": "2002–2006",
+  "start": 2002,
+  "body": "3-door hatchback coupe",
+  "engine": "2.0-liter DOHC i-VTEC inline-4",
+  "country": "Japan",
+  "quick": "The fourth-generation Integra under another name: a 2.0-liter i-VTEC hatchback coupe whose 200-hp Type-S made Car and Driver's 10Best list and became a favorite of the tuner world.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "5-speed manual or 5-speed automatic; 6-speed manual in the Type-S",
+  "specsFor": "2002 RSX Type-S",
+  "guide": null,
+  "shop": null,
+  "hp": 200,
+  "kg": 1260,
+  "kgNote": "Curb, 2002 Type-S",
+  "lbs": 2778,
+  "z60": {
+   "sec": 6.1,
+   "kind": "tested",
+   "note": "Car and Driver, 2002 Type-S"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 24,
+   "city": 21,
+   "hwy": 28,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2003 Type-S, 6-speed manual"
+  },
+  "built": {
+   "count": 130852,
+   "approx": true,
+   "note": "Sold in the US in calendar years 2001–2008"
+  },
+  "alongside": [],
+  "prev": {
+   "id": "acura-integra-3rd-gen",
+   "name": "Acura Integra (third generation)"
+  },
+  "next": {
+   "id": "acura-integra-de",
+   "name": "Acura Integra (fifth generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/acura-rsx.jpg?v=eef052bd",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
   "id": "acura-integra-de",
   "name": "Acura Integra (fifth generation)",
   "aka": [
+   "Integra A-Spec",
+   "Integra A-Spec with Technology",
    "Integra Type S",
-   "Integra A-Spec"
+   "DE4",
+   "DE5"
   ],
   "make": "Acura",
   "maker": "Honda (Marysville, Ohio)",
@@ -46991,17 +47263,20 @@ const CARS_INDEX = [
   "dates": [],
   "drive": "Front-wheel drive",
   "gearbox": "CVT or 6-speed manual",
-  "specsFor": "2026 Integra with A-Spec and Technology packages, CVT",
-  "guide": null,
+  "specsFor": "2026 Integra A-Spec with Technology, CVT",
+  "guide": {
+   "url": "/fitdrive/guides/acura-integra/",
+   "title": "The Acura Integra Buyer's Guide"
+  },
   "shop": null,
   "hp": 200,
   "kg": 1429,
-  "kgNote": "Curb, A-Spec with Technology, CVT",
+  "kgNote": "Curb, 2026 A-Spec with Technology, CVT",
   "lbs": 3150,
   "z60": {
-   "sec": 7.3,
+   "sec": 7.1,
    "kind": "tested",
-   "note": "Integra A-Spec with the CVT. Quarter mile 15.7 sec; the Type S runs 5.1"
+   "note": "Car and Driver, 2023 A-Spec with the CVT"
   },
   "top": null,
   "mpg": {
@@ -47010,7 +47285,7 @@ const CARS_INDEX = [
    "hwy": 37,
    "unit": "mpg",
    "kind": "epa",
-   "note": "EPA, 2026 A-Spec with Technology, CVT (via Edmunds)"
+   "note": "EPA, 2026 CVT, every grade"
   },
   "built": {
    "count": 89693,
@@ -47018,7 +47293,10 @@ const CARS_INDEX = [
    "note": "US sales, 2022–2025"
   },
   "alongside": [],
-  "prev": null,
+  "prev": {
+   "id": "acura-rsx",
+   "name": "Acura RSX"
+  },
   "next": null,
   "photo": {
    "card": "/assets/images/cars/acura-integra-de.jpg?v=77f36b36",

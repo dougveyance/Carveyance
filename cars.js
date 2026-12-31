@@ -35538,8 +35538,8 @@ const CARS = [
     ],
     "predecessor": null,
     "successor": {
-      "name": "Honda NSX (second generation)",
-      "id": null
+      "name": "Acura NSX (second generation)",
+      "id": "acura-nsx-2nd-gen"
     },
     "alongside": [
       {
@@ -35560,6 +35560,206 @@ const CARS = [
     "match": [
       "Honda NSX",
       "Acura NSX"
+    ]
+  },
+  {
+    "id": "acura-nsx-2nd-gen",
+    "supercar": true,
+    "family": {
+      "id": "honda-nsx",
+      "name": "Honda NSX"
+    },
+    "name": "Acura NSX (second generation)",
+    "aka": [
+      "Honda NSX",
+      "NC1",
+      "NSX Type S"
+    ],
+    "make": "Acura",
+    "maker": "Honda (Performance Manufacturing Center, Marysville, Ohio)",
+    "country": "USA",
+    "years": "2017–2022",
+    "start": 2017,
+    "end": 2022,
+    "shop": {
+      "cargurus": "d17",
+      "model": "NSX"
+    },
+    "body": "2-door coupe",
+    "engine": "Twin-turbo 3.5-liter V6 and 3 electric motors",
+    "drive": "All-wheel drive: the V6 and a motor drive the rear wheels, and a motor for each front wheel drives the front",
+    "gearbox": "9-speed dual-clutch automatic",
+    "specsFor": "2019–2021 NSX",
+    "power": {
+      "hp": 573,
+      "note": "Combined, with 476 lb-ft; the V6 alone makes 500 hp",
+      "src": "https://acuranews.com/en-US/releases/2019-acura-nsx-specifications-and-features"
+    },
+    "weight": {
+      "kg": 1759,
+      "lb": 3878,
+      "note": "Curb weight, 2019, with the newly standard equipment",
+      "src": "https://www.autoblog.com/2019/02/06/2019-acura-nsx-quick-spin-review/"
+    },
+    "zero60": {
+      "sec": 3.0,
+      "kind": "tested",
+      "note": "Edmunds, 2019",
+      "src": "https://edmunds.com/acura/nsx/2019/review"
+    },
+    "top": {
+      "mph": 191,
+      "kind": "claimed",
+      "note": "Acura's figure, approximate",
+      "src": "https://acuranews.com/en-US/releases/2019-acura-nsx-specifications-and-features"
+    },
+    "mpg": {
+      "combined": 21,
+      "city": 21,
+      "hwy": 22,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, every model year",
+      "src": "https://acuranews.com/en-US/releases/release-480553ee1b314bfcba9762871ba15567-2019-acura-nsx-pricing-and-epa-data"
+    },
+    "built": {
+      "count": 2908,
+      "approx": false,
+      "note": "Second-generation cars built from May 2016 to November 2022, including 350 Type S; Drive's figure",
+      "src": "https://www.caradvice.com.au/news/honda-nsx-production-electric-successor/"
+    },
+    "versions": [
+      {
+        "name": "NSX (2019–2021)",
+        "detail": "The chassis update: stiffer anti-roll bars and bushings, recalibrated software and Continental SportContact 6 tires, with power seats and the Technology Package standard. $157,500 for 2019, about $209,800 in 2026 money",
+        "power": {
+          "hp": 573,
+          "note": "Combined, with 476 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/2019-acura-nsx-specifications-and-features"
+        },
+        "weight": {
+          "kg": 1759,
+          "lb": 3878,
+          "note": "Curb weight, 2019",
+          "src": "https://www.autoblog.com/2019/02/06/2019-acura-nsx-quick-spin-review/"
+        },
+        "zero60": {
+          "sec": 3.0,
+          "kind": "tested",
+          "note": "Edmunds, 2019",
+          "src": "https://edmunds.com/acura/nsx/2019/review"
+        },
+        "top": {
+          "mph": 191,
+          "kind": "claimed",
+          "note": "Acura's figure, approximate",
+          "src": "https://acuranews.com/en-US/releases/2019-acura-nsx-specifications-and-features"
+        },
+        "mpg": {
+          "combined": 21,
+          "city": 21,
+          "hwy": 22,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA",
+          "src": "https://acuranews.com/en-US/releases/release-480553ee1b314bfcba9762871ba15567-2019-acura-nsx-pricing-and-epa-data"
+        }
+      },
+      {
+        "name": "NSX (2017–2018)",
+        "detail": "The launch car, built to order with power seats and the Technology Package optional. $156,000, announced in December 2015, about $220,200 in 2026 money",
+        "power": {
+          "hp": 573,
+          "note": "Combined, with 476 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/release-ccbf6f92b0414ce5abf653f74d1169de-2017-acura-nsx-technical-introduction"
+        },
+        "weight": {
+          "kg": 1725,
+          "lb": 3803,
+          "note": "Curb weight without options, Acura",
+          "src": "https://acuranews.com/en-US/releases/release-ccbf6f92b0414ce5abf653f74d1169de-2017-acura-nsx-technical-introduction"
+        },
+        "zero60": {
+          "sec": 3.1,
+          "kind": "tested",
+          "note": "Car and Driver, 2017, with optional tires and brakes",
+          "src": "https://autos.yahoo.com/2017-acura-nsx-203000488.html"
+        },
+        "top": {
+          "mph": 191,
+          "kind": "claimed",
+          "note": "Acura's figure, approximate",
+          "src": "https://acuranews.com/en-US/releases/2019-acura-nsx-specifications-and-features"
+        },
+        "mpg": {
+          "combined": 21,
+          "city": 21,
+          "hwy": 22,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA",
+          "src": "https://acuranews.com/en-US/releases/2017-acura-nsx-pricing-and-epa-data"
+        }
+      },
+      {
+        "name": "Type S (2022)",
+        "detail": "The finale: 600 hp, GT3 Evo turbos, a bigger battery, wider tracks and a carbon roof; 350 built, 300 for the US. $169,500, about $209,200 in 2026 money; $182,500 with the Lightweight Package",
+        "power": {
+          "hp": 600,
+          "note": "Combined, with 492 lb-ft; the V6 alone makes 520 hp",
+          "src": "https://acuranews.com/en-US/releases/2022-nsx-specifications"
+        },
+        "weight": {
+          "kg": 1768,
+          "lb": 3898,
+          "note": "Car and Driver's test car, with the Lightweight Package",
+          "src": "https://www.caranddriver.com/reviews/a39862681/2022-acura-nsx-type-s-by-the-numbers/"
+        },
+        "zero60": {
+          "sec": 2.9,
+          "kind": "tested",
+          "note": "Car and Driver, with the Lightweight Package",
+          "src": "https://www.caranddriver.com/reviews/a39862681/2022-acura-nsx-type-s-by-the-numbers/"
+        },
+        "top": {
+          "na": "No Type S top speed sourced"
+        },
+        "mpg": {
+          "combined": 21,
+          "city": 21,
+          "hwy": 22,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA",
+          "src": "https://acuranews.com/en-US/releases/2022-nsx-specifications"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Honda NSX (first generation)",
+      "id": "honda-nsx"
+    },
+    "successor": null,
+    "quick": "Acura's Ohio-built hybrid supercar: a twin-turbo V6 behind the seats and 3 electric motors, 2 of them pulling the front wheels, for 573 hp, then 600 in the final Type S.",
+    "story": [
+      "Acura brought the NSX back for 2017 as a far more complicated car than the original, on purpose. A 500-hp twin-turbo V6 sits behind the seats and drives the rear wheels through a 9-speed dual-clutch, helped by an electric motor, while 2 more motors drive the front wheels, one each, so the car can push the outside front wheel harder in a corner. The system makes 573 hp, and Car and Driver timed a 2017 at 3.1 seconds to 60 mph. It was built by hand at Acura's Performance Manufacturing Center in Marysville, Ohio, priced from $156,000, about $220,200 in today's money.",
+      "A 2019 update stiffened the chassis and fitted new tires without adding power, and every 2022 car was a Type S, with 600 hp, wider tracks and a carbon roof; Acura built 350 of them, 300 for America, and the last, number 350, left the plant in November 2022. Drive put total production at 2,908, against 18,685 first-generation cars. The car in the photo is a 2019 NSX in Thermal Orange Pearl."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Acura",
+      "caption": "A 2019 Acura NSX in Thermal Orange Pearl"
+    },
+    "guide": {
+      "url": "/fitdrive/guides/acura-nsx/",
+      "title": "The Acura NSX Buyer's Guide",
+      "blurb": "Every 2017 to 2022 US NSX, the 573-hp Sport Hybrid and the 600-hp Type S, the 2019 chassis update, options, prices, recalls and what to check."
+    },
+    "match": [
+      "Acura NSX Type S",
+      "2017 Acura NSX",
+      "2019 Acura NSX",
+      "2022 Acura NSX"
     ]
   },
   {

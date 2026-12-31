@@ -1,0 +1,534 @@
+{
+  "id": "acura-integra",
+  "make": "Acura",
+  "model": "Integra",
+  "years": "2023–2026",
+  "byline": "Douglas James",
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "cars": [
+    "acura-integra-de",
+    "acura-rsx",
+    "acura-integra-3rd-gen",
+    "acura-integra-type-r-dc2",
+    "acura-integra-2nd-gen",
+    "acura-integra-1st-gen"
+  ],
+  "shop": {
+    "cargurus": "d36",
+    "model": "Integra"
+  },
+  "chapters": [
+    "cvt",
+    "manual",
+    "type-s",
+    "years-and-trims",
+    "space-and-practicality",
+    "recalls-and-checklist"
+  ],
+  "series": {
+    "lb": {
+      "name": "Integra (base), CVT",
+      "color": "#7fa6c2"
+    },
+    "la": {
+      "name": "Integra A-Spec, CVT",
+      "color": "#2E6E96"
+    },
+    "lt": {
+      "name": "A-Spec with Technology, CVT or manual",
+      "color": "#1d4a66"
+    },
+    "ls": {
+      "name": "Integra Type S",
+      "color": "#e05c2a"
+    },
+    "e1": {
+      "name": "Base, CVT (2023–2025)",
+      "color": "#7fa6c2"
+    },
+    "e2": {
+      "name": "A-Spec, CVT (2023–2024)",
+      "color": "#7fa6c2"
+    },
+    "e3": {
+      "name": "A-Spec with Technology, CVT (2023–2025)",
+      "color": "#2E6E96"
+    },
+    "e4": {
+      "name": "Every CVT Integra (2026)",
+      "color": "#2E6E96"
+    },
+    "e5": {
+      "name": "A-Spec with Technology, manual",
+      "color": "#1d4a66"
+    },
+    "e6": {
+      "name": "Type S",
+      "color": "#e05c2a"
+    },
+    "z1": {
+      "name": "2022 Honda Civic Si, manual (Road & Track)",
+      "color": "#9aa5b1"
+    },
+    "z2": {
+      "name": "Integra A-Spec with Technology, manual (Car and Driver)",
+      "color": "#1d4a66"
+    },
+    "z3": {
+      "name": "Integra A-Spec with Technology, manual (Road & Track)",
+      "color": "#1d4a66"
+    },
+    "z4": {
+      "name": "Integra A-Spec, CVT (Car and Driver)",
+      "color": "#2E6E96"
+    },
+    "z5": {
+      "name": "Integra (Consumer Reports)",
+      "color": "#7fa6c2"
+    },
+    "t24": {
+      "name": "2024 Type S",
+      "color": "#e05c2a"
+    },
+    "t25": {
+      "name": "2025 Type S",
+      "color": "#e05c2a"
+    },
+    "t26": {
+      "name": "2026 Type S",
+      "color": "#e05c2a"
+    },
+    "y2023": {
+      "name": "2023 Integra",
+      "color": "#2E6E96"
+    },
+    "y2024": {
+      "name": "2024 Integra",
+      "color": "#2E6E96"
+    },
+    "y2025": {
+      "name": "2025 Integra",
+      "color": "#2E6E96"
+    },
+    "y2026": {
+      "name": "2026 Integra",
+      "color": "#e05c2a"
+    },
+    "w1": {
+      "name": "Base, CVT",
+      "color": "#7fa6c2"
+    },
+    "w2": {
+      "name": "A-Spec, CVT",
+      "color": "#7fa6c2"
+    },
+    "w3": {
+      "name": "A-Spec with Technology, CVT",
+      "color": "#2E6E96"
+    },
+    "w4": {
+      "name": "A-Spec with Technology, manual",
+      "color": "#1d4a66"
+    },
+    "w5": {
+      "name": "Type S",
+      "color": "#e05c2a"
+    }
+  },
+  "charts": {
+    "ladder": {
+      "n": 1,
+      "title": "Four ways to buy a 2026 Integra",
+      "sub": "2026 launch prices before the $1,395 destination charge. The A-Spec with Technology costs the same with the CVT or the manual.",
+      "source": "Acura 2026 Integra pricing release, September 2026",
+      "bars": [
+        [
+          "lb",
+          33400,
+          "$33,400"
+        ],
+        [
+          "la",
+          35950,
+          "$35,950"
+        ],
+        [
+          "lt",
+          39200,
+          "$39,200"
+        ],
+        [
+          "ls",
+          53900,
+          "$53,900"
+        ]
+      ]
+    },
+    "economy": {
+      "n": 2,
+      "title": "The CVT is the economical Integra",
+      "sub": "EPA combined fuel economy in mpg by version.",
+      "source": "Acura pricing and EPA releases, 2023 to 2026",
+      "bars": [
+        [
+          "e1",
+          33,
+          "33 mpg"
+        ],
+        [
+          "e2",
+          33,
+          "33 mpg"
+        ],
+        [
+          "e3",
+          32,
+          "32 mpg"
+        ],
+        [
+          "e4",
+          32,
+          "32 mpg"
+        ],
+        [
+          "e5",
+          30,
+          "30 mpg"
+        ],
+        [
+          "e6",
+          24,
+          "24 mpg"
+        ]
+      ]
+    },
+    "zero60": {
+      "n": 3,
+      "title": "Two pedals or three, it's quick enough",
+      "sub": "Tested 0-60 mph times in seconds. Shorter is quicker. Results vary with the test track, weather and method, so compare within a single source.",
+      "source": "Car and Driver; Road & Track; Consumer Reports",
+      "bars": [
+        [
+          "z5",
+          7.7,
+          "7.7 sec"
+        ],
+        [
+          "z4",
+          7.1,
+          "7.1 sec"
+        ],
+        [
+          "z2",
+          7.0,
+          "7.0 sec"
+        ],
+        [
+          "z3",
+          7.0,
+          "7.0 sec"
+        ],
+        [
+          "z1",
+          6.8,
+          "6.8 sec"
+        ]
+      ]
+    },
+    "types": {
+      "n": 4,
+      "title": "The Type S has barely moved in real terms",
+      "sub": "Type S launch price by model year, before destination, with 2026 equivalents.",
+      "source": "Acura pricing releases; US Bureau of Labor Statistics CPI",
+      "bars": [
+        [
+          "t24",
+          55800,
+          "$50,800 (about $55,800)"
+        ],
+        [
+          "t25",
+          55000,
+          "$52,900 (about $55,000)"
+        ],
+        [
+          "t26",
+          53900,
+          "$53,900"
+        ]
+      ]
+    },
+    "launch": {
+      "n": 5,
+      "title": "The base Integra has held its price",
+      "sub": "Base Integra launch price by model year in 2026 dollars, with the price at the time in brackets.",
+      "source": "Acura pricing releases; US Bureau of Labor Statistics CPI",
+      "bars": [
+        [
+          "y2023",
+          35200,
+          "$35,200 ($30,800)"
+        ],
+        [
+          "y2024",
+          34600,
+          "$34,600 ($31,500)"
+        ],
+        [
+          "y2025",
+          34300,
+          "$34,300 ($33,000)"
+        ],
+        [
+          "y2026",
+          33400,
+          "$33,400"
+        ]
+      ]
+    },
+    "used": {
+      "n": 6,
+      "title": "What each model year is listed for",
+      "sub": "Average nationwide asking price of a used Integra by model year, all grades including the Type S, December 2026. Asking prices, not sale prices.",
+      "source": "CarGurus price trends, accessed December 18, 2026",
+      "bars": [
+        [
+          "y2023",
+          25578,
+          "$25,578"
+        ],
+        [
+          "y2024",
+          28080,
+          "$28,080"
+        ],
+        [
+          "y2025",
+          32249,
+          "$32,249"
+        ],
+        [
+          "y2026",
+          32957,
+          "$32,957"
+        ]
+      ]
+    },
+    "weight": {
+      "n": 7,
+      "title": "Equipment, not gearbox, decides the weight",
+      "sub": "Factory curb weight in pounds, 2026 Integra.",
+      "source": "Acura 2026 Integra specifications",
+      "bars": [
+        [
+          "w1",
+          3084,
+          "3,084 lb"
+        ],
+        [
+          "w2",
+          3109,
+          "3,109 lb"
+        ],
+        [
+          "w3",
+          3150,
+          "3,150 lb"
+        ],
+        [
+          "w4",
+          3073,
+          "3,073 lb"
+        ],
+        [
+          "w5",
+          3219,
+          "3,219 lb"
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hub-hero": {
+      "credit": "Acura",
+      "alt": "A red 2023 Acura Integra A-Spec driving on a mountain road",
+      "caption": "A 2023 Integra A-Spec"
+    },
+    "ch1-hero": {
+      "credit": "Acura",
+      "alt": "A silver 2023 Acura Integra cornering on a canyon road",
+      "caption": "A 2023 Integra"
+    },
+    "ch1-front": {
+      "credit": "Acura",
+      "alt": "The front of a silver 2023 Acura Integra on a road between hills",
+      "caption": "A 2023 Integra"
+    },
+    "ch1-side": {
+      "credit": "Acura",
+      "alt": "A silver 2023 Acura Integra parked on a turnout above a valley",
+      "caption": "A 2023 Integra"
+    },
+    "ch2-hero": {
+      "credit": "Acura",
+      "alt": "A red 2023 Acura Integra A-Spec cornering hard on a sunlit mountain road",
+      "caption": "A 2023 Integra A-Spec"
+    },
+    "ch2-shifter": {
+      "credit": "Acura",
+      "alt": "The 6-speed manual gear lever of a 2023 Acura Integra A-Spec with Technology",
+      "caption": "The 6-speed manual"
+    },
+    "ch2-cabin": {
+      "credit": "Acura",
+      "alt": "The dashboard, digital instruments and manual gear lever of a 2023 Acura Integra",
+      "caption": "The 2023 Integra cabin"
+    },
+    "ch3-hero": {
+      "credit": "Acura",
+      "alt": "A blue 2024 Acura Integra Type S driving fast on a coastal road",
+      "caption": "A 2024 Integra Type S"
+    },
+    "ch3-white": {
+      "credit": "Acura",
+      "alt": "A white 2024 Acura Integra Type S with bronze wheels parked on a bridge",
+      "caption": "A 2024 Integra Type S"
+    },
+    "ch3-rear": {
+      "credit": "Acura",
+      "alt": "A blue 2024 Acura Integra Type S seen from behind, showing its 3 exhaust tips",
+      "caption": "A 2024 Integra Type S"
+    },
+    "ch4-hero": {
+      "credit": "Acura",
+      "alt": "A red 2023 Acura Integra A-Spec driving on a road through green hills",
+      "caption": "A 2023 Integra A-Spec"
+    },
+    "ch4-cluster": {
+      "credit": "Acura",
+      "alt": "The 10.2-inch digital instrument panel of a 2023 Acura Integra",
+      "caption": "The digital instrument panel every Integra has"
+    },
+    "ch5-hero": {
+      "credit": "Acura",
+      "alt": "A silver 2023 Acura Integra seen from the rear three-quarter at a desert overlook",
+      "caption": "A 2023 Integra"
+    },
+    "ch5-cargo": {
+      "credit": "Acura",
+      "alt": "The open liftback of a 2023 Acura Integra with luggage in the cargo area",
+      "caption": "The Integra's liftback"
+    },
+    "ch5-folded": {
+      "credit": "Acura",
+      "alt": "The cargo area of a 2023 Acura Integra with the rear seats folded flat",
+      "caption": "The cargo area with the rear seats folded"
+    },
+    "ch6-hero": {
+      "credit": "Acura",
+      "alt": "A red 2023 Acura Integra A-Spec on a winding mountain road",
+      "caption": "A 2023 Integra A-Spec"
+    },
+    "ch6-rear": {
+      "credit": "Acura",
+      "alt": "A silver 2023 Acura Integra seen from behind on a curving road",
+      "caption": "A 2023 Integra"
+    },
+    "ch6-front": {
+      "credit": "Acura",
+      "alt": "A red 2023 Acura Integra A-Spec seen from behind on a mountain switchback",
+      "caption": "A 2023 Integra A-Spec"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard for the 2023 to 2026 Acura Integra with the 1.5 turbo and CVT: 7.6 out of 10"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard for the 2023 to 2026 Acura Integra with the 1.5 turbo and manual: 8.0 out of 10"
+    },
+    "score-3": {
+      "alt": "Carveyance scorecard for the 2024 to 2026 Acura Integra Type S: 8.0 out of 10"
+    }
+  },
+  "find": {
+    "picker": [
+      {
+        "model": "Integra or Integra A-Spec, CVT",
+        "years": "2023–2026",
+        "ch": "cvt"
+      },
+      {
+        "model": "Integra A-Spec with Technology, manual",
+        "years": "2023–2026",
+        "ch": "manual"
+      },
+      {
+        "model": "Integra Type S",
+        "years": "2024–2026",
+        "ch": "type-s"
+      }
+    ],
+    "terms": {
+      "": [
+        "Acura Integra",
+        "Integra",
+        "new Integra",
+        "Integra hatchback",
+        "Integra liftback",
+        "DE4",
+        "DE5"
+      ],
+      "cvt": [
+        "Integra CVT",
+        "Integra automatic",
+        "Integra A-Spec CVT",
+        "Traffic Jam Assist",
+        "Integra head gasket",
+        "26-002",
+        "Integra base"
+      ],
+      "manual": [
+        "Integra manual",
+        "Integra 6-speed",
+        "Integra stick",
+        "Integra limited-slip",
+        "Integra A-Spec Technology",
+        "rev-matching"
+      ],
+      "type-s": [
+        "Integra Type S",
+        "Type S",
+        "Integra Type-S",
+        "320 hp",
+        "Integra vs Civic Type R"
+      ],
+      "years-and-trims": [
+        "2023 Integra",
+        "2024 Integra",
+        "2025 Integra",
+        "2026 Integra",
+        "Integra trims",
+        "Integra A-Spec",
+        "Integra price",
+        "Integra refresh"
+      ],
+      "space-and-practicality": [
+        "Integra cargo",
+        "Integra trunk",
+        "Integra rear seat",
+        "Integra weight",
+        "Integra dimensions"
+      ],
+      "recalls-and-checklist": [
+        "Integra recall",
+        "Integra recalls",
+        "24V744",
+        "23V430",
+        "24V859",
+        "26V054",
+        "Integra steering recall",
+        "Integra seat recall"
+      ]
+    }
+  }
+}

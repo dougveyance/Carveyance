@@ -38631,7 +38631,11 @@ const CARS = [
     "id": "nissan-leaf-ze0",
     "family": null,
     "name": "Nissan Leaf (first generation)",
-    "aka": ["Venucia e30", "ZE0", "AZE0"],
+    "aka": [
+      "Venucia e30",
+      "ZE0",
+      "AZE0"
+    ],
     "make": "Nissan",
     "maker": "Nissan Motor Company (Smyrna, Tennessee; Yokosuka, Japan; Sunderland, England)",
     "country": "Japan",
@@ -38643,61 +38647,729 @@ const CARS = [
     "engine": "80-kW permanent-magnet synchronous motor",
     "drive": "Front-wheel drive",
     "gearbox": "Single-speed reduction gear",
-    "specsFor": "2016 Leaf SV, 30 kWh",
+    "specsFor": "2017 Leaf SV, 30 kWh",
     "power": {
       "hp": 107,
-      "note": "80 kW. Unchanged across every year and battery size of this generation",
-      "src": "https://en.wikipedia.org/wiki/Nissan_Leaf_(first_generation)"
+      "note": "80 kW with 187 lb-ft, unchanged across every year and battery of this generation",
+      "src": "https://www.greencarreports.com/image/100580680_2017-nissan-leaf"
     },
     "weight": {
-      "kg": 1500,
-      "lb": 3307,
-      "note": "Curb, 2017. The range ran to 1,538 kg (3,391 lb) by trim",
-      "src": "https://en.wikipedia.org/wiki/Nissan_Leaf"
+      "kg": 1536,
+      "lb": 3386,
+      "note": "Curb, 2017 SV; the S was 3,323 lb and the SL 3,405",
+      "src": "https://www.kbb.com/nissan/leaf/2017/specs"
     },
     "zero60": {
-      "na": "No instrumented US test sourced for this generation"
+      "sec": 10.4,
+      "kind": "tested",
+      "note": "Car and Driver, 2016 SL with the same 30-kWh hardware",
+      "src": "https://www.0-60specs.com/nissan-leaf-0-60-times/"
     },
     "top": {
       "na": "Nissan hasn't published one"
     },
     "mpg": {
-      "na": "An EV. EPA range by model year is recorded in the version rows below"
+      "combined": 112,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "EPA combined, 2017; 107-mile EPA range",
+      "src": "https://www.cargurus.com/Cars/2017-Nissan-LEAF-Reviews-c26133"
     },
     "built": {
       "na": "No generation-specific production total sourced"
     },
     "versions": [
       {
+        "name": "30 kWh (2016–2017)",
+        "detail": "SV and SL only for 2016, every trim for 2017. EPA range 107 miles. The 2017 S listed at $30,680, about $42,800 in 2026 money, with a 3.6-kW onboard charger; the SV and SL had 6.6 kW and the CHAdeMO port",
+        "power": {
+          "hp": 107,
+          "note": "80 kW with 187 lb-ft",
+          "src": "https://www.greencarreports.com/image/100580680_2017-nissan-leaf"
+        },
+        "weight": {
+          "kg": 1536,
+          "lb": 3386,
+          "note": "Curb, 2017 SV",
+          "src": "https://www.kbb.com/nissan/leaf/2017/specs"
+        },
+        "zero60": {
+          "sec": 10.4,
+          "kind": "tested",
+          "note": "Car and Driver, 2016 SL",
+          "src": "https://www.0-60specs.com/nissan-leaf-0-60-times/"
+        },
+        "top": {
+          "na": "Nissan hasn't published one"
+        },
+        "mpg": {
+          "combined": 112,
+          "unit": "MPGe",
+          "kind": "epa",
+          "note": "EPA combined, 2017",
+          "src": "https://www.cargurus.com/Cars/2017-Nissan-LEAF-Reviews-c26133"
+        }
+      },
+      {
         "name": "24 kWh (2011–2016)",
-        "detail": "EPA range 73 miles at launch, 75 for 2013, then 84 from 2014. Carried on as the S grade in 2016",
+        "detail": "EPA range 73 miles at launch and 84 by 2016, when it carried on as the S-24. The 2011 Leaf launched at $32,780, about $50,300 in 2026 money",
+        "power": {
+          "hp": 107,
+          "note": "80 kW",
+          "src": "https://www.greencarreports.com/image/100580680_2017-nissan-leaf"
+        },
         "weight": {
           "kg": 1521,
           "lb": 3354,
           "note": "Curb, 2011–2012",
           "src": "https://en.wikipedia.org/wiki/Nissan_Leaf"
+        },
+        "zero60": {
+          "sec": 10.2,
+          "kind": "tested",
+          "note": "Edmunds' figure for the original Leaf",
+          "src": "https://www.edmunds.com/nissan/leaf/2018/review.html"
+        },
+        "top": {
+          "na": "Nissan hasn't published one"
+        },
+        "mpg": {
+          "combined": 114,
+          "unit": "MPGe",
+          "kind": "epa",
+          "note": "EPA combined, 2014–2016; 99 for the 2011",
+          "src": "https://www.evspecifications.com/en/model-efficiency/a6d53ee"
         }
-      },
-      {
-        "name": "30 kWh (2016–2017)",
-        "detail": "SV and SL only. EPA range 107 miles, the largest single jump this generation made",
-        "src": "https://en.wikipedia.org/wiki/Nissan_Leaf"
       }
     ],
     "predecessor": null,
-    "successor": null,
-    "quick": "The first series-produced electric car that ordinary people actually bought, sold for 7 years on a battery with no active cooling.",
+    "successor": {
+      "name": "Nissan Leaf (second generation)",
+      "id": "nissan-leaf-ze1"
+    },
+    "quick": "The first electric car that ordinary Americans bought in numbers, sold for 7 years on a battery with no active cooling.",
     "story": [
-      "Nissan put the Leaf on sale in December 2010 as a 2011 model, built at Yokosuka and later at Smyrna, Tennessee and Sunderland. One 80-kW motor made 107 hp for the whole run; what changed was the battery. The 24-kWh pack was rated 73 miles by the EPA at launch, 75 for 2013 and 84 from 2014, and a 30-kWh pack arrived for 2016 on the SV and SL rated at 107 miles.",
-      "The pack was air-cooled rather than liquid-cooled, which kept the car cheap and made battery condition the single thing that decides what a used one is worth. It charged on CHAdeMO, a standard that has since largely disappeared from new US cars. The Leaf was the best-selling electric car in the world until the Tesla Model 3 passed it in early 2020."
+      "Nissan put the Leaf on sale in December 2010 as a 2011 model at $32,780, about $50,300 in 2026 money, with a claimed range of 73 miles. One 80-kW motor made 107 hp for the whole run; what changed was the battery. The 24-kWh pack reached an EPA rating of 84 miles, and a 30-kWh pack arrived for 2016 on the SV and SL, rated at 107 miles. For 2017, the last year of the generation, it became standard on every trim, and US sales that year were 11,230.",
+      "The pack was cooled passively rather than with liquid, which kept the car cheap and made battery condition the single thing that decides what a used one is worth. When a 2018 study suggested 30-kWh packs were losing capacity unusually fast, Nissan's campaign PC630 reprogrammed the battery controller so the gauge would read accurately, and in 2020 it released a 40-kWh service pack as a direct replacement. The car charged on CHAdeMO, a standard that has since largely disappeared from new US cars. The white car in the photo is a 2015 model."
     ],
     "articles": [],
     "photo": {
       "credit": "Nissan",
       "caption": "A 2015 Nissan Leaf"
     },
-    "guide": null,
+    "guide": {
+      "url": "/fitdrive/guides/nissan-leaf/",
+      "title": "The Nissan Leaf Buyer's Guide",
+      "blurb": "Every 2017 to 2026 US Leaf, which battery to buy, charging, battery health, the recalls and what to check before buying."
+    },
+    "match": [],
+    "seeAlso": [
+      "natural-selection"
+    ]
+  },
+  {
+    "id": "nissan-leaf-ze1",
+    "family": null,
+    "name": "Nissan Leaf (second generation)",
+    "aka": [
+      "ZE1",
+      "Leaf PLUS",
+      "Leaf e+",
+      "Leaf SV PLUS"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan (Smyrna, Tennessee, for the US)",
+    "country": "Japan",
+    "years": "2018–2025 (US)",
+    "start": 2018,
+    "end": 2025,
+    "shop": null,
+    "body": "5-door hatchback",
+    "engine": "110-kW or 160-kW AC synchronous motor; 40, 60 or 62 kWh passively cooled battery",
+    "drive": "Front-wheel drive",
+    "gearbox": "Single-speed reduction gear",
+    "specsFor": "2023–2025 Leaf SV PLUS, 60 kWh",
+    "power": {
+      "hp": 214,
+      "note": "160 kW with 250 lb-ft; the 40-kWh cars made 147 hp",
+      "src": "https://www.carscoops.com/2022/06/2023-nissan-leaf-gets-a-facelift-and-a-400-price-hike/"
+    },
+    "weight": {
+      "kg": 1769,
+      "lb": 3900,
+      "note": "Curb, 2025 SV PLUS",
+      "src": "https://www.kbb.com/nissan/leaf/2025/specs"
+    },
+    "zero60": {
+      "sec": 6.7,
+      "kind": "tested",
+      "note": "MotorTrend, 2024 SV PLUS",
+      "src": "https://www.0-60specs.com/nissan/leaf-0-60-times"
+    },
+    "top": {
+      "na": "Nissan hasn't published a US figure"
+    },
+    "mpg": {
+      "combined": 109,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "EPA combined, 2025; 212-mile EPA range",
+      "src": "https://www.evspecifications.com/en/model-efficiency/95cb3ed"
+    },
+    "built": {
+      "na": "No production total published for this generation"
+    },
+    "versions": [
+      {
+        "name": "SV PLUS, 60 kWh (2023–2025)",
+        "detail": "The last and best of the hatchbacks, with ProPILOT Assist. Launched at $35,800 for 2023, about $40,900 in 2026 money; $36,190 for 2024 and 2025",
+        "power": {
+          "hp": 214,
+          "note": "With 250 lb-ft",
+          "src": "https://www.carscoops.com/2022/06/2023-nissan-leaf-gets-a-facelift-and-a-400-price-hike/"
+        },
+        "weight": {
+          "kg": 1769,
+          "lb": 3900,
+          "note": "Curb, 2025",
+          "src": "https://www.kbb.com/nissan/leaf/2025/specs"
+        },
+        "zero60": {
+          "sec": 6.7,
+          "kind": "tested",
+          "note": "MotorTrend, 2024 SV PLUS",
+          "src": "https://www.0-60specs.com/nissan/leaf-0-60-times"
+        },
+        "top": {
+          "na": "Nissan hasn't published a US figure"
+        },
+        "mpg": {
+          "combined": 109,
+          "unit": "MPGe",
+          "kind": "epa",
+          "note": "EPA combined, 2025; 212-mile EPA range",
+          "src": "https://www.evspecifications.com/en/model-efficiency/95cb3ed"
+        }
+      },
+      {
+        "name": "S, 40 kWh (2023–2025)",
+        "detail": "The simple one. Launched at $27,800 for 2023, about $31,800 today; $28,140 for 2024 and 2025",
+        "power": {
+          "hp": 147,
+          "note": "110 kW with 236 lb-ft",
+          "src": "https://insideevs.com/news/593502/2023-nissan-leaf-starts-27800usd-offers-149-miles-range/"
+        },
+        "weight": {
+          "kg": 1592,
+          "lb": 3509,
+          "note": "Curb, 2025",
+          "src": "https://www.kbb.com/nissan/leaf/2025/specs"
+        },
+        "zero60": {
+          "na": "No instrumented test found for the 2023–2025 S"
+        },
+        "top": {
+          "na": "Nissan hasn't published a US figure"
+        },
+        "mpg": {
+          "combined": 111,
+          "unit": "MPGe",
+          "kind": "epa",
+          "note": "EPA combined, 2025; 149-mile EPA range",
+          "src": "https://www.evspecifications.com/en/model-efficiency/95cb3ed"
+        }
+      },
+      {
+        "name": "S PLUS, SV PLUS and SL PLUS, 62 kWh (2019–2022)",
+        "detail": "The long-range Leaf, with CHAdeMO charging at up to 100 kW. EPA range 226 miles for the S PLUS, 215 for the others. The 2019 S PLUS listed at $36,550, about $47,800 today",
+        "power": {
+          "hp": 214,
+          "note": "160 kW with 250 lb-ft",
+          "src": "https://usa.nissannews.com:443/en-US/releases/us-2019-nissan-leaf-plus"
+        },
+        "weight": {
+          "kg": 1729,
+          "lb": 3811,
+          "note": "Curb, 2019 SV PLUS; the S PLUS was 3,780 lb and the SL PLUS 3,853",
+          "src": "https://www.kbb.com/nissan/leaf/2019/specs/"
+        },
+        "zero60": {
+          "sec": 6.4,
+          "kind": "tested",
+          "note": "MotorTrend, 2019 SV PLUS",
+          "src": "https://www.0-60specs.com/nissan/leaf-0-60-times"
+        },
+        "top": {
+          "mph": 98,
+          "kind": "claimed",
+          "note": "Limited",
+          "src": "https://www.autoblog.com/buy/2019-Nissan-LEAF/review/"
+        },
+        "mpg": {
+          "combined": 104,
+          "unit": "MPGe",
+          "kind": "epa",
+          "note": "EPA combined for the SV and SL PLUS, 114 city and 94 highway",
+          "src": "https://motorweek.org/road_tests/2019-nissan-leaf-plus-2"
+        }
+      },
+      {
+        "name": "S, SV and SL, 40 kWh (2018–2022)",
+        "detail": "The car that launched the generation, with e-Pedal. EPA range 150 miles, later 149. The 2018 S listed at $29,990, about $40,900 today",
+        "power": {
+          "hp": 147,
+          "note": "110 kW with 236 lb-ft",
+          "src": "https://www.cargurus.com/Cars/2018-Nissan-Leaf-Reviews-c27190"
+        },
+        "weight": {
+          "kg": 1585,
+          "lb": 3494,
+          "note": "Car and Driver's 2018 SV test car",
+          "src": "https://ca.finance.yahoo.com/news/2018-nissan-leaf-181000414.html"
+        },
+        "zero60": {
+          "sec": 7.4,
+          "kind": "tested",
+          "note": "Car and Driver, 2018 SV",
+          "src": "https://ca.finance.yahoo.com/news/2018-nissan-leaf-181000414.html"
+        },
+        "top": {
+          "mph": 90,
+          "kind": "claimed",
+          "note": "Limited",
+          "src": "https://insideevs.com/news/524536/us-nissan-leaf-prices-2022my/about:blank"
+        },
+        "mpg": {
+          "combined": 112,
+          "unit": "MPGe",
+          "kind": "epa",
+          "note": "EPA combined, 2018, 125 city and 100 highway",
+          "src": "https://www.motorwayamerica.com/review/nissan-leaf-%E2%80%94-new-face-evs"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Nissan Leaf (first generation)",
+      "id": "nissan-leaf-ze0"
+    },
+    "successor": {
+      "name": "Nissan Leaf (third generation)",
+      "id": "nissan-leaf-3rd-gen"
+    },
+    "quick": "The Leaf that looked like a normal car: a sharper hatchback with e-Pedal one-pedal driving, a 40-kWh or long-range PLUS battery, and passive battery cooling to the end.",
+    "story": [
+      "The second-generation Leaf made its North American debut in September 2017 and went on sale in early 2018 at $29,990, about $40,900 in 2026 money and $690 less than the 2017 car. A 40-kWh battery and a 147-hp motor raised the EPA rating from 107 miles to 150, and e-Pedal let drivers slow and stop the car with the accelerator alone. The long-range PLUS followed in March 2019, with a 62-kWh pack, 214 hp and up to 226 miles. For 2023 Nissan cut the lineup to the 40-kWh S and a 60-kWh SV PLUS rated at 212 miles, and those cars, built in Smyrna, Tennessee, ran through 2025.",
+      "The battery was still passively cooled and the fast-charging port was still CHAdeMO, which kept prices low and made battery health the thing that decides a used one's worth. Two recalls, 24V700 for 25,704 2019 and 2020 cars and 25V655 for 19,077 2021 and 2022 cars, told owners not to use Level 3 fast charging until a dealer updated the battery software, and Nissan launched the final fix for the earlier cars in April 2026. The red car in the photo is an early example."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A red second-generation Nissan Leaf"
+    },
+    "guide": {
+      "url": "/fitdrive/guides/nissan-leaf/",
+      "title": "The Nissan Leaf Buyer's Guide",
+      "blurb": "Every 2017 to 2026 US Leaf, which battery to buy, charging, battery health, the recalls and what to check before buying."
+    },
     "match": []
+  },
+  {
+    "id": "nissan-leaf-3rd-gen",
+    "family": null,
+    "name": "Nissan Leaf (third generation)",
+    "aka": [
+      "Leaf S+",
+      "Leaf SV+",
+      "Leaf Platinum+",
+      "2026 Leaf"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan Motor Company (Tochigi, Japan)",
+    "country": "Japan",
+    "years": "2026–present",
+    "start": 2026,
+    "end": null,
+    "shop": null,
+    "body": "5-door electric crossover",
+    "engine": "160-kW AC synchronous motor; 75 kWh liquid-cooled battery",
+    "drive": "Front-wheel drive",
+    "gearbox": "Single-speed reduction gear",
+    "specsFor": "2026 Leaf S+, 75 kWh",
+    "power": {
+      "hp": 214,
+      "note": "With 261 lb-ft; the same in every US 2026 trim",
+      "src": "https://www.truecar.com/nissan/leaf/specs"
+    },
+    "weight": {
+      "kg": 1899,
+      "lb": 4187,
+      "note": "Curb, S+",
+      "src": "https://www.kbb.com/nissan/leaf/2026/s-plus"
+    },
+    "zero60": {
+      "na": "No instrumented test of the S+ found; Car and Driver timed a heavier Platinum+ at 6.9 sec"
+    },
+    "top": {
+      "na": "Nissan hasn't published a US figure"
+    },
+    "mpg": {
+      "combined": 121,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "EPA combined, 131 city and 111 highway; 303-mile EPA range",
+      "src": "https://www.kbb.com/nissan/leaf/2026/s-plus"
+    },
+    "built": {
+      "na": "No production total published yet"
+    },
+    "versions": [
+      {
+        "name": "S+",
+        "detail": "The range leader, with twin 12.3-inch screens. Launched at $29,990 before destination, about $31,100 in 2026 money, and dropped from the 2027 lineup",
+        "power": {
+          "hp": 214,
+          "note": "With 261 lb-ft",
+          "src": "https://www.truecar.com/nissan/leaf/specs"
+        },
+        "weight": {
+          "kg": 1899,
+          "lb": 4187,
+          "note": "Curb",
+          "src": "https://www.kbb.com/nissan/leaf/2026/s-plus"
+        },
+        "zero60": {
+          "na": "No instrumented test of the S+ found"
+        },
+        "top": {
+          "na": "Nissan hasn't published a US figure"
+        },
+        "mpg": {
+          "combined": 121,
+          "unit": "MPGe",
+          "kind": "epa",
+          "note": "EPA combined; 303-mile EPA range",
+          "src": "https://www.kbb.com/nissan/leaf/2026/s-plus"
+        }
+      },
+      {
+        "name": "SV+",
+        "detail": "18-inch wheels and 14.3-inch screens. Launched at $34,230, about $35,500 today; $35,190 for 2027",
+        "power": {
+          "hp": 214,
+          "note": "With 261 lb-ft",
+          "src": "https://www.truecar.com/nissan/leaf/specs"
+        },
+        "weight": {
+          "kg": 1919,
+          "lb": 4231,
+          "note": "Curb",
+          "src": "https://www.kbb.com/nissan/leaf/2026/sv-plus"
+        },
+        "zero60": {
+          "sec": 7.0,
+          "kind": "tested",
+          "note": "Consumer Reports",
+          "src": "https://www.consumerreports.org/cars/nissan/leaf/2026/road-test-report/"
+        },
+        "top": {
+          "na": "Nissan hasn't published a US figure"
+        },
+        "mpg": {
+          "combined": 114,
+          "unit": "MPGe",
+          "kind": "epa",
+          "note": "EPA combined, 122 city and 105 highway; 288-mile EPA range",
+          "src": "https://www.kbb.com/nissan/leaf/2026/specs"
+        }
+      },
+      {
+        "name": "Platinum+",
+        "detail": "19-inch wheels and a dimming panoramic roof. Launched at $38,990, about $40,500 today; $39,990 for 2027",
+        "power": {
+          "hp": 214,
+          "note": "With 261 lb-ft",
+          "src": "https://www.truecar.com/nissan/leaf/specs"
+        },
+        "weight": {
+          "kg": 1982,
+          "lb": 4369,
+          "note": "Curb; Car and Driver weighed its test car at 4,367 lb",
+          "src": "https://www.kbb.com/nissan/leaf/2026/platinum-plus/"
+        },
+        "zero60": {
+          "sec": 6.9,
+          "kind": "tested",
+          "note": "Car and Driver, with a 15.4-sec quarter mile at 93 mph",
+          "src": "https://www.aol.com/finance/2026-nissan-leaf-looks-better-154734830.html"
+        },
+        "top": {
+          "na": "Nissan hasn't published a US figure"
+        },
+        "mpg": {
+          "combined": 103,
+          "unit": "MPGe",
+          "kind": "epa",
+          "note": "EPA combined, 110 city and 96 highway; 259-mile EPA range",
+          "src": "https://www.kbb.com/nissan/leaf/2026/specs"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Nissan Leaf (second generation)",
+      "id": "nissan-leaf-ze1"
+    },
+    "successor": null,
+    "quick": "The Leaf rebuilt as a low electric crossover, with a liquid-cooled 75-kWh battery, a built-in Tesla-style NACS port and up to 303 miles of range.",
+    "story": [
+      "Nissan unveiled the third-generation Leaf in June 2025 and put it on sale in the US that fall, built in Tochigi, Japan. It answered almost every complaint about the old hatchback: a liquid-cooled 75-kWh battery in place of the passively cooled packs, a native NACS port for DC charging at up to 150 kW, including Tesla Superchargers, and EPA ratings of 303 miles for the S+, 288 for the SV+ and 259 for the Platinum+. Every US trim has the same 214-hp front motor. A 52-kWh Leaf S was announced at $25,360, about $26,300 in 2026 money, but Nissan dropped it from the US lineup in February 2026.",
+      "The S+ launched at $29,990 before destination, about $31,100 today, which Nissan said was the lowest starting price of any new EV on sale in the US. For 2027 Nissan dropped it, leaving the SV+ at $35,190 and the Platinum+ at $39,990, with an 11-kW onboard charger. Early cars have 2 recalls to check by VIN: 26V188, a park-outside battery campaign for 51 cars, and 26V425, which replaces rear seat-belt retractors on 3,788 cars after Consumer Reports found they wouldn't lock for a child seat."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A third-generation Nissan Leaf"
+    },
+    "guide": {
+      "url": "/fitdrive/guides/nissan-leaf/",
+      "title": "The Nissan Leaf Buyer's Guide",
+      "blurb": "Every 2017 to 2026 US Leaf, which battery to buy, charging, battery health, the recalls and what to check before buying."
+    },
+    "match": [
+      "Nissan Leaf"
+    ]
+  },
+  {
+    "id": "nissan-quest-re52",
+    "family": null,
+    "name": "Nissan Quest (fourth generation)",
+    "aka": [
+      "RE52",
+      "E52",
+      "Quest LE",
+      "Quest Platinum"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan (Kyushu, Japan)",
+    "country": "Japan",
+    "years": "2011–2017",
+    "start": 2011,
+    "end": 2017,
+    "shop": null,
+    "body": "Minivan with 2 sliding doors, 7 seats",
+    "engine": "3.5-liter VQ35DE V6",
+    "drive": "Front-wheel drive",
+    "gearbox": "CVT",
+    "specsFor": "2017 Quest SV",
+    "power": {
+      "hp": 260,
+      "note": "At 6,000 rpm, with 240 lb-ft at 4,400 rpm",
+      "src": "https://usa.nissannews.com/en-US/releases/2017-nissan-quest-specifications"
+    },
+    "weight": {
+      "kg": 1988,
+      "lb": 4383,
+      "note": "Curb, 2017 SV; 4,344 to 4,548 lb by trim",
+      "src": "https://usa.nissannews.com/en-US/releases/2017-nissan-quest-specifications"
+    },
+    "zero60": {
+      "sec": 7.9,
+      "kind": "tested",
+      "note": "Car and Driver, 2011 LE; MotorTrend timed a 2014 LE at the same",
+      "src": "https://www.0-60specs.com/nissan/quest-0-60-times"
+    },
+    "top": {
+      "na": "Nissan didn't publish a US figure"
+    },
+    "mpg": {
+      "combined": 22,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2017; 20 city and 27 highway",
+      "src": "https://usa.nissannews.com/en-US/releases/2017-nissan-quest-specifications"
+    },
+    "built": {
+      "count": 79349,
+      "approx": true,
+      "note": "US sales reported for the fourth generation from 2011 to spring 2017",
+      "src": "https://thetruthaboutcars.com/2017/05/official-nissan-quest-dead-discontinued-defunct-cancelled/"
+    },
+    "versions": [
+      {
+        "name": "SV (2017)",
+        "detail": "Power sliding doors, rearview camera and tri-zone climate control. Listed at $30,540 before destination, about $41,700 in 2026 money, and the most common 2017 Quest",
+        "power": {
+          "hp": 260,
+          "note": "At 6,000 rpm, with 240 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/2017-nissan-quest-specifications"
+        },
+        "weight": {
+          "kg": 1988,
+          "lb": 4383,
+          "note": "Curb",
+          "src": "https://usa.nissannews.com/en-US/releases/2017-nissan-quest-specifications"
+        },
+        "zero60": {
+          "sec": 7.9,
+          "kind": "tested",
+          "note": "Car and Driver's figure for a 2011 LE with the same drivetrain",
+          "src": "https://www.0-60specs.com/nissan/quest-0-60-times"
+        },
+        "top": {
+          "na": "Nissan didn't publish a US figure"
+        },
+        "mpg": {
+          "combined": 22,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 20 city and 27 highway",
+          "src": "https://usa.nissannews.com/en-US/releases/2017-nissan-quest-specifications"
+        }
+      },
+      {
+        "name": "S (2017)",
+        "detail": "Steel wheels, cloth seats and manual sliding doors. Listed at $26,580, about $36,300 today",
+        "power": {
+          "hp": 260,
+          "note": "At 6,000 rpm, with 240 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/2017-nissan-quest-specifications"
+        },
+        "weight": {
+          "kg": 1970,
+          "lb": 4344,
+          "note": "Curb",
+          "src": "https://usa.nissannews.com/en-US/releases/2017-nissan-quest-specifications"
+        },
+        "zero60": {
+          "sec": 7.9,
+          "kind": "tested",
+          "note": "Car and Driver's figure for a 2011 LE with the same drivetrain",
+          "src": "https://www.0-60specs.com/nissan/quest-0-60-times"
+        },
+        "top": {
+          "na": "Nissan didn't publish a US figure"
+        },
+        "mpg": {
+          "combined": 22,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 20 city and 27 highway",
+          "src": "https://usa.nissannews.com/en-US/releases/2017-nissan-quest-specifications"
+        }
+      },
+      {
+        "name": "SL (2017)",
+        "detail": "Leather, a power liftgate, one-touch sliding doors and 18-inch wheels. Listed at $34,110, about $46,500 today",
+        "power": {
+          "hp": 260,
+          "note": "At 6,000 rpm, with 240 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/2017-nissan-quest-specifications"
+        },
+        "weight": {
+          "kg": 2029,
+          "lb": 4474,
+          "note": "Curb",
+          "src": "https://usa.nissannews.com/en-US/releases/2017-nissan-quest-specifications"
+        },
+        "zero60": {
+          "sec": 7.9,
+          "kind": "tested",
+          "note": "Car and Driver's figure for a 2011 LE with the same drivetrain",
+          "src": "https://www.0-60specs.com/nissan/quest-0-60-times"
+        },
+        "top": {
+          "na": "Nissan didn't publish a US figure"
+        },
+        "mpg": {
+          "combined": 22,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 20 city and 27 highway",
+          "src": "https://usa.nissannews.com/en-US/releases/2017-nissan-quest-specifications"
+        }
+      },
+      {
+        "name": "Platinum (2017)",
+        "detail": "Navigation, xenon headlights, blind-spot warning and a power-return third row. Listed at $43,230, about $59,000 today",
+        "power": {
+          "hp": 260,
+          "note": "At 6,000 rpm, with 240 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/2017-nissan-quest-specifications"
+        },
+        "weight": {
+          "kg": 2063,
+          "lb": 4548,
+          "note": "Curb",
+          "src": "https://usa.nissannews.com/en-US/releases/2017-nissan-quest-specifications"
+        },
+        "zero60": {
+          "sec": 7.9,
+          "kind": "tested",
+          "note": "Car and Driver's figure for a 2011 LE with the same drivetrain",
+          "src": "https://www.0-60specs.com/nissan/quest-0-60-times"
+        },
+        "top": {
+          "na": "Nissan didn't publish a US figure"
+        },
+        "mpg": {
+          "combined": 22,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 20 city and 27 highway",
+          "src": "https://usa.nissannews.com/en-US/releases/2017-nissan-quest-specifications"
+        }
+      },
+      {
+        "name": "2011–2016",
+        "detail": "The same van and powertrain. It launched for 2011 in S, SV, SL and LE trims",
+        "power": {
+          "hp": 260,
+          "note": "With 240 lb-ft",
+          "src": "https://edmunds.com/nissan/quest/2011/review"
+        },
+        "weight": {
+          "na": "Not sourced by year; close to the 2017 trims"
+        },
+        "zero60": {
+          "sec": 7.9,
+          "kind": "tested",
+          "note": "Car and Driver, 2011 LE",
+          "src": "https://www.0-60specs.com/nissan/quest-0-60-times"
+        },
+        "top": {
+          "na": "Nissan didn't publish a US figure"
+        },
+        "mpg": {
+          "combined": 21,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2011; 19 city and 24 highway",
+          "src": "https://consumerguide.com/?p=10092"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Nissan Quest (third generation)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "Nissan's last minivan: a quiet, comfortable seven-seater with a 260-hp V6 and a CVT, sold for 2017 mostly to rental fleets.",
+    "story": [
+      "After skipping the 2010 model year, Nissan brought the Quest back for 2011 as a widened version of the Japanese-market Elgrand, built in Kyushu, Japan. Every one has a 260-hp 3.5-liter V6, a CVT, front-wheel drive and 7 seats, with captain's chairs in the second row and a deep cargo well behind the third. Edmunds found it the quietest of 5 minivans at a 70-mph cruise in 2011, and Car and Driver ran an LE from 0 to 60 mph in 7.9 seconds.",
+      "It never sold well, with 79,349 US sales reported for the generation, and the driver-side small-overlap test hurt it: the IIHS rated every 2011 to 2017 Quest Poor, and Consumer Reports withdrew its recommendation in 2014. The 2017 model went almost entirely to fleets, and in May 2017 Nissan confirmed the Quest had been discontinued in the US. The brown van in the photo is a 2017."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A brown 2017 Nissan Quest"
+    },
+    "guide": {
+      "url": "/fitdrive/guides/nissan-quest/",
+      "title": "The Nissan Quest Buyer's Guide",
+      "blurb": "The 2017 Quest's trims, its V6 and CVT, the cargo space, the crash ratings and what to check on an ex-fleet van."
+    },
+    "match": [
+      "Nissan Quest"
+    ]
   },
   {
     "id": "nissan-maxima-a36",

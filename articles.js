@@ -60,6 +60,33 @@ const MOST_READ = [];
 
 const ARTICLES = [
   {
+    "slug": "2026-annual-industry-review",
+    "seoTitle": "2026 Car Industry Year in Review: Fuel Shock, Hybrids, China and the Last Tesla Model S",
+    "title": "2026: The Year the Automotive World Changed Course",
+    "subtitle": "Carveyance's Annual Industry Review: the events, cars, records and people that defined 2026",
+    "category": "News",
+    "date": "2026-12-31",
+    "readTime": "15 min",
+    "blurb": "Fuel prices came roaring back, hybrids rose to 15.8% of U.S. sales, China's exports passed 10 million, Stellantis wrote off $26.2 billion and Tesla built its last Model S. Our Annual Industry Review covers the year's biggest stories, from the Ferrari Luce and Corvette ZR1X to a $42.9 million Cobra Daytona Coupe, Antonelli's title and the automobile's 140th birthday, plus what 2026 meant for drivers, for Carveyance and for 2027.",
+    "image": "/assets/images/2026-annual-industry-review.jpg",
+    "vehicles": [
+      "Ferrari Luce",
+      "Chevrolet Corvette ZR1X",
+      "Rivian R2",
+      "BMW iX3",
+      "Toyota RAV4",
+      "Toyota Corolla",
+      "Nissan Skyline",
+      "Tesla Model S",
+      "Tesla Model X",
+      "Tesla Cybercab",
+      "Denza Z",
+      "Shelby Cobra Daytona Coupe",
+      "McLaren F1 GTR"
+    ],
+    "featured": false
+  },
+  {
     "slug": "industry-brief-2026-12-28",
     "seoTitle": "Car News: Takata Air Bags Under Scrutiny Again, Geely Lands in Canada, Slate Starts Production",
     "title": "The Industry Brief: Takata's Air Bags Come Back, Geely Lands in Canada and Slate Starts Building",

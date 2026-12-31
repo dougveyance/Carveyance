@@ -1,0 +1,472 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<!-- carveyance-pwa -->
+<link rel="manifest" href="/manifest.webmanifest">
+<meta name="theme-color" content="#182F41">
+<link rel="apple-touch-icon" href="/assets/icons/apple-touch-icon.png">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="Carveyance">
+<script>if("serviceWorker" in navigator){window.addEventListener("load",function(){navigator.serviceWorker.register("/sw.js").catch(function(){});});}</script>
+<!-- /carveyance-pwa -->
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>2026 Car Industry Year in Review: Fuel Shock, Hybrids, China and the Last Tesla Model S</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700;9..144,800&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,600;1,6..72,400&family=Barlow+Semi+Condensed:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  --surface:#F4F5F3;      /* News: cool newsprint */
+  --surround:#E3E6E4;
+  --ink:#15181C;
+  --muted:#4F565D;
+  --rule:#1F252B;
+  --hair:#C9CECB;
+  --steel:#4E8DB5;
+  --sky:#4E8DB5;
+  --wire:#A8322A;
+  --navy:#131A24;
+  --c1:#2a78d6; --c2:#eb6834; --c3:#1baf7a; --gray:#98a0a8;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--surround);color:var(--ink);
+  font-family:'Newsreader',Georgia,'Times New Roman',serif;font-size:19px;line-height:1.62}
+a{color:#1f5f8a}
+a:focus-visible{outline:3px solid var(--steel);outline-offset:2px}
+img{max-width:100%;height:auto;display:block}
+
+/* ── canonical nav ── */
+.cv-topnav{background:#12161B;height:64px;display:flex;align-items:center;justify-content:space-between;padding:0 40px}
+.wordmark{font-family:'Bebas Neue',Impact,sans-serif;font-size:26px;letter-spacing:.08em;font-weight:400;line-height:1;color:#ffffff;text-decoration:none}
+.wordmark span{color:#4E8DB5}
+.cv-dept{font-family:'Barlow Semi Condensed',sans-serif;font-weight:600;font-size:15px;color:rgba(255,255,255,.72);text-decoration:none}
+.cv-dept:hover{color:#fff}
+
+/* ── sheet ── */
+.sheet{max-width:1120px;margin:0 auto;background:var(--surface);padding:0 56px 64px}
+.col{max-width:720px;margin:0 auto}
+
+/* masthead */
+.mast{padding:40px 0 22px;border-bottom:3px double var(--rule);text-align:center}
+.mast .franchise{font-family:'Fraunces',Georgia,serif;font-weight:800;font-size:clamp(44px,7vw,78px);line-height:.95;letter-spacing:-.01em;margin:0}
+.mast .edition{font-family:'Barlow Semi Condensed',sans-serif;font-weight:600;font-size:16px;color:var(--muted);margin-top:14px;display:flex;justify-content:center;gap:22px;flex-wrap:wrap}
+.lead-title{font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:clamp(30px,4.2vw,44px);line-height:1.12;margin:30px 0 10px;text-align:center}
+.lead-dek{font-style:italic;font-size:21px;color:#333a40;text-align:center;max-width:760px;margin:0 auto 14px}
+.byline{font-family:'Barlow Semi Condensed',sans-serif;font-weight:600;font-size:16px;text-align:center;color:var(--ink);margin:0 0 26px}
+
+/* contents */
+.contents{border-top:1px solid var(--rule);border-bottom:1px solid var(--rule);padding:18px 0 20px;margin:0 auto 34px}
+.contents h2{font-family:'Barlow Semi Condensed',sans-serif;font-size:17px;font-weight:700;margin:0 0 10px}
+.contents ol{margin:0;padding-left:22px;columns:2;column-gap:40px}
+.contents li{break-inside:avoid;margin:0 0 6px;font-size:17px;line-height:1.35}
+.contents a{color:var(--ink);text-decoration:none;border-bottom:1px solid var(--hair)}
+.contents a:hover{border-bottom-color:var(--steel)}
+.theme{font-size:20px;line-height:1.55;margin:0 auto 40px}
+
+/* story */
+.story{padding:34px 0 30px;border-top:1px solid var(--rule)}
+.story:first-of-type{border-top:0}
+.desk{font-family:'Barlow Semi Condensed',sans-serif;font-weight:600;font-size:16px;color:var(--muted);margin:0 0 8px}
+.status{display:inline-block;font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:15px;line-height:1;padding:6px 10px 6px 26px;margin:0 0 14px;border:1.5px solid currentColor;border-radius:2px;position:relative}
+.status::before{content:"";position:absolute;left:9px;top:50%;width:9px;height:9px;margin-top:-4.5px;border-radius:50%;background:currentColor}
+.status.ok{color:#1a6e4b}
+.status.pending{color:#8a5a00}
+.status.reported{color:var(--wire)}
+.status.plan{color:#2f5f93}
+.story h2{font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:clamp(27px,3.4vw,36px);line-height:1.15;margin:0 0 10px}
+.story.lead h2{font-size:clamp(32px,4.4vw,46px)}
+.story .dek{font-style:italic;font-size:20px;color:#333a40;margin:0 0 20px}
+.story p{margin:0 0 18px}
+.dateline{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:17px;letter-spacing:.02em}
+.story h3{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:20px;margin:28px 0 8px}
+.take{border-left:4px solid var(--steel);background:#EAF0F3;padding:16px 20px;margin:26px 0 18px}
+.take strong{font-family:'Barlow Semi Condensed',sans-serif;font-size:17px;display:block;margin-bottom:4px}
+.take p{margin:0}
+.watch{font-size:17px;color:var(--muted);border-top:1px dashed var(--hair);padding-top:12px;margin-top:20px}
+.watch b{color:var(--ink);font-family:'Barlow Semi Condensed',sans-serif;font-size:17px}
+blockquote.pull{font-family:'Fraunces',Georgia,serif;font-size:25px;line-height:1.3;font-weight:600;margin:28px 0;padding:0 0 0 22px;border-left:3px solid var(--wire)}
+
+/* photo slots */
+figure.ph{margin:24px 0 26px}
+.photo-slot{border:2px dashed #8d969c;background:#EDEFED;min-height:230px;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;padding:22px;color:var(--muted)}
+.slot-label{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:18px;color:var(--ink);margin-bottom:6px}
+.photo-slot p{margin:0;font-size:16px;max-width:520px;line-height:1.45}
+figure.ph img{margin-left:auto;margin-right:auto;border:1px solid var(--hair)}
+figcaption{font-size:15.5px;color:var(--muted);line-height:1.45;margin-top:8px}
+
+/* charts */
+.chart{background:#fff;border:1px solid var(--hair);padding:20px 22px 16px;margin:24px 0 26px}
+.chart h4{font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:21px;line-height:1.25;margin:0 0 4px}
+.chart .sub{font-size:16px;color:var(--muted);margin:0 0 16px}
+.bar-row{display:grid;grid-template-columns:190px 1fr;align-items:center;gap:12px;margin:0 0 10px}
+.bar-row .lab{font-family:'Barlow Semi Condensed',sans-serif;font-size:16px;font-weight:600;line-height:1.2;color:var(--ink)}
+.track{position:relative;height:28px;background:#EEF0EE}
+.fill{position:absolute;left:0;top:0;bottom:0;background:var(--c1)}
+.fill.o{background:var(--c2)} .fill.g{background:var(--c3)} .fill.n{background:var(--gray)}
+.fill.hatch{background:repeating-linear-gradient(45deg,var(--wire) 0 6px,#E9B3AD 6px 12px)}
+.fill .v,.range .v{position:absolute;right:-8px;top:50%;transform:translate(100%,-50%);font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:16px;white-space:nowrap;color:var(--ink)}
+.fill .v.in{right:8px;transform:translateY(-50%);color:var(--ink)}
+.range{position:absolute;top:4px;bottom:4px;background:var(--c1)}
+.range.o{background:var(--c2)}
+.tick{position:absolute;top:-3px;bottom:-3px;width:3px;background:var(--ink)}
+.note{font-size:15px;color:var(--muted);line-height:1.45;margin:12px 0 0;border-top:1px solid #E3E6E4;padding-top:10px}
+.stack{display:flex;height:40px;margin:6px 0 10px}
+.stack div{display:flex;align-items:center;justify-content:center;font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:15px;color:#fff;text-align:center;line-height:1.1;padding:0 4px}
+.legend{display:flex;flex-wrap:wrap;gap:8px 20px;font-family:'Barlow Semi Condensed',sans-serif;font-weight:600;font-size:15px;margin:4px 0 0}
+.legend i{display:inline-block;width:13px;height:13px;margin-right:6px;vertical-align:-1px}
+
+/* tables */
+.tscroll{overflow-x:auto;margin:24px 0 26px;border:1px solid var(--hair);background:#fff}
+table{border-collapse:collapse;width:100%;min-width:560px;font-size:16.5px;line-height:1.4}
+th,td{text-align:left;padding:11px 14px;border-bottom:1px solid #E3E6E4;vertical-align:top}
+thead th{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:16px;background:var(--navy);color:#fff}
+tbody th{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:16.5px}
+caption{caption-side:top;text-align:left;padding:14px 14px 4px;font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:20px}
+
+/* navy stat panel */
+.panel{background:var(--navy);color:#fff;padding:22px 24px;margin:26px 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:18px 22px}
+.panel div{border-top:2px solid var(--steel);padding-top:8px}
+.panel b{display:block;font-family:'Fraunces',Georgia,serif;font-size:28px;line-height:1.1;font-weight:700}
+.panel span{font-family:'Barlow Semi Condensed',sans-serif;font-size:15.5px;font-weight:500;color:rgba(255,255,255,.8);line-height:1.3;display:block;margin-top:4px}
+
+/* related read */
+.readnext{display:block;border:1px solid var(--rule);background:#fff;padding:14px 18px;margin:22px 0 4px;text-decoration:none;color:var(--ink)}
+.readnext small{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:15px;color:var(--steel);display:block}
+.readnext strong{font-family:'Fraunces',Georgia,serif;font-size:21px;font-weight:700;display:block;line-height:1.25}
+.readnext em{font-size:16.5px;color:var(--muted)}
+.readnext:hover{border-color:var(--steel)}
+
+/* also this week */
+.also-head{border-top:3px double var(--rule);margin-top:24px;padding-top:26px;text-align:center}
+.also-head h2{font-family:'Fraunces',Georgia,serif;font-weight:800;font-size:clamp(30px,4vw,40px);margin:0 0 4px}
+.also-head p{color:var(--muted);margin:0 0 10px}
+.also{display:grid;grid-template-columns:1fr 1fr;gap:0 44px}
+.also .story{padding-top:28px}
+.also .story:first-of-type{border-top:1px solid var(--rule)}
+.also .story h2{font-size:clamp(24px,2.6vw,28px)}
+.also .story p{font-size:18px}
+.also .photo-slot{min-height:170px}
+
+/* news vs noise */
+.ledger{background:#fff;border:2px solid var(--rule);padding:24px 26px;margin:40px auto 0;max-width:820px}
+.ledger h2{font-family:'Fraunces',Georgia,serif;font-weight:800;font-size:30px;margin:0 0 6px}
+.ledger > p{color:var(--muted);margin:0 0 16px;font-size:17px}
+.ledger dl{margin:0;display:grid;grid-template-columns:230px 1fr;gap:12px 20px;font-size:17px}
+.ledger dt{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:17px}
+.ledger dd{margin:0;line-height:1.45}
+
+/* sources */
+.sources{max-width:820px;margin:40px auto 0;font-size:15.5px;line-height:1.5;color:var(--muted)}
+.sources h2{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:19px;color:var(--ink);margin:0 0 6px}
+.sources h3{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:16px;color:var(--ink);margin:16px 0 2px}
+.sources ul{margin:0;padding-left:18px}
+.next{text-align:center;font-family:'Barlow Semi Condensed',sans-serif;font-weight:600;font-size:17px;margin:34px 0 0}
+
+/* footer */
+.cv-foot{background:#12161B;color:rgba(255,255,255,.7);text-align:center;padding:30px 20px;font-family:'Barlow Semi Condensed',sans-serif;font-size:15px}
+.f-wordmark{font-family:'Bebas Neue',Impact,sans-serif;font-size:26px;letter-spacing:.08em;font-weight:400;line-height:1;color:#ffffff;text-decoration:none;display:inline-block;margin-bottom:8px}
+.f-wordmark span{color:#4E8DB5}
+
+@media (max-width:900px){
+  .sheet{padding:0 28px 48px}
+  .also{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  body{font-size:18px}
+  .cv-topnav{padding:0 18px}
+  .sheet{padding:0 18px 40px}
+  .contents ol{columns:1}
+  .bar-row{grid-template-columns:1fr;gap:4px}
+  .track{margin-right:88px}
+  .chart{padding:16px 14px 12px}
+  .ledger{padding:18px 16px}
+  .ledger dl{grid-template-columns:1fr;gap:2px}
+  .ledger dd{margin-bottom:12px}
+  .stack div{font-size:13px}
+}
+
+/* timeline (spotlight) */
+.tl{border-left:3px solid var(--wire);margin:6px 0 0 8px}
+.tl-row{display:grid;grid-template-columns:62px 1fr;gap:12px;padding:0 0 14px 16px;position:relative}
+.tl-row::before{content:"";position:absolute;left:-9px;top:5px;width:15px;height:15px;border-radius:50%;background:var(--wire);border:3px solid #fff}
+.tl-row.last{padding-bottom:2px}
+.tl-yr{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:18px}
+.tl-body b{display:block;font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:17px;line-height:1.3}
+.tl-body span{display:block;font-size:16.5px;line-height:1.45;color:#333a40}
+
+/* special news spotlight */
+.spotlight{background:#fff;border:2px solid var(--rule);border-top:10px solid var(--wire);padding:26px 30px 24px;margin:44px auto 0;max-width:820px}
+.spot-label{display:inline-block;font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:15px;letter-spacing:.04em;color:#fff;background:var(--wire);padding:5px 10px;margin:0 0 14px}
+.spotlight h2{font-family:'Fraunces',Georgia,serif;font-weight:800;font-size:clamp(28px,3.8vw,40px);line-height:1.1;margin:0 0 10px}
+.spotlight .dek{font-style:italic;font-size:20px;color:#333a40;margin:0 0 18px}
+.spotlight p{margin:0 0 16px}
+.spotlight h3{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:20px;margin:24px 0 8px}
+.spot-pair{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:20px 0 6px}
+.spot-pair figure.ph{margin:0}
+.spot-pair .photo-slot{min-height:190px}
+@media (max-width:600px){
+  .spotlight{padding:20px 16px 18px}
+  .spot-pair{grid-template-columns:1fr}
+  .tl-row{grid-template-columns:1fr;gap:0}
+}
+
+/* canonical wordmark — Carveyance house style */
+.wordmark,.cv-brand,.cv-fbrand,.nav-brand,.f-wordmark{font-family:'Bebas Neue',sans-serif !important;font-size:26px !important;font-weight:400 !important;letter-spacing:.08em !important;line-height:1 !important;color:#ffffff !important}
+.wordmark>span,.cv-brand>span,.cv-fbrand>span,.nav-brand>span,.f-wordmark>span{color:#4E8DB5 !important}
+
+/* annual review */
+.mast .franchise.yr{font-size:clamp(64px,10vw,112px);color:#8a6a2a}
+.rv{font-size:19px}
+.rv > p{margin:0 0 18px}
+.rv h2{font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:clamp(28px,3.6vw,38px);line-height:1.15;margin:44px 0 14px;padding-top:28px;border-top:1px solid var(--rule)}
+.rv h3{font-family:'Barlow Semi Condensed',sans-serif;font-weight:700;font-size:21px;margin:30px 0 8px}
+.rv .panel{margin:30px 0 10px;grid-template-columns:repeat(3,1fr)}
+@media (max-width:600px){.rv .panel{grid-template-columns:1fr 1fr}}
+.rv .note{margin-top:34px}
+.rv strong{font-family:'Fraunces',Georgia,serif;font-weight:700}
+</style>
+<!-- carveyance-seo -->
+<link rel="canonical" href="https://carveyance.com/articles/2026-annual-industry-review/">
+<meta name="description" content="Fuel prices came roaring back, hybrids rose to 15.8% of U.S. sales, China&#x27;s exports passed 10 million, Stellantis wrote off $26.2 billion and Tesla built its last Model S. Our Annual Industry Review covers the year&#x27;s biggest stories, from the Ferrari Luce and Corvette ZR1X to a $42.9 million Cobra Daytona Coupe, Antonelli&#x27;s title and the automobile&#x27;s 140th birthday, plus what 2026 meant for drivers, for Carveyance and for 2027.">
+<meta name="author" content="Carveyance">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Carveyance">
+<meta property="og:title" content="2026 Car Industry Year in Review: Fuel Shock, Hybrids, China and the Last Tesla Model S">
+<meta property="og:description" content="Fuel prices came roaring back, hybrids rose to 15.8% of U.S. sales, China&#x27;s exports passed 10 million, Stellantis wrote off $26.2 billion and Tesla built its last Model S. Our Annual Industry Review covers the year&#x27;s biggest stories, from the Ferrari Luce and Corvette ZR1X to a $42.9 million Cobra Daytona Coupe, Antonelli&#x27;s title and the automobile&#x27;s 140th birthday, plus what 2026 meant for drivers, for Carveyance and for 2027.">
+<meta property="og:image" content="https://carveyance.com/assets/images/2026-annual-industry-review.jpg">
+<meta property="og:url" content="https://carveyance.com/articles/2026-annual-industry-review/">
+<meta property="article:published_time" content="2026-12-31">
+<meta property="article:section" content="News">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="2026 Car Industry Year in Review: Fuel Shock, Hybrids, China and the Last Tesla Model S">
+<meta name="twitter:description" content="Fuel prices came roaring back, hybrids rose to 15.8% of U.S. sales, China&#x27;s exports passed 10 million, Stellantis wrote off $26.2 billion and Tesla built its last Model S. Our Annual Industry Review covers the year&#x27;s biggest stories, from the Ferrari Luce and Corvette ZR1X to a $42.9 million Cobra Daytona Coupe, Antonelli&#x27;s title and the automobile&#x27;s 140th birthday, plus what 2026 meant for drivers, for Carveyance and for 2027.">
+<meta name="twitter:image" content="https://carveyance.com/assets/images/2026-annual-industry-review.jpg">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "2026: The Year the Automotive World Changed Course",
+  "description": "Fuel prices came roaring back, hybrids rose to 15.8% of U.S. sales, China's exports passed 10 million, Stellantis wrote off $26.2 billion and Tesla built its last Model S. Our Annual Industry Review covers the year's biggest stories, from the Ferrari Luce and Corvette ZR1X to a $42.9 million Cobra Daytona Coupe, Antonelli's title and the automobile's 140th birthday, plus what 2026 meant for drivers, for Carveyance and for 2027.",
+  "image": [
+    "https://carveyance.com/assets/images/2026-annual-industry-review.jpg"
+  ],
+  "datePublished": "2026-12-31",
+  "dateModified": "2026-12-31",
+  "author": {
+    "@type": "Person",
+    "name": "Carveyance"
+  },
+  "publisher": {
+    "@type": "Organization",
+    "name": "Carveyance",
+    "url": "https://carveyance.com/"
+  },
+  "mainEntityOfPage": {
+    "@type": "WebPage",
+    "@id": "https://carveyance.com/articles/2026-annual-industry-review/"
+  },
+  "articleSection": "News",
+  "isAccessibleForFree": true
+}
+</script>
+<!-- /carveyance-seo -->
+</head>
+<body>
+
+<nav class="cv-topnav">
+  <a class="wordmark" href="/">CAR<span>VEYANCE</span></a>
+  <a class="cv-dept" href="/categories/news/">News</a>
+</nav>
+
+<main class="sheet">
+
+<header class="mast">
+  <p class="franchise yr">2026</p>
+  <div class="edition"><span>Annual Industry Review</span><span>Published December 31, 2026</span></div>
+</header>
+
+<h1 class="lead-title">2026: The Year the Automotive World Changed Course</h1>
+<p class="lead-dek">An industry at a crossroads, an automobile being redefined, and a future that is proving far more complicated than anyone expected.</p>
+<p class="byline">By the Carveyance team · 15 minute read</p>
+
+<section class="contents col" aria-label="In this review">
+  <h2>In this review</h2>
+  <ol>
+    <li><a href="#the-state-of-the-automotive-industry">The state of the automotive industry</a></li>
+    <li><a href="#the-automobile-itself-evolved">The automobile itself evolved</a></li>
+    <li><a href="#the-cars-that-made-2026-memorable">The cars that made 2026 memorable</a></li>
+    <li><a href="#records-motorsport-and-automotive-culture">Records, motorsport and automotive culture</a></li>
+    <li><a href="#what-2026-meant-for-motorists">What 2026 meant for motorists</a></li>
+    <li><a href="#what-2026-meant-to-carveyance">What 2026 meant to Carveyance</a></li>
+    <li><a href="#looking-ahead-to-2027">Looking ahead to 2027</a></li>
+  </ol>
+</section>
+
+<div class="col rv">
+<p>There are years in automotive history remembered for a particular automobile, an extraordinary engineering achievement, or the arrival of a revolutionary technology. Others are remembered because the industry itself was forced to reconsider where it was going.</p>
+<p>2026 belongs to the latter.</p>
+<p>The year challenged established manufacturers, disrupted decades-old business models, broke performance records, reshaped international trade, and forced the automotive industry to confront one of its oldest and most important questions: what do people actually want from their cars?</p>
+<p>Electric vehicles became more technologically capable, even as several manufacturers reconsidered their investments in them. Hybrids emerged as increasingly important alternatives. China established itself as a formidable global automotive power. Artificial intelligence and autonomous driving moved further into everyday transportation, while the cost of owning an automobile remained a significant concern for millions of households.</p>
+<p>Yet throughout all of this, there were extraordinary cars, wonderful engineering achievements, remarkable motorsport stories, and reminders of why the automobile continues to capture our imagination.</p>
+<div class="panel" aria-label="2026 in numbers">
+<div><b>$51,091</b><span>Average U.S. new-vehicle transaction price, November (Kelley Blue Book)</span></div>
+<div><b>$4.564</b><span>2026 peak U.S. average for regular gasoline, May 21 (AAA)</span></div>
+<div><b>$6.52</b><span>Record U.S. average for a gallon of diesel, Sept. 22</span></div>
+<div><b>15.8%</b><span>U.S. hybrid market share, January to November (NADA)</span></div>
+<div><b>10M+</b><span>Chinese vehicle exports, January to November (CAAM via AP)</span></div>
+<div><b>15</b><span>U.S. cities with Waymo robotaxi service by year-end, up from 5</span></div>
+</div>
+<h2 id="the-state-of-the-automotive-industry">I. The state of the automotive industry</h2>
+<h3>The affordability crisis became impossible to ignore</h3>
+<p>Perhaps the most consequential automotive story of 2026 had nothing to do with horsepower, battery capacity or acceleration. It was the price of an ordinary car.</p>
+<p>According to <a href="https://mediaroom.kbb.com/2026-12-10-Kelley-Blue-Book-Report-New-Vehicle-Transaction-Prices-Hold-Near-Record-in-November%2C-Above-51%2C000-for-Second-Consecutive-Month">Kelley Blue Book</a>, the average new-vehicle transaction price reached $51,091 in November. <a href="https://www.edmunds.com/avg-transaction-price-atp/">Edmunds</a> reported that 25.5% of financed new-car purchases in the third quarter involved loans lasting 84 months or longer. <a href="https://www.coxautoinc.com/wp-content/uploads/2026/12/December-2026-and-full-year-Cox-Automotive-new-vehicle-sales-forecast-press-release.pdf">Cox Automotive</a> forecast 16.1 million U.S. new-vehicle sales for the year, down 1.6% from 2025.</p>
+<p>The industry continues to produce some of the safest, most powerful and most sophisticated automobiles in history. However, its greatest challenge may be making those automobiles accessible. An average transaction price reflects the mix of cars sold, not the price every buyer must pay, but the rise in both prices and long loan terms should concern anyone who cares about accessible personal transportation.</p>
+<p>A great car that people cannot afford fails to serve an important part of its purpose.</p>
+<h3>Fuel prices came roaring back</h3>
+<p>The other bill drivers felt in 2026 arrived at the pump. After the conflict in Iran began at the end of February, tanker traffic through the Strait of Hormuz, the channel that normally carries about a fifth of the world's oil, <a href="https://www.npr.org/2026/03/20/nx-s1-5753985/oil-gasoline-prices-iran">nearly stopped</a>. On April 2, <a href="https://newsroom.aaa.com/2026/04/for-the-first-time-in-four-years-national-average-exceeds-4-gallon/">AAA</a> reported that the national average for regular gasoline had passed $4 a gallon for the first time since August 2022, $1.08 higher than a month earlier. It peaked for the year at $4.564 on May 21, according to AAA data <a href="https://www.washingtonexaminer.com/news/4577598/gas-prices-rise-to-new-national-average-record-high-price-for-2026/">reported by the Washington Examiner</a>. August then became the first month in which the national average stayed above $4 every day, <a href="https://www.nbcdfw.com/news/national-international/gas-prices-set-record-in-august/4070810/">AAA said</a>, and on September 22 the national average for diesel reached a record $6.52 a gallon, with 47 states setting records of their own, as <a href="https://theconversation.com/why-fuel-prices-may-go-higher-still-292853">The Conversation reported</a>.</p>
+<p>Fuel prices change what people buy as surely as sticker prices do. <a href="https://headlight.news/2026/12/30/what-a-year-its-been-but-will-2027-be-any-better-for-automakers-and-auto-buyers/">Headlight.news</a> noted that the war helped sell high-mileage hybrids, and the jump in diesel reached everyone who tows, hauls or depends on goods delivered by truck.</p>
+<h3>Detroit faced a historic turning point</h3>
+<p>For the first time, Toyota, Honda and Hyundai Motor Group were projected to collectively outsell General Motors, Ford and Stellantis in the United States, according to <a href="https://www.washingtonpost.com/transportation/2026/12/29/first-top-asian-automakers-set-outsell-detroits-big-3-us/">Cox Automotive estimates reported by The Washington Post</a>.</p>
+<p>While final sales figures remain pending, such a result would represent an extraordinary transformation in the American automotive landscape. This was not a sudden development, but the culmination of decades of competition and changing consumer tastes. The combination of efficiency, broad product offerings, competitive hybrids and shifting preferences has placed America's traditional automotive giants under immense pressure.</p>
+<h3>China changed the balance of automotive power</h3>
+<p>China exported more than 10 million vehicles during the first 11 months of 2026, according to the China Association of Automobile Manufacturers, <a href="https://apnews.com/article/c5a9fdb08871ad61013e6ed2a78d191d">reported by Associated Press</a>.</p>
+<p>Its manufacturers are no longer competing on price alone. They are introducing advanced battery technology, increasingly sophisticated vehicle platforms, competitive performance and aggressive product development schedules.</p>
+<p>The United States closed the year with <a href="https://www.reuters.com/world/us/trump-signs-legislation-ban-chinese-cars-through-least-2042-2026-12-31/">legislation signed on December 30</a> to keep Chinese automobiles out of the American market through at least 2042. The European Union took a different approach, introducing <a href="https://trade.ec.europa.eu/access-to-markets/en/news/eu-imposes-provisional-import-quotas-hybrid-passenger-vehicles">provisional import quotas</a> on certain hybrid passenger vehicles from December 1. Those quotas are due to last until June 18, 2027.</p>
+<p>The pressure was easy to measure in Europe, where registrations for the 6 biggest Chinese car groups rose 60% across Europe and the U.K., giving them 12.4% of the market, according to <a href="https://www.autoexpress.co.uk/review-year/371171/biggest-car-news-stories-2026-huge-events-shook-motoring-world">Auto Express</a>. Some manufacturers fought back in court: JLR went to court hoping to halt BYD's imports of the Ti7, an SUV it argues was copied from the Defender.</p>
+<p>The implications will be felt well beyond China. Competition, manufacturing jobs, vehicle pricing, international cooperation and consumer choice will all be shaped by how individual countries respond.</p>
+<h3>Manufacturers reconsidered their electric future</h3>
+<p>The year's largest reckoning came early. On February 6, <a href="https://www.axios.com/2026/02/06/ev-stellantis-jeep-costs">Stellantis announced</a> $26.2 billion (€22.2 billion) in charges to reset its business, the largest yet by any global automaker, following $19.5 billion in EV write-downs at Ford and $7.6 billion in charges at GM for 2025. Chief executive Antonio Filosa <a href="https://finance.yahoo.com/news/stellantis-stock-collapses-as-jeep-maker-takes-26-billion-hit-in-latest-ev-pivot-134546771.html">said</a> the charges largely reflected the cost of "over-estimating the pace of the energy transition." The reset followed earlier moves to bring back the Hemi V8 for Ram pickups and the Jeep Cherokee as a hybrid.</p>
+<p><a href="https://hondanews.com/en-US/honda-corporate/releases/release-b2b85c2cde944ef0d23c0483c5059ac2-honda-announces-losses-associated-with-reassessment-of-automobile-electrification-strategy-revision-to-forecast-for-consolidated-financial-results-and-future-direction">Honda</a> canceled 3 planned North American EV models and, as <a href="https://www.guideautoweb.com/en/articles/84112/top-automotive-stories-of-2026/">The Car Guide</a> reported, indefinitely suspended its planned vehicle and battery plants in Ontario. <a href="https://global.honda/en/newsroom/news/2026/c260421eng.html">Sony Honda Mobility</a> discontinued the development and launch of its first 2 Afeela models. <a href="https://www.reuters.com/business/key-elements-porsches-turnaround-plan-2026-10-07/">Porsche</a> reaffirmed a strategy incorporating combustion, hybrid and electric powertrains, while <a href="https://www.reuters.com/markets/europe/porsche-se-revises-up-2026-profit-guidance-after-volkswagens-everllence-deal-2026-12-08/">Volkswagen</a> accelerated restructuring. <a href="https://www.reuters.com/world/asia-pacific/samsung-sdi-take-full-control-us-battery-venture-with-stellantis-2026-12-30/">Stellantis agreed to sell</a> its stake in a U.S. battery joint venture to Samsung SDI.</p>
+<p>These developments do not signify the end of the electric automobile. They demonstrate that technological ambition, consumer demand and financial viability must coexist. The transition was never going to follow the same timetable in every country or suit every type of driver.</p>
+<h3>Tesla retired the car that made it</h3>
+<p>The car that convinced many people an electric car could be desirable reached the end of the road. In January, Tesla said it would stop building the Model S and Model X, and the last of both left its Fremont, California, factory in May, ending a 14-year run for the Model S and an 11-year run for the Model X, as <a href="https://www.jalopnik.com/2173749/last-tesla-model-s-and-model-x-off-production-line/">Jalopnik reported</a>. Tesla is turning that space over to its Optimus humanoid robots.</p>
+<p>Its attention had moved to cars without drivers. The first production Cybercab, a 2-seat robotaxi with no steering wheel or pedals, came off the line at Giga Texas in February, and continuous production began in April, according to <a href="https://electrek.co/2026/04/23/tesla-cybercab-production-starts-no-nhtsa-2500-vehicle-cap/">Electrek</a>. Tesla also said it plans to wind down Cybertruck production around mid-2027 to make room for more Cybercabs, <a href="https://www.forbes.com/sites/peterlyon/2026/12/27/five-car-stories-that-made-america-do-a-double-take-in-2026/">Forbes reported</a>.</p>
+<h3>New hands on the wheel</h3>
+<p>The world's largest automaker changed leaders. On April 1, Kenta Kon, Toyota's chief financial officer since 2020, became its president and chief executive, while Koji Sato moved to vice chairman and the new role of chief industry officer, <a href="https://global.toyota/en/newsroom/corporate/43951723.html">Toyota announced</a>. At Porsche, Michael Leiters took over as chief executive at the start of the year and set out his turnaround plan in October, as <a href="https://www.autoexpress.co.uk/review-year/371171/biggest-car-news-stories-2026-huge-events-shook-motoring-world">Auto Express</a> recounted.</p>
+<h3>Partnerships became increasingly important</h3>
+<p>Traditional competitors began finding new ways to work together. <a href="https://www.investing.com/news/stock-market-news/chinas-geely-to-make-electric-suvs-at-ford-spain-plant-jointly-develop-model-for-europe-4807939">Ford and Geely</a> announced a partnership involving electric vehicle production in Spain and joint vehicle development. Elsewhere, manufacturers reconsidered battery investments, shared production capacity and reassessed existing alliances.</p>
+<p>Developing modern automobiles has become an enormously expensive undertaking. Cooperation, even between unexpected partners, may become essential to remaining competitive.</p>
+<h3>American policy changed the industry's direction</h3>
+<p>2026 was the first full calendar year after the federal clean-vehicle purchase credits expired for vehicles acquired after September 30, 2025, as outlined by the <a href="https://www.irs.gov/clean-vehicle-tax-credits">Internal Revenue Service</a>. In February, the <a href="https://www.epa.gov/regulations-emissions-vehicles-and-engines/final-rule-rescission-greenhouse-gas-endangerment">EPA finalized its rescission</a> of the 2009 greenhouse gas endangerment finding and subsequent federal motor-vehicle greenhouse gas emissions standards. The action did not repeal traditional air-pollutant standards.</p>
+<p>Together, these actions altered the incentives facing manufacturers and motorists. Investment decisions made years earlier were suddenly being evaluated against a different regulatory and commercial environment.</p>
+<h2 id="the-automobile-itself-evolved">II. The automobile itself evolved</h2>
+<h3>The hybrid became one of the year's biggest winners</h3>
+<p>Conventional hybrids accounted for 15.8% of the American new light-vehicle market through November, up 3.1 percentage points from the corresponding period in 2025, according to <a href="https://www.nada.org/nada/newsdata/market-beat">NADA</a>.</p>
+<p>In Europe, hybrids remained the most popular powertrain category. Battery-electric cars also experienced considerable growth, accounting for 24.2% of EU new-car registrations through November, while plug-in hybrids reached 10.2%, according to <a href="https://www.acea.auto/pc-registrations/new-car-registrations-5-6-in-november-2026-yearto-date-battery-electric-24-2-market-share/">ACEA</a>.</p>
+<p>The international automotive market cannot be understood through an American perspective alone. For many motorists, hybrids offer a combination of fuel efficiency, convenience and established refueling infrastructure without requiring significant changes to their daily routines.</p>
+<h3>Plug-in hybrids started fulfilling their potential</h3>
+<p><a href="https://news.cision.com/volvo-car-usa/r/volvo-cars-unveils-america-s-longest-electric-range-plug-in-hybrids--the-new-xc60-and-xc90%2Cc4395578">Volvo</a> announced new long-range plug-in hybrid versions of its XC60 and XC90, targeting up to 78 and 73 miles of electric driving range respectively, with customer deliveries expected in early 2027.</p>
+<p>If these improvements translate into real-world performance, many owners could complete much of their weekday driving electrically while retaining the flexibility of a combustion engine for longer journeys. Actual range will vary with conditions, and these are manufacturer-announced figures.</p>
+<p>The distinction between an electric car and a gasoline-powered car is becoming considerably more interesting.</p>
+<h3>Electric vehicle charging reached extraordinary new speeds</h3>
+<p><a href="https://media.byd.com/byd-breaksdown-finalbarriers-toelectrification-withblade-battery20-andflash-charging/?lang=eng">BYD</a> introduced its second-generation Blade Battery and FLASH Charging technology, announcing peak charging capability of 1,500 kW. The company claims compatible vehicles can charge from 10% to 70% in 5 minutes under suitable conditions.</p>
+<p>The availability of compatible charging infrastructure remains an important consideration. Nevertheless, such developments show that one of the electric automobile's most significant technological limitations is gradually being addressed.</p>
+<h3>The software-defined automobile arrived</h3>
+<p><a href="https://www.bmwgroup.com/en/unternehmen/neue-klasse.html">BMW's Neue Klasse</a> represented one of the year's most important engineering transitions, bringing together an 800-volt electrical architecture, redesigned computing systems, advanced vehicle dynamics control and a new approach to the driver interface.</p>
+<p>The modern automobile is evolving into a machine whose mechanical capabilities and digital intelligence are increasingly inseparable. The challenge will be using that technology to make automobiles better, rather than simply making them more complicated.</p>
+<h3>Autonomous driving moved beyond experimentation</h3>
+<p><a href="https://waymo.com/blog/2026/12/2026-year-in-review/">Waymo</a> expanded its commercial autonomous ride-hailing service from 5 to 15 major American cities during 2026. By late December, the company reported completing more than 925,000 rides in a single week.</p>
+<p>The advancement of driverless technology continued to raise important questions concerning safety, regulation, accountability and public confidence. Autonomous transportation may become an increasingly important part of mobility, but it remains fundamentally different from the driver-assistance technology found in most privately owned vehicles.</p>
+<h3>Automotive safety continued to improve</h3>
+<p>One of the year's less celebrated achievements was the completion of the automotive industry's <a href="https://www.iihs.org/news/detail/automakers-meet-final-goal-of-automatic-braking-commitment">voluntary commitment</a> to equip nearly all qualifying vehicles weighing up to 10,000 pounds gross vehicle weight rating (GVWR) with automatic emergency braking.</p>
+<p>Progress is not always measured in acceleration times or technological spectacle. Sometimes the most important advancements are the ones that prevent an accident from happening.</p>
+<h2 id="the-cars-that-made-2026-memorable">III. The cars that made 2026 memorable</h2>
+<h3>Ferrari Luce</h3>
+<p>In May, <a href="https://www.reuters.com/business/autos-transportation/ferrari-bets-generational-tech-shift-with-luce-five-seat-ev-2026-05-25/">Ferrari unveiled</a> its first fully electric automobile, a 4-door, 5-seat car with more than 1,000 horsepower. Few launches better represented the debate between automotive heritage and technological reinvention. In August, a one-off Luce "Tailor Made" sold for $40 million at <a href="https://rmsothebys.com/media-center/press-releases/mclaren-f1-gtr-leads-rm-sotheby-s-record-breaking-monterey-auction-with-us-380-million-in-sales-a-40-million-ferrari-luce-charity-lot-clark-gable-s-duesenberg-the-world-s-most-valuable-corvette-and-numerous-world-records-set/">RM Sotheby's</a> Monterey auction, with every dollar going to The Ferrari Foundation, making it the most valuable new car ever sold at auction.</p>
+<h3>Chevrolet Corvette ZR1X</h3>
+<p>Combining a twin-turbocharged V8 with electrified all-wheel drive, the <a href="https://news.chevrolet.com/newsroom.detail.html/Pages/news/us/en/2025/jun/0617-2026-Corvette-ZR1X-hypercar.html">1,250-horsepower Corvette</a> challenged the conventional definition of American performance. The 2026 model entered production in December 2025 and demonstrated extraordinary capabilities in 2026.</p>
+<h3>Rivian R2</h3>
+<p>With <a href="https://rivian.com/stories/top-rivian-moments-2026">public deliveries beginning in June</a>, Rivian entered a crucial new chapter in its pursuit of a broader electric SUV market.</p>
+<h3>BMW iX3</h3>
+<p>More than another electric SUV, the Neue Klasse iX3 introduced technologies intended to influence an entire generation of BMW automobiles.</p>
+<h3>Toyota RAV4</h3>
+<p>The <a href="https://pressroom.toyota.com/five-things-to-know-about-the-all-new-2026-toyota-rav4/">sixth-generation RAV4</a> embraced an exclusively electrified powertrain lineup, bringing hybrid and plug-in hybrid technology to one of America's most important mainstream vehicles.</p>
+<h3>Nissan Skyline</h3>
+<p><a href="https://global.nissannews.com/en/releases/the-gt-spirit-lives-on_nissan-unveils-the-new-skyline">Nissan unveiled</a> its new Skyline in December ahead of a planned spring 2027 Japanese launch. Its rear-wheel drive, twin-turbocharged V6 and available 6-speed manual transmission offered enthusiasts something to celebrate.</p>
+<h2 id="records-motorsport-and-automotive-culture">IV. Records, motorsport and automotive culture</h2>
+<h3>The boundaries of automotive performance were pushed further</h3>
+<p>On a prepared drag strip, <a href="https://news.gm.com/home.detail.html/Pages/news/us/en/2026/jan/0113-zr1x.html">Chevrolet recorded</a> a quarter-mile time of 8.675 seconds at 159 mph in the Corvette ZR1X, with the manufacturer's 0–60 mph measurement reaching 1.68 seconds on the same run. On an unprepared surface, Chevrolet reported 1.89 seconds to 60 mph and an 8.99-second quarter mile with the available performance package.</p>
+<p>Meanwhile, the <a href="https://nuerburgring.de/en/news/denza-z-die-nordschleife-in-6-50-964-minuten">Nürburgring confirmed</a> that the Denza Z had set a production electric vehicle record of 6:50.964 around the full Nordschleife on September 23.</p>
+<p>The Corvette's acceleration achievement and Denza's Nürburgring record demonstrated that extraordinary performance is being pursued through very different engineering philosophies. Both also remind us why the conditions and categories of records matter.</p>
+<h3>Formula 1 entered a new era</h3>
+<p><a href="https://www.fia.com/news/fia-and-formula-1-announce-2026-calendar">Formula 1</a> introduced a new generation of technical regulations, including fully advanced sustainable fuels, and welcomed Audi and Cadillac to the grid.</p>
+<p>At just 20 years old, <a href="https://www.formula1.com/en/latest/article/this-is-just-the-beginning-antonelli-reflects-on-historic-title-triumph-as-he-receives-world-championship-trophy-at-fia-awards.2Rs13ay4pwKZsEFtaO7ndg">Kimi Antonelli</a> became the youngest world champion in Formula 1 history and the first Italian champion since Alberto Ascari in 1953, <a href="https://www.latintimes.com/kimi-antonelli-2026-f1-youngest-champion-600772">Latin Times noted</a>, while Mercedes secured its 9th Constructors' Championship.</p>
+<h3>Toyota returned to the top at Le Mans</h3>
+<p><a href="https://www.24h-lemans.com/en/news/toyota-racing-the-endurance-racing-titans-return-to-the-top-61278">Toyota secured its 6th overall victory</a> at the 24 Hours of Le Mans, ending Ferrari's 3-year winning streak. The race attracted a record crowd of 350,105 spectators, while just 10.913 seconds separated the winning Toyota from the second-place BMW after 24 hours of competition, according to the <a href="https://www.fia.com/news/wec-toyota-triumphs-94th-running-24-hours-le-mans">FIA</a>.</p>
+<h3>American racing delivered photo finishes and a repeat champion</h3>
+<p>On May 24, Felix Rosenqvist passed David Malukas on the final straight to win the 110th Indianapolis 500 by 0.0233 seconds, the closest finish in the race's history, as <a href="https://racer.com/2026/05/24/rosenqvist-storms-through-last-lap-shootout-to-claim-indy-500-glory">RACER reported</a>. The season opened in similar style at Daytona, where Tyler Reddick led only the final lap of the <a href="https://nbcsports.brightspotcdn.com/03/49/0e8373c9401fb3e11e8148a8efdb/2026-daytona-500-12601-rnotes.pdf">Daytona 500</a> to give 23XI Racing, the team co-owned by Denny Hamlin and Michael Jordan, its first win in the race.</p>
+<p>NASCAR brought back the Chase format for 2026, and Kyle Larson made the most of it. Winless through the regular season, he clinched his third Cup Series title at Homestead-Miami Speedway on November 8 and became the first driver to win back-to-back championships since Jimmie Johnson in 2010, according to <a href="https://www.nascar.com/news-media/2026/11/08/kyle-larson-claims-third-cup-title-after-a-chase-run-for-the-ages/amp/">NASCAR</a>.</p>
+<h3>The collector car world demonstrated its enduring appeal</h3>
+<p>A magnificent 1935 Duesenberg SSJ Special Speedster, originally owned by Clark Gable, won Best of Show at the <a href="https://www.pebblebeachconcours.net/media-press/duesenberg-ssj-special-speedster-named-best-of-show-at-the-75th-pebble-beach-concours-delegance/">75th Pebble Beach Concours d'Elegance</a>. <a href="https://rmsothebys.com/media-center/press-releases/rm-sotheby-s-achieves-over-16-billion-in-total-sales-cementing-a-record-setting-year">RM Sotheby's</a> also reported its strongest year on record, achieving more than $1.6 billion in total sales, including auction and private sales.</p>
+<p>Monterey Car Week produced the year's biggest results. Carroll Shelby's own 1964 Shelby Cobra Daytona Coupe, CSX2300, sold for $42.9 million at Gooding Christie's, the most ever paid at auction for an American car and almost twice the previous record of $22 million (about $29.3 million in 2026 dollars) set by a Duesenberg SSJ in 2018, according to <a href="https://news.artnet.com/art-world/43m-shelby-collector-car-sales-2799133">artnet</a>. <a href="https://rmsothebys.com/media-center/press-releases/mclaren-f1-gtr-leads-rm-sotheby-s-record-breaking-monterey-auction-with-us-380-million-in-sales-a-40-million-ferrari-luce-charity-lot-clark-gable-s-duesenberg-the-world-s-most-valuable-corvette-and-numerous-world-records-set/">RM Sotheby's</a> sold a 1996 McLaren F1 GTR for $34.655 million, a record for both the McLaren F1 and any British car at auction.</p>
+<p>Even as the automobile becomes increasingly digital, the appreciation for craftsmanship, originality, engineering and history remains remarkably strong.</p>
+<h3>California took an important step toward preserving automotive heritage</h3>
+<p>In September, <a href="https://www.gov.ca.gov/2026/09/16/governor-newsom-visits-jay-lenos-garage-to-sign-legislation-celebrating-and-preserving-californias-classic-car-and-lowrider-heritage/">Governor Gavin Newsom signed Jay Leno's Law</a>, establishing phased smog-check exemptions for qualifying collector vehicles manufactured between 1976 and 1985.</p>
+<p>For California's extraordinarily diverse enthusiast community, it represented an important recognition of the automobile's cultural significance. The exemption is limited to qualifying vehicles, rather than a blanket exemption for every automobile from those years.</p>
+<h3>A year of great anniversaries</h3>
+<p>On January 29, the automobile itself turned 140. It was on that date in 1886 that Carl Benz filed his patent for a gas-engine vehicle, the document usually treated as the automobile's starting point, and <a href="https://group.mercedes-benz.com/technology/specials/140-years-of-innovation.html">Mercedes-Benz</a> spent 2026 marking it alongside a second milestone: 100 years since Daimler-Benz AG was founded on June 28 and 29, 1926.</p>
+<p>On November 11, Route 66 turned 100. The road from Chicago to the Pacific was commissioned that day in 1926 as part of the newly created U.S. Highway System, as the <a href="https://www.stlpr.org/community-calendar/event/the-national-museum-of-transportation-celebrates-the-100th-anniversary-of-route-66-06-10-2026-14-50-42">National Museum of Transportation</a> recalled, and towns in all 8 Route 66 states celebrated the centennial throughout the year.</p>
+<p>Few automobiles have contributed more to the democratization of personal transportation than the Toyota Corolla.</p>
+<p>By December 2024, <a href="https://global.toyota/pages/fact-data/fact-data_007_01_en.pdf">Toyota</a> had already recorded 55 million cumulative Corolla sales worldwide. In 2026, the Corolla nameplate celebrated its 60th anniversary.</p>
+<p>While exotic automobiles often receive the most attention, the Corolla deserves recognition for something equally extraordinary: providing dependable, accessible transportation across generations.</p>
+<h3>Remembering those we lost</h3>
+<p>The automotive world said goodbye to several people who shaped it. <a href="https://www.classicandsportscar.com/obituaries/rip-paul-bracq-1933-2026">Paul Bracq</a>, the French designer behind the Mercedes-Benz W113 "Pagoda" SL and the Mercedes-Benz 600, and later the BMW E25 Turbo concept, died in December. <a href="https://www.jayski.com/sad-news/">Gordon Johncock</a>, a 2-time Indianapolis 500 winner remembered for his late charge to victory in 1982, died in September. <a href="https://www.theautochannel.com/news/2026/12/27/1753780-nutson-s-weekly-auto-news-wrap-up-december-27-2026.html">Ira Gilford</a>, one of the original Hot Wheels designers and the creator of the Twin Mill, died on December 22.</p>
+<h2 id="what-2026-meant-for-motorists">V. What 2026 meant for motorists</h2>
+<p>Ultimately, the automotive industry serves people. The individual commuting to work, the family purchasing its first SUV, the enthusiast restoring a cherished classic, and the young driver saving for a first car all experienced the changes of 2026 differently.</p>
+<p>Higher prices and borrowing costs made affordability increasingly important, and the spring and summer fuel shock made efficiency matter again. Prices eased by year's end but stayed high: in the first 3 weeks of December, U.S. regular gasoline averaged $3.43 per gallon and diesel $5.33, according to AAA data <a href="https://www.reuters.com/business/energy/us-drivers-face-highest-pre-christmas-fuel-prices-since-y2k-data-shows-2026-12-23/">analyzed by Reuters</a>.</p>
+<p>Gasoline, diesel, hybrid, plug-in hybrid and electric vehicles continued to offer different advantages depending on individual circumstances. Collision-prevention technology became more widely available, alongside growing questions about autonomous driving. Reliability, maintenance costs, insurance, depreciation and long-term durability remained important considerations.</p>
+<p>The best automobile is not necessarily the most technologically advanced, most powerful or most expensive one. It is the automobile that best serves its owner's needs.</p>
+<p>That is a principle Carveyance will continue to emphasize.</p>
+<h2 id="what-2026-meant-to-carveyance">VI. What 2026 meant to Carveyance</h2>
+<p>For Carveyance, 2026 was a year of building a foundation.</p>
+<p>Our ambition has been to create something that celebrates automobiles while providing genuine value to the people who drive, own, collect and appreciate them.</p>
+<p>Throughout the year, we have worked toward developing our automotive history features, industry reporting, vehicle research, ownership guides, technical explanations and standardized vehicle scoring system.</p>
+<p>We believe the automobile deserves to be understood from more than one perspective. It is an engineering achievement, a financial commitment, a form of personal expression, a piece of history and, for many of us, a lifelong passion.</p>
+<p>Carveyance exists at the intersection of those ideas.</p>
+<p>To everyone who has read an article, followed our coverage, shared a post, offered an opinion or simply taken a moment to appreciate an automobile with us, thank you.</p>
+<p>You are part of what we are building.</p>
+<h2 id="looking-ahead-to-2027">VII. Looking ahead to 2027</h2>
+<p>The coming year promises to be equally consequential for the automotive industry. Will manufacturers regain the ability to build truly affordable new automobiles? Will longer-range plug-in hybrids become a practical alternative for more households? Can new battery and charging technologies move from impressive demonstrations to everyday ownership, and how will governments and manufacturers respond to competition from China? These are among the questions we will be following most closely.</p>
+<p>For Carveyance, 2027 will also represent an important step forward.</p>
+<p>Alongside our continued written and social media coverage, we intend to continue the Weekly Industry Brief and newsletter, introduce automotive news coverage on YouTube, and expand into other original video media. We will continue developing our review library, ownership research, Carveyance Score and coverage of automotive culture.</p>
+<p>Our objective is not simply to produce more content. It is to produce better content, offer greater insight and build something worthy of our readers' time and trust.</p>
+<p>The automotive world will continue to change. Technologies will emerge, manufacturers will come and go, records will be broken, and our relationship with the automobile will evolve.</p>
+<p>But the fascination with what 4 wheels can accomplish, and where they can take us, remains.</p>
+<p><strong>Here is to another year of discovery, great automobiles and roads yet to be traveled.</strong></p>
+<p><strong>Happy New Year from Carveyance.</strong></p>
+<p class="note"><em>Reporting note: Figures reflect information available on December 31, 2026. Where complete full-year statistics were not yet published, forecasts or year-to-date figures are identified. Manufacturer-reported performance and range claims are distinguished from independently administered records.</em></p>
+</div>
+
+<!-- carveyance-subscribe -->
+<section class="cv-sub" aria-label="Subscribe to the Industry Brief">
+  <style>
+  .cv-sub{max-width:720px;margin:48px auto 8px;padding:30px 32px;background:#131A24;color:#fff;border-radius:3px}
+  .cv-sub .k{font-family:'Barlow Semi Condensed',Arial,sans-serif;font-weight:700;font-size:15px;letter-spacing:.14em;
+    text-transform:uppercase;color:#E87C4A;margin:0 0 10px}
+  .cv-sub h3{font-family:'Fraunces',Georgia,serif;font-weight:700;font-size:29px;line-height:1.18;margin:0 0 10px;color:#fff}
+  .cv-sub p{font-family:'Newsreader',Georgia,serif;font-size:18px;line-height:1.5;color:#D6D2CA;margin:0 0 20px;max-width:56ch}
+  .cv-sub .fine{font-family:'Barlow Semi Condensed',Arial,sans-serif;font-size:14.5px;color:rgba(255,255,255,.5);margin:16px 0 0}
+  @media(max-width:600px){.cv-sub{margin:36px 0 4px;padding:24px 20px;border-radius:0}.cv-sub h3{font-size:25px}}
+  </style>
+  <p class="k">The Industry Brief</p>
+  <h3>Every Monday, the week in cars.</h3>
+  <p>What actually happened, what it means, and which stories are worth your time. Written here, sent to your inbox.</p>
+  <script async src="https://subscribe-forms.beehiiv.com/v3/loader.js" data-beehiiv-form="906117a9-25cb-49c6-b444-5bee5be01136"></script>
+  <p class="fine">Free. One email a week. Unsubscribe whenever you like.</p>
+</section>
+<!-- /carveyance-subscribe -->
+
+</main>
+
+
+<footer class="cv-foot">
+  <a class="f-wordmark" href="/">CAR<span>VEYANCE</span></a>
+  <div>Independent automotive journalism</div>
+</footer>
+
+</body>
+</html>

@@ -8522,6 +8522,7 @@ const CARS_INDEX = [
   "country": "Japan",
   "quick": "The first Corolla, sold in America from 1968 to 1970: a small, simple rear-wheel-drive car, launched in Japan in 1966, that started the best-selling nameplate in history.",
   "articles": [
+   "2026-annual-industry-review",
    "industry-brief-2026-12-28",
    "what-went-wrong-with-takata",
    "the-hybrid-quota",
@@ -8529,9 +8530,10 @@ const CARS_INDEX = [
    "the-car-that-carried-the-world",
    "the-prius-paradox"
   ],
-  "latest": "2026-12-28",
+  "latest": "2026-12-31",
   "ownDates": [],
   "dates": [
+   "2026-12-31",
    "2026-12-28",
    "2026-12-07",
    "2026-11-02",
@@ -8593,6 +8595,7 @@ const CARS_INDEX = [
   "country": "Japan",
   "quick": "The second Corolla, 1971–1974: bigger and curvier, with an optional 1.6-liter and, from 1972, 5-speed SR-5 coupes.",
   "articles": [
+   "2026-annual-industry-review",
    "industry-brief-2026-12-28",
    "what-went-wrong-with-takata",
    "the-hybrid-quota",
@@ -8600,9 +8603,10 @@ const CARS_INDEX = [
    "the-car-that-carried-the-world",
    "the-prius-paradox"
   ],
-  "latest": "2026-12-28",
+  "latest": "2026-12-31",
   "ownDates": [],
   "dates": [
+   "2026-12-31",
    "2026-12-28",
    "2026-12-07",
    "2026-11-02",
@@ -8668,6 +8672,7 @@ const CARS_INDEX = [
   "country": "Japan",
   "quick": "The third Corolla, 1975–1979: the generation behind Toyota's biggest growth in America after the fuel crisis, with SR5 coupes and liftbacks.",
   "articles": [
+   "2026-annual-industry-review",
    "industry-brief-2026-12-28",
    "what-went-wrong-with-takata",
    "the-hybrid-quota",
@@ -8675,9 +8680,10 @@ const CARS_INDEX = [
    "the-car-that-carried-the-world",
    "the-prius-paradox"
   ],
-  "latest": "2026-12-28",
+  "latest": "2026-12-31",
   "ownDates": [],
   "dates": [
+   "2026-12-31",
    "2026-12-28",
    "2026-12-07",
    "2026-11-02",
@@ -8742,6 +8748,7 @@ const CARS_INDEX = [
   "country": "Japan",
   "quick": "The fourth Corolla, 1980–1983: the last all-rear-wheel-drive Corolla, with a 1.8-liter engine and some of the last true pillarless hardtops sold in America.",
   "articles": [
+   "2026-annual-industry-review",
    "industry-brief-2026-12-28",
    "what-went-wrong-with-takata",
    "the-hybrid-quota",
@@ -8749,9 +8756,10 @@ const CARS_INDEX = [
    "the-car-that-carried-the-world",
    "the-prius-paradox"
   ],
-  "latest": "2026-12-28",
+  "latest": "2026-12-31",
   "ownDates": [],
   "dates": [
+   "2026-12-31",
    "2026-12-28",
    "2026-12-07",
    "2026-11-02",
@@ -8818,6 +8826,7 @@ const CARS_INDEX = [
   "country": "Japan and United States",
   "quick": "The fifth Corolla, 1984–1987: front-wheel drive at last for the sedans, with a rear-drive GT-S coupe whose twin-cam AE86 later became a drifting legend.",
   "articles": [
+   "2026-annual-industry-review",
    "industry-brief-2026-12-28",
    "what-went-wrong-with-takata",
    "the-hybrid-quota",
@@ -8825,9 +8834,10 @@ const CARS_INDEX = [
    "the-car-that-carried-the-world",
    "the-prius-paradox"
   ],
-  "latest": "2026-12-28",
+  "latest": "2026-12-31",
   "ownDates": [],
   "dates": [
+   "2026-12-31",
    "2026-12-28",
    "2026-12-07",
    "2026-11-02",
@@ -8896,6 +8906,7 @@ const CARS_INDEX = [
   "country": "Japan, United States and Canada",
   "quick": "The sixth Corolla, 1988–1992: rounder and sleeker, built in California and Ontario, with an All-Trac 4-wheel-drive wagon and a sporty GT-S coupe.",
   "articles": [
+   "2026-annual-industry-review",
    "industry-brief-2026-12-28",
    "what-went-wrong-with-takata",
    "the-hybrid-quota",
@@ -8903,9 +8914,10 @@ const CARS_INDEX = [
    "the-car-that-carried-the-world",
    "the-prius-paradox"
   ],
-  "latest": "2026-12-28",
+  "latest": "2026-12-31",
   "ownDates": [],
   "dates": [
+   "2026-12-31",
    "2026-12-28",
    "2026-12-07",
    "2026-11-02",
@@ -8971,6 +8983,7 @@ const CARS_INDEX = [
   "country": "Japan, United States and Canada",
   "quick": "The seventh Corolla, 1993–1997: a bigger, more refined sedan and wagon with a 1.8-liter, and no coupe.",
   "articles": [
+   "2026-annual-industry-review",
    "industry-brief-2026-12-28",
    "what-went-wrong-with-takata",
    "the-hybrid-quota",
@@ -8978,9 +8991,10 @@ const CARS_INDEX = [
    "the-car-that-carried-the-world",
    "the-prius-paradox"
   ],
-  "latest": "2026-12-28",
+  "latest": "2026-12-31",
   "ownDates": [],
   "dates": [
+   "2026-12-31",
    "2026-12-28",
    "2026-12-07",
    "2026-11-02",
@@ -9045,6 +9059,7 @@ const CARS_INDEX = [
   "country": "United States and Canada",
   "quick": "The eighth Corolla, 1998–2002: sedan only in America, built in North America, with a new all-aluminum 1.8-liter.",
   "articles": [
+   "2026-annual-industry-review",
    "industry-brief-2026-12-28",
    "what-went-wrong-with-takata",
    "the-hybrid-quota",
@@ -9052,9 +9067,10 @@ const CARS_INDEX = [
    "the-car-that-carried-the-world",
    "the-prius-paradox"
   ],
-  "latest": "2026-12-28",
+  "latest": "2026-12-31",
   "ownDates": [],
   "dates": [
+   "2026-12-31",
    "2026-12-28",
    "2026-12-07",
    "2026-11-02",
@@ -9120,6 +9136,7 @@ const CARS_INDEX = [
   "country": "Japan, United States and Canada",
   "quick": "The ninth Corolla, 2003–2008: bigger than the Japanese version, with a 170-hp XRS, and the first Corolla to sell more than 300,000 a year in America.",
   "articles": [
+   "2026-annual-industry-review",
    "industry-brief-2026-12-28",
    "what-went-wrong-with-takata",
    "the-hybrid-quota",
@@ -9127,9 +9144,10 @@ const CARS_INDEX = [
    "the-car-that-carried-the-world",
    "the-prius-paradox"
   ],
-  "latest": "2026-12-28",
+  "latest": "2026-12-31",
   "ownDates": [],
   "dates": [
+   "2026-12-31",
    "2026-12-28",
    "2026-12-07",
    "2026-11-02",
@@ -9195,6 +9213,7 @@ const CARS_INDEX = [
   "country": "Japan, United States and Canada",
   "quick": "The tenth Corolla, 2009–2013: a sedan styled like a small Camry, with electric power steering and a 158-hp 2.4-liter XRS.",
   "articles": [
+   "2026-annual-industry-review",
    "industry-brief-2026-12-28",
    "what-went-wrong-with-takata",
    "the-hybrid-quota",
@@ -9202,9 +9221,10 @@ const CARS_INDEX = [
    "the-car-that-carried-the-world",
    "the-prius-paradox"
   ],
-  "latest": "2026-12-28",
+  "latest": "2026-12-31",
   "ownDates": [],
   "dates": [
+   "2026-12-31",
    "2026-12-28",
    "2026-12-07",
    "2026-11-02",
@@ -9264,6 +9284,7 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "The 11th-generation Corolla sedan: roomy, frugal and famously slow, with a 132-hp 1.8-liter. From 2017, every one came with automatic emergency braking and radar cruise control as standard.",
   "articles": [
+   "2026-annual-industry-review",
    "industry-brief-2026-12-28",
    "what-went-wrong-with-takata",
    "the-hybrid-quota",
@@ -9271,9 +9292,10 @@ const CARS_INDEX = [
    "the-car-that-carried-the-world",
    "the-prius-paradox"
   ],
-  "latest": "2026-12-28",
+  "latest": "2026-12-31",
   "ownDates": [],
   "dates": [
+   "2026-12-31",
    "2026-12-28",
    "2026-12-07",
    "2026-11-02",
@@ -9412,6 +9434,7 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "The 12th-generation Corolla: a sharper, better-made car in sedan, hatchback and hybrid form. The 2.0-liter is the engine to have, standard on every gas sedan from 2023, the year the hybrid added all-wheel drive.",
   "articles": [
+   "2026-annual-industry-review",
    "industry-brief-2026-12-28",
    "what-went-wrong-with-takata",
    "toyotas-hybrid-majority",
@@ -9420,9 +9443,10 @@ const CARS_INDEX = [
    "the-car-that-carried-the-world",
    "the-prius-paradox"
   ],
-  "latest": "2026-12-28",
+  "latest": "2026-12-31",
   "ownDates": [],
   "dates": [
+   "2026-12-31",
    "2026-12-28",
    "2026-12-07",
    "2026-11-02",
@@ -9635,6 +9659,7 @@ const CARS_INDEX = [
   "country": "Japan",
   "quick": "The first RAV4, 1996–2000: a small, car-based SUV with optional 4-wheel drive, built from Corolla and Carina parts, and Automobile Magazine's 1997 Automobile of the Year.",
   "articles": [
+   "2026-annual-industry-review",
    "industry-brief-2026-11-09",
    "industry-brief-2026-11-02",
    "industry-brief-2026-10-19",
@@ -9644,9 +9669,10 @@ const CARS_INDEX = [
    "gas-in-electric-out",
    "the-1300-question"
   ],
-  "latest": "2026-11-09",
+  "latest": "2026-12-31",
   "ownDates": [],
   "dates": [
+   "2026-12-31",
    "2026-11-09",
    "2026-11-02",
    "2026-10-19",
@@ -9709,6 +9735,7 @@ const CARS_INDEX = [
   "country": "Japan",
   "quick": "The second RAV4, 2001–2005: a 5-door-only RAV4 in America, styled at Toyota's Calty studio, with a 2.4-liter from 2004.",
   "articles": [
+   "2026-annual-industry-review",
    "industry-brief-2026-11-09",
    "industry-brief-2026-11-02",
    "industry-brief-2026-10-19",
@@ -9718,9 +9745,10 @@ const CARS_INDEX = [
    "gas-in-electric-out",
    "the-1300-question"
   ],
-  "latest": "2026-11-09",
+  "latest": "2026-12-31",
   "ownDates": [],
   "dates": [
+   "2026-12-31",
    "2026-11-09",
    "2026-11-02",
    "2026-10-19",
@@ -9788,6 +9816,7 @@ const CARS_INDEX = [
   "country": "Japan and Canada",
   "quick": "The third RAV4, 2006–2012: bigger, with an optional third row and a 269-hp V6 that ran to 60 in about 6 seconds, and Toyota's best-selling SUV in America.",
   "articles": [
+   "2026-annual-industry-review",
    "industry-brief-2026-11-09",
    "industry-brief-2026-11-02",
    "industry-brief-2026-10-19",
@@ -9797,9 +9826,10 @@ const CARS_INDEX = [
    "gas-in-electric-out",
    "the-1300-question"
   ],
-  "latest": "2026-11-09",
+  "latest": "2026-12-31",
   "ownDates": [],
   "dates": [
+   "2026-12-31",
    "2026-11-09",
    "2026-11-02",
    "2026-10-19",
@@ -9863,6 +9893,7 @@ const CARS_INDEX = [
   "country": "Canada",
   "quick": "The fourth-generation RAV4, sold from 2013 to 2018. The 2017–2018 cars made automatic emergency braking standard on every grade, and the 194-hp hybrid, added for 2016, was the quickest and thriftiest version.",
   "articles": [
+   "2026-annual-industry-review",
    "industry-brief-2026-11-09",
    "industry-brief-2026-11-02",
    "industry-brief-2026-10-19",
@@ -9872,9 +9903,10 @@ const CARS_INDEX = [
    "gas-in-electric-out",
    "the-1300-question"
   ],
-  "latest": "2026-11-09",
+  "latest": "2026-12-31",
   "ownDates": [],
   "dates": [
+   "2026-12-31",
    "2026-11-09",
    "2026-11-02",
    "2026-10-19",
@@ -9947,6 +9979,7 @@ const CARS_INDEX = [
   "country": "Canada",
   "quick": "The boxy fifth-generation RAV4: a 203-hp gas model, a 219-hp hybrid with standard all-wheel drive and, from 2021, the 302-hp RAV4 Prime plug-in hybrid, renamed the Plug-in Hybrid for 2025.",
   "articles": [
+   "2026-annual-industry-review",
    "industry-brief-2026-11-09",
    "industry-brief-2026-11-02",
    "industry-brief-2026-10-19",
@@ -9956,9 +9989,10 @@ const CARS_INDEX = [
    "gas-in-electric-out",
    "the-1300-question"
   ],
-  "latest": "2026-11-09",
+  "latest": "2026-12-31",
   "ownDates": [],
   "dates": [
+   "2026-12-31",
    "2026-11-09",
    "2026-11-02",
    "2026-10-19",
@@ -10031,6 +10065,7 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "The first RAV4 sold only as a hybrid or plug-in hybrid: 226 hp with front-wheel drive, 236 hp with all-wheel drive, up to 43 mpg, and a 324-hp plug-in that includes the first RAV4 GR Sport.",
   "articles": [
+   "2026-annual-industry-review",
    "industry-brief-2026-11-09",
    "industry-brief-2026-11-02",
    "industry-brief-2026-10-19",
@@ -10040,9 +10075,10 @@ const CARS_INDEX = [
    "gas-in-electric-out",
    "the-1300-question"
   ],
-  "latest": "2026-11-09",
+  "latest": "2026-12-31",
   "ownDates": [],
   "dates": [
+   "2026-12-31",
    "2026-11-09",
    "2026-11-02",
    "2026-10-19",
@@ -25481,11 +25517,81 @@ const CARS_INDEX = [
   ],
   "prev": null,
   "next": {
-   "id": null,
-   "name": "Honda NSX (second generation)"
+   "id": "acura-nsx-2nd-gen",
+   "name": "Acura NSX (second generation)"
   },
   "photo": {
    "card": "/assets/images/cars/honda-nsx.jpg?v=31cb83fe",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "acura-nsx-2nd-gen",
+  "name": "Acura NSX (second generation)",
+  "aka": [
+   "Honda NSX",
+   "NC1",
+   "NSX Type S"
+  ],
+  "make": "Acura",
+  "maker": "Honda (Performance Manufacturing Center, Marysville, Ohio)",
+  "years": "2017–2022",
+  "start": 2017,
+  "body": "2-door coupe",
+  "engine": "Twin-turbo 3.5-liter V6 and 3 electric motors",
+  "country": "USA",
+  "quick": "Acura's Ohio-built hybrid supercar: a twin-turbo V6 behind the seats and 3 electric motors, 2 of them pulling the front wheels, for 573 hp, then 600 in the final Type S.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive: the V6 and a motor drive the rear wheels, and a motor for each front wheel drives the front",
+  "gearbox": "9-speed dual-clutch automatic",
+  "specsFor": "2019–2021 NSX",
+  "guide": {
+   "url": "/fitdrive/guides/acura-nsx/",
+   "title": "The Acura NSX Buyer's Guide"
+  },
+  "shop": {
+   "cargurus": "d17",
+   "model": "NSX"
+  },
+  "hp": 573,
+  "kg": 1759,
+  "kgNote": "Curb weight, 2019, with the newly standard equipment",
+  "lbs": 3878,
+  "z60": {
+   "sec": 3.0,
+   "kind": "tested",
+   "note": "Edmunds, 2019"
+  },
+  "top": {
+   "mph": 191,
+   "kind": "claimed",
+   "note": "Acura's figure, approximate"
+  },
+  "mpg": {
+   "combined": 21,
+   "city": 21,
+   "hwy": 22,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, every model year"
+  },
+  "built": {
+   "count": 2908,
+   "approx": false,
+   "note": "Second-generation cars built from May 2016 to November 2022, including 350 Type S; Drive's figure"
+  },
+  "alongside": [],
+  "prev": {
+   "id": "honda-nsx",
+   "name": "Honda NSX (first generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/acura-nsx-2nd-gen.jpg?v=059ef540",
    "pos": "",
    "fit": ""
   }

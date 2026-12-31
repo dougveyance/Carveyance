@@ -1,0 +1,442 @@
+{
+ "id": "acura-nsx",
+ "make": "Acura",
+ "model": "NSX",
+ "years": "2017–2022",
+ "byline": "Douglas James",
+ "published": "2026-12-31",
+ "updated": "2026-12-31",
+ "cars": [
+  "acura-nsx-2nd-gen",
+  "honda-nsx"
+ ],
+ "shop": {
+  "cargurus": "d17",
+  "model": "NSX"
+ },
+ "chapters": [
+  "sport-hybrid",
+  "type-s",
+  "years-and-trims",
+  "recalls-and-checklist"
+ ],
+ "series": {
+  "g1": {
+   "name": "First generation, 1990–2005",
+   "color": "#7fa6c2"
+  },
+  "g2": {
+   "name": "Second generation, 2016–2022",
+   "color": "#2E6E96"
+  },
+  "gs": {
+   "name": "Type S, 2022",
+   "color": "#e05c2a"
+  },
+  "p17": {
+   "name": "2017 NSX",
+   "color": "#2E6E96"
+  },
+  "p19": {
+   "name": "2019 NSX",
+   "color": "#2E6E96"
+  },
+  "p22": {
+   "name": "2022 Type S",
+   "color": "#e05c2a"
+  },
+  "p22l": {
+   "name": "2022 Type S with the Lightweight Package",
+   "color": "#e05c2a"
+  },
+  "pv6": {
+   "name": "Twin-turbo V6",
+   "color": "#7fa6c2"
+  },
+  "pdd": {
+   "name": "Rear Direct Drive Motor",
+   "color": "#2E6E96"
+  },
+  "pfm": {
+   "name": "Each front motor",
+   "color": "#2E6E96"
+  },
+  "psys": {
+   "name": "Whole system, combined",
+   "color": "#e05c2a"
+  },
+  "te": {
+   "name": "V6 alone, 2017–2021",
+   "color": "#7fa6c2"
+  },
+  "tse": {
+   "name": "V6 alone, Type S",
+   "color": "#e05c2a"
+  },
+  "ts": {
+   "name": "System, 2017–2021",
+   "color": "#2E6E96"
+  },
+  "tss": {
+   "name": "System, Type S",
+   "color": "#e05c2a"
+  },
+  "u17": {
+   "name": "2017",
+   "color": "#2E6E96"
+  },
+  "u18": {
+   "name": "2018",
+   "color": "#2E6E96"
+  },
+  "u19": {
+   "name": "2019",
+   "color": "#2E6E96"
+  },
+  "u20": {
+   "name": "2020",
+   "color": "#2E6E96"
+  },
+  "u21": {
+   "name": "2021",
+   "color": "#2E6E96"
+  },
+  "u22": {
+   "name": "2022 Type S",
+   "color": "#e05c2a"
+  }
+ },
+ "charts": {
+  "built": {
+   "n": 1,
+   "title": "How many NSXs were built",
+   "sub": "Total production by generation. The second generation includes the 350 Type S cars of 2022, shown separately as well.",
+   "source": "Drive (CarAdvice); Acura",
+   "bars": [
+    [
+     "g1",
+     18685,
+     "18,685"
+    ],
+    [
+     "g2",
+     2908,
+     "2,908"
+    ],
+    [
+     "gs",
+     350,
+     "350"
+    ]
+   ]
+  },
+  "price": {
+   "n": 2,
+   "title": "What a new NSX cost, in 2026 dollars",
+   "sub": "Base price before destination, converted to 2026 dollars from the year Acura announced it (2015, 2018 and 2021), with the original price in parentheses.",
+   "source": "Acura pricing releases; Autoblog; US CPI",
+   "bars": [
+    [
+     "p17",
+     220200,
+     "$220,200 ($156,000 then)"
+    ],
+    [
+     "p19",
+     209800,
+     "$209,800 ($157,500 then)"
+    ],
+    [
+     "p22",
+     209200,
+     "$209,200 ($169,500 then)"
+    ],
+    [
+     "p22l",
+     225300,
+     "$225,300 ($182,500 then)"
+    ]
+   ]
+  },
+  "split": {
+   "n": 3,
+   "title": "Where the NSX's power comes from",
+   "sub": "Peak outputs in horsepower. The system total is 573 hp, not the 619 hp the parts add up to, because they don't all peak at the same moment.",
+   "source": "Acura 2017 NSX technical introduction",
+   "bars": [
+    [
+     "pv6",
+     500,
+     "500 hp"
+    ],
+    [
+     "pdd",
+     47,
+     "47 hp"
+    ],
+    [
+     "pfm",
+     36,
+     "36 hp"
+    ],
+    [
+     "psys",
+     573,
+     "573 hp"
+    ]
+   ]
+  },
+  "types": {
+   "n": 4,
+   "title": "What the Type S added",
+   "sub": "Peak horsepower for the V6 alone and for the whole hybrid system, standard NSX against Type S.",
+   "source": "Acura 2019 NSX specifications; Acura 2022 NSX Type S reveal",
+   "bars": [
+    [
+     "te",
+     500,
+     "500 hp"
+    ],
+    [
+     "tse",
+     520,
+     "520 hp"
+    ],
+    [
+     "ts",
+     573,
+     "573 hp"
+    ],
+    [
+     "tss",
+     600,
+     "600 hp"
+    ]
+   ]
+  },
+  "used": {
+   "n": 5,
+   "title": "Average asking prices by model year, December 2026",
+   "sub": "National averages of NSXs listed for sale. Asking prices, not sale prices, with mixed mileage, condition and options; small samples move these numbers a lot.",
+   "source": "Autotrader, retrieved December 18, 2026",
+   "bars": [
+    [
+     "u17",
+     139759,
+     "$139,800"
+    ],
+    [
+     "u18",
+     139488,
+     "$139,500"
+    ],
+    [
+     "u19",
+     148811,
+     "$148,800"
+    ],
+    [
+     "u20",
+     153568,
+     "$153,600"
+    ],
+    [
+     "u21",
+     145716,
+     "$145,700"
+    ],
+    [
+     "u22",
+     273012,
+     "$273,000"
+    ]
+   ]
+  }
+ },
+ "photos": {
+  "hub-hero": {
+   "credit": "Acura",
+   "alt": "An orange 2019 Acura NSX driving on a winding coastal road",
+   "caption": "A 2019 NSX in Thermal Orange Pearl"
+  },
+  "hub-blue": {
+   "credit": "Acura",
+   "alt": "A blue Acura NSX parked beside a road with hills behind it",
+   "caption": "An early second-generation NSX in Nouvelle Blue Pearl"
+  },
+  "hub-types": {
+   "credit": "Acura",
+   "alt": "A gray 2022 Acura NSX Type S driving toward the camera on a race track",
+   "caption": "A 2022 NSX Type S"
+  },
+  "ch1-hero": {
+   "credit": "Acura",
+   "alt": "An orange 2019 Acura NSX cornering on a race track",
+   "caption": "A 2019 NSX on track"
+  },
+  "ch1-red": {
+   "credit": "Acura",
+   "alt": "A red 2019 Acura NSX driving over a red and white curb on a race track",
+   "caption": "A 2019 NSX. The body-color grille trim was new that year"
+  },
+  "ch1-gauges": {
+   "credit": "Acura",
+   "alt": "The Acura NSX's digital instrument cluster showing Sport+ mode",
+   "caption": "The NSX's instruments in Sport+ mode"
+  },
+  "ch1-cabin": {
+   "credit": "Acura",
+   "alt": "The dashboard and blue leather seats of a 2019 Acura NSX",
+   "caption": "The Indigo interior, new for 2019"
+  },
+  "ch1-wheel": {
+   "credit": "Acura",
+   "alt": "The forged front wheel and orange brake caliper of an orange 2019 Acura NSX",
+   "caption": "A 2019 NSX's front wheel and brake"
+  },
+  "ch1-rear": {
+   "credit": "Acura",
+   "alt": "The rear of an orange 2019 Acura NSX driving into a low sun",
+   "caption": "A 2019 NSX"
+  },
+  "ch2-hero": {
+   "credit": "Acura",
+   "alt": "The rear of a gray 2022 Acura NSX Type S cornering on a race track",
+   "caption": "A 2022 NSX Type S in Gotham Gray matte"
+  },
+  "ch2-front": {
+   "credit": "Acura",
+   "alt": "A gray 2022 Acura NSX Type S driving on a race track",
+   "caption": "The Type S's restyled nose"
+  },
+  "ch2-side": {
+   "credit": "Acura",
+   "alt": "A gray 2022 Acura NSX Type S seen from the front three-quarter on a race track",
+   "caption": "A 2022 NSX Type S"
+  },
+  "ch2-top": {
+   "credit": "Acura",
+   "alt": "A gray 2022 Acura NSX Type S seen from above on a blue and white track",
+   "caption": "A 2022 NSX Type S from above, showing its carbon fiber roof"
+  },
+  "ch3-hero": {
+   "credit": "Acura",
+   "alt": "An orange 2019 Acura NSX parked in front of a modern white house",
+   "caption": "A 2019 NSX"
+  },
+  "ch3-red": {
+   "credit": "Acura",
+   "alt": "A red Acura NSX driving on a road through green hills",
+   "caption": "A red NSX"
+  },
+  "ch3-silver": {
+   "credit": "Acura",
+   "alt": "A silver Acura NSX driving on a coastal road",
+   "caption": "A silver NSX with the pre-2019 silver grille trim"
+  },
+  "ch3-cabin": {
+   "credit": "Acura",
+   "alt": "The cabin of an Acura NSX with red leather seats, seen from behind",
+   "caption": "An NSX with the red interior"
+  },
+  "ch3-pair": {
+   "credit": "Acura",
+   "alt": "A red Acura NSX and a white Acura NSX parked under a canopy",
+   "caption": "2 NSXs. Every car was built to order, so equipment varies"
+  },
+  "ch4-hero": {
+   "credit": "Acura",
+   "alt": "The rear of an orange 2019 Acura NSX parked by a modern house",
+   "caption": "A 2019 NSX"
+  },
+  "ch4-white": {
+   "credit": "Acura",
+   "alt": "A white Acura NSX in a brightly lit tunnel of lights",
+   "caption": "An NSX in white"
+  },
+  "ch4-shifter": {
+   "credit": "Acura",
+   "alt": "The push-button transmission controls and drive-mode dial in an Acura NSX",
+   "caption": "The NSX's transmission buttons and drive-mode dial"
+  },
+  "score-1": {
+   "credit": "Carveyance",
+   "alt": "Carveyance scorecard for the 2017–2018 Acura NSX"
+  },
+  "score-2": {
+   "credit": "Carveyance",
+   "alt": "Carveyance scorecard for the 2019–2021 Acura NSX"
+  },
+  "score-3": {
+   "credit": "Carveyance",
+   "alt": "Carveyance scorecard for the 2022 Acura NSX Type S"
+  }
+ },
+ "find": {
+  "picker": [
+   {
+    "model": "NSX Sport Hybrid SH-AWD",
+    "years": "2017–2021",
+    "ch": "sport-hybrid"
+   },
+   {
+    "model": "NSX Type S",
+    "years": "2022",
+    "ch": "type-s"
+   }
+  ],
+  "terms": {
+   "": [
+    "Acura NSX",
+    "NSX",
+    "second-generation NSX",
+    "NC1",
+    "Acura supercar",
+    "Acura hybrid supercar",
+    "Honda NSX"
+   ],
+   "sport-hybrid": [
+    "NSX Sport Hybrid",
+    "NSX SH-AWD",
+    "NSX 573 hp",
+    "NSX 0-60",
+    "NSX twin motor unit",
+    "NSX drive modes",
+    "NSX 2019 update",
+    "NSX top speed"
+   ],
+   "type-s": [
+    "NSX Type S",
+    "2022 NSX",
+    "NSX 600 hp",
+    "NSX Lightweight Package",
+    "NSX Gotham Gray",
+    "last NSX",
+    "NSX 350"
+   ],
+   "years-and-trims": [
+    "2017 NSX",
+    "2018 NSX",
+    "2019 NSX",
+    "2020 NSX",
+    "2021 NSX",
+    "NSX options",
+    "NSX price",
+    "NSX colors",
+    "NSX Indy Yellow",
+    "NSX Long Beach Blue",
+    "NSX production"
+   ],
+   "recalls-and-checklist": [
+    "NSX recall",
+    "NSX recalls",
+    "NSX fuel pump",
+    "NSX fuel tank recall",
+    "NSX reliability",
+    "NSX used price",
+    "NSX maintenance",
+    "NSX inspection"
+   ]
+  }
+ }
+}

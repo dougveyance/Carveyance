@@ -80498,6 +80498,262 @@ const CARS = [
     "match": []
   },
   {
+    "id": "acura-ilx",
+    "family": null,
+    "name": "Acura ILX",
+    "aka": [
+      "ILX",
+      "ILX A-Spec",
+      "ILX Hybrid",
+      "DE1",
+      "DE2",
+      "DE3"
+    ],
+    "make": "Acura",
+    "maker": "Honda (Greensburg, Indiana, 2012–2014; Marysville, Ohio, 2015–2022)",
+    "country": "Japan / United States",
+    "years": "2013–2022",
+    "start": 2013,
+    "end": 2022,
+    "shop": null,
+    "body": "4-door compact sedan",
+    "engine": "2.4-liter inline-4; 2.0-liter inline-4 or 1.5-liter hybrid before 2016",
+    "drive": "Front-wheel drive",
+    "gearbox": "8-speed dual-clutch (2016–2022); 5-speed automatic, 6-speed manual or CVT before",
+    "specsFor": "2019–2022 ILX, 2.4-liter with 8-speed DCT",
+    "power": {
+      "hp": 201,
+      "note": "At 6,800 rpm, with 180 lb-ft at 3,600 rpm. The 2013–2015 base 2.0-liter made 150 hp",
+      "src": "https://acuranews.com/en-US/releases/release-f8bfb43dd94cc82c09a8314c0b001284-2022-acura-ilx-specifications"
+    },
+    "weight": {
+      "kg": 1404,
+      "lb": 3095,
+      "note": "Curb, 2022 base ILX",
+      "src": "https://acuranews.com/en-US/releases/release-f8bfb43dd94cc82c09a8314c0b001284-2022-acura-ilx-specifications"
+    },
+    "zero60": {
+      "sec": 6.6,
+      "kind": "tested",
+      "note": "Car and Driver, 2016 ILX A-Spec, the same engine and gearbox; no 2019–2022 car was instrumented-tested",
+      "src": "https://www.caranddriver.com/reviews/a15104731/2016-acura-ilx-a-spec-test-review/"
+    },
+    "top": {
+      "na": "Acura didn't publish a top speed for the ILX"
+    },
+    "mpg": {
+      "combined": 28,
+      "city": 24,
+      "hwy": 34,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, every 2019–2022 ILX",
+      "src": "https://acuranews.com/en-US/releases/release-0d5860f808ceb9825e662cfd5a0063e2-2022-acura-ilx-pricing-and-epa-ratings"
+    },
+    "built": {
+      "count": 154984,
+      "approx": true,
+      "note": "Sold in the US, 2012–2023, including 2,812 hybrids",
+      "src": "https://en.wikipedia.org/wiki/Acura_ILX"
+    },
+    "versions": [
+      {
+        "name": "2.4, 8-speed DCT (2019–2022)",
+        "detail": "Restyled with the diamond-pentagon grille, standard AcuraWatch and CarPlay and Android Auto above the base car. Launched at $25,900 for 2019, about $34,500 in 2026 money",
+        "power": {
+          "hp": 201,
+          "note": "With 180 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/release-f8bfb43dd94cc82c09a8314c0b001284-2022-acura-ilx-specifications"
+        },
+        "weight": {
+          "kg": 1404,
+          "lb": 3095,
+          "note": "Curb, base ILX",
+          "src": "https://acuranews.com/en-US/releases/release-f8bfb43dd94cc82c09a8314c0b001284-2022-acura-ilx-specifications"
+        },
+        "zero60": {
+          "sec": 6.6,
+          "kind": "tested",
+          "note": "Car and Driver's 2016 A-Spec, the same engine and gearbox; no 2019–2022 car was instrumented-tested",
+          "src": "https://www.caranddriver.com/reviews/a15104731/2016-acura-ilx-a-spec-test-review/"
+        },
+        "top": {
+          "na": "Acura didn't publish a top speed for the ILX"
+        },
+        "mpg": {
+          "combined": 28,
+          "city": 24,
+          "hwy": 34,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2019–2022",
+          "src": "https://acuranews.com/en-US/releases/release-0d5860f808ceb9825e662cfd5a0063e2-2022-acura-ilx-pricing-and-epa-ratings"
+        }
+      },
+      {
+        "name": "2.4, 8-speed DCT (2016–2018)",
+        "detail": "The refresh that made the direct-injected 2.4 and dual-clutch gearbox standard. AcuraWatch was optional. Launched at $27,900 for 2016, about $39,400 today",
+        "power": {
+          "hp": 201,
+          "note": "With 180 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/release-81698aa263284cb7a904125201f2b161-2016-acura-ilx-overview"
+        },
+        "weight": {
+          "kg": 1422,
+          "lb": 3134,
+          "note": "Car and Driver's 2016 A-Spec test car",
+          "src": "https://www.caranddriver.com/reviews/a15104731/2016-acura-ilx-a-spec-test-review/"
+        },
+        "zero60": {
+          "sec": 6.6,
+          "kind": "tested",
+          "note": "Car and Driver, 2016 ILX A-Spec",
+          "src": "https://www.caranddriver.com/reviews/a15104731/2016-acura-ilx-a-spec-test-review/"
+        },
+        "top": {
+          "na": "Acura didn't publish a top speed for the ILX"
+        },
+        "mpg": {
+          "combined": 29,
+          "city": 25,
+          "hwy": 36,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2016; 25/35/29 for 2017 and 2018",
+          "src": "https://acuranews.com/en-US/releases/release-a1ae27bd3aee498d86d4b76426683043"
+        }
+      },
+      {
+        "name": "2.4, 6-speed manual (2013–2015)",
+        "detail": "The enthusiast's ILX, with the Civic Si's engine and only a manual gearbox. Sold with the Premium package. Launched at $29,200 for 2013, about $42,500 today",
+        "power": {
+          "hp": 201,
+          "note": "With 170 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/release-9e68414ae25e4dca8992ea3318822dc1-2013-acura-ilx-specifications"
+        },
+        "weight": {
+          "kg": 1351,
+          "lb": 2978,
+          "note": "Curb, 2013",
+          "src": "https://acuranews.com/en-US/releases/release-9e68414ae25e4dca8992ea3318822dc1-2013-acura-ilx-specifications"
+        },
+        "zero60": {
+          "sec": 6.4,
+          "kind": "tested",
+          "note": "Car and Driver, 2013 ILX 2.4 Premium",
+          "src": "https://www.0-60specs.com/acura/ilx-0-60-times"
+        },
+        "top": {
+          "na": "Acura didn't publish a top speed for the ILX"
+        },
+        "mpg": {
+          "combined": 25,
+          "city": 22,
+          "hwy": 31,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA estimate, 2013",
+          "src": "https://www.jdpower.com/cars/new-car-previews/2013-acura-ilx-preview?make=acura"
+        }
+      },
+      {
+        "name": "2.0, 5-speed automatic (2013–2015)",
+        "detail": "The original base car. Launched at $25,900 for 2013, about $37,700 today",
+        "power": {
+          "hp": 150,
+          "note": "At 6,500 rpm, with 140 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/release-9e68414ae25e4dca8992ea3318822dc1-2013-acura-ilx-specifications"
+        },
+        "weight": {
+          "kg": 1320,
+          "lb": 2910,
+          "note": "Curb, 2013 base 2.0",
+          "src": "https://acuranews.com/en-US/releases/release-9e68414ae25e4dca8992ea3318822dc1-2013-acura-ilx-specifications"
+        },
+        "zero60": {
+          "sec": 8.3,
+          "kind": "tested",
+          "note": "Car and Driver, 2015 ILX 2.0 Technology",
+          "src": "https://www.0-60specs.com/acura/ilx-0-60-times"
+        },
+        "top": {
+          "na": "Acura didn't publish a top speed for the ILX"
+        },
+        "mpg": {
+          "combined": 28,
+          "city": 24,
+          "hwy": 35,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA estimate, 2013",
+          "src": "https://www.jdpower.com/cars/new-car-previews/2013-acura-ilx-preview?make=acura"
+        }
+      },
+      {
+        "name": "Hybrid, CVT (2013–2014)",
+        "detail": "Acura's first hybrid, with a 1.5-liter engine and an electric motor. Dropped after 2014 for slow sales. Launched at $28,900, about $42,100 today",
+        "power": {
+          "hp": 111,
+          "note": "Combined, with 127 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/release-9e68414ae25e4dca8992ea3318822dc1-2013-acura-ilx-specifications"
+        },
+        "weight": {
+          "kg": 1342,
+          "lb": 2959,
+          "note": "Curb, 2013 base Hybrid; 2,987 lb with Technology",
+          "src": "https://acuranews.com/en-US/releases/release-9e68414ae25e4dca8992ea3318822dc1-2013-acura-ilx-specifications"
+        },
+        "zero60": {
+          "sec": 10.8,
+          "kind": "tested",
+          "note": "MotorTrend, 2013 ILX Hybrid Technology",
+          "src": "https://www.0-60specs.com/acura/ilx-0-60-times"
+        },
+        "top": {
+          "na": "Acura didn't publish a top speed for the ILX"
+        },
+        "mpg": {
+          "combined": 38,
+          "city": 39,
+          "hwy": 38,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA estimate, 2013",
+          "src": "https://www.jdpower.com/cars/new-car-previews/2013-acura-ilx-preview?make=acura"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": {
+      "name": "Acura Integra (fifth generation)",
+      "id": "acura-integra-de"
+    },
+    "alongside": [
+      {
+        "name": "Honda Civic (ninth generation)",
+        "id": "honda-civic-9th-gen"
+      }
+    ],
+    "quick": "Acura's entry sedan for 10 model years: a Civic-based compact that found its best form in 2016, with a 201-hp, high-revving 2.4-liter and an 8-speed dual-clutch gearbox in every car.",
+    "story": [
+      "The ILX went on sale in May 2012 as a 2013 model, built in Greensburg, Indiana, on the platform of the ninth-generation Civic. It offered 3 powertrains: a 150-hp 2.0-liter with a 5-speed automatic, a 201-hp 2.4-liter shared with the Civic Si that came only with a 6-speed manual, and a 111-hp hybrid, Acura's first, which was dropped after 2014. For 2016 Acura moved production to Marysville, Ohio, replaced all 3 with a direct-injected 201-hp 2.4-liter and an 8-speed dual-clutch transmission with a torque converter, and added Jewel Eye LED headlights and an A-Spec package.",
+      "A 2019 restyle brought the diamond-pentagon grille, standard AcuraWatch driver aids and Apple CarPlay and Android Auto, along with a $2,200 cut in the base price. The last ILX was a 2022, and the Integra liftback replaced it. About 155,000 were sold in the US. The red car in the photo is a 2013–2015 car, before the 2016 refresh."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Acura",
+      "caption": "An Acura ILX from before the 2016 refresh"
+    },
+    "guide": {
+      "url": "/fitdrive/guides/acura-ilx/",
+      "title": "The Acura ILX Buyer's Guide",
+      "blurb": "Every 2016 to 2022 US ILX, the 2.4-liter and 8-speed DCT, Premium, Technology and A-Spec, the recalls and what to check before buying."
+    },
+    "match": [
+      "Acura ILX"
+    ]
+  },
+  {
     "id": "acura-integra-1st-gen",
     "family": {
       "id": "acura-integra",

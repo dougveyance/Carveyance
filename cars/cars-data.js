@@ -27673,7 +27673,11 @@ const CARS_INDEX = [
    "id": "acura-rlx",
    "name": "Acura RLX"
   },
-  "photo": null
+  "photo": {
+   "card": "/assets/images/cars/acura-rl-2nd-gen.jpg?v=c05efa85",
+   "pos": "",
+   "fit": ""
+  }
  },
  {
   "id": "acura-rlx",

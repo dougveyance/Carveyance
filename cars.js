@@ -40476,10 +40476,13 @@ const CARS = [
     "quick": "The first car with SH-AWD, Acura's torque-vectoring all-wheel drive: a 300-hp, technology-packed sedan that sold well for 1 year and then faded.",
     "story": [
       "The second RL arrived in September 2004 as a 2005 model, smaller outside than the 3.5RL but larger inside, and it introduced Super Handling All-Wheel Drive, which could shift torque between the axles and between the rear wheels to help the car turn. Its 3.5-liter V6 made 300 hp, later restated as 290 under revised SAE testing, and it came as one fully loaded model with navigation for $48,900, about $86,600 in today's money. Car and Driver timed it at 6.3 seconds to 60 mph.",
-      "It sold 17,572 cars in 2005, its first full year, then sales slid every year. A 2009 refresh added a 300-hp 3.7-liter V6 and a bold new grille that was widely criticized, and a 6-speed automatic followed for 2011, but only 379 RLs were sold in 2012 before the RLX replaced it. No photo of this generation is on file yet."
+      "It sold 17,572 cars in 2005, its first full year, then sales slid every year. A 2009 refresh added a 300-hp 3.7-liter V6 and a bold new grille that was widely criticized, and a 6-speed automatic followed for 2011, but only 379 RLs were sold in 2012 before the RLX replaced it. The red car in the photo is a 2005 RL."
     ],
     "articles": [],
-    "photo": {},
+    "photo": {
+      "credit": "Acura",
+      "caption": "A 2005 Acura RL"
+    },
     "match": [
       "Acura RL"
     ]

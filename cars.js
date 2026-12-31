@@ -80588,8 +80588,755 @@ const CARS = [
     "match": []
   },
   {
-    "id": "acura-mdx-4th-gen",
+    "id": "acura-slx",
     "family": null,
+    "name": "Acura SLX",
+    "aka": [
+      "Isuzu Trooper",
+      "SLX Premium"
+    ],
+    "make": "Acura",
+    "maker": "Isuzu (Fujisawa, Japan)",
+    "country": "Japan",
+    "years": "1996–1999",
+    "start": 1996,
+    "end": 1999,
+    "shop": null,
+    "body": "5-door SUV",
+    "engine": "3.2-liter or 3.5-liter V6",
+    "drive": "Four-wheel drive",
+    "gearbox": "4-speed automatic",
+    "specsFor": "1996 SLX",
+    "power": {
+      "hp": 190,
+      "note": "At 5,600 rpm, with 188 lb-ft; 215 hp from 1998",
+      "src": "https://cars.com/research/acura-slx-1996"
+    },
+    "weight": {
+      "kg": 2105,
+      "lb": 4640,
+      "note": "Curb weight as listed by Cars.com; Edmunds lists 4,315 lb",
+      "src": "https://cars.com/research/acura-slx-1996"
+    },
+    "zero60": {
+      "sec": 10.7,
+      "kind": "tested",
+      "note": "Car and Driver, 1996 SLX with the Premium Package; Motor Trend recorded 11.1",
+      "src": "https://www.0-60specs.com/acura/slx-0-60-times"
+    },
+    "top": {
+      "na": "Acura published no top speed"
+    },
+    "mpg": {
+      "combined": 16,
+      "city": 14,
+      "hwy": 18,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA label figures, 1997, 14 city and 18 highway; combined worked out the EPA way from the city and highway ratings",
+      "src": "https://www.cars.com/research/acura-slx-1997/specs"
+    },
+    "built": {
+      "count": 6590,
+      "approx": false,
+      "note": "Sold in the US in calendar years 1995–2000",
+      "src": "https://carsalesbase.com/us-acura-slx/"
+    },
+    "versions": [
+      {
+        "name": "3.2-liter, 190 hp (1996–1997)",
+        "detail": "A single-overhead-cam 3.2-liter V6 and shift-on-the-fly four-wheel drive. The 1996 SLX listed at $33,900, about $74,400 in 2026 money",
+        "power": {
+          "hp": 190,
+          "note": "With 188 lb-ft",
+          "src": "https://cars.com/research/acura-slx-1996"
+        },
+        "weight": {
+          "kg": 2105,
+          "lb": 4640,
+          "note": "Curb weight as listed by Cars.com",
+          "src": "https://cars.com/research/acura-slx-1996"
+        },
+        "zero60": {
+          "sec": 10.7,
+          "kind": "tested",
+          "note": "Car and Driver, 1996 SLX with the Premium Package",
+          "src": "https://www.0-60specs.com/acura/slx-0-60-times"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 16,
+          "city": 14,
+          "hwy": 18,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 1997; combined worked out the EPA way from the city and highway ratings",
+          "src": "https://www.cars.com/research/acura-slx-1997/specs"
+        }
+      },
+      {
+        "name": "3.5-liter, 215 hp (1998–1999)",
+        "detail": "A twin-cam 3.5-liter V6 with 230 lb-ft, Torque On Demand four-wheel drive and a restyled front end. Listed at $36,300 for 1998, about $75,700 in 2026 money",
+        "power": {
+          "hp": 215,
+          "note": "At 5,400 rpm, with 230 lb-ft at 3,000 rpm",
+          "src": "https://www.cars.com/research/acura-slx-1998"
+        },
+        "weight": {
+          "kg": 2093,
+          "lb": 4615,
+          "note": "1999 curb weight as listed by CarFigures",
+          "src": "https://carfigures.com/us-market-brand/acura/slx"
+        },
+        "zero60": {
+          "na": "No instrumented test of the 3.5-liter SLX found"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 17,
+          "city": 15,
+          "hwy": 19,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 1998, 15 city and 19 highway; combined worked out the EPA way from the city and highway ratings",
+          "src": "https://www.cars.com/research/acura-slx-1998"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": {
+      "name": "Acura MDX (first generation)",
+      "id": "acura-mdx-1st-gen"
+    },
+    "quick": "Acura's first SUV, and the first from a luxury import brand in America: a rebadged, better-equipped Isuzu Trooper with a V6, four-wheel drive and serious off-road ability.",
+    "story": [
+      "The SLX went on sale in the fall of 1995 as a 1996 model, and Acura called it America's first sport utility vehicle from a luxury import nameplate. It was a second-generation Isuzu Trooper, built by Isuzu in Fujisawa, Japan, with more standard luxury equipment and no manual-transmission option. A 190-hp 3.2-liter V6 drove all 4 wheels through a 4-speed automatic, and it could tow 5,000 lb. The 1996 SLX listed at $33,900, about $74,400 in 2026 money.",
+      "In 1996 Consumer Reports rated the SLX and the Trooper Not Acceptable after its avoidance-maneuver test. NHTSA later found no defect that called for a recall, and when Isuzu sued, a jury found some of the magazine's statements false but awarded no damages. Sales never recovered. A 215-hp 3.5-liter V6, Torque On Demand four-wheel drive and a new front end arrived for 1998, but only 6,590 were sold in the US, and the in-house MDX replaced it for 2001. The silver SLX in the photo is a 1996."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Acura",
+      "caption": "A 1996 Acura SLX"
+    },
+    "guide": null,
+    "match": [
+      "Acura SLX"
+    ]
+  },
+  {
+    "id": "acura-mdx-1st-gen",
+    "family": {
+      "id": "acura-mdx",
+      "name": "Acura MDX"
+    },
+    "name": "Acura MDX (first generation)",
+    "aka": [
+      "YD1",
+      "Honda MDX"
+    ],
+    "make": "Acura",
+    "maker": "Honda (Alliston, Ontario)",
+    "country": "Japan / Canada",
+    "years": "2001–2006",
+    "start": 2001,
+    "end": 2006,
+    "shop": null,
+    "body": "5-door 3-row SUV",
+    "engine": "3.5-liter V6",
+    "drive": "All-wheel drive (VTM-4)",
+    "gearbox": "5-speed automatic",
+    "specsFor": "2001 MDX Touring",
+    "power": {
+      "hp": 240,
+      "note": "With 245 lb-ft; 260 hp from 2003 and 265 hp from 2004",
+      "src": "https://acuranews.com:443/en-US/releases/release-b3e0916ee54bc7b99235a9004c34c8ad-mdx-to-debut-october-5-with-best-in-class-performance-safety-and-versatility"
+    },
+    "weight": {
+      "kg": 2019,
+      "lb": 4451,
+      "note": "Curb weight",
+      "src": "https://en.wikipedia.org/wiki/Acura_MDX"
+    },
+    "zero60": {
+      "sec": 8.4,
+      "kind": "tested",
+      "note": "Car and Driver, 2001 MDX Touring with navigation; MotorWeek recorded 7.6",
+      "src": "https://www.0-60specs.com/acura/mdx-0-60-times"
+    },
+    "top": {
+      "na": "Acura published no top speed"
+    },
+    "mpg": {
+      "combined": 19,
+      "city": 17,
+      "hwy": 23,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA label figures, 2001, 17 city and 23 highway; combined worked out the EPA way from the city and highway ratings",
+      "src": "https://www.cars.com/reviews/chicagotribune-coms-view-1420689140999"
+    },
+    "built": {
+      "count": 332510,
+      "approx": true,
+      "note": "US sales in calendar years 2000–2006; the 2006 total includes some early second-generation cars",
+      "src": "https://en.wikipedia.org/wiki/Acura_MDX"
+    },
+    "versions": [
+      {
+        "name": "240 hp (2001–2002)",
+        "detail": "The launch car, with a 3.5-liter VTEC V6, a 5-speed automatic and VTM-4 all-wheel drive standard. Listed at $34,370 for 2001, about $66,800 in 2026 money",
+        "power": {
+          "hp": 240,
+          "note": "With 245 lb-ft",
+          "src": "https://acuranews.com:443/en-US/releases/release-b3e0916ee54bc7b99235a9004c34c8ad-mdx-to-debut-october-5-with-best-in-class-performance-safety-and-versatility"
+        },
+        "weight": {
+          "kg": 2019,
+          "lb": 4451,
+          "note": "Curb weight",
+          "src": "https://en.wikipedia.org/wiki/Acura_MDX"
+        },
+        "zero60": {
+          "sec": 8.4,
+          "kind": "tested",
+          "note": "Car and Driver, 2001 MDX Touring with navigation",
+          "src": "https://www.0-60specs.com/acura/mdx-0-60-times"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 19,
+          "city": 17,
+          "hwy": 23,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2001; combined worked out the EPA way from the city and highway ratings",
+          "src": "https://www.cars.com/reviews/chicagotribune-coms-view-1420689140999"
+        }
+      },
+      {
+        "name": "260 hp (2003)",
+        "detail": "A next-generation engine, a new compact 5-speed automatic, drive-by-wire throttle and Vehicle Stability Assist",
+        "power": {
+          "hp": 260,
+          "note": "At 5,750 rpm, with 250 lb-ft",
+          "src": "https://acuranews.com:443/en-US/releases/release-56da8037758f1515ee9cdf004c34c67a-2003-acura-mdx-introduction-part"
+        },
+        "weight": {
+          "kg": 2019,
+          "lb": 4451,
+          "note": "The published figure is for the 2001 car; no separate figure found",
+          "src": "https://en.wikipedia.org/wiki/Acura_MDX"
+        },
+        "zero60": {
+          "sec": 7.8,
+          "kind": "tested",
+          "note": "Car and Driver, 2003 MDX Touring with navigation and entertainment",
+          "src": "https://www.0-60specs.com/acura/mdx-0-60-times"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 19,
+          "city": 17,
+          "hwy": 23,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA figure for the 2001 car; no separate 2003 rating found; combined worked out the EPA way from the city and highway ratings",
+          "src": "https://www.cars.com/reviews/chicagotribune-coms-view-1420689140999"
+        }
+      },
+      {
+        "name": "265 hp (2004–2006)",
+        "detail": "New front and rear styling, dual exhausts, side curtain airbags for all 3 rows and tire-pressure monitoring. Listed at $36,400 for 2004, about $66,200 in 2026 money",
+        "power": {
+          "hp": 265,
+          "note": "At 5,800 rpm, with 253 lb-ft; restated as 253 hp for 2006 under the revised SAE test",
+          "src": "https://acuranews.com/en-US/releases/release-c5dbb5cd93b816dd9c4236004c34c506-popular-acura-mdx-luxury-suv-adds-sportier-styling-side-curtain-airbags-and-even-more-horsepower-for-2004"
+        },
+        "weight": {
+          "kg": 2019,
+          "lb": 4451,
+          "note": "The published figure is for the 2001 car; no separate figure found",
+          "src": "https://en.wikipedia.org/wiki/Acura_MDX"
+        },
+        "zero60": {
+          "na": "No instrumented test of the 2004–2006 car found"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 19,
+          "city": 17,
+          "hwy": 23,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA figure for the 2001 car; no separate 2004–2006 rating found; combined worked out the EPA way from the city and highway ratings",
+          "src": "https://www.cars.com/reviews/chicagotribune-coms-view-1420689140999"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Acura SLX",
+      "id": "acura-slx"
+    },
+    "successor": {
+      "name": "Acura MDX (second generation)",
+      "id": "acura-mdx-2nd-gen"
+    },
+    "quick": "The car that created the 3-row luxury crossover: a car-based SUV with a 240-hp V6, a standard third row and VTM-4 all-wheel drive, and Motor Trend's 2001 SUV of the Year.",
+    "story": [
+      "The MDX arrived at Acura dealers on October 5, 2000, as a 2001 model, replacing the truck-based SLX. It was built in Alliston, Ontario, on a unibody related to the Honda Odyssey's, with a 240-hp 3.5-liter VTEC V6, a 5-speed automatic, a third row that folded flat into the floor and Acura's new VTM-4 all-wheel drive, which sent torque to the rear wheels before the front ones slipped. It started at $34,370, about $66,800 in 2026 money, and won Motor Trend's SUV of the Year and North American Truck of the Year.",
+      "For 2003 a new engine raised output to 260 hp, with a new 5-speed automatic and stability control, and for 2004 a facelift brought 265 hp, dual exhausts and side curtain airbags for all 3 rows. Americans bought more than 50,000 a year from 2002 to 2006, and the MDX made up about 30% of Acura's sales over its first 6 years. The gold MDX in the photo is from this generation."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Acura",
+      "caption": "A first-generation Acura MDX"
+    },
+    "guide": null,
+    "match": []
+  },
+  {
+    "id": "acura-mdx-2nd-gen",
+    "family": {
+      "id": "acura-mdx",
+      "name": "Acura MDX"
+    },
+    "name": "Acura MDX (second generation)",
+    "aka": [
+      "YD2",
+      "MDX Sport",
+      "MDX Advance"
+    ],
+    "make": "Acura",
+    "maker": "Honda (Alliston, Ontario)",
+    "country": "Japan / Canada",
+    "years": "2007–2013",
+    "start": 2007,
+    "end": 2013,
+    "shop": null,
+    "body": "5-door 3-row SUV",
+    "engine": "3.7-liter V6",
+    "drive": "All-wheel drive (SH-AWD)",
+    "gearbox": "5-speed automatic, 6-speed from 2010",
+    "specsFor": "2007 MDX",
+    "power": {
+      "hp": 300,
+      "note": "At 6,000 rpm, with 275 lb-ft at 5,000 rpm",
+      "src": "https://acuranews.com/en-US/releases/release-a6ce3b6b31bb210db6d502004c34bf59-2007-acura-mdx-introduction"
+    },
+    "weight": {
+      "kg": 2060,
+      "lb": 4541,
+      "note": "Curb weight",
+      "src": "https://wardsauto.com/acura/bigger-badder-better"
+    },
+    "zero60": {
+      "sec": 7.0,
+      "kind": "tested",
+      "note": "Car and Driver, 2007 MDX with the Sport and Entertainment packages; a 2010 car ran 6.6",
+      "src": "https://www.0-60specs.com/acura/mdx-0-60-times"
+    },
+    "top": {
+      "na": "Acura published no top speed"
+    },
+    "mpg": {
+      "combined": 19,
+      "city": 17,
+      "hwy": 22,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA label figures, 2007, 17 city and 22 highway; combined worked out the EPA way from the city and highway ratings",
+      "src": "https://acuranews.com/en-US/releases/release-a6ce3b6b31bb210db6d502004c34bf59-2007-acura-mdx-introduction"
+    },
+    "built": {
+      "count": 329536,
+      "approx": true,
+      "note": "US sales in calendar years 2007–2013; the 2013 total includes some third-generation cars",
+      "src": "https://en.wikipedia.org/wiki/Acura_MDX"
+    },
+    "versions": [
+      {
+        "name": "5-speed (2007–2009)",
+        "detail": "A 3.7-liter VTEC V6, SH-AWD standard and a 5,000-lb tow rating, with Technology, Sport and Entertainment packages. Listed at $39,995 for 2007, about $66,400 in 2026 money",
+        "power": {
+          "hp": 300,
+          "note": "With 275 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/release-a6ce3b6b31bb210db6d502004c34bf59-2007-acura-mdx-introduction"
+        },
+        "weight": {
+          "kg": 2060,
+          "lb": 4541,
+          "note": "Curb weight",
+          "src": "https://wardsauto.com/acura/bigger-badder-better"
+        },
+        "zero60": {
+          "sec": 7.0,
+          "kind": "tested",
+          "note": "Car and Driver, 2007 MDX with the Sport and Entertainment packages",
+          "src": "https://www.0-60specs.com/acura/mdx-0-60-times"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 19,
+          "city": 17,
+          "hwy": 22,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2007; combined worked out the EPA way from the city and highway ratings",
+          "src": "https://acuranews.com/en-US/releases/release-a6ce3b6b31bb210db6d502004c34bf59-2007-acura-mdx-introduction"
+        }
+      },
+      {
+        "name": "6-speed (2010–2013)",
+        "detail": "A facelift with a bolder grille, a new 6-speed automatic with paddle shifters, and an Advance Package with active dampers in place of the Sport Package. Listed at $42,230 for 2010, about $65,800 in 2026 money",
+        "power": {
+          "hp": 300,
+          "note": "With 270 lb-ft",
+          "src": "https://www.carscoops.com/?p=197010"
+        },
+        "weight": {
+          "kg": 2060,
+          "lb": 4541,
+          "note": "The published figure is for the 2007 car; no separate figure found",
+          "src": "https://wardsauto.com/acura/bigger-badder-better"
+        },
+        "zero60": {
+          "sec": 6.6,
+          "kind": "tested",
+          "note": "Car and Driver, 2010 MDX with the Advance and Entertainment packages",
+          "src": "https://www.0-60specs.com/acura/mdx-0-60-times"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 18,
+          "city": 16,
+          "hwy": 21,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2010, 16 city and 21 highway; combined worked out the EPA way from the city and highway ratings",
+          "src": "https://www.carscoops.com/?p=197010"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Acura MDX (first generation)",
+      "id": "acura-mdx-1st-gen"
+    },
+    "successor": {
+      "name": "Acura MDX (third generation)",
+      "id": "acura-mdx-3rd-gen"
+    },
+    "quick": "The sportiest MDX until the Type S: a 300-hp 3.7-liter V6, torque-vectoring SH-AWD as standard and an available active-damper suspension.",
+    "story": [
+      "The second MDX went on sale on October 17, 2006, as a 2007 model, still built in Alliston, Ontario. It was bigger and far more aggressive than the first, with a 300-hp 3.7-liter VTEC V6, Acura's largest engine to that point, a 5-speed automatic and, in place of VTM-4, the SH-AWD system from the RL sedan, which could overdrive the outside rear wheel to help the car turn. The Sport Package added active dampers. It started at $39,995, about $66,400 in 2026 money.",
+      "A 2010 facelift brought a new grille, a 6-speed automatic with paddle shifters and an Advance Package with collision-mitigation braking and adaptive cruise control. Car and Driver timed a 2010 car at 6.6 seconds to 60 mph. Production ended in 2013, when the third generation moved to Alabama. The dark MDX in the photo is a 2007."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Acura",
+      "caption": "A 2007 Acura MDX"
+    },
+    "guide": null,
+    "match": []
+  },
+  {
+    "id": "acura-mdx-3rd-gen",
+    "family": {
+      "id": "acura-mdx",
+      "name": "Acura MDX"
+    },
+    "name": "Acura MDX (third generation)",
+    "aka": [
+      "YD3",
+      "MDX Sport Hybrid",
+      "MDX A-Spec",
+      "MDX PMC Edition"
+    ],
+    "make": "Acura",
+    "maker": "Honda (Lincoln, Alabama, then East Liberty, Ohio)",
+    "country": "Japan / United States",
+    "years": "2014–2020",
+    "start": 2014,
+    "end": 2020,
+    "shop": {
+      "cargurus": "d16",
+      "model": "MDX"
+    },
+    "body": "5-door 3-row SUV",
+    "engine": "3.5-liter V6, or 3.0-liter V6 hybrid (Sport Hybrid)",
+    "drive": "Front-wheel drive or all-wheel drive (SH-AWD)",
+    "gearbox": "6-speed automatic, 9-speed from 2016; 7-speed dual-clutch (Sport Hybrid)",
+    "specsFor": "2016 MDX SH-AWD",
+    "power": {
+      "hp": 290,
+      "note": "At 6,200 rpm, with 267 lb-ft",
+      "src": "https://acuranews.com/en-US/releases/release-97ad21e7cf904818ad72162988d0097f-2016-acura-mdx-specifications-features"
+    },
+    "weight": {
+      "kg": 1903,
+      "lb": 4195,
+      "note": "Curb weight, base SH-AWD car",
+      "src": "https://acuranews.com/en-US/releases/release-97ad21e7cf904818ad72162988d0097f-2016-acura-mdx-specifications-features"
+    },
+    "zero60": {
+      "sec": 5.9,
+      "kind": "tested",
+      "note": "Car and Driver, 2016 SH-AWD with the 9-speed",
+      "src": "https://acuraconnected.com/?p=15091"
+    },
+    "top": {
+      "mph": 113,
+      "kind": "limited",
+      "note": "Governor-limited, in Car and Driver's 2017 SH-AWD test",
+      "src": "https://news.yahoo.com/2017-acura-mdx-sh-awd-172400671.html"
+    },
+    "mpg": {
+      "combined": 21,
+      "city": 18,
+      "hwy": 26,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2016 SH-AWD without idle stop",
+      "src": "https://acuranews.com/en-US/releases/release-470c73acb3da44da9a69822a7128fc6a-2016-acura-pricing-and-epa-data"
+    },
+    "built": {
+      "count": 385539,
+      "approx": true,
+      "note": "US sales in calendar years 2014–2020, not counting the 2014 models sold from June 2013",
+      "src": "https://en.wikipedia.org/wiki/Acura_MDX"
+    },
+    "versions": [
+      {
+        "name": "6-speed, FWD and SH-AWD (2014–2015)",
+        "detail": "The redesign, the first MDX with front-wheel drive. Listed at $42,290 with front-wheel drive and $44,290 with SH-AWD for 2014, about $60,700 and $63,600 in 2026 money",
+        "power": {
+          "hp": 290,
+          "note": "With 267 lb-ft",
+          "src": "https://hondainamerica.com/?p=3051"
+        },
+        "weight": {
+          "kg": 1903,
+          "lb": 4195,
+          "note": "The 2016 SH-AWD figure; no 2014 figure sourced",
+          "src": "https://acuranews.com/en-US/releases/release-97ad21e7cf904818ad72162988d0097f-2016-acura-mdx-specifications-features"
+        },
+        "zero60": {
+          "sec": 6.4,
+          "kind": "tested",
+          "note": "Car and Driver, 2014 SH-AWD with the 6-speed",
+          "src": "https://acuraconnected.com/?p=15091"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 23,
+          "city": 20,
+          "hwy": 28,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2014 front-wheel drive; SH-AWD 18 city, 27 highway, 21 combined",
+          "src": "https://hondainamerica.com/?p=3051"
+        }
+      },
+      {
+        "name": "9-speed, front-wheel drive (2016–2020)",
+        "detail": "The ZF 9-speed and a push-button selector from 2016; the 2017 refresh brought a new face and standard AcuraWatch. Listed at $43,015 for 2016, about $60,700 in 2026 money",
+        "power": {
+          "hp": 290,
+          "note": "With 267 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/release-97ad21e7cf904818ad72162988d0097f-2016-acura-mdx-specifications-features"
+        },
+        "weight": {
+          "kg": 1796,
+          "lb": 3960,
+          "note": "Curb weight, 2016 base car",
+          "src": "https://acuranews.com/en-US/releases/release-97ad21e7cf904818ad72162988d0097f-2016-acura-mdx-specifications-features"
+        },
+        "zero60": {
+          "na": "No instrumented test of a front-drive car found"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 22,
+          "city": 19,
+          "hwy": 27,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2016 without idle stop; 20, 27 and 23 from 2019",
+          "src": "https://acuranews.com/en-US/releases/release-470c73acb3da44da9a69822a7128fc6a-2016-acura-pricing-and-epa-data"
+        }
+      },
+      {
+        "name": "9-speed, SH-AWD (2016–2020)",
+        "detail": "A new twin-clutch SH-AWD from 2016, adding $2,000 and a 5,000-lb tow rating with extra equipment",
+        "power": {
+          "hp": 290,
+          "note": "With 267 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/release-97ad21e7cf904818ad72162988d0097f-2016-acura-mdx-specifications-features"
+        },
+        "weight": {
+          "kg": 1903,
+          "lb": 4195,
+          "note": "Curb weight, 2016 base SH-AWD car",
+          "src": "https://acuranews.com/en-US/releases/release-97ad21e7cf904818ad72162988d0097f-2016-acura-mdx-specifications-features"
+        },
+        "zero60": {
+          "sec": 5.9,
+          "kind": "tested",
+          "note": "Car and Driver, 2016 SH-AWD; a 2017 car ran 6.0",
+          "src": "https://acuraconnected.com/?p=15091"
+        },
+        "top": {
+          "mph": 113,
+          "kind": "limited",
+          "note": "Governor-limited, Car and Driver's 2017 test",
+          "src": "https://news.yahoo.com/2017-acura-mdx-sh-awd-172400671.html"
+        },
+        "mpg": {
+          "combined": 21,
+          "city": 18,
+          "hwy": 26,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2016 without idle stop; 19, 26 and 22 from 2019",
+          "src": "https://acuranews.com/en-US/releases/release-470c73acb3da44da9a69822a7128fc6a-2016-acura-pricing-and-epa-data"
+        }
+      },
+      {
+        "name": "Sport Hybrid (2017–2020)",
+        "detail": "A 3.0-liter V6, a 7-speed dual-clutch and 3 electric motors, 2 of them driving the rear wheels. Launched at $51,960 in 2017, about $70,900 in 2026 money",
+        "power": {
+          "hp": 321,
+          "note": "Combined, with 289 lb-ft",
+          "src": "https://global.honda/newsroom/worldnews/2017/c170316MDX-Sport-Hybrid.html"
+        },
+        "weight": {
+          "kg": 2035,
+          "lb": 4486,
+          "note": "Curb weight, 2020 Sport Hybrid with the Advance Package",
+          "src": "https://acuranews.com/en-US/releases/release-e0b3cdc7ecb1fe6243376f46b00019b7-2020-acura-mdx-specifications"
+        },
+        "zero60": {
+          "sec": 5.7,
+          "kind": "tested",
+          "note": "Car and Driver's test, as reported by Motorway America",
+          "src": "https://www.motorwayamerica.com/review/acura-mdx-sport-hybrid-%E2%80%94-no-compromises"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 27,
+          "city": 26,
+          "hwy": 27,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, every year 2017–2020",
+          "src": "https://acuranews.com/en-US/releases/release-e0b3cdc7ecb1fe6243376f46b0002508-2020-acura-mdx-mdx-sport-hybrid-pricing-and-epa-data"
+        }
+      },
+      {
+        "name": "A-Spec (2019–2020)",
+        "detail": "SH-AWD only, with 20-inch wheels, its own front fascia and red or black leather and Alcantara. Listed at $54,800 for 2019, about $73,000 in 2026 money",
+        "power": {
+          "hp": 290,
+          "note": "With 267 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/release-e0b3cdc7ecb1fe6243376f46b00019b7-2020-acura-mdx-specifications"
+        },
+        "weight": {
+          "kg": 1939,
+          "lb": 4275,
+          "note": "Curb weight",
+          "src": "https://acuranews.com/en-US/releases/release-e0b3cdc7ecb1fe6243376f46b00019b7-2020-acura-mdx-specifications"
+        },
+        "zero60": {
+          "na": "No Car and Driver test found; MotorWeek recorded 5.9 and Motor Trend 6.3"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 21,
+          "city": 19,
+          "hwy": 25,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2019",
+          "src": "https://acuranews.com/en-US/releases/release-eded856ba0a54430b87d39d873439d96-2019-acura-mdx-pricing-and-epa-data"
+        }
+      },
+      {
+        "name": "PMC Edition (2020)",
+        "detail": "330 numbered cars, hand-assembled at the Performance Manufacturing Center in Marysville, Ohio, in Valencia Red Pearl. $63,745 including destination, about $83,400 in 2026 money",
+        "power": {
+          "hp": 290,
+          "note": "With 267 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/handcrafted-2020-acura-mdx-pmc-edition-now-available"
+        },
+        "weight": {
+          "kg": 1952,
+          "lb": 4303,
+          "note": "The 2020 Advance SH-AWD figure; the PMC combined the Advance and A-Spec equipment",
+          "src": "https://acuranews.com/en-US/releases/release-e0b3cdc7ecb1fe6243376f46b00019b7-2020-acura-mdx-specifications"
+        },
+        "zero60": {
+          "na": "No instrumented test found"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "na": "Not rated in Acura's 2020 pricing release"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Acura MDX (second generation)",
+      "id": "acura-mdx-2nd-gen"
+    },
+    "successor": {
+      "name": "Acura MDX (fourth generation)",
+      "id": "acura-mdx-4th-gen"
+    },
+    "quick": "The MDX that added front-wheel drive, a 9-speed and the 3-motor Sport Hybrid: lighter, quicker and more efficient than before, and the best-selling generation yet.",
+    "story": [
+      "The third MDX went on sale on June 20, 2013, as a 2014 model, built in Lincoln, Alabama. It was a clean-sheet design that shed more than 275 lb, with a direct-injected 290-hp 3.5-liter V6 and, for the first time, a front-wheel-drive version, which made the base price $42,290, about $60,700 in 2026 money, $990 less than the year before. The 2016 model year brought a ZF 9-speed automatic and a new twin-clutch SH-AWD, and Car and Driver timed one at 5.9 seconds to 60 mph.",
+      "In 2017 Honda moved MDX production to East Liberty, Ohio, and the refresh that year brought a new grille, standard AcuraWatch and the Sport Hybrid, with 321 hp and 27 mpg. The A-Spec followed for 2019 and the 330-car PMC Edition for 2020, the last year before Acura skipped 2021. The silver MDX in the photo is from before the 2017 refresh."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Acura",
+      "caption": "A third-generation Acura MDX from before the 2017 refresh"
+    },
+    "guide": {
+      "url": "/fitdrive/guides/acura-mdx/",
+      "title": "The Acura MDX Buyer's Guide",
+      "blurb": "Every 2016 to 2026 US MDX, the V6, the Sport Hybrid and the Type S, trims and prices, space and towing, the recalls and what to check."
+    },
+    "match": []
+  },
+  {
+    "id": "acura-mdx-4th-gen",
+    "family": {
+      "id": "acura-mdx",
+      "name": "Acura MDX"
+    },
     "name": "Acura MDX (fourth generation)",
     "aka": [
       "MDX Type S",
@@ -80598,31 +81345,34 @@ const CARS = [
     "make": "Acura",
     "maker": "Honda (East Liberty, Ohio)",
     "country": "Japan / United States",
-    "years": "2021–present",
-    "start": 2021,
+    "years": "2022–present",
+    "start": 2022,
     "end": null,
-    "shop": null,
+    "shop": {
+      "cargurus": "d16",
+      "model": "MDX"
+    },
     "body": "4-door 3-row luxury SUV",
     "engine": "3.5-liter V6 or 3.0-liter turbo V6 (Type S)",
     "drive": "Front-wheel drive or all-wheel drive",
     "gearbox": "10-speed automatic",
-    "specsFor": "2026 MDX AWD with Advance Package, 3.5 V6",
+    "specsFor": "2026 MDX SH-AWD with the Advance Package, 3.5 V6",
     "power": {
       "hp": 290,
       "note": "With 267 lb-ft",
-      "src": "https://www.edmunds.com/acura/mdx/2026/features-specs/"
+      "src": "https://acuranews.com/en-US/releases/release-3218246f2a30245c9ce289ef6e0e0cbc-2025-acura-mdx-specifications-features"
     },
     "weight": {
       "kg": 2061,
       "lb": 4544,
-      "note": "Curb, AWD with Advance Package",
-      "src": "https://www.edmunds.com/acura/mdx/2026/features-specs/"
+      "note": "Curb weight, SH-AWD with the Advance Package",
+      "src": "https://acuranews.com/en-US/releases/release-3218246f2a30245c9ce289ef6e0e0cbc-2025-acura-mdx-specifications-features"
     },
     "zero60": {
-     "sec": 6.0,
-     "kind": "tested",
-     "note": "MDX A-Spec SH-AWD, 3.5 V6 and the 10-speed. Quarter mile 14.7 sec; a 2025 test recorded 7.6 and the Type S runs 5.4",
-     "src": "https://www.zeroto60times.com/2020s-car-0-60-specs/"
+      "sec": 6.4,
+      "kind": "tested",
+      "note": "Car and Driver, 2022 SH-AWD A-Spec; MotorWeek also recorded 6.4",
+      "src": "https://autos.yahoo.com/2022-acura-mdx-sh-awd-150000858.html"
     },
     "top": {
       "na": "Acura hasn't published one"
@@ -80633,56 +81383,136 @@ const CARS = [
       "hwy": 25,
       "unit": "mpg",
       "kind": "epa",
-      "note": "EPA, 2026 AWD with Advance Package (via Edmunds)",
-      "src": "https://www.edmunds.com/acura/mdx/2026/features-specs/"
+      "note": "EPA, 2026 SH-AWD",
+      "src": "https://acuranews.com/en-US/releases/release-3218246f2a30245c9ce289ef6e0df8aa-2026-acura-mdx-pricing-epa-ratings"
     },
     "built": {
       "count": 255653,
-      "approx": false,
-      "note": "US sales, 2021–2025",
+      "approx": true,
+      "note": "US sales in calendar years 2021–2025",
       "src": "https://en.wikipedia.org/wiki/Acura_MDX"
     },
     "versions": [
-     {
-      "name": "3.5 V6",
-      "detail": "From $51,800"
-     },
-     {
-      "name": "Type S",
-      "detail": "A 3.0-liter turbo V6, Brembo front brakes and all-wheel drive; $75,850 with the Advance Package",
-      "power": {
-       "na": "No separate output figure sourced for this version"
+      {
+        "name": "3.5 V6, front-wheel drive",
+        "detail": "Base and Technology grades. Launched at $46,900 for 2022, about $60,600 in 2026 money; $51,800 for 2026",
+        "power": {
+          "hp": 290,
+          "note": "With 267 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/release-3218246f2a30245c9ce289ef6e0e0cbc-2025-acura-mdx-specifications-features"
+        },
+        "weight": {
+          "kg": 1936,
+          "lb": 4268,
+          "note": "Curb weight, 2026 base car",
+          "src": "https://acuranews.com/en-US/releases/release-3218246f2a30245c9ce289ef6e0e0cbc-2025-acura-mdx-specifications-features"
+        },
+        "zero60": {
+          "na": "No instrumented test of a front-drive car found"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 22,
+          "city": 19,
+          "hwy": 26,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2022–2026",
+          "src": "https://acuranews.com/en-US/releases/release-3218246f2a30245c9ce289ef6e0df8aa-2026-acura-mdx-pricing-epa-ratings"
+        }
       },
-      "weight": {
-       "kg": 2061,
-       "lb": 4544,
-       "note": "The published figure is for the body; no separate figure by version",
-       "src": "https://www.edmunds.com/acura/mdx/2026/features-specs/"
+      {
+        "name": "3.5 V6, SH-AWD",
+        "detail": "Base, Technology, A-Spec, Advance and, from 2025, A-Spec with Advance. $54,000 to $68,900 for 2026",
+        "power": {
+          "hp": 290,
+          "note": "With 267 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/release-3218246f2a30245c9ce289ef6e0e0cbc-2025-acura-mdx-specifications-features"
+        },
+        "weight": {
+          "kg": 2046,
+          "lb": 4510,
+          "note": "Curb weight, 2026 base SH-AWD car",
+          "src": "https://acuranews.com/en-US/releases/release-3218246f2a30245c9ce289ef6e0e0cbc-2025-acura-mdx-specifications-features"
+        },
+        "zero60": {
+          "sec": 6.4,
+          "kind": "tested",
+          "note": "Car and Driver, 2022 SH-AWD A-Spec",
+          "src": "https://autos.yahoo.com/2022-acura-mdx-sh-awd-150000858.html"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 21,
+          "city": 19,
+          "hwy": 25,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2022–2026",
+          "src": "https://acuranews.com/en-US/releases/release-3218246f2a30245c9ce289ef6e0df8aa-2026-acura-mdx-pricing-epa-ratings"
+        }
       },
-      "zero60": {
-       "na": "No instrumented test sourced for this version"
-      },
-      "mpg": {
-       "na": "No EPA rating sourced for this version"
+      {
+        "name": "Type S",
+        "detail": "A 3.0-liter turbo V6, air suspension, Brembo front brakes and SH-AWD. Launched at $66,700 for 2022, about $82,300 in 2026 money; Advance-only from 2025, at $75,850 for 2026",
+        "power": {
+          "hp": 355,
+          "note": "At 5,500 rpm, with 354 lb-ft from 1,400 rpm",
+          "src": "https://acuranews.com/en-US/releases/2022-acura-mdx-type-s-press-kit"
+        },
+        "weight": {
+          "kg": 2166,
+          "lb": 4776,
+          "note": "Curb weight, 2026 Type S with the Advance Package",
+          "src": "https://acuranews.com/en-US/releases/release-3218246f2a30245c9ce289ef6e0e0cbc-2025-acura-mdx-specifications-features"
+        },
+        "zero60": {
+          "sec": 5.5,
+          "kind": "tested",
+          "note": "Car and Driver, 2022 Type S with the Advance Package",
+          "src": "https://www.caranddriver.com/reviews/a39361208/2022-acura-mdx-type-s-drive/"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 19,
+          "city": 17,
+          "hwy": 21,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2022–2026",
+          "src": "https://acuranews.com/en-US/releases/release-3218246f2a30245c9ce289ef6e0df8aa-2026-acura-mdx-pricing-epa-ratings"
+        }
       }
-     }
     ],
     "predecessor": {
       "name": "Acura MDX (third generation)",
-      "id": null
+      "id": "acura-mdx-3rd-gen"
     },
     "successor": null,
-    "quick": "The fourth-generation MDX, Acura's Ohio-built 3-row SUV since 2021, with a 290-hp V6 and a 10-speed automatic, or a turbo V6 in the Type S.",
+    "quick": "The fourth-generation MDX, built in Ohio since its 2022 model year, with a 290-hp V6 and a 10-speed automatic, or a 355-hp turbo V6 and air suspension in the Type S.",
     "story": [
-      "The MDX arrived on October 5, 2000, as a 2001 model, replacing the SLX. The fourth generation was previewed by a prototype on October 14, 2020, and went on sale on February 2, 2021, built in East Liberty, Ohio. It has a 290-hp, 3.5-liter V6 with a 10-speed automatic, and the Type S adds a 3.0-liter turbo V6, Brembo front brakes and standard all-wheel drive.",
-      "A facelift was revealed on April 9, 2024, for the 2025 model year, with the powertrains unchanged. US sales were 41,460 in 2025. A 2026 MDX starts at $51,800, and a Type S with the Advance Package at $75,850. The silver MDX in the photo sat on Acura's stand at the 2026 Los Angeles Auto Show."
+      "The fourth-generation MDX went on sale on February 2, 2021, as a 2022 model, after Acura skipped the 2021 model year. It's built in East Liberty, Ohio, on the most rigid SUV platform Acura had made, with double-wishbone front suspension, a 290-hp 3.5-liter V6 and a 10-speed automatic. It started at $46,900, about $60,600 in 2026 money. The Type S followed in the late summer of 2021, with a 355-hp 3.0-liter turbo V6, Brembo front brakes and Acura's first air suspension.",
+      "A facelift for the 2025 model year replaced the touchpad with a 12.3-inch touchscreen and Google built-in and added Bang & Olufsen audio, with the powertrains unchanged. US sales were 41,460 in 2025. The silver MDX in the photo sat on Acura's stand at the 2026 Los Angeles Auto Show."
     ],
     "articles": [],
     "photo": {
       "credit": "Carveyance",
       "caption": "A silver MDX at the 2026 Los Angeles Auto Show"
     },
-    "match": []
+    "match": [
+      "Acura MDX"
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/acura-mdx/",
+      "title": "The Acura MDX Buyer's Guide",
+      "blurb": "Every 2016 to 2026 US MDX, the V6, the Sport Hybrid and the Type S, trims and prices, space and towing, the recalls and what to check."
+    }
   },
   {
     "id": "acura-adx",

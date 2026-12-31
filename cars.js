@@ -41811,6 +41811,382 @@ const CARS = [
     ]
   },
   {
+    "id": "acura-zdx-2nd-gen",
+    "family": {
+      "id": "acura-zdx",
+      "name": "Acura ZDX"
+    },
+    "name": "Acura ZDX (second generation)",
+    "aka": [
+      "2024 ZDX",
+      "ZDX A-Spec",
+      "ZDX Type S"
+    ],
+    "make": "Acura",
+    "maker": "General Motors (Spring Hill, Tennessee), for Acura",
+    "country": "USA",
+    "years": "2024",
+    "start": 2024,
+    "end": 2024,
+    "shop": {
+      "cargurus": "d2065",
+      "model": "ZDX"
+    },
+    "body": "Midsize electric SUV",
+    "engine": "Battery-electric: 1 motor (RWD) or 2 motors (AWD), 102-kWh battery",
+    "drive": "Rear-wheel drive or all-wheel drive",
+    "gearbox": "Single-speed",
+    "specsFor": "2024 ZDX A-Spec, all-wheel drive, US market (MotorTrend test)",
+    "power": {
+      "hp": 490,
+      "note": "2 motors, 437 lb-ft",
+      "src": "https://acuranews.com/en-US/releases/release-50763955e7ef98f595b7e8fb0e005c30-2024-acura-zdx-zdx-type-s-specifications-features"
+    },
+    "weight": {
+      "kg": 2678,
+      "lb": 5904,
+      "note": "Curb weight, A-Spec AWD",
+      "src": "https://acuranews.com/en-US/releases/release-50763955e7ef98f595b7e8fb0e005c30-2024-acura-zdx-zdx-type-s-specifications-features"
+    },
+    "zero60": {
+      "sec": 5.4,
+      "kind": "tested",
+      "note": "MotorTrend test; Consumer Reports measured 5.7 sec",
+      "src": "https://www.0-60specs.com/acura/zdx-0-60-times"
+    },
+    "top": {
+      "na": "Acura published no top speed"
+    },
+    "mpg": {
+      "combined": 87,
+      "city": 94,
+      "hwy": 80,
+      "unit": "MPGe",
+      "kind": "epa",
+      "note": "EPA combined, A-Spec AWD; 304-mile range",
+      "src": "https://www.fueleconomy.gov/feg/noframes/47808.shtml"
+    },
+    "built": {
+      "count": 19509,
+      "approx": true,
+      "note": "Sold in the US, 2024 to November 2026; production ended in September 2025",
+      "src": "https://www.goodcarbadcar.net/acura-zdx-sales-figures/"
+    },
+    "versions": [
+      {
+        "name": "A-Spec, all-wheel drive",
+        "detail": "2 motors and 304 miles of EPA range. $68,500 before destination at launch, about $73,000 in 2026 money",
+        "power": {
+          "hp": 490,
+          "note": "437 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/release-50763955e7ef98f595b7e8fb0e005c30-2024-acura-zdx-zdx-type-s-specifications-features"
+        },
+        "weight": {
+          "kg": 2678,
+          "lb": 5904,
+          "note": "Curb weight",
+          "src": "https://acuranews.com/en-US/releases/release-50763955e7ef98f595b7e8fb0e005c30-2024-acura-zdx-zdx-type-s-specifications-features"
+        },
+        "zero60": {
+          "sec": 5.4,
+          "kind": "tested",
+          "note": "MotorTrend test; Consumer Reports measured 5.7 sec",
+          "src": "https://www.0-60specs.com/acura/zdx-0-60-times"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 87,
+          "city": 94,
+          "hwy": 80,
+          "unit": "MPGe",
+          "kind": "epa",
+          "note": "EPA combined; 304-mile range",
+          "src": "https://www.fueleconomy.gov/feg/noframes/47808.shtml"
+        }
+      },
+      {
+        "name": "Type S with Performance Wheel and Tire",
+        "detail": "The Type S on summer performance tires. $74,500, about $79,400 in 2026 money",
+        "power": {
+          "hp": 499,
+          "note": "544 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/release-50763955e7ef98f595b7e8fb0e005c30-2024-acura-zdx-zdx-type-s-specifications-features"
+        },
+        "weight": {
+          "kg": 2745,
+          "lb": 6052,
+          "note": "Curb weight; Car and Driver's test car weighed 5,938 lb",
+          "src": "https://acuranews.com/en-US/releases/release-50763955e7ef98f595b7e8fb0e005c30-2024-acura-zdx-zdx-type-s-specifications-features"
+        },
+        "zero60": {
+          "sec": 4.3,
+          "kind": "tested",
+          "note": "Car and Driver test; MotorTrend recorded 4.2 sec",
+          "src": "https://www.0-60specs.com/acura/zdx-0-60-times"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 78,
+          "city": 83,
+          "hwy": 74,
+          "unit": "MPGe",
+          "kind": "epa",
+          "note": "EPA combined rating for the Type S; 278-mile range",
+          "src": "https://www.fueleconomy.gov/feg/noframes/48781.shtml"
+        }
+      },
+      {
+        "name": "Type S",
+        "detail": "Adaptive air suspension, Brembo front brakes, 22-inch wheels and Hands Free Cruise. $73,500, about $78,400 in 2026 money",
+        "power": {
+          "hp": 499,
+          "note": "544 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/release-50763955e7ef98f595b7e8fb0e005c30-2024-acura-zdx-zdx-type-s-specifications-features"
+        },
+        "weight": {
+          "kg": 2745,
+          "lb": 6052,
+          "note": "Curb weight",
+          "src": "https://acuranews.com/en-US/releases/release-50763955e7ef98f595b7e8fb0e005c30-2024-acura-zdx-zdx-type-s-specifications-features"
+        },
+        "zero60": {
+          "sec": 4.5,
+          "kind": "tested",
+          "note": "MotorWeek test, standard all-season tires",
+          "src": "https://www.0-60specs.com/acura/zdx-0-60-times"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 78,
+          "city": 83,
+          "hwy": 74,
+          "unit": "MPGe",
+          "kind": "epa",
+          "note": "EPA combined; 278-mile range",
+          "src": "https://www.fueleconomy.gov/feg/noframes/48781.shtml"
+        }
+      },
+      {
+        "name": "A-Spec, rear-wheel drive",
+        "detail": "1 motor and the longest range, 313 miles. $64,500, about $68,800 in 2026 money",
+        "power": {
+          "hp": 358,
+          "note": "324 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/release-50763955e7ef98f595b7e8fb0e005c30-2024-acura-zdx-zdx-type-s-specifications-features"
+        },
+        "weight": {
+          "kg": 2459,
+          "lb": 5421,
+          "note": "Curb weight",
+          "src": "https://acuranews.com/en-US/releases/release-50763955e7ef98f595b7e8fb0e005c30-2024-acura-zdx-zdx-type-s-specifications-features"
+        },
+        "zero60": {
+          "sec": 5.8,
+          "kind": "estimated",
+          "note": "Estimate published by GreenCarsCompare; no instrumented test of a rear-drive car found",
+          "src": "https://greencarscompare.com/car/acura-zdx-a-spec-rwd-2024/faq/"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 90,
+          "city": 96,
+          "hwy": 83,
+          "unit": "MPGe",
+          "kind": "epa",
+          "note": "EPA combined; 313-mile range",
+          "src": "https://www.fueleconomy.gov/feg/noframes/47809.shtml"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Acura ZDX (first generation)",
+      "id": "acura-zdx-1st-gen"
+    },
+    "successor": null,
+    "quick": "Acura's first electric car, built by GM in Tennessee on the Cadillac Lyriq's platform: up to 499 hp and 313 miles of range, and gone after one model year.",
+    "story": [
+      "Acura revealed the electric ZDX at Monterey Car Week in August 2023 as the start of its electric era. Acura's Los Angeles studio styled it and Acura tuned it, but GM built it at Spring Hill, Tennessee, on the Ultium platform it shares with the Cadillac Lyriq, Chevrolet Blazer EV and Honda Prologue. The A-Spec came with one motor and rear-wheel drive or 2 motors and all-wheel drive, and the 499-hp Type S added air suspension and Brembo brakes. Prices started at $64,500 before destination, about $68,800 in today's money.",
+      "It went on sale in May 2024 and, helped by big discounts, sold 7,391 in 2024 and 12,005 in 2025. Acura planned a 2026 model, but in September 2025 it confirmed production had already ended, so every electric ZDX is a 2024. Recalls cover the all-wheel-drive cars' brake software, stabilizer bracket bolts and the rear camera. The car in the photo is a 2024 ZDX Type S."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Acura",
+      "caption": "A 2024 Acura ZDX Type S"
+    },
+    "guide": {
+      "url": "/fitdrive/guides/acura-zdx/",
+      "title": "The Acura ZDX Buyer's Guide",
+      "blurb": "The 2024 electric ZDX: the A-Spec with rear- or all-wheel drive, the Type S, range and charging, all 6 recalls, used values and what to check."
+    },
+    "match": [
+      "Acura ZDX EV",
+      "2024 Acura ZDX",
+      "ZDX A-Spec",
+      "ZDX Type S",
+      "electric ZDX"
+    ]
+  },
+  {
+    "id": "acura-zdx-1st-gen",
+    "family": {
+      "id": "acura-zdx",
+      "name": "Acura ZDX"
+    },
+    "name": "Acura ZDX (first generation)",
+    "aka": [
+      "ZDX Technology Package",
+      "ZDX Advance Package",
+      "YB1"
+    ],
+    "make": "Acura",
+    "maker": "Honda (Alliston, Ontario)",
+    "country": "Canada",
+    "years": "2010–2013",
+    "start": 2010,
+    "end": 2013,
+    "body": "5-door coupe-style crossover",
+    "engine": "3.7-liter V6",
+    "drive": "All-wheel drive (SH-AWD)",
+    "gearbox": "6-speed automatic",
+    "specsFor": "2010 ZDX with Advance Package (Car and Driver test)",
+    "power": {
+      "hp": 300,
+      "note": "At 6,300 rpm, with 270 lb-ft",
+      "src": "https://hondanews.com/en-US/releases/release-f5fd245b002706792aff59004c34bb15-2010-acura-zdx-specifications"
+    },
+    "weight": {
+      "kg": 2024,
+      "lb": 4462,
+      "note": "Curb weight, Advance Package",
+      "src": "https://hondanews.com/en-US/releases/release-f5fd245b002706792aff59004c34bb15-2010-acura-zdx-specifications"
+    },
+    "zero60": {
+      "sec": 6.4,
+      "kind": "tested",
+      "note": "Car and Driver test; MotorTrend recorded 6.5 and 6.8 sec",
+      "src": "https://www.0-60specs.com/acura/zdx-0-60-times"
+    },
+    "top": {
+      "na": "Acura published no top speed"
+    },
+    "mpg": {
+      "combined": 19,
+      "city": 16,
+      "hwy": 23,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA combined",
+      "src": "https://www.edmunds.com/acura/zdx/2010/st-101162013/features-specs"
+    },
+    "built": {
+      "count": 7191,
+      "approx": true,
+      "note": "Built and sold in North America; 6,118 were sold in the US",
+      "src": "https://en.wikipedia.org/wiki/Acura_ZDX"
+    },
+    "versions": [
+      {
+        "name": "Advance Package (2010–2012)",
+        "detail": "Adds adaptive cruise control, adjustable suspension, ventilated front seats and blind-spot warning. $56,045 at launch, about $87,400 in 2026 money. The single 2013 trim, at $50,920, carried most of this equipment",
+        "power": {
+          "hp": 300,
+          "note": "270 lb-ft",
+          "src": "https://hondanews.com/en-US/releases/release-f5fd245b002706792aff59004c34bb15-2010-acura-zdx-specifications"
+        },
+        "weight": {
+          "kg": 2024,
+          "lb": 4462,
+          "note": "Curb weight",
+          "src": "https://hondanews.com/en-US/releases/release-f5fd245b002706792aff59004c34bb15-2010-acura-zdx-specifications"
+        },
+        "zero60": {
+          "sec": 6.4,
+          "kind": "tested",
+          "note": "Car and Driver test",
+          "src": "https://www.0-60specs.com/acura/zdx-0-60-times"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 19,
+          "city": 16,
+          "hwy": 23,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA combined",
+          "src": "https://www.edmunds.com/acura/zdx/2010/st-101162013/features-specs"
+        }
+      },
+      {
+        "name": "Base and Technology Package (2010–2012)",
+        "detail": "The Technology Package added navigation and an ELS surround-sound stereo. $45,495 at launch, about $70,900 in 2026 money; $49,995 with the Technology Package",
+        "power": {
+          "hp": 300,
+          "note": "270 lb-ft",
+          "src": "https://hondanews.com/en-US/releases/release-f5fd245b002706792aff59004c34bb15-2010-acura-zdx-specifications"
+        },
+        "weight": {
+          "kg": 2007,
+          "lb": 4424,
+          "note": "Curb weight, base car; 4,431 lb with the Technology Package",
+          "src": "https://hondanews.com/en-US/releases/release-f5fd245b002706792aff59004c34bb15-2010-acura-zdx-specifications"
+        },
+        "zero60": {
+          "sec": 6.5,
+          "kind": "tested",
+          "note": "MotorWeek test, trim not stated",
+          "src": "https://www.motorweek.org/reviews/road_tests/2010_acura_zdx/"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 19,
+          "city": 16,
+          "hwy": 23,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA combined",
+          "src": "https://www.edmunds.com/acura/zdx/2010/st-101162013/features-specs"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": {
+      "name": "Acura ZDX (second generation)",
+      "id": "acura-zdx-2nd-gen"
+    },
+    "quick": "The first Acura designed start to finish in its California studio: a 300-hp coupe-shaped crossover on the MDX's platform that found only 6,118 US buyers.",
+    "story": [
+      "The first ZDX made its debut at the New York auto show in April 2009 as a 2010 model, and it was the first car designed entirely at Acura's new studio in Southern California. Underneath, it was an MDX, with the 300-hp 3.7-liter V6, SH-AWD and Acura's first 6-speed automatic, but its sloping roof made it a 4-door coupe in all but name. It was engineered in Ohio and built in Alliston, Ontario, and prices started at $45,495, about $70,900 in today's money.",
+      "Buyers struggled with the idea of a 5-seat SUV shaped like a coupe, with a 1,500-lb towing limit, and US sales peaked at 3,259 in 2010. A 2013 update brought a new grille and forward collision and lane departure warnings in a single trim at $50,920, the highest starting price of any Acura at the time. Production ended early in 2013, when the MDX moved to Alabama. The car in the photo is a 2010 ZDX."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Acura",
+      "caption": "A 2010 Acura ZDX"
+    },
+    "guide": {
+      "url": "/fitdrive/guides/acura-zdx/",
+      "title": "The Acura ZDX Buyer's Guide",
+      "blurb": "The 2024 electric ZDX: the A-Spec with rear- or all-wheel drive, the Type S, range and charging, all 6 recalls, used values and what to check."
+    },
+    "match": [
+      "2010 Acura ZDX",
+      "2013 Acura ZDX",
+      "Acura ZDX V6"
+    ]
+  },
+  {
     "id": "nissan-240sx-s13",
     "name": "Nissan 240SX (S13)",
     "family": {

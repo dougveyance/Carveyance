@@ -1,0 +1,563 @@
+{
+ "id": "acura-zdx",
+ "make": "Acura",
+ "model": "ZDX",
+ "years": "2024",
+ "byline": "Douglas James",
+ "published": "2026-12-31",
+ "updated": "2026-12-31",
+ "cars": [
+  "acura-zdx-2nd-gen",
+  "acura-zdx-1st-gen"
+ ],
+ "shop": {
+  "cargurus": "d2065",
+  "model": "ZDX"
+ },
+ "chapters": [
+  "a-spec",
+  "type-s",
+  "years-and-trims",
+  "living-with-it",
+  "recalls-and-checklist"
+ ],
+ "series": {
+  "p10": {
+   "name": "2010 ZDX",
+   "color": "#7fa6c2"
+  },
+  "p13": {
+   "name": "2013 ZDX",
+   "color": "#7fa6c2"
+  },
+  "pr": {
+   "name": "2024 A-Spec RWD",
+   "color": "#2E6E96"
+  },
+  "pa": {
+   "name": "2024 A-Spec AWD",
+   "color": "#2E6E96"
+  },
+  "pt": {
+   "name": "2024 Type S",
+   "color": "#e05c2a"
+  },
+  "pp": {
+   "name": "2024 Type S, performance tires",
+   "color": "#e05c2a"
+  },
+  "s10": {
+   "name": "2010",
+   "color": "#7fa6c2"
+  },
+  "s11": {
+   "name": "2011",
+   "color": "#7fa6c2"
+  },
+  "s12": {
+   "name": "2012",
+   "color": "#7fa6c2"
+  },
+  "s13": {
+   "name": "2013",
+   "color": "#7fa6c2"
+  },
+  "s24": {
+   "name": "2024",
+   "color": "#2E6E96"
+  },
+  "s25": {
+   "name": "2025",
+   "color": "#2E6E96"
+  },
+  "lmdx": {
+   "name": "MDX",
+   "color": "#9aa5b1"
+  },
+  "lrdx": {
+   "name": "RDX",
+   "color": "#9aa5b1"
+  },
+  "lint": {
+   "name": "Integra",
+   "color": "#9aa5b1"
+  },
+  "ladx": {
+   "name": "ADX",
+   "color": "#9aa5b1"
+  },
+  "lzdx": {
+   "name": "ZDX",
+   "color": "#e05c2a"
+  },
+  "ltlx": {
+   "name": "TLX",
+   "color": "#9aa5b1"
+  },
+  "rr": {
+   "name": "A-Spec RWD",
+   "color": "#2E6E96"
+  },
+  "ra": {
+   "name": "A-Spec AWD",
+   "color": "#2E6E96"
+  },
+  "rt": {
+   "name": "Type S",
+   "color": "#e05c2a"
+  },
+  "t1": {
+   "name": "Type S, performance tires (MotorTrend)",
+   "color": "#e05c2a"
+  },
+  "t2": {
+   "name": "Type S, performance tires (Car and Driver)",
+   "color": "#e05c2a"
+  },
+  "t3": {
+   "name": "Type S (MotorWeek)",
+   "color": "#e05c2a"
+  },
+  "t4": {
+   "name": "A-Spec AWD (MotorTrend)",
+   "color": "#2E6E96"
+  },
+  "c1": {
+   "name": "A-Spec RWD",
+   "color": "#2E6E96"
+  },
+  "c2": {
+   "name": "A-Spec AWD",
+   "color": "#2E6E96"
+  },
+  "c3": {
+   "name": "Type S",
+   "color": "#e05c2a"
+  },
+  "u1": {
+   "name": "A-Spec, new",
+   "color": "#7fa6c2"
+  },
+  "u2": {
+   "name": "A-Spec, KBB now",
+   "color": "#2E6E96"
+  },
+  "u3": {
+   "name": "Type S, new",
+   "color": "#7fa6c2"
+  },
+  "u4": {
+   "name": "Type S, KBB now",
+   "color": "#e05c2a"
+  }
+ },
+ "charts": {
+  "price": {
+   "n": 1,
+   "title": "What a new ZDX cost, in 2026 dollars",
+   "sub": "Each version's starting price before destination, converted to 2026 dollars from the year the price was announced, with the original price in parentheses. The first ZDX is included for comparison.",
+   "source": "Acura pricing releases; Cars.com; Autoblog; US CPI",
+   "bars": [
+    [
+     "p10",
+     70900,
+     "$70,900 ($45,495 then)"
+    ],
+    [
+     "p13",
+     74200,
+     "$74,200 ($50,920 then)"
+    ],
+    [
+     "pr",
+     68800,
+     "$68,800 ($64,500 then)"
+    ],
+    [
+     "pa",
+     73000,
+     "$73,000 ($68,500 then)"
+    ],
+    [
+     "pt",
+     78400,
+     "$78,400 ($73,500 then)"
+    ],
+    [
+     "pp",
+     79400,
+     "$79,400 ($74,500 then)"
+    ]
+   ]
+  },
+  "sales": {
+   "n": 2,
+   "title": "US sales of the ZDX, by calendar year",
+   "sub": "The gasoline ZDX of 2010–2013 against the electric ZDX of 2024–2025. The electric car sold more in 2025 alone than the first ZDX did in its whole life.",
+   "source": "GoodCarBadCar; Acura",
+   "bars": [
+    [
+     "s10",
+     3259,
+     "3,259"
+    ],
+    [
+     "s11",
+     1564,
+     "1,564"
+    ],
+    [
+     "s12",
+     775,
+     "775"
+    ],
+    [
+     "s13",
+     361,
+     "361"
+    ],
+    [
+     "s24",
+     7391,
+     "7,391"
+    ],
+    [
+     "s25",
+     12005,
+     "12,005"
+    ]
+   ]
+  },
+  "range": {
+   "n": 3,
+   "title": "EPA range of each ZDX",
+   "sub": "EPA combined range on a full charge, with the combined efficiency rating. All 3 use the same 102-kWh battery.",
+   "source": "EPA; Acura",
+   "bars": [
+    [
+     "rr",
+     313,
+     "313 miles · 90 MPGe"
+    ],
+    [
+     "ra",
+     304,
+     "304 miles · 87 MPGe"
+    ],
+    [
+     "rt",
+     278,
+     "278 miles · 78 MPGe"
+    ]
+   ]
+  },
+  "tests": {
+   "n": 4,
+   "title": "0–60 mph, as tested",
+   "sub": "Instrumented tests by 3 magazines. Lower is quicker. No instrumented test of the rear-drive A-Spec has been published.",
+   "source": "MotorTrend, Car and Driver and MotorWeek, via 0-60specs",
+   "bars": [
+    [
+     "t1",
+     4.2,
+     "4.2 sec"
+    ],
+    [
+     "t2",
+     4.3,
+     "4.3 sec"
+    ],
+    [
+     "t3",
+     4.5,
+     "4.5 sec"
+    ],
+    [
+     "t4",
+     5.4,
+     "5.4 sec"
+    ]
+   ]
+  },
+  "lineup": {
+   "n": 5,
+   "title": "Acura US sales by model, 2025",
+   "sub": "In its last year of production, the ZDX outsold the TLX and made up about 9% of all Acuras sold in the US.",
+   "source": "Acura",
+   "bars": [
+    [
+     "lmdx",
+     41460,
+     "41,460"
+    ],
+    [
+     "lrdx",
+     31627,
+     "31,627"
+    ],
+    [
+     "lint",
+     20178,
+     "20,178"
+    ],
+    [
+     "ladx",
+     20133,
+     "20,133"
+    ],
+    [
+     "lzdx",
+     12005,
+     "12,005"
+    ],
+    [
+     "ltlx",
+     8030,
+     "8,030"
+    ]
+   ]
+  },
+  "charge": {
+   "n": 6,
+   "title": "Miles added in 10 minutes of DC fast charging",
+   "sub": "Acura's figures at a charger delivering up to 190 kW, under ideal conditions. A warm battery and a low starting charge give the best results.",
+   "source": "Acura",
+   "bars": [
+    [
+     "c1",
+     81,
+     "81 miles"
+    ],
+    [
+     "c2",
+     79,
+     "79 miles"
+    ],
+    [
+     "c3",
+     72,
+     "72 miles"
+    ]
+   ]
+  },
+  "used": {
+   "n": 7,
+   "title": "What a ZDX cost new, and what it's worth now",
+   "sub": "Original sticker price including the $1,350 destination charge, against Kelley Blue Book's national fair purchase price in December 2026. KBB doesn't split the A-Spec by drivetrain, so its new price is the rear-drive car's.",
+   "source": "Kelley Blue Book, December 2026",
+   "bars": [
+    [
+     "u1",
+     65850,
+     "$65,850 new"
+    ],
+    [
+     "u2",
+     30700,
+     "$30,700 now"
+    ],
+    [
+     "u3",
+     74850,
+     "$74,850 new"
+    ],
+    [
+     "u4",
+     37400,
+     "$37,400 now"
+    ]
+   ]
+  }
+ },
+ "photos": {
+  "hub-hero": {
+   "credit": "Acura",
+   "alt": "A blue 2024 Acura ZDX Type S driving past a curved glass building",
+   "caption": "A 2024 ZDX Type S in Double Apex Blue Pearl"
+  },
+  "hub-studio": {
+   "credit": "Acura",
+   "alt": "A gold 2024 Acura ZDX Type S in a studio lit in orange",
+   "caption": "A 2024 ZDX Type S"
+  },
+  "hub-trail": {
+   "credit": "Acura",
+   "alt": "A red 2024 Acura ZDX driving through a dusty creek bed between rocks",
+   "caption": "A 2024 ZDX off the pavement"
+  },
+  "ch1-hero": {
+   "credit": "",
+   "alt": "A white 2024 Acura ZDX A-Spec parked on gravel in front of trees",
+   "caption": "A 2024 ZDX A-Spec"
+  },
+  "ch1-rear": {
+   "credit": "",
+   "alt": "A gray 2024 Acura ZDX A-Spec seen from the rear three-quarter at an auto show",
+   "caption": "A 2024 ZDX A-Spec at an auto show"
+  },
+  "ch2-hero": {
+   "credit": "Acura",
+   "alt": "A gold 2024 Acura ZDX Type S driving on a road through red rocks",
+   "caption": "A 2024 ZDX Type S"
+  },
+  "ch2-rear": {
+   "credit": "Acura",
+   "alt": "A gold 2024 Acura ZDX Type S seen from behind on a desert road",
+   "caption": "A 2024 ZDX Type S"
+  },
+  "ch2-blue": {
+   "credit": "",
+   "alt": "A blue 2024 Acura ZDX Type S with yellow brake calipers parked on gravel",
+   "caption": "A 2024 ZDX Type S, with its yellow Brembo calipers"
+  },
+  "ch2-badge": {
+   "credit": "Acura",
+   "alt": "Close-up of the ZDX and e: badges and an AWD badge on a blue tailgate",
+   "caption": "The ZDX badge on a Type S"
+  },
+  "ch2-cabin": {
+   "credit": "Acura",
+   "alt": "The red and black interior of a 2024 Acura ZDX Type S seen from the passenger door",
+   "caption": "The Type S cabin"
+  },
+  "ch3-hero": {
+   "credit": "Acura",
+   "alt": "A blue 2024 Acura ZDX Type S and a white ZDX driving side by side on a highway",
+   "caption": "2024 ZDXs on the road"
+  },
+  "ch3-dash": {
+   "credit": "Acura",
+   "alt": "The steering wheel, digital instruments and center touchscreen of a 2024 Acura ZDX",
+   "caption": "Digital instruments and a center screen with Google built-in"
+  },
+  "ch3-display": {
+   "credit": "Acura",
+   "alt": "The digital instrument cluster of a 2024 Acura ZDX showing 40 mph",
+   "caption": "The ZDX's digital instruments"
+  },
+  "ch3-roof": {
+   "credit": "Acura",
+   "alt": "A starry night sky seen through the glass roof of a 2024 Acura ZDX",
+   "caption": "The ZDX's glass roof"
+  },
+  "ch4-hero": {
+   "credit": "Acura",
+   "alt": "A blue 2024 Acura ZDX Type S plugged into a wall charger in a garage",
+   "caption": "A 2024 ZDX Type S charging at home"
+  },
+  "ch4-cabin": {
+   "credit": "Acura",
+   "alt": "The front seats and dashboard of a 2024 Acura ZDX Type S with white and red leather",
+   "caption": "Room for 5, with 39.4 inches of rear legroom"
+  },
+  "ch4-cargo": {
+   "credit": "Acura",
+   "alt": "The open tailgate and cargo area of a blue 2024 Acura ZDX with the rear seats folded",
+   "caption": "Up to 63.0 cubic feet with the rear seat folded"
+  },
+  "ch4-seats": {
+   "credit": "Acura",
+   "alt": "The driver's seat, steering wheel and center console of a 2024 Acura ZDX Type S",
+   "caption": "The Type S cockpit"
+  },
+  "ch4-super": {
+   "credit": "Acura",
+   "alt": "A blue 2024 Acura ZDX plugged into a Tesla Supercharger",
+   "caption": "A ZDX at a Tesla Supercharger, using Acura's approved adapter"
+  },
+  "ch5-hero": {
+   "credit": "Acura",
+   "alt": "A blue 2024 Acura ZDX Type S driving on a winding road through a canyon",
+   "caption": "A 2024 ZDX Type S"
+  },
+  "ch5-black": {
+   "credit": "",
+   "alt": "A black 2024 Acura ZDX in a white photo studio",
+   "caption": "A 2024 ZDX"
+  },
+  "score-1": {
+   "credit": "Carveyance",
+   "alt": "Carveyance scorecard for the 2024 Acura ZDX A-Spec with rear-wheel drive: 7.3 out of 10"
+  },
+  "score-2": {
+   "credit": "Carveyance",
+   "alt": "Carveyance scorecard for the 2024 Acura ZDX A-Spec with all-wheel drive: 7.3 out of 10"
+  },
+  "score-3": {
+   "credit": "Carveyance",
+   "alt": "Carveyance scorecard for the 2024 Acura ZDX Type S: 7.2 out of 10"
+  }
+ },
+ "find": {
+  "picker": [
+   {
+    "model": "ZDX A-Spec, rear- or all-wheel drive",
+    "years": "2024",
+    "ch": "a-spec"
+   },
+   {
+    "model": "ZDX Type S",
+    "years": "2024",
+    "ch": "type-s"
+   }
+  ],
+  "terms": {
+   "": [
+    "Acura ZDX",
+    "ZDX",
+    "electric Acura",
+    "Acura EV",
+    "Acura electric SUV",
+    "ZDX discontinued",
+    "Acura ZDX GM",
+    "Ultium Acura",
+    "Acura ZDX used"
+   ],
+   "a-spec": [
+    "ZDX A-Spec",
+    "ZDX RWD",
+    "ZDX AWD",
+    "ZDX single motor",
+    "ZDX dual motor",
+    "ZDX range",
+    "ZDX 313 miles"
+   ],
+   "type-s": [
+    "ZDX Type S",
+    "ZDX Type S Performance Wheel and Tire",
+    "ZDX air suspension",
+    "ZDX Brembo",
+    "ZDX 0-60",
+    "Hands Free Cruise"
+   ],
+   "years-and-trims": [
+    "2024 ZDX",
+    "2025 ZDX",
+    "2026 ZDX",
+    "ZDX trims",
+    "ZDX colors",
+    "ZDX tax credit",
+    "ZDX sales"
+   ],
+   "living-with-it": [
+    "ZDX charging",
+    "ZDX Tesla Supercharger",
+    "ZDX NACS adapter",
+    "ZDX cargo space",
+    "ZDX towing",
+    "ZDX Google built-in",
+    "ZDX Bang & Olufsen"
+   ],
+   "recalls-and-checklist": [
+    "ZDX recall",
+    "ZDX brake recall",
+    "26V735",
+    "24V614",
+    "ZDX camera recall",
+    "ZDX battery warranty",
+    "ZDX headlights",
+    "used ZDX price"
+   ]
+  }
+ }
+}

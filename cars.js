@@ -39876,86 +39876,793 @@ const CARS = [
       "note": "EPA combined, 1988 5-speed"
     },
     "built": {
-      "na": "Honda published no generation total"
+      "count": 268847,
+      "approx": true,
+      "note": "US sales in calendar years 1986–1990; the 1990 total may include some second-generation cars, introduced in October 1990",
+      "src": "https://www.goodcarbadcar.net/acura-legend-sales-figures/"
     },
     "versions": [
-     {
-      "name": "2.7 sedan and coupe",
-      "detail": "1987–1990; 161 hp",
-      "specsFor": "1988 Legend Coupe L"
-     },
-     {
-      "name": "2.5 sedan",
-      "detail": "1986–1987; the launch car",
-      "power": {
-       "hp": 151,
-       "note": "2.5-liter V6"
+      {
+        "name": "2.7 sedan and coupe",
+        "detail": "1987–1990; 161 hp",
+        "specsFor": "1988 Legend Coupe L",
+        "power": {
+          "hp": 161,
+          "note": "2.7-liter V6; the 1986 2.5 made 151",
+          "src": "https://www.caranddriver.com/reviews/comparison-test/a15143749/1988-luxury-coupe-comparison/"
+        },
+        "weight": {
+          "kg": 1470,
+          "lb": 3240,
+          "note": "Curb, as tested",
+          "src": "https://www.caranddriver.com/reviews/comparison-test/a15143749/1988-luxury-coupe-comparison/"
+        },
+        "zero60": {
+          "sec": 9.6,
+          "kind": "tested",
+          "note": "Car and Driver, 1988 4-coupe comparison",
+          "src": "https://www.caranddriver.com/reviews/comparison-test/a15143749/1988-luxury-coupe-comparison/"
+        },
+        "top": {
+          "mph": 124,
+          "kind": "tested",
+          "note": "Car and Driver",
+          "src": "https://www.caranddriver.com/reviews/comparison-test/a15143749/1988-luxury-coupe-comparison/"
+        },
+        "mpg": {
+          "combined": 19,
+          "city": 17,
+          "hwy": 22,
+          "unit": "mpg",
+          "kind": "epa",
+          "src": "https://www.fueleconomy.gov/ws/rest/vehicle/4361",
+          "note": "EPA combined, 1988 5-speed"
+        }
       },
-      "zero60": {
-       "na": "No instrumented test sourced for this version"
+      {
+        "name": "2.5 sedan",
+        "detail": "1986–1987; the launch car, $19,898 with the 5-speed manual, about $60,700 in 2026 money",
+        "power": {
+          "hp": 151,
+          "note": "2.5-liter V6"
+        },
+        "zero60": {
+          "sec": 8.1,
+          "kind": "tested",
+          "note": "Car and Driver, 1986 sedan; another Car and Driver test recorded 9.6",
+          "src": "https://www.0-60specs.com/acura/legend-0-60-times"
+        },
+        "top": {
+          "na": "No top-speed test sourced for this version"
+        },
+        "weight": {
+          "kg": 1470,
+          "lb": 3240,
+          "note": "The published figure is for the body; no separate figure by version",
+          "src": "https://www.caranddriver.com/reviews/comparison-test/a15143749/1988-luxury-coupe-comparison/"
+        },
+        "mpg": {
+          "combined": 22,
+          "city": 20,
+          "hwy": 25,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA label figures, 1986 manual, 20 city and 25 highway; combined worked out the EPA way from the city and highway ratings",
+          "src": "https://a1.myautoworld.com/?p=29"
+        }
       },
-      "top": null,
-      "weight": {
-       "kg": 1470,
-       "lb": 3240,
-       "note": "The published figure is for the body; no separate figure by version",
-       "src": "https://www.caranddriver.com/reviews/comparison-test/a15143749/1988-luxury-coupe-comparison/"
-      },
-      "mpg": {
-       "na": "Predates EPA fuel-economy ratings"
+      {
+        "name": "LS",
+        "detail": "The loaded trim; same 2.7",
+        "power": {
+          "hp": 161,
+          "note": "2.7-liter V6"
+        },
+        "weight": {
+          "kg": 1470,
+          "lb": 3240,
+          "note": "A trim or appearance package on the same mechanical car",
+          "src": "https://www.caranddriver.com/reviews/comparison-test/a15143749/1988-luxury-coupe-comparison/"
+        },
+        "zero60": {
+          "sec": 9.6,
+          "kind": "tested",
+          "note": "A trim or appearance package on the same mechanical car",
+          "src": "https://www.caranddriver.com/reviews/comparison-test/a15143749/1988-luxury-coupe-comparison/"
+        },
+        "mpg": {
+          "combined": 19,
+          "city": 17,
+          "hwy": 22,
+          "unit": "mpg",
+          "kind": "epa",
+          "src": "https://www.fueleconomy.gov/ws/rest/vehicle/4361",
+          "note": "A trim or appearance package on the same mechanical car"
+        },
+        "top": {
+          "na": "No separate top-speed test sourced for the LS"
+        }
       }
-     },
-     {
-      "name": "LS",
-      "detail": "The loaded trim; same 2.7",
-      "power": {
-       "hp": 161,
-       "note": "2.7-liter V6"
-      },
-      "weight": {
-       "kg": 1470,
-       "lb": 3240,
-       "note": "A trim or appearance package on the same mechanical car",
-       "src": "https://www.caranddriver.com/reviews/comparison-test/a15143749/1988-luxury-coupe-comparison/"
-      },
-      "zero60": {
-       "sec": 9.6,
-       "kind": "tested",
-       "note": "A trim or appearance package on the same mechanical car",
-       "src": "https://www.caranddriver.com/reviews/comparison-test/a15143749/1988-luxury-coupe-comparison/"
-      },
-      "mpg": {
-       "combined": 19,
-       "city": 17,
-       "hwy": 22,
-       "unit": "mpg",
-       "kind": "epa",
-       "src": "https://www.fueleconomy.gov/ws/rest/vehicle/4361",
-       "note": "A trim or appearance package on the same mechanical car"
-      }
-     }
     ],
     "predecessor": null,
     "successor": {
       "name": "Acura Legend (second generation)",
-      "id": null
+      "id": "acura-legend-2"
     },
     "quick": "The car that invented the Japanese luxury brand: Acura launched in March 1986 with the Legend, 3 years before Lexus or Infiniti existed, and the formula — Honda bones, V6 smoothness, German prices minus a third — worked immediately.",
     "story": [
       "Before Lexus, before Infiniti, Honda simply went first: in March 1986 it opened Acura, the first Japanese luxury channel in America, with the Integra below and the Legend on top. The Legend was co-developed with Britain's Rover, and its twin, the Sterling 825, is one of the great control experiments in car history: identical V6, identical platform, Japanese assembly on one and British on the other, and only one of them is remembered as a disaster. The Honda-built car got a 151-hp 2.5 V6, then a 161-hp 2.7, a coupe body in 1987, and build quality that embarrassed cars at twice the money.",
-      "Car and Driver's 1988 coupe comparison timed it to 60 in 9.6 seconds at 124 mph and an observed 19 mpg, none of which was the point; the point was that nothing squeaked, nothing broke, and the dealer treated you like a Mercedes customer. The Legend outsold expectation so thoroughly that Toyota and Nissan green-lit Lexus and Infiniti on its evidence. The white coupe in the photo is the Honda-badged home-market twin, identical but for the badge, which is itself the whole story of the car."
+      "Car and Driver's 1988 coupe comparison timed it to 60 in 9.6 seconds at 124 mph and an observed 19 mpg, none of which was the point; the point was that nothing squeaked, nothing broke, and the dealer treated you like a Mercedes customer. The Legend sold 70,770 cars in America in 1988, and Toyota and Nissan followed with Lexus and Infiniti in 1989. The white sedan in the photo is a 1987 Legend."
     ],
     "articles": [],
     "photo": {
-      "file": "Honda Legend Coupe (2).jpg",
-      "credit": "FotoSleuth",
-      "license": "CC BY 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-      "pos": ""
+      "credit": "Acura",
+      "caption": "A 1987 Acura Legend sedan"
     },
     "match": [
       "Acura Legend",
       "Honda Legend"
+    ]
+  },
+  {
+    "id": "acura-legend-2",
+    "family": {
+      "id": "acura-legend",
+      "name": "Acura Legend"
+    },
+    "name": "Acura Legend (second generation)",
+    "aka": [
+      "Honda Legend",
+      "KA7",
+      "KA8",
+      "Legend GS"
+    ],
+    "make": "Acura",
+    "maker": "Honda (Sayama, Japan)",
+    "country": "Japan",
+    "years": "1991–1995",
+    "start": 1991,
+    "end": 1995,
+    "shop": null,
+    "body": "4-door sedan or 2-door coupe",
+    "engine": "3.2-liter SOHC V6, mounted lengthwise",
+    "drive": "Front-wheel drive",
+    "gearbox": "5-speed or 6-speed manual, or 4-speed automatic",
+    "specsFor": "1991 Legend LS sedan",
+    "power": {
+      "hp": 200,
+      "note": "At 5,500 rpm, with 210 lb-ft at 4,500 rpm; 230 hp in 1993–1995 coupes and the 1994–1995 GS sedan",
+      "src": "https://hondanews.com/en-US/releases/release-eb1ce567969ce1a5eb7863004c34ca0a-1995-acura-legend-coupe-specifications"
+    },
+    "weight": {
+      "kg": 1581,
+      "lb": 3486,
+      "note": "Curb weight, 1991 sedan with the automatic; 3,455 lb with the manual",
+      "src": "https://hondanews.com/en-US/releases/release-60baa7ac71900eb3127c10004c34ca6e-1991-acura-legend-specifications"
+    },
+    "zero60": {
+      "sec": 7.8,
+      "kind": "tested",
+      "note": "Car and Driver, 1991 LS sedan; Road & Track recorded 7.9",
+      "src": "https://www.0-60specs.com/acura/legend-0-60-times"
+    },
+    "top": {
+      "na": "Acura published no top speed"
+    },
+    "mpg": {
+      "combined": 19,
+      "city": 17,
+      "hwy": 22,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, restated under today's test method, 1992 sedan; combined worked out from the city and highway ratings",
+      "src": "https://www.kbb.com/acura/legend/1992/specs"
+    },
+    "built": {
+      "count": 208982,
+      "approx": true,
+      "note": "US sales in calendar years 1991–1997, the last of them leftover cars; some were also sold in late 1990",
+      "src": "https://www.goodcarbadcar.net/acura-legend-sales-figures/"
+    },
+    "versions": [
+      {
+        "name": "Sedan (1991–1995)",
+        "detail": "Base, L and LS, with dual airbags on the 1991 LS. $26,800 to $33,400 for 1991, about $68,600 to $85,500 in 2026 money",
+        "power": {
+          "hp": 200,
+          "note": "With 210 lb-ft",
+          "src": "https://hondanews.com/en-US/releases/release-eb1ce567969ce1a5eb7863004c34ca0a-1995-acura-legend-coupe-specifications"
+        },
+        "weight": {
+          "kg": 1581,
+          "lb": 3486,
+          "note": "1991 sedan with the automatic",
+          "src": "https://hondanews.com/en-US/releases/release-60baa7ac71900eb3127c10004c34ca6e-1991-acura-legend-specifications"
+        },
+        "zero60": {
+          "sec": 7.8,
+          "kind": "tested",
+          "note": "Car and Driver, 1991 LS sedan; Road & Track recorded 7.9",
+          "src": "https://www.0-60specs.com/acura/legend-0-60-times"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 19,
+          "city": 17,
+          "hwy": 22,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, restated under today's test method, 1992 sedan; Honda's own 1995 estimate was 19 city and 24 highway",
+          "src": "https://www.kbb.com/acura/legend/1992/specs"
+        }
+      },
+      {
+        "name": "Coupe (1991–1995)",
+        "detail": "L and LS. The 230-hp Type II engine and a 6-speed manual arrived for 1993",
+        "power": {
+          "hp": 230,
+          "note": "Type II engine from 1993, with 206 lb-ft at 5,000 rpm; 200 hp in 1991–1992",
+          "src": "https://hondanews.com/en-US/releases/release-663e63539d3a927cc7281c004c34ca28-1994-acura-legend-powertrain"
+        },
+        "weight": {
+          "kg": 1595,
+          "lb": 3516,
+          "note": "1994 curb weight, as listed by Edmunds",
+          "src": "https://www.edmunds.com/acura/legend/1994/features-specs"
+        },
+        "zero60": {
+          "sec": 7.5,
+          "kind": "tested",
+          "note": "Motor Trend, 1993 LS coupe; MotorWeek recorded 7.2",
+          "src": "https://www.0-60specs.com/acura/legend-0-60-times"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 18,
+          "city": 16,
+          "hwy": 21,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, restated under today's test method, 1994 coupe; combined worked out from the city and highway ratings",
+          "src": "https://www.kbb.com/acura/legend/1994/specs"
+        }
+      },
+      {
+        "name": "GS sedan (1994–1995)",
+        "detail": "The sports sedan: the coupe's 230-hp engine, a 6-speed manual or automatic, traction control and sport suspension. $42,000 for 1995, about $94,800 in 2026 money",
+        "power": {
+          "hp": 230,
+          "note": "With 206 lb-ft at 5,000 rpm",
+          "src": "https://hondanews.com/en-US/releases/release-663e63539d3a927cc7281c004c34ca28-1994-acura-legend-powertrain"
+        },
+        "weight": {
+          "kg": 1595,
+          "lb": 3516,
+          "note": "1994 curb weight, as listed by Edmunds for the 230-hp cars",
+          "src": "https://www.edmunds.com/acura/legend/1994/features-specs"
+        },
+        "zero60": {
+          "sec": 8.1,
+          "kind": "tested",
+          "note": "Motor Trend, 1994 GS sedan; it recorded 8.3 in a 1995 GS",
+          "src": "https://www.0-60specs.com/acura/legend-0-60-times"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 18,
+          "city": 16,
+          "hwy": 21,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, restated under today's test method, 1994 GS sedan; combined worked out from the city and highway ratings",
+          "src": "https://www.kbb.com/acura/legend/1994/specs"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Acura Legend (first generation)",
+      "id": "acura-legend-1"
+    },
+    "successor": {
+      "name": "Acura 3.5RL",
+      "id": "acura-rl-1st-gen"
+    },
+    "quick": "The Legend at its peak: bigger and more refined, with a lengthwise-mounted 3.2-liter V6, and from 1993 a 230-hp coupe with a 6-speed manual.",
+    "story": [
+      "The second Legend was introduced in October 1990 as a 1991 model, larger in every direction and powered by a new 3.2-liter V6 mounted lengthwise, and its weight distribution improved from 65% on the front wheels to 60%. It made 200 hp, the LS sedan came with airbags for both front seats, and the sedan started at $26,800, about $68,600 in today's money. Car and Driver timed a 1991 LS sedan at 7.8 seconds to 60 mph. US sales rose to 65,689 in 1991.",
+      "For 1993 the coupe got the 230-hp Type II engine and a 6-speed manual, and for 1994 the GS sedan brought the same combination to 4 doors. By then Lexus and Infiniti were established, and sales fell to 18,159 in 1995, the Legend's last year before Acura renamed its flagship the 3.5RL. The red car in the photo is a 1992 Legend coupe."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Acura",
+      "caption": "A 1992 Acura Legend coupe"
+    },
+    "match": [
+      "Acura Legend"
+    ]
+  },
+  {
+    "id": "acura-rl-1st-gen",
+    "family": {
+      "id": "acura-rl",
+      "name": "Acura RL"
+    },
+    "name": "Acura 3.5RL",
+    "aka": [
+      "Acura RL",
+      "Honda Legend",
+      "KA9"
+    ],
+    "make": "Acura",
+    "maker": "Honda (Sayama, Japan)",
+    "country": "Japan",
+    "years": "1996–2004",
+    "start": 1996,
+    "end": 2004,
+    "shop": null,
+    "body": "4-door sedan",
+    "engine": "3.5-liter SOHC V6, mounted lengthwise",
+    "drive": "Front-wheel drive",
+    "gearbox": "4-speed automatic",
+    "specsFor": "1996 3.5RL",
+    "power": {
+      "hp": 210,
+      "note": "At 5,200 rpm, with 224 lb-ft at 2,800 rpm; 225 hp from 2002",
+      "src": "https://acuranews.com/en-US/releases/1996-acura-3-5-rl-specifications"
+    },
+    "weight": {
+      "kg": 1660,
+      "lb": 3660,
+      "note": "Curb weight, 1997 base car; 3,693 lb with the Premium Package",
+      "src": "https://acuranews.com/en-US/releases/1997-acura-3-5-rl-specifications"
+    },
+    "zero60": {
+      "sec": 7.8,
+      "kind": "tested",
+      "note": "Motor Trend, 1996 3.5RL with the Premium Package; MotorWeek recorded 7.5",
+      "src": "https://www.0-60specs.com/acura/rl-0-60-times"
+    },
+    "top": {
+      "na": "Acura published no top speed"
+    },
+    "mpg": {
+      "combined": 19,
+      "city": 17,
+      "hwy": 23,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, restated under today's test method, 1996; the original label read 19 city and 25 highway; combined worked out from the city and highway ratings",
+      "src": "https://www.kbb.com/acura/rl/1996/"
+    },
+    "built": {
+      "count": 110766,
+      "approx": true,
+      "note": "US sales in calendar years 1996–2004; the 2004 total may include some second-generation cars",
+      "src": "https://en.wikipedia.org/wiki/Acura_RL"
+    },
+    "versions": [
+      {
+        "name": "3.5RL (1996–2001)",
+        "detail": "The launch car, $41,000, about $87,400 in 2026 money, or $44,000 with the Premium Package. Navigation was available",
+        "power": {
+          "hp": 210,
+          "note": "With 224 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/1996-acura-3-5-rl-specifications"
+        },
+        "weight": {
+          "kg": 1660,
+          "lb": 3660,
+          "note": "1997 base car",
+          "src": "https://acuranews.com/en-US/releases/1997-acura-3-5-rl-specifications"
+        },
+        "zero60": {
+          "sec": 7.8,
+          "kind": "tested",
+          "note": "Motor Trend, 1996 with the Premium Package; MotorWeek recorded 7.5",
+          "src": "https://www.0-60specs.com/acura/rl-0-60-times"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 19,
+          "city": 17,
+          "hwy": 23,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, restated under today's test method, 1996; combined worked out from the city and highway ratings",
+          "src": "https://www.kbb.com/acura/rl/1996/"
+        }
+      },
+      {
+        "name": "3.5RL (2002–2004)",
+        "detail": "A revised intake and exhaust added 15 hp",
+        "power": {
+          "hp": 225,
+          "note": "At 5,200 rpm, with 231 lb-ft",
+          "src": "https://hondanews.com/en-US/releases/release-f9b978c6775576493f66ee004c34c7ce-2002-acura-3-5-rl-introduction"
+        },
+        "weight": {
+          "kg": 1778,
+          "lb": 3920,
+          "note": "Curb weight, 2002",
+          "src": "https://www.kbb.com/acura/rl/2002/"
+        },
+        "zero60": {
+          "sec": 7.9,
+          "kind": "tested",
+          "note": "MotorWeek, 2002 3.5RL with navigation",
+          "src": "https://www.0-60specs.com/acura/rl-0-60-times"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 18,
+          "city": 16,
+          "hwy": 22,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, restated under today's test method, 2002; combined worked out from the city and highway ratings",
+          "src": "https://www.kbb.com/acura/rl/2002/"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Acura Legend (second generation)",
+      "id": "acura-legend-2"
+    },
+    "successor": {
+      "name": "Acura RL (second generation)",
+      "id": "acura-rl-2nd-gen"
+    },
+    "quick": "The Legend renamed and enlarged: a quiet, conservative front-drive V6 sedan that undercut its Lexus and Infiniti rivals on price.",
+    "story": [
+      "Acura replaced the Legend with the 3.5RL for 1996, unveiling it at the Chicago auto show. It was bigger and more luxurious, but it kept front-wheel drive and a lengthwise V6, now a 3.5-liter with 210 hp and 224 lb-ft driving through a 4-speed automatic. It cost $41,000, about $87,400 in today's money, and Cars.com said Acura's aim was a refined luxury sedan at a price well below its rivals from Lexus and Infiniti.",
+      "It sold steadily at first, with 16,004 US sales in 1997, but its conservative looks and lack of a V8 counted against it as rivals grew more powerful, and a 2002 update to 225 hp didn't change that. Sales fell to 6,829 in 2003. The black car in the photo is a 3.5RL."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Acura",
+      "caption": "An Acura 3.5RL"
+    },
+    "match": [
+      "Acura 3.5RL",
+      "Acura RL"
+    ]
+  },
+  {
+    "id": "acura-rl-2nd-gen",
+    "family": {
+      "id": "acura-rl",
+      "name": "Acura RL"
+    },
+    "name": "Acura RL (second generation)",
+    "aka": [
+      "Honda Legend",
+      "KB1",
+      "KB2",
+      "RL SH-AWD"
+    ],
+    "make": "Acura",
+    "maker": "Honda (Sayama, Japan)",
+    "country": "Japan",
+    "years": "2005–2012",
+    "start": 2005,
+    "end": 2012,
+    "shop": null,
+    "body": "4-door sedan",
+    "engine": "3.5-liter, then 3.7-liter SOHC V6",
+    "drive": "All-wheel drive (SH-AWD)",
+    "gearbox": "5-speed automatic; 6-speed from 2011",
+    "specsFor": "2005 RL",
+    "power": {
+      "hp": 300,
+      "note": "At 6,200 rpm, with 260 lb-ft at 5,000 rpm; later restated as 290 hp under revised SAE testing",
+      "src": "https://www.autoblog.com/buy/2005-Acura-RL/specs/mpg/"
+    },
+    "weight": {
+      "kg": 1807,
+      "lb": 3984,
+      "note": "Curb weight, 2005",
+      "src": "https://www.cars.com/research/acura-rl-2005/specs/268526/"
+    },
+    "zero60": {
+      "sec": 6.3,
+      "kind": "tested",
+      "note": "Car and Driver, 2005 RL; its other tests of the 2005 car recorded 6.6 and 6.7",
+      "src": "https://www.0-60specs.com/acura/rl-0-60-times"
+    },
+    "top": {
+      "na": "Acura published no top speed"
+    },
+    "mpg": {
+      "combined": 19,
+      "city": 16,
+      "hwy": 24,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, restated under today's test method, 2005; the original label read 18 city and 26 highway; combined worked out from the city and highway ratings",
+      "src": "https://www.kbb.com/acura/rl/2005"
+    },
+    "built": {
+      "count": 45407,
+      "approx": true,
+      "note": "US sales in calendar years 2005–2012; the car went on sale in September 2004",
+      "src": "https://en.wikipedia.org/wiki/Acura_RL"
+    },
+    "versions": [
+      {
+        "name": "RL 3.5 (2005–2008)",
+        "detail": "One fully equipped model with navigation and SH-AWD, $48,900 for 2005, about $86,600 in 2026 money",
+        "power": {
+          "hp": 300,
+          "note": "With 260 lb-ft; later restated as 290 hp",
+          "src": "https://www.autoblog.com/buy/2005-Acura-RL/specs/mpg/"
+        },
+        "weight": {
+          "kg": 1807,
+          "lb": 3984,
+          "note": "Curb weight, 2005",
+          "src": "https://www.cars.com/research/acura-rl-2005/specs/268526/"
+        },
+        "zero60": {
+          "sec": 6.3,
+          "kind": "tested",
+          "note": "Car and Driver, 2005; its other tests recorded 6.6 and 6.7",
+          "src": "https://www.0-60specs.com/acura/rl-0-60-times"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 19,
+          "city": 16,
+          "hwy": 24,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, restated under today's test method, 2005; combined worked out from the city and highway ratings",
+          "src": "https://www.kbb.com/acura/rl/2005"
+        }
+      },
+      {
+        "name": "RL 3.7 (2009–2012)",
+        "detail": "Refreshed with a 3.7-liter V6 and a much-criticized new grille, with a 6-speed automatic from 2011. From $46,680 for 2009, about $72,500 in 2026 money",
+        "power": {
+          "hp": 300,
+          "note": "At 6,300 rpm, with 271 lb-ft at 5,000 rpm",
+          "src": "https://www.kbb.com/acura/rl/2009/specs/"
+        },
+        "weight": {
+          "kg": 1852,
+          "lb": 4083,
+          "note": "Curb weight, 2009 base car",
+          "src": "https://www.kbb.com/acura/rl/2009/specs/"
+        },
+        "zero60": {
+          "sec": 6.5,
+          "kind": "tested",
+          "note": "Car and Driver, 2009 RL with collision mitigation braking; a 2011 RL with the 6-speed ran 6.1",
+          "src": "https://www.0-60specs.com/acura/rl-0-60-times"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 18,
+          "city": 16,
+          "hwy": 22,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2009",
+          "src": "https://www.kbb.com/acura/rl/2009/specs/"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Acura 3.5RL",
+      "id": "acura-rl-1st-gen"
+    },
+    "successor": {
+      "name": "Acura RLX",
+      "id": "acura-rlx"
+    },
+    "quick": "The first car with SH-AWD, Acura's torque-vectoring all-wheel drive: a 300-hp, technology-packed sedan that sold well for 1 year and then faded.",
+    "story": [
+      "The second RL arrived in September 2004 as a 2005 model, smaller outside than the 3.5RL but larger inside, and it introduced Super Handling All-Wheel Drive, which could shift torque between the axles and between the rear wheels to help the car turn. Its 3.5-liter V6 made 300 hp, later restated as 290 under revised SAE testing, and it came as one fully loaded model with navigation for $48,900, about $86,600 in today's money. Car and Driver timed it at 6.3 seconds to 60 mph.",
+      "It sold 17,572 cars in 2005, its first full year, then sales slid every year. A 2009 refresh added a 300-hp 3.7-liter V6 and a bold new grille that was widely criticized, and a 6-speed automatic followed for 2011, but only 379 RLs were sold in 2012 before the RLX replaced it. No photo of this generation is on file yet."
+    ],
+    "articles": [],
+    "photo": {},
+    "match": [
+      "Acura RL"
+    ]
+  },
+  {
+    "id": "acura-rlx",
+    "family": null,
+    "name": "Acura RLX",
+    "aka": [
+      "Honda Legend",
+      "RLX P-AWS",
+      "RLX Sport Hybrid SH-AWD"
+    ],
+    "make": "Acura",
+    "maker": "Honda (Sayama, Japan)",
+    "country": "Japan",
+    "years": "2014–2020",
+    "start": 2014,
+    "end": 2020,
+    "shop": {
+      "cargurus": "d2214",
+      "model": "RLX"
+    },
+    "body": "4-door sedan",
+    "engine": "3.5-liter V6; V6 and 3 electric motors in the Sport Hybrid",
+    "drive": "Front-wheel drive with rear-wheel steering (P-AWS), or all-wheel drive (Sport Hybrid SH-AWD)",
+    "gearbox": "6-speed automatic, 10-speed from 2018; 7-speed dual-clutch in the Sport Hybrid",
+    "specsFor": "2018 RLX Sport Hybrid, Car and Driver's test car",
+    "power": {
+      "hp": 377,
+      "note": "Combined, with 341 lb-ft; the V6 alone makes 310 hp",
+      "src": "https://acuranews.com/en-US/releases/release-99b6cc04f51c405b8f9cac67b29fba83-2016-acura-rlx-specifications-features"
+    },
+    "weight": {
+      "kg": 1984,
+      "lb": 4373,
+      "note": "Car and Driver's 2018 Sport Hybrid test car",
+      "src": "https://www.caranddriver.com/reviews/a19686557/2018-acura-rlx-sport-hybrid-sh-awd-test-review/"
+    },
+    "zero60": {
+      "sec": 4.9,
+      "kind": "tested",
+      "note": "Car and Driver, 2018 Sport Hybrid; Motor Trend also recorded 4.9",
+      "src": "https://www.caranddriver.com/reviews/a19686557/2018-acura-rlx-sport-hybrid-sh-awd-test-review/"
+    },
+    "top": {
+      "na": "Acura published no top speed"
+    },
+    "mpg": {
+      "combined": 28,
+      "city": 28,
+      "hwy": 29,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2018–2020 Sport Hybrid",
+      "src": "https://acuranews.com/en-US/releases/release-66b009eb6d46436fa348ede86dcaa008-2018-acura-rlx-pricing-and-epa-data"
+    },
+    "built": {
+      "count": 17558,
+      "approx": false,
+      "note": "US sales in calendar years 2013–2022, including leftover new cars sold after production ended in June 2020",
+      "src": "https://en.wikipedia.org/wiki/Acura_RLX"
+    },
+    "versions": [
+      {
+        "name": "Sport Hybrid SH-AWD (2014–2020)",
+        "detail": "The V6 with a motor in the 7-speed dual-clutch and 2 more driving the rear wheels. $59,950 with the Technology Package for 2016, about $84,600 in 2026 money; $61,900 fully loaded for 2018–2020",
+        "power": {
+          "hp": 377,
+          "note": "Combined, with 341 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/release-99b6cc04f51c405b8f9cac67b29fba83-2016-acura-rlx-specifications-features"
+        },
+        "weight": {
+          "kg": 1984,
+          "lb": 4373,
+          "note": "Car and Driver's 2018 test car",
+          "src": "https://www.caranddriver.com/reviews/a19686557/2018-acura-rlx-sport-hybrid-sh-awd-test-review/"
+        },
+        "zero60": {
+          "sec": 4.9,
+          "kind": "tested",
+          "note": "Car and Driver, 2018; Motor Trend also recorded 4.9",
+          "src": "https://www.caranddriver.com/reviews/a19686557/2018-acura-rlx-sport-hybrid-sh-awd-test-review/"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 28,
+          "city": 28,
+          "hwy": 29,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2018–2020; 30 combined for 2016 and 29 for 2017",
+          "src": "https://acuranews.com/en-US/releases/release-66b009eb6d46436fa348ede86dcaa008-2018-acura-rlx-pricing-and-epa-data"
+        }
+      },
+      {
+        "name": "P-AWS (2014–2017)",
+        "detail": "Front-wheel drive, rear-wheel steering and a 6-speed automatic. $48,450 at launch in 2013, about $69,600 in 2026 money",
+        "power": {
+          "hp": 310,
+          "note": "At 6,500 rpm, with 272 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/release-99b6cc04f51c405b8f9cac67b29fba83-2016-acura-rlx-specifications-features"
+        },
+        "weight": {
+          "kg": 1794,
+          "lb": 3955,
+          "note": "Curb weight, 2016 base car; 4,003 lb with the Advance Package",
+          "src": "https://acuranews.com/en-US/releases/release-99b6cc04f51c405b8f9cac67b29fba83-2016-acura-rlx-specifications-features"
+        },
+        "zero60": {
+          "sec": 5.8,
+          "kind": "tested",
+          "note": "Car and Driver, 2014 RLX with the Advance Package; Motor Trend recorded 5.8 and 5.9",
+          "src": "https://www.0-60specs.com/acura/rlx-0-60-times"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 24,
+          "city": 20,
+          "hwy": 31,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2016; 20, 30 and 23 for 2017",
+          "src": "https://acuranews.com/en-US/releases/release-470c73acb3da44da9a69822a7128fc6a-2016-acura-pricing-and-epa-data"
+        }
+      },
+      {
+        "name": "P-AWS (2018–2020)",
+        "detail": "The refresh: a new face, a 10-speed automatic and standard AcuraWatch with Traffic Jam Assist. $54,900, about $74,900 in 2026 money",
+        "power": {
+          "hp": 310,
+          "note": "With 272 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/release-f96a22cecae54f8e88f4868680718e02-2020-acura-rlx-specifications-features"
+        },
+        "weight": {
+          "kg": 1794,
+          "lb": 3955,
+          "note": "The 2016 base-car figure; no 2018–2020 figure sourced",
+          "src": "https://acuranews.com/en-US/releases/release-99b6cc04f51c405b8f9cac67b29fba83-2016-acura-rlx-specifications-features"
+        },
+        "zero60": {
+          "na": "No instrumented test of a 10-speed car found"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 23,
+          "city": 20,
+          "hwy": 29,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2018–2020",
+          "src": "https://acuranews.com/en-US/releases/release-66b009eb6d46436fa348ede86dcaa008-2018-acura-rlx-pricing-and-epa-data"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Acura RL (second generation)",
+      "id": "acura-rl-2nd-gen"
+    },
+    "successor": null,
+    "quick": "Acura's last flagship sedan: a quiet V6 that steers its rear wheels, or a 377-hp hybrid with 2 electric motors driving the rear wheels, related in concept to the NSX.",
+    "story": [
+      "The RLX replaced the RL in March 2013 as a 2014 model, built at Sayama in Japan and priced from $48,450, about $69,600 in today's money. The gasoline car's 310-hp 3.5-liter V6 drove the front wheels, while Precision All-Wheel Steer adjusted the rear wheels' toe angles to sharpen its handling. The Sport Hybrid SH-AWD, which followed in 2014, added a motor in its 7-speed dual-clutch transmission and 2 more at the rear, one for each wheel, for 377 hp, and Acura said it shared its basic concept and some components with the NSX. Car and Driver timed one at 4.9 seconds to 60 mph.",
+      "A 2018 refresh brought the diamond pentagon grille, a 10-speed automatic for the gasoline car and a lineup cut to 2 well-equipped versions. It didn't rescue sales: the RLX sold 5,014 cars in 2013 and 1,019 in 2019, and Acura dropped it after 2020, ending 35 years of flagship sedans that began with the 1986 Legend. Its role passed to the 2021 TLX. The car in the photo is a 2014 RLX Sport Hybrid."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Acura",
+      "caption": "A 2014 Acura RLX Sport Hybrid"
+    },
+    "guide": {
+      "url": "/fitdrive/guides/acura-rlx/",
+      "title": "The Acura RLX Buyer's Guide",
+      "blurb": "Every 2016 to 2020 US RLX, the P-AWS V6 and the 3-motor Sport Hybrid, trims and prices, the 2018 refresh, the recalls and what to check."
+    },
+    "match": [
+      "Acura RLX"
     ]
   },
   {

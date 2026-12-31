@@ -27467,15 +27467,276 @@ const CARS_INDEX = [
    "kind": "epa",
    "note": "EPA combined, 1988 5-speed"
   },
-  "built": null,
+  "built": {
+   "count": 268847,
+   "approx": true,
+   "note": "US sales in calendar years 1986–1990; the 1990 total may include some second-generation cars, introduced in October 1990"
+  },
   "alongside": [],
   "prev": null,
   "next": {
-   "id": null,
+   "id": "acura-legend-2",
    "name": "Acura Legend (second generation)"
   },
   "photo": {
-   "card": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/Honda_Legend_Coupe_(2).jpg/960px-Honda_Legend_Coupe_(2).jpg",
+   "card": "/assets/images/cars/acura-legend-1.jpg?v=be468c39",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "acura-legend-2",
+  "name": "Acura Legend (second generation)",
+  "aka": [
+   "Honda Legend",
+   "KA7",
+   "KA8",
+   "Legend GS"
+  ],
+  "make": "Acura",
+  "maker": "Honda (Sayama, Japan)",
+  "years": "1991–1995",
+  "start": 1991,
+  "body": "4-door sedan or 2-door coupe",
+  "engine": "3.2-liter SOHC V6, mounted lengthwise",
+  "country": "Japan",
+  "quick": "The Legend at its peak: bigger and more refined, with a lengthwise-mounted 3.2-liter V6, and from 1993 a 230-hp coupe with a 6-speed manual.",
+  "articles": [
+   "last-place-every-time"
+  ],
+  "latest": "2026-08-31",
+  "ownDates": [],
+  "dates": [
+   "2026-08-31"
+  ],
+  "drive": "Front-wheel drive",
+  "gearbox": "5-speed or 6-speed manual, or 4-speed automatic",
+  "specsFor": "1991 Legend LS sedan",
+  "guide": null,
+  "shop": null,
+  "hp": 200,
+  "kg": 1581,
+  "kgNote": "Curb weight, 1991 sedan with the automatic; 3,455 lb with the manual",
+  "lbs": 3486,
+  "z60": {
+   "sec": 7.8,
+   "kind": "tested",
+   "note": "Car and Driver, 1991 LS sedan; Road & Track recorded 7.9"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 19,
+   "city": 17,
+   "hwy": 22,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, restated under today's test method, 1992 sedan; combined worked out from the city and highway ratings"
+  },
+  "built": {
+   "count": 208982,
+   "approx": true,
+   "note": "US sales in calendar years 1991–1997, the last of them leftover cars; some were also sold in late 1990"
+  },
+  "alongside": [],
+  "prev": {
+   "id": "acura-legend-1",
+   "name": "Acura Legend (first generation)"
+  },
+  "next": {
+   "id": "acura-rl-1st-gen",
+   "name": "Acura 3.5RL"
+  },
+  "photo": {
+   "card": "/assets/images/cars/acura-legend-2.jpg?v=5a9b7ef2",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "acura-rl-1st-gen",
+  "name": "Acura 3.5RL",
+  "aka": [
+   "Acura RL",
+   "Honda Legend",
+   "KA9"
+  ],
+  "make": "Acura",
+  "maker": "Honda (Sayama, Japan)",
+  "years": "1996–2004",
+  "start": 1996,
+  "body": "4-door sedan",
+  "engine": "3.5-liter SOHC V6, mounted lengthwise",
+  "country": "Japan",
+  "quick": "The Legend renamed and enlarged: a quiet, conservative front-drive V6 sedan that undercut its Lexus and Infiniti rivals on price.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "4-speed automatic",
+  "specsFor": "1996 3.5RL",
+  "guide": null,
+  "shop": null,
+  "hp": 210,
+  "kg": 1660,
+  "kgNote": "Curb weight, 1997 base car; 3,693 lb with the Premium Package",
+  "lbs": 3660,
+  "z60": {
+   "sec": 7.8,
+   "kind": "tested",
+   "note": "Motor Trend, 1996 3.5RL with the Premium Package; MotorWeek recorded 7.5"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 19,
+   "city": 17,
+   "hwy": 23,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, restated under today's test method, 1996; the original label read 19 city and 25 highway; combined worked out from the city and highway ratings"
+  },
+  "built": {
+   "count": 110766,
+   "approx": true,
+   "note": "US sales in calendar years 1996–2004; the 2004 total may include some second-generation cars"
+  },
+  "alongside": [],
+  "prev": {
+   "id": "acura-legend-2",
+   "name": "Acura Legend (second generation)"
+  },
+  "next": {
+   "id": "acura-rl-2nd-gen",
+   "name": "Acura RL (second generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/acura-rl-1st-gen.jpg?v=96758e88",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "acura-rl-2nd-gen",
+  "name": "Acura RL (second generation)",
+  "aka": [
+   "Honda Legend",
+   "KB1",
+   "KB2",
+   "RL SH-AWD"
+  ],
+  "make": "Acura",
+  "maker": "Honda (Sayama, Japan)",
+  "years": "2005–2012",
+  "start": 2005,
+  "body": "4-door sedan",
+  "engine": "3.5-liter, then 3.7-liter SOHC V6",
+  "country": "Japan",
+  "quick": "The first car with SH-AWD, Acura's torque-vectoring all-wheel drive: a 300-hp, technology-packed sedan that sold well for 1 year and then faded.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive (SH-AWD)",
+  "gearbox": "5-speed automatic; 6-speed from 2011",
+  "specsFor": "2005 RL",
+  "guide": null,
+  "shop": null,
+  "hp": 300,
+  "kg": 1807,
+  "kgNote": "Curb weight, 2005",
+  "lbs": 3984,
+  "z60": {
+   "sec": 6.3,
+   "kind": "tested",
+   "note": "Car and Driver, 2005 RL; its other tests of the 2005 car recorded 6.6 and 6.7"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 19,
+   "city": 16,
+   "hwy": 24,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, restated under today's test method, 2005; the original label read 18 city and 26 highway; combined worked out from the city and highway ratings"
+  },
+  "built": {
+   "count": 45407,
+   "approx": true,
+   "note": "US sales in calendar years 2005–2012; the car went on sale in September 2004"
+  },
+  "alongside": [],
+  "prev": {
+   "id": "acura-rl-1st-gen",
+   "name": "Acura 3.5RL"
+  },
+  "next": {
+   "id": "acura-rlx",
+   "name": "Acura RLX"
+  },
+  "photo": null
+ },
+ {
+  "id": "acura-rlx",
+  "name": "Acura RLX",
+  "aka": [
+   "Honda Legend",
+   "RLX P-AWS",
+   "RLX Sport Hybrid SH-AWD"
+  ],
+  "make": "Acura",
+  "maker": "Honda (Sayama, Japan)",
+  "years": "2014–2020",
+  "start": 2014,
+  "body": "4-door sedan",
+  "engine": "3.5-liter V6; V6 and 3 electric motors in the Sport Hybrid",
+  "country": "Japan",
+  "quick": "Acura's last flagship sedan: a quiet V6 that steers its rear wheels, or a 377-hp hybrid with 2 electric motors driving the rear wheels, related in concept to the NSX.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive with rear-wheel steering (P-AWS), or all-wheel drive (Sport Hybrid SH-AWD)",
+  "gearbox": "6-speed automatic, 10-speed from 2018; 7-speed dual-clutch in the Sport Hybrid",
+  "specsFor": "2018 RLX Sport Hybrid, Car and Driver's test car",
+  "guide": {
+   "url": "/fitdrive/guides/acura-rlx/",
+   "title": "The Acura RLX Buyer's Guide"
+  },
+  "shop": {
+   "cargurus": "d2214",
+   "model": "RLX"
+  },
+  "hp": 377,
+  "kg": 1984,
+  "kgNote": "Car and Driver's 2018 Sport Hybrid test car",
+  "lbs": 4373,
+  "z60": {
+   "sec": 4.9,
+   "kind": "tested",
+   "note": "Car and Driver, 2018 Sport Hybrid; Motor Trend also recorded 4.9"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 28,
+   "city": 28,
+   "hwy": 29,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2018–2020 Sport Hybrid"
+  },
+  "built": {
+   "count": 17558,
+   "approx": false,
+   "note": "US sales in calendar years 2013–2022, including leftover new cars sold after production ended in June 2020"
+  },
+  "alongside": [],
+  "prev": {
+   "id": "acura-rl-2nd-gen",
+   "name": "Acura RL (second generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/acura-rlx.jpg?v=6a064894",
    "pos": "",
    "fit": ""
   }

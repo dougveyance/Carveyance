@@ -1,0 +1,707 @@
+{
+  "id": "nissan-titan",
+  "make": "Nissan",
+  "model": "Titan",
+  "years": "2017–2024",
+  "byline": "Douglas James",
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "cars": [
+    "nissan-titan-a61"
+  ],
+  "shop": {
+    "cargurus": "d251",
+    "model": "Titan"
+  },
+  "chapters": [
+    "2020-2024",
+    "2017-2019",
+    "pro-4x",
+    "trims-and-cabs",
+    "engine-and-recalls",
+    "used-checklist"
+  ],
+  "series": {
+    "s05": {
+      "name": "2005, the first generation at its peak",
+      "color": "#9aa5b1"
+    },
+    "s17": {
+      "name": "2017",
+      "color": "#5b7f99"
+    },
+    "s18": {
+      "name": "2018",
+      "color": "#5b7f99"
+    },
+    "s19": {
+      "name": "2019",
+      "color": "#5b7f99"
+    },
+    "s20": {
+      "name": "2020, the refresh",
+      "color": "#2E6E96"
+    },
+    "s21": {
+      "name": "2021",
+      "color": "#2E6E96"
+    },
+    "s22": {
+      "name": "2022",
+      "color": "#2E6E96"
+    },
+    "s23": {
+      "name": "2023",
+      "color": "#2E6E96"
+    },
+    "s24": {
+      "name": "2024, the final year",
+      "color": "#e05c2a"
+    },
+    "z17sc": {
+      "name": "2017 SV Single Cab 4x4, Car and Driver",
+      "color": "#9aa5b1"
+    },
+    "z17sl": {
+      "name": "2017 SL Crew Cab 4x2, Car and Driver",
+      "color": "#9aa5b1"
+    },
+    "z17px": {
+      "name": "2017 PRO-4X Crew Cab, Car and Driver",
+      "color": "#9aa5b1"
+    },
+    "z17pr": {
+      "name": "2017 Platinum Reserve 4x4, MotorTrend",
+      "color": "#9aa5b1"
+    },
+    "z20kc": {
+      "name": "2020 SV King Cab 4x2, MotorTrend",
+      "color": "#2E6E96"
+    },
+    "z20px": {
+      "name": "2020 PRO-4X Crew Cab, MotorTrend",
+      "color": "#2E6E96"
+    },
+    "z20sl": {
+      "name": "2020 SL Crew Cab 4x4, MotorWeek",
+      "color": "#2E6E96"
+    },
+    "p1": {
+      "name": "First generation, 2004–2015",
+      "color": "#9aa5b1"
+    },
+    "p2": {
+      "name": "2017–2019",
+      "color": "#5b7f99"
+    },
+    "p3": {
+      "name": "2020–2024, on premium fuel",
+      "color": "#2E6E96"
+    },
+    "q1": {
+      "name": "Single Cab S 4x2",
+      "color": "#9aa5b1"
+    },
+    "q2": {
+      "name": "King Cab S 4x2",
+      "color": "#5b7f99"
+    },
+    "q3": {
+      "name": "Crew Cab S 4x2",
+      "color": "#2E6E96"
+    },
+    "q4": {
+      "name": "Crew Cab PRO-4X",
+      "color": "#e05c2a"
+    },
+    "q5": {
+      "name": "Crew Cab Platinum Reserve 4x4",
+      "color": "#1d4a66"
+    },
+    "t1": {
+      "name": "SV Crew Cab 4x2",
+      "color": "#2E6E96"
+    },
+    "t2": {
+      "name": "Platinum Reserve 4x2",
+      "color": "#1d4a66"
+    },
+    "t3": {
+      "name": "SV Crew Cab 4x4",
+      "color": "#2E6E96"
+    },
+    "t4": {
+      "name": "PRO-4X Crew Cab",
+      "color": "#e05c2a"
+    },
+    "t5": {
+      "name": "Platinum Reserve 4x4",
+      "color": "#1d4a66"
+    },
+    "b1": {
+      "name": "Single Cab, 2017–2019",
+      "color": "#e05c2a"
+    },
+    "b2": {
+      "name": "King Cab, 2017–2024",
+      "color": "#5b7f99"
+    },
+    "b3": {
+      "name": "Crew Cab, 2017–2024",
+      "color": "#2E6E96"
+    },
+    "r1": {
+      "name": "19V-495, alternator harness",
+      "color": "#e05c2a"
+    },
+    "r2": {
+      "name": "22V-671, parking pawl",
+      "color": "#1d4a66"
+    },
+    "r3": {
+      "name": "22V-457, parking pawl",
+      "color": "#1d4a66"
+    },
+    "r4": {
+      "name": "21V-169, tires",
+      "color": "#5b7f99"
+    },
+    "r5": {
+      "name": "21V-471, turn signals, with the XD",
+      "color": "#9aa5b1"
+    },
+    "r6": {
+      "name": "20V-759, engine harness, with the XD",
+      "color": "#9aa5b1"
+    },
+    "r7": {
+      "name": "22V-772, infotainment, with the XD",
+      "color": "#9aa5b1"
+    },
+    "y1": {
+      "name": "King Cab SV 4x4",
+      "color": "#5b7f99"
+    },
+    "y2": {
+      "name": "Crew Cab SV 4x4",
+      "color": "#2E6E96"
+    },
+    "y3": {
+      "name": "Crew Cab SV 4x2",
+      "color": "#2E6E96"
+    },
+    "y4": {
+      "name": "Crew Cab PRO-4X",
+      "color": "#e05c2a"
+    },
+    "y5": {
+      "name": "Platinum Reserve 4x4",
+      "color": "#1d4a66"
+    },
+    "y6": {
+      "name": "Platinum Reserve 4x2",
+      "color": "#1d4a66"
+    }
+  },
+  "charts": {
+    "sales": {
+      "n": 1,
+      "title": "The bump, and then the slide",
+      "sub": "U.S. Titan sales by calendar year, including the XD. The 2005 bar is the first generation's best year, for scale.",
+      "source": "CarSalesBase (2005, 2017–2023); Nissan (2024)",
+      "bars": [
+        [
+          "s05",
+          86945,
+          "86,945"
+        ],
+        [
+          "s17",
+          52924,
+          "52,924"
+        ],
+        [
+          "s18",
+          50459,
+          "50,459"
+        ],
+        [
+          "s19",
+          31514,
+          "31,514"
+        ],
+        [
+          "s20",
+          26441,
+          "26,441"
+        ],
+        [
+          "s21",
+          27406,
+          "27,406"
+        ],
+        [
+          "s22",
+          15064,
+          "15,064"
+        ],
+        [
+          "s23",
+          19189,
+          "19,189"
+        ],
+        [
+          "s24",
+          14662,
+          "14,662"
+        ]
+      ]
+    },
+    "zero60": {
+      "n": 2,
+      "title": "Ten more horsepower, no quicker",
+      "sub": "Instrumented 0–60 mph times in seconds. Cabs, tires and test days differ, but no refreshed truck beat the best 2017 results.",
+      "source": "0-60specs, compiling Car and Driver, MotorTrend and MotorWeek",
+      "bars": [
+        [
+          "z17sc",
+          5.9,
+          "5.9 sec"
+        ],
+        [
+          "z17sl",
+          6.0,
+          "6.0 sec"
+        ],
+        [
+          "z17px",
+          6.4,
+          "6.4 sec"
+        ],
+        [
+          "z17pr",
+          6.9,
+          "6.9 sec"
+        ],
+        [
+          "z20kc",
+          6.3,
+          "6.3 sec"
+        ],
+        [
+          "z20px",
+          7.3,
+          "7.3 sec"
+        ],
+        [
+          "z20sl",
+          7.7,
+          "7.7 sec"
+        ]
+      ]
+    },
+    "power": {
+      "n": 3,
+      "title": "One engine, three ratings",
+      "sub": "Factory horsepower for the 5.6-liter V8. The 2017 redesign added 73 hp; the 2020 refresh added 10 more, on premium fuel.",
+      "source": "Nissan press kits, 2015, 2017 and 2020",
+      "bars": [
+        [
+          "p1",
+          317,
+          "317 hp"
+        ],
+        [
+          "p2",
+          390,
+          "390 hp"
+        ],
+        [
+          "p3",
+          400,
+          "400 hp"
+        ]
+      ]
+    },
+    "prices17": {
+      "n": 4,
+      "title": "What a 2017 Titan cost, in 2026 dollars",
+      "sub": "Nissan's 2017 list prices before the $1,295 destination charge, adjusted for inflation. The same V8 spanned a gap of about $35,800.",
+      "source": "Cars.com; Nissan 2017 price list; U.S. CPI",
+      "bars": [
+        [
+          "q1",
+          40400,
+          "$40,400 (was $29,580)"
+        ],
+        [
+          "q2",
+          44400,
+          "$44,400 (was $32,550)"
+        ],
+        [
+          "q3",
+          48100,
+          "$48,100 (was $35,230)"
+        ],
+        [
+          "q4",
+          62000,
+          "$62,000 (was $45,470)"
+        ],
+        [
+          "q5",
+          76200,
+          "$76,200 (was $55,850)"
+        ]
+      ]
+    },
+    "tow": {
+      "n": 5,
+      "title": "The off-road Titan tows a little less",
+      "sub": "Nissan's maximum trailer ratings for the 2024 Crew Cab, in pounds. Extra equipment is extra weight, and it comes off the rating.",
+      "source": "Nissan 2024 Titan press kit",
+      "bars": [
+        [
+          "t1",
+          9290,
+          "9,290 lb"
+        ],
+        [
+          "t2",
+          9200,
+          "9,200 lb"
+        ],
+        [
+          "t3",
+          9130,
+          "9,130 lb"
+        ],
+        [
+          "t4",
+          9070,
+          "9,070 lb"
+        ],
+        [
+          "t5",
+          9050,
+          "9,050 lb"
+        ]
+      ]
+    },
+    "beds": {
+      "n": 6,
+      "title": "The cab decides the bed",
+      "sub": "Nissan's nominal bed lengths, in feet. Only the Single Cab, dropped after 2019, had a full 8-foot box.",
+      "source": "Nissan 2019 Titan press kit",
+      "bars": [
+        [
+          "b1",
+          8.0,
+          "8.0 ft"
+        ],
+        [
+          "b2",
+          6.5,
+          "6.5 ft"
+        ],
+        [
+          "b3",
+          5.5,
+          "5.5 ft"
+        ]
+      ]
+    },
+    "recalls": {
+      "n": 7,
+      "title": "The big campaigns and the small ones",
+      "sub": "Trucks covered by each campaign, from Nissan's filings with NHTSA. The 3 smallest counts include the Titan XD.",
+      "source": "NHTSA campaign documents",
+      "bars": [
+        [
+          "r1",
+          91319,
+          "91,319"
+        ],
+        [
+          "r2",
+          58767,
+          "58,767"
+        ],
+        [
+          "r3",
+          56189,
+          "56,189"
+        ],
+        [
+          "r4",
+          34612,
+          "34,612"
+        ],
+        [
+          "r5",
+          14719,
+          "14,719"
+        ],
+        [
+          "r6",
+          7583,
+          "7,583"
+        ],
+        [
+          "r7",
+          4979,
+          "4,979"
+        ]
+      ]
+    },
+    "payload": {
+      "n": 8,
+      "title": "What is left for you",
+      "sub": "Nissan's maximum payload for each 2024 configuration, in pounds. Tongue weight, passengers and cargo all come out of this number.",
+      "source": "Nissan 2024 Titan press kit",
+      "bars": [
+        [
+          "y1",
+          1710,
+          "1,710 lb"
+        ],
+        [
+          "y2",
+          1650,
+          "1,650 lb"
+        ],
+        [
+          "y3",
+          1600,
+          "1,600 lb"
+        ],
+        [
+          "y4",
+          1490,
+          "1,490 lb"
+        ],
+        [
+          "y5",
+          1400,
+          "1,400 lb"
+        ],
+        [
+          "y6",
+          1350,
+          "1,350 lb"
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hub-hero": {
+      "credit": "Nissan",
+      "alt": "A red Nissan Titan Crew Cab with a chrome grille parked in front of a white industrial tank"
+    },
+    "hub-2004": {
+      "credit": "Nissan",
+      "alt": "A silver first-generation Nissan Titan Crew Cab on a grassy hillside in the fog"
+    },
+    "ch1-hero": {
+      "credit": "Nissan",
+      "alt": "A black 2022 Nissan Titan Crew Cab on a dirt ranch road beside a wooden fence and a horse"
+    },
+    "ch1-cabin": {
+      "credit": "Nissan",
+      "alt": "The 2022 Nissan Titan dashboard, with the large center touchscreen and leather seats"
+    },
+    "ch1-grille": {
+      "credit": "Nissan",
+      "alt": "Close-up of a refreshed Nissan Titan's black mesh grille and red Nissan badge above dry grassland"
+    },
+    "ch1-2024": {
+      "credit": "Nissan",
+      "alt": "A red 2024 Nissan Titan Crew Cab on dark volcanic rock under a sunset sky"
+    },
+    "ch1-tow": {
+      "credit": "Nissan",
+      "alt": "A black Nissan Titan towing an Airstream travel trailer on an open road at sunset"
+    },
+    "ch2-hero": {
+      "credit": "Nissan",
+      "alt": "A red-orange 2019 Nissan Titan Crew Cab parked in front of snow-capped mountains"
+    },
+    "ch2-front": {
+      "credit": "Nissan",
+      "alt": "A red second-generation Nissan Titan Crew Cab with a chrome grille in an old industrial shed"
+    },
+    "ch2-farm": {
+      "credit": "Nissan",
+      "alt": "A black Nissan Titan Crew Cab parked in a field as a farmer walks toward a red tractor"
+    },
+    "ch2-cabin": {
+      "credit": "Nissan",
+      "alt": "The 2019 Nissan Titan dashboard, with the 7.0-inch touchscreen in the center stack"
+    },
+    "ch2-side": {
+      "credit": "Nissan",
+      "alt": "Side view of a blue 2019 Nissan Titan with TITAN V8 lettering on the fender, parked by a rock wall"
+    },
+    "ch3-hero": {
+      "credit": "Nissan",
+      "alt": "A brown 2020 Nissan Titan PRO-4X Crew Cab on a sandy desert trail"
+    },
+    "ch3-rear": {
+      "credit": "Nissan",
+      "alt": "Rear view of a brown Nissan Titan PRO-4X Crew Cab, with PRO-4X lettering on the bed, on a dry trail"
+    },
+    "ch3-climb": {
+      "credit": "Nissan",
+      "alt": "A gray Nissan Titan PRO-4X climbing a steep dirt bank"
+    },
+    "ch3-2019": {
+      "credit": "Nissan",
+      "alt": "An orange 2019 Nissan Titan PRO-4X kicking up dust on a dirt road"
+    },
+    "ch3-2017": {
+      "credit": "Nissan",
+      "alt": "A yellow 2017 Nissan Titan crossing a rutted dirt course marked with orange flags"
+    },
+    "ch4-hero": {
+      "credit": "Nissan",
+      "alt": "The tan leather cabin of a 2020 Nissan Titan Platinum Reserve, with desert hills outside the windows"
+    },
+    "ch4-2017cabin": {
+      "credit": "Nissan",
+      "alt": "The driver's view of a 2017 Nissan Titan Crew Cab, with a wood-rimmed steering wheel"
+    },
+    "ch4-blue": {
+      "credit": "Nissan",
+      "alt": "A dark blue 2019 Nissan Titan PRO-4X Crew Cab, splashed with mud, on a wooded trail"
+    },
+    "ch4-white": {
+      "credit": "Nissan",
+      "alt": "A white 2024 Nissan Titan towing a camper on a dusty canyon road"
+    },
+    "ch4-bronze": {
+      "credit": "Nissan",
+      "alt": "A green 2024 Nissan Titan SV with the Bronze Edition package, bronze wheels and a bed-mounted sport bar, on rocky ground"
+    },
+    "ch5-hero": {
+      "credit": "Nissan",
+      "alt": "A black Nissan Titan towing an Airstream trailer down a country road, a canoe on its roof rack"
+    },
+    "ch5-engine": {
+      "credit": "Nissan",
+      "alt": "The 5.6-liter V8 engine cover, with V8 and NISSAN molded into it"
+    },
+    "ch5-woods": {
+      "credit": "Nissan",
+      "alt": "A blue Nissan Titan Crew Cab hitched to an Airstream trailer at a wooded campsite"
+    },
+    "ch6-hero": {
+      "credit": "Nissan",
+      "alt": "A dark Nissan Titan Crew Cab small in a wide landscape of golden grass and hills"
+    },
+    "ch6-rear": {
+      "credit": "Nissan",
+      "alt": "Rear view of a black Nissan Titan on a winding road above a valley"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard: 2017–2019 Nissan Titan 4x2 scores 7.0 out of 10"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard: 2017–2019 Nissan Titan 4x4 scores 7.0 out of 10"
+    },
+    "score-3": {
+      "alt": "Carveyance scorecard: 2020–2024 Nissan Titan 4x2 scores 7.3 out of 10"
+    },
+    "score-4": {
+      "alt": "Carveyance scorecard: 2020–2024 Nissan Titan 4x4 scores 7.3 out of 10"
+    },
+    "score-5": {
+      "alt": "Carveyance scorecard: 2017–2019 Nissan Titan PRO-4X scores 7.0 out of 10"
+    },
+    "score-6": {
+      "alt": "Carveyance scorecard: 2020–2024 Nissan Titan PRO-4X scores 7.4 out of 10"
+    }
+  },
+  "find": {
+    "picker": [
+      {
+        "model": "Titan",
+        "years": "2020–2024",
+        "ch": "2020-2024"
+      },
+      {
+        "model": "Titan",
+        "years": "2017–2019",
+        "ch": "2017-2019"
+      },
+      {
+        "model": "Titan PRO-4X",
+        "years": "2017–2024",
+        "ch": "pro-4x"
+      },
+      {
+        "model": "Single Cab, King Cab or Crew Cab",
+        "years": "2017–2024",
+        "ch": "trims-and-cabs"
+      }
+    ],
+    "terms": {
+      "": [
+        "Titan",
+        "Nissan Titan",
+        "full-size pickup",
+        "full-size truck",
+        "Nissan full-size truck",
+        "half-ton pickup",
+        "V8 pickup"
+      ],
+      "2020-2024": [
+        "2020 Titan refresh",
+        "400 hp Titan",
+        "nine-speed Titan",
+        "Safety Shield 360",
+        "2024 Titan",
+        "last Titan"
+      ],
+      "2017-2019": [
+        "2017 Titan",
+        "390 hp Titan",
+        "seven-speed Titan",
+        "Titan Single Cab",
+        "2019 Titan CarPlay"
+      ],
+      "pro-4x": [
+        "Titan PRO-4X",
+        "rear locker",
+        "Bilstein",
+        "off-road Titan"
+      ],
+      "trims-and-cabs": [
+        "Titan SV",
+        "Titan SL",
+        "Platinum Reserve",
+        "Midnight Edition",
+        "Bronze Edition",
+        "King Cab",
+        "Crew Cab",
+        "8-foot bed"
+      ],
+      "engine-and-recalls": [
+        "Titan engine knock",
+        "NTB19-057",
+        "cylinder 7",
+        "parking pawl recall",
+        "22V457",
+        "22V671",
+        "Titan recalls",
+        "Titan problems"
+      ],
+      "used-checklist": [
+        "used Titan",
+        "Titan payload",
+        "Titan towing",
+        "Titan buying checklist"
+      ]
+    }
+  }
+}

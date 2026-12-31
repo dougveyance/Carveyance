@@ -44522,6 +44522,67 @@ const CARS_INDEX = [
   }
  },
  {
+  "id": "nissan-titan-a61",
+  "name": "Nissan Titan (second generation)",
+  "aka": [
+   "A61",
+   "Titan PRO-4X",
+   "Titan Platinum Reserve",
+   "Titan King Cab",
+   "Titan Crew Cab"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan North America (Canton, Mississippi)",
+  "years": "2017–2024",
+  "start": 2017,
+  "body": "2- and 4-door full-size pickup",
+  "engine": "5.6-liter Endurance V8",
+  "country": "Japan / United States",
+  "quick": "The second-generation Titan, Nissan's full-size pickup from 2017 to 2024, with a 5.6-liter V8 in every truck: 390 hp at first and 400 hp after the 2020 refresh.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or part-time four-wheel drive",
+  "gearbox": "7-speed automatic (2017–2019); 9-speed automatic (2020–2024)",
+  "specsFor": "2023 Titan PRO-4X Crew Cab 4x4",
+  "guide": {
+   "url": "/fitdrive/guides/nissan-titan/",
+   "title": "The Nissan Titan Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 400,
+  "kg": 2631,
+  "kgNote": "Curb, 2023 PRO-4X Crew Cab",
+  "lbs": 5800,
+  "z60": {
+   "sec": 7.3,
+   "kind": "tested",
+   "note": "MotorTrend, 2020 PRO-4X Crew Cab. Quarter mile 15.6 sec at 90.9 mph"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 17,
+   "city": 15,
+   "hwy": 20,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2023 PRO-4X Crew Cab 4x4 (via Edmunds)"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Nissan Titan (first generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-titan-a61.jpg?v=961e2204",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
   "id": "nissan-altima-l32",
   "name": "Nissan Altima (L32)",
   "aka": [

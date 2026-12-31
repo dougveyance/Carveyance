@@ -1,0 +1,612 @@
+{
+ "id": "acura-rlx",
+ "make": "Acura",
+ "model": "RLX",
+ "years": "2016–2020",
+ "byline": "Douglas James",
+ "published": "2026-12-31",
+ "updated": "2026-12-31",
+ "cars": [
+  "acura-rlx"
+ ],
+ "shop": {
+  "cargurus": "d2214",
+  "model": "RLX"
+ },
+ "chapters": [
+  "p-aws",
+  "sport-hybrid",
+  "years-and-trims",
+  "recalls-and-checklist"
+ ],
+ "series": {
+  "f86": {
+   "name": "1986 Legend",
+   "color": "#7fa6c2"
+  },
+  "f91": {
+   "name": "1991 Legend",
+   "color": "#7fa6c2"
+  },
+  "f96": {
+   "name": "1996 3.5RL",
+   "color": "#2E6E96"
+  },
+  "f05": {
+   "name": "2005 RL",
+   "color": "#2E6E96"
+  },
+  "f14": {
+   "name": "2014 RLX",
+   "color": "#e05c2a"
+  },
+  "f18": {
+   "name": "2018 RLX P-AWS",
+   "color": "#e05c2a"
+  },
+  "s88": {
+   "name": "1988, Legend",
+   "color": "#7fa6c2"
+  },
+  "s91": {
+   "name": "1991, Legend",
+   "color": "#7fa6c2"
+  },
+  "s95": {
+   "name": "1995, Legend",
+   "color": "#7fa6c2"
+  },
+  "s97": {
+   "name": "1997, 3.5RL",
+   "color": "#2E6E96"
+  },
+  "s05": {
+   "name": "2005, RL",
+   "color": "#2E6E96"
+  },
+  "s08": {
+   "name": "2008, RL",
+   "color": "#2E6E96"
+  },
+  "s12": {
+   "name": "2012, RL",
+   "color": "#2E6E96"
+  },
+  "s13": {
+   "name": "2013, RLX",
+   "color": "#e05c2a"
+  },
+  "s16": {
+   "name": "2016, RLX",
+   "color": "#e05c2a"
+  },
+  "s19": {
+   "name": "2019, RLX",
+   "color": "#e05c2a"
+  },
+  "s20": {
+   "name": "2020, RLX",
+   "color": "#e05c2a"
+  },
+  "e16g": {
+   "name": "2016 P-AWS",
+   "color": "#7fa6c2"
+  },
+  "e16h": {
+   "name": "2016 Sport Hybrid",
+   "color": "#e05c2a"
+  },
+  "e17g": {
+   "name": "2017 P-AWS",
+   "color": "#7fa6c2"
+  },
+  "e17h": {
+   "name": "2017 Sport Hybrid",
+   "color": "#e05c2a"
+  },
+  "e18g": {
+   "name": "2018–2020 P-AWS",
+   "color": "#7fa6c2"
+  },
+  "e18h": {
+   "name": "2018–2020 Sport Hybrid",
+   "color": "#e05c2a"
+  },
+  "pv6": {
+   "name": "3.5-liter V6",
+   "color": "#7fa6c2"
+  },
+  "pfm": {
+   "name": "Front motor",
+   "color": "#2E6E96"
+  },
+  "prm": {
+   "name": "Each rear motor",
+   "color": "#2E6E96"
+  },
+  "psys": {
+   "name": "Whole system, combined",
+   "color": "#e05c2a"
+  },
+  "t1": {
+   "name": "P-AWS",
+   "color": "#7fa6c2"
+  },
+  "t2": {
+   "name": "P-AWS with Krell audio",
+   "color": "#7fa6c2"
+  },
+  "t3": {
+   "name": "Sport Hybrid",
+   "color": "#e05c2a"
+  },
+  "b16g": {
+   "name": "2016 P-AWS with Navigation",
+   "color": "#7fa6c2"
+  },
+  "b16h": {
+   "name": "2016 Sport Hybrid Technology",
+   "color": "#e05c2a"
+  },
+  "b17g": {
+   "name": "2017 P-AWS Technology",
+   "color": "#7fa6c2"
+  },
+  "b17h": {
+   "name": "2017 Sport Hybrid Technology",
+   "color": "#e05c2a"
+  },
+  "b18g": {
+   "name": "2018 P-AWS",
+   "color": "#7fa6c2"
+  },
+  "b18h": {
+   "name": "2018 Sport Hybrid",
+   "color": "#e05c2a"
+  },
+  "b19g": {
+   "name": "2019 P-AWS",
+   "color": "#7fa6c2"
+  },
+  "b19h": {
+   "name": "2019 Sport Hybrid",
+   "color": "#e05c2a"
+  },
+  "b20g": {
+   "name": "2020 P-AWS",
+   "color": "#7fa6c2"
+  },
+  "b20h": {
+   "name": "2020 Sport Hybrid",
+   "color": "#e05c2a"
+  }
+ },
+ "charts": {
+  "price": {
+   "n": 1,
+   "title": "What Acura's flagship cost at launch, in 2026 dollars",
+   "sub": "The cheapest version of each flagship generation when it was launched, plus the refreshed 2018 RLX, before destination. Converted to 2026 dollars from the year the price was announced, with the original price in parentheses.",
+   "source": "Acura and Honda press material; Cars.com; Autoblog; US CPI",
+   "bars": [
+    [
+     "f86",
+     60700,
+     "$60,700 ($19,898 then)"
+    ],
+    [
+     "f91",
+     68600,
+     "$68,600 ($26,800 then)"
+    ],
+    [
+     "f96",
+     87400,
+     "$87,400 ($41,000 then)"
+    ],
+    [
+     "f05",
+     86600,
+     "$86,600 ($48,900 then)"
+    ],
+    [
+     "f14",
+     69600,
+     "$69,600 ($48,450 then)"
+    ],
+    [
+     "f18",
+     74900,
+     "$74,900 ($54,900 then)"
+    ]
+   ]
+  },
+  "sales": {
+   "n": 2,
+   "title": "US sales of Acura's flagship sedan, selected years",
+   "sub": "Calendar-year US sales of the Legend, the RL and the RLX. The Legend's best year was 1988; the RLX never matched the 1990s RL.",
+   "source": "GoodCarBadCar (Legend); Wikipedia, citing Acura sales reports (RL and RLX)",
+   "bars": [
+    [
+     "s88",
+     70770,
+     "70,770"
+    ],
+    [
+     "s91",
+     65689,
+     "65,689"
+    ],
+    [
+     "s95",
+     18159,
+     "18,159"
+    ],
+    [
+     "s97",
+     16004,
+     "16,004"
+    ],
+    [
+     "s05",
+     17572,
+     "17,572"
+    ],
+    [
+     "s08",
+     4517,
+     "4,517"
+    ],
+    [
+     "s12",
+     379,
+     "379"
+    ],
+    [
+     "s13",
+     5014,
+     "5,014"
+    ],
+    [
+     "s16",
+     1478,
+     "1,478"
+    ],
+    [
+     "s19",
+     1019,
+     "1,019"
+    ],
+    [
+     "s20",
+     1054,
+     "1,054"
+    ]
+   ]
+  },
+  "economy": {
+   "n": 3,
+   "title": "EPA combined fuel economy, 2016–2020",
+   "sub": "Miles per gallon on the EPA's combined cycle. The hybrid's lead shrank from 6 mpg to 5 as the ratings changed, and the 2018 P-AWS's new 10-speed didn't improve its combined figure.",
+   "source": "Acura pricing and EPA releases for 2016, 2017, 2018, 2019 and 2020",
+   "bars": [
+    [
+     "e16g",
+     24,
+     "24 mpg"
+    ],
+    [
+     "e16h",
+     30,
+     "30 mpg"
+    ],
+    [
+     "e17g",
+     23,
+     "23 mpg"
+    ],
+    [
+     "e17h",
+     29,
+     "29 mpg"
+    ],
+    [
+     "e18g",
+     23,
+     "23 mpg"
+    ],
+    [
+     "e18h",
+     28,
+     "28 mpg"
+    ]
+   ]
+  },
+  "split": {
+   "n": 4,
+   "title": "Where the Sport Hybrid's power comes from",
+   "sub": "Peak outputs in horsepower. The system total is 377 hp, not the 429 hp the parts add up to, because the engine and motors don't all reach their peaks at the same moment.",
+   "source": "Acura 2016 RLX specifications",
+   "bars": [
+    [
+     "pv6",
+     310,
+     "310 hp"
+    ],
+    [
+     "pfm",
+     47,
+     "47 hp"
+    ],
+    [
+     "prm",
+     36,
+     "36 hp"
+    ],
+    [
+     "psys",
+     377,
+     "377 hp"
+    ]
+   ]
+  },
+  "trunk": {
+   "n": 5,
+   "title": "Trunk space, 2016 RLX",
+   "sub": "EPA cargo volume in cubic feet. The Sport Hybrid's battery and electronics take about 3 cubic feet; Acura listed it only with the Krell audio system.",
+   "source": "Acura 2016 RLX specifications",
+   "bars": [
+    [
+     "t1",
+     14.9,
+     "14.9 cu ft"
+    ],
+    [
+     "t2",
+     14.7,
+     "14.7 cu ft"
+    ],
+    [
+     "t3",
+     11.6,
+     "11.6 cu ft"
+    ]
+   ]
+  },
+  "base": {
+   "n": 6,
+   "title": "What the cheapest RLX of each kind cost, in 2026 dollars",
+   "sub": "The lowest list price for each powertrain and model year, before destination, converted to 2026 dollars from the year Acura published the price list, with the original price in parentheses.",
+   "source": "Acura pricing releases for each model year; US CPI",
+   "bars": [
+    [
+     "b16g",
+     71900,
+     "$71,900 ($50,950 then)"
+    ],
+    [
+     "b16h",
+     84600,
+     "$84,600 ($59,950 then)"
+    ],
+    [
+     "b17g",
+     74300,
+     "$74,300 ($54,450 then)"
+    ],
+    [
+     "b17h",
+     81800,
+     "$81,800 ($59,950 then)"
+    ],
+    [
+     "b18g",
+     74900,
+     "$74,900 ($54,900 then)"
+    ],
+    [
+     "b18h",
+     84500,
+     "$84,500 ($61,900 then)"
+    ],
+    [
+     "b19g",
+     73100,
+     "$73,100 ($54,900 then)"
+    ],
+    [
+     "b19h",
+     82500,
+     "$82,500 ($61,900 then)"
+    ],
+    [
+     "b20g",
+     71800,
+     "$71,800 ($54,900 then)"
+    ],
+    [
+     "b20h",
+     81000,
+     "$81,000 ($61,900 then)"
+    ]
+   ]
+  }
+ },
+ "photos": {
+  "hub-hero": {
+   "credit": "Acura",
+   "alt": "A red 2018 Acura RLX Sport Hybrid parked in front of the downtown Los Angeles skyline",
+   "caption": "A 2018 RLX Sport Hybrid in Los Angeles"
+  },
+  "hub-2018": {
+   "credit": "Acura",
+   "alt": "A white 2018 Acura RLX Sport Hybrid driving on a coastal highway",
+   "caption": "A 2018 RLX Sport Hybrid"
+  },
+  "ch1-hero": {
+   "credit": "Acura",
+   "alt": "A white 2018 Acura RLX parked beneath a modern building",
+   "caption": "A 2018 RLX Sport Hybrid. From outside, the P-AWS car looks the same apart from its badges"
+  },
+  "ch1-engine": {
+   "credit": "Acura",
+   "alt": "The RLX P-AWS's 3.5-liter V6 engine and 10-speed automatic transmission on a white background",
+   "caption": "The 2018 P-AWS's 3.5-liter V6 and 10-speed automatic"
+  },
+  "ch1-cabin": {
+   "credit": "Acura",
+   "alt": "The black leather front seats and dashboard of a pre-2018 Acura RLX",
+   "caption": "The cabin of a pre-2018 RLX"
+  },
+  "ch2-hero": {
+   "credit": "Acura",
+   "alt": "A red 2018 Acura RLX Sport Hybrid driving down a city street",
+   "caption": "A 2018 RLX Sport Hybrid"
+  },
+  "ch2-badge": {
+   "credit": "Acura",
+   "alt": "The Hybrid badge on the front fender of a red 2018 Acura RLX",
+   "caption": "The Sport Hybrid's fender badge"
+  },
+  "ch2-cutaway": {
+   "credit": "Acura",
+   "alt": "A see-through illustration of the 2018 Acura RLX Sport Hybrid showing its engine, motors and battery",
+   "caption": "The Sport Hybrid's layout: a V6 and motor up front, 2 motors at the back"
+  },
+  "ch2-motor": {
+   "credit": "Acura",
+   "alt": "The RLX Sport Hybrid's twin rear electric motor unit on a white background",
+   "caption": "The twin motor unit that drives the rear wheels"
+  },
+  "ch2-trunk": {
+   "credit": "Acura",
+   "alt": "The open trunk of a red 2018 Acura RLX Sport Hybrid",
+   "caption": "The Sport Hybrid's trunk"
+  },
+  "ch2-rear": {
+   "credit": "Acura",
+   "alt": "The rear of a red 2018 Acura RLX Sport Hybrid on a coastal road",
+   "caption": "A 2018 RLX Sport Hybrid"
+  },
+  "ch3-hero": {
+   "credit": "Acura",
+   "alt": "A dark blue 2018 Acura RLX driving on a mountain road with snow on the hills",
+   "caption": "A 2018 RLX Sport Hybrid"
+  },
+  "ch3-dash": {
+   "credit": "Acura",
+   "alt": "The dashboard of a pre-2018 Acura RLX with its 2 center screens",
+   "caption": "The dashboard of a pre-2018 RLX, with its 2 screens"
+  },
+  "ch3-red": {
+   "credit": "Acura",
+   "alt": "A red 2018 Acura RLX Sport Hybrid with its diamond pentagon grille, parked in the hills",
+   "caption": "The 2018 refresh brought the diamond pentagon grille"
+  },
+  "ch3-cluster": {
+   "credit": "Acura",
+   "alt": "The instrument cluster of a 2018 Acura RLX with a white leather steering wheel",
+   "caption": "A 2018 RLX's instruments"
+  },
+  "ch3-silver": {
+   "credit": "Acura",
+   "alt": "A silver 2018 Acura RLX driving along a coast road",
+   "caption": "A 2018 RLX"
+  },
+  "ch4-hero": {
+   "credit": "Acura",
+   "alt": "The rear of a red 2018 Acura RLX driving past modern buildings",
+   "caption": "A 2018 RLX"
+  },
+  "ch4-white": {
+   "credit": "Acura",
+   "alt": "A white 2018 Acura RLX Sport Hybrid parked on a city street lined with trees",
+   "caption": "A 2018 RLX Sport Hybrid"
+  },
+  "ch4-engine": {
+   "credit": "Acura",
+   "alt": "The engine bay of a pre-2018 Acura RLX with its 3.5-liter V6",
+   "caption": "The 3.5-liter V6 under the hood of a pre-2018 RLX"
+  },
+  "score-1": {
+   "credit": "Carveyance",
+   "alt": "Carveyance scorecard for the 2016–2017 RLX P-AWS"
+  },
+  "score-2": {
+   "credit": "Carveyance",
+   "alt": "Carveyance scorecard for the 2016–2017 RLX Sport Hybrid"
+  },
+  "score-3": {
+   "credit": "Carveyance",
+   "alt": "Carveyance scorecard for the 2018–2020 RLX P-AWS"
+  },
+  "score-4": {
+   "credit": "Carveyance",
+   "alt": "Carveyance scorecard for the 2018–2020 RLX Sport Hybrid"
+  }
+ },
+ "find": {
+  "picker": [
+   {
+    "model": "RLX P-AWS, front-wheel drive with rear-wheel steering",
+    "years": "2016–2020",
+    "ch": "p-aws"
+   },
+   {
+    "model": "RLX Sport Hybrid SH-AWD",
+    "years": "2016–2020",
+    "ch": "sport-hybrid"
+   }
+  ],
+  "terms": {
+   "": [
+    "Acura RLX",
+    "RLX",
+    "Acura flagship sedan",
+    "Acura large sedan",
+    "Acura Legend replacement",
+    "Acura RL replacement"
+   ],
+   "p-aws": [
+    "RLX P-AWS",
+    "RLX V6",
+    "RLX 3.5",
+    "RLX rear steering",
+    "RLX 10-speed",
+    "RLX Technology",
+    "precision all-wheel steer",
+    "RLX toe actuator"
+   ],
+   "sport-hybrid": [
+    "RLX Sport Hybrid",
+    "RLX hybrid",
+    "RLX SH-AWD",
+    "RLX three motor",
+    "RLX 377 hp",
+    "RLX 0-60",
+    "RLX NSX"
+   ],
+   "years-and-trims": [
+    "2016 RLX",
+    "2017 RLX",
+    "2018 RLX",
+    "2019 RLX",
+    "2020 RLX",
+    "RLX Advance",
+    "RLX price",
+    "RLX refresh",
+    "RLX trims",
+    "RLX discontinued",
+    "last RLX"
+   ],
+   "recalls-and-checklist": [
+    "RLX recall",
+    "RLX recalls",
+    "RLX fuel pump",
+    "RLX timing belt",
+    "RLX reliability",
+    "RLX used price",
+    "RLX warranty extension"
+   ]
+  }
+ }
+}

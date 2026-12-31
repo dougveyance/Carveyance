@@ -66583,7 +66583,10 @@ const CARS = [
   },
   {
     "id": "acura-integra-type-r-dc2",
-    "family": {"id": "acura-integra", "name": "Acura Integra"},
+    "family": {
+      "id": "acura-integra",
+      "name": "Acura Integra"
+    },
     "name": "Acura Integra Type R (DC2)",
     "aka": [
       "Honda Integra Type R",
@@ -66637,34 +66640,34 @@ const CARS = [
       "src": "https://www.hagerty.com/media/?p=185725"
     },
     "versions": [
-     {
-      "name": "2000–2001",
-      "detail": "Phoenix Yellow and black pearl join the range; there was no 1999 car"
-     },
-     {
-      "name": "1997–1998",
-      "detail": "Championship White only",
-      "power": {
-       "na": "No separate output figure sourced for this version"
+      {
+        "name": "2000–2001",
+        "detail": "Phoenix Yellow and black pearl join the range; there was no 1999 car"
       },
-      "weight": {
-       "kg": 1197,
-       "lb": 2639,
-       "note": "The published figure is for the body; no separate figure by version",
-       "src": "https://acuranews.com/en-US/releases/release-038578562975f17ab17410004c34c8a5-2001-acura-integra-type-r-specifications"
-      },
-      "zero60": {
-       "na": "No instrumented test sourced for this version"
-      },
-      "mpg": {
-       "na": "Predates EPA fuel-economy ratings"
+      {
+        "name": "1997–1998",
+        "detail": "Championship White only",
+        "power": {
+          "na": "No separate output figure sourced for this version"
+        },
+        "weight": {
+          "kg": 1197,
+          "lb": 2639,
+          "note": "The published figure is for the body; no separate figure by version",
+          "src": "https://acuranews.com/en-US/releases/release-038578562975f17ab17410004c34c8a5-2001-acura-integra-type-r-specifications"
+        },
+        "zero60": {
+          "na": "No instrumented test sourced for this version"
+        },
+        "mpg": {
+          "na": "Predates EPA fuel-economy ratings"
+        }
       }
-     }
     ],
     "predecessor": null,
     "successor": {
-      "name": "Acura RSX Type-S",
-      "id": null
+      "name": "Acura RSX",
+      "id": "acura-rsx"
     },
     "quick": "Honda's Type R treatment applied to the Integra: a 195-hp, 8,400-rpm 1.8-liter in a stripped, stiffened front-drive coupe. Acura sold barely 10,000 in the US, and it is still the front-drive car the others get measured against.",
     "story": [
@@ -66676,7 +66679,13 @@ const CARS = [
       "credit": "Carveyance",
       "caption": "A Phoenix Yellow Type R at the 2026 Los Angeles Auto Show"
     },
-    "match": []
+    "match": [],
+    "alongside": [
+      {
+        "name": "Acura Integra (third generation)",
+        "id": "acura-integra-3rd-gen"
+      }
+    ]
   },
   {
     "id": "ferrari-f355",
@@ -80745,6 +80754,709 @@ const CARS = [
     ]
   },
   {
+    "id": "acura-integra-1st-gen",
+    "family": {
+      "id": "acura-integra",
+      "name": "Acura Integra"
+    },
+    "name": "Acura Integra (first generation)",
+    "aka": [
+      "Integra RS",
+      "Integra LS",
+      "Honda Quint Integra",
+      "DA1"
+    ],
+    "make": "Acura",
+    "maker": "Honda (Japan)",
+    "country": "Japan",
+    "years": "1986–1989",
+    "start": 1986,
+    "end": 1989,
+    "shop": null,
+    "body": "3-door or 5-door hatchback",
+    "engine": "1.6-liter DOHC 16-valve inline-4",
+    "drive": "Front-wheel drive",
+    "gearbox": "5-speed manual or 4-speed automatic",
+    "specsFor": "1986 Integra LS 3-door, 5-speed",
+    "power": {
+      "hp": 113,
+      "note": "At 6,250 rpm, with 99 lb-ft; 118 hp and 103 lb-ft from 1988",
+      "src": "https://acuranews.com/en-US/releases/acura-integra-timeline-and-milestones"
+    },
+    "weight": {
+      "kg": 1080,
+      "lb": 2380,
+      "note": "Car and Driver's 1986 LS 3-door test car",
+      "src": "https://www.0-60specs.com/acura/integra-0-60-times"
+    },
+    "zero60": {
+      "sec": 8.8,
+      "kind": "tested",
+      "note": "Car and Driver, 1986 LS 3-door",
+      "src": "https://www.0-60specs.com/acura/integra-0-60-times"
+    },
+    "top": {
+      "na": "Acura published no top speed"
+    },
+    "mpg": {
+      "combined": 25,
+      "city": 23,
+      "hwy": 28,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 1986 5-speed, 23 city and 28 highway; combined worked out the EPA way from the city and highway ratings",
+      "src": "https://www.0-60specs.com/acura/integra-0-60-times"
+    },
+    "built": {
+      "count": 217455,
+      "approx": true,
+      "note": "Sold in the US in calendar years 1986–1989",
+      "src": "https://en.wikipedia.org/wiki/Honda_Integra"
+    },
+    "versions": [
+      {
+        "name": "RS and LS, 113 hp (1986–1987)",
+        "detail": "The launch cars, sold from Acura's first day, March 27, 1986, as 3-door and 5-door hatchbacks. The 1986 RS 3-door listed at $9,743, about $29,700 in 2026 money",
+        "power": {
+          "hp": 113,
+          "note": "With 99 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/acura-integra-timeline-and-milestones"
+        },
+        "weight": {
+          "kg": 1080,
+          "lb": 2380,
+          "note": "Car and Driver's 1986 LS 3-door test car",
+          "src": "https://www.0-60specs.com/acura/integra-0-60-times"
+        },
+        "zero60": {
+          "sec": 8.8,
+          "kind": "tested",
+          "note": "Car and Driver, 1986 LS 3-door",
+          "src": "https://www.0-60specs.com/acura/integra-0-60-times"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 25,
+          "city": 23,
+          "hwy": 28,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 1986 5-speed; combined worked out the EPA way from the city and highway ratings",
+          "src": "https://www.0-60specs.com/acura/integra-0-60-times"
+        }
+      },
+      {
+        "name": "RS, LS and LS Special Edition, 118 hp (1988–1989)",
+        "detail": "Refreshed with new bumpers and a restyled interior, 5 more horsepower and an LS Special Edition",
+        "power": {
+          "hp": 118,
+          "note": "With 103 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/acura-integra-timeline-and-milestones"
+        },
+        "weight": {
+          "kg": 1080,
+          "lb": 2380,
+          "note": "Car and Driver's 1986 LS 3-door; no separate figure found for the 1988–1989 car",
+          "src": "https://www.0-60specs.com/acura/integra-0-60-times"
+        },
+        "zero60": {
+          "sec": 8.8,
+          "kind": "tested",
+          "note": "Car and Driver's 1986 LS; the 118-hp car wasn't instrumented-tested by a major outlet",
+          "src": "https://www.0-60specs.com/acura/integra-0-60-times"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 25,
+          "city": 23,
+          "hwy": 28,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA figure for the 1986 5-speed; no separate 1988–1989 rating found; combined worked out the EPA way from the city and highway ratings",
+          "src": "https://www.0-60specs.com/acura/integra-0-60-times"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": {
+      "name": "Acura Integra (second generation)",
+      "id": "acura-integra-2nd-gen"
+    },
+    "quick": "One of the 2 cars that launched Acura in March 1986: a light, high-revving hatchback with a twin-cam 1.6 and pop-up headlights, and a Car and Driver 10Best winner in its second year.",
+    "story": [
+      "Honda opened Acura in America on March 27, 1986, with 2 cars: the Legend sedan and the Integra, a compact hatchback offered with 3 or 5 doors in RS and LS trim. Its fuel-injected 1.6-liter engine had double overhead camshafts and 16 valves, rare in a small car at the time, and made 113 hp at 6,250 rpm, with a 5-speed manual or a 4-speed automatic. The RS 3-door started at $9,743, about $29,700 in 2026 money.",
+      "Car and Driver put the Integra on its 10Best list for 1987, the first of 8 appearances, and a Comptech-prepared car won the IMSA International Sedan series that year and the next. A 1988 refresh brought new bumpers, a restyled interior, an LS Special Edition and 118 hp. The second generation replaced it in the spring of 1989. The car in the photo is a 1986 LS."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Acura",
+      "caption": "A 1986 Acura Integra LS"
+    },
+    "guide": null,
+    "match": []
+  },
+  {
+    "id": "acura-integra-2nd-gen",
+    "family": {
+      "id": "acura-integra",
+      "name": "Acura Integra"
+    },
+    "name": "Acura Integra (second generation)",
+    "aka": [
+      "Integra GS-R",
+      "Integra RS",
+      "Integra LS",
+      "Integra GS",
+      "DA9",
+      "DB1",
+      "DB2"
+    ],
+    "make": "Acura",
+    "maker": "Honda (Suzuka, Japan)",
+    "country": "Japan",
+    "years": "1990–1993",
+    "start": 1990,
+    "end": 1993,
+    "shop": null,
+    "body": "3-door hatchback or 4-door sedan",
+    "engine": "1.8-liter DOHC inline-4; 1.7-liter DOHC VTEC in the GS-R",
+    "drive": "Front-wheel drive",
+    "gearbox": "5-speed manual or 4-speed automatic; manual only in the GS-R",
+    "specsFor": "1992 Integra GS-R 3-door",
+    "power": {
+      "hp": 160,
+      "note": "GS-R 1.7-liter VTEC, with 117 lb-ft; the 1.8 made 130 hp, then 140 hp from 1992",
+      "src": "https://acuranews.com/en-US/releases/acura-integra-timeline-and-milestones"
+    },
+    "weight": {
+      "kg": 1213,
+      "lb": 2675,
+      "note": "Car and Driver's 1992 GS-R test car",
+      "src": "https://www.0-60specs.com/acura/integra-0-60-times"
+    },
+    "zero60": {
+      "sec": 6.8,
+      "kind": "tested",
+      "note": "Car and Driver, 1992 GS-R 3-door",
+      "src": "https://www.0-60specs.com/acura/integra-0-60-times"
+    },
+    "top": {
+      "na": "Acura published no top speed"
+    },
+    "mpg": {
+      "combined": 23,
+      "city": 21,
+      "hwy": 26,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 1992 GS-R 5-speed, 21 city and 26 highway; combined worked out the EPA way from the city and highway ratings",
+      "src": "https://www.0-60specs.com/acura/integra-0-60-times"
+    },
+    "built": {
+      "count": 262245,
+      "approx": true,
+      "note": "Sold in the US in calendar years 1990–1993",
+      "src": "https://en.wikipedia.org/wiki/Honda_Integra"
+    },
+    "versions": [
+      {
+        "name": "GS-R, 1.7 VTEC (1992–1993)",
+        "detail": "Acura's second VTEC car after the NSX, with a close-ratio 5-speed manual only",
+        "power": {
+          "hp": 160,
+          "note": "With 117 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/acura-integra-timeline-and-milestones"
+        },
+        "weight": {
+          "kg": 1213,
+          "lb": 2675,
+          "note": "Car and Driver's 1992 GS-R test car",
+          "src": "https://www.0-60specs.com/acura/integra-0-60-times"
+        },
+        "zero60": {
+          "sec": 6.8,
+          "kind": "tested",
+          "note": "Car and Driver, 1992 GS-R 3-door",
+          "src": "https://www.0-60specs.com/acura/integra-0-60-times"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 23,
+          "city": 21,
+          "hwy": 26,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 1992 GS-R 5-speed; combined worked out the EPA way from the city and highway ratings",
+          "src": "https://www.0-60specs.com/acura/integra-0-60-times"
+        }
+      },
+      {
+        "name": "RS, LS and GS, 1.8 (1992–1993)",
+        "detail": "The revised 1.8, with 10 more horsepower. A 1993 LS Special Edition added leather and high-performance tires",
+        "power": {
+          "hp": 140,
+          "note": "With 126 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/acura-integra-timeline-and-milestones"
+        },
+        "weight": {
+          "kg": 1193,
+          "lb": 2630,
+          "note": "Car and Driver's 1990 GS sedan; no separate figure found for the 1992–1993 car",
+          "src": "https://www.0-60specs.com/acura/integra-0-60-times"
+        },
+        "zero60": {
+          "sec": 8.6,
+          "kind": "tested",
+          "note": "Car and Driver's 1990 GS sedan, with 10 hp less; no later 1.8 was tested",
+          "src": "https://www.0-60specs.com/acura/integra-0-60-times"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 23,
+          "city": 21,
+          "hwy": 26,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA figure for the 1990 GS 5-speed; combined worked out the EPA way from the city and highway ratings",
+          "src": "https://www.0-60specs.com/acura/integra-0-60-times"
+        }
+      },
+      {
+        "name": "RS, LS and GS, 1.8 (1990–1991)",
+        "detail": "The launch cars, with double-wishbone suspension at all 4 corners. The 1990 RS 3-door listed at $12,245, about $33,000 in 2026 money",
+        "power": {
+          "hp": 130,
+          "note": "With 121 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/acura-integra-timeline-and-milestones"
+        },
+        "weight": {
+          "kg": 1193,
+          "lb": 2630,
+          "note": "Car and Driver's 1990 GS sedan test car",
+          "src": "https://www.0-60specs.com/acura/integra-0-60-times"
+        },
+        "zero60": {
+          "sec": 8.6,
+          "kind": "tested",
+          "note": "Car and Driver, 1990 GS sedan",
+          "src": "https://www.0-60specs.com/acura/integra-0-60-times"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 23,
+          "city": 21,
+          "hwy": 26,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 1990 GS 5-speed, 21 city and 26 highway; combined worked out the EPA way from the city and highway ratings",
+          "src": "https://www.0-60specs.com/acura/integra-0-60-times"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Acura Integra (first generation)",
+      "id": "acura-integra-1st-gen"
+    },
+    "successor": {
+      "name": "Acura Integra (third generation)",
+      "id": "acura-integra-3rd-gen"
+    },
+    "quick": "The Integra that grew up and got VTEC: a bigger 1.8-liter, double-wishbone suspension all around, a new sedan, and from 1992 the 160-hp GS-R.",
+    "story": [
+      "The second Integra arrived in the spring of 1989 as a 1990 model, longer, lower and wider than the first, with double-wishbone suspension at every corner. The 5-door was dropped in favor of a 4-door sedan alongside the 3-door hatchback, and a 1.8-liter twin-cam made 130 hp in RS, LS and GS trim. The 1990 RS 3-door listed at $12,245, about $33,000 in 2026 money, and Integra sales peaked that year at 83,559 in the US.",
+      "For 1992 the 1.8 gained 10 hp, and the GS-R arrived with a 1.7-liter VTEC engine making 160 hp, the second Acura with VTEC after the NSX, sold only with a 5-speed manual. Car and Driver timed one at 6.8 seconds to 60 mph. A GS-R served as the safety car at the 1992 Canadian Grand Prix. The red car in the photo is a 3-door from this generation."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Acura",
+      "caption": "A second-generation Acura Integra 3-door"
+    },
+    "guide": null,
+    "match": []
+  },
+  {
+    "id": "acura-integra-3rd-gen",
+    "family": {
+      "id": "acura-integra",
+      "name": "Acura Integra"
+    },
+    "name": "Acura Integra (third generation)",
+    "aka": [
+      "Integra GS-R",
+      "Integra LS",
+      "Integra RS",
+      "Integra GS",
+      "DC2",
+      "DC4",
+      "DB7",
+      "DB8"
+    ],
+    "make": "Acura",
+    "maker": "Honda (Suzuka, Japan)",
+    "country": "Japan",
+    "years": "1994–2001",
+    "start": 1994,
+    "end": 2001,
+    "shop": null,
+    "body": "3-door hatchback or 4-door sedan",
+    "engine": "1.8-liter DOHC inline-4; 1.8-liter DOHC VTEC in the GS-R and Type R",
+    "drive": "Front-wheel drive",
+    "gearbox": "5-speed manual or 4-speed automatic; manual only in the GS-R and Type R",
+    "specsFor": "1994 Integra GS-R 3-door",
+    "power": {
+      "hp": 170,
+      "note": "GS-R 1.8-liter VTEC, with 128 lb-ft; the regular 1.8 made 142 hp, then 140 from 1997",
+      "src": "https://acuranews.com/en-US/releases/acura-integra-timeline-and-milestones"
+    },
+    "weight": {
+      "kg": 1197,
+      "lb": 2639,
+      "note": "Car and Driver's 1994 GS-R test car",
+      "src": "https://www.0-60specs.com/acura/integra-0-60-times"
+    },
+    "zero60": {
+      "sec": 6.9,
+      "kind": "tested",
+      "note": "Car and Driver, 1994 GS-R 3-door",
+      "src": "https://www.0-60specs.com/acura/integra-0-60-times"
+    },
+    "top": {
+      "na": "Acura published no top speed"
+    },
+    "mpg": {
+      "combined": 24,
+      "city": 22,
+      "hwy": 28,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 1994 GS-R 5-speed, 22 city and 28 highway; combined worked out the EPA way from the city and highway ratings",
+      "src": "https://www.0-60specs.com/acura/integra-0-60-times"
+    },
+    "built": {
+      "count": 314478,
+      "approx": true,
+      "note": "Sold in the US in calendar years 1994–2001, including 10,409 Type Rs",
+      "src": "https://en.wikipedia.org/wiki/Honda_Integra"
+    },
+    "versions": [
+      {
+        "name": "GS-R, 1.8 VTEC (1994–2001)",
+        "detail": "Offered as a sedan as well as a 3-door, the first VTEC sedan from Acura. Manual only. The 1994 GS-R 3-door listed at $20,215, about $46,800 in 2026 money",
+        "power": {
+          "hp": 170,
+          "note": "With 128 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/acura-integra-timeline-and-milestones"
+        },
+        "weight": {
+          "kg": 1197,
+          "lb": 2639,
+          "note": "Car and Driver's 1994 GS-R test car",
+          "src": "https://www.0-60specs.com/acura/integra-0-60-times"
+        },
+        "zero60": {
+          "sec": 6.9,
+          "kind": "tested",
+          "note": "Car and Driver, 1994 GS-R 3-door",
+          "src": "https://www.0-60specs.com/acura/integra-0-60-times"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 24,
+          "city": 22,
+          "hwy": 28,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 1994 GS-R 5-speed; combined worked out the EPA way from the city and highway ratings",
+          "src": "https://www.0-60specs.com/acura/integra-0-60-times"
+        }
+      },
+      {
+        "name": "RS, LS, GS and SE, 1.8 (1994–2001)",
+        "detail": "The regular cars, with 142 hp until 1996 and 140 hp after. The 1994 RS 3-door listed at $15,345, about $35,500 today",
+        "power": {
+          "hp": 142,
+          "note": "With 127 lb-ft; 140 hp from 1997",
+          "src": "https://acuranews.com/en-US/releases/acura-integra-timeline-and-milestones"
+        },
+        "weight": {
+          "kg": 1211,
+          "lb": 2670,
+          "note": "MotorTrend's 1996 SE 3-door test car",
+          "src": "https://www.0-60specs.com/acura/integra-0-60-times"
+        },
+        "zero60": {
+          "sec": 7.9,
+          "kind": "tested",
+          "note": "MotorTrend, 1996 SE 3-door",
+          "src": "https://www.0-60specs.com/acura/integra-0-60-times"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 25,
+          "city": 22,
+          "hwy": 29,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 1996 1.8 5-speed, 22 city and 29 highway; combined worked out the EPA way from the city and highway ratings",
+          "src": "https://www.0-60specs.com/acura/integra-0-60-times"
+        }
+      },
+      {
+        "name": "Type R (1997–1998, 2000–2001)",
+        "detail": "The hand-finished, 195-hp homologation special. It has its own page in the Index",
+        "power": {
+          "hp": 195,
+          "note": "At 8,000 rpm, with 130 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/acura-integra-timeline-and-milestones"
+        },
+        "weight": {
+          "kg": 1197,
+          "lb": 2639,
+          "note": "Curb, Acura's 2001 figure",
+          "src": "https://acuranews.com/en-US/releases/release-038578562975f17ab17410004c34c8a5-2001-acura-integra-type-r-specifications"
+        },
+        "zero60": {
+          "sec": 6.6,
+          "kind": "tested",
+          "note": "Car and Driver, 1997 Type R",
+          "src": "https://www.0-60specs.com/acura/integra-0-60-times"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 24,
+          "city": 22,
+          "hwy": 28,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2001 1.8 VTEC manual",
+          "src": "https://www.fueleconomy.gov/feg/noframes/16490.shtml"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Acura Integra (second generation)",
+      "id": "acura-integra-2nd-gen"
+    },
+    "successor": {
+      "name": "Acura RSX",
+      "id": "acura-rsx"
+    },
+    "alongside": [
+      {
+        "name": "Acura Integra Type R (DC2)",
+        "id": "acura-integra-type-r-dc2"
+      }
+    ],
+    "quick": "The Integra most people picture: 4 round headlights, a 170-hp VTEC GS-R that could be had as a sedan, and the Type R at the top. Eight model years, and the last car to wear the name until 2023.",
+    "story": [
+      "The third Integra arrived in the fall of 1993 as a 1994 model, with a new chassis and interior and a face with 4 round headlights. It came as a 3-door hatchback or a 4-door sedan, the RS and LS with a 142-hp 1.8-liter, and the GS-R with a 1.8-liter VTEC making 170 hp and offered for the first time as a sedan. The 1994 RS 3-door listed at $15,345, about $35,500 in 2026 money, and the GS-R 3-door at $20,215, about $46,800.",
+      "The Integra Type R followed for 1997, with a hand-finished 195-hp engine, and won 6 straight SCCA World Challenge Touring Car titles. The regular cars carried on with few changes, and the Integra had a starring role in The Fast and the Furious in 2001, its final year. Honda's next generation was sold here as the RSX, and the name didn't return until 2023. The green car in the photo is a 1994 3-door."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Acura",
+      "caption": "A 1994 Acura Integra 3-door"
+    },
+    "guide": null,
+    "match": []
+  },
+  {
+    "id": "acura-rsx",
+    "family": {
+      "id": "acura-integra",
+      "name": "Acura Integra"
+    },
+    "name": "Acura RSX",
+    "aka": [
+      "RSX Type-S",
+      "Honda Integra (DC5)",
+      "DC5"
+    ],
+    "make": "Acura",
+    "maker": "Honda (Suzuka, Japan)",
+    "country": "Japan",
+    "years": "2002–2006",
+    "start": 2002,
+    "end": 2006,
+    "shop": null,
+    "body": "3-door hatchback coupe",
+    "engine": "2.0-liter DOHC i-VTEC inline-4",
+    "drive": "Front-wheel drive",
+    "gearbox": "5-speed manual or 5-speed automatic; 6-speed manual in the Type-S",
+    "specsFor": "2002 RSX Type-S",
+    "power": {
+      "hp": 200,
+      "note": "At 7,400 rpm, with 142 lb-ft; 210 hp from 2005. The base car made 160 hp",
+      "src": "https://hondanews.com/en-US/releases/release-adb0454bed14c263063cd9004c34c7d6-2002-acura-rsx-and-rsx-type-s-specifications"
+    },
+    "weight": {
+      "kg": 1260,
+      "lb": 2778,
+      "note": "Curb, 2002 Type-S",
+      "src": "https://www.0-60specs.com/acura/rsx-0-60-times"
+    },
+    "zero60": {
+      "sec": 6.1,
+      "kind": "tested",
+      "note": "Car and Driver, 2002 Type-S",
+      "src": "https://www.0-60specs.com/acura/rsx-0-60-times"
+    },
+    "top": {
+      "na": "Acura published no top speed"
+    },
+    "mpg": {
+      "combined": 24,
+      "city": 21,
+      "hwy": 28,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2003 Type-S, 6-speed manual",
+      "src": "https://driveclean.ca.gov/node/1189906"
+    },
+    "built": {
+      "count": 130852,
+      "approx": true,
+      "note": "Sold in the US in calendar years 2001–2008",
+      "src": "https://carsalesbase.com/us-acura-rsx/"
+    },
+    "versions": [
+      {
+        "name": "Type-S (2005–2006)",
+        "detail": "Refreshed with new bumpers, lights and interior trim and 10 more horsepower; Acura restated it as 201 hp for 2006 under the revised SAE test",
+        "power": {
+          "hp": 210,
+          "note": "With 143 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/acura-integra-timeline-and-milestones"
+        },
+        "weight": {
+          "kg": 1288,
+          "lb": 2840,
+          "note": "Car and Driver's 2005 Type-S test car",
+          "src": "https://www.0-60specs.com/acura/rsx-0-60-times"
+        },
+        "zero60": {
+          "sec": 6.2,
+          "kind": "tested",
+          "note": "Car and Driver, 2005 Type-S",
+          "src": "https://www.0-60specs.com/acura/rsx-0-60-times"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 23,
+          "city": 20,
+          "hwy": 28,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2005 Type-S 6-speed, 20 city and 28 highway; combined worked out the EPA way from the city and highway ratings",
+          "src": "https://www.0-60specs.com/acura/rsx-0-60-times"
+        }
+      },
+      {
+        "name": "Type-S (2002–2004)",
+        "detail": "The K20A2 engine and a 6-speed manual. A dealer-fitted Factory Performance package, renamed A-Spec for 2004, added a body kit, sport suspension and 17-inch wheels. Launched at $23,170, about $43,800 in 2026 money",
+        "power": {
+          "hp": 200,
+          "note": "At 7,400 rpm, with 142 lb-ft",
+          "src": "https://hondanews.com/en-US/releases/release-adb0454bed14c263063cd9004c34c7d6-2002-acura-rsx-and-rsx-type-s-specifications"
+        },
+        "weight": {
+          "kg": 1260,
+          "lb": 2778,
+          "note": "Curb, 2002 Type-S",
+          "src": "https://www.0-60specs.com/acura/rsx-0-60-times"
+        },
+        "zero60": {
+          "sec": 6.1,
+          "kind": "tested",
+          "note": "Car and Driver, 2002 Type-S",
+          "src": "https://www.0-60specs.com/acura/rsx-0-60-times"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 24,
+          "city": 21,
+          "hwy": 28,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2003 Type-S, 6-speed manual",
+          "src": "https://driveclean.ca.gov/node/1189906"
+        }
+      },
+      {
+        "name": "RSX (2002–2006)",
+        "detail": "The base car, with a 160-hp i-VTEC 2.0 and a 5-speed manual or 5-speed automatic; 155 hp under the 2006 SAE restatement. Launched at $19,950, about $37,700 today",
+        "power": {
+          "hp": 160,
+          "note": "At 6,500 rpm, with 141 lb-ft",
+          "src": "https://hondanews.com/en-US/releases/release-adb0454bed14c263063cd9004c34c7d6-2002-acura-rsx-and-rsx-type-s-specifications"
+        },
+        "weight": {
+          "kg": 1222,
+          "lb": 2694,
+          "note": "Curb, 2002 base RSX with the manual",
+          "src": "https://www.cars.com/research/acura-rsx-2002/specs/3284"
+        },
+        "zero60": {
+          "na": "No instrumented test of the base RSX found from a major outlet; Acura published no figure"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 26,
+          "city": 24,
+          "hwy": 31,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2006 base RSX, 5-speed manual",
+          "src": "https://www.fueleconomy.gov/Feg/noframes/21706.shtml"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Acura Integra (third generation)",
+      "id": "acura-integra-3rd-gen"
+    },
+    "successor": {
+      "name": "Acura Integra (fifth generation)",
+      "id": "acura-integra-de"
+    },
+    "quick": "The fourth-generation Integra under another name: a 2.0-liter i-VTEC hatchback coupe whose 200-hp Type-S made Car and Driver's 10Best list and became a favorite of the tuner world.",
+    "story": [
+      "For 2002, Acura replaced the Integra with the RSX, the American name for Honda's fourth-generation Integra. It was a 3-door hatchback coupe with a new 2.0-liter K20 engine using i-VTEC, making 160 hp in the base car and 200 hp at 7,400 rpm in the Type-S, which came only with a 6-speed manual. The base car started at $19,950, about $37,700 in 2026 money, and the Type-S at $23,170, about $43,800. US sales peaked in 2002 at 30,117.",
+      "A dealer-installed Factory Performance package arrived for 2003 and was renamed A-Spec for 2004. For 2005 the Type-S gained 10 hp, a revised front and rear and new interior trim, and an RSX won the 2006 SCCA World Challenge Touring Car manufacturers' title. Production ended in August 2006, and Acura left the name Integra unused until 2023. The red car in the photo is a 2002 Type-S."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Acura",
+      "caption": "A 2002 Acura RSX Type-S"
+    },
+    "guide": null,
+    "match": [
+      "Acura RSX"
+    ]
+  },
+  {
     "id": "acura-integra-de",
     "family": {
       "id": "acura-integra",
@@ -80752,8 +81464,11 @@ const CARS = [
     },
     "name": "Acura Integra (fifth generation)",
     "aka": [
+      "Integra A-Spec",
+      "Integra A-Spec with Technology",
       "Integra Type S",
-      "Integra A-Spec"
+      "DE4",
+      "DE5"
     ],
     "make": "Acura",
     "maker": "Honda (Marysville, Ohio)",
@@ -80766,23 +81481,23 @@ const CARS = [
     "engine": "1.5-liter turbo inline-4; 2.0-liter turbo inline-4 in the Type S",
     "drive": "Front-wheel drive",
     "gearbox": "CVT or 6-speed manual",
-    "specsFor": "2026 Integra with A-Spec and Technology packages, CVT",
+    "specsFor": "2026 Integra A-Spec with Technology, CVT",
     "power": {
       "hp": 200,
-      "note": "With 192 lb-ft",
-      "src": "https://www.edmunds.com/acura/integra/2026/features-specs/"
+      "note": "At 6,000 rpm, with 192 lb-ft from 1,800 rpm; the Type S makes 320 hp",
+      "src": "https://acuranews.com/en-US/releases/release-1d5625b1429c0ef7644379d25b0cb3c2-2026-acura-integra-specifications-features"
     },
     "weight": {
       "kg": 1429,
       "lb": 3150,
-      "note": "Curb, A-Spec with Technology, CVT",
-      "src": "https://www.edmunds.com/acura/integra/2026/features-specs/"
+      "note": "Curb, 2026 A-Spec with Technology, CVT",
+      "src": "https://acuranews.com/en-US/releases/release-1d5625b1429c0ef7644379d25b0cb3c2-2026-acura-integra-specifications-features"
     },
     "zero60": {
-     "sec": 7.3,
-     "kind": "tested",
-     "note": "Integra A-Spec with the CVT. Quarter mile 15.7 sec; the Type S runs 5.1",
-     "src": "https://www.zeroto60times.com/2020s-car-0-60-specs/"
+      "sec": 7.1,
+      "kind": "tested",
+      "note": "Car and Driver, 2023 A-Spec with the CVT",
+      "src": "https://autos.yahoo.com/tested-2023-acura-integra-demonstrates-130000005.html"
     },
     "top": {
       "na": "Acura hasn't published one"
@@ -80793,8 +81508,8 @@ const CARS = [
       "hwy": 37,
       "unit": "mpg",
       "kind": "epa",
-      "note": "EPA, 2026 A-Spec with Technology, CVT (via Edmunds)",
-      "src": "https://www.edmunds.com/acura/integra/2026/features-specs/"
+      "note": "EPA, 2026 CVT, every grade",
+      "src": "https://acuranews.com/en-US/releases/release-2a30447979673882e0608a518f07fac3-2026-acura-integra-pricing-and-epa-ratings-september"
     },
     "built": {
       "count": 89693,
@@ -80803,45 +81518,162 @@ const CARS = [
       "src": "https://en.wikipedia.org/wiki/Acura_Integra"
     },
     "versions": [
-     {
-      "name": "1.5 turbo",
-      "detail": "From $33,400"
-     },
-     {
-      "name": "Type S",
-      "detail": "Rev-matching 6-speed manual only, a body 2.8 inches wider and $53,900",
-      "power": {
-       "hp": 320,
-       "note": "With 310 lb-ft",
-       "src": "https://acuranews.com/en-US/releases/release-13f25e90cfe47cd58453f1f7100e339f-2024-integra-type-s-press-kit"
+      {
+        "name": "Base and A-Spec, CVT (2023–2026)",
+        "detail": "The commuter Integras, with Traffic Jam Assist. The base car launched at $30,800 for 2023, about $35,200 in 2026 money; $33,400 for 2026",
+        "power": {
+          "hp": 200,
+          "note": "With 192 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/release-1d5625b1429c0ef7644379d25b0cb3c2-2026-acura-integra-specifications-features"
+        },
+        "weight": {
+          "kg": 1399,
+          "lb": 3084,
+          "note": "Curb, 2026 base CVT; the A-Spec is 3,109 lb",
+          "src": "https://acuranews.com/en-US/releases/release-1d5625b1429c0ef7644379d25b0cb3c2-2026-acura-integra-specifications-features"
+        },
+        "zero60": {
+          "sec": 7.1,
+          "kind": "tested",
+          "note": "Car and Driver, 2023 A-Spec with the CVT",
+          "src": "https://autos.yahoo.com/tested-2023-acura-integra-demonstrates-130000005.html"
+        },
+        "top": {
+          "na": "Acura hasn't published one"
+        },
+        "mpg": {
+          "combined": 33,
+          "city": 30,
+          "hwy": 37,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2023–2024 base and A-Spec; 32 combined for the 2026 cars",
+          "src": "https://acuranews.com/en-US/releases/2023-acura-integra-pricing-epa-ratings"
+        }
       },
-      "weight": {
-       "kg": 1460,
-       "lb": 3219,
-       "note": "Curb",
-       "src": "https://acuranews.com/en-US/releases/release-13f25e90cfe47cd58453f1f7100e339f-2024-integra-type-s-press-kit"
+      {
+        "name": "A-Spec with Technology, CVT (2023–2026)",
+        "detail": "Adds adaptive dampers, a head-up display, ELS Studio 3D audio and parking sensors. Launched at $35,800 for 2023, about $40,900 today",
+        "power": {
+          "hp": 200,
+          "note": "With 192 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/release-1d5625b1429c0ef7644379d25b0cb3c2-2026-acura-integra-specifications-features"
+        },
+        "weight": {
+          "kg": 1429,
+          "lb": 3150,
+          "note": "Curb, 2026",
+          "src": "https://acuranews.com/en-US/releases/release-1d5625b1429c0ef7644379d25b0cb3c2-2026-acura-integra-specifications-features"
+        },
+        "zero60": {
+          "sec": 7.1,
+          "kind": "tested",
+          "note": "Car and Driver's 2023 A-Spec CVT; the Technology car wasn't tested separately",
+          "src": "https://autos.yahoo.com/tested-2023-acura-integra-demonstrates-130000005.html"
+        },
+        "top": {
+          "na": "Acura hasn't published one"
+        },
+        "mpg": {
+          "combined": 32,
+          "city": 29,
+          "hwy": 37,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2026; 29/36/32 for 2023–2025",
+          "src": "https://acuranews.com/en-US/releases/release-2a30447979673882e0608a518f07fac3-2026-acura-integra-pricing-and-epa-ratings-september"
+        }
       },
-      "zero60": {
-       "na": "No instrumented test sourced for this version"
+      {
+        "name": "A-Spec with Technology, 6-speed manual (2023–2026)",
+        "detail": "Adds a helical limited-slip differential, a single-mass flywheel and rev-matching, at no extra cost over the CVT",
+        "power": {
+          "hp": 200,
+          "note": "With 192 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/release-1d5625b1429c0ef7644379d25b0cb3c2-2026-acura-integra-specifications-features"
+        },
+        "weight": {
+          "kg": 1394,
+          "lb": 3073,
+          "note": "Curb, 2026",
+          "src": "https://acuranews.com/en-US/releases/release-1d5625b1429c0ef7644379d25b0cb3c2-2026-acura-integra-specifications-features"
+        },
+        "zero60": {
+          "sec": 7.0,
+          "kind": "tested",
+          "note": "Car and Driver, 2023 A-Spec with Technology, manual",
+          "src": "https://www.caranddriver.com/reviews/a40051658/2023-acura-integra-drive/"
+        },
+        "top": {
+          "na": "Acura hasn't published one"
+        },
+        "mpg": {
+          "combined": 30,
+          "city": 26,
+          "hwy": 36,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, every year",
+          "src": "https://acuranews.com/en-US/releases/release-2a30447979673882e0608a518f07fac3-2026-acura-integra-pricing-and-epa-ratings-september"
+        }
       },
-      "mpg": {
-       "na": "No EPA rating sourced for this version"
+      {
+        "name": "Type S (2024–2026)",
+        "detail": "The Civic Type R's 2.0-liter turbo, a rev-matching 6-speed manual only, a body 2.8 inches wider and 4 seats. Launched at $50,800 for 2024, about $55,800 in 2026 money; $53,900 for 2026",
+        "power": {
+          "hp": 320,
+          "note": "At 6,500 rpm, with 310 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/release-13f25e90cfe47cd58453f1f7100d2209-2024-acura-integra-integra-type-s-specifications-features"
+        },
+        "weight": {
+          "kg": 1460,
+          "lb": 3219,
+          "note": "Curb, 2026",
+          "src": "https://acuranews.com/en-US/releases/release-1d5625b1429c0ef7644379d25b0cb3c2-2026-acura-integra-specifications-features"
+        },
+        "zero60": {
+          "sec": 5.1,
+          "kind": "tested",
+          "note": "Car and Driver, 2024 Type S",
+          "src": "https://www.caranddriver.com/acura/integra-type-s"
+        },
+        "top": {
+          "na": "Acura hasn't published one"
+        },
+        "mpg": {
+          "combined": 24,
+          "city": 21,
+          "hwy": 28,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, every year",
+          "src": "https://acuranews.com/en-US/releases/release-2a30447979673882e0608a518f07fac3-2026-acura-integra-pricing-and-epa-ratings-september"
+        }
       }
-     }
     ],
-    "predecessor": null,
+    "predecessor": {
+      "name": "Acura RSX",
+      "id": "acura-rsx"
+    },
     "successor": null,
     "quick": "The Integra revived in 2022 after more than 2 decades away from Acura's US lineup: a Civic-based, Ohio-built 5-door liftback with a 200-hp turbo, and a 320-hp Type S with a manual.",
     "story": [
       "Acura launched the Integra in the US in 1986, alongside the Legend, and dropped the name after 2001, when the next generation became the RSX. The name came back with a prototype shown in Monterey in August 2021, and the production car went on sale on June 2, 2022, as a 5-door liftback that replaced the ILX sedan. It shares its platform with the 11th-generation Civic, is built in Marysville, Ohio, and uses a 200-hp, 1.5-liter turbo 4-cylinder with a CVT or a 6-speed manual.",
-      "The Type S followed in 2023 with a 2.0-liter turbo making 320 hp and 310 lb-ft, a rev-matching 6-speed manual and a body 2.8 inches wider than the regular car. US Integra sales peaked at 32,090 in 2023 and were 20,178 in 2025. A 2026 Integra starts at $33,400 and a Type S at $53,900. The yellow Integra Type S in the photo sat on Acura's stand at the 2026 Los Angeles Auto Show, near a yellow Integra Type R from the DC2 generation."
+      "The Type S followed in 2023 with a 2.0-liter turbo making 320 hp and 310 lb-ft, a rev-matching 6-speed manual and a body 2.8 inches wider than the regular car. US Integra sales peaked at 32,090 in 2023 and were 20,178 in 2025. The 2026 refresh made a 9-inch touchscreen and wireless phone connection standard. The yellow Integra Type S in the photo sat on Acura's stand at the 2026 Los Angeles Auto Show, near a yellow Integra Type R from the DC2 generation."
     ],
     "articles": [],
     "photo": {
       "credit": "Carveyance",
       "caption": "A yellow Integra Type S at the 2026 Los Angeles Auto Show"
     },
-    "match": []
+    "match": [
+      "Acura Integra"
+    ],
+    "guide": {
+      "url": "/fitdrive/guides/acura-integra/",
+      "title": "The Acura Integra Buyer's Guide",
+      "blurb": "Every 2023 to 2026 US Integra, the CVT, the manual and the Type S, trims, the head-gasket warranty extension, the recalls and what to check."
+    }
   },
   {
     "id": "acura-mdx-4th-gen",

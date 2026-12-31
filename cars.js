@@ -40869,6 +40869,948 @@ const CARS = [
     ]
   },
   {
+    "id": "acura-cl-1st-gen",
+    "family": {
+      "id": "acura-cl",
+      "name": "Acura CL"
+    },
+    "name": "Acura CL (first generation)",
+    "aka": [
+      "2.2CL",
+      "2.3CL",
+      "3.0CL"
+    ],
+    "make": "Acura",
+    "maker": "Honda (East Liberty, Ohio)",
+    "country": "USA",
+    "years": "1997–1999",
+    "start": 1997,
+    "end": 1999,
+    "body": "2-door coupe",
+    "engine": "2.2- or 2.3-liter 4-cylinder, or 3.0-liter V6",
+    "drive": "Front-wheel drive",
+    "gearbox": "5-speed manual (4-cylinder only) or 4-speed automatic",
+    "specsFor": "1997 3.0CL",
+    "power": {
+      "hp": 200,
+      "note": "3.0-liter VTEC V6, with 195 lb-ft",
+      "src": "https://www.kbb.com/acura/cl/1997"
+    },
+    "weight": {
+      "kg": 1460,
+      "lb": 3219,
+      "note": "1997 3.0CL",
+      "src": "https://www.kbb.com/acura/cl/1997"
+    },
+    "zero60": {
+      "na": "No instrumented test found"
+    },
+    "top": {
+      "na": "Acura published no top speed"
+    },
+    "mpg": {
+      "combined": 21,
+      "city": 18,
+      "hwy": 26,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 1997 3.0CL, as since revised",
+      "src": "https://www.kbb.com/acura/cl/1997"
+    },
+    "built": {
+      "na": "Acura publishes no production total by generation"
+    },
+    "versions": [
+      {
+        "name": "3.0CL (1997–1999)",
+        "detail": "The first Acura V6 built in America. $25,110 at launch in 1996, about $53,500 in 2026 money",
+        "power": {
+          "hp": 200,
+          "note": "With 195 lb-ft",
+          "src": "https://www.kbb.com/acura/cl/1997"
+        },
+        "weight": {
+          "kg": 1460,
+          "lb": 3219,
+          "note": "1997",
+          "src": "https://www.kbb.com/acura/cl/1997"
+        },
+        "zero60": {
+          "na": "No instrumented test found"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 21,
+          "city": 18,
+          "hwy": 26,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 1997",
+          "src": "https://www.kbb.com/acura/cl/1997"
+        }
+      },
+      {
+        "name": "2.2CL and 2.3CL (1997–1999)",
+        "detail": "A 145-hp 2.2-liter 4-cylinder for 1997, then a 150-hp 2.3 for 1998–1999, with a manual or automatic. $22,110 for the 1997 2.2CL, about $47,100 in 2026 money",
+        "power": {
+          "hp": 145,
+          "note": "1997 2.2CL, with 147 lb-ft; the 1998–1999 2.3CL made 150 hp",
+          "src": "https://www.kbb.com/acura/cl/1997"
+        },
+        "weight": {
+          "kg": 1390,
+          "lb": 3064,
+          "note": "1997 2.2CL",
+          "src": "https://www.kbb.com/acura/cl/1997"
+        },
+        "zero60": {
+          "na": "No instrumented test found"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 22,
+          "city": 20,
+          "hwy": 26,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 1997 2.2CL",
+          "src": "https://www.kbb.com/acura/cl/1997"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": {
+      "name": "Acura CL (second generation)",
+      "id": "acura-cl-2nd-gen"
+    },
+    "quick": "The first Acura designed and built in America: an Accord-based coupe from Ohio, with a 4-cylinder or Acura's first US-built V6.",
+    "story": [
+      "The CL was designed in California and built in East Liberty, Ohio, alongside the Civic, and it was the first Acura designed and built in the United States. It entered production in February 1996 as a 1997 model, based on the Accord, with a 145-hp 2.2-liter 4-cylinder or a 200-hp 3.0-liter V6, the first Acura V6 made in America. Prices started at $22,110, about $47,100 in today's money.",
+      "It sat between the Integra and the TL in Acura's lineup, and a 2.3-liter 4-cylinder replaced the 2.2 for 1998. It was never a big seller, and after the 1999 model year Acura took a year off before launching a sportier second generation. The car in the photo is a first-generation CL."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Acura",
+      "caption": "A first-generation Acura CL"
+    },
+    "guide": {
+      "url": "/fitdrive/guides/acura-tlx/",
+      "title": "The Acura TLX Buyer's Guide",
+      "blurb": "Every 2016 to 2025 US TLX, the 2.4, the V6, the 2.0T and the Type S, trims and prices, the recalls, used values and what to check."
+    },
+    "match": [
+      "Acura 2.2CL",
+      "Acura 2.3CL",
+      "Acura 3.0CL"
+    ]
+  },
+  {
+    "id": "acura-tl-2nd-gen",
+    "family": {
+      "id": "acura-tl",
+      "name": "Acura TL"
+    },
+    "name": "Acura TL (second generation)",
+    "aka": [
+      "3.2TL",
+      "3.2TL Type-S",
+      "UA5"
+    ],
+    "make": "Acura",
+    "maker": "Honda (Marysville, Ohio)",
+    "country": "USA",
+    "years": "1999–2003",
+    "start": 1999,
+    "end": 2003,
+    "body": "4-door sedan",
+    "engine": "3.2-liter V6",
+    "drive": "Front-wheel drive",
+    "gearbox": "4-speed automatic at launch, later a 5-speed automatic",
+    "specsFor": "1999 3.2TL",
+    "power": {
+      "hp": 225,
+      "note": "With 216 lb-ft",
+      "src": "https://www.autoblog.com/buy/1999-Acura-TL/"
+    },
+    "weight": {
+      "kg": 1564,
+      "lb": 3447,
+      "note": "Curb weight, 1999",
+      "src": "https://www.autoblog.com/buy/1999-Acura-TL/"
+    },
+    "zero60": {
+      "sec": 8.2,
+      "kind": "tested",
+      "note": "Consumer Guide, an early car",
+      "src": "https://consumerguide.com/used/1999-03-acura-tl/"
+    },
+    "top": {
+      "na": "Acura published no top speed"
+    },
+    "mpg": {
+      "combined": 20,
+      "city": 17,
+      "hwy": 25,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 1999, as since revised",
+      "src": "https://www.kbb.com/acura/tl/1999/specs"
+    },
+    "built": {
+      "na": "Acura publishes no production total by generation"
+    },
+    "versions": [
+      {
+        "name": "3.2TL (1999–2003)",
+        "detail": "The Ohio-built TL, priced about $4,000 below the car it replaced. $27,950 at launch, about $57,400 in 2026 money",
+        "power": {
+          "hp": 225,
+          "note": "With 216 lb-ft",
+          "src": "https://www.autoblog.com/buy/1999-Acura-TL/"
+        },
+        "weight": {
+          "kg": 1564,
+          "lb": 3447,
+          "note": "Curb weight, 1999",
+          "src": "https://www.autoblog.com/buy/1999-Acura-TL/"
+        },
+        "zero60": {
+          "sec": 8.2,
+          "kind": "tested",
+          "note": "Consumer Guide, an early car",
+          "src": "https://consumerguide.com/used/1999-03-acura-tl/"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 20,
+          "city": 17,
+          "hwy": 25,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 1999, as since revised",
+          "src": "https://www.kbb.com/acura/tl/1999/specs"
+        }
+      },
+      {
+        "name": "3.2TL Type-S (2002–2003)",
+        "detail": "A 260-hp version of the V6, Vehicle Stability Assist and firmer suspension. $31,230 for 2002, about $59,000 in 2026 money",
+        "power": {
+          "hp": 260,
+          "note": "At 6,100 rpm, with 232 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/release-e183cb34322b780181528f004c34c84c-2002-acura-3-2-tl-prices-and-epa-data"
+        },
+        "weight": {
+          "kg": 1605,
+          "lb": 3538,
+          "note": "Curb weight, 2002",
+          "src": "https://www.edmunds.com/acura/tl/2002/32-type-s/features-specs"
+        },
+        "zero60": {
+          "na": "No instrumented test found"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 20,
+          "city": 17,
+          "hwy": 27,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2002, as since revised",
+          "src": "https://www.kbb.com/acura/tl/2002"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Acura TL (first generation)",
+      "id": null
+    },
+    "successor": {
+      "name": "Acura TL (third generation)",
+      "id": "acura-tl-3rd-gen"
+    },
+    "alongside": [
+      {
+        "name": "Acura CL (second generation)",
+        "id": "acura-cl-2nd-gen"
+      }
+    ],
+    "quick": "The TL that made Acura's midsize sedan a hit: built in Ohio, priced from $27,950 and smooth, with a 260-hp Type-S from 2002.",
+    "story": [
+      "The second-generation TL arrived for 1999 as the 3.2TL, now built in Marysville, Ohio, rather than imported from Japan, and priced about $4,000 below the car it replaced, at $27,950, or about $57,400 in today's money. Its 3.2-liter V6 made 225 hp, and it came loaded with equipment. Reviewers praised its value against the BMW 3 Series, Mercedes C-Class and Lexus ES.",
+      "For 2002, the 3.2TL Type-S brought a 260-hp version of the V6 and firmer suspension, following the 3.2CL Type-S coupe. The automatic transmissions of this era became a known weak point as the cars aged, so a used one needs a careful check. The car in the photo is a 2002 3.2TL Type-S."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Acura",
+      "caption": "A 2002 Acura 3.2TL Type-S"
+    },
+    "guide": {
+      "url": "/fitdrive/guides/acura-tlx/",
+      "title": "The Acura TLX Buyer's Guide",
+      "blurb": "Every 2016 to 2025 US TLX, the 2.4, the V6, the 2.0T and the Type S, trims and prices, the recalls, used values and what to check."
+    },
+    "match": [
+      "Acura 3.2TL",
+      "3.2TL Type-S"
+    ]
+  },
+  {
+    "id": "acura-cl-2nd-gen",
+    "family": {
+      "id": "acura-cl",
+      "name": "Acura CL"
+    },
+    "name": "Acura CL (second generation)",
+    "aka": [
+      "3.2CL",
+      "3.2CL Type-S"
+    ],
+    "make": "Acura",
+    "maker": "Honda (Marysville, Ohio)",
+    "country": "USA",
+    "years": "2001–2003",
+    "start": 2001,
+    "end": 2003,
+    "body": "2-door coupe",
+    "engine": "3.2-liter V6",
+    "drive": "Front-wheel drive",
+    "gearbox": "5-speed automatic; 6-speed manual on the 2003 Type-S",
+    "specsFor": "2001 3.2CL Type-S",
+    "power": {
+      "hp": 260,
+      "note": "At 6,100 rpm, with 232 lb-ft",
+      "src": "https://www.kbb.com/acura/cl/2001/specs/"
+    },
+    "weight": {
+      "kg": 1599,
+      "lb": 3525,
+      "note": "Curb weight, 2001 Type-S",
+      "src": "https://www.kbb.com/acura/cl/2001/specs/"
+    },
+    "zero60": {
+      "sec": 6.7,
+      "kind": "tested",
+      "note": "Consumer Guide, Type-S with the automatic",
+      "src": "https://consumerguide.com/used/2001-03-acura-cl/"
+    },
+    "top": {
+      "na": "Acura published no top speed"
+    },
+    "mpg": {
+      "na": "EPA ratings as since revised are 17 city and 27 highway with the automatic; no combined figure found"
+    },
+    "built": {
+      "na": "Acura publishes no production total by generation"
+    },
+    "versions": [
+      {
+        "name": "3.2CL Type-S (2001–2003)",
+        "detail": "The car that brought the Type-S badge to North America, with 260 hp, 17-inch wheels and firmer suspension; a 6-speed manual for 2003. $30,330 for 2001, about $58,900 in 2026 money",
+        "power": {
+          "hp": 260,
+          "note": "With 232 lb-ft",
+          "src": "https://www.kbb.com/acura/cl/2001/specs/"
+        },
+        "weight": {
+          "kg": 1599,
+          "lb": 3525,
+          "note": "Curb weight, 2001",
+          "src": "https://www.kbb.com/acura/cl/2001/specs/"
+        },
+        "zero60": {
+          "sec": 6.7,
+          "kind": "tested",
+          "note": "Consumer Guide, with the automatic",
+          "src": "https://consumerguide.com/used/2001-03-acura-cl/"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "na": "17 city and 27 highway with the automatic, as since revised; no combined figure found"
+        }
+      },
+      {
+        "name": "3.2CL (2001–2003)",
+        "detail": "The TL's 225-hp V6 and a 5-speed automatic. $27,980 for 2001, about $54,400 in 2026 money",
+        "power": {
+          "hp": 225,
+          "note": "With 217 lb-ft",
+          "src": "https://en.wikipedia.org/wiki/Acura_CL"
+        },
+        "weight": {
+          "kg": 1574,
+          "lb": 3470,
+          "note": "Curb weight, 2001",
+          "src": "https://www.cars.com/research/acura-cl-2001/specs"
+        },
+        "zero60": {
+          "na": "No instrumented test found"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "na": "17 city and 27 highway, as since revised; no combined figure found"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Acura CL (first generation)",
+      "id": "acura-cl-1st-gen"
+    },
+    "successor": null,
+    "alongside": [
+      {
+        "name": "Acura TL (second generation)",
+        "id": "acura-tl-2nd-gen"
+      }
+    ],
+    "quick": "The coupe that brought Acura's Type-S badge to North America: a 260-hp V6, and from 2003 a 6-speed manual.",
+    "story": [
+      "After skipping the 2000 model year, the CL returned as an early 2001 model on the TL's platform, built in Marysville, Ohio. The 3.2CL used the TL's 225-hp V6, and the 3.2CL Type-S had a 260-hp version, 17-inch wheels, firmer suspension and bigger brakes, the first Type-S sold in North America. It cost $30,330, about $58,900 in today's money, and Consumer Guide timed one at 6.7 seconds to 60 mph.",
+      "For 2003, the Type-S got the option of a 6-speed manual. The CL ended after that year with no direct replacement, and like the TL of the same era, its automatic transmission is the thing to check on a used car. The car in the photo is a 2003 CL Type-S."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Acura",
+      "caption": "A 2003 Acura CL Type-S"
+    },
+    "guide": {
+      "url": "/fitdrive/guides/acura-tlx/",
+      "title": "The Acura TLX Buyer's Guide",
+      "blurb": "Every 2016 to 2025 US TLX, the 2.4, the V6, the 2.0T and the Type S, trims and prices, the recalls, used values and what to check."
+    },
+    "match": [
+      "Acura 3.2CL",
+      "3.2CL Type-S",
+      "CL Type-S"
+    ]
+  },
+  {
+    "id": "acura-tl-3rd-gen",
+    "family": {
+      "id": "acura-tl",
+      "name": "Acura TL"
+    },
+    "name": "Acura TL (third generation)",
+    "aka": [
+      "TL Type-S",
+      "TL A-Spec",
+      "UA6"
+    ],
+    "make": "Acura",
+    "maker": "Honda (Marysville, Ohio)",
+    "country": "USA",
+    "years": "2004–2008",
+    "start": 2004,
+    "end": 2008,
+    "body": "4-door sedan",
+    "engine": "3.2-liter V6; 3.5-liter V6 in the Type-S",
+    "drive": "Front-wheel drive",
+    "gearbox": "5-speed automatic or 6-speed manual",
+    "specsFor": "2007 TL Type-S",
+    "power": {
+      "hp": 286,
+      "note": "3.5-liter V6, with 256 lb-ft",
+      "src": "https://www.motorweek.org/reviews/road_tests/2007_acura_tl_type-s"
+    },
+    "weight": {
+      "kg": 1666,
+      "lb": 3674,
+      "note": "Curb weight, Type-S with the automatic",
+      "src": "https://www.edmunds.com/acura/tl/2007/st-100810926/features-specs"
+    },
+    "zero60": {
+      "sec": 5.8,
+      "kind": "tested",
+      "note": "MotorWeek, 2007 Type-S",
+      "src": "https://www.motorweek.org/reviews/road_tests/2007_acura_tl_type-s"
+    },
+    "top": {
+      "na": "Acura published no top speed"
+    },
+    "mpg": {
+      "na": "No revised EPA figure for the Type-S found"
+    },
+    "built": {
+      "na": "Acura publishes no production total by generation"
+    },
+    "versions": [
+      {
+        "name": "TL Type-S (2007–2008)",
+        "detail": "The RL's 3.5-liter V6 with 286 hp, Brembo brakes and a 6-speed manual or a paddle-shift automatic. $38,125 for 2007, about $63,300 in 2026 money",
+        "power": {
+          "hp": 286,
+          "note": "With 256 lb-ft",
+          "src": "https://www.motorweek.org/reviews/road_tests/2007_acura_tl_type-s"
+        },
+        "weight": {
+          "kg": 1666,
+          "lb": 3674,
+          "note": "Curb weight, automatic",
+          "src": "https://www.edmunds.com/acura/tl/2007/st-100810926/features-specs"
+        },
+        "zero60": {
+          "sec": 5.8,
+          "kind": "tested",
+          "note": "MotorWeek",
+          "src": "https://www.motorweek.org/reviews/road_tests/2007_acura_tl_type-s"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "na": "No revised EPA figure found"
+        }
+      },
+      {
+        "name": "TL (2004–2008)",
+        "detail": "A 270-hp 3.2-liter V6, rated 258 hp from 2006, and a 6-speed manual at the same price as the automatic. $32,650 at launch, about $59,400 in 2026 money",
+        "power": {
+          "hp": 270,
+          "note": "With 238 lb-ft; rated 258 hp from 2006",
+          "src": "https://www.cars.com/articles/2004-acura-tl-whats-new-1420687134162"
+        },
+        "weight": {
+          "kg": 1579,
+          "lb": 3482,
+          "note": "Base curb weight, 2004",
+          "src": "https://www.cars.com/research/acura-tl-2004/specs/262532/"
+        },
+        "zero60": {
+          "na": "No instrumented test found"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 22,
+          "city": 19,
+          "hwy": 27,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2004 automatic, as since revised",
+          "src": "https://www.kbb.com/acura/tl/2004/specs/"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Acura TL (second generation)",
+      "id": "acura-tl-2nd-gen"
+    },
+    "successor": {
+      "name": "Acura TL (fourth generation)",
+      "id": null
+    },
+    "quick": "Many fans' favorite TL: sharp styling, a 270-hp V6 with an optional 6-speed manual, and a 286-hp Type-S for 2007–2008.",
+    "story": [
+      "The third-generation TL arrived for 2004 with sharper styling, a 270-hp 3.2-liter V6 and, for the first time, a 6-speed manual, offered at the same price as the 5-speed automatic and with a limited-slip differential and Brembo front brakes. It cost $32,650, about $59,400 in today's money, and it came so well equipped that the main option was navigation.",
+      "A 2007 update brought back the Type-S, with the RL's 3.5-liter V6 making 286 hp, and MotorWeek timed one at 5.8 seconds to 60 mph. The car in the photo is a 2006 TL with the A-Spec package, an optional set of sportier suspension and styling parts."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Acura",
+      "caption": "A 2006 Acura TL with the A-Spec package"
+    },
+    "guide": {
+      "url": "/fitdrive/guides/acura-tlx/",
+      "title": "The Acura TLX Buyer's Guide",
+      "blurb": "Every 2016 to 2025 US TLX, the 2.4, the V6, the 2.0T and the Type S, trims and prices, the recalls, used values and what to check."
+    },
+    "match": [
+      "2004 Acura TL",
+      "2007 Acura TL Type-S",
+      "TL Type-S"
+    ]
+  },
+  {
+    "id": "acura-tlx-1st-gen",
+    "family": {
+      "id": "acura-tlx",
+      "name": "Acura TLX"
+    },
+    "name": "Acura TLX (first generation)",
+    "aka": [
+      "TLX 2.4",
+      "TLX V6",
+      "TLX SH-AWD",
+      "TLX PMC Edition"
+    ],
+    "make": "Acura",
+    "maker": "Honda (Marysville, Ohio)",
+    "country": "USA",
+    "years": "2015–2020",
+    "start": 2015,
+    "end": 2020,
+    "shop": {
+      "cargurus": "d2278",
+      "model": "TLX"
+    },
+    "body": "4-door sedan",
+    "engine": "2.4-liter 4-cylinder or 3.5-liter V6",
+    "drive": "Front-wheel drive with rear-wheel steering (P-AWS), or SH-AWD with the V6",
+    "gearbox": "8-speed dual-clutch (2.4) or 9-speed automatic (V6)",
+    "specsFor": "2018 TLX V6 SH-AWD A-Spec, Car and Driver's test car",
+    "power": {
+      "hp": 290,
+      "note": "With 267 lb-ft",
+      "src": "https://acuranews.com/en-US/releases/release-da25d1167d2e4dfe89afc91c800da4c0-2020-acura-tlx-specifications-and-features"
+    },
+    "weight": {
+      "kg": 1729,
+      "lb": 3812,
+      "note": "Car and Driver's 2018 test car",
+      "src": "https://autos.yahoo.com/2018-acura-tlx-v-6-172500365.html"
+    },
+    "zero60": {
+      "sec": 5.7,
+      "kind": "tested",
+      "note": "Car and Driver, 2018 V6 SH-AWD A-Spec",
+      "src": "https://autos.yahoo.com/2018-acura-tlx-v-6-172500365.html"
+    },
+    "top": {
+      "na": "Acura published no top speed"
+    },
+    "mpg": {
+      "combined": 23,
+      "city": 20,
+      "hwy": 29,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2019–2020 V6 SH-AWD",
+      "src": "https://acuranews.com/en-US/releases/release-bb38c02dab714a70ae7b11d685592b47-2020-acura-tlx-pricing-and-epa-data-2"
+    },
+    "built": {
+      "count": 217010,
+      "approx": true,
+      "note": "US sales in calendar years 2014–2020; late 2020 includes some early second-generation cars",
+      "src": "https://www.goodcarbadcar.net/acura-tlx-sales-figures-usa-canada-monthly-yearly/"
+    },
+    "versions": [
+      {
+        "name": "V6 SH-AWD (2015–2020)",
+        "detail": "The 290-hp V6 with torque-vectoring all-wheel drive. $41,450 with the Technology Package at launch, about $58,600 in 2026 money",
+        "power": {
+          "hp": 290,
+          "note": "With 267 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/release-da25d1167d2e4dfe89afc91c800da4c0-2020-acura-tlx-specifications-and-features"
+        },
+        "weight": {
+          "kg": 1729,
+          "lb": 3812,
+          "note": "Car and Driver's 2018 A-Spec test car",
+          "src": "https://autos.yahoo.com/2018-acura-tlx-v-6-172500365.html"
+        },
+        "zero60": {
+          "sec": 5.7,
+          "kind": "tested",
+          "note": "Car and Driver, 2018 A-Spec",
+          "src": "https://autos.yahoo.com/2018-acura-tlx-v-6-172500365.html"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 23,
+          "city": 20,
+          "hwy": 29,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2019–2020",
+          "src": "https://acuranews.com/en-US/releases/release-bb38c02dab714a70ae7b11d685592b47-2020-acura-tlx-pricing-and-epa-data-2"
+        }
+      },
+      {
+        "name": "2.4 (2015–2020)",
+        "detail": "A 206-hp 4-cylinder, 8-speed dual-clutch and rear-wheel steering. $30,995 at launch, about $43,800 in 2026 money",
+        "power": {
+          "hp": 206,
+          "note": "With 182 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/release-da25d1167d2e4dfe89afc91c800da4c0-2020-acura-tlx-specifications-and-features"
+        },
+        "weight": {
+          "kg": 1580,
+          "lb": 3483,
+          "note": "Curb weight, 2015 base car",
+          "src": "https://www.hondanews.com/en-US/releases/release-f80159b6590d4549ad9bd60d00f0e44c-2015-acura-tlx-specifications-and-features"
+        },
+        "zero60": {
+          "sec": 8.7,
+          "kind": "tested",
+          "note": "MotorWeek, 2015",
+          "src": "https://motorweek.org/road_tests/2015_acura_tlx-2"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 27,
+          "city": 23,
+          "hwy": 33,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2018–2020; 28 combined for 2015–2017",
+          "src": "https://acuranews.com/en-US/releases/release-bb38c02dab714a70ae7b11d685592b47-2020-acura-tlx-pricing-and-epa-data-2"
+        }
+      },
+      {
+        "name": "V6 front-wheel drive (2015–2020)",
+        "detail": "The V6 with the 9-speed and rear-wheel steering. $35,220 at launch, about $49,800 in 2026 money",
+        "power": {
+          "hp": 290,
+          "note": "With 267 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/release-da25d1167d2e4dfe89afc91c800da4c0-2020-acura-tlx-specifications-and-features"
+        },
+        "weight": {
+          "kg": 1626,
+          "lb": 3585,
+          "note": "Curb weight, 2015 base V6",
+          "src": "https://www.hondanews.com/en-US/releases/release-f80159b6590d4549ad9bd60d00f0e44c-2015-acura-tlx-specifications-and-features"
+        },
+        "zero60": {
+          "sec": 5.7,
+          "kind": "tested",
+          "note": "Car and Driver, 2015, as reported in its 2018 test",
+          "src": "https://autos.yahoo.com/2018-acura-tlx-v-6-172500365.html"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 24,
+          "city": 20,
+          "hwy": 31,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2019–2020",
+          "src": "https://acuranews.com/en-US/releases/release-bb38c02dab714a70ae7b11d685592b47-2020-acura-tlx-pricing-and-epa-data-2"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Acura TL (fourth generation)",
+      "id": null
+    },
+    "successor": {
+      "name": "Acura TLX (second generation)",
+      "id": "acura-tlx-2nd-gen"
+    },
+    "quick": "The sedan that replaced both the TL and the TSX: a 4-cylinder with a dual-clutch, or a V6 with front-wheel drive or SH-AWD.",
+    "story": [
+      "The TLX went on sale in August 2014 as a 2015 model, replacing both the TSX and the TL, and it was built in Marysville, Ohio. The base car's 206-hp 2.4-liter 4-cylinder drove the front wheels through an 8-speed dual-clutch transmission with a torque converter, a first, and the 290-hp V6 used a 9-speed automatic, with front-wheel drive or SH-AWD. Front-drive cars of both kinds could steer their rear wheels slightly. Prices started at $30,995, about $43,800 in today's money.",
+      "A 2018 refresh brought new styling, standard AcuraWatch and the A-Spec, and the 2020 PMC Edition, 360 hand-finished cars in Valencia Red Pearl, closed the generation. Certain V6 cars were recalled for connecting-rod bearings that could fail. The car in the photo is a 2015 TLX V6 SH-AWD."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Acura",
+      "caption": "A 2015 Acura TLX V6 SH-AWD"
+    },
+    "guide": {
+      "url": "/fitdrive/guides/acura-tlx/",
+      "title": "The Acura TLX Buyer's Guide",
+      "blurb": "Every 2016 to 2025 US TLX, the 2.4, the V6, the 2.0T and the Type S, trims and prices, the recalls, used values and what to check."
+    },
+    "match": [
+      "2015 Acura TLX",
+      "2018 Acura TLX",
+      "2020 Acura TLX",
+      "TLX PMC Edition"
+    ]
+  },
+  {
+    "id": "acura-tlx-2nd-gen",
+    "family": {
+      "id": "acura-tlx",
+      "name": "Acura TLX"
+    },
+    "name": "Acura TLX (second generation)",
+    "aka": [
+      "TLX 2.0T",
+      "TLX Type S",
+      "TLX Type S PMC Edition"
+    ],
+    "make": "Acura",
+    "maker": "Honda (Marysville, Ohio)",
+    "country": "USA",
+    "years": "2021–2025",
+    "start": 2021,
+    "end": 2025,
+    "shop": {
+      "cargurus": "d2278",
+      "model": "TLX"
+    },
+    "body": "4-door sedan",
+    "engine": "2.0-liter turbo 4-cylinder; 3.0-liter turbo V6 in the Type S",
+    "drive": "Front-wheel drive or SH-AWD; SH-AWD standard on the Type S",
+    "gearbox": "10-speed automatic",
+    "specsFor": "2021 TLX 2.0T SH-AWD, Car and Driver's test car",
+    "power": {
+      "hp": 272,
+      "note": "With 280 lb-ft",
+      "src": "https://acuranews.com/en-US/releases/release-a6122f36d84ae07a2f9839772b008b4c-2025-acura-tlx-tlx-type-s-specifications-features"
+    },
+    "weight": {
+      "kg": 1826,
+      "lb": 4026,
+      "note": "Car and Driver's 2021 test car",
+      "src": "https://www.caranddriver.com/reviews/a34126269/2021-acura-tlx-by-the-numbers/"
+    },
+    "zero60": {
+      "sec": 5.9,
+      "kind": "tested",
+      "note": "Car and Driver, 2021 2.0T SH-AWD, on all-season tires",
+      "src": "https://www.caranddriver.com/reviews/a34126269/2021-acura-tlx-by-the-numbers/"
+    },
+    "top": {
+      "na": "Acura published no top speed"
+    },
+    "mpg": {
+      "combined": 24,
+      "city": 21,
+      "hwy": 29,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2.0T SH-AWD",
+      "src": "https://acuranews.com/en-US/releases/release-a6122f36d84ae07a2f9839772b00e079-2025-acura-tlx-tlx-type-s-pricing-epa-ratings"
+    },
+    "built": {
+      "count": 69747,
+      "approx": true,
+      "note": "US sales in calendar years 2021–2025; production ended in July 2025",
+      "src": "https://www.goodcarbadcar.net/acura-tlx-sales-figures-usa-canada-monthly-yearly/"
+    },
+    "versions": [
+      {
+        "name": "2.0T SH-AWD (2021–2025)",
+        "detail": "The 272-hp turbo 4-cylinder with the fourth-generation SH-AWD. $39,500 at launch, about $51,000 in 2026 money",
+        "power": {
+          "hp": 272,
+          "note": "With 280 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/release-a6122f36d84ae07a2f9839772b008b4c-2025-acura-tlx-tlx-type-s-specifications-features"
+        },
+        "weight": {
+          "kg": 1826,
+          "lb": 4026,
+          "note": "Car and Driver's 2021 test car",
+          "src": "https://www.caranddriver.com/reviews/a34126269/2021-acura-tlx-by-the-numbers/"
+        },
+        "zero60": {
+          "sec": 5.9,
+          "kind": "tested",
+          "note": "Car and Driver, 2021, on all-season tires",
+          "src": "https://www.caranddriver.com/reviews/a34126269/2021-acura-tlx-by-the-numbers/"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 24,
+          "city": 21,
+          "hwy": 29,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA",
+          "src": "https://acuranews.com/en-US/releases/release-a6122f36d84ae07a2f9839772b00e079-2025-acura-tlx-tlx-type-s-pricing-epa-ratings"
+        }
+      },
+      {
+        "name": "Type S (2021–2025)",
+        "detail": "A 355-hp 3.0-liter turbo V6, adaptive dampers and standard SH-AWD. $52,300 at launch in 2021, about $64,600 in 2026 money",
+        "power": {
+          "hp": 355,
+          "note": "With 354 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/release-a6122f36d84ae07a2f9839772b008b4c-2025-acura-tlx-tlx-type-s-specifications-features"
+        },
+        "weight": {
+          "kg": 1906,
+          "lb": 4201,
+          "note": "Car and Driver's 2021 test car, on summer tires",
+          "src": "https://www.caranddriver.com/reviews/a36480011/2021-acura-tlx-type-s-drive/"
+        },
+        "zero60": {
+          "sec": 4.9,
+          "kind": "tested",
+          "note": "Car and Driver, 2021, on summer tires",
+          "src": "https://www.caranddriver.com/reviews/a36480011/2021-acura-tlx-type-s-drive/"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 21,
+          "city": 19,
+          "hwy": 25,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA; 19, 24 and 21 on the performance tires",
+          "src": "https://acuranews.com/en-US/releases/release-a6122f36d84ae07a2f9839772b00e079-2025-acura-tlx-tlx-type-s-pricing-epa-ratings"
+        }
+      },
+      {
+        "name": "2.0T front-wheel drive (2021–2025)",
+        "detail": "The turbo 4-cylinder with front-wheel drive. $37,500 at launch, about $48,500 in 2026 money; $45,000 as the 2024 Technology",
+        "power": {
+          "hp": 272,
+          "note": "With 280 lb-ft",
+          "src": "https://acuranews.com/en-US/releases/release-a6122f36d84ae07a2f9839772b008b4c-2025-acura-tlx-tlx-type-s-specifications-features"
+        },
+        "weight": {
+          "na": "No front-drive curb weight found"
+        },
+        "zero60": {
+          "na": "No instrumented test of a front-drive car found"
+        },
+        "top": {
+          "na": "Acura published no top speed"
+        },
+        "mpg": {
+          "combined": 25,
+          "city": 22,
+          "hwy": 31,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA",
+          "src": "https://acuranews.com/en-US/releases/release-a6122f36d84ae07a2f9839772b00e079-2025-acura-tlx-tlx-type-s-pricing-epa-ratings"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Acura TLX (first generation)",
+      "id": "acura-tlx-1st-gen"
+    },
+    "successor": null,
+    "quick": "The last midsize Acura sport sedan: an Acura-only platform, a 272-hp turbo 4-cylinder, and the 355-hp Type S.",
+    "story": [
+      "The second-generation TLX arrived in September 2020 on a platform of its own, 50% stiffer than before, with a double-wishbone front suspension and a 3.7-inch-longer wheelbase. A 272-hp 2.0-liter turbo 4-cylinder replaced both old engines, with a 10-speed automatic and front-wheel drive or a new SH-AWD, from $37,500, about $48,500 in today's money. The Type S followed in June 2021 with a 355-hp 3.0-liter turbo V6, bringing back Acura's performance badge after 13 years, and Car and Driver timed one at 4.9 seconds to 60 mph.",
+      "A 2024 refresh brought a frameless grille and bigger screens, and the 2023 Type S PMC Edition added 300 hand-finished cars in NSX colors. Sales fell as buyers moved to SUVs, and Acura ended production in July 2025 with no direct replacement. The car in the photo is a 2021 TLX with the Advance Package."
+    ],
+    "articles": [],
+    "photo": {
+      "credit": "Acura",
+      "caption": "A 2021 Acura TLX with the Advance Package"
+    },
+    "guide": {
+      "url": "/fitdrive/guides/acura-tlx/",
+      "title": "The Acura TLX Buyer's Guide",
+      "blurb": "Every 2016 to 2025 US TLX, the 2.4, the V6, the 2.0T and the Type S, trims and prices, the recalls, used values and what to check."
+    },
+    "match": [
+      "2021 Acura TLX",
+      "Acura TLX Type S",
+      "2024 Acura TLX",
+      "2025 Acura TLX"
+    ]
+  },
+  {
     "id": "nissan-240sx-s13",
     "name": "Nissan 240SX (S13)",
     "family": {

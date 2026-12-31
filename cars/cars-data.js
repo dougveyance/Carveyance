@@ -27852,6 +27852,375 @@ const CARS_INDEX = [
   }
  },
  {
+  "id": "acura-cl-1st-gen",
+  "name": "Acura CL (first generation)",
+  "aka": [
+   "2.2CL",
+   "2.3CL",
+   "3.0CL"
+  ],
+  "make": "Acura",
+  "maker": "Honda (East Liberty, Ohio)",
+  "years": "1997–1999",
+  "start": 1997,
+  "body": "2-door coupe",
+  "engine": "2.2- or 2.3-liter 4-cylinder, or 3.0-liter V6",
+  "country": "USA",
+  "quick": "The first Acura designed and built in America: an Accord-based coupe from Ohio, with a 4-cylinder or Acura's first US-built V6.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "5-speed manual (4-cylinder only) or 4-speed automatic",
+  "specsFor": "1997 3.0CL",
+  "guide": {
+   "url": "/fitdrive/guides/acura-tlx/",
+   "title": "The Acura TLX Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 200,
+  "kg": 1460,
+  "kgNote": "1997 3.0CL",
+  "lbs": 3219,
+  "z60": null,
+  "top": null,
+  "mpg": {
+   "combined": 21,
+   "city": 18,
+   "hwy": 26,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 1997 3.0CL, as since revised"
+  },
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": {
+   "id": "acura-cl-2nd-gen",
+   "name": "Acura CL (second generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/acura-cl-1st-gen.jpg?v=48b75dae",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "acura-tl-2nd-gen",
+  "name": "Acura TL (second generation)",
+  "aka": [
+   "3.2TL",
+   "3.2TL Type-S",
+   "UA5"
+  ],
+  "make": "Acura",
+  "maker": "Honda (Marysville, Ohio)",
+  "years": "1999–2003",
+  "start": 1999,
+  "body": "4-door sedan",
+  "engine": "3.2-liter V6",
+  "country": "USA",
+  "quick": "The TL that made Acura's midsize sedan a hit: built in Ohio, priced from $27,950 and smooth, with a 260-hp Type-S from 2002.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "4-speed automatic at launch, later a 5-speed automatic",
+  "specsFor": "1999 3.2TL",
+  "guide": {
+   "url": "/fitdrive/guides/acura-tlx/",
+   "title": "The Acura TLX Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 225,
+  "kg": 1564,
+  "kgNote": "Curb weight, 1999",
+  "lbs": 3447,
+  "z60": {
+   "sec": 8.2,
+   "kind": "tested",
+   "note": "Consumer Guide, an early car"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 20,
+   "city": 17,
+   "hwy": 25,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 1999, as since revised"
+  },
+  "built": null,
+  "alongside": [
+   {
+    "id": "acura-cl-2nd-gen",
+    "name": "Acura CL (second generation)"
+   }
+  ],
+  "prev": {
+   "id": null,
+   "name": "Acura TL (first generation)"
+  },
+  "next": {
+   "id": "acura-tl-3rd-gen",
+   "name": "Acura TL (third generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/acura-tl-2nd-gen.jpg?v=107632ea",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "acura-cl-2nd-gen",
+  "name": "Acura CL (second generation)",
+  "aka": [
+   "3.2CL",
+   "3.2CL Type-S"
+  ],
+  "make": "Acura",
+  "maker": "Honda (Marysville, Ohio)",
+  "years": "2001–2003",
+  "start": 2001,
+  "body": "2-door coupe",
+  "engine": "3.2-liter V6",
+  "country": "USA",
+  "quick": "The coupe that brought Acura's Type-S badge to North America: a 260-hp V6, and from 2003 a 6-speed manual.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "5-speed automatic; 6-speed manual on the 2003 Type-S",
+  "specsFor": "2001 3.2CL Type-S",
+  "guide": {
+   "url": "/fitdrive/guides/acura-tlx/",
+   "title": "The Acura TLX Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 260,
+  "kg": 1599,
+  "kgNote": "Curb weight, 2001 Type-S",
+  "lbs": 3525,
+  "z60": {
+   "sec": 6.7,
+   "kind": "tested",
+   "note": "Consumer Guide, Type-S with the automatic"
+  },
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [
+   {
+    "id": "acura-tl-2nd-gen",
+    "name": "Acura TL (second generation)"
+   }
+  ],
+  "prev": {
+   "id": "acura-cl-1st-gen",
+   "name": "Acura CL (first generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/acura-cl-2nd-gen.jpg?v=f2113466",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "acura-tl-3rd-gen",
+  "name": "Acura TL (third generation)",
+  "aka": [
+   "TL Type-S",
+   "TL A-Spec",
+   "UA6"
+  ],
+  "make": "Acura",
+  "maker": "Honda (Marysville, Ohio)",
+  "years": "2004–2008",
+  "start": 2004,
+  "body": "4-door sedan",
+  "engine": "3.2-liter V6; 3.5-liter V6 in the Type-S",
+  "country": "USA",
+  "quick": "Many fans' favorite TL: sharp styling, a 270-hp V6 with an optional 6-speed manual, and a 286-hp Type-S for 2007–2008.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive",
+  "gearbox": "5-speed automatic or 6-speed manual",
+  "specsFor": "2007 TL Type-S",
+  "guide": {
+   "url": "/fitdrive/guides/acura-tlx/",
+   "title": "The Acura TLX Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 286,
+  "kg": 1666,
+  "kgNote": "Curb weight, Type-S with the automatic",
+  "lbs": 3674,
+  "z60": {
+   "sec": 5.8,
+   "kind": "tested",
+   "note": "MotorWeek, 2007 Type-S"
+  },
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": {
+   "id": "acura-tl-2nd-gen",
+   "name": "Acura TL (second generation)"
+  },
+  "next": {
+   "id": null,
+   "name": "Acura TL (fourth generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/acura-tl-3rd-gen.jpg?v=edc6fd85",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "acura-tlx-1st-gen",
+  "name": "Acura TLX (first generation)",
+  "aka": [
+   "TLX 2.4",
+   "TLX V6",
+   "TLX SH-AWD",
+   "TLX PMC Edition"
+  ],
+  "make": "Acura",
+  "maker": "Honda (Marysville, Ohio)",
+  "years": "2015–2020",
+  "start": 2015,
+  "body": "4-door sedan",
+  "engine": "2.4-liter 4-cylinder or 3.5-liter V6",
+  "country": "USA",
+  "quick": "The sedan that replaced both the TL and the TSX: a 4-cylinder with a dual-clutch, or a V6 with front-wheel drive or SH-AWD.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive with rear-wheel steering (P-AWS), or SH-AWD with the V6",
+  "gearbox": "8-speed dual-clutch (2.4) or 9-speed automatic (V6)",
+  "specsFor": "2018 TLX V6 SH-AWD A-Spec, Car and Driver's test car",
+  "guide": {
+   "url": "/fitdrive/guides/acura-tlx/",
+   "title": "The Acura TLX Buyer's Guide"
+  },
+  "shop": {
+   "cargurus": "d2278",
+   "model": "TLX"
+  },
+  "hp": 290,
+  "kg": 1729,
+  "kgNote": "Car and Driver's 2018 test car",
+  "lbs": 3812,
+  "z60": {
+   "sec": 5.7,
+   "kind": "tested",
+   "note": "Car and Driver, 2018 V6 SH-AWD A-Spec"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 23,
+   "city": 20,
+   "hwy": 29,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2019–2020 V6 SH-AWD"
+  },
+  "built": {
+   "count": 217010,
+   "approx": true,
+   "note": "US sales in calendar years 2014–2020; late 2020 includes some early second-generation cars"
+  },
+  "alongside": [],
+  "prev": {
+   "id": null,
+   "name": "Acura TL (fourth generation)"
+  },
+  "next": {
+   "id": "acura-tlx-2nd-gen",
+   "name": "Acura TLX (second generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/acura-tlx-1st-gen.jpg?v=1ad0743a",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "acura-tlx-2nd-gen",
+  "name": "Acura TLX (second generation)",
+  "aka": [
+   "TLX 2.0T",
+   "TLX Type S",
+   "TLX Type S PMC Edition"
+  ],
+  "make": "Acura",
+  "maker": "Honda (Marysville, Ohio)",
+  "years": "2021–2025",
+  "start": 2021,
+  "body": "4-door sedan",
+  "engine": "2.0-liter turbo 4-cylinder; 3.0-liter turbo V6 in the Type S",
+  "country": "USA",
+  "quick": "The last midsize Acura sport sedan: an Acura-only platform, a 272-hp turbo 4-cylinder, and the 355-hp Type S.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or SH-AWD; SH-AWD standard on the Type S",
+  "gearbox": "10-speed automatic",
+  "specsFor": "2021 TLX 2.0T SH-AWD, Car and Driver's test car",
+  "guide": {
+   "url": "/fitdrive/guides/acura-tlx/",
+   "title": "The Acura TLX Buyer's Guide"
+  },
+  "shop": {
+   "cargurus": "d2278",
+   "model": "TLX"
+  },
+  "hp": 272,
+  "kg": 1826,
+  "kgNote": "Car and Driver's 2021 test car",
+  "lbs": 4026,
+  "z60": {
+   "sec": 5.9,
+   "kind": "tested",
+   "note": "Car and Driver, 2021 2.0T SH-AWD, on all-season tires"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 24,
+   "city": 21,
+   "hwy": 29,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2.0T SH-AWD"
+  },
+  "built": {
+   "count": 69747,
+   "approx": true,
+   "note": "US sales in calendar years 2021–2025; production ended in July 2025"
+  },
+  "alongside": [],
+  "prev": {
+   "id": "acura-tlx-1st-gen",
+   "name": "Acura TLX (first generation)"
+  },
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/acura-tlx-2nd-gen.jpg?v=004409f7",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
   "id": "nissan-240sx-s13",
   "name": "Nissan 240SX (S13)",
   "aka": [

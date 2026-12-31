@@ -47036,7 +47036,7 @@ const CARS_INDEX = [
    "name": "Acura Integra (fifth generation)"
   },
   "photo": {
-   "card": "/assets/images/cars/acura-ilx.jpg?v=4316c605",
+   "card": "/assets/images/cars/acura-ilx.jpg?v=2ba1ad9a",
    "pos": "",
    "fit": ""
   }

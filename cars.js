@@ -80728,12 +80728,12 @@ const CARS = [
     "quick": "Acura's entry sedan for 10 model years: a Civic-based compact that found its best form in 2016, with a 201-hp, high-revving 2.4-liter and an 8-speed dual-clutch gearbox in every car.",
     "story": [
       "The ILX went on sale in May 2012 as a 2013 model, built in Greensburg, Indiana, on the platform of the ninth-generation Civic. It offered 3 powertrains: a 150-hp 2.0-liter with a 5-speed automatic, a 201-hp 2.4-liter shared with the Civic Si that came only with a 6-speed manual, and a 111-hp hybrid, Acura's first, which was dropped after 2014. For 2016 Acura moved production to Marysville, Ohio, replaced all 3 with a direct-injected 201-hp 2.4-liter and an 8-speed dual-clutch transmission with a torque converter, and added Jewel Eye LED headlights and an A-Spec package.",
-      "A 2019 restyle brought the diamond-pentagon grille, standard AcuraWatch driver aids and Apple CarPlay and Android Auto, along with a $2,200 cut in the base price. The last ILX was a 2022, and the Integra liftback replaced it. About 155,000 were sold in the US. The silver car in the photo is a 2016 model."
+      "A 2019 restyle brought the diamond-pentagon grille, standard AcuraWatch driver aids and Apple CarPlay and Android Auto, along with a $2,200 cut in the base price. The last ILX was a 2022, and the Integra liftback replaced it. About 155,000 were sold in the US. The red car in the photo is a 2013–2015 car, before the 2016 refresh."
     ],
     "articles": [],
     "photo": {
       "credit": "Acura",
-      "caption": "A silver 2016 Acura ILX"
+      "caption": "An Acura ILX from before the 2016 refresh"
     },
     "guide": {
       "url": "/fitdrive/guides/acura-ilx/",

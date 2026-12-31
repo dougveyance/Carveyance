@@ -1,0 +1,821 @@
+{
+  "id": "nissan-leaf",
+  "make": "Nissan",
+  "model": "Leaf",
+  "years": "2017–2026",
+  "byline": "Douglas James",
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "cars": [
+    "nissan-leaf-3rd-gen",
+    "nissan-leaf-ze1",
+    "nissan-leaf-ze0"
+  ],
+  "shop": {
+    "cargurus": "d2077",
+    "model": "Leaf"
+  },
+  "chapters": [
+    "third-generation",
+    "2023-2025",
+    "40-kwh",
+    "leaf-plus",
+    "2017-30-kwh",
+    "battery-and-charging",
+    "recalls-and-checklist"
+  ],
+  "series": {
+    "r17": {
+      "name": "2017 Leaf, 30 kWh",
+      "color": "#9aa5b1"
+    },
+    "r18": {
+      "name": "2018–2019 Leaf, 40 kWh",
+      "color": "#5b7f99"
+    },
+    "r22": {
+      "name": "2022–2025 Leaf, 40 kWh",
+      "color": "#7fa6c2"
+    },
+    "rsp": {
+      "name": "2019–2022 S PLUS, 62 kWh",
+      "color": "#1d4a66"
+    },
+    "rvp": {
+      "name": "2019–2022 SV and SL PLUS, 62 kWh",
+      "color": "#2E6E96"
+    },
+    "r23p": {
+      "name": "2023–2025 SV PLUS, 60 kWh",
+      "color": "#2E6E96"
+    },
+    "r26s": {
+      "name": "2026 S+, 75 kWh",
+      "color": "#e05c2a"
+    },
+    "r26v": {
+      "name": "2026 SV+, 75 kWh",
+      "color": "#e05c2a"
+    },
+    "r26p": {
+      "name": "2026 Platinum+, 75 kWh",
+      "color": "#f0936b"
+    },
+    "w17s": {
+      "name": "2017 S, 30 kWh",
+      "color": "#9aa5b1"
+    },
+    "w17l": {
+      "name": "2017 SL, 30 kWh",
+      "color": "#9aa5b1"
+    },
+    "w19s": {
+      "name": "2019 S, 40 kWh",
+      "color": "#5b7f99"
+    },
+    "w19v": {
+      "name": "2019 SV PLUS, 62 kWh",
+      "color": "#2E6E96"
+    },
+    "w25s": {
+      "name": "2025 S, 40 kWh",
+      "color": "#5b7f99"
+    },
+    "w25v": {
+      "name": "2025 SV PLUS, 60 kWh",
+      "color": "#2E6E96"
+    },
+    "w26s": {
+      "name": "2026 S+, 75 kWh",
+      "color": "#e05c2a"
+    },
+    "w26v": {
+      "name": "2026 SV+, 75 kWh",
+      "color": "#e05c2a"
+    },
+    "w26p": {
+      "name": "2026 Platinum+, 75 kWh",
+      "color": "#f0936b"
+    },
+    "p17": {
+      "name": "2017 S",
+      "color": "#9aa5b1"
+    },
+    "p18": {
+      "name": "2018 S",
+      "color": "#5b7f99"
+    },
+    "p21": {
+      "name": "2021 S",
+      "color": "#5b7f99"
+    },
+    "p22": {
+      "name": "2022 S",
+      "color": "#5b7f99"
+    },
+    "p23": {
+      "name": "2023 S",
+      "color": "#7fa6c2"
+    },
+    "p24": {
+      "name": "2024 S",
+      "color": "#7fa6c2"
+    },
+    "p25": {
+      "name": "2025 S",
+      "color": "#7fa6c2"
+    },
+    "p26": {
+      "name": "2026 S+",
+      "color": "#e05c2a"
+    },
+    "p27": {
+      "name": "2027 SV+",
+      "color": "#f0936b"
+    },
+    "h17": {
+      "name": "2017, 30 kWh",
+      "color": "#9aa5b1"
+    },
+    "h40": {
+      "name": "2018–2025, 40 kWh",
+      "color": "#5b7f99"
+    },
+    "hplus": {
+      "name": "2019–2025 PLUS and SV PLUS",
+      "color": "#2E6E96"
+    },
+    "h26": {
+      "name": "2026, 75 kWh",
+      "color": "#e05c2a"
+    },
+    "z16": {
+      "name": "2016 SL, 30 kWh (Car and Driver)",
+      "color": "#9aa5b1"
+    },
+    "z18": {
+      "name": "2018 SV, 40 kWh (Car and Driver)",
+      "color": "#5b7f99"
+    },
+    "z19": {
+      "name": "2019 SV PLUS (MotorTrend)",
+      "color": "#1d4a66"
+    },
+    "z19l": {
+      "name": "2019 SL PLUS (MotorTrend)",
+      "color": "#1d4a66"
+    },
+    "z21": {
+      "name": "2021 SL PLUS (Car and Driver)",
+      "color": "#2E6E96"
+    },
+    "z24": {
+      "name": "2024 SV PLUS (MotorTrend)",
+      "color": "#2E6E96"
+    },
+    "z26p": {
+      "name": "2026 Platinum+ (Car and Driver)",
+      "color": "#f0936b"
+    },
+    "z26v": {
+      "name": "2026 SV+ (Consumer Reports)",
+      "color": "#e05c2a"
+    },
+    "b24": {
+      "name": "2011–2016, 24 kWh",
+      "color": "#9aa5b1"
+    },
+    "b30": {
+      "name": "2016–2017, 30 kWh",
+      "color": "#9aa5b1"
+    },
+    "b40": {
+      "name": "2018–2025, 40 kWh",
+      "color": "#5b7f99"
+    },
+    "b62": {
+      "name": "2019–2022 PLUS",
+      "color": "#1d4a66"
+    },
+    "b60": {
+      "name": "2023–2025 SV PLUS",
+      "color": "#2E6E96"
+    },
+    "b75": {
+      "name": "2026",
+      "color": "#e05c2a"
+    },
+    "c40": {
+      "name": "2018–2025, 40 kWh, CHAdeMO",
+      "color": "#5b7f99"
+    },
+    "cplus": {
+      "name": "2019–2022 PLUS, CHAdeMO",
+      "color": "#2E6E96"
+    },
+    "c26": {
+      "name": "2026, NACS",
+      "color": "#e05c2a"
+    },
+    "k296": {
+      "name": "23V296, defroster manual, 2013–2017",
+      "color": "#9aa5b1"
+    },
+    "k494": {
+      "name": "23V494, cruise-control software",
+      "color": "#2E6E96"
+    },
+    "k048": {
+      "name": "23V048, defroster manual, 2018–2023",
+      "color": "#7fa6c2"
+    },
+    "k071": {
+      "name": "24V071, rear-camera wiring",
+      "color": "#5b7f99"
+    },
+    "k700": {
+      "name": "24V700, fast-charging battery, 2019–2020",
+      "color": "#e05c2a"
+    },
+    "k655": {
+      "name": "25V655, fast-charging battery, 2021–2022",
+      "color": "#f0936b"
+    },
+    "k412": {
+      "name": "20V412, rear-camera software",
+      "color": "#1d4a66"
+    },
+    "k425": {
+      "name": "26V425, rear seat belts",
+      "color": "#1d4a66"
+    },
+    "k362": {
+      "name": "23V362, brake tube",
+      "color": "#1d4a66"
+    },
+    "k188": {
+      "name": "26V188, battery modules",
+      "color": "#e05c2a"
+    }
+  },
+  "charts": {
+    "range": {
+      "n": 1,
+      "title": "Every battery took the Leaf further",
+      "sub": "EPA-rated range in miles for each US Leaf battery and trim group, 2017 to 2026.",
+      "source": "Nissan press releases; InsideEVs; Kelley Blue Book",
+      "bars": [
+        [
+          "r26s",
+          303,
+          "303 mi"
+        ],
+        [
+          "r26v",
+          288,
+          "288 mi"
+        ],
+        [
+          "r26p",
+          259,
+          "259 mi"
+        ],
+        [
+          "rsp",
+          226,
+          "226 mi"
+        ],
+        [
+          "rvp",
+          215,
+          "215 mi"
+        ],
+        [
+          "r23p",
+          212,
+          "212 mi"
+        ],
+        [
+          "r18",
+          150,
+          "150 mi"
+        ],
+        [
+          "r22",
+          149,
+          "149 mi"
+        ],
+        [
+          "r17",
+          107,
+          "107 mi"
+        ]
+      ]
+    },
+    "weight": {
+      "n": 2,
+      "title": "Range has a weight",
+      "sub": "Curb weight in pounds, selected US Leafs, 2017 to 2026. A 2026 Platinum+ weighs about 1,000 lb more than a 2017 S.",
+      "source": "Kelley Blue Book",
+      "bars": [
+        [
+          "w26p",
+          4369,
+          "4,369 lb"
+        ],
+        [
+          "w26v",
+          4231,
+          "4,231 lb"
+        ],
+        [
+          "w26s",
+          4187,
+          "4,187 lb"
+        ],
+        [
+          "w25v",
+          3900,
+          "3,900 lb"
+        ],
+        [
+          "w19v",
+          3811,
+          "3,811 lb"
+        ],
+        [
+          "w25s",
+          3509,
+          "3,509 lb"
+        ],
+        [
+          "w19s",
+          3433,
+          "3,433 lb"
+        ],
+        [
+          "w17l",
+          3405,
+          "3,405 lb"
+        ],
+        [
+          "w17s",
+          3323,
+          "3,323 lb"
+        ]
+      ]
+    },
+    "prices": {
+      "n": 3,
+      "title": "The Leaf got cheaper as it got better",
+      "sub": "Launch price of the cheapest new Leaf each model year, before destination, in 2026 dollars.",
+      "source": "Nissan; Electrek; InsideEVs; Electric Cars Report; US CPI",
+      "bars": [
+        [
+          "p17",
+          42800,
+          "$42,800"
+        ],
+        [
+          "p18",
+          40900,
+          "$40,900"
+        ],
+        [
+          "p21",
+          40900,
+          "$40,900"
+        ],
+        [
+          "p22",
+          33800,
+          "$33,800"
+        ],
+        [
+          "p23",
+          31800,
+          "$31,800"
+        ],
+        [
+          "p24",
+          30900,
+          "$30,900"
+        ],
+        [
+          "p25",
+          30000,
+          "$30,000"
+        ],
+        [
+          "p26",
+          31100,
+          "$31,100"
+        ],
+        [
+          "p27",
+          35190,
+          "$35,190"
+        ]
+      ]
+    },
+    "power": {
+      "n": 4,
+      "title": "Three motors in a decade",
+      "sub": "Horsepower and torque of each US Leaf powertrain, 2017 to 2026.",
+      "source": "Nissan press releases; Kelley Blue Book",
+      "bars": [
+        [
+          "h17",
+          107,
+          "107 hp, 187 lb-ft"
+        ],
+        [
+          "h40",
+          147,
+          "147 hp, 236 lb-ft"
+        ],
+        [
+          "hplus",
+          214,
+          "214 hp, 250 lb-ft"
+        ],
+        [
+          "h26",
+          214,
+          "214 hp, 261 lb-ft"
+        ]
+      ]
+    },
+    "zero60": {
+      "n": 5,
+      "title": "The PLUS is the quickest Leaf",
+      "sub": "Instrumented 0-60 mph times in seconds. Shorter bars are quicker.",
+      "source": "0-60 Specs, collecting Car and Driver and MotorTrend tests; Car and Driver; Consumer Reports",
+      "bars": [
+        [
+          "z16",
+          10.4,
+          "10.4 sec"
+        ],
+        [
+          "z18",
+          7.4,
+          "7.4 sec"
+        ],
+        [
+          "z26v",
+          7.0,
+          "7.0 sec"
+        ],
+        [
+          "z26p",
+          6.9,
+          "6.9 sec"
+        ],
+        [
+          "z21",
+          6.7,
+          "6.7 sec"
+        ],
+        [
+          "z24",
+          6.7,
+          "6.7 sec"
+        ],
+        [
+          "z19l",
+          6.5,
+          "6.5 sec"
+        ],
+        [
+          "z19",
+          6.4,
+          "6.4 sec"
+        ]
+      ]
+    },
+    "battery": {
+      "n": 6,
+      "title": "Where the 2017 sits",
+      "sub": "Battery capacity in kWh as Nissan quoted it for each US Leaf, 2011 to 2026.",
+      "source": "Nissan press releases",
+      "bars": [
+        [
+          "b24",
+          24,
+          "24 kWh"
+        ],
+        [
+          "b30",
+          30,
+          "30 kWh"
+        ],
+        [
+          "b40",
+          40,
+          "40 kWh"
+        ],
+        [
+          "b62",
+          62,
+          "62 kWh"
+        ],
+        [
+          "b60",
+          60,
+          "60 kWh"
+        ],
+        [
+          "b75",
+          75,
+          "75 kWh"
+        ]
+      ]
+    },
+    "charging": {
+      "n": 7,
+      "title": "Fast charging, tripled",
+      "sub": "Peak DC fast-charging rate in kW, as Nissan quoted it.",
+      "source": "Nissan; InsideEVs; Consumer Guide",
+      "bars": [
+        [
+          "c40",
+          50,
+          "50 kW"
+        ],
+        [
+          "cplus",
+          100,
+          "100 kW peak, about 70 kW sustained"
+        ],
+        [
+          "c26",
+          150,
+          "150 kW"
+        ]
+      ]
+    },
+    "recalls": {
+      "n": 8,
+      "title": "Most recalls are small, a few are not",
+      "sub": "Leafs covered by each federal recall with a published US count. 23V296 also covers 2013 to 2016 cars.",
+      "source": "NHTSA recall reports",
+      "bars": [
+        [
+          "k296",
+          94343,
+          "94,343"
+        ],
+        [
+          "k494",
+          66159,
+          "66,159"
+        ],
+        [
+          "k048",
+          64732,
+          "64,732"
+        ],
+        [
+          "k071",
+          57914,
+          "57,914"
+        ],
+        [
+          "k700",
+          25704,
+          "25,704"
+        ],
+        [
+          "k655",
+          19077,
+          "19,077"
+        ],
+        [
+          "k412",
+          6157,
+          "6,157"
+        ],
+        [
+          "k425",
+          3788,
+          "3,788"
+        ],
+        [
+          "k362",
+          758,
+          "758"
+        ],
+        [
+          "k188",
+          51,
+          "51"
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hub-hero": {
+      "credit": "Nissan",
+      "alt": "A dark red third-generation Nissan Leaf driving on a highway with a city skyline behind it"
+    },
+    "ch1-hero": {
+      "credit": "Nissan",
+      "alt": "A turquoise third-generation Nissan Leaf with a black roof, cornering on a wooded road"
+    },
+    "ch1-rear": {
+      "credit": "Nissan",
+      "alt": "The back of a turquoise third-generation Nissan Leaf parked on an open lot"
+    },
+    "ch1-cabin": {
+      "credit": "Nissan",
+      "alt": "The light-colored cabin and twin dashboard screens of a third-generation Nissan Leaf"
+    },
+    "ch1-dash": {
+      "credit": "Nissan",
+      "alt": "The dashboard, steering wheel and wide display of a third-generation Nissan Leaf, seen through the driver's door"
+    },
+    "ch1-roof": {
+      "credit": "Nissan",
+      "alt": "The panoramic glass roof above the front seats of a third-generation Nissan Leaf"
+    },
+    "ch2-hero": {
+      "credit": "Nissan",
+      "alt": "A gray 2021 Nissan Leaf parked in front of a blue and glass building; the 2023 to 2025 cars added a flatter badge and new wheels"
+    },
+    "ch3-hero": {
+      "credit": "Nissan",
+      "alt": "A red second-generation Nissan Leaf parked beside a vineyard in autumn"
+    },
+    "ch4-hero": {
+      "credit": "Nissan",
+      "alt": "The front of a white 2019 Nissan Leaf PLUS, with its blue lower bumper trim"
+    },
+    "ch4-motor": {
+      "credit": "Nissan",
+      "alt": "The motor and power electronics under the hood of a 2019 Nissan Leaf PLUS"
+    },
+    "ch5-hero": {
+      "credit": "Nissan",
+      "alt": "A dark blue first-generation Nissan Leaf parked in front of an office building"
+    },
+    "ch5-first": {
+      "credit": "Nissan",
+      "alt": "A silver 2011 Nissan Leaf, from the first year of the first generation, parked outside a modern house"
+    },
+    "ch6-hero": {
+      "credit": "Nissan",
+      "alt": "A charging cable plugged into the side of a red third-generation Nissan Leaf"
+    },
+    "ch6-ports": {
+      "credit": "Nissan",
+      "alt": "The open charge door of a 2011 Nissan Leaf, showing its CHAdeMO and J1772 ports"
+    },
+    "ch6-chademo": {
+      "credit": "Nissan",
+      "alt": "A J1772 plug going into a 2019 Leaf PLUS, beside its capped CHAdeMO fast-charging port"
+    },
+    "ch6-nacs": {
+      "credit": "Nissan",
+      "alt": "The NACS charging port on the side of a light blue third-generation Nissan Leaf"
+    },
+    "ch7-hero": {
+      "credit": "Nissan",
+      "alt": "The front seats and dashboard of a third-generation Nissan Leaf"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard: 2017 Nissan Leaf 30 kWh scores 6.0 out of 10"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard: 2018–2022 Nissan Leaf 40 kWh scores 6.8 out of 10"
+    },
+    "score-3": {
+      "alt": "Carveyance scorecard: 2019–2022 Nissan Leaf PLUS 62 kWh scores 7.0 out of 10"
+    },
+    "score-4": {
+      "alt": "Carveyance scorecard: 2023–2025 Nissan Leaf S 40 kWh scores 6.9 out of 10"
+    },
+    "score-5": {
+      "alt": "Carveyance scorecard: 2023–2025 Nissan Leaf SV PLUS 60 kWh scores 7.2 out of 10"
+    },
+    "score-6": {
+      "alt": "Carveyance scorecard: 2026 Nissan Leaf S+ scores 7.5 out of 10"
+    },
+    "score-7": {
+      "alt": "Carveyance scorecard: 2026 Nissan Leaf SV+ scores 7.5 out of 10"
+    },
+    "score-8": {
+      "alt": "Carveyance scorecard: 2026 Nissan Leaf Platinum+ scores 7.4 out of 10"
+    }
+  },
+  "find": {
+    "picker": [
+      {
+        "model": "Leaf S+, SV+ or Platinum+",
+        "years": "2026",
+        "ch": "third-generation"
+      },
+      {
+        "model": "Leaf S or SV PLUS",
+        "years": "2023–2025",
+        "ch": "2023-2025"
+      },
+      {
+        "model": "Leaf S, SV or SL, 40 kWh",
+        "years": "2018–2022",
+        "ch": "40-kwh"
+      },
+      {
+        "model": "Leaf S PLUS, SV PLUS or SL PLUS",
+        "years": "2019–2022",
+        "ch": "leaf-plus"
+      },
+      {
+        "model": "Leaf S, SV or SL, 30 kWh",
+        "years": "2017",
+        "ch": "2017-30-kwh"
+      }
+    ],
+    "terms": {
+      "": [
+        "Nissan Leaf",
+        "Leaf",
+        "Nissan LEAF",
+        "Leaf EV",
+        "Nissan electric car",
+        "Leaf e+",
+        "ZE0",
+        "ZE1"
+      ],
+      "third-generation": [
+        "2026 Leaf",
+        "2027 Leaf",
+        "Leaf S+",
+        "Leaf SV+",
+        "Leaf Platinum+",
+        "new Leaf",
+        "third generation Leaf",
+        "NACS Leaf",
+        "75 kWh"
+      ],
+      "2023-2025": [
+        "2023 Leaf",
+        "2024 Leaf",
+        "2025 Leaf",
+        "Leaf SV PLUS",
+        "60 kWh",
+        "212 miles",
+        "Leaf facelift"
+      ],
+      "40-kwh": [
+        "2018 Leaf",
+        "2019 Leaf",
+        "2020 Leaf",
+        "2021 Leaf",
+        "2022 Leaf",
+        "40 kWh",
+        "e-Pedal",
+        "ProPILOT",
+        "150 miles",
+        "second generation Leaf"
+      ],
+      "leaf-plus": [
+        "Leaf PLUS",
+        "Leaf Plus",
+        "Leaf S PLUS",
+        "Leaf SL PLUS",
+        "62 kWh",
+        "226 miles",
+        "214 hp"
+      ],
+      "2017-30-kwh": [
+        "2017 Leaf",
+        "2016 Leaf",
+        "30 kWh",
+        "107 miles",
+        "first generation Leaf",
+        "PC630"
+      ],
+      "battery-and-charging": [
+        "Leaf battery",
+        "capacity bars",
+        "Leaf battery health",
+        "Leaf battery warranty",
+        "CHAdeMO",
+        "Leaf charging",
+        "Supercharger",
+        "battery replacement"
+      ],
+      "recalls-and-checklist": [
+        "Leaf recall",
+        "24V700",
+        "25V655",
+        "26V188",
+        "26V425",
+        "23V494",
+        "Leaf fire recall",
+        "Level 3 charging recall"
+      ]
+    }
+  }
+}

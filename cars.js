@@ -75638,6 +75638,209 @@ const CARS = [
     "match": []
   },
   {
+    "id": "nissan-titan-a61",
+    "family": null,
+    "name": "Nissan Titan (second generation)",
+    "aka": [
+      "A61",
+      "Titan PRO-4X",
+      "Titan Platinum Reserve",
+      "Titan King Cab",
+      "Titan Crew Cab"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan North America (Canton, Mississippi)",
+    "country": "Japan / United States",
+    "years": "2017–2024",
+    "start": 2017,
+    "end": 2024,
+    "shop": null,
+    "body": "2- and 4-door full-size pickup",
+    "engine": "5.6-liter Endurance V8",
+    "drive": "Rear-wheel drive or part-time four-wheel drive",
+    "gearbox": "7-speed automatic (2017–2019); 9-speed automatic (2020–2024)",
+    "specsFor": "2023 Titan PRO-4X Crew Cab 4x4",
+    "power": {
+      "hp": 400,
+      "note": "With 413 lb-ft, on premium fuel",
+      "src": "https://usa.nissannews.com/en-US/releases/2020-nissan-titan-press-kit"
+    },
+    "weight": {
+      "kg": 2631,
+      "lb": 5800,
+      "note": "Curb, 2023 PRO-4X Crew Cab",
+      "src": "https://edmunds.com/nissan/titan/2023/st-401947378/features-specs"
+    },
+    "zero60": {
+      "sec": 7.3,
+      "kind": "tested",
+      "note": "MotorTrend, 2020 PRO-4X Crew Cab. Quarter mile 15.6 sec at 90.9 mph",
+      "src": "https://www.0-60specs.com/nissan/titan-0-60-times"
+    },
+    "top": {
+      "na": "Nissan didn't publish one"
+    },
+    "mpg": {
+      "combined": 17,
+      "city": 15,
+      "hwy": 20,
+      "unit": "mpg",
+      "kind": "epa",
+      "note": "EPA, 2023 PRO-4X Crew Cab 4x4 (via Edmunds)",
+      "src": "https://edmunds.com/nissan/titan/2023/features-specs"
+    },
+    "built": {
+      "na": "Nissan doesn't publish a production total. U.S. sales of the Titan and Titan XD together came to about 238,000 from 2017 to 2024"
+    },
+    "versions": [
+      {
+        "name": "PRO-4X (2020–2024)",
+        "detail": "Bilstein shocks, skid plates and an electronic locking rear differential"
+      },
+      {
+        "name": "SV Crew Cab (2020–2024)",
+        "detail": "The volume grade. Navigation, remote start and heated front seats became standard for 2022",
+        "power": {
+          "hp": 400,
+          "note": "With 413 lb-ft, on premium fuel",
+          "src": "https://usa.nissannews.com/en-US/releases/2020-nissan-titan-press-kit"
+        },
+        "weight": {
+          "kg": 2502,
+          "lb": 5515,
+          "note": "Curb, 2023 SV Crew Cab",
+          "src": "https://edmunds.com/nissan/titan/2023/trims"
+        },
+        "zero60": {
+          "na": "Not road-tested in this configuration"
+        },
+        "mpg": {
+          "combined": 18,
+          "city": 16,
+          "hwy": 21,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2024 SV Crew Cab 4x2",
+          "src": "https://usa.nissannews.com/en-US/releases/2024-nissan-titan-press-kit"
+        }
+      },
+      {
+        "name": "Platinum Reserve (2020–2024)",
+        "detail": "Leather, the 9.0-inch screen and, from 2022, standard Fender audio. A 2024 4x2 started at $59,440, about $65,300 in 2026 money",
+        "power": {
+          "hp": 400,
+          "note": "With 413 lb-ft, on premium fuel",
+          "src": "https://usa.nissannews.com/en-US/releases/2020-nissan-titan-press-kit"
+        },
+        "weight": {
+          "kg": 2626,
+          "lb": 5789,
+          "note": "Curb, 2023 Platinum Reserve Crew Cab",
+          "src": "https://edmunds.com/nissan/titan/2023/trims"
+        },
+        "zero60": {
+          "na": "Not road-tested in this configuration"
+        },
+        "mpg": {
+          "combined": 18,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA combined, 2023 Platinum Reserve (via Edmunds)",
+          "src": "https://edmunds.com/nissan/titan/2023/st-401947376/features-specs"
+        }
+      },
+      {
+        "name": "PRO-4X (2017–2019)",
+        "detail": "The same off-road hardware with the 390-hp V8 and 7-speed, and a King Cab version as well",
+        "power": {
+          "hp": 390,
+          "note": "With 394 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/us-2017-nissan-titan-crew-cab-v8"
+        },
+        "weight": {
+          "kg": 2691,
+          "lb": 5932,
+          "note": "Curb, as tested by Car and Driver, 2017 Crew Cab",
+          "src": "https://autos.yahoo.com/2017-nissan-titan-pro-4x-205900773.html"
+        },
+        "zero60": {
+          "sec": 6.4,
+          "kind": "tested",
+          "note": "Car and Driver. Quarter mile 15.2 sec at 94 mph",
+          "src": "https://autos.yahoo.com/2017-nissan-titan-pro-4x-205900773.html"
+        },
+        "top": {
+          "mph": 115,
+          "kind": "tested",
+          "note": "Governor limited, Car and Driver",
+          "src": "https://autos.yahoo.com/2017-nissan-titan-pro-4x-205900773.html"
+        },
+        "mpg": {
+          "na": "Car and Driver lists EPA ratings of 15 mpg city and 20 highway"
+        }
+      },
+      {
+        "name": "SV Single Cab 4x4 (2017–2019)",
+        "detail": "The 2-door work truck with the 8-foot bed, sold only as an S or SV. A 2017 Single Cab S 4x2 listed at $29,580, about $40,400 today",
+        "power": {
+          "hp": 390,
+          "note": "With 394 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/us-2017-nissan-titan-crew-cab-v8"
+        },
+        "weight": {
+          "kg": 2488,
+          "lb": 5486,
+          "note": "Curb, as tested by Car and Driver, 2017",
+          "src": "https://autos.yahoo.com/2017-nissan-titan-v-8-211500836.html"
+        },
+        "zero60": {
+          "sec": 5.9,
+          "kind": "tested",
+          "note": "Car and Driver. Quarter mile 14.6 sec at 96 mph, the quickest Titan on record",
+          "src": "https://autos.yahoo.com/2017-nissan-titan-v-8-211500836.html"
+        },
+        "top": {
+          "mph": 113,
+          "kind": "tested",
+          "note": "Governor limited, Car and Driver",
+          "src": "https://autos.yahoo.com/2017-nissan-titan-v-8-211500836.html"
+        },
+        "mpg": {
+          "combined": 18,
+          "city": 15,
+          "hwy": 21,
+          "unit": "mpg",
+          "kind": "epa",
+          "note": "EPA, 2017 SV Single Cab 4x4",
+          "src": "https://autos.yahoo.com/2017-nissan-titan-v-8-211500836.html"
+        }
+      }
+    ],
+    "predecessor": {
+      "name": "Nissan Titan (first generation)",
+      "id": null
+    },
+    "successor": null,
+    "quick": "The second-generation Titan, Nissan's full-size pickup from 2017 to 2024, with a 5.6-liter V8 in every truck: 390 hp at first and 400 hp after the 2020 refresh.",
+    "story": [
+      "Nissan's second full-size pickup arrived for the 2017 model year, a year after the heavier Titan XD, and was built in Canton, Mississippi, with a 5.6-liter V8 from Decherd, Tennessee. That engine made 390 hp and 394 lb-ft through a 7-speed automatic, against 317 hp for the first-generation Titan, and no other engine was ever offered. Single, King and Crew Cabs came with 8.0-, 6.5- and 5.5-foot beds, and every truck had a 5-year, 100,000-mile bumper-to-bumper warranty.",
+      "A 2020 refresh raised the rating to 400 hp and 413 lb-ft on premium fuel, added a 9-speed automatic and made Safety Shield 360 standard, while the Single Cab was dropped. The SL went after 2021, the S after 2023, and Nissan ended production at Canton in the summer of 2024. U.S. sales peaked at 52,924 in 2017. The brown truck in the photo is a 2020 PRO-4X, the grade with Bilstein shocks and an electronic locking rear differential."
+    ],
+    "articles": [],
+    "guide": {
+      "url": "/fitdrive/guides/nissan-titan/",
+      "title": "The Nissan Titan Buyer's Guide",
+      "blurb": "Both V8 eras, the PRO-4X, every trim, cab and special edition, the engine knock bulletin and all 15 recall campaigns, and a used checklist, in 6 chapters."
+    },
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A 2020 Titan PRO-4X on a desert trail"
+    },
+    "match": [
+      "Nissan Titan"
+    ]
+  },
+  {
     "id": "nissan-altima-l32",
     "family": null,
     "name": "Nissan Altima (L32)",

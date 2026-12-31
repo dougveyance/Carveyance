@@ -33,7 +33,7 @@ Those numbers are history, but they are also the buying opportunity. Across 2017
 | Safety Shield 360 | Not standard | Standard | Standard |
 | Best tow rating | 9,740 lb (2017) | 9,370 lb (2020) | 9,290 lb |
 
-- **Think twice if** you tow more than about 9,000 lb, or tow heavy every weekend. The best 2024 rating belonged to a single configuration, and the Titan XD, the heavier sister truck with its own guide, exists for exactly that job.
+- **Think twice if** you tow more than about 9,000 lb, or tow heavy every weekend. The best 2024 rating belonged to a single configuration, and the [Titan XD](/fitdrive/guides/nissan-titan-xd/), the heavier sister truck with its own guide, exists for exactly that job.
 - **Think twice if** fuel is a big line in your budget. Nissan's 2024 EPA ratings run from 17 to 18 mpg combined, and the 400-hp rating assumes premium.
 
 The guide follows the truck through its 2 eras, starting with [the 2020–2024 refresh](2020-2024/) and then [the 2017–2019 launch trucks](2017-2019/). After that come [the PRO-4X](pro-4x/), [the trims, cabs and special editions](trims-and-cabs/), [the engine bulletin and all 15 recall campaigns](engine-and-recalls/), and [a used checklist](used-checklist/) written for a truck that may have spent its life towing.
@@ -43,6 +43,8 @@ The guide follows the truck through its 2 eras, starting with [the 2020–2024 r
 [[photo:hub-2004]]
 
 The name goes back to the 2004 model year, when Nissan put its first full-size pickup on sale in December 2003. That truck used a 5.6-liter V8 as well, rated at 317 hp and 385 lb-ft by the end with a 5-speed automatic, and it ran for 12 model years without a full redesign. The second-generation engine kept the displacement and the Endurance name, but Nissan reworked it heavily, with direct injection among the changes, and the jump to 390 hp was the headline of the 2017 launch.
+
+To see the half-ton and the XD side by side, [compare the two cards](/cars/compare/?ids=nissan-titan-a61,nissan-titan-xd).
 
 ## The rivals
 

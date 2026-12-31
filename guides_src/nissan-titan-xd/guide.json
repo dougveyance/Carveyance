@@ -1,0 +1,588 @@
+{
+  "id": "nissan-titan-xd",
+  "make": "Nissan",
+  "model": "Titan XD",
+  "years": "2017–2024",
+  "byline": "Douglas James",
+  "published": "2026-12-30",
+  "updated": "2026-12-30",
+  "cars": [
+    "nissan-titan-xd"
+  ],
+  "shop": {
+    "cargurus": "d251",
+    "model": "Titan XD"
+  },
+  "chapters": [
+    "2020-2024",
+    "cummins-diesel",
+    "2017-2019-gas",
+    "pro-4x",
+    "trims-and-cabs",
+    "used-checklist"
+  ],
+  "series": {
+    "l1": {
+      "name": "Standard Titan, best 2024 rating",
+      "color": "#9aa5b1"
+    },
+    "l2": {
+      "name": "2024 XD Platinum Reserve, conventional",
+      "color": "#1d4a66"
+    },
+    "l3": {
+      "name": "2024 XD SV, conventional",
+      "color": "#2E6E96"
+    },
+    "l4": {
+      "name": "2024 XD SV, gooseneck",
+      "color": "#2E6E96"
+    },
+    "l5": {
+      "name": "2019 XD gas, best rating",
+      "color": "#5b7f99"
+    },
+    "l6": {
+      "name": "2019 XD diesel, best rating",
+      "color": "#e05c2a"
+    },
+    "p1": {
+      "name": "SV",
+      "color": "#2E6E96"
+    },
+    "p2": {
+      "name": "PRO-4X",
+      "color": "#e05c2a"
+    },
+    "p3": {
+      "name": "Platinum Reserve",
+      "color": "#1d4a66"
+    },
+    "z1": {
+      "name": "2016 PRO-4X gas, Car and Driver",
+      "color": "#5b7f99"
+    },
+    "z2": {
+      "name": "2016 Platinum Reserve gas, MotorTrend",
+      "color": "#5b7f99"
+    },
+    "z3": {
+      "name": "2020 SL gas, MotorTrend",
+      "color": "#2E6E96"
+    },
+    "z4": {
+      "name": "2020 Platinum Reserve gas, MotorTrend",
+      "color": "#2E6E96"
+    },
+    "z5": {
+      "name": "2016 Platinum Reserve diesel, Car and Driver",
+      "color": "#e05c2a"
+    },
+    "z6": {
+      "name": "2016 PRO-4X diesel, MotorTrend",
+      "color": "#e05c2a"
+    },
+    "z7": {
+      "name": "2016 PRO-4X diesel, Car and Driver",
+      "color": "#e05c2a"
+    },
+    "z8": {
+      "name": "2016 Platinum Reserve diesel, MotorTrend",
+      "color": "#e05c2a"
+    },
+    "q1": {
+      "name": "Single Cab S 4x2, gas",
+      "color": "#9aa5b1"
+    },
+    "q2": {
+      "name": "Single Cab S 4x2, diesel",
+      "color": "#e05c2a"
+    },
+    "q3": {
+      "name": "Crew Cab S 4x2, gas",
+      "color": "#5b7f99"
+    },
+    "q4": {
+      "name": "Crew Cab S 4x2, diesel",
+      "color": "#e05c2a"
+    },
+    "q5": {
+      "name": "Crew Cab Platinum Reserve 4x4, gas",
+      "color": "#1d4a66"
+    },
+    "q6": {
+      "name": "Crew Cab Platinum Reserve 4x4, diesel",
+      "color": "#e05c2a"
+    },
+    "t1": {
+      "name": "5.0 Cummins diesel, at 1,600 rpm",
+      "color": "#e05c2a"
+    },
+    "t2": {
+      "name": "5.6 gas V8, 2017–2019, at 4,000 rpm",
+      "color": "#5b7f99"
+    },
+    "t3": {
+      "name": "5.6 gas V8, 2020–2024, at 4,000 rpm, premium fuel",
+      "color": "#2E6E96"
+    },
+    "w1": {
+      "name": "SV, gooseneck",
+      "color": "#2E6E96"
+    },
+    "w2": {
+      "name": "SV, conventional",
+      "color": "#2E6E96"
+    },
+    "w3": {
+      "name": "PRO-4X, gooseneck",
+      "color": "#e05c2a"
+    },
+    "w4": {
+      "name": "PRO-4X, conventional",
+      "color": "#e05c2a"
+    },
+    "w5": {
+      "name": "Platinum Reserve, gooseneck",
+      "color": "#1d4a66"
+    },
+    "w6": {
+      "name": "Platinum Reserve, conventional",
+      "color": "#1d4a66"
+    },
+    "r1": {
+      "name": "SV",
+      "color": "#2E6E96"
+    },
+    "r2": {
+      "name": "PRO-4X",
+      "color": "#e05c2a"
+    },
+    "r3": {
+      "name": "Platinum Reserve",
+      "color": "#1d4a66"
+    },
+    "k1": {
+      "name": "2023 Titan SV Crew Cab",
+      "color": "#9aa5b1"
+    },
+    "k2": {
+      "name": "2023 Titan PRO-4X Crew Cab",
+      "color": "#9aa5b1"
+    },
+    "k3": {
+      "name": "2024 Titan XD SV",
+      "color": "#2E6E96"
+    },
+    "k4": {
+      "name": "2024 Titan XD PRO-4X",
+      "color": "#e05c2a"
+    },
+    "k5": {
+      "name": "2024 Titan XD Platinum Reserve",
+      "color": "#1d4a66"
+    }
+  },
+  "charts": {
+    "ladder": {
+      "n": 1,
+      "title": "Between the half-ton and the heavy-duty",
+      "sub": "Nissan's maximum trailer ratings in pounds, each for one properly equipped configuration.",
+      "source": "Nissan press kits, 2019 and 2024",
+      "bars": [
+        [
+          "l1",
+          9290,
+          "9,290 lb"
+        ],
+        [
+          "l2",
+          9650,
+          "9,650 lb"
+        ],
+        [
+          "l3",
+          10900,
+          "10,900 lb"
+        ],
+        [
+          "l4",
+          11050,
+          "11,050 lb"
+        ],
+        [
+          "l5",
+          11680,
+          "11,680 lb"
+        ],
+        [
+          "l6",
+          12710,
+          "12,710 lb"
+        ]
+      ]
+    },
+    "payload24": {
+      "n": 2,
+      "title": "Payload falls as the price rises",
+      "sub": "Nissan's 2024 Titan XD payload by grade, in pounds. Its overview quoted up to 2,360 lb, a figure the trim table doesn't show.",
+      "source": "Nissan 2024 Titan press kit",
+      "bars": [
+        [
+          "p1",
+          2260,
+          "2,260 lb"
+        ],
+        [
+          "p2",
+          2170,
+          "2,170 lb"
+        ],
+        [
+          "p3",
+          1810,
+          "1,810 lb"
+        ]
+      ]
+    },
+    "zero60": {
+      "n": 3,
+      "title": "The diesel pulls; it doesn't hurry",
+      "sub": "Instrumented 0–60 mph times for Titan XD Crew Cab 4x4s, in seconds. Every diesel test came in about 2 seconds behind the gas trucks.",
+      "source": "0-60specs, compiling Car and Driver and MotorTrend",
+      "bars": [
+        [
+          "z1",
+          7.4,
+          "7.4 sec"
+        ],
+        [
+          "z2",
+          7.4,
+          "7.4 sec"
+        ],
+        [
+          "z3",
+          7.4,
+          "7.4 sec"
+        ],
+        [
+          "z4",
+          7.6,
+          "7.6 sec"
+        ],
+        [
+          "z5",
+          9.2,
+          "9.2 sec"
+        ],
+        [
+          "z6",
+          9.2,
+          "9.2 sec"
+        ],
+        [
+          "z7",
+          9.4,
+          "9.4 sec"
+        ],
+        [
+          "z8",
+          9.6,
+          "9.6 sec"
+        ]
+      ]
+    },
+    "prices17": {
+      "n": 4,
+      "title": "What the Cummins cost",
+      "sub": "Nissan's 2017 list prices before the $1,295 destination charge, in 2026 dollars. The diesel added $5,250 to $5,550 at the time.",
+      "source": "Nissan 2017 Titan XD press kit; U.S. CPI",
+      "bars": [
+        [
+          "q1",
+          43100,
+          "$43,100 (was $31,590)"
+        ],
+        [
+          "q2",
+          50700,
+          "$50,700 (was $37,140)"
+        ],
+        [
+          "q3",
+          50200,
+          "$50,200 (was $36,790)"
+        ],
+        [
+          "q4",
+          57400,
+          "$57,400 (was $42,040)"
+        ],
+        [
+          "q5",
+          79000,
+          "$79,000 (was $57,910)"
+        ],
+        [
+          "q6",
+          86200,
+          "$86,200 (was $63,160)"
+        ]
+      ]
+    },
+    "torque": {
+      "n": 5,
+      "title": "Where the torque lives",
+      "sub": "Peak torque in lb-ft, and the engine speed where it arrives. The diesel makes its peak 2,400 rpm sooner.",
+      "source": "Nissan Titan XD press kits, 2017 and 2019; Nissan 2020 Titan press kit",
+      "bars": [
+        [
+          "t1",
+          555,
+          "555 lb-ft"
+        ],
+        [
+          "t2",
+          394,
+          "394 lb-ft"
+        ],
+        [
+          "t3",
+          413,
+          "413 lb-ft"
+        ]
+      ]
+    },
+    "tow24": {
+      "n": 6,
+      "title": "Every option costs a little capacity",
+      "sub": "Nissan's 2024 Titan XD trailer ratings by grade and hitch, in pounds.",
+      "source": "Nissan 2024 Titan press kit",
+      "bars": [
+        [
+          "w1",
+          11050,
+          "11,050 lb"
+        ],
+        [
+          "w2",
+          10900,
+          "10,900 lb"
+        ],
+        [
+          "w3",
+          10880,
+          "10,880 lb"
+        ],
+        [
+          "w4",
+          10730,
+          "10,730 lb"
+        ],
+        [
+          "w5",
+          9910,
+          "9,910 lb"
+        ],
+        [
+          "w6",
+          9650,
+          "9,650 lb"
+        ]
+      ]
+    },
+    "prices24": {
+      "n": 7,
+      "title": "What a 2024 XD cost, in 2026 dollars",
+      "sub": "Nissan's launch prices from August 2023, before the $1,895 destination charge, adjusted for inflation.",
+      "source": "Nissan via Business Wire; U.S. CPI",
+      "bars": [
+        [
+          "r1",
+          57000,
+          "$57,000 (was $51,930)"
+        ],
+        [
+          "r2",
+          63600,
+          "$63,600 (was $57,890)"
+        ],
+        [
+          "r3",
+          72300,
+          "$72,300 (was $65,840)"
+        ]
+      ]
+    },
+    "weights": {
+      "n": 8,
+      "title": "The weight you carry before you load anything",
+      "sub": "Curb weights in pounds. The lightest XD outweighs the heaviest standard Titan here by 584 lb.",
+      "source": "Edmunds (Titan); Nissan 2024 Titan press kit (Titan XD)",
+      "bars": [
+        [
+          "k1",
+          5515,
+          "5,515 lb"
+        ],
+        [
+          "k2",
+          5800,
+          "5,800 lb"
+        ],
+        [
+          "k3",
+          6384,
+          "6,384 lb"
+        ],
+        [
+          "k4",
+          6558,
+          "6,558 lb"
+        ],
+        [
+          "k5",
+          6837,
+          "6,837 lb"
+        ]
+      ]
+    }
+  },
+  "photos": {
+    "hub-hero": {
+      "credit": "Nissan",
+      "alt": "A red Nissan Titan XD Crew Cab hitched to a large fifth-wheel camper on a sunny lawn"
+    },
+    "ch1-hero": {
+      "credit": "Nissan",
+      "alt": "A tan Nissan Titan XD towing an empty flatbed gooseneck trailer across a field beside pine trees"
+    },
+    "ch1-cabin": {
+      "credit": "Nissan",
+      "alt": "The cabin of a 2021 Nissan Titan XD PRO-4X, with red stitching and the 9.0-inch touchscreen"
+    },
+    "ch2-hero": {
+      "credit": "Nissan",
+      "alt": "A yellow 2016 Nissan Titan XD Crew Cab in the desert at dusk"
+    },
+    "ch2-engine": {
+      "credit": "Nissan",
+      "alt": "The Cummins 5.0-liter V8 turbo-diesel under the hood of a Titan XD, with its red engine cover"
+    },
+    "ch3-hero": {
+      "credit": "Nissan",
+      "alt": "Three 2016 Nissan Titan XD Crew Cabs, in black, yellow and red, on an empty airfield"
+    },
+    "ch4-hero": {
+      "credit": "Nissan",
+      "alt": "Front view of a tan 2021 Nissan Titan XD PRO-4X with a black grille and red Nissan badge"
+    },
+    "ch5-hero": {
+      "credit": "Nissan",
+      "alt": "A blue Nissan Titan XD Crew Cab with TITAN XD lettering on the door, parked below a flagpole"
+    },
+    "ch5-bed": {
+      "credit": "Nissan",
+      "alt": "The lined bed of a Nissan Titan XD, with tie-down rails along both sides"
+    },
+    "ch6-hero": {
+      "credit": "Nissan",
+      "alt": "A red Nissan Titan XD Crew Cab with a fifth-wheel camper hitched in its bed"
+    },
+    "score-1": {
+      "alt": "Carveyance scorecard: 2017–2019 Nissan Titan XD Cummins diesel scores 6.2 out of 10"
+    },
+    "score-2": {
+      "alt": "Carveyance scorecard: 2017–2019 Nissan Titan XD gas V8 scores 6.9 out of 10"
+    },
+    "score-3": {
+      "alt": "Carveyance scorecard: 2020–2024 Nissan Titan XD 4x4 scores 7.2 out of 10"
+    },
+    "score-4": {
+      "alt": "Carveyance scorecard: 2017–2019 Nissan Titan XD diesel PRO-4X scores 6.2 out of 10"
+    },
+    "score-5": {
+      "alt": "Carveyance scorecard: 2017–2019 Nissan Titan XD gas PRO-4X scores 6.9 out of 10"
+    },
+    "score-6": {
+      "alt": "Carveyance scorecard: 2020–2024 Nissan Titan XD PRO-4X scores 7.2 out of 10"
+    }
+  },
+  "find": {
+    "picker": [
+      {
+        "model": "Titan XD",
+        "years": "2020–2024",
+        "ch": "2020-2024"
+      },
+      {
+        "model": "Titan XD diesel",
+        "years": "2016–2019",
+        "ch": "cummins-diesel"
+      },
+      {
+        "model": "Titan XD gas",
+        "years": "2017–2019",
+        "ch": "2017-2019-gas"
+      },
+      {
+        "model": "Titan XD PRO-4X",
+        "years": "2017–2024",
+        "ch": "pro-4x"
+      }
+    ],
+    "terms": {
+      "": [
+        "Titan XD",
+        "Nissan Titan XD",
+        "heavy-duty Titan",
+        "three-quarter-ton alternative",
+        "gooseneck pickup",
+        "Nissan XD"
+      ],
+      "2020-2024": [
+        "2020 Titan XD",
+        "400 hp Titan XD",
+        "gas Titan XD",
+        "2024 Titan XD",
+        "Titan XD towing"
+      ],
+      "cummins-diesel": [
+        "Titan XD diesel",
+        "Cummins 5.0",
+        "Titan XD Cummins",
+        "PE23020",
+        "Titan XD crankshaft",
+        "5.0 Cummins V8"
+      ],
+      "2017-2019-gas": [
+        "2017 Titan XD",
+        "2019 Titan XD",
+        "Titan XD Single Cab",
+        "Titan XD King Cab",
+        "NTB19-057"
+      ],
+      "pro-4x": [
+        "Titan XD PRO-4X",
+        "XD rear locker",
+        "off-road Titan XD"
+      ],
+      "trims-and-cabs": [
+        "Titan XD SV",
+        "Titan XD SL",
+        "Titan XD Platinum Reserve",
+        "Titan XD Midnight Edition",
+        "Titan XD 8-foot bed"
+      ],
+      "used-checklist": [
+        "used Titan XD",
+        "Titan XD payload",
+        "gooseneck pin weight",
+        "Titan XD recalls",
+        "Titan XD problems",
+        "Titan XD fuel economy"
+      ]
+    }
+  }
+}

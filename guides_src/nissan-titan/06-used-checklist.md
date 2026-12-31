@@ -13,7 +13,7 @@ Buying a used full-size truck is not like buying a used sedan. A sedan's life is
 
 ## First, know which truck it is
 
-Start by confirming that the listing is a standard Titan and not a Titan XD. They look alike and share the V8, but the XD is a heavier truck with its own frame, its own ratings and, from 2016 to 2019, an available Cummins diesel that the standard Titan never had. Then confirm the year, because the 2020 refresh changed the transmission, the safety equipment and the cab choices. A 2018 Single Cab is real. A 2024 Single Cab, a 2024 S or a 2022 SL is a listing error.
+Start by confirming that the listing is a standard Titan and not a [Titan XD](/fitdrive/guides/nissan-titan-xd/). They look alike and share the V8, but the XD is a heavier truck with its own frame, its own ratings and, from 2016 to 2019, an available Cummins diesel that the standard Titan never had. Then confirm the year, because the 2020 refresh changed the transmission, the safety equipment and the cab choices. A 2018 Single Cab is real. A 2024 Single Cab, a 2024 S or a 2022 SL is a listing error.
 
 Get the full VIN, the original window sticker if the seller has it, a vehicle history report and the service records. Commercial use, auction history or a long gap in records doesn't rule a truck out. It just raises the amount of proof you should ask for.
 
@@ -44,7 +44,7 @@ Finally, the cab. Power seats, the moonroof, every camera, the screen and the au
 
 Nissan's tow ratings are maximums for a specific configuration. The number that limits most owners is payload, printed on the label in the driver's door jamb. In 2024 it ranged from 1,710 lb for the King Cab SV 4x4 down to 1,350 lb for the Platinum Reserve 4x2. A common rule of thumb puts a trailer's tongue weight at 10% to 15% of its total. On a 9,000-lb trailer that is 900 to 1,350 lb pressing on the hitch, all of it counted against payload, before you add the driver, the family and the cooler. On a PRO-4X with a 1,490-lb payload, there isn't much left.
 
-If you tow heavy often, the honest answer may be a heavier truck. The Titan XD exists for that, and so do the three-quarter-ton trucks from Ford, Chevrolet, GMC and Ram.
+If you tow heavy often, the honest answer may be a heavier truck. The [Titan XD](/fitdrive/guides/nissan-titan-xd/) exists for that, and so do the three-quarter-ton trucks from Ford, Chevrolet, GMC and Ram.
 
 ## Fuel, honestly
 

@@ -44793,6 +44793,55 @@ const CARS_INDEX = [
   }
  },
  {
+  "id": "nissan-titan-xd",
+  "name": "Nissan Titan XD",
+  "aka": [
+   "Titan XD Cummins",
+   "Titan XD PRO-4X",
+   "Titan XD Platinum Reserve"
+  ],
+  "make": "Nissan",
+  "maker": "Nissan North America (Canton, Mississippi)",
+  "years": "2016–2024",
+  "start": 2016,
+  "body": "2- and 4-door full-size pickup on a heavier, longer frame",
+  "engine": "5.0-liter Cummins turbo-diesel V8 (2016–2019); 5.6-liter Endurance V8",
+  "country": "Japan / United States",
+  "quick": "The heavier, longer Titan, built from 2016 to 2024 to sit between the half-tons and the heavy-duty trucks, with a Cummins diesel option until 2019.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Rear-wheel drive or part-time four-wheel drive; four-wheel drive only from 2020",
+  "gearbox": "6-speed Aisin automatic (diesel); 7-speed automatic (gas, 2016–2019); 9-speed automatic (2020–2024)",
+  "specsFor": "2024 Titan XD SV Crew Cab 4x4",
+  "guide": {
+   "url": "/fitdrive/guides/nissan-titan-xd/",
+   "title": "The Nissan Titan XD Buyer's Guide"
+  },
+  "shop": null,
+  "hp": 400,
+  "kg": 2896,
+  "kgNote": "Curb, 2024 SV",
+  "lbs": 6384,
+  "z60": {
+   "sec": 7.4,
+   "kind": "tested",
+   "note": "MotorTrend, 2020 XD SL on the same drivetrain. Quarter mile 15.7 sec at 88.3 mph"
+  },
+  "top": null,
+  "mpg": null,
+  "built": null,
+  "alongside": [],
+  "prev": null,
+  "next": null,
+  "photo": {
+   "card": "/assets/images/cars/nissan-titan-xd.jpg?v=4afdaf27",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
   "id": "nissan-altima-l32",
   "name": "Nissan Altima (L32)",
   "aka": [

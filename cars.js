@@ -75841,6 +75841,161 @@ const CARS = [
     ]
   },
   {
+    "id": "nissan-titan-xd",
+    "family": null,
+    "name": "Nissan Titan XD",
+    "aka": [
+      "Titan XD Cummins",
+      "Titan XD PRO-4X",
+      "Titan XD Platinum Reserve"
+    ],
+    "make": "Nissan",
+    "maker": "Nissan North America (Canton, Mississippi)",
+    "country": "Japan / United States",
+    "years": "2016–2024",
+    "start": 2016,
+    "end": 2024,
+    "shop": null,
+    "body": "2- and 4-door full-size pickup on a heavier, longer frame",
+    "engine": "5.0-liter Cummins turbo-diesel V8 (2016–2019); 5.6-liter Endurance V8",
+    "drive": "Rear-wheel drive or part-time four-wheel drive; four-wheel drive only from 2020",
+    "gearbox": "6-speed Aisin automatic (diesel); 7-speed automatic (gas, 2016–2019); 9-speed automatic (2020–2024)",
+    "specsFor": "2024 Titan XD SV Crew Cab 4x4",
+    "power": {
+      "hp": 400,
+      "note": "With 413 lb-ft, on premium fuel",
+      "src": "https://global.nissannews.com/en/releases/new-2020-nissan-titan-xd-a-confident-hauler-with-a-fresh-bold-design-more-power-and-standard-safety-shield-360"
+    },
+    "weight": {
+      "kg": 2896,
+      "lb": 6384,
+      "note": "Curb, 2024 SV",
+      "src": "https://usa.nissannews.com/en-US/releases/2024-nissan-titan-press-kit"
+    },
+    "zero60": {
+      "sec": 7.4,
+      "kind": "tested",
+      "note": "MotorTrend, 2020 XD SL on the same drivetrain. Quarter mile 15.7 sec at 88.3 mph",
+      "src": "https://www.0-60specs.com/nissan/titan-0-60-times"
+    },
+    "top": {
+      "na": "Nissan didn't publish one"
+    },
+    "mpg": {
+      "na": "Not EPA rated; Nissan lists fuel economy as N/A"
+    },
+    "built": {
+      "na": "Nissan doesn't report Titan XD production or sales separately from the Titan"
+    },
+    "versions": [
+      {
+        "name": "SV (2020–2024)",
+        "detail": "The best 2024 ratings: 10,900 lb conventional, 11,050 lb gooseneck and 2,260 lb of payload. Listed at $51,930 for 2024, about $57,000 in 2026 money"
+      },
+      {
+        "name": "PRO-4X (2020–2024)",
+        "detail": "Bilstein shocks, skid plates and an electronic locking rear differential",
+        "power": {
+          "hp": 400,
+          "note": "With 413 lb-ft, on premium fuel",
+          "src": "https://global.nissannews.com/en/releases/new-2020-nissan-titan-xd-a-confident-hauler-with-a-fresh-bold-design-more-power-and-standard-safety-shield-360"
+        },
+        "weight": {
+          "kg": 2975,
+          "lb": 6558,
+          "note": "Curb, 2024",
+          "src": "https://usa.nissannews.com/en-US/releases/2024-nissan-titan-press-kit"
+        },
+        "zero60": {
+          "na": "Not road-tested in this configuration"
+        },
+        "mpg": {
+          "na": "Not EPA rated; Nissan lists fuel economy as N/A"
+        }
+      },
+      {
+        "name": "Platinum Reserve (2020–2024)",
+        "detail": "The luxury XD, rated to tow 9,650 lb conventionally in 2024, the least of any grade",
+        "power": {
+          "hp": 400,
+          "note": "With 413 lb-ft, on premium fuel",
+          "src": "https://global.nissannews.com/en/releases/new-2020-nissan-titan-xd-a-confident-hauler-with-a-fresh-bold-design-more-power-and-standard-safety-shield-360"
+        },
+        "weight": {
+          "kg": 3101,
+          "lb": 6837,
+          "note": "Curb, 2024",
+          "src": "https://usa.nissannews.com/en-US/releases/2024-nissan-titan-press-kit"
+        },
+        "zero60": {
+          "sec": 7.6,
+          "kind": "tested",
+          "note": "MotorTrend, 2020. Quarter mile 15.9 sec at 86.9 mph",
+          "src": "https://www.0-60specs.com/nissan/titan-0-60-times"
+        },
+        "mpg": {
+          "na": "Not EPA rated; Nissan lists fuel economy as N/A"
+        }
+      },
+      {
+        "name": "Cummins diesel (2016–2019)",
+        "detail": "Rated to tow up to 12,710 lb in 2019. Subject of NHTSA's crankshaft investigation, closed in 2025 without a recall",
+        "power": {
+          "hp": 310,
+          "note": "At 3,200 rpm, with 555 lb-ft at 1,600 rpm",
+          "src": "https://usa.nissannews.com/en-US/releases/us-2017-nissan-titan-xd-press-kit"
+        },
+        "zero60": {
+          "sec": 9.2,
+          "kind": "tested",
+          "note": "Car and Driver, 2016 Platinum Reserve. Quarter mile 17.0 sec at 82 mph",
+          "src": "https://www.0-60specs.com/nissan/titan-0-60-times"
+        },
+        "mpg": {
+          "na": "Not EPA rated; Nissan lists fuel economy as N/A"
+        }
+      },
+      {
+        "name": "Gas V8 (2016–2019)",
+        "detail": "Offered as a Single, King or Crew Cab, with up to 2,990 lb of payload in 2019",
+        "power": {
+          "hp": 390,
+          "note": "With 394 lb-ft",
+          "src": "https://usa.nissannews.com/en-US/releases/us-2017-nissan-titan-xd-press-kit"
+        },
+        "zero60": {
+          "sec": 7.4,
+          "kind": "tested",
+          "note": "Car and Driver, 2016 PRO-4X. Quarter mile 15.8 sec at 88 mph",
+          "src": "https://www.0-60specs.com/nissan/titan-0-60-times"
+        },
+        "mpg": {
+          "na": "Not EPA rated; Nissan lists fuel economy as N/A"
+        }
+      }
+    ],
+    "predecessor": null,
+    "successor": null,
+    "quick": "The heavier, longer Titan, built from 2016 to 2024 to sit between the half-tons and the heavy-duty trucks, with a Cummins diesel option until 2019.",
+    "story": [
+      "Nissan launched the Titan XD for the 2016 model year, a year before the redesigned half-ton Titan, on its own fully boxed ladder frame with a 151.6-inch wheelbase and an integrated gooseneck hitch. Its headline engine was a 5.0-liter Cummins turbo-diesel V8 with 310 hp and 555 lb-ft, offered alongside Nissan's 390-hp 5.6-liter gas V8, and Single Cab and King Cab versions joined the Crew Cab for 2017. A 2019 diesel was rated to tow up to 12,710 lb.",
+      "For 2020 Nissan dropped the diesel, the smaller cabs and rear-wheel drive, leaving a 400-hp gas V8 Crew Cab 4x4 with a 9-speed automatic. NHTSA investigated crankshaft failures on 38,763 diesel XDs from 2016 to 2019 and closed the case in 2025 without a recall. Production ended with the Titan in 2024. The red truck in the photo, a 2021 XD, is hitched to a fifth-wheel camper."
+    ],
+    "articles": [],
+    "guide": {
+      "url": "/fitdrive/guides/nissan-titan-xd/",
+      "title": "The Nissan Titan XD Buyer's Guide",
+      "blurb": "The gas-only 2020–2024 trucks, the Cummins diesel and its crankshaft investigation, the early gas V8, PRO-4X, trims and cabs, and a used checklist with gooseneck math, in 6 chapters."
+    },
+    "photo": {
+      "credit": "Nissan",
+      "caption": "A 2021 Titan XD with a fifth-wheel camper"
+    },
+    "match": [
+      "Nissan Titan XD"
+    ]
+  },
+  {
     "id": "nissan-altima-l32",
     "family": null,
     "name": "Nissan Altima (L32)",

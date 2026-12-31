@@ -47376,6 +47376,268 @@ const CARS_INDEX = [
   }
  },
  {
+  "id": "acura-slx",
+  "name": "Acura SLX",
+  "aka": [
+   "Isuzu Trooper",
+   "SLX Premium"
+  ],
+  "make": "Acura",
+  "maker": "Isuzu (Fujisawa, Japan)",
+  "years": "1996–1999",
+  "start": 1996,
+  "body": "5-door SUV",
+  "engine": "3.2-liter or 3.5-liter V6",
+  "country": "Japan",
+  "quick": "Acura's first SUV, and the first from a luxury import brand in America: a rebadged, better-equipped Isuzu Trooper with a V6, four-wheel drive and serious off-road ability.",
+  "articles": [
+   "three-dials-and-a-swing-gate"
+  ],
+  "latest": "2026-08-14",
+  "ownDates": [],
+  "dates": [
+   "2026-08-14"
+  ],
+  "drive": "Four-wheel drive",
+  "gearbox": "4-speed automatic",
+  "specsFor": "1996 SLX",
+  "guide": null,
+  "shop": null,
+  "hp": 190,
+  "kg": 2105,
+  "kgNote": "Curb weight as listed by Cars.com; Edmunds lists 4,315 lb",
+  "lbs": 4640,
+  "z60": {
+   "sec": 10.7,
+   "kind": "tested",
+   "note": "Car and Driver, 1996 SLX with the Premium Package; Motor Trend recorded 11.1"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 16,
+   "city": 14,
+   "hwy": 18,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA label figures, 1997, 14 city and 18 highway; combined worked out the EPA way from the city and highway ratings"
+  },
+  "built": {
+   "count": 6590,
+   "approx": false,
+   "note": "Sold in the US in calendar years 1995–2000"
+  },
+  "alongside": [],
+  "prev": null,
+  "next": {
+   "id": "acura-mdx-1st-gen",
+   "name": "Acura MDX (first generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/acura-slx.jpg?v=68184039",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "acura-mdx-1st-gen",
+  "name": "Acura MDX (first generation)",
+  "aka": [
+   "YD1",
+   "Honda MDX"
+  ],
+  "make": "Acura",
+  "maker": "Honda (Alliston, Ontario)",
+  "years": "2001–2006",
+  "start": 2001,
+  "body": "5-door 3-row SUV",
+  "engine": "3.5-liter V6",
+  "country": "Japan / Canada",
+  "quick": "The car that created the 3-row luxury crossover: a car-based SUV with a 240-hp V6, a standard third row and VTM-4 all-wheel drive, and Motor Trend's 2001 SUV of the Year.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive (VTM-4)",
+  "gearbox": "5-speed automatic",
+  "specsFor": "2001 MDX Touring",
+  "guide": null,
+  "shop": null,
+  "hp": 240,
+  "kg": 2019,
+  "kgNote": "Curb weight",
+  "lbs": 4451,
+  "z60": {
+   "sec": 8.4,
+   "kind": "tested",
+   "note": "Car and Driver, 2001 MDX Touring with navigation; MotorWeek recorded 7.6"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 19,
+   "city": 17,
+   "hwy": 23,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA label figures, 2001, 17 city and 23 highway; combined worked out the EPA way from the city and highway ratings"
+  },
+  "built": {
+   "count": 332510,
+   "approx": true,
+   "note": "US sales in calendar years 2000–2006; the 2006 total includes some early second-generation cars"
+  },
+  "alongside": [],
+  "prev": {
+   "id": "acura-slx",
+   "name": "Acura SLX"
+  },
+  "next": {
+   "id": "acura-mdx-2nd-gen",
+   "name": "Acura MDX (second generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/acura-mdx-1st-gen.jpg?v=ddb8b09a",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "acura-mdx-2nd-gen",
+  "name": "Acura MDX (second generation)",
+  "aka": [
+   "YD2",
+   "MDX Sport",
+   "MDX Advance"
+  ],
+  "make": "Acura",
+  "maker": "Honda (Alliston, Ontario)",
+  "years": "2007–2013",
+  "start": 2007,
+  "body": "5-door 3-row SUV",
+  "engine": "3.7-liter V6",
+  "country": "Japan / Canada",
+  "quick": "The sportiest MDX until the Type S: a 300-hp 3.7-liter V6, torque-vectoring SH-AWD as standard and an available active-damper suspension.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "All-wheel drive (SH-AWD)",
+  "gearbox": "5-speed automatic, 6-speed from 2010",
+  "specsFor": "2007 MDX",
+  "guide": null,
+  "shop": null,
+  "hp": 300,
+  "kg": 2060,
+  "kgNote": "Curb weight",
+  "lbs": 4541,
+  "z60": {
+   "sec": 7.0,
+   "kind": "tested",
+   "note": "Car and Driver, 2007 MDX with the Sport and Entertainment packages; a 2010 car ran 6.6"
+  },
+  "top": null,
+  "mpg": {
+   "combined": 19,
+   "city": 17,
+   "hwy": 22,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA label figures, 2007, 17 city and 22 highway; combined worked out the EPA way from the city and highway ratings"
+  },
+  "built": {
+   "count": 329536,
+   "approx": true,
+   "note": "US sales in calendar years 2007–2013; the 2013 total includes some third-generation cars"
+  },
+  "alongside": [],
+  "prev": {
+   "id": "acura-mdx-1st-gen",
+   "name": "Acura MDX (first generation)"
+  },
+  "next": {
+   "id": "acura-mdx-3rd-gen",
+   "name": "Acura MDX (third generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/acura-mdx-2nd-gen.jpg?v=691d8ca0",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
+  "id": "acura-mdx-3rd-gen",
+  "name": "Acura MDX (third generation)",
+  "aka": [
+   "YD3",
+   "MDX Sport Hybrid",
+   "MDX A-Spec",
+   "MDX PMC Edition"
+  ],
+  "make": "Acura",
+  "maker": "Honda (Lincoln, Alabama, then East Liberty, Ohio)",
+  "years": "2014–2020",
+  "start": 2014,
+  "body": "5-door 3-row SUV",
+  "engine": "3.5-liter V6, or 3.0-liter V6 hybrid (Sport Hybrid)",
+  "country": "Japan / United States",
+  "quick": "The MDX that added front-wheel drive, a 9-speed and the 3-motor Sport Hybrid: lighter, quicker and more efficient than before, and the best-selling generation yet.",
+  "articles": [],
+  "latest": "",
+  "ownDates": [],
+  "dates": [],
+  "drive": "Front-wheel drive or all-wheel drive (SH-AWD)",
+  "gearbox": "6-speed automatic, 9-speed from 2016; 7-speed dual-clutch (Sport Hybrid)",
+  "specsFor": "2016 MDX SH-AWD",
+  "guide": {
+   "url": "/fitdrive/guides/acura-mdx/",
+   "title": "The Acura MDX Buyer's Guide"
+  },
+  "shop": {
+   "cargurus": "d16",
+   "model": "MDX"
+  },
+  "hp": 290,
+  "kg": 1903,
+  "kgNote": "Curb weight, base SH-AWD car",
+  "lbs": 4195,
+  "z60": {
+   "sec": 5.9,
+   "kind": "tested",
+   "note": "Car and Driver, 2016 SH-AWD with the 9-speed"
+  },
+  "top": {
+   "mph": 113,
+   "kind": "limited",
+   "note": "Governor-limited, in Car and Driver's 2017 SH-AWD test"
+  },
+  "mpg": {
+   "combined": 21,
+   "city": 18,
+   "hwy": 26,
+   "unit": "mpg",
+   "kind": "epa",
+   "note": "EPA, 2016 SH-AWD without idle stop"
+  },
+  "built": {
+   "count": 385539,
+   "approx": true,
+   "note": "US sales in calendar years 2014–2020, not counting the 2014 models sold from June 2013"
+  },
+  "alongside": [],
+  "prev": {
+   "id": "acura-mdx-2nd-gen",
+   "name": "Acura MDX (second generation)"
+  },
+  "next": {
+   "id": "acura-mdx-4th-gen",
+   "name": "Acura MDX (fourth generation)"
+  },
+  "photo": {
+   "card": "/assets/images/cars/acura-mdx-3rd-gen.jpg?v=e7228706",
+   "pos": "",
+   "fit": ""
+  }
+ },
+ {
   "id": "acura-mdx-4th-gen",
   "name": "Acura MDX (fourth generation)",
   "aka": [
@@ -47384,29 +47646,40 @@ const CARS_INDEX = [
   ],
   "make": "Acura",
   "maker": "Honda (East Liberty, Ohio)",
-  "years": "2021–present",
-  "start": 2021,
+  "years": "2022–present",
+  "start": 2022,
   "body": "4-door 3-row luxury SUV",
   "engine": "3.5-liter V6 or 3.0-liter turbo V6 (Type S)",
   "country": "Japan / United States",
-  "quick": "The fourth-generation MDX, Acura's Ohio-built 3-row SUV since 2021, with a 290-hp V6 and a 10-speed automatic, or a turbo V6 in the Type S.",
-  "articles": [],
-  "latest": "",
+  "quick": "The fourth-generation MDX, built in Ohio since its 2022 model year, with a 290-hp V6 and a 10-speed automatic, or a 355-hp turbo V6 and air suspension in the Type S.",
+  "articles": [
+   "industry-brief-2026-11-16",
+   "honda-hybrid-factory"
+  ],
+  "latest": "2026-11-16",
   "ownDates": [],
-  "dates": [],
+  "dates": [
+   "2026-11-16"
+  ],
   "drive": "Front-wheel drive or all-wheel drive",
   "gearbox": "10-speed automatic",
-  "specsFor": "2026 MDX AWD with Advance Package, 3.5 V6",
-  "guide": null,
-  "shop": null,
+  "specsFor": "2026 MDX SH-AWD with the Advance Package, 3.5 V6",
+  "guide": {
+   "url": "/fitdrive/guides/acura-mdx/",
+   "title": "The Acura MDX Buyer's Guide"
+  },
+  "shop": {
+   "cargurus": "d16",
+   "model": "MDX"
+  },
   "hp": 290,
   "kg": 2061,
-  "kgNote": "Curb, AWD with Advance Package",
+  "kgNote": "Curb weight, SH-AWD with the Advance Package",
   "lbs": 4544,
   "z60": {
-   "sec": 6.0,
+   "sec": 6.4,
    "kind": "tested",
-   "note": "MDX A-Spec SH-AWD, 3.5 V6 and the 10-speed. Quarter mile 14.7 sec; a 2025 test recorded 7.6 and the Type S runs 5.4"
+   "note": "Car and Driver, 2022 SH-AWD A-Spec; MotorWeek also recorded 6.4"
   },
   "top": null,
   "mpg": {
@@ -47415,16 +47688,16 @@ const CARS_INDEX = [
    "hwy": 25,
    "unit": "mpg",
    "kind": "epa",
-   "note": "EPA, 2026 AWD with Advance Package (via Edmunds)"
+   "note": "EPA, 2026 SH-AWD"
   },
   "built": {
    "count": 255653,
-   "approx": false,
-   "note": "US sales, 2021–2025"
+   "approx": true,
+   "note": "US sales in calendar years 2021–2025"
   },
   "alongside": [],
   "prev": {
-   "id": null,
+   "id": "acura-mdx-3rd-gen",
    "name": "Acura MDX (third generation)"
   },
   "next": null,

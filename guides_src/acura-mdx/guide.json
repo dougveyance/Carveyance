@@ -1,0 +1,846 @@
+{
+ "id": "acura-mdx",
+ "make": "Acura",
+ "model": "MDX",
+ "years": "2016–2026",
+ "byline": "Douglas James",
+ "published": "2026-12-30",
+ "updated": "2026-12-30",
+ "cars": [
+  "acura-mdx-3rd-gen",
+  "acura-mdx-4th-gen"
+ ],
+ "shop": {
+  "cargurus": "d16",
+  "model": "MDX"
+ },
+ "chapters": [
+  "third-generation",
+  "sport-hybrid",
+  "fourth-generation",
+  "type-s",
+  "years-and-trims",
+  "space-and-towing",
+  "recalls-and-checklist"
+ ],
+ "series": {
+  "b2016": {
+   "name": "2016 MDX, front-wheel drive",
+   "color": "#2E6E96"
+  },
+  "b2017": {
+   "name": "2017 MDX, front-wheel drive",
+   "color": "#2E6E96"
+  },
+  "b2018": {
+   "name": "2018 MDX, front-wheel drive",
+   "color": "#2E6E96"
+  },
+  "b2019": {
+   "name": "2019 MDX, front-wheel drive",
+   "color": "#2E6E96"
+  },
+  "b2020": {
+   "name": "2020 MDX, front-wheel drive",
+   "color": "#2E6E96"
+  },
+  "b2022": {
+   "name": "2022 MDX, front-wheel drive",
+   "color": "#e05c2a"
+  },
+  "b2023": {
+   "name": "2023 MDX, front-wheel drive",
+   "color": "#e05c2a"
+  },
+  "b2024": {
+   "name": "2024 MDX, front-wheel drive",
+   "color": "#e05c2a"
+  },
+  "b2025": {
+   "name": "2025 MDX, front-wheel drive",
+   "color": "#e05c2a"
+  },
+  "b2026": {
+   "name": "2026 MDX, front-wheel drive",
+   "color": "#e05c2a"
+  },
+  "z16": {
+   "name": "2016 SH-AWD, 9-speed",
+   "color": "#2E6E96"
+  },
+  "z17": {
+   "name": "2017 SH-AWD",
+   "color": "#2E6E96"
+  },
+  "zh": {
+   "name": "2017 Sport Hybrid",
+   "color": "#7fa6c2"
+  },
+  "z22": {
+   "name": "2022 SH-AWD A-Spec",
+   "color": "#e05c2a"
+  },
+  "zs": {
+   "name": "2022 Type S with Advance",
+   "color": "#1d4a66"
+  },
+  "e1": {
+   "name": "2016–18 FWD",
+   "color": "#7fa6c2"
+  },
+  "e2": {
+   "name": "2016–18 SH-AWD",
+   "color": "#7fa6c2"
+  },
+  "e3": {
+   "name": "2019–20 FWD",
+   "color": "#2E6E96"
+  },
+  "e4": {
+   "name": "2019–20 SH-AWD",
+   "color": "#2E6E96"
+  },
+  "e5": {
+   "name": "2017–20 Sport Hybrid",
+   "color": "#e05c2a"
+  },
+  "e6": {
+   "name": "2022–26 FWD",
+   "color": "#1d4a66"
+  },
+  "e7": {
+   "name": "2022–26 SH-AWD",
+   "color": "#1d4a66"
+  },
+  "e8": {
+   "name": "2022–26 Type S",
+   "color": "#9aa5b1"
+  },
+  "w1": {
+   "name": "2016 SH-AWD, as tested",
+   "color": "#2E6E96"
+  },
+  "w2": {
+   "name": "2020 Sport Hybrid with Advance (Acura)",
+   "color": "#7fa6c2"
+  },
+  "w3": {
+   "name": "2022 SH-AWD A-Spec, as tested",
+   "color": "#e05c2a"
+  },
+  "w4": {
+   "name": "2022 Type S with Advance, as tested",
+   "color": "#1d4a66"
+  },
+  "l1": {
+   "name": "MDX, FWD",
+   "color": "#7fa6c2"
+  },
+  "l2": {
+   "name": "MDX, SH-AWD",
+   "color": "#7fa6c2"
+  },
+  "l3": {
+   "name": "Technology, FWD",
+   "color": "#2E6E96"
+  },
+  "l4": {
+   "name": "Technology, SH-AWD",
+   "color": "#2E6E96"
+  },
+  "l5": {
+   "name": "A-Spec, SH-AWD",
+   "color": "#2E6E96"
+  },
+  "l6": {
+   "name": "Advance, SH-AWD",
+   "color": "#1d4a66"
+  },
+  "l7": {
+   "name": "A-Spec with Advance, SH-AWD",
+   "color": "#1d4a66"
+  },
+  "l8": {
+   "name": "Type S with Advance",
+   "color": "#e05c2a"
+  },
+  "c1": {
+   "name": "2020, behind 3rd row",
+   "color": "#7fa6c2"
+  },
+  "c2": {
+   "name": "2026, behind 3rd row",
+   "color": "#e05c2a"
+  },
+  "c3": {
+   "name": "2020, behind 2nd row",
+   "color": "#7fa6c2"
+  },
+  "c4": {
+   "name": "2026, behind 2nd row",
+   "color": "#e05c2a"
+  },
+  "c5": {
+   "name": "2020, behind 1st row",
+   "color": "#7fa6c2"
+  },
+  "c6": {
+   "name": "2026, behind 1st row",
+   "color": "#e05c2a"
+  },
+  "u2016": {
+   "name": "2016 MDX",
+   "color": "#2E6E96"
+  },
+  "u2017": {
+   "name": "2017 MDX",
+   "color": "#2E6E96"
+  },
+  "u2018": {
+   "name": "2018 MDX",
+   "color": "#2E6E96"
+  },
+  "u2019": {
+   "name": "2019 MDX",
+   "color": "#2E6E96"
+  },
+  "u2020": {
+   "name": "2020 MDX",
+   "color": "#2E6E96"
+  },
+  "u2022": {
+   "name": "2022 MDX",
+   "color": "#e05c2a"
+  },
+  "u2023": {
+   "name": "2023 MDX",
+   "color": "#e05c2a"
+  },
+  "u2024": {
+   "name": "2024 MDX",
+   "color": "#e05c2a"
+  },
+  "u2025": {
+   "name": "2025 MDX",
+   "color": "#e05c2a"
+  },
+  "u2026": {
+   "name": "2026 MDX",
+   "color": "#e05c2a"
+  }
+ },
+ "charts": {
+  "base": {
+   "n": 1,
+   "title": "What a base MDX cost, in 2026 dollars",
+   "sub": "The cheapest front-drive MDX at each model year's launch, before destination, converted to 2026 dollars. The price in the year it was announced is in parentheses. There was no 2021 MDX.",
+   "source": "Acura pricing releases for each model year; Wards for the 2022 launch price; US CPI",
+   "bars": [
+    [
+     "b2016",
+     60700,
+     "$60,700 ($43,015 then)"
+    ],
+    [
+     "b2017",
+     61400,
+     "$61,400 ($44,050 then)"
+    ],
+    [
+     "b2018",
+     60300,
+     "$60,300 ($44,200 then)"
+    ],
+    [
+     "b2019",
+     59000,
+     "$59,000 ($44,300 then)"
+    ],
+    [
+     "b2020",
+     57500,
+     "$57,500 ($44,500 then)"
+    ],
+    [
+     "b2022",
+     60600,
+     "$60,600 ($46,900 then)"
+    ],
+    [
+     "b2023",
+     56100,
+     "$56,100 ($49,050 then)"
+    ],
+    [
+     "b2024",
+     53500,
+     "$53,500 ($50,150 then)"
+    ],
+    [
+     "b2025",
+     53200,
+     "$53,200 ($51,200 then)"
+    ],
+    [
+     "b2026",
+     53800,
+     "$53,800 ($51,800 then)"
+    ]
+   ]
+  },
+  "zero60": {
+   "n": 2,
+   "title": "0 to 60 mph, as Car and Driver measured it",
+   "sub": "Seconds, one test car each. The heavier fourth-generation SH-AWD is slower than the third generation it replaced; the Type S is the quickest MDX of all.",
+   "source": "Car and Driver instrumented tests, 2015 to 2021, as published or as reported",
+   "bars": [
+    [
+     "z16",
+     5.9,
+     "5.9 sec"
+    ],
+    [
+     "z17",
+     6.0,
+     "6.0 sec"
+    ],
+    [
+     "zh",
+     5.7,
+     "5.7 sec"
+    ],
+    [
+     "z22",
+     6.4,
+     "6.4 sec"
+    ],
+    [
+     "zs",
+     5.5,
+     "5.5 sec"
+    ]
+   ]
+  },
+  "economy": {
+   "n": 3,
+   "title": "EPA combined fuel economy, by version",
+   "sub": "Miles per gallon. The 2016–18 figures are for cars without idle stop; the Advance Package's idle stop added 1 mpg. The 2019–20 A-Spec is rated at 21.",
+   "source": "Acura pricing and EPA releases, 2016 to 2026",
+   "bars": [
+    [
+     "e1",
+     22,
+     "22 mpg"
+    ],
+    [
+     "e2",
+     21,
+     "21 mpg"
+    ],
+    [
+     "e3",
+     23,
+     "23 mpg"
+    ],
+    [
+     "e4",
+     22,
+     "22 mpg"
+    ],
+    [
+     "e5",
+     27,
+     "27 mpg"
+    ],
+    [
+     "e6",
+     22,
+     "22 mpg"
+    ],
+    [
+     "e7",
+     21,
+     "21 mpg"
+    ],
+    [
+     "e8",
+     19,
+     "19 mpg"
+    ]
+   ]
+  },
+  "weight": {
+   "n": 4,
+   "title": "How much an MDX weighs",
+   "sub": "Curb weight in pounds. Three are Car and Driver test cars; the Sport Hybrid figure is Acura's.",
+   "source": "Car and Driver; Acura 2020 MDX specifications for the Sport Hybrid",
+   "bars": [
+    [
+     "w1",
+     4257,
+     "4,257 lb (1,931 kg)"
+    ],
+    [
+     "w2",
+     4486,
+     "4,486 lb (2,035 kg)"
+    ],
+    [
+     "w3",
+     4514,
+     "4,514 lb (2,048 kg)"
+    ],
+    [
+     "w4",
+     4712,
+     "4,712 lb (2,137 kg)"
+    ]
+   ]
+  },
+  "ladder": {
+   "n": 5,
+   "title": "The 2026 MDX range",
+   "sub": "Launch prices before destination, announced May 2025. Destination was $1,350.",
+   "source": "Acura 2026 MDX pricing and EPA release",
+   "bars": [
+    [
+     "l1",
+     51800,
+     "$51,800"
+    ],
+    [
+     "l2",
+     54000,
+     "$54,000"
+    ],
+    [
+     "l3",
+     57200,
+     "$57,200"
+    ],
+    [
+     "l4",
+     59400,
+     "$59,400"
+    ],
+    [
+     "l5",
+     62400,
+     "$62,400"
+    ],
+    [
+     "l6",
+     66900,
+     "$66,900"
+    ],
+    [
+     "l7",
+     68900,
+     "$68,900"
+    ],
+    [
+     "l8",
+     75850,
+     "$75,850"
+    ]
+   ]
+  },
+  "cargo": {
+   "n": 6,
+   "title": "Cargo space, third generation against fourth",
+   "sub": "Cubic feet, Acura's standard figures. Acura restated the 2020 numbers in January 2021 to match the new generation's method.",
+   "source": "Acura 2020 MDX specifications; Acura 2026 MDX specifications",
+   "bars": [
+    [
+     "c1",
+     14.8,
+     "14.8 cu ft"
+    ],
+    [
+     "c2",
+     16.3,
+     "16.3 cu ft"
+    ],
+    [
+     "c3",
+     36.8,
+     "36.8 cu ft"
+    ],
+    [
+     "c4",
+     39.1,
+     "39.1 cu ft"
+    ],
+    [
+     "c5",
+     67.9,
+     "67.9 cu ft"
+    ],
+    [
+     "c6",
+     71.4,
+     "71.4 cu ft"
+    ]
+   ]
+  },
+  "used": {
+   "n": 7,
+   "title": "Average asking price by model year",
+   "sub": "CarGurus nationwide average listing price, all versions mixed together, December 18, 2026. Asking prices, not sale prices, and they will change.",
+   "source": "CarGurus Acura MDX price trends",
+   "bars": [
+    [
+     "u2016",
+     14522,
+     "$14,522"
+    ],
+    [
+     "u2017",
+     16869,
+     "$16,869"
+    ],
+    [
+     "u2018",
+     18581,
+     "$18,581"
+    ],
+    [
+     "u2019",
+     20682,
+     "$20,682"
+    ],
+    [
+     "u2020",
+     23028,
+     "$23,028"
+    ],
+    [
+     "u2022",
+     32826,
+     "$32,826"
+    ],
+    [
+     "u2023",
+     36951,
+     "$36,951"
+    ],
+    [
+     "u2024",
+     40045,
+     "$40,045"
+    ],
+    [
+     "u2025",
+     46128,
+     "$46,128"
+    ],
+    [
+     "u2026",
+     53473,
+     "$53,473"
+    ]
+   ]
+  }
+ },
+ "photos": {
+  "hub-hero": {
+   "credit": "Acura",
+   "alt": "A red 2022 Acura MDX A-Spec driving on a canyon road",
+   "caption": "A 2022 MDX A-Spec"
+  },
+  "hub-pair": {
+   "credit": "Acura",
+   "alt": "Two 2017 Acura MDXs parked on a desert overlook above a lake",
+   "caption": "A pair of 2017 MDXs"
+  },
+  "ch1-hero": {
+   "credit": "Acura",
+   "alt": "A white 2018 Acura MDX parked in front of a modern building",
+   "caption": "A 2018 MDX"
+  },
+  "ch1-2016": {
+   "credit": "Acura",
+   "alt": "A silver 2016 Acura MDX with the earlier beak-shaped grille",
+   "caption": "A 2016 MDX, with the face it wore before the 2017 refresh"
+  },
+  "ch1-cabin": {
+   "credit": "Acura",
+   "alt": "The gray dashboard of a 2016 Acura MDX with its 2 center screens",
+   "caption": "The 2016 MDX cabin, with its 2 center screens and push-button gear selector"
+  },
+  "ch1-aspec": {
+   "credit": "Acura",
+   "alt": "A red 2019 Acura MDX A-Spec kicking up dust on a gravel road",
+   "caption": "A 2019 MDX A-Spec"
+  },
+  "ch1-aspec-cabin": {
+   "credit": "Acura",
+   "alt": "The black and red seats of a 2019 Acura MDX A-Spec",
+   "caption": "The 2019 A-Spec cabin, with red leather and Alcantara"
+  },
+  "ch2-hero": {
+   "credit": "Acura",
+   "alt": "A white 2017 Acura MDX Sport Hybrid driving on a coastal road",
+   "caption": "A 2017 MDX Sport Hybrid"
+  },
+  "ch2-rear": {
+   "credit": "Acura",
+   "alt": "A gray 2018 Acura MDX Sport Hybrid driving through a city at night",
+   "caption": "A 2018 MDX Sport Hybrid"
+  },
+  "ch2-engine": {
+   "credit": "Acura",
+   "alt": "The engine bay of a 2017 Acura MDX Sport Hybrid",
+   "caption": "The 3.0-liter V6 in a 2017 Sport Hybrid"
+  },
+  "ch2-dash": {
+   "credit": "Acura",
+   "alt": "The black dashboard of a 2017 Acura MDX Sport Hybrid",
+   "caption": "The 2017 Sport Hybrid cabin"
+  },
+  "ch3-hero": {
+   "credit": "Acura",
+   "alt": "A gray 2022 Acura MDX driving toward the camera on a country road",
+   "caption": "A 2022 MDX with the Advance Package"
+  },
+  "ch3-red": {
+   "credit": "Acura",
+   "alt": "A red 2022 Acura MDX A-Spec kicking up dust in the desert",
+   "caption": "A 2022 MDX A-Spec"
+  },
+  "ch3-dash": {
+   "credit": "Acura",
+   "alt": "The brown and black dashboard of a 2022 Acura MDX",
+   "caption": "The 2022 MDX cabin, with the touchpad-controlled screen"
+  },
+  "ch3-screen": {
+   "credit": "Acura",
+   "alt": "A hand touching the 12.3-inch touchscreen of a 2025 Acura MDX",
+   "caption": "The 12.3-inch touchscreen that arrived with the 2025 refresh"
+  },
+  "ch3-engine": {
+   "credit": "Acura",
+   "alt": "The 3.5-liter V6 engine bay of a 2022 Acura MDX",
+   "caption": "The 3.5-liter V6 in a 2022 MDX"
+  },
+  "ch4-hero": {
+   "credit": "Acura",
+   "alt": "An orange 2022 Acura MDX Type S driving on a mountain road",
+   "caption": "A 2022 MDX Type S in Tiger Eye Pearl"
+  },
+  "ch4-front": {
+   "credit": "Acura",
+   "alt": "A silver 2022 Acura MDX Type S parked in front of a stone wall",
+   "caption": "A 2022 MDX Type S"
+  },
+  "ch4-rear": {
+   "credit": "Acura",
+   "alt": "The rear of a silver 2022 Acura MDX Type S showing its 4 exhaust tips",
+   "caption": "The Type S has 4 exhaust tips"
+  },
+  "ch4-road": {
+   "credit": "Acura",
+   "alt": "A silver 2022 Acura MDX Type S cornering on a mountain road",
+   "caption": "A 2022 MDX Type S"
+  },
+  "ch4-cabin": {
+   "credit": "Acura",
+   "alt": "The gray and white cabin of a 2022 Acura MDX Type S",
+   "caption": "The 2022 Type S cabin"
+  },
+  "ch4-2026": {
+   "credit": "Acura",
+   "alt": "The steering wheel and screens of a 2026 Acura MDX Type S",
+   "caption": "A 2026 MDX Type S, with the touchscreen from the 2025 refresh"
+  },
+  "ch5-hero": {
+   "credit": "Acura",
+   "alt": "A blue 2019 Acura MDX A-Spec driving on a coastal highway",
+   "caption": "A 2019 MDX A-Spec in Apex Blue Pearl, a color only the A-Spec offered"
+  },
+  "ch5-pmc": {
+   "credit": "Acura",
+   "alt": "A red 2020 Acura MDX PMC Edition in a factory showroom",
+   "caption": "A 2020 MDX PMC Edition, one of 330"
+  },
+  "ch5-aspec": {
+   "credit": "Acura",
+   "alt": "The black dashboard of a 2022 Acura MDX A-Spec",
+   "caption": "The 2022 A-Spec cabin"
+  },
+  "ch5-2026": {
+   "credit": "Acura",
+   "alt": "The dashboard of a 2026 Acura MDX Type S at night",
+   "caption": "A 2026 MDX Type S"
+  },
+  "ch6-hero": {
+   "credit": "Acura",
+   "alt": "The open tailgate and cargo area of a gray 2022 Acura MDX",
+   "caption": "A 2022 MDX with the third row folded"
+  },
+  "ch6-captains": {
+   "credit": "Acura",
+   "alt": "The second-row captain's chairs of a 2017 Acura MDX",
+   "caption": "The second-row captain's chairs offered on the 2017 Advance"
+  },
+  "ch6-row2": {
+   "credit": "Acura",
+   "alt": "The brown second row of a 2022 Acura MDX under the panoramic moonroof",
+   "caption": "The second row of a 2022 MDX"
+  },
+  "ch6-cargo3": {
+   "credit": "Acura",
+   "alt": "The cargo area of a 2017 Acura MDX Sport Hybrid with the third row folded",
+   "caption": "A 2017 MDX with the third row folded"
+  },
+  "ch6-rear-view": {
+   "credit": "Acura",
+   "alt": "The cabin of a 2022 Acura MDX seen from the third row",
+   "caption": "A 2022 MDX seen from the third row"
+  },
+  "ch7-hero": {
+   "credit": "Acura",
+   "alt": "A maroon 2016 Acura MDX parked beside a river",
+   "caption": "A 2016 MDX"
+  },
+  "ch7-cabin": {
+   "credit": "Acura",
+   "alt": "The beige cabin of a 2018 Acura MDX",
+   "caption": "The 2018 MDX cabin"
+  },
+  "ch7-seats": {
+   "credit": "Acura",
+   "alt": "The gray front seats of a 2022 Acura MDX under the moonroof",
+   "caption": "The front seats of a 2022 MDX"
+  },
+  "score-1": {
+   "credit": "Carveyance",
+   "alt": "Carveyance scorecard for the 2016–2020 MDX, front-wheel drive"
+  },
+  "score-2": {
+   "credit": "Carveyance",
+   "alt": "Carveyance scorecard for the 2016–2020 MDX SH-AWD"
+  },
+  "score-3": {
+   "credit": "Carveyance",
+   "alt": "Carveyance scorecard for the 2017–2020 MDX Sport Hybrid"
+  },
+  "score-4": {
+   "credit": "Carveyance",
+   "alt": "Carveyance scorecard for the 2022–2026 MDX, front-wheel drive"
+  },
+  "score-5": {
+   "credit": "Carveyance",
+   "alt": "Carveyance scorecard for the 2022–2026 MDX SH-AWD"
+  },
+  "score-6": {
+   "credit": "Carveyance",
+   "alt": "Carveyance scorecard for the 2022–2026 MDX Type S"
+  }
+ },
+ "find": {
+  "picker": [
+   {
+    "model": "MDX, front-wheel drive or SH-AWD",
+    "years": "2016–2020",
+    "ch": "third-generation"
+   },
+   {
+    "model": "MDX Sport Hybrid",
+    "years": "2017–2020",
+    "ch": "sport-hybrid"
+   },
+   {
+    "model": "MDX, front-wheel drive or SH-AWD",
+    "years": "2022–2026",
+    "ch": "fourth-generation"
+   },
+   {
+    "model": "MDX Type S",
+    "years": "2022–2026",
+    "ch": "type-s"
+   }
+  ],
+  "terms": {
+   "": [
+    "Acura MDX",
+    "MDX",
+    "Acura 3-row SUV",
+    "Acura three-row SUV",
+    "Acura 7-seater"
+   ],
+   "third-generation": [
+    "2016 MDX",
+    "2017 MDX",
+    "2018 MDX",
+    "2019 MDX",
+    "2020 MDX",
+    "MDX nine-speed",
+    "MDX 9-speed",
+    "MDX SH-AWD",
+    "third-generation MDX",
+    "MDX A-Spec 2019",
+    "MDX 0-60"
+   ],
+   "sport-hybrid": [
+    "MDX Sport Hybrid",
+    "MDX hybrid",
+    "MDX Hybrid",
+    "MDX three-motor",
+    "MDX hybrid mpg",
+    "MDX hybrid battery"
+   ],
+   "fourth-generation": [
+    "2022 MDX",
+    "2023 MDX",
+    "2024 MDX",
+    "fourth-generation MDX",
+    "MDX 10-speed",
+    "MDX touchpad",
+    "MDX touchscreen",
+    "2025 MDX refresh"
+   ],
+   "type-s": [
+    "MDX Type S",
+    "MDX turbo",
+    "MDX air suspension",
+    "MDX Brembo",
+    "25V031",
+    "MDX Type S mpg"
+   ],
+   "years-and-trims": [
+    "MDX trims",
+    "MDX Technology",
+    "MDX Advance",
+    "MDX A-Spec",
+    "MDX PMC Edition",
+    "2021 MDX",
+    "MDX price",
+    "2026 MDX",
+    "MDX A-Spec Advance"
+   ],
+   "space-and-towing": [
+    "MDX cargo",
+    "MDX third row",
+    "MDX captain's chairs",
+    "MDX towing",
+    "MDX tow rating",
+    "MDX dimensions",
+    "MDX child seat"
+   ],
+   "recalls-and-checklist": [
+    "MDX recall",
+    "MDX recalls",
+    "MDX connecting rod",
+    "23V751",
+    "MDX fuel pump",
+    "MDX subframe",
+    "26V365",
+    "MDX reliability",
+    "MDX timing belt",
+    "MDX idle stop",
+    "MDX used price"
+   ]
+  }
+ }
+}

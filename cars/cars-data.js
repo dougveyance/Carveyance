@@ -26457,11 +26457,13 @@ const CARS_INDEX = [
   "country": "United States",
   "quick": "The last Eldorado: a 300-hp Northstar coupe that could run with European GTs, sold into a market that was busy buying SUVs. When it ended in 2002, half a century of the name ended with it.",
   "articles": [
+   "the-lost-art-of-going-somewhere",
    "send-in-the-clones"
   ],
-  "latest": "2026-10-01",
+  "latest": "2027-01-01",
   "ownDates": [],
   "dates": [
+   "2027-01-01",
    "2026-10-01"
   ],
   "drive": "Front-wheel drive",
@@ -27535,13 +27537,15 @@ const CARS_INDEX = [
   "country": "Japan",
   "quick": "The car that invented the Japanese luxury brand: Acura launched in March 1986 with the Legend, 3 years before Lexus or Infiniti existed, and the formula — Honda bones, V6 smoothness, German prices minus a third — worked immediately.",
   "articles": [
+   "the-lost-art-of-going-somewhere",
    "industry-brief-2026-12-14",
    "the-camry-goes-home",
    "last-place-every-time"
   ],
-  "latest": "2026-12-14",
+  "latest": "2027-01-01",
   "ownDates": [],
   "dates": [
+   "2027-01-01",
    "2026-12-14",
    "2026-11-30",
    "2026-08-31"
@@ -27608,11 +27612,13 @@ const CARS_INDEX = [
   "country": "Japan",
   "quick": "The Legend at its peak: bigger and more refined, with a lengthwise-mounted 3.2-liter V6, and from 1993 a 230-hp coupe with a 6-speed manual.",
   "articles": [
+   "the-lost-art-of-going-somewhere",
    "last-place-every-time"
   ],
-  "latest": "2026-08-31",
+  "latest": "2027-01-01",
   "ownDates": [],
   "dates": [
+   "2027-01-01",
    "2026-08-31"
   ],
   "drive": "Front-wheel drive",
@@ -28426,10 +28432,14 @@ const CARS_INDEX = [
   "engine": "4.0-liter 1UZ-FE V8, or 3.0-liter 2JZ inline-6",
   "country": "Japan",
   "quick": "Calty's designers shaped it with plaster and no straight lines, and the LS400's V8 made it move: 6.7 seconds and 145 mph from the most reliable luxury coupe ever sold. It ran 10 years nearly unchanged because nothing needed changing.",
-  "articles": [],
-  "latest": "",
+  "articles": [
+   "the-lost-art-of-going-somewhere"
+  ],
+  "latest": "2027-01-01",
   "ownDates": [],
-  "dates": [],
+  "dates": [
+   "2027-01-01"
+  ],
   "drive": "Rear-wheel drive",
   "gearbox": "4-speed automatic; 5-speed manual with the six",
   "specsFor": "1992 SC400",

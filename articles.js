@@ -60,6 +60,25 @@ const MOST_READ = [];
 
 const ARTICLES = [
   {
+    "slug": "the-lost-art-of-going-somewhere",
+    "seoTitle": "The Lost Art of Going Somewhere: A 1995 Coupe Road Trip Story",
+    "title": "The Lost Art of Going Somewhere",
+    "subtitle": "Five coupes. One road. A lifetime in between.",
+    "category": "Short Stories",
+    "date": "2027-01-01",
+    "readTime": "42 min",
+    "blurb": "October 1995. A 54-year-old car writer has five coupes, a week and a promise to keep in Seattle. A fictional memoir about an Acura Legend, a Lincoln Mark VIII, a Buick Riviera, a Cadillac Eldorado, a Lexus SC400, and the life he remembers between them.",
+    "image": "/assets/images/the-lost-art-of-going-somewhere.jpg",
+    "vehicles": [
+      "Acura Legend",
+      "Lincoln Mark VIII",
+      "Buick Riviera",
+      "Cadillac Eldorado",
+      "Lexus SC400"
+    ],
+    "featured": false
+  },
+  {
     "slug": "the-road-ahead-2027",
     "seoTitle": "The Road Ahead: Carveyance in 2027, Including Our New YouTube News Channel",
     "title": "The Road Ahead: Carveyance in 2027",
@@ -3737,12 +3756,12 @@ const ARTICLES = [
     slug:      "ds-assassination",
     title:     "The Car That Refused to Die",
     "seoTitle": "The Citroen DS That Saved de Gaulle's Life",
-    subtitle:  "Petit-Clamart, 1962 \u2014 how a comfortable ride saved a president",
+    subtitle:  "Petit-Clamart, 1962 — how a comfortable ride saved a president",
     category:  "Short Stories",
     icon:      "\U0001f3af",
     date:      "2026-04-24",
     readTime:  "14 min",
-    blurb:     "A true story. On an August night outside Paris: fourteen gunmen, more than 140 bullets, two tires shot out at speed \u2014 and one extraordinary automobile that hauled Charles de Gaulle out alive.",
+    blurb:     "A true story. On an August night outside Paris: fourteen gunmen, more than 140 bullets, two tires shot out at speed — and one extraordinary automobile that hauled Charles de Gaulle out alive.",
     image:     "/assets/images/ds-assassination.jpg",
     vehicles:  ["Citroën DS"],
     featured:  false

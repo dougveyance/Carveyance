@@ -3290,7 +3290,7 @@ const ARTICLES = [
     category:  "Short Stories",
     date:      "2026-07-23",
     readTime:  "30 min",
-    blurb:     "Lyon, pre-dawn. A man who did four years he didn't earn, the partner who put him there, and six hundred meters of tunnel. In the style of Frankenheimer's Ronin.",
+    blurb:     "Lyon, pre-dawn. A man who did four years he didn't earn, the partner who put him there, and six hundred metres of tunnel. In the style of Frankenheimer's Ronin.",
     image:     "/assets/images/ghost-run.jpg",
     vehicles:  ["Lotus Carlton", "Jaguar XJR", "Lancia Delta Integrale"],
     featured:  false

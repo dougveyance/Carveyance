@@ -60,6 +60,19 @@ const MOST_READ = [];
 
 const ARTICLES = [
   {
+    "slug": "the-road-ahead-2027",
+    "seoTitle": "The Road Ahead: Carveyance in 2027, Including Our New YouTube News Channel",
+    "title": "The Road Ahead: Carveyance in 2027",
+    "subtitle": "A new chapter begins: the Weekly Industry Brief, automotive news on YouTube and original video stories",
+    "category": "News",
+    "date": "2027-01-01",
+    "readTime": "1 min",
+    "blurb": "As 2027 begins, Carveyance is expanding into video. Alongside our features, reviews, history, technical articles and the Weekly Industry Brief, we're bringing our automotive news coverage to YouTube, with original video stories to follow. A New Year's note from the Carveyance team.",
+    "image": "/assets/images/the-road-ahead-2027.jpg",
+    "vehicles": [],
+    "featured": false
+  },
+  {
     "slug": "2026-annual-industry-review",
     "seoTitle": "2026 Car Industry Year in Review: Fuel Shock, Hybrids, China and the Last Tesla Model S",
     "title": "2026: The Year the Automotive World Changed Course",

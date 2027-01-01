@@ -3760,7 +3760,7 @@ const ARTICLES = [
     category:  "Short Stories",
     icon:      "\U0001f3af",
     date:      "2026-04-24",
-    readTime:  "14 min",
+    readTime:  "11 min",
     blurb:     "A true story. On an August night outside Paris: fourteen gunmen, more than 140 bullets, two tires shot out at speed — and one extraordinary automobile that hauled Charles de Gaulle out alive.",
     image:     "/assets/images/ds-assassination.jpg",
     vehicles:  ["Citroën DS"],

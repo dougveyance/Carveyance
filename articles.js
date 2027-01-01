@@ -3290,7 +3290,7 @@ const ARTICLES = [
     category:  "Short Stories",
     date:      "2026-07-23",
     readTime:  "30 min",
-    blurb:     "Lyon, pre-dawn. A man who did four years he didn't earn, the partner who put him there, and six hundred metres of tunnel. In the style of Frankenheimer's Ronin.",
+    blurb:     "Lyon, pre-dawn. A man who did four years he didn't earn, the partner who put him there, and six hundred meters of tunnel. In the style of Frankenheimer's Ronin.",
     image:     "/assets/images/ghost-run.jpg",
     vehicles:  ["Lotus Carlton", "Jaguar XJR", "Lancia Delta Integrale"],
     featured:  false
@@ -3760,7 +3760,7 @@ const ARTICLES = [
     category:  "Short Stories",
     icon:      "\U0001f3af",
     date:      "2026-04-24",
-    readTime:  "14 min",
+    readTime:  "11 min",
     blurb:     "A true story. On an August night outside Paris: fourteen gunmen, more than 140 bullets, two tires shot out at speed — and one extraordinary automobile that hauled Charles de Gaulle out alive.",
     image:     "/assets/images/ds-assassination.jpg",
     vehicles:  ["Citroën DS"],

@@ -3738,11 +3738,11 @@ const ARTICLES = [
     title:     "The Car That Refused to Die",
     "seoTitle": "The Citroen DS That Saved de Gaulle's Life",
     subtitle:  "Petit-Clamart, 1962 \u2014 how a comfortable ride saved a president",
-    category:  "Fun Facts",
+    category:  "Short Stories",
     icon:      "\U0001f3af",
     date:      "2026-04-24",
     readTime:  "14 min",
-    blurb:     "On an August night outside Paris: fourteen gunmen, more than 140 bullets, two tires shot out at speed \u2014 and one extraordinary automobile that hauled Charles de Gaulle out alive.",
+    blurb:     "A true story. On an August night outside Paris: fourteen gunmen, more than 140 bullets, two tires shot out at speed \u2014 and one extraordinary automobile that hauled Charles de Gaulle out alive.",
     image:     "/assets/images/ds-assassination.jpg",
     vehicles:  ["Citroën DS"],
     featured:  false
